@@ -1,23 +1,17 @@
 # Zimbabwe
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Zimbabwe.md)
 
-**2 VDP & bounty aktif** · **1 kontak pasif** · [Perusahaan & platform (3)](#perusahaan--platform-3)
+**2 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Perusahaan & platform (3)](#perusahaan--platform-3)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -27,8 +21,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@cliffsecurity.co.zw`
-  - Kebijakan: https://www.cliffsecurity.net/legal/vulnerability-disclosure
+  - Kontak: [info@cliffsecurity.co.zw](mailto:info@cliffsecurity.co.zw)
+  - [Kebijakan](https://www.cliffsecurity.net/legal/vulnerability-disclosure)
   - Bahasa: EN
   - Domain: `cliffsecurity.net`, `cliffsecurity.co.zw`
   - Kanal: email
@@ -36,12 +30,12 @@
 
   </details>
 
-- [Erudyt Responsible Disclosure](https://www.erudyt.co.zw/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Erudyt Responsible Disclosure](https://www.erudyt.co.zw/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@erudyt.co.zw`
-  - Kebijakan: https://security.erudyt.co.zw/responsible-disclosure
+  - Kontak: [security@erudyt.co.zw](mailto:security@erudyt.co.zw)
+  - [Kebijakan](https://security.erudyt.co.zw/responsible-disclosure)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "When you act in good faith and follow these rules, we regard your research as authorised, will work with you to understand and resolve the issue and will not pursue action against you."
   - Pengakuan: Ucapan terima kasih
@@ -57,7 +51,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Zorithal](https://zorithal.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Zorithal](https://zorithal.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 

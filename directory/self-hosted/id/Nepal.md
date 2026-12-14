@@ -1,29 +1,27 @@
 # Nepal
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Nepal.md)
 
-**9 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8)
+**9 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> Suvenir / imbalan token
+- <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> Papan peringkat
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (5)
 
-- [Devs Nepal / Gurkha SDOC Security Hall of Fame](https://gurkha.sdoc.online/security/hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="">
+- [Devs Nepal / Gurkha SDOC Security Hall of Fame](https://gurkha.sdoc.online/security/hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -37,13 +35,13 @@
 
   </details>
 
-- [National Vigilance Centre (NVC) Asset Declaration Portal](https://bibaran.nvc.gov.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [National Vigilance Centre (NVC) Asset Declaration Portal](https://bibaran.nvc.gov.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@nvc.gov.np`
-  - Kebijakan: https://bibaran.nvc.gov.np/security-disclosure
-  - security.txt: https://bibaran.nvc.gov.np/.well-known/security.txt
+  - Kontak: [security@nvc.gov.np](mailto:security@nvc.gov.np)
+  - [Kebijakan](https://bibaran.nvc.gov.np/security-disclosure)
+  - [security.txt](https://bibaran.nvc.gov.np/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "सद्भावनापूर्वक गरिएको अनुसन्धानविरुद्ध कानुनी कारबाही गरिने छैन।"
   - Bahasa: NE/EN
@@ -58,33 +56,33 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Nagarik App helpdesk](https://nagarikapp.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Nagarik App helpdesk](https://nagarikapp.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `helpdesk@nagarikapp.gov.np`
+  - Kontak: [helpdesk@nagarikapp.gov.np](mailto:helpdesk@nagarikapp.gov.np)
   - Domain: `nagarikapp.gov.np`
   - Kanal: email, security_txt
   - helpdesk@nagarikapp.gov.np via security.txt; kontak bantuan, bukan VDP.
 
   </details>
-- [National Cyber Security Center (NCSC) contact channel](https://ncsc.gov.np/contact-us/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [National Cyber Security Center (NCSC) contact channel](https://ncsc.gov.np/contact-us/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@ncsc.gov.np`
+  - Kontak: [info@ncsc.gov.np](mailto:info@ncsc.gov.np)
   - Bahasa: NE/EN
   - Domain: `ncsc.gov.np`
   - Kanal: email
   - NCSC pemerintah (Singha Durbar, Kathmandu) mencantumkan info@ncsc.gov.np dan +977-01-4211130. Tidak ditemukan VDP publik, safe harbor, Hall of Fame, atau hadiah di situs; ini kanal kontak umum untuk urusan keamanan siber dan advisory.
 
   </details>
-- [NPCERT (Information Security Response Team Nepal)](https://npcert.org/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NPCERT (Information Security Response Team Nepal)](https://npcert.org/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@npcert.org`
-  - Pengajuan: https://npcert.org/report
+  - Kontak: [info@npcert.org](mailto:info@npcert.org)
+  - [Pengajuan](https://npcert.org/report)
   - Bahasa: EN
   - Domain: `npcert.org`
   - Kanal: form, email
@@ -99,7 +97,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Madhesh Province](https://p2.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Madhesh Province](https://p2.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -112,12 +110,12 @@
 
 ## Perusahaan & platform (8)
 
-- [GANGA Offensive Ops](https://www.gangaoffensiveops.com.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [GANGA Offensive Ops](https://www.gangaoffensiveops.com.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://www.gangaoffensiveops.com.np/bug-report/
-  - Pengajuan: https://www.gangaoffensiveops.com.np/bug-report/
+  - [Kebijakan](https://www.gangaoffensiveops.com.np/bug-report/)
+  - [Pengajuan](https://www.gangaoffensiveops.com.np/bug-report/)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Good-faith research within program scope is legally protected under ISO/IEC 29147 coordinated disclosure."
   - Pengakuan: Papan peringkat
@@ -129,12 +127,12 @@
 
   </details>
 
-- [Khepee](https://khepee.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Khepee](https://khepee.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@khepee.com`
-  - Kebijakan: https://khepee.com/legal/vulnerability-disclosure
+  - Kontak: [security@khepee.com](mailto:security@khepee.com)
+  - [Kebijakan](https://khepee.com/legal/vulnerability-disclosure)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue legal action against anyone who acts in good faith and follows this policy."
   - Pengakuan: Ucapan terima kasih
@@ -145,11 +143,11 @@
 
   </details>
 
-- [StockYatra](https://www.stockyatra.com/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [StockYatra](https://www.stockyatra.com/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@stockyatra.com`
+  - Kontak: [security@stockyatra.com](mailto:security@stockyatra.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue or support legal action against you for security research carried out in good faith that follows this policy. We consider such research to be authorised, and we will not treat it as a breach of our Acceptable Use Policy or Terms of Use."
   - Bahasa: EN
@@ -159,12 +157,12 @@
 
   </details>
 
-- [Tech Integrators](https://techintegrators.com.np/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Tech Integrators](https://techintegrators.com.np/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@tech-integrators.com`
-  - Kebijakan: https://techintegrators.com.np/report-a-vulnerability/
+  - Kontak: [security@tech-integrators.com](mailto:security@tech-integrators.com)
+  - [Kebijakan](https://techintegrators.com.np/report-a-vulnerability/)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `techintegrators.com.np`
@@ -173,11 +171,11 @@
 
   </details>
 
-- [TechPSC](https://techpsc.com/hall-of-fame/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [TechPSC](https://techpsc.com/hall-of-fame/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `official@techpsc.com`
+  - Kontak: [official@techpsc.com](mailto:official@techpsc.com)
   - Safe harbor: Parsial
   - Pengakuan: Hall of Fame
   - Bahasa: EN
@@ -187,13 +185,13 @@
 
   </details>
 
-- [Trinity Technology](https://trinitytech.com.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Trinity Technology](https://trinitytech.com.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@trinitytech.com.np`
-  - Kebijakan: https://trinitytech.com.np/security
-  - security.txt: https://trinitytech.com.np/.well-known/security.txt
+  - Kontak: [security@trinitytech.com.np](mailto:security@trinitytech.com.np)
+  - [Kebijakan](https://trinitytech.com.np/security)
+  - [security.txt](https://trinitytech.com.np/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you follow this policy, we consider your research authorized and will not pursue legal action against you for it."
   - Pengakuan: Ucapan terima kasih
@@ -204,11 +202,11 @@
 
   </details>
 
-- [Yatra For Fun](https://yatraforfun.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Yatra For Fun](https://yatraforfun.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@yatraforfun.com`
+  - Kontak: [security@yatraforfun.com](mailto:security@yatraforfun.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "When your research is conducted in good faith and stays within the Scope and Rules of Engagement above, Yatra will: Not pursue legal action against you under the Electronic Transactions Act, 2063 (2006), the Banking Offences and Punishment Act, 2064 (2008), or under any civil cause of action, including contract, trespass, or intellectual property."
   - Bahasa: EN
@@ -223,11 +221,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [IP Sewa](https://ipsewa.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [IP Sewa](https://ipsewa.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@ipsewa.com`
+  - Kontak: [info@ipsewa.com](mailto:info@ipsewa.com)
   - Bahasa: EN
   - Domain: `ipsewa.com`
   - Kanal: email

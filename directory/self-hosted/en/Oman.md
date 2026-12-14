@@ -1,23 +1,18 @@
 # Oman
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Oman.md)
 
-**4 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (5)](#companies--platforms-5)
+**4 active VDPs/bounties** · **2 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (5)](#companies--platforms-5)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +23,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Oman](https://www.cert.gov.om) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Oman](https://www.cert.gov.om) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ocert999@ita.gov.om`
+  - Contact: [ocert999@ita.gov.om](mailto:ocert999@ita.gov.om)
   - Languages: AR/EN
   - Domains: `cert.gov.om`
   - Channels: email
@@ -42,7 +37,7 @@
 
 ## Companies & platforms (5)
 
-- [BugBounty.om](https://bugbounty.om/Home/BugbountyProgram) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [BugBounty.om](https://bugbounty.om/Home/BugbountyProgram) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -55,11 +50,11 @@
 
   </details>
 
-- [OMPAY](https://ompay.om/security-infrastructure) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Do not access customer data, modify systems or run denial-of-service tests, and allow reasonable time for remediation before public disclosure.
+- [OMPAY](https://ompay.om/security-infrastructure) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Do not access customer data, modify systems or run denial-of-service tests, and allow reasonable time for remediation before public disclosure.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@ompay.com`
+  - Contact: [support@ompay.com](mailto:support@ompay.com)
   - Languages: EN/AR
   - Domains: `ompay.om`
   - Channels: email
@@ -71,7 +66,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@thawani.om`
+  - Contact: [security@thawani.om](mailto:security@thawani.om)
   - Languages: EN
   - Domains: `thawani.om`
   - Channels: email
@@ -79,11 +74,11 @@
 
   </details>
 
-- [Vodafone Oman](https://www.vodafone.om/report-a-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Vodafone Oman](https://www.vodafone.om/report-a-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@vodafone.om`
+  - Contact: [security@vodafone.om](mailto:security@vodafone.om)
   - Reward: Paid bounty (HackerOne bounty referenced; amounts not published on official page)
   - Languages: EN
   - Domains: `vodafone.om`
@@ -97,13 +92,13 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Mithaq](https://mithaq.om/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Mithaq](https://mithaq.om/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@mithaq.om`
-  - Policy: https://mithaq.om/security
-  - Submission: https://mithaq.om/#contact
+  - Contact: [security@mithaq.om](mailto:security@mithaq.om)
+  - [Policy](https://mithaq.om/security)
+  - [Submission](https://mithaq.om/#contact)
   - Languages: EN/AR
   - Domains: `mithaq.om`
   - Channels: email, security_txt

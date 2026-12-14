@@ -1,23 +1,20 @@
 # Kazakhstan
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Kazakhstan.md)
 
-**4 active VDPs/bounties** · **4 passive channels** · [National government (3)](#national-government-3) · [Companies & platforms (5)](#companies--platforms-5)
+**4 active VDPs/bounties** · **4 passive reporting channels** · [National government (3)](#national-government-3) · [Companies & platforms (5)](#companies--platforms-5)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,33 +25,33 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [KZ-CERT](https://www.cert.gov.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KZ-CERT](https://www.cert.gov.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `team@cert.gov.kz`
+  - Contact: [team@cert.gov.kz](mailto:team@cert.gov.kz)
   - Domains: `cert.gov.kz`
   - Channels: email
   - Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID)
 
   </details>
-- [KZ-FinCERT (Agency for Regulation and Development of the Financial Market)](https://www.gov.kz/org/ardfm/activities/15506?lang=en) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KZ-FinCERT (Agency for Regulation and Development of the Financial Market)](https://www.gov.kz/org/ardfm/activities/15506?lang=en) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cyberalarm@finreg.kz`
+  - Contact: [cyberalarm@finreg.kz](mailto:cyberalarm@finreg.kz)
   - Languages: EN/RU
   - Domains: `finreg.kz`, `gov.kz`
   - Channels: email, cert
   - The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found.
 
   </details>
-- [Medical Center of the Presidential Affairs Administration (bmcudp.kz)](https://bmcudp.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Medical Center of the Presidential Affairs Administration (bmcudp.kz)](https://bmcudp.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@kazinsys.kz`
-  - security.txt: https://bmcudp.kz/.well-known/security.txt
+  - Contact: [security@kazinsys.kz](mailto:security@kazinsys.kz)
+  - [security.txt](https://bmcudp.kz/.well-known/security.txt)
   - Languages: RU/KK/EN
   - Domains: `bmcudp.kz`
   - Channels: security_txt, email
@@ -64,13 +61,13 @@
 
 ## Companies & platforms (5)
 
-- [Beeline Kazakhstan (KaR-Tel LLP)](https://beeline.kz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Beeline Kazakhstan (KaR-Tel LLP)](https://beeline.kz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@beeline.kz`
-  - Policy: https://beeline.kz/binaries/content/assets/example/responsible-disclosure-policy.pdf
-  - security.txt: https://beeline.kz/.well-known/security.txt
+  - Contact: [security@beeline.kz](mailto:security@beeline.kz)
+  - [Policy](https://beeline.kz/binaries/content/assets/example/responsible-disclosure-policy.pdf)
+  - [security.txt](https://beeline.kz/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Beeline will not take legal action against users for disclosing vulnerabilities where the following rules have been complied with in the disclosure."
   - Recognition: Thank-you credit
@@ -81,7 +78,7 @@
 
   </details>
 
-- [Freedom Bank Kazakhstan Vulnerability Reporting Policy](https://bankffin.kz/en/vulnerability-reporting-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Freedom Bank Kazakhstan Vulnerability Reporting Policy](https://bankffin.kz/en/vulnerability-reporting-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -94,12 +91,12 @@
 
   </details>
 
-- [Gamechanger (ТОО «Gamechanger»)](https://gamechanger.kz/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gamechanger (ТОО «Gamechanger»)](https://gamechanger.kz/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `Developers@Gamechanger.kz`
-  - Policy: https://gamechangercraft.kz/legal/vulnerability-disclosure
+  - Contact: [Developers@Gamechanger.kz](mailto:Developers@Gamechanger.kz)
+  - [Policy](https://gamechangercraft.kz/legal/vulnerability-disclosure)
   - Recognition: Thank-you credit
   - Languages: RU
   - Domains: `gamechanger.kz`, `gamechangercraft.kz`, `gamechangerweb.kz`
@@ -108,7 +105,7 @@
 
   </details>
 
-- [Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)](https://tumar.one/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)](https://tumar.one/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -127,11 +124,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Kazakhstan invest.gov.kz cluster](https://invest.gov.kz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kazakhstan invest.gov.kz cluster](https://invest.gov.kz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@kazinsys.kz`
+  - Contact: [security@kazinsys.kz](mailto:security@kazinsys.kz)
   - Domains: `invest.gov.kz`
   - Channels: email, security_txt
   - security.txt cluster on government investment sites.

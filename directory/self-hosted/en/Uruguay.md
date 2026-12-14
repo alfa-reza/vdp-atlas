@@ -1,23 +1,19 @@
 # Uruguay
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Uruguay.md)
 
-**4 active VDPs/bounties** · **3 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (6)](#companies--platforms-6)
+**4 active VDPs/bounties** · **3 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (6)](#companies--platforms-6)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,7 +24,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERTuy](https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERTuy](https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -41,7 +37,7 @@
 
 ## Companies & platforms (6)
 
-- [AFAP Itaú](https://www.afapitau.com.uy/ciberseguridad) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [AFAP Itaú](https://www.afapitau.com.uy/ciberseguridad) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -54,11 +50,11 @@
 
   </details>
 
-- [Banco Itaú Uruguay](https://www.itau.com.uy/inst/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Banco Itaú Uruguay](https://www.itau.com.uy/inst/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@itau-unibanco.com.br`
+  - Contact: [abuse@itau-unibanco.com.br](mailto:abuse@itau-unibanco.com.br)
   - Safe harbor: Explicit
   - Safe harbor quote: "Al revelar vulnerabilidades de manera responsable, siguiendo las directrices aquí establecidas y siempre que no se verifique incompatibilidad entre las acciones del investigador de seguridad y la legislación local vigente, Itaú se compromete a no emprender acciones legales y/u otras medidas aplicables contra el investigador."
   - Languages: ES
@@ -68,7 +64,7 @@
 
   </details>
 
-- [La Banca de Quinielas](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [La Banca de Quinielas](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -81,11 +77,11 @@
 
   </details>
 
-- [OCA](https://oca.uy/ciber-seguridad/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [OCA](https://oca.uy/ciber-seguridad/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@oca.com.uy`
+  - Contact: [abuse@oca.com.uy](mailto:abuse@oca.com.uy)
   - Safe harbor: Explicit
   - Safe harbor quote: "Al revelar vulnerabilidades de manera responsable, siguiendo las directrices aquí establecidas y siempre que no se verifique incompatibilidad entre las acciones del investigador de seguridad y la legislación local vigente, OCA se compromete a no emprender acciones legales y/u otras medidas aplicables contra el investigador."
   - Languages: ES
@@ -100,22 +96,22 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CSIRT Antel](https://antel.com.uy/web/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> The CSIRT serves Antel and its customers as its target community.
+- [CSIRT Antel](https://antel.com.uy/web/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> The CSIRT serves Antel and its customers as its target community.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@antel.com.uy`
+  - Contact: [csirt@antel.com.uy](mailto:csirt@antel.com.uy)
   - Languages: ES
   - Domains: `antel.com.uy`
   - Channels: email, cert
   - CSIRT Antel is the state telecom's incident response team, a FIRST member founded in 2005. It accepts security event reports by email at csirt@antel.com.uy, supports PGP-encrypted mail, and treats reports as confidential under Uruguayan law 18.381.
 
   </details>
-- [GNS Software](https://www.gns.com.uy/legal/gestion-de-incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [GNS Software](https://www.gns.com.uy/legal/gestion-de-incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `27001@gns.com.uy`
+  - Contact: [27001@gns.com.uy](mailto:27001@gns.com.uy)
   - Languages: ES
   - Domains: `gns.com.uy`
   - Channels: email

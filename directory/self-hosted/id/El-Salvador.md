@@ -1,23 +1,15 @@
 # El Salvador
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/El-Salvador.md)
 
-**0 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1)
+**0 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +20,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ACE (Agencia de Ciberseguridad del Estado): Reporte de Incidentes](https://ace.gob.sv/page/formularios) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ACE (Agencia de Ciberseguridad del Estado): Reporte de Incidentes](https://ace.gob.sv/page/formularios) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contacto@ace.gob.sv`
+  - Kontak: [contacto@ace.gob.sv](mailto:contacto@ace.gob.sv)
   - Bahasa: ES
   - Domain: `ace.gob.sv`
   - Kanal: email, portal

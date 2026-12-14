@@ -1,33 +1,32 @@
 # Belgia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Belgium.md)
 
-**13 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (4)](#universitas--institusi-4)
+**13 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> Papan peringkat
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah daerah (4)
 
-- [Antwerp city group / Digipolis](https://www.antwerpen.be/info/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Antwerp city group / Digipolis](https://www.antwerpen.be/info/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `soc@digipolis.be`
+  - Kontak: [soc@digipolis.be](mailto:soc@digipolis.be)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Als je je aan bovenstaande voorwaarden van de Responsible Disclosure Policy hebt gehouden en geen andere inbreuken hebt begaan, zullen wij geen juridische stappen tegen je ondernemen."
   - Bahasa: NL/EN
@@ -41,7 +40,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://vdp.ugent.be
+  - [Pengajuan](https://vdp.ugent.be)
   - Bahasa: EN
   - Domain: `helpdesk.ugent.be`
   - Kanal: portal
@@ -49,11 +48,11 @@
 
   </details>
 
-- [Stad Gent / District09](https://stad.gent/nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Stad Gent / District09](https://stad.gent/nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@district09.gent`
+  - Kontak: [security@district09.gent](mailto:security@district09.gent)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Als je je aan bovenstaande voorwaarden van de Responsible Disclosure Policy hebt gehouden en geen andere inbreuken hebt begaan, zullen wij geen juridische stappen tegen je ondernemen."
   - Pengakuan: Hall of Fame
@@ -64,11 +63,11 @@
 
   </details>
 
-- [Vivalis / Iriscare Brussels](https://www.vivalis.brussels/fr/form/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Vivalis / Iriscare Brussels](https://www.vivalis.brussels/fr/form/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@ccc-ggc.brussels`
+  - Kontak: [cybersecurity@ccc-ggc.brussels](mailto:cybersecurity@ccc-ggc.brussels)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "N’intenter aucune action en justice contre vous ;"
   - Bahasa: FR
@@ -84,7 +83,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@centr.org`
+  - Kontak: [security@centr.org](mailto:security@centr.org)
   - Domain: `centr.org`
   - Kanal: email
   - CENTR adalah asosiasi registri domain tingkat atas negara Eropa yang berbasis di Brussel dengan kebijakan pengungkapan bertanggung jawab.
@@ -95,18 +94,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `delaware.itsecurity@delaware.pro`
+  - Kontak: [delaware.itsecurity@delaware.pro](mailto:delaware.itsecurity@delaware.pro)
   - Domain: `delawareconsulting.com`
   - Kanal: email
   - Delaware Consulting adalah konsultan TI Belgia dengan halaman pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [Hex-Rays](https://hex-rays.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hex-Rays](https://hex-rays.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@hex-rays.com`
+  - Kontak: [bugbounty@hex-rays.com](mailto:bugbounty@hex-rays.com)
   - Imbalan: Bounty berbayar
   - Domain: `hex-rays.com`
   - Kanal: email
@@ -114,7 +113,7 @@
 
   </details>
 
-- [Port of Antwerp-Bruges](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Port of Antwerp-Bruges](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -127,7 +126,7 @@
 
   </details>
 
-- [PSA Antwerp / PSA Zeebrugge](https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [PSA Antwerp / PSA Zeebrugge](https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -139,7 +138,7 @@
 
   </details>
 
-- [SNCB-NMBS](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [SNCB-NMBS](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -157,7 +156,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `InfoSec@vrt.be`
+  - Kontak: [InfoSec@vrt.be](mailto:InfoSec@vrt.be)
   - Domain: `vrt.be`
   - Kanal: email
   - VRT adalah penyiar publik Flandria di Belgia yang menjalankan kebijakan responsible disclosure.
@@ -169,7 +168,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Brussels Airlines](https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Brussels Airlines](https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -182,12 +181,12 @@
 
 ## Universitas & institusi (4)
 
-- [KU Leuven (Coordinated Vulnerability Disclosure)](https://admin.kuleuven.be/icts/english/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="">
+- [KU Leuven (Coordinated Vulnerability Disclosure)](https://admin.kuleuven.be/icts/english/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `beveiligingscoordinator@kuleuven.be`
-  - security.txt: https://www.kuleuven.be/.well-known/security.txt
+  - Kontak: [beveiligingscoordinator@kuleuven.be](mailto:beveiligingscoordinator@kuleuven.be)
+  - [security.txt](https://www.kuleuven.be/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you have complied with the conditions above, we will not take legal action against you regarding the report."
   - Pengakuan: Ucapan terima kasih, Papan peringkat
@@ -199,11 +198,11 @@
 
   </details>
 
-- [VUB Bug Hunt](https://ivp.vub.be/en/bug-hunt/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> khusus mahasiswa VUB
+- [VUB Bug Hunt](https://ivp.vub.be/en/bug-hunt/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> khusus mahasiswa VUB
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `helpdesk@vub.be`
+  - Kontak: [helpdesk@vub.be](mailto:helpdesk@vub.be)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN/NL
   - Domain: `ivp.vub.be`
@@ -217,23 +216,23 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [UCLouvain (Université catholique de Louvain)](https://uclouvain.be/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UCLouvain (Université catholique de Louvain)](https://uclouvain.be/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@uclouvain.be`
-  - security.txt: https://uclouvain.be/.well-known/security.txt
+  - Kontak: [abuse@uclouvain.be](mailto:abuse@uclouvain.be)
+  - [security.txt](https://uclouvain.be/.well-known/security.txt)
   - Bahasa: FR/EN
   - Domain: `uclouvain.be`
   - Kanal: security_txt, email
   - security.txt di uclouvain.be mencantumkan abuse@uclouvain.be dengan Preferred-Languages fr,en dan Expires yang sangat panjang (2039). Tidak ditemukan kebijakan pengungkapan publik atau aturan pengujian yang tertaut.
 
   </details>
-- [University of Liège (Coordinated Vulnerability Disclosure)](https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [University of Liège (Coordinated Vulnerability Disclosure)](https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `soc.segi@uliege.be`
+  - Kontak: [soc.segi@uliege.be](mailto:soc.segi@uliege.be)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "ULiège and the CHU de Liège undertake to implement this policy in good faith and not to bring civil or criminal proceedings against you, provided that you strictly comply with its conditions and have not intentionally caused damage"
   - Pengakuan: Ucapan terima kasih

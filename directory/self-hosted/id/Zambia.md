@@ -1,33 +1,26 @@
 # Zambia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Zambia.md)
 
-**2 VDP & bounty aktif** · **0 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**2 VDP & bounty aktif** · **0 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (1)
 
-- [ZCSA CIRT](https://www.csa.gov.zm/cirt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [ZCSA CIRT](https://www.csa.gov.zm/cirt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `incidents@csa.gov.zm`
+  - Kontak: [incidents@csa.gov.zm](mailto:incidents@csa.gov.zm)
   - Safe harbor: Parsial
   - Bahasa: EN
   - Domain: `csa.gov.zm`
@@ -38,7 +31,7 @@
 
 ## Perusahaan & platform (1)
 
-- [Devosec](https://www.devosec.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Devosec](https://www.devosec.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 

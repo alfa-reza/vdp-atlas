@@ -1,29 +1,29 @@
 # Bangladesh
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Bangladesh.md)
 
-**13 active VDPs/bounties** · **9 passive channels** · [National government (6)](#national-government-6) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (3)](#universities--institutions-3)
+**13 active VDPs/bounties** · **9 passive reporting channels** · [National government (6)](#national-government-6) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (3)](#universities--institutions-3)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (6)
 
-- [NVDP - National Vulnerability Disclosure Program (BCSI)](https://bcsi.gov.bd/nvdp/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> invite-only
+- [NVDP - National Vulnerability Disclosure Program (BCSI)](https://bcsi.gov.bd/nvdp/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> invite-only
   <details>
   <summary>Additional information</summary>
 
@@ -40,7 +40,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [BGD e-GOV CIRT incident reporting](https://cirt.gov.bd/report-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BGD e-GOV CIRT incident reporting](https://cirt.gov.bd/report-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -50,7 +50,7 @@
   - Online incident form of the Bangladesh Computer Council CIRT with reporter details, affected domain/IP, evidence upload and incident type. No vulnerability disclosure terms, safe harbor, HoF or reward are published.
 
   </details>
-- [gems.gov.bd](https://gems.gov.bd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [gems.gov.bd](https://gems.gov.bd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -59,7 +59,7 @@
   - Government security.txt, newly recorded; other government sites route via BGD e-GOV CIRT.
 
   </details>
-- [land.gov.bd](https://land.gov.bd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [land.gov.bd](https://land.gov.bd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -69,7 +69,7 @@
   - security.txt expired; ask first.
 
   </details>
-- [ldtax](https://ldtax.gov.bd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ldtax](https://ldtax.gov.bd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -79,11 +79,11 @@
   - Land-tax service; developer Gmail contact; passive findings only; citizen data; extra care.
 
   </details>
-- [National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)](https://ncsa.gov.bd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)](https://ncsa.gov.bd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://report.ncsa.gov.bd/
+  - [Submission](https://report.ncsa.gov.bd/)
   - Languages: BN/EN
   - Domains: `ncsa.gov.bd`
   - Channels: portal
@@ -93,7 +93,7 @@
 
 ## Companies & platforms (13)
 
-- [AIHR BD](https://aihrbd.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [AIHR BD](https://aihrbd.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -107,7 +107,7 @@
 
   </details>
 
-- [BangladeshExport.com](https://bangladeshexport.com/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [BangladeshExport.com](https://bangladeshexport.com/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -121,11 +121,11 @@
 
   </details>
 
-- [civic.bd Vulnerability Disclosure Policy](https://civic.bd/legal/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [civic.bd Vulnerability Disclosure Policy](https://civic.bd/legal/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@civic.bd`
+  - Contact: [security@civic.bd](mailto:security@civic.bd)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you make a good-faith effort to comply with this policy during your research, we will not pursue legal action."
   - Languages: EN/BN
@@ -135,12 +135,12 @@
 
   </details>
 
-- [GSMTEL Bangladesh](https://gsmtel.com.bd/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [GSMTEL Bangladesh](https://gsmtel.com.bd/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@gsmtel.com.bd`
-  - Policy: https://gsmtel.com.bd/security-disclosure
+  - Contact: [support@gsmtel.com.bd](mailto:support@gsmtel.com.bd)
+  - [Policy](https://gsmtel.com.bd/security-disclosure)
   - Safe harbor: Explicit
   - Safe harbor quote: "GSMTEL will acknowledge valid reports promptly, investigate and patch confirmed issues on priority, and refrain from legal action against researchers who follow this policy in good faith and allow reasonable remediation time before public disclosure."
   - Languages: EN
@@ -150,12 +150,12 @@
 
   </details>
 
-- [MeetPure Bangladesh](https://meetpure.com.bd/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [MeetPure Bangladesh](https://meetpure.com.bd/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `compliance@meetpure.com.bd`
-  - security.txt: https://meetpure.com.bd/.well-known/security.txt
+  - Contact: [compliance@meetpure.com.bd](mailto:compliance@meetpure.com.bd)
+  - [security.txt](https://meetpure.com.bd/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action against anyone who reports a vulnerability in good faith and follows these guidelines."
   - Recognition: Thank-you credit
@@ -166,12 +166,12 @@
 
   </details>
 
-- [Oi Technologies](https://oitech.com.bd/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Oi Technologies](https://oitech.com.bd/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@oitech.com.bd`
-  - Policy: https://oitech.com.bd/legal/vulnerability-disclosure-policy/
+  - Contact: [support@oitech.com.bd](mailto:support@oitech.com.bd)
+  - [Policy](https://oitech.com.bd/legal/vulnerability-disclosure-policy/)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you report a vulnerability to us in line with this Policy, we will not take legal action against you or ask law enforcement to investigate you, provided that you: Follow the guidelines in this Policy."
   - Recognition: Hall of Fame, Swag, Certificate, Appreciation letter
@@ -183,11 +183,11 @@
 
   </details>
 
-- [Pathao](https://pathao.com/np/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Pathao](https://pathao.com/np/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pathao.com`
+  - Contact: [security@pathao.com](mailto:security@pathao.com)
   - Reward: Paid bounty
   - Domains: `pathao.com`
   - Channels: email
@@ -195,11 +195,11 @@
 
   </details>
 
-- [ShopUp](https://shopup.com.bd/web/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [ShopUp](https://shopup.com.bd/web/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@shopup.org`
+  - Contact: [security@shopup.org](mailto:security@shopup.org)
   - Recognition: Hall of Fame
   - Reward: Swag / points
   - Languages: EN
@@ -209,12 +209,12 @@
 
   </details>
 
-- [SOHUB Connect (Solution Hub Technologies)](https://connect.sohub.com.bd/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [SOHUB Connect (Solution Hub Technologies)](https://connect.sohub.com.bd/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sohub.com.bd`
-  - security.txt: https://connect.sohub.com.bd/.well-known/security.txt
+  - Contact: [security@sohub.com.bd](mailto:security@sohub.com.bd)
+  - [security.txt](https://connect.sohub.com.bd/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "We do not pursue legal action against good-faith security research"
   - Recognition: Thank-you credit
@@ -225,12 +225,12 @@
 
   </details>
 
-- [Ucare](https://ucare.com.bd/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [Ucare](https://ucare.com.bd/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-security@ucare.com`
-  - Policy: https://ucare.com.bd/responsible-disclosure
+  - Contact: [it-security@ucare.com](mailto:it-security@ucare.com)
+  - [Policy](https://ucare.com.bd/responsible-disclosure)
   - Recognition: Certificate
   - Languages: EN
   - Domains: `ucare.com.bd`
@@ -239,7 +239,7 @@
 
   </details>
 
-- [ZeroDay Test](https://www.zerodaytest.com/contact) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [ZeroDay Test](https://www.zerodaytest.com/contact) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -258,23 +258,23 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Grameenphone](https://www.grameenphone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Grameenphone](https://www.grameenphone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `informationsecurity@grameenphone.com`
+  - Contact: [informationsecurity@grameenphone.com](mailto:informationsecurity@grameenphone.com)
   - Languages: EN
   - Domains: `grameenphone.com`
   - Channels: security_txt, email
   - RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live.
 
   </details>
-- [SYSSOLUTION](https://syssolution.com.bd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SYSSOLUTION](https://syssolution.com.bd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@syssolution.net`
-  - Policy: https://syssolution.com.bd/security-policy
+  - Contact: [security@syssolution.net](mailto:security@syssolution.net)
+  - [Policy](https://syssolution.com.bd/security-policy)
   - Languages: EN
   - Domains: `syssolution.com.bd`
   - Channels: email
@@ -284,12 +284,12 @@
 
 ## Universities & institutions (3)
 
-- [NUSAIFA IT](https://nusaifait.edu.bd/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [NUSAIFA IT](https://nusaifait.edu.bd/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info.nusaifaitbd@gmail.com`
-  - Policy: https://nusaifait.edu.bd/security.html
+  - Contact: [info.nusaifaitbd@gmail.com](mailto:info.nusaifaitbd@gmail.com)
+  - [Policy](https://nusaifait.edu.bd/security.html)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action against good-faith security research"
   - Recognition: Thank-you credit
@@ -305,23 +305,23 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Bangladesh University](https://bu.edu.bd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bangladesh University](https://bu.edu.bd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@bu.edu.bd`
-  - security.txt: https://bu.edu.bd/.well-known/security.txt
+  - Contact: [security@bu.edu.bd](mailto:security@bu.edu.bd)
+  - [security.txt](https://bu.edu.bd/.well-known/security.txt)
   - Languages: BN/EN
   - Domains: `bu.edu.bd`
   - Channels: email, security_txt
   - Institutional security.txt from Bangladesh University (Dhaka) with a dedicated security mailbox, Bengali and English as preferred languages, and a 2027 expiry. No policy is linked, so safe-harbor and reward terms are not published.
 
   </details>
-- [North South University](https://northsouth.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [North South University](https://northsouth.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec.it@northsouth.edu`
+  - Contact: [infosec.it@northsouth.edu](mailto:infosec.it@northsouth.edu)
   - Languages: EN
   - Domains: `northsouth.edu`
   - Channels: security_txt, email

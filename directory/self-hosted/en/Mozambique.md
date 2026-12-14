@@ -1,23 +1,16 @@
 # Mozambique
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Mozambique.md)
 
-**0 active VDPs/bounties** · **5 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2)
+**0 active VDPs/bounties** · **5 passive reporting channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,21 +21,21 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-MZ](https://cert.mz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-MZ](https://cert.mz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `incident@cert.mz`
-  - Policy: https://cert.mz/rfc2350
-  - Submission: https://cert.mz/incidente
-  - security.txt: https://cert.mz/.well-known/security.txt
+  - Contact: [incident@cert.mz](mailto:incident@cert.mz)
+  - [Policy](https://cert.mz/rfc2350)
+  - [Submission](https://cert.mz/incidente)
+  - [security.txt](https://cert.mz/.well-known/security.txt)
   - Languages: PT/EN
   - Domains: `cert.mz`
   - Channels: email, portal, security_txt
   - CERT-MZ is an independent national CSIRT in Maputo, Mozambique, with an RFC 2350 profile and a Portuguese-language incident page that explicitly accepts reports of vulnerabilities in Mozambican systems. Reports go to incident@cert.mz and are handled confidentially in business hours. No testing authorization is given; the team acts in an advisory and coordination role only.
 
   </details>
-- [CSIRT.GOV](https://csirt.gov.mz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [CSIRT.GOV](https://csirt.gov.mz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -52,11 +45,11 @@
   - Government CSIRT reporting channel; national cybersecurity incident response contact; secure operational contact.
 
   </details>
-- [nCSIRT.Mz / INTIC](http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [nCSIRT.Mz / INTIC](http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `reportar@csirt.mz`
+  - Contact: [reportar@csirt.mz](mailto:reportar@csirt.mz)
   - Languages: PT
   - Domains: `ncsirt.mz`
   - Channels: email
@@ -71,7 +64,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Inhaca Municipality](https://cminsaca.gov.mz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Inhaca Municipality](https://cminsaca.gov.mz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -81,7 +74,7 @@
   - Municipal security.txt with Gmail contact (verify live)
 
   </details>
-- [Pemba Municipality](https://cmcpemba.gov.mz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pemba Municipality](https://cmcpemba.gov.mz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 

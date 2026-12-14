@@ -1,23 +1,21 @@
 # Afrika Selatan
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/South-Africa.md)
 
-**15 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (18)](#perusahaan--platform-18) · [Universitas & institusi (2)](#universitas--institusi-2)
+**15 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (18)](#perusahaan--platform-18) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> Suvenir / imbalan token
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +26,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSHUB-CSIRT Report an Incident](https://www.cybersecurityhub.gov.za/report-an-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSHUB-CSIRT Report an Incident](https://www.cybersecurityhub.gov.za/report-an-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -46,29 +44,29 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [City of Cape Town Safety and Security Directorate](https://www.capetown.gov.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [City of Cape Town Safety and Security Directorate](https://www.capetown.gov.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.capetown.gov.za/departments/safety-and-security/
+  - [Pengajuan](https://www.capetown.gov.za/departments/safety-and-security/)
   - Bahasa: EN/AF
   - Domain: `capetown.gov.za`
   - Kanal: other, other
   - City of Cape Town metro police and emergency services. Public Emergency Communication Centre: 021 480 7700 (24 hours). City App allows reporting of by-law and criminal acts in 17 sub-categories. Has Open Data Policy and Disaster Risk Management Plan but no public vulnerability disclosure channel for external researchers.
 
   </details>
-- [Gauteng Provincial Government Hotline / Incident Reporting](https://www.gauteng.gov.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Gauteng Provincial Government Hotline / Incident Reporting](https://www.gauteng.gov.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `hotline@gauteng.gov.za`
+  - Kontak: [hotline@gauteng.gov.za](mailto:hotline@gauteng.gov.za)
   - Bahasa: EN/AF/ZU
   - Domain: `gauteng.gov.za`
   - Kanal: email, other
   - Gauteng Provincial Government hotline for reporting issues including security concerns. Departments have internal IT security policies but no public VDP found. Premier's office contact: 0800 22 88 27. Department of e-Government has R1.7 billion budget for cybersecurity including Provincial Cybersecurity Strategy and Gauteng Security Operations Centre. info.gdcs@gauteng.gov.za for Department of Community Safety.
 
   </details>
-- [Ndlambe Local Municipality](https://ndlambe.gov.za/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ndlambe Local Municipality](https://ndlambe.gov.za/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -78,11 +76,11 @@
   - Kontak keamanan.
 
   </details>
-- [Western Cape Provincial Government VDP](https://www.westerncape.gov.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Western Cape Provincial Government VDP](https://www.westerncape.gov.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@westerncape.gov.za`
+  - Kontak: [security@westerncape.gov.za](mailto:security@westerncape.gov.za)
   - Bahasa: EN
   - Domain: `westerncape.gov.za`
   - Kanal: email
@@ -92,11 +90,11 @@
 
 ## Perusahaan & platform (18)
 
-- [Aquilla Training Responsible Disclosure Policy](https://www.aquilla.co.za/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Aquilla Training Responsible Disclosure Policy](https://www.aquilla.co.za/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://www.aquilla.co.za/disclosure-policy/
+  - [Kebijakan](https://www.aquilla.co.za/disclosure-policy/)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy."
   - Bahasa: EN/AF
@@ -106,11 +104,11 @@
 
   </details>
 
-- [Aquilla Wellness Solutions Responsible Disclosure Policy](https://www.aquillasa.co.za/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Aquilla Wellness Solutions Responsible Disclosure Policy](https://www.aquillasa.co.za/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://www.aquillasa.co.za/disclosure-policy
+  - [Kebijakan](https://www.aquillasa.co.za/disclosure-policy)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy."
   - Bahasa: EN/AF
@@ -131,11 +129,11 @@
 
   </details>
 
-- [Electrum](http://electrum.co.za/policies/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Electrum](http://electrum.co.za/policies/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@electrum.co.za`
+  - Kontak: [vulnerability@electrum.co.za](mailto:vulnerability@electrum.co.za)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Electrum will not engage in legal action against security researchers or individuals who:"
   - Bahasa: EN
@@ -149,9 +147,9 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@hozit.co.za`
-  - Kebijakan: https://www.hozit.co.za/responsible-disclosure.php
-  - security.txt: https://www.hozit.co.za/.well-known/security.txt
+  - Kontak: [security@hozit.co.za](mailto:security@hozit.co.za)
+  - [Kebijakan](https://www.hozit.co.za/responsible-disclosure.php)
+  - [security.txt](https://www.hozit.co.za/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `hozit.co.za`
   - Kanal: security_txt, email
@@ -159,7 +157,7 @@
 
   </details>
 
-- [Kief Skole](https://app.kiefskole.co.za/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Kief Skole](https://app.kiefskole.co.za/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -174,7 +172,7 @@
 
   </details>
 
-- [MultiChoice Responsible Disclosure Policy](https://www.dstv.com/business/en-sn/legal/multichoice-responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [MultiChoice Responsible Disclosure Policy](https://www.dstv.com/business/en-sn/legal/multichoice-responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -187,11 +185,11 @@
 
   </details>
 
-- [Naspers Responsible Disclosure](https://www.naspers.com/site-services/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Naspers Responsible Disclosure](https://www.naspers.com/site-services/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cyber@naspers.com`
+  - Kontak: [cyber@naspers.com](mailto:cyber@naspers.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We are part of the Safe Harbour project. Therefore any vulnerability reported to us in good faith will not be penalised."
   - Bahasa: EN
@@ -201,7 +199,7 @@
 
   </details>
 
-- [Paystack](https://paystack.com/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Paystack](https://paystack.com/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -215,12 +213,12 @@
 
   </details>
 
-- [Penlabs Responsible Disclosure](https://penlabs.co.za/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Penlabs Responsible Disclosure](https://penlabs.co.za/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@penlabs.co.za`
-  - Kebijakan: https://penlabs.co.za/responsible-disclosure
+  - Kontak: [security@penlabs.co.za](mailto:security@penlabs.co.za)
+  - [Kebijakan](https://penlabs.co.za/responsible-disclosure)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you make a good-faith effort to comply with this policy during your research, we will consider your research authorised, we'll work with you to understand and resolve the issue quickly, and we will not pursue or recommend legal action against you in connection with it."
   - Pengakuan: Ucapan terima kasih
@@ -231,14 +229,14 @@
 
   </details>
 
-- [Pepkor Holdings Vulnerability Disclosure Policy](https://www.pepkor.co.za/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Pepkor Holdings Vulnerability Disclosure Policy](https://www.pepkor.co.za/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `infosec@pepkor.co.za`
-  - Kebijakan: https://pepkor.co.za/wp-content/uploads/Pepkor-Public-Vulnerability-Disclosure-Policy.pdf
-  - security.txt: https://pepkor.co.za/.well-known/security.txt
-  - Hall of Fame: https://www.pepkor.co.za/hall-of-fame.html
+  - Kontak: [infosec@pepkor.co.za](mailto:infosec@pepkor.co.za)
+  - [Kebijakan](https://pepkor.co.za/wp-content/uploads/Pepkor-Public-Vulnerability-Disclosure-Policy.pdf)
+  - [security.txt](https://pepkor.co.za/.well-known/security.txt)
+  - [Hall of Fame](https://www.pepkor.co.za/hall-of-fame.html)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `pepkor.co.za`
@@ -247,7 +245,7 @@
 
   </details>
 
-- [skillSYMS](https://skillsyms.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [skillSYMS](https://skillsyms.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -261,7 +259,7 @@
 
   </details>
 
-- [Small Enterprise Foundation](https://security.sef.co.za) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Small Enterprise Foundation](https://security.sef.co.za) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -277,7 +275,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@takealot.com`
+  - Kontak: [security@takealot.com](mailto:security@takealot.com)
   - Domain: `takealot.com`
   - Kanal: email
   - Pengecer e-commerce asal Afrika Selatan dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
@@ -289,50 +287,50 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [BKB Limited Vulnerability Disclosure](https://www.bkb.co.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BKB Limited Vulnerability Disclosure](https://www.bkb.co.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@bkb.co.za`
-  - security.txt: https://www.bkb.co.za/.well-known/security.txt
+  - Kontak: [security@bkb.co.za](mailto:security@bkb.co.za)
+  - [security.txt](https://www.bkb.co.za/.well-known/security.txt)
   - Bahasa: EN/AF
   - Domain: `bkb.co.za`
   - Kanal: security_txt, email
   - BKB Limited (agriculture company - beef, livestock, wool, mohair, dairy) has a RFC 9116-compliant security.txt at bkb.co.za/.well-known/security.txt with Contact mailto:security@bkb.co.za, Expires 2027-08-19, Preferred-Languages: en, af (Afrikaans). No policy page, no safe harbor statement found. Basic security.txt-only disclosure channel - passive classification.
 
   </details>
-- [Bob Shop (bidorbuy) Vulnerability Disclosure](https://www.bobshop.co.za) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bob Shop (bidorbuy) Vulnerability Disclosure](https://www.bobshop.co.za) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `tech+vulnerability@bobshop.co.za`
-  - Kebijakan: https://www.bobshop.co.za/help/6743/Vulnerability-Disclosure
-  - security.txt: https://bidorbuy.co.za/.well-known/security.txt
-  - PGP: https://www.bobshop.co.za/bobshop-gpg-public-key.asc
+  - Kontak: [tech+vulnerability@bobshop.co.za](mailto:tech+vulnerability@bobshop.co.za)
+  - [Kebijakan](https://www.bobshop.co.za/help/6743/Vulnerability-Disclosure)
+  - [security.txt](https://bidorbuy.co.za/.well-known/security.txt)
+  - [PGP](https://www.bobshop.co.za/bobshop-gpg-public-key.asc)
   - Bahasa: EN
   - Domain: `bobshop.co.za`, `bidorbuy.co.za`
   - Kanal: security_txt, email
   - Bob Shop (dahulu bidorbuy), marketplace Afrika Selatan yang dikelola Bob Group. security.txt di bidorbuy.co.za mencantumkan tech+vulnerability@bobshop.co.za, kunci PGP, dan kebijakan pengungkapan kerentanan di bobshop.co.za; halaman kebijakan terlindung dari bot sehingga safe harbor tidak dapat dibaca.
 
   </details>
-- [SANReN CSIRT / TENET (South Africa)](https://csirt.sanren.ac.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SANReN CSIRT / TENET (South Africa)](https://csirt.sanren.ac.za/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@sanren.ac.za`
+  - Kontak: [csirt@sanren.ac.za](mailto:csirt@sanren.ac.za)
   - Bahasa: EN
   - Domain: `csirt.sanren.ac.za`
   - Kanal: cert, email
   - Kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); RFC 2350 di https://csirt.ac.za/rfc_2350/ (charter v2.4, diperbarui 2026-04-20); csirt@sanren.ac.za untuk urusan proaktif, csirt@tenet.ac.za untuk respons insiden; security.txt kedaluwarsa 2024 yang sebelumnya dicatat sudah tergantikan situs CSIRT yang aktif.
 
   </details>
-- [Yoco](https://www.yoco.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Yoco](https://www.yoco.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-tracker@yoco.com`
-  - security.txt: https://www.yoco.com/.well-known/security.txt
-  - PGP: https://www.yoco.com/.well-known/pgp-key.txt
+  - Kontak: [security-tracker@yoco.com](mailto:security-tracker@yoco.com)
+  - [security.txt](https://www.yoco.com/.well-known/security.txt)
+  - [PGP](https://www.yoco.com/.well-known/pgp-key.txt)
   - Bahasa: EN
   - Domain: `yoco.com`
   - Kanal: security_txt, email
@@ -342,7 +340,7 @@
 
 ## Universitas & institusi (2)
 
-- [Walter Sisulu University BrandShop Responsible Disclosure](https://brandshop.wsu.ac.za/ecommerce/public/docs/page.php?slug=responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Walter Sisulu University BrandShop Responsible Disclosure](https://brandshop.wsu.ac.za/ecommerce/public/docs/page.php?slug=responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -360,7 +358,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [UCT CSIRT - University of Cape Town](https://csirt.uct.ac.za/report-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UCT CSIRT - University of Cape Town](https://csirt.uct.ac.za/report-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 

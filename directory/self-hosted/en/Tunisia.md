@@ -1,23 +1,17 @@
 # Tunisia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Tunisia.md)
 
-**6 active VDPs/bounties** · **8 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (1)](#universities--institutions-1)
+**6 active VDPs/bounties** · **8 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,23 +22,23 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [tunCERT / ANCS](https://www.ancs.tn/fr/tuncert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [tunCERT / ANCS](https://www.ancs.tn/fr/tuncert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `incident@ancs.tn`
+  - Contact: [incident@ancs.tn](mailto:incident@ancs.tn)
   - Languages: FR
   - Domains: `ancs.tn`
   - Channels: email
   - incident@ancs.tn / assistance@ancs.tn; passive findings only.
 
   </details>
-- [Tunisian FinancialCERT (CERT Bancaire)](https://www.financialcert.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Tunisian FinancialCERT (CERT Bancaire)](https://www.financialcert.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `incident@financialcert.tn`
-  - PGP: https://www.financialcert.tn/pgp-public-key-block-2/
+  - Contact: [incident@financialcert.tn](mailto:incident@financialcert.tn)
+  - [PGP](https://www.financialcert.tn/pgp-public-key-block-2/)
   - Languages: FR
   - Domains: `financialcert.tn`
   - Channels: email, cert
@@ -54,7 +48,7 @@
 
 ## Companies & platforms (11)
 
-- [Idaraty Vulnerability Disclosure Program](https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Idaraty Vulnerability Disclosure Program](https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -67,13 +61,13 @@
 
   </details>
 
-- [ITBerg](https://itberg.tn/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [ITBerg](https://itberg.tn/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `contact@itberg.tn`
-  - Policy: https://itberg.tn/signaler-une-faille
-  - security.txt: https://itberg.tn/.well-known/security.txt
+  - Contact: [contact@itberg.tn](mailto:contact@itberg.tn)
+  - [Policy](https://itberg.tn/signaler-une-faille)
+  - [security.txt](https://itberg.tn/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Si vous agissez de bonne foi et respectez ces règles, nous considérons votre recherche comme autorisée et n’engagerons pas de poursuites contre vous."
   - Recognition: Thank-you credit
@@ -84,7 +78,7 @@
 
   </details>
 
-- [MYNTHISM](https://mynthism.vercel.app/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [MYNTHISM](https://mynthism.vercel.app/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -109,7 +103,7 @@
 
   </details>
 
-- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -123,7 +117,7 @@
 
   </details>
 
-- [TuniCyberLabs Responsible Disclosure](https://tunicyberlabs.com/ar/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [TuniCyberLabs Responsible Disclosure](https://tunicyberlabs.com/ar/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -142,20 +136,20 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-Bourse (Bourse de Tunis / BVMT)](https://www.cert-bourse.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-Bourse (Bourse de Tunis / BVMT)](https://www.cert-bourse.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@bvmt.com.tn`
-  - Policy: https://www.cert-bourse.tn/fr/RFC2350_CERT-Bourse_vf.pdf
-  - PGP: https://www.cert-bourse.tn/cle-pgp.asc
+  - Contact: [cert@bvmt.com.tn](mailto:cert@bvmt.com.tn)
+  - [Policy](https://www.cert-bourse.tn/fr/RFC2350_CERT-Bourse_vf.pdf)
+  - [PGP](https://www.cert-bourse.tn/cle-pgp.asc)
   - Languages: FR/EN
   - Domains: `cert-bourse.tn`
   - Channels: email, cert
   - Computer security incident response team of the Tunis Stock Exchange (BVMT). It publishes incident coordination contacts, a PGP key and an RFC 2350 description; the displayed email is cert@bvmt.com.tn, with cert@bourse.tn as alias. No safe harbor or reward terms are published.
 
   </details>
-- [go2.tn](https://www.go2.tn/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [go2.tn](https://www.go2.tn/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -165,19 +159,19 @@
   - Contact form only, no direct security email found; URL-shortener surface (open-redirect abuse, link IDOR, preview SSRF)
 
   </details>
-- [IID (International Information Developments)](https://www.iid.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [IID (International Information Developments)](https://www.iid.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites.html
-  - Submission: https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites/formulaire.html
+  - [Policy](https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites.html)
+  - [Submission](https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites/formulaire.html)
   - Languages: FR
   - Domains: `iid.tn`
   - Channels: form
   - Tunisian technology subsidiary of Euro-Information (Crédit Mutuel group). It publishes a vulnerability disclosure policy with a dedicated declaration form handled by the CERT CM-EI. The policy states that no remuneration is provided and that vulnerabilities will not be published.
 
   </details>
-- [JORTIA](https://jortia.tn/cgu) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JORTIA](https://jortia.tn/cgu) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -187,11 +181,11 @@
   - Recognition unverified; ack 72h per index snippets; policy page is JS-rendered; verify live before any testing.
 
   </details>
-- [Keystone (CSIRT.TN)](https://csirt.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Keystone (CSIRT.TN)](https://csirt.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://csirt.tn/report-incident
+  - [Submission](https://csirt.tn/report-incident)
   - Languages: EN
   - Domains: `csirt.tn`
   - Channels: form
@@ -206,12 +200,12 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Université Virtuelle de Tunis](https://www.uvt.rnu.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Université Virtuelle de Tunis](https://www.uvt.rnu.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `aymen.jabeur@uvt.tn`
-  - security.txt: https://www.uvt.rnu.tn/.well-known/security.txt
+  - Contact: [aymen.jabeur@uvt.tn](mailto:aymen.jabeur@uvt.tn)
+  - [security.txt](https://www.uvt.rnu.tn/.well-known/security.txt)
   - Languages: FR/EN/AR
   - Domains: `uvt.rnu.tn`
   - Channels: security_txt, email

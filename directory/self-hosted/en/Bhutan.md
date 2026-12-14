@@ -1,33 +1,27 @@
 # Bhutan
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Bhutan.md)
 
-**1 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2)
+**1 active VDPs/bounties** · **1 passive reporting channels** · [National government (2)](#national-government-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (2)
 
-- [GovTech Agency / BtCIRT Vulnerability Disclosure Policy](https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> deep research requires registration + BtCIRT approval
+- [GovTech Agency / BtCIRT Vulnerability Disclosure Policy](https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> deep research requires registration + BtCIRT approval
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cirt@btcirt.bt`
+  - Contact: [cirt@btcirt.bt](mailto:cirt@btcirt.bt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Researchers who act in good faith and adhere strictly to the provisions of this policy will not be subject to legal action."
   - Languages: EN
@@ -42,11 +36,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [zhichar.systems.gov.bt](https://zhichar.systems.gov.bt/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [zhichar.systems.gov.bt](https://zhichar.systems.gov.bt/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@gov.bt`
+  - Contact: [security@gov.bt](mailto:security@gov.bt)
   - Domains: `zhichar.systems.gov.bt`
   - Channels: email, security_txt
   - Government security.txt; the only Bhutan government security.txt outside the GovTech VDP.

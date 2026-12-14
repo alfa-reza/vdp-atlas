@@ -8,17 +8,9 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -34,7 +26,7 @@
   - Platform-managed program
 
   </details>
-- [Abraxas Voting](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Abraxas Voting](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -57,7 +49,7 @@
   - Platform-managed program
 
   </details>
-- [AGOV public program](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [AGOV public program](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -152,7 +144,7 @@
   - Platform-managed program
 
   </details>
-- [e-ID Public program](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [e-ID Public program](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -163,7 +155,7 @@
   - Country: CH (inferred by scraper, unverified)
 
   </details>
-- [E-Login](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [E-Login](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -342,7 +334,7 @@
   - Platform-managed program
 
   </details>
-- [PER Auskunft](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PER Auskunft](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -485,7 +477,7 @@
   - Platform-managed program
 
   </details>
-- [VOTING E-Collecting](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [VOTING E-Collecting](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -496,7 +488,7 @@
   - Country: CH (inferred by scraper, unverified)
 
   </details>
-- [VOTING Stimmregister](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [VOTING Stimmregister](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -507,7 +499,7 @@
   - Country: CH (inferred by scraper, unverified)
 
   </details>
-- [VOTING Stimmunterlagen Offline](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [VOTING Stimmunterlagen Offline](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -518,7 +510,7 @@
   - Country: CH (inferred by scraper, unverified)
 
   </details>
-- [VOTING Stimmunterlagen Online](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [VOTING Stimmunterlagen Online](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -529,7 +521,7 @@
   - Country: CH (inferred by scraper, unverified)
 
   </details>
-- [VOTING Wahlvorschlag](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [VOTING Wahlvorschlag](https://app.signalfisher.com/public/engagement/list) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 

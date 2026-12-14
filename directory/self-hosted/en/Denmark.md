@@ -1,23 +1,20 @@
 # Denmark
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Denmark.md)
 
-**6 active VDPs/bounties** · **8 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (2)](#universities--institutions-2)
+**6 active VDPs/bounties** · **8 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,7 +25,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Styrelsen for Samfundssikkerhed (SAMSIK)](https://www.sikkerdigital.dk/virksomhed/naar-skaden-er-sket/indberet-en-sikkerhedshaendelse) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Styrelsen for Samfundssikkerhed (SAMSIK)](https://www.sikkerdigital.dk/virksomhed/naar-skaden-er-sket/indberet-en-sikkerhedshaendelse) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -46,42 +43,42 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Aalborg Kommune](https://www.aalborg.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Aalborg Kommune](https://www.aalborg.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sikkerhed@aalborg.dk`
+  - Contact: [sikkerhed@aalborg.dk](mailto:sikkerhed@aalborg.dk)
   - Languages: EN/DA
   - Domains: `aalborg.dk`
   - Channels: email, security_txt
   - Contact addresses sikkerhed@aalborg.dk and security@aalborg.dk. No published policy or testing rules in the file.
 
   </details>
-- [Gladsaxe Kommune](https://gladsaxe.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Gladsaxe Kommune](https://gladsaxe.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@gladsaxe.dk`
-  - Policy: https://gladsaxe.dk/sikkerhedsproblem
-  - security.txt: https://gladsaxe.dk/.well-known/security.txt
+  - Contact: [security@gladsaxe.dk](mailto:security@gladsaxe.dk)
+  - [Policy](https://gladsaxe.dk/sikkerhedsproblem)
+  - [security.txt](https://gladsaxe.dk/.well-known/security.txt)
   - Languages: DA/EN
   - Domains: `gladsaxe.dk`
   - Channels: email, security_txt
   - The Policy URL in security.txt (https://gladsaxe.dk/sikkerhedsproblem, titled Indberetning af sikkerhedsproblem); only the security.txt contact was verified.
 
   </details>
-- [Københavns Kommune](https://www.kk.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Københavns Kommune](https://www.kk.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@kk.dk`
+  - Contact: [security@kk.dk](mailto:security@kk.dk)
   - Languages: EN
   - Domains: `kk.dk`
   - Channels: email, security_txt
   - City of Copenhagen publishes security@kk.dk and a borger.dk reporting form. An independent scan (2026-11-26) found no coordinated vulnerability disclosure policy on the domain; treat as a contact channel only.
 
   </details>
-- [Lolland Kommune](https://www.lolland.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Lolland Kommune](https://www.lolland.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
@@ -92,24 +89,24 @@
   - security.txt says it is for "security findings only" and warns vendors that sales mail will be marked spam. "Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation..." No testing permission or safe-harbor language; expires 2026-12-31.
 
   </details>
-- [Varde Kommune](https://varde.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Varde Kommune](https://varde.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infrastruktur@varde.dk`
-  - security.txt: https://varde.dk/.well-known/security.txt
+  - Contact: [infrastruktur@varde.dk](mailto:infrastruktur@varde.dk)
+  - [security.txt](https://varde.dk/.well-known/security.txt)
   - Languages: DA/EN
   - Domains: `varde.dk`
   - Channels: email, security_txt
   - The security.txt is PGP-signed and is past its Expires date (2025-11-19)
 
   </details>
-- [Viborg Kommune](https://viborg.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Viborg Kommune](https://viborg.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security_txt1@viborg.dk`
-  - security.txt: https://viborg.dk/.well-known/security.txt
+  - Contact: [security_txt1@viborg.dk](mailto:security_txt1@viborg.dk)
+  - [security.txt](https://viborg.dk/.well-known/security.txt)
   - Languages: DA/EN
   - Domains: `viborg.dk`
   - Channels: email, security_txt
@@ -122,7 +119,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc_itops@danskebank.com`
+  - Contact: [soc_itops@danskebank.com](mailto:soc_itops@danskebank.com)
   - Domains: `danskebank.com`
   - Channels: email
   - Danish bank with a responsible disclosure policy.
@@ -133,7 +130,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@dfds.com`
+  - Contact: [security@dfds.com](mailto:security@dfds.com)
   - Languages: EN
   - Domains: `dfds.com`
   - Channels: email
@@ -141,7 +138,7 @@
 
   </details>
 
-- [Enkelt Overblik](https://enkeltoverblik.dk/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Enkelt Overblik](https://enkeltoverblik.dk/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -155,11 +152,11 @@
 
   </details>
 
-- [Punktum dk - .dk registry](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Punktum dk - .dk registry](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@punktum.dk`
+  - Contact: [disclosure@punktum.dk](mailto:disclosure@punktum.dk)
   - Safe harbor: Partial
   - Recognition: Thank-you credit
   - Languages: DA
@@ -169,11 +166,11 @@
 
   </details>
 
-- [Saxo Bank / Saxo Group](https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Saxo Bank / Saxo Group](https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@saxobank.com`
+  - Contact: [security@saxobank.com](mailto:security@saxobank.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Not pursue or support any legal action related to your research"
   - Recognition: Hall of Fame
@@ -190,9 +187,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it@itu.dk`
-  - Policy: https://www.itu.dk/.well-known/security-policy.txt
-  - security.txt: https://www.itu.dk/.well-known/security.txt
+  - Contact: [it@itu.dk](mailto:it@itu.dk)
+  - [Policy](https://www.itu.dk/.well-known/security-policy.txt)
+  - [security.txt](https://www.itu.dk/.well-known/security.txt)
   - Languages: DA/EN
   - Domains: `itu.dk`
   - Channels: email, security_txt
@@ -205,11 +202,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Aarhus University](https://au.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Aarhus University](https://au.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@au.dk`
+  - Contact: [security@au.dk](mailto:security@au.dk)
   - Languages: EN/DA
   - Domains: `au.dk`
   - Channels: email, security_txt

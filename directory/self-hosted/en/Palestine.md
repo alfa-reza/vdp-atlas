@@ -1,23 +1,16 @@
 # Palestine
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Palestine.md)
 
-**1 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Universities & institutions (1)](#universities--institutions-1)
+**1 active VDPs/bounties** · **1 passive reporting channels** · [National government (1)](#national-government-1) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,7 +21,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Palestine Monetary Authority (PMA)](https://www.pma.ps/news/--ml6bbpwu) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Palestine Monetary Authority (PMA)](https://www.pma.ps/news/--ml6bbpwu) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -41,12 +34,12 @@
 
 ## Universities & institutions (1)
 
-- [Palestine Polytechnic University Information Security Department](https://security.ppu.edu/vulnerability-disclosure) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Penetration testing or vulnerability scanning must not be performed without prior coordination and written approval from the Information Security Department.
+- [Palestine Polytechnic University Information Security Department](https://security.ppu.edu/vulnerability-disclosure) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Penetration testing or vulnerability scanning must not be performed without prior coordination and written approval from the Information Security Department.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `direc-infosec@ppu.edu`
-  - Submission: https://security.ppu.edu/contact
+  - Contact: [direc-infosec@ppu.edu](mailto:direc-infosec@ppu.edu)
+  - [Submission](https://security.ppu.edu/contact)
   - Languages: EN
   - Domains: `ppu.edu`
   - Channels: email, form

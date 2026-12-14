@@ -1,23 +1,19 @@
 # Austria
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Austria.md)
 
-**5 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (3)](#universitas--institusi-3)
+**5 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (3)](#universitas--institusi-3)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> Suvenir / imbalan token
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +24,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT.at](https://cert.at/de/ueber-uns/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT.at](https://cert.at/de/ueber-uns/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `team@cert.at`
+  - Kontak: [team@cert.at](mailto:team@cert.at)
   - Domain: `cert.at`
   - Kanal: email
   - CERT.at adalah tim tanggap darurat komputer nasional Austria dan halaman RFC 2350-nya menjelaskan cara melaporkan insiden.
@@ -45,7 +41,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security+disclosure@ustp.at`
+  - Kontak: [security+disclosure@ustp.at](mailto:security+disclosure@ustp.at)
   - Bahasa: EN
   - Domain: `ustp.at`
   - Kanal: email
@@ -58,7 +54,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Land Niederösterreich](https://noel.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Land Niederösterreich](https://noel.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -68,42 +64,42 @@
   - Contact-only; ⚠️ "laporan usaha rendah seperti AI slop bisa diabaikan"; verifikasi manual + PoC visual wajib.
 
   </details>
-- [Land Oberösterreich](https://ooe.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Land Oberösterreich](https://ooe.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `Security@ooe.gv.at`
+  - Kontak: [Security@ooe.gv.at](mailto:Security@ooe.gv.at)
   - Bahasa: DE
   - Domain: `ooe.gv.at`
   - Kanal: email, security_txt
   - Contact-only; temuan pasif.
 
   </details>
-- [Land Tirol](https://tirol.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Land Tirol](https://tirol.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.dvt.at/kontakt/
+  - [Pengajuan](https://www.dvt.at/kontakt/)
   - Bahasa: DE
   - Domain: `tirol.gv.at`
   - Kanal: form, security_txt
   - Via DVT; contact-only; temuan pasif.
 
   </details>
-- [Stadt Wels](https://www.wels.gv.at) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Wels](https://www.wels.gv.at) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@wels.gv.at`
-  - Kebijakan: https://www.wels.gv.at/.well-known/security.txt
-  - security.txt: https://www.wels.gv.at/.well-known/security.txt
+  - Kontak: [security@wels.gv.at](mailto:security@wels.gv.at)
+  - [Kebijakan](https://www.wels.gv.at/.well-known/security.txt)
+  - [security.txt](https://www.wels.gv.at/.well-known/security.txt)
   - Bahasa: DE/EN
   - Domain: `wels.gv.at`
   - Kanal: email, security_txt
   - security.txt dibaca langsung di domain resmi; alamat email keamanan khusus security@wels.gv.at, file berlaku hingga 2027-11-30; tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file.
 
   </details>
-- [Vienna / WienCERT](https://digitales.wien.gv.at/en/wiencert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Vienna / WienCERT](https://digitales.wien.gv.at/en/wiencert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -119,18 +115,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@fluxiom.com`
+  - Kontak: [security@fluxiom.com](mailto:security@fluxiom.com)
   - Domain: `fluxiom.com`
   - Kanal: email
   - Fluxiom adalah SaaS manajemen aset digital milik Wollzelle yang berbasis di Wina, Austria, dengan halaman kontak keamanan.
 
   </details>
 
-- [OeSD - Österreichische Staatsdruckerei](https://www.staatsdruckerei.at/responsible-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [OeSD - Österreichische Staatsdruckerei](https://www.staatsdruckerei.at/responsible-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@staatsdruckerei.at`
+  - Kontak: [csirt@staatsdruckerei.at](mailto:csirt@staatsdruckerei.at)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not take legal action against security researchers who act in good faith and in compliance with this policy."
   - Pengakuan: Ucapan terima kasih
@@ -142,11 +138,11 @@
 
   </details>
 
-- [Sparkasse Austria](https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Sparkasse Austria](https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@scert.at`
+  - Kontak: [responsible-disclosure@scert.at](mailto:responsible-disclosure@scert.at)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "we will not take legal action against you"
   - Bahasa: EN/DE
@@ -156,11 +152,11 @@
 
   </details>
 
-- [Studo](https://studo.com/at/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Studo](https://studo.com/at/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@moshbit.com`
+  - Kontak: [security@moshbit.com](mailto:security@moshbit.com)
   - Imbalan: Bounty berbayar
   - Domain: `studo.com`
   - Kanal: email
@@ -173,11 +169,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ÖBB Group](https://konzern.oebb.at/en/contact/informationssicherheit) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ÖBB Group](https://konzern.oebb.at/en/contact/informationssicherheit) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@oebb.at`
+  - Kontak: [security@oebb.at](mailto:security@oebb.at)
   - Bahasa: EN/DE
   - Domain: `konzern.oebb.at`
   - Kanal: email
@@ -192,37 +188,37 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [TU Graz (Graz University of Technology)](https://security.tugraz.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TU Graz (Graz University of Technology)](https://security.tugraz.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@tugraz.at`
-  - security.txt: https://www.tugraz.at/.well-known/security.txt
-  - PGP: https://security.tugraz.at/cert.pem
+  - Kontak: [cert@tugraz.at](mailto:cert@tugraz.at)
+  - [security.txt](https://www.tugraz.at/.well-known/security.txt)
+  - [PGP](https://security.tugraz.at/cert.pem)
   - Bahasa: DE/EN
   - Domain: `tugraz.at`
   - Kanal: security_txt, email
   - security.txt di tugraz.at (kedaluwarsa 2028) mencantumkan cert@tugraz.at, nomor telepon CERT, dan sertifikat enkripsi. Halaman IT-Security ZID telah dibaca; isinya panduan kebijakan keamanan umum dan tautan ke CERT.at, tanpa program pengungkapan kerentanan.
 
   </details>
-- [TU Wien](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TU Wien](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@tuwien.ac.at`
-  - security.txt: https://www.tuwien.at/.well-known/security.txt
+  - Kontak: [security@tuwien.ac.at](mailto:security@tuwien.ac.at)
+  - [security.txt](https://www.tuwien.at/.well-known/security.txt)
   - Bahasa: DE/EN
   - Domain: `tuwien.at`
   - Kanal: security_txt, email
   - Halaman Information Security memuat kebijakan ISMS dan CISO, serta security.txt aktif yang mencantumkan security@tuwien.ac.at. Ada milis staf bernama bugbounty, tetapi itu daftar staf, bukan program publik.
 
   </details>
-- [University of Vienna](https://www.univie.ac.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [University of Vienna](https://www.univie.ac.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security.zid@univie.ac.at`
-  - security.txt: https://www.univie.ac.at/.well-known/security.txt
+  - Kontak: [security.zid@univie.ac.at](mailto:security.zid@univie.ac.at)
+  - [security.txt](https://www.univie.ac.at/.well-known/security.txt)
   - Bahasa: DE/EN
   - Domain: `univie.ac.at`
   - Kanal: security_txt, email

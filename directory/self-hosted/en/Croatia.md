@@ -1,23 +1,18 @@
 # Croatia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Croatia.md)
 
-**2 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3)
+**2 active VDPs/bounties** · **2 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +23,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NCSC-HR via CERT.hr](https://cert.hr/en/prijava-incidenta/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NCSC-HR via CERT.hr](https://cert.hr/en/prijava-incidenta/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `incident@cert.hr`
+  - Contact: [incident@cert.hr](mailto:incident@cert.hr)
   - Languages: HR/EN
   - Domains: `cert.hr`
   - Channels: email
@@ -42,12 +37,12 @@
 
 ## Companies & platforms (3)
 
-- [Infobip](https://www.infobip.com/security-trust-center/cvd-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Researchers must request an invitation to the Bugcrowd submission platform by email before reporting.
+- [Infobip](https://www.infobip.com/security-trust-center/cvd-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Researchers must request an invitation to the Bugcrowd submission platform by email before reporting.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@infobip.com`
-  - security.txt: https://www.infobip.com/.well-known/security.txt
+  - Contact: [bugbounty@infobip.com](mailto:bugbounty@infobip.com)
+  - [security.txt](https://www.infobip.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Infobip pledges NOT to pursue legal action against Participants who:"
   - Recognition: Thank-you credit, Discretionary recognition
@@ -59,13 +54,13 @@
 
   </details>
 
-- [Resilix d.o.o.](https://www.resilix.hr/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Resilix d.o.o.](https://www.resilix.hr/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@resilix.hr`
-  - Policy: https://www.resilix.hr/odgovorno-prijavljivanje
-  - security.txt: https://www.resilix.hr/.well-known/security.txt
+  - Contact: [info@resilix.hr](mailto:info@resilix.hr)
+  - [Policy](https://www.resilix.hr/odgovorno-prijavljivanje)
+  - [security.txt](https://www.resilix.hr/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Potvrdu primitka šaljemo u roku od tri radna dana, a istraživače koji poštuju ova pravila ne prijavljujemo i ne tužimo."
   - Recognition: Thank-you credit
@@ -81,13 +76,13 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Zagrebačka banka](https://www.zaba.hr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Zagrebačka banka](https://www.zaba.hr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@unicreditgroup.zaba.hr`
-  - security.txt: https://www.zaba.hr/.well-known/security.txt
-  - PGP: https://www.zaba.hr/.well-known/pgp-key.txt
+  - Contact: [security@unicreditgroup.zaba.hr](mailto:security@unicreditgroup.zaba.hr)
+  - [security.txt](https://www.zaba.hr/.well-known/security.txt)
+  - [PGP](https://www.zaba.hr/.well-known/pgp-key.txt)
   - Languages: HR/EN
   - Domains: `zaba.hr`
   - Channels: security_txt, email

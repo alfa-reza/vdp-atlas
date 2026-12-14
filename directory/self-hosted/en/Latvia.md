@@ -1,29 +1,28 @@
 # Latvia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Latvia.md)
 
-**9 active VDPs/bounties** · **2 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (2)](#universities--institutions-2)
+**9 active VDPs/bounties** · **2 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> CVE credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (2)
 
-- [CERT.LV CVD Platform](https://cvd.cert.lv/registration) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (partial)
+- [CERT.LV CVD Platform](https://cvd.cert.lv/registration) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -37,11 +36,11 @@
 
   </details>
 
-- [Latvijas Banka](https://www.bank.lv/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Latvijas Banka](https://www.bank.lv/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cyber.web@bank.lv`
+  - Contact: [cyber.web@bank.lv](mailto:cyber.web@bank.lv)
   - Safe harbor: Explicit
   - Safe harbor quote: "Latvijas Banka untertakes to perform no legal actions against honest cyber security researchers and persons who:"
   - Recognition: Thank-you credit
@@ -54,7 +53,7 @@
 
 ## Subnational governments (3)
 
-- [Jūrmala City Administration (JKARTE)](https://cvd.cert.lv/programs/view/11) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Jūrmala City Administration (JKARTE)](https://cvd.cert.lv/programs/view/11) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -66,11 +65,11 @@
 
   </details>
 
-- [Liepāja City Municipality](https://cvd.cert.lv/programs/view/18) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Liepāja City Municipality](https://cvd.cert.lv/programs/view/18) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it@liepaja.lv`
+  - Contact: [it@liepaja.lv](mailto:it@liepaja.lv)
   - Safe harbor: Partial
   - Languages: EN
   - Domains: `cvd.cert.lv`
@@ -79,7 +78,7 @@
 
   </details>
 
-- [Ropaži Municipality](https://cvd.cert.lv/programs/view/23) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> (partial)
+- [Ropaži Municipality](https://cvd.cert.lv/programs/view/23) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -94,14 +93,14 @@
 
 ## Companies & platforms (4)
 
-- [airBaltic](https://www.airbaltic.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [airBaltic](https://www.airbaltic.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `itsec@airbaltic.com`
-  - Policy: https://www.airbaltic.com/en/rules-and-regulations/vulnerability-disclosure-policy
-  - Submission: https://cvd.cert.lv/
-  - security.txt: https://www.airbaltic.com/.well-known/security.txt
+  - Contact: [itsec@airbaltic.com](mailto:itsec@airbaltic.com)
+  - [Policy](https://www.airbaltic.com/en/rules-and-regulations/vulnerability-disclosure-policy)
+  - [Submission](https://cvd.cert.lv/)
+  - [security.txt](https://www.airbaltic.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "We accept vulnerability reports for our products listed above according to “Reporting a Vulnerability” guidelines and airBaltic agrees not to pursue legal action against good faith individuals who: - Comply with this policy during security research; - Engage in testing products and services without harming airBaltic and/or its customers; - Refrain from disclosing any discovered vulnerability details to the public before a mutually agreed-upon timeframe expires; - Adhere to the laws of their location and the location of airBaltic;"
   - Recognition: Thank-you credit
@@ -112,11 +111,11 @@
 
   </details>
 
-- [NIC.LV - .lv registry](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [NIC.LV - .lv registry](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@nic.lv`
+  - Contact: [security@nic.lv](mailto:security@nic.lv)
   - Safe harbor: Partial
   - Recognition: Thank-you credit
   - Languages: EN
@@ -131,22 +130,22 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [mikrotik.com](https://mikrotik.com/supportsec) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [mikrotik.com](https://mikrotik.com/supportsec) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://mikrotik.com/support
+  - [Submission](https://mikrotik.com/support)
   - Domains: `mikrotik.com`
   - Channels: form
   - MikroTik's support page serves as a passive contact channel for the Latvian networking equipment maker.
 
   </details>
-- [SEB banka](https://www.seb.lv/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SEB banka](https://www.seb.lv/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability.reporting@seb.lv`
-  - PGP: https://www.seb.lv/sites/default/files/AS%20SEB%20banka.asc
+  - Contact: [vulnerability.reporting@seb.lv](mailto:vulnerability.reporting@seb.lv)
+  - [PGP](https://www.seb.lv/sites/default/files/AS%20SEB%20banka.asc)
   - Languages: EN/LV
   - Domains: `seb.lv`
   - Channels: email
@@ -156,7 +155,7 @@
 
 ## Universities & institutions (2)
 
-- [Latvijas Universitāte (University of Latvia)](https://cvd.cert.lv/programs/view/117) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Participation requires prior registration on the CERT.LV CVD platform and compliance with the program rules
+- [Latvijas Universitāte (University of Latvia)](https://cvd.cert.lv/programs/view/117) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Participation requires prior registration on the CERT.LV CVD platform and compliance with the program rules
   <details>
   <summary>Additional information</summary>
 
@@ -170,11 +169,11 @@
 
   </details>
 
-- [LUMII (Latvian University Institute of Mathematics and Computer Science)](https://cvd.cert.lv/programs/view/113) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [LUMII (Latvian University Institute of Mathematics and Computer Science)](https://cvd.cert.lv/programs/view/113) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@cert.lv`
+  - Contact: [cert@cert.lv](mailto:cert@cert.lv)
   - Safe harbor: Partial
   - Languages: EN
   - Domains: `cvd.cert.lv`

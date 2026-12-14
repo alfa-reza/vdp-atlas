@@ -1,33 +1,26 @@
 # Malta
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Malta.md)
 
-**3 active VDPs/bounties** · **0 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2)
+**3 active VDPs/bounties** · **0 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (1)
 
-- [Malta Government via govmtCSIRT](https://maltaschoolgames.gov.mt/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Malta Government via govmtCSIRT](https://maltaschoolgames.gov.mt/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `govmtCSIRT@gov.mt`
+  - Contact: [govmtCSIRT@gov.mt](mailto:govmtCSIRT@gov.mt)
   - Safe harbor: Explicit
   - Safe harbor quote: "No legal action shall be taken by the Agent if the researcher(s) conform to the provisions of this Policy."
   - Languages: EN
@@ -39,11 +32,11 @@
 
 ## Companies & platforms (2)
 
-- [Bookify Malta](https://bookify.mt/legal/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Bookify Malta](https://bookify.mt/legal/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `legal@bookify.mt`
+  - Contact: [legal@bookify.mt](mailto:legal@bookify.mt)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you follow this policy in good faith, Bookify Malta will not pursue legal action or file a law-enforcement complaint against you for your research."
   - Recognition: Thank-you credit
@@ -54,13 +47,13 @@
 
   </details>
 
-- [VF Empire Corp Ltd](https://vfempire.com/legal/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [VF Empire Corp Ltd](https://vfempire.com/legal/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@vfempire.com`
-  - security.txt: https://vfempire.com/.well-known/security.txt
-  - PGP: https://vfempire.com/.well-known/pgp.txt
+  - Contact: [info@vfempire.com](mailto:info@vfempire.com)
+  - [security.txt](https://vfempire.com/.well-known/security.txt)
+  - [PGP](https://vfempire.com/.well-known/pgp.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "For research that meets those conditions, VF Empire will not bring a legal claim against you, and will not make a complaint to a law-enforcement body about you."
   - Recognition: Thank-you credit

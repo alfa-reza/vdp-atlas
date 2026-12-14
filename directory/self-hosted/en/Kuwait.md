@@ -1,23 +1,19 @@
 # Kuwait
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Kuwait.md)
 
-**2 active VDPs/bounties** · **2 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2)
+**2 active VDPs/bounties** · **2 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,22 +24,22 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CITRA (Kuwait) cybersecurity and emergency response](https://www.citra.gov.kw/sites/en/Pages/cybersecurity.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CITRA (Kuwait) cybersecurity and emergency response](https://www.citra.gov.kw/sites/en/Pages/cybersecurity.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cs@citra.gov.kw`
+  - Contact: [cs@citra.gov.kw](mailto:cs@citra.gov.kw)
   - Languages: EN/AR
   - Domains: `citra.gov.kw`
   - Channels: email
   - CITRA is Kuwait's communications and IT regulator and states on this page that it carries out national cybersecurity and emergency-response duties for individuals, the public sector and the private sector. The cybersecurity contact is cs@citra.gov.kw (phone 125, WhatsApp 22330125). Security alerts and awareness material are published, but no vulnerability disclosure policy, safe harbor or reward is offered.
 
   </details>
-- [Kuwait Visa](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kuwait Visa](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `kvsupport@moi.gov.kw`
+  - Contact: [kvsupport@moi.gov.kw](mailto:kvsupport@moi.gov.kw)
   - Languages: AR/EN
   - Domains: `kuwaitvisa.moi.gov.kw`
   - Channels: email, security_txt
@@ -53,7 +49,7 @@
 
 ## Companies & platforms (2)
 
-- [Alshaya Group](https://www.alshaya.com/kw/en/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Alshaya Group](https://www.alshaya.com/kw/en/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -67,11 +63,11 @@
 
   </details>
 
-- [Gulf Bank](https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Gulf Bank](https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@gulfbank.com.kw`
+  - Contact: [bugbounty@gulfbank.com.kw](mailto:bugbounty@gulfbank.com.kw)
   - Reward: Paid bounty (discretionary, severity-based; amounts not published)
   - Languages: EN
   - Domains: `e-gulfbank.com`

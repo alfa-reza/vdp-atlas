@@ -1,23 +1,15 @@
 # Hong Kong
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Hong-Kong.md)
 
-**0 active VDPs/bounties** · **5 passive channels** · [National government (2)](#national-government-2) · [Universities & institutions (3)](#universities--institutions-3)
+**0 active VDPs/bounties** · **5 passive reporting channels** · [National government (2)](#national-government-2) · [Universities & institutions (3)](#universities--institutions-3)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [GovCERT.HK](https://www.govcert.gov.hk/en/rfc2350_profile.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [GovCERT.HK](https://www.govcert.gov.hk/en/rfc2350_profile.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -38,11 +30,11 @@
   - Government CERT (PGP published), not a public VDP.
 
   </details>
-- [HKCERT](https://www.hkcert.org/zh/incident-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [HKCERT](https://www.hkcert.org/zh/incident-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `hkcert@hkcert.org`
+  - Contact: [hkcert@hkcert.org](mailto:hkcert@hkcert.org)
   - Languages: EN/ZH
   - Domains: `hkcert.org`
   - Channels: email
@@ -57,33 +49,33 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CUHK ITSC](https://www.itsc.cuhk.edu.hk/en/it-policies/information-security-policies/information-security-incident-report-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CUHK ITSC](https://www.itsc.cuhk.edu.hk/en/it-policies/information-security-policies/information-security-incident-report-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec@cuhk.edu.hk`
+  - Contact: [infosec@cuhk.edu.hk](mailto:infosec@cuhk.edu.hk)
   - Languages: EN
   - Domains: `itsc.cuhk.edu.hk`
   - Channels: email
   - Incident-report policy (INM 001), internal-framed but public address infosec@cuhk.edu.hk.
 
   </details>
-- [HKU ITS](https://its.hku.hk/services/information-security/security-abuse-handling/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [HKU ITS](https://its.hku.hk/services/information-security/security-abuse-handling/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ithelp@hku.hk`
+  - Contact: [ithelp@hku.hk](mailto:ithelp@hku.hk)
   - Languages: EN
   - Domains: `its.hku.hk`
   - Channels: email
   - Campus network-abuse handling, internal-framed.
 
   </details>
-- [HKUST ITSO](https://itso.hkust.edu.hk/services/cyber-security/incident-responses) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [HKUST ITSO](https://itso.hkust.edu.hk/services/cyber-security/incident-responses) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ust.hk`
+  - Contact: [security@ust.hk](mailto:security@ust.hk)
   - Languages: EN
   - Domains: `itso.hkust.edu.hk`
   - Channels: email

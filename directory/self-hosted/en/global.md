@@ -1,33 +1,40 @@
 # Global & Multi-Country Programs
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global.md)
 
-**641 active VDPs/bounties** · **26 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (597)](#companies--platforms-597) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (68)](#open-source--infrastructure-68)
+**641 active VDPs/bounties** · **26 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (597)](#companies--platforms-597) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (68)](#open-source--infrastructure-68)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> CVE credit
+- <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> Leaderboard
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
+**Jump to letter:** [#](#letter-other) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [X](#letter-x) · [Y](#letter-y) · [Z](#letter-z)
+
 ## National government (1)
 
-- [European Commission VDP](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-e"></a>
+
+- [European Commission VDP](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `EC-VULNERABILITY-DISCLOSURE@ec.europa.eu`
+  - Contact: [EC-VULNERABILITY-DISCLOSURE@ec.europa.eu](mailto:EC-VULNERABILITY-DISCLOSURE@ec.europa.eu)
   - Safe harbor: Explicit
   - Safe harbor quote: "The European Commission will not pursue legal action related to your activities of identifying vulnerabilities on our systems as long as you follow the guidelines in this policy."
   - Recognition: Thank-you credit
@@ -40,11 +47,13 @@
 
 ## Companies & platforms (597)
 
-- [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-other"></a>
+
+- [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@0x.org`
+  - Contact: [security@0x.org](mailto:security@0x.org)
   - Reward: Paid bounty
   - Domains: `docs.0x.org`
   - Channels: email
@@ -52,12 +61,12 @@
 
   </details>
 
-- [123FormBuilder](https://security.123formbuilder.com) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [123FormBuilder](https://security.123formbuilder.com) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://security.123formbuilder.com/p/Send-a-report
-  - security.txt: https://www.123formbuilder.com/.well-known/security.txt
+  - [Submission](https://security.123formbuilder.com/p/Send-a-report)
+  - [security.txt](https://www.123formbuilder.com/.well-known/security.txt)
   - Recognition: Swag
   - Languages: EN
   - Domains: `security.123formbuilder.com`
@@ -66,7 +75,7 @@
 
   </details>
 
-- [23andme](https://www.23andme.com/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [23andme](https://www.23andme.com/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -77,11 +86,11 @@
 
   </details>
 
-- [4chan](https://www.4chan.org/security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [4chan](https://www.4chan.org/security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@4chan.org`
+  - Contact: [security@4chan.org](mailto:security@4chan.org)
   - Recognition: Swag
   - Domains: `4chan.org`
   - Channels: email
@@ -93,8 +102,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@84codes.com`
-  - PGP: https://keys.openpgp.org/search?q=security%4084codes.com
+  - Contact: [security@84codes.com](mailto:security@84codes.com)
+  - [PGP](https://keys.openpgp.org/search?q=security%4084codes.com)
   - Domains: `84codes.com`
   - Channels: email
   - HQ: Sweden. Cloud infrastructure provider with a security page for vulnerability reports. Listed in diodb as partial safe harbor (unverified)
@@ -105,31 +114,33 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@98point6.com`
+  - Contact: [security@98point6.com](mailto:security@98point6.com)
   - Domains: `98point6.com`
   - Channels: email
   - HQ: United States. Telehealth provider with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
+<a id="letter-a"></a>
+
 - [ABB](https://www.abb.com/cybersecurity)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@ch.abb.com`
+  - Contact: [cybersecurity@ch.abb.com](mailto:cybersecurity@ch.abb.com)
   - Domains: `abb.com`
   - Channels: email
   - Swiss industrial technology group with a cybersecurity page and vulnerability reporting contact.
 
   </details>
 
-- [Ably](https://ably.com/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Ably](https://ably.com/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@ably.com`
-  - security.txt: https://ably.com/.well-known/security.txt
-  - Hall of Fame: https://ably.com/acknowledgements
+  - Contact: [disclosure@ably.com](mailto:disclosure@ably.com)
+  - [security.txt](https://ably.com/.well-known/security.txt)
+  - [Hall of Fame](https://ably.com/acknowledgements)
   - Safe harbor: Explicit
   - Recognition: Hall of Fame
   - Reward: Paid bounty
@@ -144,18 +155,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://accenture.responsibledisclosure.com/hc/en-us/requests/new
+  - [Submission](https://accenture.responsibledisclosure.com/hc/en-us/requests/new)
   - Domains: `accenture.com`
   - Channels: form
   - Irish-headquartered professional services firm with a responsible disclosure program. Listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [Accredible](https://www.accredible.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Accredible](https://www.accredible.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@accredible.com`
+  - Contact: [security@accredible.com](mailto:security@accredible.com)
   - Reward: Paid bounty
   - Domains: `accredible.com`
   - Channels: email
@@ -167,18 +178,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@acquia.com`
+  - Contact: [security@acquia.com](mailto:security@acquia.com)
   - Domains: `acquia.com`
   - Channels: email
   - HQ: United States. Drupal cloud platform with a security page for reports.
 
   </details>
 
-- [Across Protocol](https://docs.across.to/introduction/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Across Protocol](https://docs.across.to/introduction/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugs@umaproject.org`
+  - Contact: [bugs@umaproject.org](mailto:bugs@umaproject.org)
   - Reward: Paid bounty
   - Domains: `docs.across.to`
   - Channels: email
@@ -190,7 +201,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@activeprospect.com`
+  - Contact: [security@activeprospect.com](mailto:security@activeprospect.com)
   - Domains: `activeprospect.com`
   - Channels: email
   - HQ: United States. Marketing technology SaaS with a security page for vulnerability reports. Listed in diodb as partial safe harbor (unverified)
@@ -201,9 +212,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ada.com`
-  - security.txt: https://ada.com/.well-known/security.txt
-  - PGP: https://ada.com/pgp-key.txt
+  - Contact: [security@ada.com](mailto:security@ada.com)
+  - [security.txt](https://ada.com/.well-known/security.txt)
+  - [PGP](https://ada.com/pgp-key.txt)
   - Languages: EN/DE
   - Domains: `ada.com`
   - Channels: email, form, security_txt
@@ -211,11 +222,11 @@
 
   </details>
 
-- [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@adobe.com`
+  - Contact: [psirt@adobe.com](mailto:psirt@adobe.com)
   - Safe harbor: Partial
   - Recognition: Hall of Fame
   - Reward: Paid bounty (bug bounty via Intigriti; ranges by severity/tier on program page)
@@ -230,7 +241,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerabilityreporting@ADP.com`
+  - Contact: [vulnerabilityreporting@ADP.com](mailto:vulnerabilityreporting@ADP.com)
   - Domains: `adp.com`
   - Channels: email
   - HQ: United States. Payroll and HR SaaS provider with a data security page and vulnerability reporting email.
@@ -241,14 +252,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://support.adyen.com/hc/en-us/requests/new
+  - [Submission](https://support.adyen.com/hc/en-us/requests/new)
   - Domains: `adyen.help`
   - Channels: form
   - Dutch payments company Adyen, headquartered in Amsterdam, with a support article on reporting security issues.
 
   </details>
 
-- [Agicap](https://agicap.com/en/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Agicap](https://agicap.com/en/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -264,18 +275,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@airship.com`
+  - Contact: [security@airship.com](mailto:security@airship.com)
   - Domains: `airship.com`
   - Channels: email
   - HQ: United States. Mobile customer engagement SaaS platform with a security disclosure policy.
 
   </details>
 
-- [AirSwap](https://blog.airswap.io/airswap-bug-bounty-4d7ec41f3ea7) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [AirSwap](https://blog.airswap.io/airswap-bug-bounty-4d7ec41f3ea7) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bounty@airswap.io`
+  - Contact: [bounty@airswap.io](mailto:bounty@airswap.io)
   - Reward: Paid bounty
   - Domains: `blog.airswap.io`
   - Channels: email
@@ -283,11 +294,11 @@
 
   </details>
 
-- [AirVPN](https://airvpn.org/security_policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [AirVPN](https://airvpn.org/security_policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@airvpn.org`
+  - Contact: [security@airvpn.org](mailto:security@airvpn.org)
   - Reward: Paid bounty
   - Domains: `airvpn.org`
   - Channels: email
@@ -299,18 +310,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@al-enterprise.com`
+  - Contact: [psirt@al-enterprise.com](mailto:psirt@al-enterprise.com)
   - Domains: `al-enterprise.com`
   - Channels: email
   - French enterprise networking vendor publishing security advisories and a PSIRT contact.
 
   </details>
 
-- [Alibaba Security Response Center (ASRC)](https://asrc.alibaba.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [Alibaba Security Response Center (ASRC)](https://asrc.alibaba.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@service.alibaba.com`
+  - Contact: [security@service.alibaba.com](mailto:security@service.alibaba.com)
   - Safe harbor: Partial
   - Recognition: Hall of Fame
   - Reward: Discretionary reward
@@ -325,18 +336,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@aliter.com`
+  - Contact: [vulnerability@aliter.com](mailto:vulnerability@aliter.com)
   - Domains: `aliter.com`
   - Channels: email
   - HQ: Slovakia. Slovak IT services company with a vulnerability disclosure policy.
 
   </details>
 
-- [Amazon Web Services (AWS VDP)](https://aws.amazon.com/security/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Amazon Web Services (AWS VDP)](https://aws.amazon.com/security/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `aws-security@amazon.com`
+  - Contact: [aws-security@amazon.com](mailto:aws-security@amazon.com)
   - Safe harbor: Partial
   - Recognition: CVE credit, Hall of Fame, Thank-you credit
   - Languages: EN
@@ -346,12 +357,12 @@
 
   </details>
 
-- [Amp](https://ampcode.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Amp](https://ampcode.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sourcegraph.com`
-  - security.txt: https://ampcode.com/.well-known/security.txt
+  - Contact: [security@sourcegraph.com](mailto:security@sourcegraph.com)
+  - [security.txt](https://ampcode.com/.well-known/security.txt)
   - Recognition: Hall of Fame
   - Reward: Paid bounty
   - Languages: EN
@@ -365,14 +376,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `secvuln@teamaol.com`
+  - Contact: [secvuln@teamaol.com](mailto:secvuln@teamaol.com)
   - Domains: `contact.security.aol.com`
   - Channels: email
   - HQ: United States. Internet media brand with a security contact portal.
 
   </details>
 
-- [APNIC](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [APNIC](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -386,7 +397,7 @@
 
   </details>
 
-- [Apple (Apple Security Bounty)](https://security.apple.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Apple (Apple Security Bounty)](https://security.apple.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -401,11 +412,11 @@
 
   </details>
 
-- [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@aquasec.com`
+  - Contact: [psirt@aquasec.com](mailto:psirt@aquasec.com)
   - Reward: Paid bounty
   - Domains: `aquasec.com`
   - Channels: email
@@ -413,11 +424,11 @@
 
   </details>
 
-- [Aramex](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Researchers must not publicly disclose without written consent; coordinated disclosure happens after 90 days or once a fix is deployed.
+- [Aramex](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Researchers must not publicly disclose without written consent; coordinated disclosure happens after 90 days or once a fix is deployed.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `reportcyber@aramex.com`
+  - Contact: [reportcyber@aramex.com](mailto:reportcyber@aramex.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "We consider activities conducted under this policy to constitute "authorized" conduct under applicable anti-hacking laws, and we will not initiate legal action against you for such activities, provided you do not act maliciously or with malicious intent."
   - Recognition: Thank-you credit
@@ -429,12 +440,12 @@
 
   </details>
 
-- [Arctic Wolf](https://arcticwolf.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Arctic Wolf](https://arcticwolf.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security.report@arcticwolf.com`
-  - security.txt: https://arcticwolf.com/.well-known/security.txt
+  - Contact: [security.report@arcticwolf.com](mailto:security.report@arcticwolf.com)
+  - [security.txt](https://arcticwolf.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Recognition: Hall of Fame
   - Languages: EN
@@ -443,11 +454,11 @@
 
   </details>
 
-- [Ark](https://ark.dev/docs/program-incentives/security-vulnerability-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ark](https://ark.dev/docs/program-incentives/security-vulnerability-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ark.io`
+  - Contact: [security@ark.io](mailto:security@ark.io)
   - Reward: Paid bounty
   - Domains: `ark.io`
   - Channels: email
@@ -459,7 +470,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://auth0.com/responsible-disclosure-policy/
+  - [Submission](https://auth0.com/responsible-disclosure-policy/)
   - Domains: `auth0.com`
   - Channels: form
   - Identity SaaS platform headquartered in Bellevue, Washington, USA, with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
@@ -470,14 +481,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.autodesk.com/trust/contact-us
+  - [Submission](https://www.autodesk.com/trust/contact-us)
   - Domains: `autodesk.com`
   - Channels: form
   - Global design software company headquartered in San Francisco, California, USA, with an incident response page.
 
   </details>
 
-- [Automata Network](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Automata Network](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -493,19 +504,19 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `incident@auvik.com`
-  - PGP: https://www.auvik.com/pgp-key.txt
+  - Contact: [incident@auvik.com](mailto:incident@auvik.com)
+  - [PGP](https://www.auvik.com/pgp-key.txt)
   - Domains: `auvik.com`
   - Channels: email
   - Canadian network monitoring SaaS headquartered in Waterloo, Ontario, with a disclosure policy.
 
   </details>
 
-- [Avast!](https://www.avast.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Avast!](https://www.avast.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.avast.com/bug-report
+  - [Submission](https://www.avast.com/bug-report)
   - Reward: Paid bounty
   - Domains: `avast.com`
   - Channels: form
@@ -517,14 +528,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sec.report@avg.com`
+  - Contact: [sec.report@avg.com](mailto:sec.report@avg.com)
   - Domains: `avg.com`
   - Channels: email
   - Security software brand with a global security reporting page.
 
   </details>
 
-- [Baidu Security Response Center (BSRC)](https://bsrc.baidu.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+<a id="letter-b"></a>
+
+- [Baidu Security Response Center (BSRC)](https://bsrc.baidu.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -542,7 +555,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@barco.com`
+  - Contact: [psirt@barco.com](mailto:psirt@barco.com)
   - Domains: `barco.com`
   - Channels: email
   - Belgian display and visualization technology company headquartered in Kortrijk; listed in diodb as partial safe harbor (unverified)
@@ -553,14 +566,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `secure@basware.com`
+  - Contact: [secure@basware.com](mailto:secure@basware.com)
   - Domains: `basware.com`
   - Channels: email
   - Finnish procurement and invoicing SaaS headquartered in Espoo.
 
   </details>
 
-- [Birdview PSA](https://www.easyprojects.net/company/vulnerability-reward-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Birdview PSA](https://www.easyprojects.net/company/vulnerability-reward-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -577,14 +590,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@bitdefender.com`
+  - Contact: [bugbounty@bitdefender.com](mailto:bugbounty@bitdefender.com)
   - Domains: `bitdefender.com`
   - Channels: email
   - HQ: Romania. Bitdefender is a global cybersecurity vendor with a dedicated vulnerability disclosure program.
 
   </details>
 
-- [Bitfinex](https://www.bitfinex.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Bitfinex](https://www.bitfinex.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -598,11 +611,11 @@
 
   </details>
 
-- [BitMEX](https://www.bitmex.com/app/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [BitMEX](https://www.bitmex.com/app/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@bitmex.com`
+  - Contact: [support@bitmex.com](mailto:support@bitmex.com)
   - Reward: Paid bounty
   - Domains: `bitmex.com`
   - Channels: email
@@ -614,18 +627,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.blackberry.com/us/en/services/blackberry-incident-response-team/report-an-issue
+  - [Submission](https://www.blackberry.com/us/en/services/blackberry-incident-response-team/report-an-issue)
   - Domains: `blackberry.com`
   - Channels: form
   - Canadian cybersecurity software company headquartered in Waterloo, Ontario.
 
   </details>
 
-- [bluesnap](https://www.bluesnap.com/legal/security-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [bluesnap](https://www.bluesnap.com/legal/security-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bounty@bluesnap.com`
+  - Contact: [bounty@bluesnap.com](mailto:bounty@bluesnap.com)
   - Reward: Paid bounty
   - Domains: `home.bluesnap.com`
   - Channels: email
@@ -637,7 +650,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosecurity@borealisgroup.com`
+  - Contact: [infosecurity@borealisgroup.com](mailto:infosecurity@borealisgroup.com)
   - Domains: `borealisgroup.com`
   - Channels: email
   - Austrian chemicals and plastics producer headquartered in Vienna; listed in diodb as full safe harbor (unverified)
@@ -648,7 +661,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-reports@box.com`
+  - Contact: [security-reports@box.com](mailto:security-reports@box.com)
   - Domains: `box.com`
   - Channels: email
   - HQ: United States. Box is a cloud content management platform whose security page covers vulnerability reporting.
@@ -659,19 +672,19 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@brandcast.com`
+  - Contact: [security@brandcast.com](mailto:security@brandcast.com)
   - Domains: `support.brandcast.com`
   - Channels: email
   - HQ: United States. Brandcast is a SaaS website platform whose support center documents its security disclosure process.
 
   </details>
 
-- [BringYour](https://bringyour.com/vdp) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [BringYour](https://bringyour.com/vdp) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@bringyour.com`
-  - security.txt: https://bringyour.com/.well-known/security.txt
+  - Contact: [security@bringyour.com](mailto:security@bringyour.com)
+  - [security.txt](https://bringyour.com/.well-known/security.txt)
   - Recognition: Swag
   - Domains: `bringyour.com`
   - Channels: email, security_txt
@@ -683,14 +696,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@buddy.works`
+  - Contact: [security@buddy.works](mailto:security@buddy.works)
   - Domains: `buddy.works`
   - Channels: email
   - Buddy is a DevOps automation platform that publishes a dedicated disclosure policy.
 
   </details>
 
-- [Buffer](https://buffer.com/legal#security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Buffer](https://buffer.com/legal#security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
@@ -703,7 +716,7 @@
 
   </details>
 
-- [Bug Circuit](http://bugcircuit.com/legal/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Bug Circuit](http://bugcircuit.com/legal/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -721,7 +734,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@bugify.com`
+  - Contact: [security@bugify.com](mailto:security@bugify.com)
   - Domains: `bugify.com`
   - Channels: email
   - Bugify is a self-hosted issue tracking tool that maintains a security page on its main domain.
@@ -732,7 +745,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@bugsnag.com`
+  - Contact: [security@bugsnag.com](mailto:security@bugsnag.com)
   - Domains: `docs.bugsnag.com`
   - Channels: email
   - HQ: United States. Bugsnag is a multinational error-monitoring SaaS platform; listed in diodb as full safe harbor (unverified)
@@ -743,7 +756,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.buildxact.com.au/responsible-disclosure/
+  - [Submission](https://www.buildxact.com.au/responsible-disclosure/)
   - Domains: `buildxact.com.au`
   - Channels: form
   - Australian construction software company with a responsible disclosure page. Listed in diodb as full safe harbor (unverified)
@@ -754,7 +767,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@buku.io`
+  - Contact: [security@buku.io](mailto:security@buku.io)
   - Domains: `buku.io`
   - Channels: email
   - HQ: Netherlands. Buku is an educational SaaS platform with offices in several countries; listed in diodb as partial safe harbor (unverified)
@@ -765,14 +778,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@bynder.com`
+  - Contact: [security@bynder.com](mailto:security@bynder.com)
   - Domains: `bynder.com`
   - Channels: email
   - HQ: Netherlands. Bynder is a multinational digital asset management SaaS platform; listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [ByteDance Security Response Center (ByteSRC)](https://src.bytedance.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [ByteDance Security Response Center (ByteSRC)](https://src.bytedance.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -786,11 +799,13 @@
 
   </details>
 
-- [Campaign Monitor](https://www.campaignmonitor.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-c"></a>
+
+- [Campaign Monitor](https://www.campaignmonitor.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - security.txt: https://www.campaignmonitor.com/.well-known/security.txt
+  - [security.txt](https://www.campaignmonitor.com/.well-known/security.txt)
   - Reward: Paid bounty
   - Domains: `campaignmonitor.com`
   - Channels: form, security_txt
@@ -798,11 +813,11 @@
 
   </details>
 
-- [Canva](https://www.canva.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Canva](https://www.canva.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - security.txt: https://www.canva.com/.well-known/security.txt
+  - [security.txt](https://www.canva.com/.well-known/security.txt)
   - Reward: Paid bounty
   - Domains: `canva.com`
   - Channels: form, security_txt
@@ -814,18 +829,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@vmware.com`
+  - Contact: [security@vmware.com](mailto:security@vmware.com)
   - Domains: `carbonblack.com`
   - Channels: email
   - HQ: United States. Carbon Black is a security software platform now part of VMware.
 
   </details>
 
-- [CCV Group](https://www.ccv.eu/en/over-ccv/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [CCV Group](https://www.ccv.eu/en/over-ccv/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@ccv.eu`
+  - Contact: [responsible-disclosure@ccv.eu](mailto:responsible-disclosure@ccv.eu)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you have met the above terms, we will not take legal action regarding the responsible disclosure."
   - Recognition: Hall of Fame
@@ -837,7 +852,7 @@
 
   </details>
 
-- [Chameleon](https://www.trychameleon.com/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Chameleon](https://www.trychameleon.com/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -852,14 +867,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@channable.com`
+  - Contact: [security@channable.com](mailto:security@channable.com)
   - Domains: `channable.com`
   - Channels: email
   - HQ: Netherlands. Channable is a multinational feed management SaaS platform; listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Check Point Software Technologies](https://www.checkpoint.com/white-hat/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Check Point Software Technologies](https://www.checkpoint.com/white-hat/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -871,11 +886,11 @@
 
   </details>
 
-- [CircleCi](https://circleci.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [CircleCi](https://circleci.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://circleci.com/security/#concerns
+  - [Submission](https://circleci.com/security/#concerns)
   - Recognition: Swag
   - Domains: `circleci.com`
   - Channels: form
@@ -883,7 +898,7 @@
 
   </details>
 
-- [Cisco](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Cisco](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -901,18 +916,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.citrix.com/about/trust-center/vulnerability-process.html#lightbox-38764
+  - [Submission](https://www.citrix.com/about/trust-center/vulnerability-process.html#lightbox-38764)
   - Domains: `citrix.com`
   - Channels: form
   - HQ: United States. Citrix is an enterprise software company with a formal vulnerability process page in its trust center.
 
   </details>
 
-- [Classdojo](https://www.classdojo.com/securitydisclosureprogram/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Classdojo](https://www.classdojo.com/securitydisclosureprogram/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@classdojo.com`
+  - Contact: [security@classdojo.com](mailto:security@classdojo.com)
   - Reward: Paid bounty
   - Domains: `classdojo.com`
   - Channels: email
@@ -924,7 +939,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@clever-cloud.com`
+  - Contact: [security@clever-cloud.com](mailto:security@clever-cloud.com)
   - Domains: `clever-cloud.com`
   - Channels: email
   - HQ: France. Clever Cloud is a European platform-as-a-service provider with a security policy page.
@@ -935,14 +950,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cleverly.ai`
+  - Contact: [security@cleverly.ai](mailto:security@cleverly.ai)
   - Domains: `cleverly.ai`
   - Channels: email
   - Cleverly is a Lisbon-based AI customer service software company, now acquired by Zendesk.
 
   </details>
 
-- [ClickUp](https://clickup.com/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [ClickUp](https://clickup.com/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -955,7 +970,7 @@
 
   </details>
 
-- [Clio](https://www.clio.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Clio](https://www.clio.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -971,7 +986,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@elastic.co`
+  - Contact: [security@elastic.co](mailto:security@elastic.co)
   - Domains: `elastic.co`
   - Channels: email
   - HQ: United States. Elastic is a multinational search and observability software provider, so its program is classified as global.
@@ -982,14 +997,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cloudbees.com`
+  - Contact: [security@cloudbees.com](mailto:security@cloudbees.com)
   - Domains: `cloudbees.com`
   - Channels: email
   - HQ: United States. CloudBees is a DevOps and continuous delivery platform headquartered in California.
 
   </details>
 
-- [CloudCannon](https://cloudcannon.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CloudCannon](https://cloudcannon.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1004,7 +1019,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cloudera.com`
+  - Contact: [security@cloudera.com](mailto:security@cloudera.com)
   - Domains: `cloudera.com`
   - Channels: email
   - HQ: United States. Cloudera is an enterprise data cloud and analytics platform headquartered in California.
@@ -1015,8 +1030,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cockroachlabs.com`
-  - PGP: https://www.cockroachlabs.com/security/security@cockroachlabs.com.pub.txt
+  - Contact: [security@cockroachlabs.com](mailto:security@cockroachlabs.com)
+  - [PGP](https://www.cockroachlabs.com/security/security@cockroachlabs.com.pub.txt)
   - Domains: `cockroachlabs.com`
   - Channels: email
   - HQ: United States. Database software company with a responsible disclosure policy.
@@ -1027,14 +1042,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@codeclimate.com`
+  - Contact: [security@codeclimate.com](mailto:security@codeclimate.com)
   - Domains: `codeclimate.com`
   - Channels: email
   - HQ: United States. Software engineering analytics company with a security disclosure page.
 
   </details>
 
-- [CodeChef](https://www.codechef.com/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [CodeChef](https://www.codechef.com/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1047,13 +1062,13 @@
 
   </details>
 
-- [Coder](https://www.coder.com/security/policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Coder](https://www.coder.com/security/policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.coder.com/security/report
-  - security.txt: https://www.coder.com/.well-known/security.txt
-  - Hall of Fame: https://www.coder.com/security/thanks
+  - [Submission](https://www.coder.com/security/report)
+  - [security.txt](https://www.coder.com/.well-known/security.txt)
+  - [Hall of Fame](https://www.coder.com/security/thanks)
   - Recognition: Hall of Fame, Swag
   - Languages: EN
   - Domains: `coder.com`
@@ -1062,11 +1077,11 @@
 
   </details>
 
-- [Coin Wallet](https://coinapp.zendesk.com/hc/en-us/articles/115001730468-Does-CoinSpace-have-a-bug-bounty-program-) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Coin Wallet](https://coinapp.zendesk.com/hc/en-us/articles/115001730468-Does-CoinSpace-have-a-bug-bounty-program-) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@Coin.Space`
+  - Contact: [support@Coin.Space](mailto:support@Coin.Space)
   - Reward: Paid bounty
   - Domains: `coin.space`
   - Channels: email
@@ -1074,11 +1089,11 @@
 
   </details>
 
-- [CoinJar](https://www.coinjar.com/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CoinJar](https://www.coinjar.com/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@coinjar.com`
+  - Contact: [security@coinjar.com](mailto:security@coinjar.com)
   - Reward: Paid bounty
   - Domains: `coinjar.com`
   - Channels: email
@@ -1086,11 +1101,11 @@
 
   </details>
 
-- [Coinpayments](https://www.coinpayments.net/help-bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Coinpayments](https://www.coinpayments.net/help-bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@coinpayments.net`
+  - Contact: [security@coinpayments.net](mailto:security@coinpayments.net)
   - Reward: Paid bounty
   - Domains: `coinpayments.net`
   - Channels: email
@@ -1098,11 +1113,11 @@
 
   </details>
 
-- [Cointracker](https://www.cointracker.io/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Cointracker](https://www.cointracker.io/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cointracker.io`
+  - Contact: [security@cointracker.io](mailto:security@cointracker.io)
   - Reward: Paid bounty
   - Domains: `cointracker.io`
   - Channels: email
@@ -1110,15 +1125,15 @@
 
   </details>
 
-- [Commerzbank](https://www.commerzbank.de/konzern/sec/security.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [Commerzbank](https://www.commerzbank.de/konzern/sec/security.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-vulnerability-disclosure@commerzbank.com`
-  - Policy: https://www.commerzbank.de/konzern/sec/security-policy.html
-  - security.txt: https://commerzbank.com/.well-known/security.txt
-  - PGP: https://mailhub.commerzbank.com/SecMail/requestKey.jsp
-  - Hall of Fame: https://www.commerzbank.de/konzern/sec/index.html
+  - Contact: [security-vulnerability-disclosure@commerzbank.com](mailto:security-vulnerability-disclosure@commerzbank.com)
+  - [Policy](https://www.commerzbank.de/konzern/sec/security-policy.html)
+  - [security.txt](https://commerzbank.com/.well-known/security.txt)
+  - [PGP](https://mailhub.commerzbank.com/SecMail/requestKey.jsp)
+  - [Hall of Fame](https://www.commerzbank.de/konzern/sec/index.html)
   - Safe harbor: Partial
   - Safe harbor quote: "If you act in good faith and follow this Vulnerability Disclosure Policy, Commerzbank has no reason to report your research to law enforcement authorities."
   - Recognition: Hall of Fame
@@ -1133,7 +1148,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@conferencebadge.com`
+  - Contact: [security@conferencebadge.com](mailto:security@conferencebadge.com)
   - Domains: `conferencebadge.com`
   - Channels: email
   - ConferenceBadge is a Canadian event badge software company headquartered in Quebec.
@@ -1154,7 +1169,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@contrastsecurity.com`
+  - Contact: [security@contrastsecurity.com](mailto:security@contrastsecurity.com)
   - Domains: `contrastsecurity.com`
   - Channels: email
   - HQ: United States. Contrast Security is an application security SaaS provider with a disclosure policy.
@@ -1165,7 +1180,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@coupa.com`
+  - Contact: [security@coupa.com](mailto:security@coupa.com)
   - Domains: `success.coupa.com`
   - Channels: email
   - HQ: United States. Coupa is a procurement SaaS provider with a vulnerability reporting policy.
@@ -1176,18 +1191,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cozy.co`
+  - Contact: [security@cozy.co](mailto:security@cozy.co)
   - Domains: `cozy.co`
   - Channels: email
   - Cozy is a property management SaaS platform with a security and privacy page.
 
   </details>
 
-- [cPanel](https://support.cpanel.net/hc/en-us/articles/1500003739801-cPanel-Security-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [cPanel](https://support.cpanel.net/hc/en-us/articles/1500003739801-cPanel-Security-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cpanel.net`
+  - Contact: [security@cpanel.net](mailto:security@cpanel.net)
   - Reward: Paid bounty
   - Domains: `cpanel.net`
   - Channels: email
@@ -1199,7 +1214,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://sfbay.craigslist.org/contact?step=form&reqType=security
+  - [Submission](https://sfbay.craigslist.org/contact?step=form&reqType=security)
   - Domains: `craigslist.org`
   - Channels: form
   - HQ: United States. Craigslist is a classifieds platform with a security contact form.
@@ -1221,8 +1236,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@crowdstrike.com`
-  - security.txt: https://www.crowdstrike.com/.well-known/security.txt
+  - Contact: [csirt@crowdstrike.com](mailto:csirt@crowdstrike.com)
+  - [security.txt](https://www.crowdstrike.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `crowdstrike.com`
   - Channels: email, form, security_txt
@@ -1234,7 +1249,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@crunchbase.com`
+  - Contact: [security@crunchbase.com](mailto:security@crunchbase.com)
   - Domains: `crunchbase.com`
   - Channels: email
   - HQ: United States. Crunchbase is a global startup data platform that publishes a security policy file.
@@ -1245,14 +1260,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@currencycloud.com`
+  - Contact: [security@currencycloud.com](mailto:security@currencycloud.com)
   - Domains: `currencycloud.com`
   - Channels: email
   - HQ: United Kingdom. Currencycloud is a cross-border payments fintech with a responsible disclosure policy.
 
   </details>
 
-- [Custellence](https://www.custellence.com/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Custellence](https://www.custellence.com/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -1268,7 +1283,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ctf@customer.io`
+  - Contact: [ctf@customer.io](mailto:ctf@customer.io)
   - Domains: `customer.io`
   - Channels: email
   - HQ: United States. Customer.io is a messaging automation SaaS with a vulnerability reporting page. Listed in diodb as partial safe harbor (unverified)
@@ -1279,7 +1294,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.cvent.com/en/event-management-software/report-security-vulnerability
+  - [Submission](https://www.cvent.com/en/event-management-software/report-security-vulnerability)
   - Domains: `cvent.com`
   - Channels: form
   - HQ: United States. Event management SaaS company with a vulnerability disclosure program.
@@ -1290,29 +1305,31 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `report@cybrary.it`
+  - Contact: [report@cybrary.it](mailto:report@cybrary.it)
   - Domains: `cybrary.it`
   - Channels: email
   - Global cybersecurity training platform headquartered in the United States; the .it domain does not indicate Italy. Listed in diodb as full safe harbor (unverified)
 
   </details>
 
+<a id="letter-d"></a>
+
 - [Dassault Systemes SE (3DS)](https://www.3ds.com/trust-center/security/vulnerability-reporting)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `3ds.information-security@3ds.com`
+  - Contact: [3ds.information-security@3ds.com](mailto:3ds.information-security@3ds.com)
   - Domains: `3ds.com`
   - Channels: email
   - French industrial software company with a vulnerability reporting page.
 
   </details>
 
-- [Deedster](https://deedster.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Deedster](https://deedster.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@deedster.com`
+  - Contact: [security@deedster.com](mailto:security@deedster.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Deedster extends Safe Harbor to security research conducted in accordance with this policy."
   - Languages: EN
@@ -1322,11 +1339,11 @@
 
   </details>
 
-- [Defibox](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Defibox](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bounty@defibox.io`
+  - Contact: [bounty@defibox.io](mailto:bounty@defibox.io)
   - Reward: Paid bounty
   - Domains: `support.newdex.net`
   - Channels: email
@@ -1334,13 +1351,13 @@
 
   </details>
 
-- [Dell Technologies](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Dell Technologies](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `secure@dell.com`
-  - security.txt: https://www.dell.com/.well-known/security.txt
-  - PGP: https://www.delltechnologies.com/asset/en-us/products/security/legal-pricing/dell-psirt-pub-key.txt
+  - Contact: [secure@dell.com](mailto:secure@dell.com)
+  - [security.txt](https://www.dell.com/.well-known/security.txt)
+  - [PGP](https://www.delltechnologies.com/asset/en-us/products/security/legal-pricing/dell-psirt-pub-key.txt)
   - Reward: Paid bounty (Dell runs bug bounty programs for its applications and products via Bugcrowd, and also accepts reports directly at secure@dell.com.)
   - Languages: EN
   - Domains: `dell.com`
@@ -1349,7 +1366,7 @@
 
   </details>
 
-- [Delta Air Lines Vulnerability Disclosure Guidelines](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Delta Air Lines Vulnerability Disclosure Guidelines](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1365,7 +1382,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ResponsibleDisclosure@dentsu.com`
+  - Contact: [ResponsibleDisclosure@dentsu.com](mailto:ResponsibleDisclosure@dentsu.com)
   - Domains: `dentsu.com`
   - Channels: email
   - Dentsu is a Japanese advertising and marketing group; its responsible disclosure policy is hosted on the UK site. Listed in diodb as partial safe harbor (unverified)
@@ -1376,18 +1393,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.deputy.com/security/report-a-vulnerability
+  - [Submission](https://www.deputy.com/security/report-a-vulnerability)
   - Domains: `deputy.com`
   - Channels: form
   - HQ: Australia. Deputy is a workforce management SaaS with a responsible disclosure and safe harbor policy. Listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [DeskPro](https://www.deskpro.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [DeskPro](https://www.deskpro.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@deskpro.com`
+  - Contact: [security@deskpro.com](mailto:security@deskpro.com)
   - Reward: Paid bounty
   - Domains: `deskpro.com`
   - Channels: email
@@ -1399,14 +1416,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@detectify.com`
+  - Contact: [disclosure@detectify.com](mailto:disclosure@detectify.com)
   - Domains: `detectify.com`
   - Channels: email
   - HQ: Sweden. Detectify is a security SaaS provider with a responsible disclosure policy.
 
   </details>
 
-- [Deutsche Telekom Bug Bounty](https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Deutsche Telekom Bug Bounty](https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1423,14 +1440,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vuln-report@devo.com`
+  - Contact: [vuln-report@devo.com](mailto:vuln-report@devo.com)
   - Domains: `devo.com`
   - Channels: email
   - HQ: United States. Devo is a cloud security analytics SaaS provider with a vulnerability disclosure program. Listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [DHIS2](https://dhis2.org/trust/vulnerability-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [DHIS2](https://dhis2.org/trust/vulnerability-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1443,7 +1460,7 @@
 
   </details>
 
-- [DiDi Chuxing](https://sec.didichuxing.com) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [DiDi Chuxing](https://sec.didichuxing.com) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
@@ -1460,14 +1477,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@digitalasset.com`
+  - Contact: [security@digitalasset.com](mailto:security@digitalasset.com)
   - Domains: `digitalasset.com`
   - Channels: email
   - HQ: United States. Digital Asset is a blockchain technology company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Discord](https://discord.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Discord](https://discord.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -1482,11 +1499,11 @@
 
   </details>
 
-- [DJI](https://security.dji.com/en/guidelines) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [DJI](https://security.dji.com/en/guidelines) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://security.dji.com/report?lang=en_US
+  - [Submission](https://security.dji.com/report?lang=en_US)
   - Reward: Paid bounty
   - Domains: `security.dji.com`
   - Channels: form
@@ -1498,7 +1515,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.dnnsoftware.com/services/customer-support
+  - [Submission](https://www.dnnsoftware.com/services/customer-support)
   - Domains: `dnnsoftware.com`
   - Channels: form
   - HQ: United States. Open-source CMS company with a bug reporting page.
@@ -1509,19 +1526,19 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@dnsimple.com`
+  - Contact: [security@dnsimple.com](mailto:security@dnsimple.com)
   - Domains: `dnsimple.com`
   - Channels: email
   - HQ: United States. DNS and domain management service with a security disclosure page.
 
   </details>
 
-- [Docker](https://www.docker.com/trust/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Docker](https://www.docker.com/trust/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@docker.com`
-  - Submission: https://www.docker.com/legal/security
+  - Contact: [security@docker.com](mailto:security@docker.com)
+  - [Submission](https://www.docker.com/legal/security)
   - Safe harbor: Explicit
   - Recognition: Swag
   - Reward: Discretionary reward
@@ -1542,7 +1559,7 @@
 
   </details>
 
-- [Dokobit](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Dokobit](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -1556,11 +1573,11 @@
 
   </details>
 
-- [Dolibarr ERP CRM](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (partial)
+- [Dolibarr ERP CRM](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@dolibarr.org`
+  - Contact: [security@dolibarr.org](mailto:security@dolibarr.org)
   - Safe harbor: Partial
   - Recognition: CVE credit
   - Languages: EN/FR
@@ -1581,11 +1598,11 @@
 
   </details>
 
-- [DP World](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reports and the fact they were submitted must not be disclosed to third parties; automated scanning and DoS testing are prohibited.
+- [DP World](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reports and the fact they were submitted must not be disclosed to third parties; automated scanning and DoS testing are prohibited.
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://vdp.dpworld.com/
+  - [Submission](https://vdp.dpworld.com/)
   - Languages: EN
   - Domains: `dpworld.com`
   - Channels: form
@@ -1593,11 +1610,11 @@
 
   </details>
 
-- [DPD](https://getdpd.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [DPD](https://getdpd.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@dpd.zendesk.com`
+  - Contact: [security@dpd.zendesk.com](mailto:security@dpd.zendesk.com)
   - Reward: Paid bounty
   - Domains: `getdpd.com`
   - Channels: email
@@ -1609,7 +1626,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@drugs.com`
+  - Contact: [security@drugs.com](mailto:security@drugs.com)
   - Domains: `drugs.com`
   - Channels: email
   - Drugs.com is an online drug information resource with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
@@ -1620,7 +1637,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@dualog.com`
+  - Contact: [security@dualog.com](mailto:security@dualog.com)
   - Domains: `dualog.com`
   - Channels: email
   - HQ: Norway. Dualog is a maritime software and connectivity provider with a vulnerability disclosure program. Listed in diodb as partial safe harbor (unverified)
@@ -1631,7 +1648,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@duosecurity.com`
+  - Contact: [psirt@duosecurity.com](mailto:psirt@duosecurity.com)
   - Domains: `duo.com`
   - Channels: email
   - HQ: United States. Duo is a security SaaS provider owned by Cisco with a security response page. Listed in diodb as partial safe harbor (unverified)
@@ -1642,14 +1659,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://pages.ebay.com/securitycenter/security_researchers_report_form.html
+  - [Submission](https://pages.ebay.com/securitycenter/security_researchers_report_form.html)
   - Domains: `pages.ebay.com`
   - Channels: form
   - HQ: United States. EBay is a global marketplace platform whose security center provides researcher reporting guidance.
 
   </details>
 
-- [Efficy](https://www.apsis.com/bug-bounty) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Efficy](https://www.apsis.com/bug-bounty) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -1661,13 +1678,13 @@
 
   </details>
 
-- [Einride](https://www.einride.tech/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Einride](https://www.einride.tech/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@einride.tech`
-  - security.txt: https://einride.tech/security.txt
-  - Hall of Fame: https://e-security-assets-prod.storage.googleapis.com/security-acknowledgments.txt
+  - Contact: [security@einride.tech](mailto:security@einride.tech)
+  - [security.txt](https://einride.tech/security.txt)
+  - [Hall of Fame](https://e-security-assets-prod.storage.googleapis.com/security-acknowledgments.txt)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `einride.tech`
@@ -1680,18 +1697,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@ellucian.com`
+  - Contact: [disclosure@ellucian.com](mailto:disclosure@ellucian.com)
   - Domains: `ellucian.com`
   - Channels: email
   - HQ: United States. Ellucian is a higher-education software provider with a dedicated responsible disclosure page.
 
   </details>
 
-- [elmah.io](https://docs.elmah.io/vulnerability-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [elmah.io](https://docs.elmah.io/vulnerability-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@elmah.io`
+  - Contact: [info@elmah.io](mailto:info@elmah.io)
   - Recognition: Swag
   - Reward: Paid bounty
   - Domains: `docs.elmah.io`
@@ -1700,12 +1717,12 @@
 
   </details>
 
-- [Emma](https://myemma.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Emma](https://myemma.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsibledisclosure@eneco.com`
-  - security.txt: https://myemma.com/.well-known/security.txt
+  - Contact: [responsibledisclosure@eneco.com](mailto:responsibledisclosure@eneco.com)
+  - [security.txt](https://myemma.com/.well-known/security.txt)
   - Reward: Paid bounty
   - Domains: `myemma.com`
   - Channels: email, form, security_txt
@@ -1717,14 +1734,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://enj.in/security
+  - [Submission](https://enj.in/security)
   - Domains: `enj.in`
   - Channels: form
   - HQ: Singapore. Cross-border blockchain and NFT platform classified as global.
 
   </details>
 
-- [Entrust IDV (Onfido)](https://documentation.onfido.com/guide/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Entrust IDV (Onfido)](https://documentation.onfido.com/guide/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1740,20 +1757,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://help.market.envato.com/hc/en-us/requests/new?ticket_form_id=38490
+  - [Submission](https://help.market.envato.com/hc/en-us/requests/new?ticket_form_id=38490)
   - Domains: `webuild.envato.com`
   - Channels: form
   - HQ: Australia. Envato is a digital marketplace operator with a dedicated helpful hacker disclosure page.
 
   </details>
 
-- [Eset](https://www.eset.com/int/security-vulnerability-reporting/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Eset](https://www.eset.com/int/security-vulnerability-reporting/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@eset.com`
-  - security.txt: https://www.eset.com/.well-known/security-ht.txt
-  - PGP: https://www.eset.com/fileadmin/ESET/INT/Pages/Security_vulnerability/PGP_key_2020.txt
+  - Contact: [security@eset.com](mailto:security@eset.com)
+  - [security.txt](https://www.eset.com/.well-known/security-ht.txt)
+  - [PGP](https://www.eset.com/fileadmin/ESET/INT/Pages/Security_vulnerability/PGP_key_2020.txt)
   - Recognition: Swag
   - Reward: Paid bounty
   - Domains: `eset.com`
@@ -1762,11 +1779,11 @@
 
   </details>
 
-- [Etherscan](https://etherscan.io/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Etherscan](https://etherscan.io/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@EtherScan.io`
+  - Contact: [info@EtherScan.io](mailto:info@EtherScan.io)
   - Reward: Paid bounty
   - Domains: `etherscan.io`
   - Channels: email
@@ -1785,11 +1802,11 @@
 
   </details>
 
-- [Eurid](https://eurid.eu/en/eurid-responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Eurid](https://eurid.eu/en/eurid-responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security.office@eurid.eu`
+  - Contact: [security.office@eurid.eu](mailto:security.office@eurid.eu)
   - Reward: Paid bounty
   - Domains: `eurid.eu`
   - Channels: email
@@ -1797,12 +1814,12 @@
 
   </details>
 
-- [European Broadcasting Union / EBU (Europe)](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [European Broadcasting Union / EBU (Europe)](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@ebu.ch`
-  - Submission: https://www.ebu.ch/about/contact-us/vulnerability-disclosure
+  - Contact: [vulnerability@ebu.ch](mailto:vulnerability@ebu.ch)
+  - [Submission](https://www.ebu.ch/about/contact-us/vulnerability-disclosure)
   - Safe harbor: Explicit
   - Safe harbor quote: "The EBU will not seek prosecution of any security researcher who reports in good faith and in accordance with this policy"
   - Recognition: Hall of Fame
@@ -1817,7 +1834,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@eventbrite.com`
+  - Contact: [security@eventbrite.com](mailto:security@eventbrite.com)
   - Domains: `eventbrite.com`
   - Channels: email
   - HQ: United States. Eventbrite is a global event platform with a security page for vulnerability reports.
@@ -1828,7 +1845,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@evernote.com`
+  - Contact: [security@evernote.com](mailto:security@evernote.com)
   - Domains: `evernote.com`
   - Channels: email
   - HQ: United States. Evernote is a note-taking SaaS with a dedicated security page for reporting issues.
@@ -1839,8 +1856,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@exceptionsecurity.com`
-  - security.txt: https://exceptionsecurity.com/.well-known/security.txt
+  - Contact: [security@exceptionsecurity.com](mailto:security@exceptionsecurity.com)
+  - [security.txt](https://exceptionsecurity.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `exceptionsecurity.com`
   - Channels: email, form, security_txt
@@ -1852,18 +1869,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `gerardo@expatistan.com`
+  - Contact: [gerardo@expatistan.com](mailto:gerardo@expatistan.com)
   - Domains: `expatistan.com`
   - Channels: email
   - HQ: Czech Republic. Expatistan is a crowdsourced cost-of-living comparison site run from Prague.
 
   </details>
 
-- [F Secure](https://www.f-secure.com/en/support/vulnerability-reward-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-f"></a>
+
+- [F Secure](https://www.f-secure.com/en/support/vulnerability-reward-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@f-secure.com`
+  - Contact: [security@f-secure.com](mailto:security@f-secure.com)
   - Reward: Paid bounty
   - Domains: `f-secure.com`
   - Channels: email
@@ -1875,18 +1894,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `f5sirt@f5.com`
+  - Contact: [f5sirt@f5.com](mailto:f5sirt@f5.com)
   - Domains: `support.f5.com`
   - Channels: email
   - HQ: United States. F5 Networks documents how to report security vulnerabilities in its products.
 
   </details>
 
-- [Facebook](https://www.facebook.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Facebook](https://www.facebook.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.facebook.com/whitehat/report/
+  - [Submission](https://www.facebook.com/whitehat/report/)
   - Reward: Paid bounty
   - Domains: `facebook.com`
   - Channels: form
@@ -1894,11 +1913,11 @@
 
   </details>
 
-- [Fastly](https://www.fastly.com/security/report-security-issue) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Fastly](https://www.fastly.com/security/report-security-issue) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://fastly.zendesk.com/hc/en-us/requests/new
+  - [Submission](https://fastly.zendesk.com/hc/en-us/requests/new)
   - Recognition: Swag
   - Domains: `fastly.com`
   - Channels: form
@@ -1906,11 +1925,11 @@
 
   </details>
 
-- [Fastmail](https://www.fastmail.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Fastmail](https://www.fastmail.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@fastmailteam.com`
+  - Contact: [security@fastmailteam.com](mailto:security@fastmailteam.com)
   - Recognition: Hall of Fame
   - Reward: Paid bounty
   - Languages: EN
@@ -1924,20 +1943,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@fireeye.com`
+  - Contact: [security@fireeye.com](mailto:security@fireeye.com)
   - Domains: `fireeye.com`
   - Channels: email
   - HQ: United States. FireEye describes its security and vulnerability reporting process; listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [Five9](https://www.five9.com/trust/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Five9](https://www.five9.com/trust/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@five9.com`
-  - security.txt: https://www.five9.com/.well-known/security.txt
-  - PGP: https://www.five9.com/.well-known/publickey.txt
+  - Contact: [cybersecurity@five9.com](mailto:cybersecurity@five9.com)
+  - [security.txt](https://www.five9.com/.well-known/security.txt)
+  - [PGP](https://www.five9.com/.well-known/publickey.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action against researchers acting in good faith within the scope of this policy."
   - Recognition: Thank-you credit
@@ -1952,20 +1971,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@flo.health`
+  - Contact: [security@flo.health](mailto:security@flo.health)
   - Domains: `flo.health`
   - Channels: email
   - HQ: United Kingdom. Flo is a global consumer health app with a dedicated vulnerability disclosure program.
 
   </details>
 
-- [Flock Safety](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Flock Safety](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability.reporting@flocksafety.com`
-  - security.txt: https://www.flocksafety.com/.well-known/security.txt
-  - PGP: https://flocksafety.com/.well-known/pgp.txt
+  - Contact: [vulnerability.reporting@flocksafety.com](mailto:vulnerability.reporting@flocksafety.com)
+  - [security.txt](https://www.flocksafety.com/.well-known/security.txt)
+  - [PGP](https://flocksafety.com/.well-known/pgp.txt)
   - Safe harbor: Explicit
   - Recognition: Thank-you credit
   - Languages: EN
@@ -1974,12 +1993,12 @@
 
   </details>
 
-- [Flow](https://developers.flow.com/ecosystem/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Flow](https://developers.flow.com/ecosystem/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@onflow.org`
-  - PGP: https://keys.openpgp.org/search?q=security%40onflow.org
+  - Contact: [security@onflow.org](mailto:security@onflow.org)
+  - [PGP](https://keys.openpgp.org/search?q=security%40onflow.org)
   - Reward: Paid bounty
   - Domains: `flow.com`
   - Channels: email
@@ -1991,7 +2010,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@theforage.com`
+  - Contact: [security@theforage.com](mailto:security@theforage.com)
   - Domains: `theforage.com`
   - Channels: email
   - Forage is a global edtech platform with a dedicated security disclosure page.
@@ -2002,7 +2021,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `secresearch@fortinet.com`
+  - Contact: [secresearch@fortinet.com](mailto:secresearch@fortinet.com)
   - Domains: `fortiguard.com`
   - Channels: email
   - HQ: United States. Fortinet is a global cybersecurity vendor whose FortiGuard team runs a responsible disclosure page.
@@ -2013,7 +2032,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@foursquare.com`
+  - Contact: [security@foursquare.com](mailto:security@foursquare.com)
   - Domains: `foursquare.com`
   - Channels: email
   - HQ: United States. Foursquare is a global location technology platform with a security page and disclosure contact.
@@ -2024,14 +2043,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-ml@foxitsoftware.com`
+  - Contact: [security-ml@foxitsoftware.com](mailto:security-ml@foxitsoftware.com)
   - Domains: `foxitsoftware.com`
   - Channels: email
   - HQ: United States. Foxit is a global PDF software vendor with a vulnerability reporting page. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Frappe / ERPNext](https://frappe.io/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Frappe / ERPNext](https://frappe.io/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2045,11 +2064,11 @@
 
   </details>
 
-- [Frax Finance](https://docs.frax.finance/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Frax Finance](https://docs.frax.finance/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://docs.frax.finance/smart-contracts/miscellaneous
+  - [Submission](https://docs.frax.finance/smart-contracts/miscellaneous)
   - Reward: Paid bounty
   - Domains: `docs.frax.finance`
   - Channels: form
@@ -2061,7 +2080,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-reporting@freelancer.com`
+  - Contact: [security-reporting@freelancer.com](mailto:security-reporting@freelancer.com)
   - Domains: `freelancer.com`
   - Channels: email
   - HQ: Australia. Freelancer is a global online marketplace with a security page for reporting vulnerabilities.
@@ -2072,7 +2091,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@freshbooks.com`
+  - Contact: [security@freshbooks.com](mailto:security@freshbooks.com)
   - Domains: `freshbooks.com`
   - Channels: email
   - HQ: Canada. FreshBooks is a cloud accounting SaaS platform with a responsible disclosure policy.
@@ -2083,7 +2102,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bughunt@freshworks.com`
+  - Contact: [bughunt@freshworks.com](mailto:bughunt@freshworks.com)
   - Domains: `freshworks.com`
   - Channels: email
   - HQ: United States. Freshworks is a customer engagement SaaS vendor with a responsible disclosure program.
@@ -2094,24 +2113,26 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@frontspin.com`
+  - Contact: [security@frontspin.com](mailto:security@frontspin.com)
   - Domains: `frontspin.com`
   - Channels: email
   - FrontSpin is a sales engagement SaaS platform with a dedicated vulnerability disclosure program.
 
   </details>
 
-- [Fuga](https://cyso.com/responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Fuga](https://cyso.com/responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@fuga.cloud`
+  - Contact: [abuse@fuga.cloud](mailto:abuse@fuga.cloud)
   - Recognition: Swag
   - Domains: `fuga.cloud`
   - Channels: email
   - Fuga is a cloud hosting provider with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified)
 
   </details>
+
+<a id="letter-g"></a>
 
 - [Gallagher](https://security.gallagher.com/en/Responsible-Disclosure-Policy)
   <details>
@@ -2127,19 +2148,19 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `Support@Gay.Capital`
+  - Contact: [Support@Gay.Capital](mailto:Support@Gay.Capital)
   - Domains: `gay.capital`
   - Channels: email
   - Gay.Capital is a digital brand whose website hosts a bug bounty policy; listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [Gcore](https://gcore.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Gcore](https://gcore.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@gcore.com`
-  - security.txt: https://gcore.com/.well-known/security.txt
+  - Contact: [bugbounty@gcore.com](mailto:bugbounty@gcore.com)
+  - [security.txt](https://gcore.com/.well-known/security.txt)
   - Reward: Paid bounty
   - Languages: EN
   - Domains: `gcore.com`
@@ -2152,7 +2173,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://support.geckoboard.com/hc/en-us/requests/new?ticket_form_id=39437
+  - [Submission](https://support.geckoboard.com/hc/en-us/requests/new?ticket_form_id=39437)
   - Domains: `support.geckoboard.com`
   - Channels: form
   - HQ: United Kingdom. SaaS dashboard vendor with a responsible disclosure policy on its support site.
@@ -2163,14 +2184,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@gemfury.com`
+  - Contact: [security@gemfury.com](mailto:security@gemfury.com)
   - Domains: `fury.co`
   - Channels: email
   - HQ: United States. Package hosting SaaS with a security page and a dedicated security contact.
 
   </details>
 
-- [Genetec](https://www.genetec.com/trust-cybersecurity/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
+- [Genetec](https://www.genetec.com/trust-cybersecurity/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit">
   <details>
   <summary>Additional information</summary>
 
@@ -2185,11 +2206,11 @@
 
   </details>
 
-- [Geniebelt](https://www.letsbuild.com/responsible-disclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Geniebelt](https://www.letsbuild.com/responsible-disclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@letsbuild.com`
+  - Contact: [security@letsbuild.com](mailto:security@letsbuild.com)
   - Recognition: Swag
   - Domains: `letsbuild.com`
   - Channels: email
@@ -2201,7 +2222,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://ghuntley.com/contact
+  - [Submission](https://ghuntley.com/contact)
   - Domains: `ghuntley.com`
   - Channels: form
   - Personal developer site with a dedicated security page and contact form.
@@ -2212,7 +2233,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.geotab.com/security/
+  - [Submission](https://www.geotab.com/security/)
   - Domains: `geotab.com`
   - Channels: form
   - HQ: Canada. Telematics SaaS provider with a security page covering vulnerability reporting.
@@ -2223,7 +2244,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://bugbounty.getbase.com/
+  - [Submission](https://bugbounty.getbase.com/)
   - Domains: `bugbounty.getbase.com`
   - Channels: form
   - HQ: United States. CRM SaaS vendor running a dedicated bug bounty site.
@@ -2234,14 +2255,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@getyourguide.com`
+  - Contact: [security@getyourguide.com](mailto:security@getyourguide.com)
   - Domains: `getyourguide.com`
   - Channels: email
   - HQ: Germany. Travel experiences marketplace with a security policy; listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [Gitea](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gitea](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -2252,12 +2273,12 @@
 
   </details>
 
-- [Gitpod](https://www.gitpod.io/security/report) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Gitpod](https://www.gitpod.io/security/report) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - security.txt: https://www.gitpod.io/.well-known/security.txt
-  - Hall of Fame: https://www.gitpod.io/security/thanks
+  - [security.txt](https://www.gitpod.io/.well-known/security.txt)
+  - [Hall of Fame](https://www.gitpod.io/security/thanks)
   - Recognition: Hall of Fame
   - Languages: EN/DE
   - Domains: `gitpod.io`
@@ -2266,12 +2287,12 @@
 
   </details>
 
-- [Glencore Vulnerability Disclosure Programme](https://www.glencore.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Glencore Vulnerability Disclosure Programme](https://www.glencore.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://www.glencore.com/service/report-vulnerability
-  - security.txt: https://www.glencore.com/.well-known/security.txt
+  - [Policy](https://www.glencore.com/service/report-vulnerability)
+  - [security.txt](https://www.glencore.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action / demands (unless deliberate non-compliance with this programme). We will provide a response and acknowledgement of your lodgement of your report within 7 days."
   - Languages: EN/DE
@@ -2281,11 +2302,11 @@
 
   </details>
 
-- [Globant](https://www.globant.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Globant](https://www.globant.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerabilities@globant.com`
+  - Contact: [vulnerabilities@globant.com](mailto:vulnerabilities@globant.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and we will not recommend or pursue legal action related to your research."
   - Languages: EN
@@ -2299,14 +2320,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vuln-disc@gocardless.com`
+  - Contact: [vuln-disc@gocardless.com](mailto:vuln-disc@gocardless.com)
   - Domains: `gocardless.com`
   - Channels: email
   - HQ: United Kingdom. GoCardless is a fintech whose merchant security page provides vulnerability reporting guidance.
 
   </details>
 
-- [Google (Bug Hunters / VRP)](https://bughunters.google.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Google (Bug Hunters / VRP)](https://bughunters.google.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -2323,7 +2344,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `alert.cyber-security@renault.com`
+  - Contact: [alert.cyber-security@renault.com](mailto:alert.cyber-security@renault.com)
   - Domains: `group.renault.com`
   - Channels: email
   - French multinational automaker with a dedicated vulnerability disclosure policy.
@@ -2334,12 +2355,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@gsma.com`
+  - Contact: [security@gsma.com](mailto:security@gsma.com)
   - Domains: `gsma.com`
   - Channels: email
   - GSMA is the London-based mobile industry association that runs a coordinated vulnerability disclosure programme.
 
   </details>
+
+<a id="letter-h"></a>
 
 - [H&M Group](https://www2.hm.com/security.txt)
   <details>
@@ -2352,7 +2375,7 @@
 
   </details>
 
-- [HackerRank](https://www.hackerrank.com/trust/security/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [HackerRank](https://www.hackerrank.com/trust/security/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -2364,7 +2387,7 @@
 
   </details>
 
-- [Hanseong Revival Press](https://www.hanseongrevival.org/p/hall-of-fame.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Hanseong Revival Press](https://www.hanseongrevival.org/p/hall-of-fame.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2382,18 +2405,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `PSIRT@hcl.com`
+  - Contact: [PSIRT@hcl.com](mailto:PSIRT@hcl.com)
   - Domains: `hcltech.com`
   - Channels: email
   - Indian multinational IT services company with a PSIRT vulnerability disclosure policy.
 
   </details>
 
-- [HealthUnlocked](https://support.healthunlocked.com/article/151-security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [HealthUnlocked](https://support.healthunlocked.com/article/151-security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@healthunlocked.com`
+  - Contact: [security@healthunlocked.com](mailto:security@healthunlocked.com)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `support.healthunlocked.com`
@@ -2402,11 +2425,11 @@
 
   </details>
 
-- [Hellosign](https://www.hellosign.com/trust/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hellosign](https://www.hellosign.com/trust/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@hellosign.com`
+  - Contact: [security@hellosign.com](mailto:security@hellosign.com)
   - Reward: Paid bounty
   - Domains: `hellosign.com`
   - Channels: email
@@ -2414,11 +2437,11 @@
 
   </details>
 
-- [Heroku](https://www.heroku.com/policy/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Heroku](https://www.heroku.com/policy/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbountymanager@salesforce.com`
+  - Contact: [bugbountymanager@salesforce.com](mailto:bugbountymanager@salesforce.com)
   - Recognition: Swag
   - Reward: Paid bounty
   - Domains: `heroku.com`
@@ -2431,14 +2454,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@hiddenlayer.com`
+  - Contact: [disclosure@hiddenlayer.com](mailto:disclosure@hiddenlayer.com)
   - Domains: `hiddenlayer.com`
   - Channels: email
   - US AI security company with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [HitBTC](https://hitbtc.com/bug-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [HitBTC](https://hitbtc.com/bug-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2453,7 +2476,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@hiverhq.com`
+  - Contact: [security@hiverhq.com](mailto:security@hiverhq.com)
   - Domains: `hiverhq.com`
   - Channels: email
   - HQ: United States. Hiver is a customer support SaaS platform with a vulnerability disclosure policy.
@@ -2475,7 +2498,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@honeycomb.io`
+  - Contact: [security@honeycomb.io](mailto:security@honeycomb.io)
   - Domains: `honeycomb.io`
   - Channels: email
   - HQ: United States. Honeycomb is an observability SaaS platform with a public bug bounty program. Listed in diodb as partial safe harbor (unverified)
@@ -2486,18 +2509,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@hootsuite.com`
+  - Contact: [security@hootsuite.com](mailto:security@hootsuite.com)
   - Domains: `hootsuite.com`
   - Channels: email
   - HQ: Canada. Hootsuite is a social media management SaaS platform with a security response and disclosure page.
 
   </details>
 
-- [Hostinger](https://www.hostinger.com/legal/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hostinger](https://www.hostinger.com/legal/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@hostinger.com`
+  - Contact: [abuse@hostinger.com](mailto:abuse@hostinger.com)
   - Reward: Paid bounty
   - Domains: `hostinger.com`
   - Channels: email
@@ -2505,7 +2528,7 @@
 
   </details>
 
-- [HP (Coordinated Vulnerability Disclosure)](https://enable.hp.com/potentialsecurityvulnerability-report) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [HP (Coordinated Vulnerability Disclosure)](https://enable.hp.com/potentialsecurityvulnerability-report) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2521,7 +2544,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@hrpartner.io`
+  - Contact: [support@hrpartner.io](mailto:support@hrpartner.io)
   - Domains: `hrpartner.io`
   - Channels: email
   - Australian HR software company with a security policy page. Listed in diodb as partial safe harbor (unverified)
@@ -2532,18 +2555,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@huawei.com`
+  - Contact: [psirt@huawei.com](mailto:psirt@huawei.com)
   - Domains: `huawei.com`
   - Channels: email
   - HQ: China. Huawei is a multinational technology company whose PSIRT publishes vulnerability reporting guidance.
 
   </details>
 
-- [Hunter.io](https://hunter.io/security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hunter.io](https://hunter.io/security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@hunter.io`
+  - Contact: [support@hunter.io](mailto:support@hunter.io)
   - Reward: Paid bounty
   - Domains: `hunter.io`
   - Channels: email
@@ -2551,7 +2574,9 @@
 
   </details>
 
-- [IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)](https://iranians.global/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-i"></a>
+
+- [IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)](https://iranians.global/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -2587,7 +2612,7 @@
 
   </details>
 
-- [Immich](https://github.com/immich-app/immich/security/advisories/new) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Immich](https://github.com/immich-app/immich/security/advisories/new) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2614,7 +2639,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@inflectra.com`
+  - Contact: [support@inflectra.com](mailto:support@inflectra.com)
   - Domains: `inflectra.com`
   - Channels: email
   - US-based software testing tools vendor with a responsible disclosure page.
@@ -2625,7 +2650,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://info.infoblox.com/WW-CRQ-FY19-VulnerabilityResponsibleDisclosure_Submit.html
+  - [Submission](https://info.infoblox.com/WW-CRQ-FY19-VulnerabilityResponsibleDisclosure_Submit.html)
   - Domains: `infoblox.com`
   - Channels: form
   - HQ: United States. Infoblox publishes a vulnerability responsible disclosure policy, listed in diodb as full safe harbor (unverified)
@@ -2636,14 +2661,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://support.infopluscommerce.com/support/tickets/new
+  - [Submission](https://support.infopluscommerce.com/support/tickets/new)
   - Domains: `infopluscommerce.com`
   - Channels: form
   - US-based ecommerce fulfillment software provider with a responsible disclosure policy.
 
   </details>
 
-- [InfStones](https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [InfStones](https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2658,7 +2683,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `whitehat@intermedia.net`
+  - Contact: [whitehat@intermedia.net](mailto:whitehat@intermedia.net)
   - Domains: `intermedia.net`
   - Channels: email
   - HQ: United States. Intermedia is a cloud communications provider with a dedicated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -2669,7 +2694,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ipaidthat.io`
+  - Contact: [security@ipaidthat.io](mailto:security@ipaidthat.io)
   - Domains: `ipaidthat.io`
   - Channels: email
   - Accounting SaaS with a dedicated vulnerability disclosure program page, listed in diodb as full safe harbor (unverified)
@@ -2680,7 +2705,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://docs.google.com/a/ironcorelabs.com/forms/d/e/1FAIpQLSdYRImlBTxBv70H73ytOpjg9Te-CXv5PYxK7RxE1TwWgJwuTg/viewform
+  - [Submission](https://docs.google.com/a/ironcorelabs.com/forms/d/e/1FAIpQLSdYRImlBTxBv70H73ytOpjg9Te-CXv5PYxK7RxE1TwWgJwuTg/viewform)
   - Domains: `ironcorelabs.com`
   - Channels: form
   - IronCore Labs is a US encryption software company with a responsible disclosure program. Listed in diodb as partial safe harbor (unverified)
@@ -2691,7 +2716,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://help.issuu.com/hc/en-us/requests/new?ticket_form_id=114093960194
+  - [Submission](https://help.issuu.com/hc/en-us/requests/new?ticket_form_id=114093960194)
   - Domains: `issuu.com`
   - Channels: form
   - HQ: Denmark. Issuu is a global digital publishing platform with a responsible disclosure page.
@@ -2702,18 +2727,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@iterable.com`
+  - Contact: [security@iterable.com](mailto:security@iterable.com)
   - Domains: `iterable.com`
   - Channels: email
   - HQ: United States. Iterable is a marketing automation SaaS provider with a responsible disclosure policy.
 
   </details>
 
-- [Ivanti](https://www.ivanti.com/support/contact-security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Ivanti](https://www.ivanti.com/support/contact-security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible.disclosure@ivanti.com`
+  - Contact: [responsible.disclosure@ivanti.com](mailto:responsible.disclosure@ivanti.com)
   - Recognition: Swag
   - Domains: `ivanti.com`
   - Channels: email
@@ -2721,11 +2746,13 @@
 
   </details>
 
-- [Jackal Protocol](https://www.jackalprotocol.com/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-j"></a>
+
+- [Jackal Protocol](https://www.jackalprotocol.com/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@jackallabs.io`
+  - Contact: [security@jackallabs.io](mailto:security@jackallabs.io)
   - Reward: Paid bounty
   - Channels: email
   - Jackal Protocol is a decentralized storage blockchain that announced its bug bounty program on Medium. Listed in diodb as partial safe harbor (unverified)
@@ -2742,7 +2769,7 @@
 
   </details>
 
-- [Jellyfin](https://github.com/jellyfin/jellyfin-desktop/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (partial)
+- [Jellyfin](https://github.com/jellyfin/jellyfin-desktop/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2754,11 +2781,11 @@
 
   </details>
 
-- [JetBrains](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [JetBrains](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@jetbrains.com`
+  - Contact: [security@jetbrains.com](mailto:security@jetbrains.com)
   - Reward: Paid bounty
   - Domains: `jetbrains.com`
   - Channels: email
@@ -2766,7 +2793,7 @@
 
   </details>
 
-- [JivoChat](https://jivochat.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [JivoChat](https://jivochat.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -2779,13 +2806,13 @@
 
   </details>
 
-- [Johnson Controls](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Johnson Controls](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `TrustCenter@jci.com`
-  - Submission: https://www.johnsoncontrols.com/trust-center/cybersecurity/security-advisories
-  - security.txt: https://www.johnsoncontrols.com/.well-known/security.txt
+  - Contact: [TrustCenter@jci.com](mailto:TrustCenter@jci.com)
+  - [Submission](https://www.johnsoncontrols.com/trust-center/cybersecurity/security-advisories)
+  - [security.txt](https://www.johnsoncontrols.com/.well-known/security.txt)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `johnsoncontrols.com`
@@ -2798,18 +2825,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@jumpcloud.com`
+  - Contact: [vulnerability@jumpcloud.com](mailto:vulnerability@jumpcloud.com)
   - Domains: `jumpcloud.com`
   - Channels: email
   - HQ: United States. JumpCloud is a global identity and device management SaaS provider with a vulnerability disclosure policy.
 
   </details>
 
+<a id="letter-k"></a>
+
 - [Karbon](https://karbonhq.com/security/vulnerability-disclosure)
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://karbonhq.typeform.com/to/FMrg1T
+  - [Submission](https://karbonhq.typeform.com/to/FMrg1T)
   - Domains: `karbonhq.com`
   - Channels: form
   - Accounting practice management SaaS with a vulnerability disclosure page. Listed in diodb as full safe harbor (unverified)
@@ -2820,18 +2849,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@kaseya.com`
+  - Contact: [security@kaseya.com](mailto:security@kaseya.com)
   - Domains: `kaseya.com`
   - Channels: email
   - HQ: United States. Kaseya is a multinational IT management SaaS provider with a formal vulnerability disclosure policy.
 
   </details>
 
-- [Kaspersky](https://support.kaspersky.com/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Kaspersky](https://support.kaspersky.com/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://support.kaspersky.com/vulnerability.aspx?el=12429#block1
+  - [Submission](https://support.kaspersky.com/vulnerability.aspx?el=12429#block1)
   - Reward: Paid bounty
   - Domains: `support.kaspersky.com`
   - Channels: form
@@ -2843,18 +2872,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@kayak.com`
+  - Contact: [security@kayak.com](mailto:security@kayak.com)
   - Domains: `kayak.co.in`
   - Channels: email
   - Global travel search platform KAYAK; HQ Stamford, Connecticut, US.
 
   </details>
 
-- [KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)](https://kurds.global/legal/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)](https://kurds.global/legal/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `legal@kurds.global`
+  - Contact: [legal@kurds.global](mailto:legal@kurds.global)
   - Safe harbor: Explicit
   - Safe harbor quote: "KCO will not bring legal action against, or refer to law enforcement, a person who reports a vulnerability in good faith and follows this policy, and will treat that research as authorised for the purposes of its own terms."
   - Recognition: Thank-you credit
@@ -2869,20 +2898,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@keminglabs.com`
+  - Contact: [security@keminglabs.com](mailto:security@keminglabs.com)
   - Domains: `keminglabs.com`
   - Channels: email
   - Keming Labs is a software company that publishes a security disclosure policy on its own domain.
 
   </details>
 
-- [Kinde](https://kinde.com/docs/important-information/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Kinde](https://kinde.com/docs/important-information/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@kinde.com`
-  - security.txt: https://kinde.com/.well-known/security.txt
-  - Hall of Fame: https://kinde.com/docs/important-information/security-wall-of-fame/
+  - Contact: [security@kinde.com](mailto:security@kinde.com)
+  - [security.txt](https://kinde.com/.well-known/security.txt)
+  - [Hall of Fame](https://kinde.com/docs/important-information/security-wall-of-fame/)
   - Recognition: Hall of Fame, Swag
   - Languages: EN
   - Domains: `kinde.com`
@@ -2891,11 +2920,11 @@
 
   </details>
 
-- [Kissflow](https://kissflow.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Kissflow](https://kissflow.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@kissflow.com`
+  - Contact: [security@kissflow.com](mailto:security@kissflow.com)
   - Recognition: Swag
   - Reward: Paid bounty
   - Domains: `kissflow.com`
@@ -2908,7 +2937,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@klenty.com`
+  - Contact: [security@klenty.com](mailto:security@klenty.com)
   - Domains: `klenty.com`
   - Channels: email
   - Klenty is a sales engagement SaaS provider with a responsible disclosure page.
@@ -2919,7 +2948,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@knowledgeowl.com`
+  - Contact: [security@knowledgeowl.com](mailto:security@knowledgeowl.com)
   - Domains: `knowledgeowl.com`
   - Channels: email
   - KnowledgeOwl is a knowledge base SaaS provider with a vulnerability disclosure policy.
@@ -2930,7 +2959,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@team.amocrm.com`
+  - Contact: [security@team.amocrm.com](mailto:security@team.amocrm.com)
   - Domains: `amocrm.com`
   - Channels: email
   - HQ: Russia. SaaS CRM with a vulnerability disclosure program. Listed in diodb as full safe harbor (unverified)
@@ -2941,18 +2970,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@korewireless.com`
+  - Contact: [security@korewireless.com](mailto:security@korewireless.com)
   - Domains: `korewireless.com`
   - Channels: email
   - HQ: United States. Kore Wireless is a multinational IoT connectivity provider with a responsible disclosure policy.
 
   </details>
 
-- [Kraken](https://www.kraken.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Kraken](https://www.kraken.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@kraken.com`
+  - Contact: [bugbounty@kraken.com](mailto:bugbounty@kraken.com)
   - Reward: Paid bounty
   - Domains: `kraken.com`
   - Channels: email
@@ -2964,7 +2993,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@krisp.ai`
+  - Contact: [security@krisp.ai](mailto:security@krisp.ai)
   - Domains: `krisp.ai`
   - Channels: email
   - HQ: United States. Krisp is an AI noise-cancellation SaaS with a security reporting page.
@@ -2975,31 +3004,33 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@kustomer.com`
+  - Contact: [support@kustomer.com](mailto:support@kustomer.com)
   - Domains: `kustomer.com`
   - Channels: email
   - HQ: United States. Kustomer is a customer service SaaS platform with a disclosure policy.
 
   </details>
 
+<a id="letter-l"></a>
+
 - [Lark](https://www.larksuite.com/bugbounty)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@larksuite.com`
+  - Contact: [security@larksuite.com](mailto:security@larksuite.com)
   - Domains: `larksuite.com`
   - Channels: email
   - HQ: Singapore. Global workplace collaboration SaaS platform with a public bug bounty page.
 
   </details>
 
-- [Latent Patterns](https://latentpatterns.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Latent Patterns](https://latentpatterns.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@latentpatterns.com`
-  - security.txt: https://latentpatterns.com/.well-known/security.txt
-  - Hall of Fame: https://latentpatterns.com/security/hall-of-fame
+  - Contact: [security@latentpatterns.com](mailto:security@latentpatterns.com)
+  - [security.txt](https://latentpatterns.com/.well-known/security.txt)
+  - [Hall of Fame](https://latentpatterns.com/security/hall-of-fame)
   - Recognition: Hall of Fame, Swag
   - Reward: Paid bounty
   - Languages: EN
@@ -3009,11 +3040,11 @@
 
   </details>
 
-- [LayerZero](https://docs.layerzero.network/community/bug-bounty-support) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [LayerZero](https://docs.layerzero.network/community/bug-bounty-support) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bounty@layerzerolabs.org`
+  - Contact: [bounty@layerzerolabs.org](mailto:bounty@layerzerolabs.org)
   - Reward: Paid bounty
   - Channels: email
   - Crypto interoperability protocol with a public bug bounty program.
@@ -3024,7 +3055,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@patrontechnology.com`
+  - Contact: [security@patrontechnology.com](mailto:security@patrontechnology.com)
   - Domains: `patrontechnology.com`
   - Channels: email
   - Patron Technology is a US event-technology company publishing a security vulnerability program.
@@ -3035,7 +3066,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@leaseweb.com`
+  - Contact: [security@leaseweb.com](mailto:security@leaseweb.com)
   - Domains: `leaseweb.com`
   - Channels: email
   - HQ: Netherlands. International cloud hosting provider with a responsible disclosure page.
@@ -3046,18 +3077,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bounty@ledger.fr`
+  - Contact: [bounty@ledger.fr](mailto:bounty@ledger.fr)
   - Domains: `donjon.ledger.com`
   - Channels: email
   - HQ: France. Security research unit of Ledger with a public bounty page.
 
   </details>
 
-- [Leetcode](https://leetcode.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Leetcode](https://leetcode.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@leetcode.com`
+  - Contact: [support@leetcode.com](mailto:support@leetcode.com)
   - Reward: Paid bounty
   - Domains: `leetcode.com`
   - Channels: email
@@ -3069,14 +3100,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `whitehat@lego.com`
+  - Contact: [whitehat@lego.com](mailto:whitehat@lego.com)
   - Domains: `lego.com`
   - Channels: email
   - Danish toy company with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Lenovo (PSIRT Vulnerability Disclosure Policy)](https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Lenovo (PSIRT Vulnerability Disclosure Policy)](https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -3093,7 +3124,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@lvrg.ai`
+  - Contact: [security@lvrg.ai](mailto:security@lvrg.ai)
   - Domains: `lvrg.ai`
   - Channels: email
   - AI company with a vulnerability disclosure page; listed in diodb as partial safe harbor (unverified)
@@ -3104,7 +3135,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@lightspeedhq.com`
+  - Contact: [security@lightspeedhq.com](mailto:security@lightspeedhq.com)
   - Domains: `lightspeedhq.com`
   - Channels: email
   - HQ: Canada. Retail and e-commerce SaaS provider with a security page.
@@ -3115,14 +3146,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://limawi.io/en/contact/dpo
+  - [Submission](https://limawi.io/en/contact/dpo)
   - Domains: `blog.limawi.io`
   - Channels: form
   - Limawi publishes a dedicated security vulnerability reporting policy on its blog.
 
   </details>
 
-- [LimeSurvey](https://bugs.limesurvey.org) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (partial)
+- [LimeSurvey](https://bugs.limesurvey.org) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3135,7 +3166,7 @@
 
   </details>
 
-- [LINE](https://bugbounty.linecorp.com/en/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [LINE](https://bugbounty.linecorp.com/en/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3146,11 +3177,11 @@
 
   </details>
 
-- [Linear](https://linear.app/security/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Linear](https://linear.app/security/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@linear.app`
+  - Contact: [security@linear.app](mailto:security@linear.app)
   - Safe harbor: Explicit
   - Safe harbor quote: "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you."
   - Reward: Paid bounty
@@ -3161,11 +3192,11 @@
 
   </details>
 
-- [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@liquidweb.com`
+  - Contact: [bugbounty@liquidweb.com](mailto:bugbounty@liquidweb.com)
   - Reward: Paid bounty
   - Domains: `liquidweb.com`
   - Channels: email
@@ -3173,11 +3204,11 @@
 
   </details>
 
-- [Lisk](https://lisk.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Lisk](https://lisk.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://lisk.io/contact/ive-found-bug/form
+  - [Submission](https://lisk.io/contact/ive-found-bug/form)
   - Reward: Paid bounty
   - Domains: `lisk.io`
   - Channels: form
@@ -3185,11 +3216,11 @@
 
   </details>
 
-- [Livesport](https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Livesport](https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://bugbounty.livesport.eu/
+  - [Submission](https://bugbounty.livesport.eu/)
   - Reward: Paid bounty
   - Domains: `bugbounty.livesport.eu`
   - Channels: form
@@ -3197,11 +3228,11 @@
 
   </details>
 
-- [LoginRadius](https://www.loginradius.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [LoginRadius](https://www.loginradius.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@loginradius.com`
+  - Contact: [security@loginradius.com](mailto:security@loginradius.com)
   - Reward: Paid bounty
   - Domains: `loginradius.com`
   - Channels: email
@@ -3213,14 +3244,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.logitech.com/en-us/legal/security-vulnerability-reporting.html
+  - [Submission](https://www.logitech.com/en-us/legal/security-vulnerability-reporting.html)
   - Domains: `logitech.com`
   - Channels: form
   - Logitech is a Swiss hardware company with a security vulnerability reporting page.
 
   </details>
 
-- [LogMeOnce](https://www.logmeonce.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [LogMeOnce](https://www.logmeonce.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3238,7 +3269,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@lookout.com`
+  - Contact: [security@lookout.com](mailto:security@lookout.com)
   - Domains: `lookout.com`
   - Channels: email
   - HQ: United States. Lookout is a mobile security company with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified)
@@ -3249,7 +3280,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-disclosure@lumindigital.com`
+  - Contact: [security-disclosure@lumindigital.com](mailto:security-disclosure@lumindigital.com)
   - Domains: `lumindigital.com`
   - Channels: email
   - HQ: United States. Lumin Digital is a digital banking SaaS provider with a security page.
@@ -3260,18 +3291,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@lumoslabs.com`
+  - Contact: [disclosure@lumoslabs.com](mailto:disclosure@lumoslabs.com)
   - Domains: `lumosity.com`
   - Channels: email
   - HQ: United States. Lumosity is a cognitive training app with a responsible disclosure policy.
 
   </details>
 
+<a id="letter-m"></a>
+
 - [M-Files](https://www.m-files.com/en/vulnerability-disclosure)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@m-files.com`
+  - Contact: [security@m-files.com](mailto:security@m-files.com)
   - Domains: `m-files.com`
   - Channels: email
   - HQ: Finland. M-Files is a document management SaaS with a vulnerability disclosure page.
@@ -3282,7 +3315,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@macabacus.com`
+  - Contact: [security@macabacus.com](mailto:security@macabacus.com)
   - Domains: `macabacus.com`
   - Channels: email
   - HQ: United States. Macabacus hosts a dedicated VDP for its financial modeling SaaS. Listed in diodb as full safe harbor (unverified)
@@ -3303,7 +3336,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@mailstrom.co`
+  - Contact: [vulnerability@mailstrom.co](mailto:vulnerability@mailstrom.co)
   - Domains: `mailstrom.co`
   - Channels: email
   - Mailstrom publishes a VDP at mailstrom.co/vdp with a vulnerability reporting contact. Listed in diodb as full safe harbor (unverified)
@@ -3314,7 +3347,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `Hi@MailTag.io`
+  - Contact: [Hi@MailTag.io](mailto:Hi@MailTag.io)
   - Domains: `mailtag.io`
   - Channels: email
   - Mailtag documents its disclosure policy at mailtag.io with a security contact for reports.
@@ -3325,14 +3358,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-report@mailtrack.io`
+  - Contact: [security-report@mailtrack.io](mailto:security-report@mailtrack.io)
   - Domains: `mailtrack.io`
   - Channels: email
   - Mailtrack publishes a responsible vulnerability disclosure page with a security reporting email.
 
   </details>
 
-- [Make](https://www.make.com/en/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Make](https://www.make.com/en/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3344,11 +3377,11 @@
 
   </details>
 
-- [Malwarebytes](https://www.malwarebytes.org/secure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Malwarebytes](https://www.malwarebytes.org/secure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bug-bounty@malwarebytes.com`
+  - Contact: [bug-bounty@malwarebytes.com](mailto:bug-bounty@malwarebytes.com)
   - Reward: Paid bounty
   - Domains: `malwarebytes.org`
   - Channels: email
@@ -3356,11 +3389,11 @@
 
   </details>
 
-- [MarketMind AI](https://marketmindai.cloud/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [MarketMind AI](https://marketmindai.cloud/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@marketmindai.cloud`
+  - Contact: [security@marketmindai.cloud](mailto:security@marketmindai.cloud)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action against security researchers who comply with our policy."
   - Recognition: Hall of Fame
@@ -3386,7 +3419,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@marvelapp.com`
+  - Contact: [security@marvelapp.com](mailto:security@marvelapp.com)
   - Domains: `marvelapp.com`
   - Channels: email
   - Marvel provides a security page with a reporting contact for its design prototyping platform.
@@ -3407,7 +3440,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@mathworks.com`
+  - Contact: [security@mathworks.com](mailto:security@mathworks.com)
   - Domains: `mathworks.com`
   - Channels: email
   - HQ: United States. MathWorks publishes a vulnerability disclosure policy for its MATLAB and Simulink products.
@@ -3418,8 +3451,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@matthewd.xyz`
-  - security.txt: https://matthewd.xyz/.well-known/security.txt
+  - Contact: [security@matthewd.xyz](mailto:security@matthewd.xyz)
+  - [security.txt](https://matthewd.xyz/.well-known/security.txt)
   - Languages: EN
   - Domains: `matthewd.xyz`
   - Channels: email, security_txt
@@ -3431,7 +3464,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@chargify.com`
+  - Contact: [security@chargify.com](mailto:security@chargify.com)
   - Domains: `chargify.com`
   - Channels: email
   - HQ: United States. Chargify is a SaaS billing platform now part of Maxio.
@@ -3442,7 +3475,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ATR_Vuln@McAfee.com`
+  - Contact: [ATR_Vuln@McAfee.com](mailto:ATR_Vuln@McAfee.com)
   - Domains: `mcafee.com`
   - Channels: email
   - HQ: United States. McAfee's threat research team documents a vulnerability disclosure process with a security contact.
@@ -3453,8 +3486,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@mcpbay.pro`
-  - security.txt: https://mcpbay.pro/.well-known/security.txt
+  - Contact: [support@mcpbay.pro](mailto:support@mcpbay.pro)
+  - [security.txt](https://mcpbay.pro/.well-known/security.txt)
   - Languages: EN/RU
   - Domains: `mcpbay.pro`
   - Channels: email, security_txt
@@ -3473,11 +3506,11 @@
 
   </details>
 
-- [Medium](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Medium](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@medium.com`
+  - Contact: [security@medium.com](mailto:security@medium.com)
   - Reward: Paid bounty
   - Domains: `help.medium.com`
   - Channels: email
@@ -3485,11 +3518,11 @@
 
   </details>
 
-- [Mega.co.nz](https://mega.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Mega.co.nz](https://mega.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugs@mega.co.nz`
+  - Contact: [bugs@mega.co.nz](mailto:bugs@mega.co.nz)
   - Reward: Paid bounty
   - Domains: `mega.co.nz`
   - Channels: email
@@ -3501,9 +3534,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@mention-me.com`
-  - security.txt: https://mention-me.com/.well-known/security.txt
-  - PGP: https://mention-me.com/keys/security.key
+  - Contact: [security@mention-me.com](mailto:security@mention-me.com)
+  - [security.txt](https://mention-me.com/.well-known/security.txt)
+  - [PGP](https://mention-me.com/keys/security.key)
   - Languages: EN
   - Domains: `mention-me.com`
   - Channels: email, security_txt
@@ -3511,11 +3544,11 @@
 
   </details>
 
-- [Meta (Meta Bug Bounty)](https://bugbounty.meta.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Meta (Meta Bug Bounty)](https://bugbounty.meta.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://bugbounty.meta.com/terms/
+  - [Policy](https://bugbounty.meta.com/terms/)
   - Safe harbor: Explicit
   - Safe harbor quote: "If Meta determines in its sole discretion that you have complied in all respects with these Meta Bug Bounty terms in reporting a security issue to Meta, we will not initiate a complaint to law enforcement or pursue a civil action against you, to include civil actions under the CFAA in connection with the research underlying your report and DMCA claims against you for circumventing the technological measures we have used to protect the applications in scope."
   - Recognition: CVE credit, Hall of Fame, Thank-you credit
@@ -3531,14 +3564,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://softwaresupport.softwaregrp.com/psrt
+  - [Submission](https://softwaresupport.softwaregrp.com/psrt)
   - Domains: `microfocus.com`
   - Channels: form
   - Micro Focus provides a security reporting channel for vulnerabilities in its enterprise software products.
 
   </details>
 
-- [Microsoft (MSRC Bounty)](https://www.microsoft.com/en-us/msrc/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Microsoft (MSRC Bounty)](https://www.microsoft.com/en-us/msrc/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -3553,7 +3586,7 @@
 
   </details>
 
-- [MicroStrategy](https://share.microstrategy.com/filedrop/vulnerabilityreporting) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [MicroStrategy](https://share.microstrategy.com/filedrop/vulnerabilityreporting) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3568,7 +3601,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://twitter.com/mid_as
+  - [Submission](https://twitter.com/mid_as)
   - Domains: `security.midas.network`
   - Channels: form
   - Midas is a crypto platform with a dedicated security reporting page. Listed in diodb as full safe harbor (unverified)
@@ -3579,7 +3612,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@mimecast.com`
+  - Contact: [disclosure@mimecast.com](mailto:disclosure@mimecast.com)
   - Domains: `mimecast.com`
   - Channels: email
   - HQ: United Kingdom. Mimecast publishes a responsible disclosure policy for its email security services. Listed in diodb as partial safe harbor (unverified)
@@ -3590,7 +3623,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsibledisclosure@mindbody.me`
+  - Contact: [responsibledisclosure@mindbody.me](mailto:responsibledisclosure@mindbody.me)
   - Domains: `company.mindbodyonline.com`
   - Channels: email
   - HQ: United States. Mindbody maintains a responsible disclosure policy for its wellness software platform.
@@ -3601,7 +3634,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@saymine.com`
+  - Contact: [support@saymine.com](mailto:support@saymine.com)
   - Domains: `saymine.com`
   - Channels: email
   - HQ: Israel. Mine runs a vulnerability disclosure page for its data privacy SaaS platform.
@@ -3612,7 +3645,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@mollie.com`
+  - Contact: [security@mollie.com](mailto:security@mollie.com)
   - Domains: `mollie.com`
   - Channels: email
   - HQ: Netherlands. Mollie publishes a responsible disclosure policy for its European payment platform.
@@ -3623,7 +3656,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@monarx.com`
+  - Contact: [security@monarx.com](mailto:security@monarx.com)
   - Domains: `monarx.com`, `monarx.io`
   - Channels: email
   - HQ: United States. Monarx documents responsible disclosure for its hosting security software in a support article. Listed in diodb as full safe harbor (unverified)
@@ -3634,14 +3667,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@mongodb.com`
+  - Contact: [security@mongodb.com](mailto:security@mongodb.com)
   - Domains: `mongodb.com`
   - Channels: email
   - HQ: United States. MongoDB publishes security and vulnerability reporting guidance for its database products. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Moodle HQ](https://moodle.org/mod/page/view.php?id=8722&lang=br) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
+- [Moodle HQ](https://moodle.org/mod/page/view.php?id=8722&lang=br) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit">
   <details>
   <summary>Additional information</summary>
 
@@ -3655,7 +3688,7 @@
 
   </details>
 
-- [Mozilla](https://www.mozilla.org/en-US/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Mozilla](https://www.mozilla.org/en-US/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3669,12 +3702,12 @@
 
   </details>
 
-- [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@mullvadvpn.net`
-  - PGP: https://mullvad.net/static/gpg/mullvadvpn-support-mail.asc
+  - Contact: [support@mullvadvpn.net](mailto:support@mullvadvpn.net)
+  - [PGP](https://mullvad.net/static/gpg/mullvadvpn-support-mail.asc)
   - Safe harbor: Explicit
   - Safe harbor quote: "Mullvad VPN will not pursue legal actions against security researchers that report bugs or vulnerabilities to us."
   - Recognition: Thank-you credit
@@ -3685,11 +3718,11 @@
 
   </details>
 
-- [Mural](https://www.mural.co/security/vdp) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Mural](https://www.mural.co/security/vdp) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@mural.co`
+  - Contact: [security@mural.co](mailto:security@mural.co)
   - Reward: Paid bounty
   - Domains: `mural.co`
   - Channels: email
@@ -3701,7 +3734,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulns@mx.com`
+  - Contact: [vulns@mx.com](mailto:vulns@mx.com)
   - Domains: `mx.com`
   - Channels: email
   - HQ: United States. MX is a fintech platform with a security policy covering vulnerability reports.
@@ -3712,14 +3745,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@myetherwallet.com`
+  - Contact: [security@myetherwallet.com](mailto:security@myetherwallet.com)
   - Domains: `myetherwallet.com`
   - Channels: email
   - HQ: United States. Crypto wallet provider with a dedicated security policy page.
 
   </details>
 
-- [N26](https://n26.com/en-eu/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+<a id="letter-n"></a>
+
+- [N26](https://n26.com/en-eu/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3737,7 +3772,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@nbx.com`
+  - Contact: [disclosure@nbx.com](mailto:disclosure@nbx.com)
   - Domains: `nbx.com`
   - Channels: email
   - HQ: Norway. NBX is a crypto exchange with a responsible disclosure policy on its support site. Listed in diodb as full safe harbor (unverified)
@@ -3748,20 +3783,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `PSIRT@netskope.com`
+  - Contact: [PSIRT@netskope.com](mailto:PSIRT@netskope.com)
   - Domains: `netskope.com`
   - Channels: email
   - HQ: United States. Netskope publishes a vulnerability disclosure policy for its cloud security products.
 
   </details>
 
-- [Nexthink](https://www.nexthink.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Nexthink](https://www.nexthink.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@nexthink.com`
-  - security.txt: https://nexthink.com/en/.well-known/security.txt
-  - PGP: https://www.nexthink.com/security-team.pub
+  - Contact: [responsible-disclosure@nexthink.com](mailto:responsible-disclosure@nexthink.com)
+  - [security.txt](https://nexthink.com/en/.well-known/security.txt)
+  - [PGP](https://www.nexthink.com/security-team.pub)
   - Safe harbor: Explicit
   - Languages: EN/FR/ES
   - Channels: email, security_txt
@@ -3769,7 +3804,7 @@
 
   </details>
 
-- [Nextiva](https://www.nextiva.com/security-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Nextiva](https://www.nextiva.com/security-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3796,7 +3831,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@gonitro.com`
+  - Contact: [security@gonitro.com](mailto:security@gonitro.com)
   - Domains: `gonitro.com`
   - Channels: email
   - US document productivity software company with a vulnerability bug bounty policy.
@@ -3807,14 +3842,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-alert@nokia.com`
+  - Contact: [security-alert@nokia.com](mailto:security-alert@nokia.com)
   - Domains: `nokia.com`
   - Channels: email
   - Finnish telecommunications equipment company with a responsible disclosure program.
 
   </details>
 
-- [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -3827,11 +3862,11 @@
 
   </details>
 
-- [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@makenotion.com`
+  - Contact: [security@makenotion.com](mailto:security@makenotion.com)
   - Reward: Paid bounty
   - Domains: `notion.so`
   - Channels: email
@@ -3843,18 +3878,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@novocure.com`
+  - Contact: [security@novocure.com](mailto:security@novocure.com)
   - Domains: `novocure.com`
   - Channels: email
   - Swiss-headquartered oncology medical device company with a vulnerability disclosure process.
 
   </details>
 
-- [NOWPayments](https://nowpayments.io/help/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [NOWPayments](https://nowpayments.io/help/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://nowpayments.io/contact-us
+  - [Submission](https://nowpayments.io/contact-us)
   - Reward: Paid bounty
   - Languages: EN
   - Domains: `nowpayments.io`
@@ -3867,14 +3902,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.nowsecure.com/contact/
+  - [Submission](https://www.nowsecure.com/contact/)
   - Domains: `nowsecure.com`
   - Channels: form
   - US mobile security company with a responsible disclosure policy.
 
   </details>
 
-- [Nozbe](https://nozbe.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Nozbe](https://nozbe.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -3888,11 +3923,11 @@
 
   </details>
 
-- [Nutro Cloud](https://www.nutro.cloud/security-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Nutro Cloud](https://www.nutro.cloud/security-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@7tteam.com`
+  - Contact: [security@7tteam.com](mailto:security@7tteam.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Good-faith researchers who follow these guidelines are fully protected. We will never pursue legal action against compliant research."
   - Recognition: CVE credit, Hall of Fame
@@ -3908,18 +3943,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@nutshell.com`
+  - Contact: [security@nutshell.com](mailto:security@nutshell.com)
   - Domains: `nutshell.com`
   - Channels: email
   - US CRM software company with a security page and a vulnerability contact.
 
   </details>
 
-- [NVIDIA](https://www.nvidia.com/en-us/product-security/report-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [NVIDIA](https://www.nvidia.com/en-us/product-security/report-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@nvidia.com`
+  - Contact: [psirt@nvidia.com](mailto:psirt@nvidia.com)
   - Safe harbor: Partial
   - Recognition: CVE credit, Thank-you credit
   - Languages: EN
@@ -3929,7 +3964,9 @@
 
   </details>
 
-- [OBS Studio / OBS Project](https://github.com/obsproject/obs-studio/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-o"></a>
+
+- [OBS Studio / OBS Project](https://github.com/obsproject/obs-studio/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -3953,7 +3990,7 @@
 
   </details>
 
-- [Octopus Deploy](https://octopus.com/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Octopus Deploy](https://octopus.com/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -3970,7 +4007,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@odoo.com`
+  - Contact: [security@odoo.com](mailto:security@odoo.com)
   - Domains: `odoo.com`
   - Channels: email
   - HQ: Belgium. Business ERP SaaS with a security report page. Listed in diodb as full safe harbor (unverified)
@@ -3981,18 +4018,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@okcupid.com`
+  - Contact: [security@okcupid.com](mailto:security@okcupid.com)
   - Domains: `okcupid.com`
   - Channels: email
   - HQ: United States. OkCupid is a global dating platform owned by Match Group that publishes this security page.
 
   </details>
 
-- [Olark](https://www.olark.com/help/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Olark](https://www.olark.com/help/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support+security@olark.com`
+  - Contact: [support+security@olark.com](mailto:support+security@olark.com)
   - Recognition: Swag
   - Reward: Paid bounty
   - Domains: `olark.com`
@@ -4005,14 +4042,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ondeck.com`
+  - Contact: [security@ondeck.com](mailto:security@ondeck.com)
   - Domains: `ondeck.com`
   - Channels: email
   - HQ: United States. Small business fintech lending platform.
 
   </details>
 
-- [One Acre Fund](https://oneacrefund.org/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [One Acre Fund](https://oneacrefund.org/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -4029,18 +4066,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://support.oneidentity.com/contact-us/report-security-vulnerability
+  - [Submission](https://support.oneidentity.com/contact-us/report-security-vulnerability)
   - Domains: `support.oneidentity.com`
   - Channels: form
   - HQ: United States. Identity and access management software vendor.
 
   </details>
 
-- [One Plus](https://security.oneplus.com/noticedetails.html?noticeId=20191565338585128) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [One Plus](https://security.oneplus.com/noticedetails.html?noticeId=20191565338585128) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://security.oneplus.com/add.html
+  - [Submission](https://security.oneplus.com/add.html)
   - Recognition: Swag
   - Reward: Paid bounty
   - Domains: `security.oneplus.com`
@@ -4053,7 +4090,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@onelogin.com`
+  - Contact: [security@onelogin.com](mailto:security@onelogin.com)
   - Domains: `onelogin.com`
   - Channels: email
   - HQ: United States. Identity and access management SaaS provider.
@@ -4064,18 +4101,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@onepagecrm.com`
+  - Contact: [support@onepagecrm.com](mailto:support@onepagecrm.com)
   - Domains: `onepagecrm.com`
   - Channels: email
   - HQ: Ireland. Small business CRM SaaS platform.
 
   </details>
 
-- [Onfo](https://onfo.zendesk.com/hc/en-us/articles/360025769031-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Onfo](https://onfo.zendesk.com/hc/en-us/articles/360025769031-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `drew@onfocoin.com`
+  - Contact: [drew@onfocoin.com](mailto:drew@onfocoin.com)
   - Reward: Paid bounty
   - Domains: `onfocoin.com`
   - Channels: email
@@ -4083,7 +4120,7 @@
 
   </details>
 
-- [Open Source POS](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
+- [Open Source POS](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit">
   <details>
   <summary>Additional information</summary>
 
@@ -4099,7 +4136,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.opentext.com/about/contact-us/contact-opentext
+  - [Submission](https://www.opentext.com/about/contact-us/contact-opentext)
   - Domains: `opentext.com`
   - Channels: form
   - HQ: Canada. Enterprise information management and cloud software vendor.
@@ -4120,14 +4157,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@opslevel.com`
+  - Contact: [security@opslevel.com](mailto:security@opslevel.com)
   - Domains: `opslevel.com`
   - Channels: email
   - HQ: United States. Developer tools SaaS for service catalogs. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Oracle](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Oracle](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4140,11 +4177,11 @@
 
   </details>
 
-- [Orange Cyberdefense Vulnerability Disclosure Policy](https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Orange Cyberdefense Vulnerability Disclosure Policy](https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@orangecyberdefense.com`
+  - Contact: [vulnerability@orangecyberdefense.com](mailto:vulnerability@orangecyberdefense.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "We are committed to not pursuing legal action against researchers who adhere to the principles of this policy and act in good faith to improve the security of our systems."
   - Recognition: Thank-you credit
@@ -4159,14 +4196,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: http://web.orionhealth.com/General-Enquiries-Form-US.html
+  - [Submission](http://web.orionhealth.com/General-Enquiries-Form-US.html)
   - Domains: `orionhealth.com`
   - Channels: form
   - HQ: New Zealand. Global healthcare software and SaaS provider.
 
   </details>
 
-- [Oro Inc.](https://oroinc.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Oro Inc.](https://oroinc.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4182,29 +4219,31 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@outpost24.com`
+  - Contact: [security@outpost24.com](mailto:security@outpost24.com)
   - Domains: `outpost24.com`
   - Channels: email
   - HQ: Sweden. Cybersecurity SaaS and threat intelligence vendor. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
+<a id="letter-p"></a>
+
 - [Pagerduty](https://www.pagerduty.com/security/disclosure/)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pagerduty.com`
+  - Contact: [security@pagerduty.com](mailto:security@pagerduty.com)
   - Domains: `pagerduty.com`
   - Channels: email
   - HQ: United States. PagerDuty is a global SaaS incident management platform that runs this disclosure program.
 
   </details>
 
-- [Palantir](https://www.palantir.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Palantir](https://www.palantir.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cirt@palantir.com`
+  - Contact: [cirt@palantir.com](mailto:cirt@palantir.com)
   - Reward: Paid bounty
   - Domains: `palantir.com`
   - Channels: email
@@ -4212,12 +4251,12 @@
 
   </details>
 
-- [Panic Inc.](https://help.panic.com/general/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Panic Inc.](https://help.panic.com/general/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - security.txt: https://panic.com/.well-known/security.txt
-  - PGP: https://panic.com/.well-known/panic-public.asc
+  - [security.txt](https://panic.com/.well-known/security.txt)
+  - [PGP](https://panic.com/.well-known/panic-public.asc)
   - Safe harbor: Explicit
   - Languages: EN
   - Domains: `panic.com`
@@ -4226,11 +4265,11 @@
 
   </details>
 
-- [Parabol](https://www.parabol.co/security-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Parabol](https://www.parabol.co/security-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.parabol.co/contact?hsCtaTracking=e7fec906-9ba2-482f-855e-364e58b9f452%7C49e2f596-5bd3-4ad6-9a20-1e1aa8056dbf
+  - [Submission](https://www.parabol.co/contact?hsCtaTracking=e7fec906-9ba2-482f-855e-364e58b9f452%7C49e2f596-5bd3-4ad6-9a20-1e1aa8056dbf)
   - Reward: Paid bounty
   - Domains: `parabol.co`
   - Channels: form
@@ -4238,11 +4277,11 @@
 
   </details>
 
-- [Parity Technologies](https://www.parity.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Parity Technologies](https://www.parity.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@parity.io`
+  - Contact: [bugbounty@parity.io](mailto:bugbounty@parity.io)
   - Reward: Paid bounty
   - Domains: `parity.io`
   - Channels: email
@@ -4254,7 +4293,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@particle.io`
+  - Contact: [security@particle.io](mailto:security@particle.io)
   - Domains: `particle.io`
   - Channels: email
   - Particle, a US IoT platform company headquartered in San Francisco, publishes this responsible disclosure policy.
@@ -4265,7 +4304,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `report-vulnerability@patchstack.com`
+  - Contact: [report-vulnerability@patchstack.com](mailto:report-vulnerability@patchstack.com)
   - Languages: EN
   - Domains: `patchstack.com`
   - Channels: email
@@ -4277,9 +4316,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@payhawk.com`
-  - security.txt: https://payhawk.com/security.txt
-  - PGP: https://keybase.io/payhawk/pgp_keys.asc
+  - Contact: [security@payhawk.com](mailto:security@payhawk.com)
+  - [security.txt](https://payhawk.com/security.txt)
+  - [PGP](https://keybase.io/payhawk/pgp_keys.asc)
   - Domains: `payhawk.com`
   - Channels: email, security_txt
   - Payhawk is a Bulgarian spend-management fintech with a security disclosure page.
@@ -4290,7 +4329,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pega.com`
+  - Contact: [security@pega.com](mailto:security@pega.com)
   - Domains: `pega.com`
   - Channels: email
   - HQ: United States. Pega is a multinational SaaS provider with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -4311,14 +4350,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pexip.com`
+  - Contact: [security@pexip.com](mailto:security@pexip.com)
   - Domains: `pexip.com`
   - Channels: email
   - HQ: Norway. Pexip is a multinational video conferencing SaaS provider with a vulnerability disclosure page.
 
   </details>
 
-- [Picky Assist](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Picky Assist](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -4331,11 +4370,11 @@
 
   </details>
 
-- [Ping](https://www.pingidentity.com/en/company/security-at-ping-identity.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ping](https://www.pingidentity.com/en/company/security-at-ping-identity.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://support.pingidentity.com/s/security-vulnerability
+  - [Submission](https://support.pingidentity.com/s/security-vulnerability)
   - Reward: Paid bounty
   - Domains: `pingidentity.com`
   - Channels: form
@@ -4347,18 +4386,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@platform161.com`
+  - Contact: [support@platform161.com](mailto:support@platform161.com)
   - Domains: `platform161.com`
   - Channels: email
   - HQ: Netherlands. Platform161 is an adtech company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Plausible Analytics](https://plausible.io) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Plausible Analytics](https://plausible.io) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@plausible.io`
+  - Contact: [security@plausible.io](mailto:security@plausible.io)
   - Safe harbor: Explicit
   - Safe harbor quote: "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you (plausible.io/vulnerability-disclosure-program)."
   - Languages: EN
@@ -4368,12 +4407,12 @@
 
   </details>
 
-- [Pleo](https://www.pleo.io/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Pleo](https://www.pleo.io/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-vd@pleo.io`
-  - security.txt: https://www.pleo.io/.well-known/security.txt
+  - Contact: [security-vd@pleo.io](mailto:security-vd@pleo.io)
+  - [security.txt](https://www.pleo.io/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
   - Languages: EN
@@ -4387,19 +4426,19 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@plex.tv`
+  - Contact: [security@plex.tv](mailto:security@plex.tv)
   - Domains: `support.plex.tv`
   - Channels: email
   - HQ: United States. Plex runs a media streaming platform and publishes a support article on reporting security issues.
 
   </details>
 
-- [Poki](https://poki.com/en/c/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Poki](https://poki.com/en/c/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@poki.com`
-  - security.txt: https://poki.com/.well-known/security.txt
+  - Contact: [security@poki.com](mailto:security@poki.com)
+  - [security.txt](https://poki.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action against individuals who follow the aforementioned guidelines."
   - Languages: EN
@@ -4409,7 +4448,7 @@
 
   </details>
 
-- [Porkbun](https://porkbun.com/products/bug_bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Porkbun](https://porkbun.com/products/bug_bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4426,18 +4465,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@postman.com`
+  - Contact: [security@postman.com](mailto:security@postman.com)
   - Domains: `postman.com`
   - Channels: email
   - HQ: United States. Postman is an API development platform with a vulnerability reporting page for researchers.
 
   </details>
 
-- [Postmark](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Postmark](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://wildbit.wufoo.com/forms/wildbit-security-response/
+  - [Submission](https://wildbit.wufoo.com/forms/wildbit-security-response/)
   - Recognition: Swag
   - Domains: `postmarkapp.com`
   - Channels: form
@@ -4449,20 +4488,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.powerschool.com/security/responsible-disclosure-program-report/
+  - [Submission](https://www.powerschool.com/security/responsible-disclosure-program-report/)
   - Domains: `powerschool.com`
   - Channels: form
   - HQ: United States. PowerSchool is an education technology provider with a responsible disclosure program. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Precisely](https://support.precisely.com/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Precisely](https://support.precisely.com/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability.disclosure@precisely.com`
-  - security.txt: https://precisely.com/.well-known/security.txt
-  - PGP: https://precisely.com/.well-known/public-PGP-key.txt
+  - Contact: [vulnerability.disclosure@precisely.com](mailto:vulnerability.disclosure@precisely.com)
+  - [security.txt](https://precisely.com/.well-known/security.txt)
+  - [PGP](https://precisely.com/.well-known/public-PGP-key.txt)
   - Safe harbor: Explicit
   - Languages: EN
   - Channels: email, security_txt
@@ -4470,11 +4509,11 @@
 
   </details>
 
-- [Prezi](https://bugbounty.prezi.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Prezi](https://bugbounty.prezi.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@infogr.am`
+  - Contact: [security@infogr.am](mailto:security@infogr.am)
   - Reward: Paid bounty
   - Domains: `bugbounty.prezi.com`
   - Channels: email
@@ -4482,11 +4521,11 @@
 
   </details>
 
-- [Privacy.com](https://www.privacy.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Privacy.com](https://www.privacy.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vdp@privacy.com`
+  - Contact: [vdp@privacy.com](mailto:vdp@privacy.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Extend Safe Harbor for your vulnerability research that is related to this policy."
   - Languages: EN
@@ -4496,12 +4535,12 @@
 
   </details>
 
-- [Procter & Gamble (P&G)](https://vdp.pg.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Procter & Gamble (P&G)](https://vdp.pg.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vdp@shared.pg.com`
-  - security.txt: https://pg.com/.well-known/security.txt
+  - Contact: [vdp@shared.pg.com](mailto:vdp@shared.pg.com)
+  - [security.txt](https://pg.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Authorized concerning any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
   - Languages: EN
@@ -4511,11 +4550,11 @@
 
   </details>
 
-- [Productboard](https://www.productboard.com/product/security/#application-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Productboard](https://www.productboard.com/product/security/#application-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - security.txt: https://www.productboard.com/.well-known/security.txt
+  - [security.txt](https://www.productboard.com/.well-known/security.txt)
   - Reward: Paid bounty
   - Languages: EN
   - Domains: `productboard.com`
@@ -4528,18 +4567,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@proofpoint.com`
+  - Contact: [security@proofpoint.com](mailto:security@proofpoint.com)
   - Domains: `proofpoint.com`
   - Channels: email
   - HQ: United States. Proofpoint is an email security company with a published security and vulnerability disclosure page.
 
   </details>
 
-- [Protectstar](https://www.protectstar.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Protectstar](https://www.protectstar.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@protectstar.com`
+  - Contact: [security@protectstar.com](mailto:security@protectstar.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you conduct security research in good faith, within this policy, and exclusively on assets explicitly listed as in scope or confirmed by us in writing, we consider that research authorized. Protectstar will not initiate or support legal action for such research to the extent the claims are within our control."
   - Recognition: CVE credit, Hall of Fame
@@ -4550,7 +4589,7 @@
 
   </details>
 
-- [Proton VPN](https://protonvpn.com/blog/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Proton VPN](https://protonvpn.com/blog/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4562,11 +4601,11 @@
 
   </details>
 
-- [ProtonMail](https://protonmail.com/blog/responsible-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [ProtonMail](https://protonmail.com/blog/responsible-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@protonmail.com`
+  - Contact: [security@protonmail.com](mailto:security@protonmail.com)
   - Reward: Paid bounty
   - Domains: `protonmail.com`
   - Channels: email
@@ -4578,7 +4617,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cvd@ptc.com`
+  - Contact: [cvd@ptc.com](mailto:cvd@ptc.com)
   - Domains: `ptc.com`
   - Channels: email
   - PTC, a US industrial software company headquartered in Boston, publishes this coordinated vulnerability disclosure policy.
@@ -4589,14 +4628,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@puppetlabs.com`
+  - Contact: [security@puppetlabs.com](mailto:security@puppetlabs.com)
   - Domains: `puppet.com`
   - Channels: email
   - HQ: United States. Puppet is an infrastructure automation software company with a responsible disclosure policy.
 
   </details>
 
-- [PureVPN](https://www.purevpn.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PureVPN](https://www.purevpn.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4612,7 +4651,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@purple.ai`
+  - Contact: [security@purple.ai](mailto:security@purple.ai)
   - Domains: `purple.ai`
   - Channels: email
   - HQ: United Kingdom. Purple is a WiFi analytics and marketing platform with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -4623,7 +4662,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@wingify.com`
+  - Contact: [security@wingify.com](mailto:security@wingify.com)
   - Domains: `pushcrew.com`
   - Channels: email
   - Marketing SaaS product of India-based Wingify with a responsible disclosure policy.
@@ -4634,7 +4673,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://pushpushgo.com/en/pages/bug-bounty/
+  - [Submission](https://pushpushgo.com/en/pages/bug-bounty/)
   - Domains: `pushpushgo.com`
   - Channels: form
   - HQ: Poland. PushPushGo is a web push notification platform with a published bug bounty page. Listed in diodb as partial safe harbor (unverified)
@@ -4645,14 +4684,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pyrus.com`
+  - Contact: [security@pyrus.com](mailto:security@pyrus.com)
   - Domains: `pyrus.com`
   - Channels: email
   - HQ: United States. Pyrus is a business collaboration and email SaaS with a vulnerability reporting page.
 
   </details>
 
-- [Qantas Group VDP](https://www.qantas.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+<a id="letter-q"></a>
+
+- [Qantas Group VDP](https://www.qantas.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4668,8 +4709,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@qoria.com`
-  - security.txt: https://www.qoria.com/hubfs/.well-known/security.txt
+  - Contact: [security@qoria.com](mailto:security@qoria.com)
+  - [security.txt](https://www.qoria.com/hubfs/.well-known/security.txt)
   - Languages: EN
   - Domains: `qoria.com`
   - Channels: email, form, security_txt
@@ -4681,7 +4722,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `platform-security@qualtrics.com`
+  - Contact: [platform-security@qualtrics.com](mailto:platform-security@qualtrics.com)
   - Domains: `qualtrics.com`
   - Channels: email
   - HQ: United States. Experience management platform with a dedicated vulnerability disclosure page.
@@ -4692,18 +4733,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugreport@qualys.com`
+  - Contact: [bugreport@qualys.com](mailto:bugreport@qualys.com)
   - Domains: `qualys.com`
   - Channels: email
   - HQ: United States. Cloud security vendor publishing a responsible disclosure policy.
 
   </details>
 
-- [QuantStamp](https://quantstamp.com/legal/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [QuantStamp](https://quantstamp.com/legal/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@quantstamp.com`
+  - Contact: [security@quantstamp.com](mailto:security@quantstamp.com)
   - Reward: Paid bounty
   - Domains: `quantstamp.com`
   - Channels: email
@@ -4721,11 +4762,13 @@
 
   </details>
 
+<a id="letter-r"></a>
+
 - [Rackspace](http://www.rackspace.com/information/legal/rsdp)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@rackspace.com`
+  - Contact: [security@rackspace.com](mailto:security@rackspace.com)
   - Domains: `rackspace.com`
   - Channels: email
   - HQ: United States. Managed cloud provider with a responsible disclosure policy.
@@ -4746,18 +4789,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@Rainfocus.com`
+  - Contact: [security@Rainfocus.com](mailto:security@Rainfocus.com)
   - Domains: `rainfocus.com`
   - Channels: email
   - HQ: United States. Event management SaaS platform with a vulnerability disclosure policy.
 
   </details>
 
-- [Range](https://www.range.co/security/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Range](https://www.range.co/security/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@range.co`
+  - Contact: [security@range.co](mailto:security@range.co)
   - Reward: Paid bounty
   - Domains: `range.co`
   - Channels: email
@@ -4769,7 +4812,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@rangeme.com`
+  - Contact: [security@rangeme.com](mailto:security@rangeme.com)
   - Languages: EN
   - Domains: `rangeme.com`
   - Channels: email
@@ -4787,7 +4830,7 @@
 
   </details>
 
-- [Razer](https://www.razer.com/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Razer](https://www.razer.com/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -4800,11 +4843,11 @@
 
   </details>
 
-- [Razorpay](https://razorpay.com/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Razorpay](https://razorpay.com/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@razorpay.com`
+  - Contact: [security@razorpay.com](mailto:security@razorpay.com)
   - Recognition: Swag
   - Domains: `razorpay.com`
   - Channels: email
@@ -4816,7 +4859,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info+security@realpython.com`
+  - Contact: [info+security@realpython.com](mailto:info+security@realpython.com)
   - Domains: `realpython.com`
   - Channels: email
   - Canada-based online Python education platform with a dedicated security page.
@@ -4827,18 +4870,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec@reclaim.ai`
+  - Contact: [infosec@reclaim.ai](mailto:infosec@reclaim.ai)
   - Domains: `reclaim.ai`
   - Channels: email, form
   - HQ: United States. Reclaim.ai is a SaaS scheduling assistant with a responsible disclosure page.
 
   </details>
 
-- [Recorded Future](https://www.recordedfuture.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Recorded Future](https://www.recordedfuture.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@recordedfuture.com`
+  - Contact: [security@recordedfuture.com](mailto:security@recordedfuture.com)
   - Recognition: Swag
   - Domains: `recordedfuture.com`
   - Channels: email
@@ -4860,7 +4903,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerabilities@recruitee.com`
+  - Contact: [vulnerabilities@recruitee.com](mailto:vulnerabilities@recruitee.com)
   - Domains: `recruitee.com`
   - Channels: email
   - HQ: Netherlands. Recruitee is an HR recruiting SaaS platform with a vulnerability disclosure page.
@@ -4881,7 +4924,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://help.redbubble.com/hc/en-us/requests/new?ticket_form_id=16465
+  - [Submission](https://help.redbubble.com/hc/en-us/requests/new?ticket_form_id=16465)
   - Domains: `help.redbubble.com`
   - Channels: form
   - HQ: Australia. Redbubble is a global online marketplace for artist-designed products with a security vulnerability reporting article.
@@ -4892,7 +4935,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@reddit.com`
+  - Contact: [security@reddit.com](mailto:security@reddit.com)
   - Domains: `code.reddit.com`
   - Channels: email
   - HQ: United States. Reddit is a global social platform with a whitehat disclosure wiki page.
@@ -4903,18 +4946,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@redstor.com`
+  - Contact: [security@redstor.com](mailto:security@redstor.com)
   - Domains: `redstor.com`
   - Channels: email
   - HQ: United Kingdom. Redstor is a cloud data backup SaaS provider with a vulnerability disclosure policy.
 
   </details>
 
-- [Reedsy](https://reedsy.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Reedsy](https://reedsy.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@reedsy.com`
+  - Contact: [security@reedsy.com](mailto:security@reedsy.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you follow this policy, we will treat your research as authorized and will not initiate legal action or revoke access solely because you made a good-faith report."
   - Reward: Paid bounty (Published reward tiers: $10 (low), $25 (medium), $50 (high), and $100 (critical); final rewards depend on severity, impact, reproducibility, report quality, and whether the issue was previously known.)
@@ -4929,18 +4972,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@relaso.com`
+  - Contact: [security@relaso.com](mailto:security@relaso.com)
   - Domains: `relaso.com`
   - Channels: email
   - Relaso is a cloud CRM SaaS platform with a disclosure page and security@ contact; listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Remitano](https://security.remitano.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Remitano](https://security.remitano.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@remitano.com`
+  - Contact: [support@remitano.com](mailto:support@remitano.com)
   - Reward: Paid bounty
   - Domains: `security.remitano.com`
   - Channels: email
@@ -4952,7 +4995,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@repl.it`
+  - Contact: [security@repl.it](mailto:security@repl.it)
   - Domains: `docs.repl.it`
   - Channels: email
   - HQ: United States. Replit is a global developer platform that publishes security guidance for its documentation site. Listed in diodb as partial safe harbor (unverified)
@@ -4963,18 +5006,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@replicated.com`
+  - Contact: [security@replicated.com](mailto:security@replicated.com)
   - Domains: `replicated.com`
   - Channels: email
   - HQ: United States. Software delivery platform with a security disclosure page. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [reportgarden](https://reportgarden.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [reportgarden](https://reportgarden.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `devops@reportgarden.com`
+  - Contact: [devops@reportgarden.com](mailto:devops@reportgarden.com)
   - Reward: Paid bounty
   - Domains: `reportgarden.com`
   - Channels: email
@@ -4982,11 +5025,11 @@
 
   </details>
 
-- [Research Gate](https://www.researchgate.net/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Research Gate](https://www.researchgate.net/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.researchgate.net/contact
+  - [Submission](https://www.researchgate.net/contact)
   - Reward: Paid bounty
   - Domains: `explore.researchgate.net`
   - Channels: form
@@ -5014,11 +5057,11 @@
 
   </details>
 
-- [Ribose](https://www.ribose.com/cve-policy/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Ribose](https://www.ribose.com/cve-policy/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.ribose.com/feedback/security
+  - [Submission](https://www.ribose.com/feedback/security)
   - Recognition: Swag
   - Domains: `ribose.com`
   - Channels: form
@@ -5026,11 +5069,11 @@
 
   </details>
 
-- [Ricoh](https://www.ricoh.com/sustainability/governance/security/products) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ricoh](https://www.ricoh.com/sustainability/governance/security/products) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.ricoh.ca/en/support-and-download/contact-us
+  - [Submission](https://www.ricoh.ca/en/support-and-download/contact-us)
   - Reward: Paid bounty
   - Domains: `ricoh.ca`
   - Channels: form
@@ -5042,18 +5085,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ripe.net`
+  - Contact: [security@ripe.net](mailto:security@ripe.net)
   - Domains: `ripe.net`
   - Channels: email
   - Netherlands-based regional internet registry with a responsible disclosure policy.
 
   </details>
 
-- [Ripple](https://ripple.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ripple](https://ripple.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugs@ripple.com`
+  - Contact: [bugs@ripple.com](mailto:bugs@ripple.com)
   - Reward: Paid bounty
   - Domains: `ripple.com`
   - Channels: email
@@ -5065,18 +5108,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@riskalyze.com`
+  - Contact: [security@riskalyze.com](mailto:security@riskalyze.com)
   - Domains: `riskalyze.com`
   - Channels: email
   - HQ: United States. Fintech risk assessment platform with a security response page.
 
   </details>
 
-- [Roadie](https://roadie.io/security/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Roadie](https://roadie.io/security/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@roadie.io`
+  - Contact: [security@roadie.io](mailto:security@roadie.io)
   - Recognition: Swag
   - Languages: EN
   - Domains: `roadie.io`
@@ -5085,7 +5128,7 @@
 
   </details>
 
-- [Rocket.Chat](https://developer.rocket.chat/docs/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (partial)
+- [Rocket.Chat](https://developer.rocket.chat/docs/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5100,11 +5143,11 @@
 
   </details>
 
-- [rockset](https://rockset.com/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [rockset](https://rockset.com/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `whitehat@rockset.com`
+  - Contact: [whitehat@rockset.com](mailto:whitehat@rockset.com)
   - Reward: Paid bounty
   - Domains: `rockset.com`
   - Channels: email
@@ -5116,18 +5159,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@rollbar.com`
+  - Contact: [security@rollbar.com](mailto:security@rollbar.com)
   - Domains: `docs.rollbar.com`
   - Channels: email
   - HQ: United States. Developer error monitoring platform with a responsible disclosure policy.
 
   </details>
 
-- [Rynoh](https://rynoh.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Rynoh](https://rynoh.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@rynoh.com`
+  - Contact: [security@rynoh.com](mailto:security@rynoh.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Rynoh will not pursue civil or criminal action against researchers who make a good-faith effort to follow this policy."
   - Recognition: Hall of Fame
@@ -5138,18 +5181,20 @@
 
   </details>
 
+<a id="letter-s"></a>
+
 - [Salesflare](https://salesflare.com/vdp)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@salesflare.com`
+  - Contact: [security@salesflare.com](mailto:security@salesflare.com)
   - Domains: `salesflare.com`
   - Channels: email
   - HQ: Belgium. CRM SaaS with a dedicated vulnerability disclosure page. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Salesforce](https://security.salesforce.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Salesforce](https://security.salesforce.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -5167,7 +5212,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vdp@salesloft.com`
+  - Contact: [vdp@salesloft.com](mailto:vdp@salesloft.com)
   - Domains: `salesloft.com`
   - Channels: email
   - HQ: United States. Sales engagement SaaS with a vulnerability disclosure program page. Listed in diodb as full safe harbor (unverified)
@@ -5178,7 +5223,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@liid.com`
+  - Contact: [support@liid.com](mailto:support@liid.com)
   - Domains: `salestrail.io`
   - Channels: email
   - Call tracking SaaS with a dedicated vulnerability page and a support contact.
@@ -5195,7 +5240,7 @@
 
   </details>
 
-- [Samsung Mobile Security Rewards Program](https://security.samsungmobile.com/rewardsProgram.smsb) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [Samsung Mobile Security Rewards Program](https://security.samsungmobile.com/rewardsProgram.smsb) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5213,14 +5258,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sanity.io`
+  - Contact: [security@sanity.io](mailto:security@sanity.io)
   - Domains: `sanity.io`
   - Channels: email
   - Headless CMS platform with a dedicated security page and security contact.
 
   </details>
 
-- [SAP (Security Issue Management)](https://www.sap.com/about/trust-center/security/incident-management.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [SAP (Security Issue Management)](https://www.sap.com/about/trust-center/security/incident-management.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5232,7 +5277,7 @@
 
   </details>
 
-- [SAS - Scandinavian Airlines](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [SAS - Scandinavian Airlines](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -5250,7 +5295,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@scaleft.com`
+  - Contact: [security@scaleft.com](mailto:security@scaleft.com)
   - Domains: `scaleft.com`
   - Channels: email
   - HQ: United States. Zero trust access SaaS with a company security page and security contact.
@@ -5261,18 +5306,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.se.com/ww/en/work/support/cybersecurity/report-a-vulnerability.jsp
+  - [Submission](https://www.se.com/ww/en/work/support/cybersecurity/report-a-vulnerability.jsp)
   - Domains: `se.com`
   - Channels: form
   - French industrial automation and energy company with a formal vulnerability disclosure policy.
 
   </details>
 
-- [Scraping Hub](https://scrapinghub.com/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Scraping Hub](https://scrapinghub.com/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bughunt@scrapinghub.com`
+  - Contact: [bughunt@scrapinghub.com](mailto:bughunt@scrapinghub.com)
   - Reward: Paid bounty
   - Domains: `scrapinghub.com`
   - Channels: email
@@ -5280,13 +5325,13 @@
 
   </details>
 
-- [Screenly](https://www.screenly.io/security/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Screenly](https://www.screenly.io/security/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-advisory@screenly.io`
-  - Submission: https://www.screenly.io/security/report-a-vulnerability/
-  - security.txt: https://www.screenly.io/.well-known/security.txt
+  - Contact: [security-advisory@screenly.io](mailto:security-advisory@screenly.io)
+  - [Submission](https://www.screenly.io/security/report-a-vulnerability/)
+  - [security.txt](https://www.screenly.io/.well-known/security.txt)
   - Safe harbor: Explicit
   - Languages: EN
   - Channels: email, security_txt
@@ -5298,7 +5343,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@scroll.com`
+  - Contact: [security@scroll.com](mailto:security@scroll.com)
   - Domains: `scroll.help`
   - Channels: email
   - Consumer subscription service whose help article covers its responsible disclosure program.
@@ -5309,7 +5354,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@secrethub.io`
+  - Contact: [security@secrethub.io](mailto:security@secrethub.io)
   - Domains: `secrethub.io`
   - Channels: email
   - HQ: Netherlands. Developer secrets-management service with a responsible disclosure page.
@@ -5320,7 +5365,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible.disclosure@securitas.com`
+  - Contact: [responsible.disclosure@securitas.com](mailto:responsible.disclosure@securitas.com)
   - Domains: `securitas.com`
   - Channels: email
   - Global security services company headquartered in Stockholm, Sweden.
@@ -5331,7 +5376,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@securiti.ai`
+  - Contact: [security@securiti.ai](mailto:security@securiti.ai)
   - Domains: `securiti.ai`
   - Channels: email
   - HQ: United States. Data security SaaS platform with a security page and disclosure contact.
@@ -5342,14 +5387,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://docs.sellfy.com/contact
+  - [Submission](https://docs.sellfy.com/contact)
   - Domains: `sellfy.com`
   - Channels: form
   - HQ: Latvia. E-commerce SaaS platform with a security page for vulnerability reports.
 
   </details>
 
-- [Sendcloud](https://www.sendcloud.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Sendcloud](https://www.sendcloud.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -5363,11 +5408,11 @@
 
   </details>
 
-- [SendSafely](https://www.sendsafely.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SendSafely](https://www.sendsafely.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.sendsafely.com/security/bug-report
+  - [Submission](https://www.sendsafely.com/security/bug-report)
   - Reward: Paid bounty
   - Domains: `sendsafely.com`
   - Channels: form
@@ -5375,11 +5420,11 @@
 
   </details>
 
-- [SendX](https://www.sendx.io/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [SendX](https://www.sendx.io/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sendx.io`
+  - Contact: [security@sendx.io](mailto:security@sendx.io)
   - Safe harbor: Explicit
   - Recognition: Thank-you credit
   - Reward: Discretionary reward
@@ -5393,7 +5438,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sentry.io`
+  - Contact: [security@sentry.io](mailto:security@sentry.io)
   - Domains: `sentry.io`
   - Channels: email
   - HQ: United States. Developer error-monitoring platform with a security page covering vulnerability reports.
@@ -5404,7 +5449,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@service-now.com`
+  - Contact: [disclosure@service-now.com](mailto:disclosure@service-now.com)
   - Domains: `servicenow.com`
   - Channels: email
   - HQ: United States. Enterprise SaaS workflow platform with a responsible disclosure policy.
@@ -5415,7 +5460,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugreport@sharktech.net`
+  - Contact: [bugreport@sharktech.net](mailto:bugreport@sharktech.net)
   - Domains: `sharktech.net`
   - Channels: email
   - HQ: United States. Hosting and cloud infrastructure provider with a responsible disclosure policy.
@@ -5426,14 +5471,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@shiftcrypto.ch`
+  - Contact: [security@shiftcrypto.ch](mailto:security@shiftcrypto.ch)
   - Domains: `shiftcrypto.ch`
   - Channels: email
   - Swiss Bitcoin hardware wallet maker with a published bug bounty policy.
 
   </details>
 
-- [Shout Me Crunch (country to verify)](https://www.shoutmecrunch.com/security-hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Shout Me Crunch (country to verify)](https://www.shoutmecrunch.com/security-hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -5449,7 +5494,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sidefx.com`
+  - Contact: [security@sidefx.com](mailto:security@sidefx.com)
   - Domains: `sidefx.com`
   - Channels: email
   - HQ: Canada. 3D animation software developer with a responsible disclosure program. Listed in diodb as partial safe harbor (unverified)
@@ -5460,7 +5505,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@signal.org`
+  - Contact: [security@signal.org](mailto:security@signal.org)
   - Domains: `support.signal.org`
   - Channels: email
   - HQ: United States. Encrypted messaging service with an open-source codebase and a vulnerability reporting article.
@@ -5471,7 +5516,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@Signup.com`
+  - Contact: [security@Signup.com](mailto:security@Signup.com)
   - Domains: `signup.com`
   - Channels: email
   - HQ: United States. Online signup and scheduling platform with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
@@ -5482,7 +5527,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@simplerisk.com`
+  - Contact: [security@simplerisk.com](mailto:security@simplerisk.com)
   - Domains: `simplerisk.com`
   - Channels: email
   - HQ: United States. Risk management software provider with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
@@ -5493,14 +5538,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@siteground.com`
+  - Contact: [responsible-disclosure@siteground.com](mailto:responsible-disclosure@siteground.com)
   - Domains: `siteground.com`
   - Channels: email
   - HQ: Bulgaria. Web hosting provider publishing a responsible disclosure policy with a dedicated security contact. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Sketch](https://www.sketch.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Sketch](https://www.sketch.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -5518,18 +5563,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec@skuid.com`
+  - Contact: [infosec@skuid.com](mailto:infosec@skuid.com)
   - Domains: `skuidify.com`
   - Channels: email
   - HQ: United States. Low-code application platform publishing a security page for vulnerability reports.
 
   </details>
 
-- [Smartling](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Smartling](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `itsec@smartling.com`
+  - Contact: [itsec@smartling.com](mailto:itsec@smartling.com)
   - Reward: Paid bounty
   - Domains: `help.smartling.com`
   - Channels: email
@@ -5537,7 +5582,7 @@
 
   </details>
 
-- [Smokescreen](https://www.smokescreen.io/responsible-disclosure-policy/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Smokescreen](https://www.smokescreen.io/responsible-disclosure-policy/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -5549,11 +5594,11 @@
 
   </details>
 
-- [Snyk](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Snyk](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `report@snyk.io`
+  - Contact: [report@snyk.io](mailto:report@snyk.io)
   - Reward: Paid bounty
   - Domains: `snyk.io`
   - Channels: email
@@ -5565,7 +5610,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sociality.io`
+  - Contact: [security@sociality.io](mailto:security@sociality.io)
   - Domains: `sociality.io`
   - Channels: email
   - HQ: Turkey. Social media management SaaS with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
@@ -5576,7 +5621,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@solarwinds.com`
+  - Contact: [security@solarwinds.com](mailto:security@solarwinds.com)
   - Languages: EN
   - Domains: `solarwinds.com`
   - Channels: email, form
@@ -5584,7 +5629,7 @@
 
   </details>
 
-- [Soldera](https://www.soldera.org/terms/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Soldera](https://www.soldera.org/terms/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -5602,7 +5647,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sonarsource.com`
+  - Contact: [security@sonarsource.com](mailto:security@sonarsource.com)
   - Domains: `community.sonarsource.com`
   - Channels: email
   - HQ: Switzerland. SonarSource developer tools company with a community responsible vulnerability disclosure policy.
@@ -5633,7 +5678,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@splitwise.com`
+  - Contact: [security@splitwise.com](mailto:security@splitwise.com)
   - Domains: `blog.splitwise.com`
   - Channels: email
   - HQ: United States. Consumer expense-sharing app with a responsible disclosure page.
@@ -5644,7 +5689,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.splunk.com/en_us/product-security/report.html
+  - [Submission](https://www.splunk.com/en_us/product-security/report.html)
   - Reward: Discretionary reward
   - Domains: `splunk.com`
   - Channels: form
@@ -5652,11 +5697,11 @@
 
   </details>
 
-- [Spreaker](https://www.spreaker.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Spreaker](https://www.spreaker.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@spreaker.com`
+  - Contact: [security@spreaker.com](mailto:security@spreaker.com)
   - Reward: Paid bounty
   - Domains: `spreaker.com`
   - Channels: email
@@ -5674,7 +5719,7 @@
 
   </details>
 
-- [Staked](https://staked.us/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Staked](https://staked.us/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5689,18 +5734,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - security.txt: https://standup-and-prosper.com/.well-known/security.txt
+  - [security.txt](https://standup-and-prosper.com/.well-known/security.txt)
   - Domains: `standup-and-prosper.com`
   - Channels: form, security_txt
   - Async standup SaaS app with a disclosure page and security.txt. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [StarLeaf](https://www.starleaf.com/c/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [StarLeaf](https://www.starleaf.com/c/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@starleaf.com`
+  - Contact: [bugbounty@starleaf.com](mailto:bugbounty@starleaf.com)
   - Reward: Paid bounty
   - Domains: `starleaf.com`
   - Channels: email
@@ -5712,19 +5757,19 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@stremio.com`
+  - Contact: [security@stremio.com](mailto:security@stremio.com)
   - Domains: `stremio.com`
   - Channels: email
   - Media streaming application with a published security policy text file.
 
   </details>
 
-- [Substack](https://substack.com/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Substack](https://substack.com/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@substackinc.com`
-  - Hall of Fame: https://substack.com/hall-of-fame
+  - Contact: [security@substackinc.com](mailto:security@substackinc.com)
+  - [Hall of Fame](https://substack.com/hall-of-fame)
   - Recognition: Hall of Fame
   - Domains: `substack.com`
   - Channels: email
@@ -5736,7 +5781,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `secure@sugarcrm.com`
+  - Contact: [secure@sugarcrm.com](mailto:secure@sugarcrm.com)
   - Domains: `support.sugarcrm.com`
   - Channels: email
   - HQ: United States. CRM software vendor with a bug bounty program page.
@@ -5747,20 +5792,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@code42.com`
+  - Contact: [security@code42.com](mailto:security@code42.com)
   - Domains: `support.code42.com`
   - Channels: email
   - HQ: United States. Support article explaining how to report a security vulnerability.
 
   </details>
 
-- [SUSE](https://www.suse.com/support/security/cvd-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [SUSE](https://www.suse.com/support/security/cvd-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@suse.com`
-  - security.txt: https://www.suse.com/.well-known/security.txt
-  - PGP: https://www.suse.com/support/security/contact/
+  - Contact: [psirt@suse.com](mailto:psirt@suse.com)
+  - [security.txt](https://www.suse.com/.well-known/security.txt)
+  - [PGP](https://www.suse.com/support/security/contact/)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue criminal charges against you where you have complied with this policy."
   - Recognition: Thank-you credit
@@ -5775,7 +5820,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security.alert@swift.com`
+  - Contact: [security.alert@swift.com](mailto:security.alert@swift.com)
   - Domains: `swift.com`
   - Channels: email
   - HQ: Belgium. Global financial messaging cooperative with a security issue reporting page.
@@ -5786,7 +5831,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@swiftype.com`
+  - Contact: [security@swiftype.com](mailto:security@swiftype.com)
   - Domains: `swiftype.com`
   - Channels: email
   - HQ: United States. Search-as-a-service product now part of Elastic with a security page. Listed in diodb as partial safe harbor (unverified)
@@ -5803,11 +5848,11 @@
 
   </details>
 
-- [szns](https://docs.szns.io/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [szns](https://docs.szns.io/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@szns.io`
+  - Contact: [security@szns.io](mailto:security@szns.io)
   - Reward: Paid bounty
   - Domains: `docs.szns.io`
   - Channels: email
@@ -5815,7 +5860,9 @@
 
   </details>
 
-- [T-Mobile US Bug Bounty](https://www.t-mobile.com/privacy-center/education/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+<a id="letter-t"></a>
+
+- [T-Mobile US Bug Bounty](https://www.t-mobile.com/privacy-center/education/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5833,18 +5880,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.tapatalk.com/security.php
+  - [Submission](https://www.tapatalk.com/security.php)
   - Domains: `tapatalk.com`
   - Channels: form
   - Global forum app platform with a security incident reporting page.
 
   </details>
 
-- [Tarsnap](https://www.tarsnap.com/bugbounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Tarsnap](https://www.tarsnap.com/bugbounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cperciva@tarsnap.com`
+  - Contact: [cperciva@tarsnap.com](mailto:cperciva@tarsnap.com)
   - Reward: Paid bounty
   - Domains: `tarsnap.com`
   - Channels: email
@@ -5856,7 +5903,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tcl.com`
+  - Contact: [security@tcl.com](mailto:security@tcl.com)
   - Languages: EN
   - Domains: `src.tcl.com`
   - Channels: email
@@ -5864,7 +5911,7 @@
 
   </details>
 
-- [TD Bank Group](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [TD Bank Group](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5881,7 +5928,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vdp@tealium.com`
+  - Contact: [vdp@tealium.com](mailto:vdp@tealium.com)
   - Domains: `tealium.com`
   - Channels: email
   - HQ: United States. Customer data platform with a dedicated vulnerability disclosure page, listed in diodb as full safe harbor (unverified)
@@ -5898,7 +5945,7 @@
 
   </details>
 
-- [TECNO](https://security.tecno.com/dashboard) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [TECNO](https://security.tecno.com/dashboard) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -5911,7 +5958,7 @@
 
   </details>
 
-- [Telefónica](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Telefónica](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5927,14 +5974,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnreport@tenable.com`
+  - Contact: [vulnreport@tenable.com](mailto:vulnreport@tenable.com)
   - Domains: `tenable.com`
   - Channels: email
   - HQ: United States. Cybersecurity company with a vulnerability reporting page.
 
   </details>
 
-- [Tencent Security Response Center (TSRC)](https://security.tencent.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [Tencent Security Response Center (TSRC)](https://security.tencent.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5952,7 +5999,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@termius.com`
+  - Contact: [security@termius.com](mailto:security@termius.com)
   - Domains: `termius.com`
   - Channels: email
   - HQ: United States. SSH client developer with a responsible disclosure page.
@@ -5963,7 +6010,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.thexyz.com/account/submitticket.php?step=2&deptid=3&subject=Security%20Bug%20Report
+  - [Submission](https://www.thexyz.com/account/submitticket.php?step=2&deptid=3&subject=Security%20Bug%20Report)
   - Domains: `thexyz.com`
   - Channels: form
   - HQ: Canada. Private email hosting provider with a dedicated security policy. Listed in diodb as full safe harbor (unverified)
@@ -5974,14 +6021,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tibco.com`
+  - Contact: [security@tibco.com](mailto:security@tibco.com)
   - Domains: `tibco.com`
   - Channels: email
   - HQ: United States. Enterprise software company with a dedicated vulnerability disclosure policy.
 
   </details>
 
-- [TicketDaddy](https://ticketdaddy.io/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [TicketDaddy](https://ticketdaddy.io/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -5999,7 +6046,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tidelift.com`
+  - Contact: [security@tidelift.com](mailto:security@tidelift.com)
   - Domains: `tidelift.com`
   - Channels: email
   - HQ: United States. Developer tools company supporting open source maintainers, with security documentation covering vulnerability reporting.
@@ -6010,7 +6057,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@tidio.net`
+  - Contact: [support@tidio.net](mailto:support@tidio.net)
   - Domains: `tidio.com`
   - Channels: email
   - HQ: Poland. Live chat SaaS platform with a security policy. Listed in diodb as partial safe harbor (unverified)
@@ -6021,18 +6068,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@gotinder.com`
+  - Contact: [security@gotinder.com](mailto:security@gotinder.com)
   - Domains: `gotinder.com`
   - Channels: email
   - HQ: United States. Global dating platform with a security page for reporting vulnerabilities.
 
   </details>
 
-- [Tiqets](https://www.tiqets.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Tiqets](https://www.tiqets.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@tiqets.com`
+  - Contact: [responsible-disclosure@tiqets.com](mailto:responsible-disclosure@tiqets.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you follow the instructions below, we will not take any legal action against you regarding your report."
   - Languages: EN
@@ -6046,7 +6093,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tokens.net`
+  - Contact: [security@tokens.net](mailto:security@tokens.net)
   - Domains: `tokens.net`
   - Channels: email
   - Crypto exchange with a published security policy.
@@ -6057,14 +6104,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@topdesk.com`
+  - Contact: [security@topdesk.com](mailto:security@topdesk.com)
   - Domains: `topdesk.com`
   - Channels: email
   - HQ: Netherlands. Multinational IT service management software vendor with a responsible disclosure page.
 
   </details>
 
-- [TopX](https://topx.one/security/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [TopX](https://topx.one/security/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -6079,11 +6126,11 @@
 
   </details>
 
-- [TradingView](https://www.tradingview.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [TradingView](https://www.tradingview.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tradingview.com`
+  - Contact: [security@tradingview.com](mailto:security@tradingview.com)
   - Reward: Paid bounty
   - Domains: `tradingview.com`
   - Channels: email
@@ -6095,14 +6142,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@transloadit.com`
+  - Contact: [support@transloadit.com](mailto:support@transloadit.com)
   - Domains: `transloadit.com`
   - Channels: email
   - HQ: Germany. Berlin-based file processing API provider with a dedicated security page.
 
   </details>
 
-- [Traveloka VDP](https://www.traveloka.com/en-en/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Traveloka VDP](https://www.traveloka.com/en-en/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6118,14 +6165,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@trendmicro.com`
+  - Contact: [security@trendmicro.com](mailto:security@trendmicro.com)
   - Domains: `success.trendmicro.com`
   - Channels: email
   - HQ: Japan. Multinational cybersecurity vendor with a dedicated vulnerability response page.
 
   </details>
 
-- [Trezor](https://trezor.io/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Trezor](https://trezor.io/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6140,7 +6187,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vdp@tricentis.com`
+  - Contact: [vdp@tricentis.com](mailto:vdp@tricentis.com)
   - Languages: EN
   - Domains: `tricentis.com`
   - Channels: email
@@ -6152,8 +6199,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `hello@trueproxies.com`
-  - security.txt: https://trueproxies.com/.well-known/security.txt
+  - Contact: [hello@trueproxies.com](mailto:hello@trueproxies.com)
+  - [security.txt](https://trueproxies.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `trueproxies.com`
   - Channels: email, security_txt
@@ -6161,7 +6208,7 @@
 
   </details>
 
-- [TryHackMe](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [TryHackMe](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -6174,11 +6221,11 @@
 
   </details>
 
-- [Tumblr](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Tumblr](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.tumblr.com/support
+  - [Submission](https://www.tumblr.com/support)
   - Reward: Paid bounty
   - Domains: `tumblr.com`
   - Channels: form
@@ -6197,7 +6244,7 @@
 
   </details>
 
-- [Twin Health](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Twin Health](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -6226,7 +6273,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@twizo.com`
+  - Contact: [security@twizo.com](mailto:security@twizo.com)
   - Domains: `twizo.com`
   - Channels: email
   - HQ: Singapore. Cloud communications and 2FA provider; listed in diodb as partial safe harbor (unverified)
@@ -6237,14 +6284,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@typeform.com`
+  - Contact: [security@typeform.com](mailto:security@typeform.com)
   - Domains: `help.typeform.com`
   - Channels: email
   - HQ: Spain. Online form SaaS with a vulnerability reporting guide; listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [UNDP Myanmar MSME eLearning (NGO)](https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+<a id="letter-u"></a>
+
+- [UNDP Myanmar MSME eLearning (NGO)](https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -6258,7 +6307,7 @@
 
   </details>
 
-- [UNICEF Information Security Hall of Fame (NGO)](https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [UNICEF Information Security Hall of Fame (NGO)](https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -6272,7 +6321,7 @@
 
   </details>
 
-- [United Airlines VDP](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [United Airlines VDP](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -6286,7 +6335,7 @@
 
   </details>
 
-- [United Nations OICT](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [United Nations OICT](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -6303,7 +6352,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@unity3d.com`
+  - Contact: [security@unity3d.com](mailto:security@unity3d.com)
   - Domains: `unity3d.com`
   - Channels: email
   - HQ: United States. Game engine and developer tools vendor with a security page.
@@ -6314,7 +6363,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://unloq.io/contact
+  - [Submission](https://unloq.io/contact)
   - Domains: `unloq.io`
   - Channels: form
   - Passwordless authentication SaaS with a security page.
@@ -6325,18 +6374,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `team@upscope.com`
+  - Contact: [team@upscope.com](mailto:team@upscope.com)
   - Domains: `upscope.io`
   - Channels: email
   - Screen-sharing SaaS with a bug bounty page.
 
   </details>
 
-- [UsabilityHub](https://app.lyssna.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [UsabilityHub](https://app.lyssna.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@usabilityhub.com`
+  - Contact: [security@usabilityhub.com](mailto:security@usabilityhub.com)
   - Reward: Paid bounty
   - Domains: `app.usabilityhub.com`
   - Channels: email
@@ -6344,7 +6393,7 @@
 
   </details>
 
-- [Ushahidi](https://www.ushahidi.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Do not search for vulnerabilities on ushahidi.com or other Ushahidi properties; test your own installed copy or arrange staging-server access with Ushahidi first
+- [Ushahidi](https://www.ushahidi.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Do not search for vulnerabilities on ushahidi.com or other Ushahidi properties; test your own installed copy or arrange staging-server access with Ushahidi first
   <details>
   <summary>Additional information</summary>
 
@@ -6357,7 +6406,7 @@
 
   </details>
 
-- [UXCam](https://uxcam.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [UXCam](https://uxcam.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -6372,11 +6421,13 @@
 
   </details>
 
+<a id="letter-v"></a>
+
 - [Veracode](https://www.veracode.com/legal-privacy/responsible-disclosure-policy)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-alerts@veracode.com`
+  - Contact: [security-alerts@veracode.com](mailto:security-alerts@veracode.com)
   - Domains: `veracode.com`
   - Channels: email
   - HQ: United States. Application security company with a responsible disclosure policy.
@@ -6387,7 +6438,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@veriff.net`
+  - Contact: [security@veriff.net](mailto:security@veriff.net)
   - Domains: `veriff.com`
   - Channels: email
   - HQ: Estonia. Identity verification platform with a responsible disclosure page.
@@ -6404,7 +6455,7 @@
 
   </details>
 
-- [Visa Vulnerability Disclosure Program](https://www.visa.com/en-us/company/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Visa Vulnerability Disclosure Program](https://www.visa.com/en-us/company/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -6421,18 +6472,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@visier.com`
+  - Contact: [security@visier.com](mailto:security@visier.com)
   - Domains: `trust.visier.com`
   - Channels: email
   - HQ: Canada. Visier publishes a responsible disclosure policy for its people analytics cloud platform.
 
   </details>
 
-- [Visma](https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Visma](https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@visma.com`
+  - Contact: [responsible-disclosure@visma.com](mailto:responsible-disclosure@visma.com)
   - Reward: Paid bounty
   - Domains: `visma.com`
   - Channels: email
@@ -6444,7 +6495,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `maitlto:security@vista.co`
+  - Contact: [maitlto:security@vista.co](mailto:maitlto:security@vista.co)
   - Domains: `vista.co`
   - Channels: email
   - HQ: New Zealand. Cinema management software vendor with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -6466,7 +6517,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@vmware.com`
+  - Contact: [security@vmware.com](mailto:security@vmware.com)
   - Domains: `vmware.com`
   - Channels: email
   - HQ: United States. Enterprise virtualization software vendor with a security response policy.
@@ -6477,8 +6528,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@vobesoft.com`
-  - Submission: https://www.vobesoft.com/contact
+  - Contact: [support@vobesoft.com](mailto:support@vobesoft.com)
+  - [Submission](https://www.vobesoft.com/contact)
   - Languages: EN
   - Domains: `vobesoft.com`
   - Channels: email, form
@@ -6486,11 +6537,11 @@
 
   </details>
 
-- [VPNArea](https://vpnarea.com/front/home/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [VPNArea](https://vpnarea.com/front/home/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@vpnarea.com`
+  - Contact: [support@vpnarea.com](mailto:support@vpnarea.com)
   - Reward: Paid bounty
   - Domains: `vpnarea.com`
   - Channels: email
@@ -6498,12 +6549,12 @@
 
   </details>
 
-- [VulnCheck](https://www.vulncheck.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [VulnCheck](https://www.vulncheck.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosures@vulncheck.com`
-  - Submission: https://www.vulncheck.com/advisories/report
+  - Contact: [disclosures@vulncheck.com](mailto:disclosures@vulncheck.com)
+  - [Submission](https://www.vulncheck.com/advisories/report)
   - Recognition: Swag
   - Languages: EN
   - Domains: `vulncheck.com`
@@ -6512,11 +6563,11 @@
 
   </details>
 
-- [Vultr](https://www.vultr.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Vultr](https://www.vultr.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.vultr.com/bug-bounty/#report-issue
+  - [Submission](https://www.vultr.com/bug-bounty/#report-issue)
   - Reward: Paid bounty
   - Domains: `vultr.com`
   - Channels: form
@@ -6528,18 +6579,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@vyond.com`
+  - Contact: [security@vyond.com](mailto:security@vyond.com)
   - Domains: `help.vyond.com`
   - Channels: email
   - HQ: United States. Animation SaaS vendor whose help center explains how to report security vulnerabilities. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [WalletConnect](https://walletconnect.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-w"></a>
+
+- [WalletConnect](https://walletconnect.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@walletconnect.com`
+  - Contact: [security@walletconnect.com](mailto:security@walletconnect.com)
   - Reward: Paid bounty
   - Domains: `walletconnect.com`
   - Channels: email, security_txt
@@ -6547,7 +6600,7 @@
 
   </details>
 
-- [Walmart](https://corporate.walmart.com/article/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Walmart](https://corporate.walmart.com/article/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -6565,18 +6618,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@wandera.com`
+  - Contact: [disclosure@wandera.com](mailto:disclosure@wandera.com)
   - Domains: `wandera.com`
   - Channels: email
   - HQ: United Kingdom. Mobile security SaaS vendor with a responsible disclosure page.
 
   </details>
 
-- [WeKan](https://github.com/wekan/wekan/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [WeKan](https://github.com/wekan/wekan/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@wekan.fi`
+  - Contact: [security@wekan.fi](mailto:security@wekan.fi)
   - Recognition: CVE credit, Hall of Fame, Thank-you credit
   - Languages: EN
   - Channels: email, portal
@@ -6584,7 +6637,7 @@
 
   </details>
 
-- [WHO](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [WHO](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -6596,11 +6649,11 @@
 
   </details>
 
-- [Wickr](https://wickr.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Wickr](https://wickr.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@wickr.com`
+  - Contact: [bugbounty@wickr.com](mailto:bugbounty@wickr.com)
   - Reward: Paid bounty
   - Domains: `wickr.com`
   - Channels: email
@@ -6608,7 +6661,7 @@
 
   </details>
 
-- [Wikimedia Foundation](https://security.wikimedia.org/hall-of-fame/) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Wikimedia Foundation](https://security.wikimedia.org/hall-of-fame/) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -6624,7 +6677,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerabilities@wisekey.com`
+  - Contact: [vulnerabilities@wisekey.com](mailto:vulnerabilities@wisekey.com)
   - Domains: `wisekey.com`
   - Channels: email
   - Swiss IoT security company with a vulnerability reporting page.
@@ -6635,7 +6688,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@woodpecker.co`
+  - Contact: [support@woodpecker.co](mailto:support@woodpecker.co)
   - Domains: `woodpecker.co`
   - Channels: email
   - HQ: Poland. Woodpecker is an email automation SaaS provider with a dedicated vulnerability disclosure program.
@@ -6646,14 +6699,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@wordfence.com`
+  - Contact: [security@wordfence.com](mailto:security@wordfence.com)
   - Domains: `wordfence.com`
   - Channels: email
   - HQ: United States. Wordfence is a WordPress security company that publishes a vulnerability disclosure policy.
 
   </details>
 
-- [Wordfence Intelligence](https://www.wordfence.com/threat-intel/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Wordfence Intelligence](https://www.wordfence.com/threat-intel/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6668,19 +6721,19 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@workmarket.com`
+  - Contact: [security@workmarket.com](mailto:security@workmarket.com)
   - Domains: `workmarket.com`
   - Channels: email
   - HQ: United States. Workmarket is a workforce management SaaS platform that provides a security contact page.
 
   </details>
 
-- [Worldline](https://worldline.com/en/home/responsible-disclosure-program.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Worldline](https://worldline.com/en/home/responsible-disclosure-program.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@worldline.com`
-  - Hall of Fame: https://worldline.com/en/home/responsible-disclosure-program/hall-of-fame.html
+  - Contact: [security@worldline.com](mailto:security@worldline.com)
+  - [Hall of Fame](https://worldline.com/en/home/responsible-disclosure-program/hall-of-fame.html)
   - Recognition: Hall of Fame
   - Domains: `worldline.com`
   - Channels: email
@@ -6688,7 +6741,9 @@
 
   </details>
 
-- [Xoxoday](https://www.empuls.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-x"></a>
+
+- [Xoxoday](https://www.empuls.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -6703,7 +6758,9 @@
 
   </details>
 
-- [Yandex](https://yandex.com/bugbounty/report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-y"></a>
+
+- [Yandex](https://yandex.com/bugbounty/report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6718,18 +6775,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@yesware.com`
+  - Contact: [security@yesware.com](mailto:security@yesware.com)
   - Domains: `yesware.com`
   - Channels: email
   - HQ: United States. Yesware is a sales engagement SaaS provider with a security reporting page. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Zaful](https://www.zaful.com/report-security-issues) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-z"></a>
+
+- [Zaful](https://www.zaful.com/report-security-issues) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.zaful.com/security/src/vul_report_add
+  - [Submission](https://www.zaful.com/security/src/vul_report_add)
   - Reward: Paid bounty
   - Domains: `zaful.com`
   - Channels: form
@@ -6737,11 +6796,11 @@
 
   </details>
 
-- [Zapier](https://zapier.com/engineering/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zapier](https://zapier.com/engineering/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@zapier.com`
+  - Contact: [security@zapier.com](mailto:security@zapier.com)
   - Reward: Paid bounty
   - Domains: `zapier.com`
   - Channels: email
@@ -6753,7 +6812,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@zeta.in`
+  - Contact: [security@zeta.in](mailto:security@zeta.in)
   - Domains: `zeta.tech`
   - Channels: email
   - HQ: India. Zeta is a banking technology and fintech SaaS provider with a security disclosure page.
@@ -6764,19 +6823,19 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@zetetic.net`
+  - Contact: [support@zetetic.net](mailto:support@zetetic.net)
   - Domains: `zetetic.net`
   - Channels: email
   - HQ: United States. Zetetic is a security software developer known for SQLCipher with a security contact page.
 
   </details>
 
-- [Zivver](https://security.zivver.com/p/Policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Zivver](https://security.zivver.com/p/Policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://security.zivver.com/p/Send-a-report
-  - security.txt: https://zivver.com/.well-known/security.txt
+  - [Submission](https://security.zivver.com/p/Send-a-report)
+  - [security.txt](https://zivver.com/.well-known/security.txt)
   - Recognition: Swag
   - Languages: EN
   - Domains: `security.zivver.com`
@@ -6785,12 +6844,12 @@
 
   </details>
 
-- [zkSync](https://docs.zksync.io/zksync-protocol/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [zkSync](https://docs.zksync.io/zksync-protocol/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@zksync.io`
-  - PGP: https://zksync.io/dev/bug-bounty.html#pgp-key
+  - Contact: [security@zksync.io](mailto:security@zksync.io)
+  - [PGP](https://zksync.io/dev/bug-bounty.html#pgp-key)
   - Reward: Paid bounty
   - Domains: `zksync.io`
   - Channels: email
@@ -6798,11 +6857,11 @@
 
   </details>
 
-- [Zoho](https://bugbounty.zoho.com/bb/info#guide) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zoho](https://bugbounty.zoho.com/bb/info#guide) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://bugbounty.zoho.com/submit
+  - [Submission](https://bugbounty.zoho.com/submit)
   - Reward: Paid bounty
   - Domains: `bugbounty.zoho.com`
   - Channels: form
@@ -6810,11 +6869,11 @@
 
   </details>
 
-- [Zoom](https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zoom](https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@zoom.us`
+  - Contact: [security@zoom.us](mailto:security@zoom.us)
   - Reward: Paid bounty
   - Domains: `zoom.us`
   - Channels: email
@@ -6826,7 +6885,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://developers.paymentsos.com/docs/disclosure-policy.html
+  - [Submission](https://developers.paymentsos.com/docs/disclosure-policy.html)
   - Domains: `developers.paymentsos.com`
   - Channels: form
   - Zooz is a payments technology provider under PayU with a published disclosure policy.
@@ -6837,14 +6896,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.zscaler.com/vulnerability-disclosure-form
+  - [Submission](https://www.zscaler.com/vulnerability-disclosure-form)
   - Domains: `zscaler.com`
   - Channels: form
   - HQ: United States. Zscaler is a cloud security company with a vulnerability disclosure program.
 
   </details>
 
-- [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -6873,18 +6932,18 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Airtel Africa (pan-African)](https://www.airtel.co.tz/tz/personal/online-safety) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Airtel Africa (pan-African)](https://www.airtel.co.tz/tz/personal/online-safety) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@africa.airtel.com`
+  - Contact: [security@africa.airtel.com](mailto:security@africa.airtel.com)
   - Languages: EN
   - Domains: `airtel.co.tz`
   - Channels: email
   - Responsible disclosure to security@africa.airtel.com.
 
   </details>
-- [Arrival](https://arrival.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Arrival](https://arrival.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -6893,34 +6952,34 @@
   - Passive: the former security page (arrival.com/legal/security) no longer resolves to a disclosure policy (origin errors, then the generic homepage, checked 2026-12-10). No live reporting channel or testing invitation could be verified; do not test.
 
   </details>
-- [ASML](https://asml.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ASML](https://asml.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `information.security@asml.com`
+  - Contact: [information.security@asml.com](mailto:information.security@asml.com)
   - Languages: EN
   - Domains: `asml.com`
   - Channels: email, security_txt
   - The security.txt lists the ASML information security contact; no separate public policy page was published there.
 
   </details>
-- [Barclays](https://www.barclays.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Barclays](https://www.barclays.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `internetsecurity@barclays.com`
+  - Contact: [internetsecurity@barclays.com](mailto:internetsecurity@barclays.com)
   - Languages: EN
   - Domains: `barclays.com`
   - Channels: email, portal, security_txt
   - The security.txt lists a Barclays responsible-disclosure portal and the internet security email address.
 
   </details>
-- [BookStack](https://codeberg.org/bookstack/bookstack/releases) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [BookStack](https://codeberg.org/bookstack/bookstack/releases) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://codeberg.org/bookstack/bookstack/src/branch/development/.forgejo/SECURITY.md
-  - Submission: https://www.bookstackapp.com/#contact
+  - [Policy](https://codeberg.org/bookstack/bookstack/src/branch/development/.forgejo/SECURITY.md)
+  - [Submission](https://www.bookstackapp.com/#contact)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `codeberg.org`
@@ -6928,19 +6987,19 @@
   - Passive reporting contact: the project SECURITY.md only asks finders to contact the lead developer by email with reproduction details. No testing invitation, scope, or safe harbor is published; test only your own installation.
 
   </details>
-- [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@databricks.com`
-  - PGP: https://www.databricks.com/.well-known/pgp-key.txt
+  - Contact: [security@databricks.com](mailto:security@databricks.com)
+  - [PGP](https://www.databricks.com/.well-known/pgp-key.txt)
   - Languages: EN
   - Domains: `databricks.com`
   - Channels: email, security_txt
   - The security.txt contact is the Databricks security email; the listed policy is the general trust centre.
 
   </details>
-- [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -6951,13 +7010,13 @@
   - Security and privacy researchers email the CS team; automatic acknowledgement; no public bounty. HQ: UAE (Dubai)
 
   </details>
-- [Equinor CSIRT](https://www.equinor.com/about-us/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Equinor CSIRT](https://www.equinor.com/about-us/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@equinor.com`
-  - security.txt: https://www.equinor.com/.well-known/security.txt
-  - PGP: https://cdn.equinor.com/files/h61q9gi9/global/93bab8605ac16b2a19e25b2bb796c0c8afafcc67.asc?equinor-csirt.pub.asc
+  - Contact: [csirt@equinor.com](mailto:csirt@equinor.com)
+  - [security.txt](https://www.equinor.com/.well-known/security.txt)
+  - [PGP](https://cdn.equinor.com/files/h61q9gi9/global/93bab8605ac16b2a19e25b2bb796c0c8afafcc67.asc?equinor-csirt.pub.asc)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not take legal action towards those who discover and report security vulnerabilities in accordance with this Responsible Disclosure Policy."
   - Languages: EN
@@ -6966,91 +7025,91 @@
   - Reporters must not exploit the vulnerability or disclose it to others before it is resolved.
 
   </details>
-- [Expedia Group](https://www.expedia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Expedia Group](https://www.expedia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `RespDisc@expedia.com`
+  - Contact: [RespDisc@expedia.com](mailto:RespDisc@expedia.com)
   - Languages: EN
   - Domains: `expedia.com`
   - Channels: email, security_txt
   - The security.txt gives a responsible-disclosure email; the Policy line points to a privacy page, not a security policy.
 
   </details>
-- [Hetzner](https://www.hetzner.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Hetzner](https://www.hetzner.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@hetzner.com`
-  - PGP: https://hetzner.com/pgp-key.txt
+  - Contact: [security@hetzner.com](mailto:security@hetzner.com)
+  - [PGP](https://hetzner.com/pgp-key.txt)
   - Languages: EN
   - Domains: `hetzner.com`
   - Channels: email, security_txt
   - The security.txt lists the security email address and a PGP key for encrypted reports.
 
   </details>
-- [HSBC](https://www.hsbc.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [HSBC](https://www.hsbc.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@hsbc.com`
+  - Contact: [responsible-disclosure@hsbc.com](mailto:responsible-disclosure@hsbc.com)
   - Languages: EN/PL/ZH/ES
   - Domains: `hsbc.com`
   - Channels: email, security_txt
   - Only the security.txt is published on the HSBC domain; it gives a Bugcrowd VDP engagement link and the responsible-disclosure email. The platform policy was not read.
 
   </details>
-- [Infineon PSIRT](https://infineon.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Infineon PSIRT](https://infineon.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `PSIRT@infineon.com`
+  - Contact: [PSIRT@infineon.com](mailto:PSIRT@infineon.com)
   - Languages: EN
   - Domains: `infineon.com`
   - Channels: email, security_txt
   - Handles product issues; CERT@infineon.com handles internet-exposed systems, IT systems, network devices and HTTP endpoints.
 
   </details>
-- [Kia](https://kia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kia](https://kia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `HAEE_Security@hyundai-autoever.eu`
+  - Contact: [HAEE_Security@hyundai-autoever.eu](mailto:HAEE_Security@hyundai-autoever.eu)
   - Languages: EN/DE
   - Domains: `kia.com`
   - Channels: email, security_txt
   - The security.txt contact is operated by Hyundai AutoEver Europe.
 
   </details>
-- [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@dlh.de`
-  - security.txt: https://www.lufthansa.com/.well-known/security.txt
+  - Contact: [cert@dlh.de](mailto:cert@dlh.de)
+  - [security.txt](https://www.lufthansa.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `lufthansa.com`, `lufthansagroup.com`
   - Channels: email, security_txt
   - The Lufthansa Group cyber security page is a contact channel for phishing and account-integrity concerns via cert@dlh.de; testing authorisation is not stated.
 
   </details>
-- [Maersk](https://www.maersk.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Maersk](https://www.maersk.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc@maersk.com`
+  - Contact: [soc@maersk.com](mailto:soc@maersk.com)
   - Languages: EN
   - Domains: `maersk.com`
   - Channels: email, security_txt
   - The security.txt routes security reports to the Maersk security operations centre by email.
 
   </details>
-- [Mitsubishi Electric PSIRT](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Mitsubishi Electric PSIRT](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - security.txt: https://www.mitsubishielectric.com/.well-known/security.txt
-  - PGP: https://www.mitsubishielectric.com/psirt/pgp/index.html
+  - [security.txt](https://www.mitsubishielectric.com/.well-known/security.txt)
+  - [PGP](https://www.mitsubishielectric.com/psirt/pgp/index.html)
   - Recognition: Thank-you credit
   - Languages: EN/JA
   - Domains: `mitsubishielectric.com`
@@ -7058,7 +7117,7 @@
   - Reports are accepted through the web form and answered within five business days. Mitsubishi Electric is a CNA and assigns CVE IDs; contributors are acknowledged in advisories after agreement.
 
   </details>
-- [Morgan Stanley](https://www.morganstanley.com/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Morgan Stanley](https://www.morganstanley.com/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -7068,29 +7127,29 @@
   - The responsible disclosure program is managed by a third-party vendor. Morgan Stanley does not waive any rights or claims for activities in violation of the law or that could be interpreted as such.
 
   </details>
-- [Orange CERT-CC (pan-African)](https://www.orange.com/en/cert-orange) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Orange CERT-CC (pan-African)](https://www.orange.com/en/cert-orange) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert.cc@orange.com`
+  - Contact: [cert.cc@orange.com](mailto:cert.cc@orange.com)
   - Languages: EN
   - Domains: `orange.com`
   - Channels: email
   - Feedback within a reasonable timeframe; verify contact details directly in a browser (bot protection blocks automated checks)
 
   </details>
-- [SentinelOne](https://www.sentinelone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SentinelOne](https://www.sentinelone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sentinelone.com`
+  - Contact: [security@sentinelone.com](mailto:security@sentinelone.com)
   - Languages: EN
   - Domains: `sentinelone.com`
   - Channels: email, security_txt
   - The security.txt gives the security email and points to a bug bounty page, which was not readable when checked.
 
   </details>
-- [Singapore Airlines](https://www.singaporeair.com/feedback-form/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Singapore Airlines](https://www.singaporeair.com/feedback-form/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -7101,25 +7160,25 @@
   - The airline's security page points to the feedback form for vulnerability reports; no dedicated public VDP page was confirmed. HQ: Singapore.
 
   </details>
-- [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@ti.com`
-  - security.txt: https://www.ti.com/.well-known/security.txt
-  - PGP: https://www.ti.com/lit/zip/sszo046
+  - Contact: [psirt@ti.com](mailto:psirt@ti.com)
+  - [security.txt](https://www.ti.com/.well-known/security.txt)
+  - [PGP](https://www.ti.com/lit/zip/sszo046)
   - Languages: EN
   - Domains: `ti.com`
   - Channels: email, portal, security_txt
   - Reports go through a login-required product security advisory portal, with psirt@ti.com as fallback. TI PSIRT follows a responsible handling policy based on the CERT guide to CVD.
 
   </details>
-- [TotalEnergies CERT](https://vdp.totalenergies.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [TotalEnergies CERT](https://vdp.totalenergies.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://totalenergies.com/sites/g/files/nytnzq121/files/documents/2021-06/Responsible_Disclosure_Policy_EN.pdf
-  - security.txt: https://totalenergies.com/.well-known/security.txt
+  - [Policy](https://totalenergies.com/sites/g/files/nytnzq121/files/documents/2021-06/Responsible_Disclosure_Policy_EN.pdf)
+  - [security.txt](https://totalenergies.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "TotalEnergies will not take any legal action against persons who act in good faith, in accordance with the instructions and guidelines outlined in this Responsible Disclosure Policy and the applicable laws."
   - Reward: Discretionary reward (No compensation is due; TotalEnergies may grant a reasonable gratification on an exceptional basis.)
@@ -7129,7 +7188,7 @@
   - This is not a bug bounty and the public is not encouraged or allowed to actively search for vulnerabilities; reports are for issues discovered incidentally and must be in English or French.
 
   </details>
-- [Verizon](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Verizon](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -7139,18 +7198,18 @@
   - Passive channel: reports welcomed but testing is not authorized; CVE page and unsupported-device list provided. HQ: United States (New York / Basking Ridge)
 
   </details>
-- [Volkswagen Group](https://www.volkswagen-group.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Volkswagen Group](https://www.volkswagen-group.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert-vw@volkswagen.de`
+  - Contact: [cert-vw@volkswagen.de](mailto:cert-vw@volkswagen.de)
   - Languages: EN/DE
   - Domains: `volkswagen-group.com`, `volkswagen.de`
   - Channels: email, security_txt
   - Car-related reports go to vulnerability@volkswagen.de; other reports to cert-vw@volkswagen.de. PGP fingerprints are published in the security.txt.
 
   </details>
-- [WACREN CSIRT (West Africa)](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [WACREN CSIRT (West Africa)](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -7167,11 +7226,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [UWI Cave Hill (Caribbean)](https://www.cavehill.uwi.edu/cits/information-security/home/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UWI Cave Hill (Caribbean)](https://www.cavehill.uwi.edu/cits/information-security/home/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `webmaster@uwi.edu`
+  - Contact: [webmaster@uwi.edu](mailto:webmaster@uwi.edu)
   - Languages: EN
   - Domains: `cavehill.uwi.edu`
   - Channels: email
@@ -7185,7 +7244,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.3gpp.org/coordinated-vulnerability-disclosure-cvd-submission
+  - [Submission](https://www.3gpp.org/coordinated-vulnerability-disclosure-cvd-submission)
   - Domains: `3gpp.org`
   - Channels: form
   - International mobile standards body publishing a coordinated vulnerability disclosure process.
@@ -7196,7 +7255,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@aircrack-ng.org`
+  - Contact: [security@aircrack-ng.org](mailto:security@aircrack-ng.org)
   - Domains: `aircrack-ng.org`
   - Channels: email
   - Open-source Wi-Fi security project with a security page.
@@ -7207,18 +7266,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@amara.org`
+  - Contact: [security@amara.org](mailto:security@amara.org)
   - Domains: `amara.org`
   - Channels: email
   - HQ: United States. Nonprofit open-source subtitling platform with a security page.
 
   </details>
 
-- [Apache](https://www.apache.org/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Apache](https://www.apache.org/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@apache.org`
+  - Contact: [security@apache.org](mailto:security@apache.org)
   - Reward: Paid bounty
   - Domains: `apache.org`
   - Channels: email
@@ -7230,18 +7289,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@appsmith.com`
+  - Contact: [security@appsmith.com](mailto:security@appsmith.com)
   - Domains: `docs.appsmith.com`
   - Channels: email
   - Open-source low-code platform headquartered in San Francisco, California, with a product security page.
 
   </details>
 
-- [Aragon](https://blog.aragon.org/aragon-network-bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Aragon](https://blog.aragon.org/aragon-network-bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@aragon.one`
+  - Contact: [security@aragon.one](mailto:security@aragon.one)
   - Reward: Paid bounty
   - Domains: `blog.aragon.org`
   - Channels: email
@@ -7249,11 +7308,11 @@
 
   </details>
 
-- [Asterisk](https://wiki.asterisk.org/wiki/display/AST/Asterisk+Bug+Bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Asterisk](https://wiki.asterisk.org/wiki/display/AST/Asterisk+Bug+Bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: http://lists.digium.com/mailman/listinfo/asterisk-dev
+  - [Submission](http://lists.digium.com/mailman/listinfo/asterisk-dev)
   - Reward: Paid bounty
   - Domains: `wiki.asterisk.org`
   - Channels: form
@@ -7261,11 +7320,11 @@
 
   </details>
 
-- [Augur](https://www.augur.net/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Augur](https://www.augur.net/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bounty@augur.net`
+  - Contact: [bounty@augur.net](mailto:bounty@augur.net)
   - Reward: Paid bounty
   - Domains: `augur.net`
   - Channels: email
@@ -7277,18 +7336,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@chocolatey.io`
+  - Contact: [security@chocolatey.io](mailto:security@chocolatey.io)
   - Domains: `chocolatey.org`
   - Channels: email
   - Chocolatey is an open-source Windows package manager with a security disclosure page.
 
   </details>
 
-- [Commonsware](https://commonsware.com/bounty.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Commonsware](https://commonsware.com/bounty.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ummmmm-hi@commonsware.com`
+  - Contact: [ummmmm-hi@commonsware.com](mailto:ummmmm-hi@commonsware.com)
   - Recognition: Swag
   - Domains: `commonsware.com`
   - Channels: email
@@ -7300,7 +7359,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@concrete5.org`
+  - Contact: [security@concrete5.org](mailto:security@concrete5.org)
   - Domains: `concrete5.org`
   - Channels: email
   - Concrete5 is an open-source CMS with a developer security page.
@@ -7311,7 +7370,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@coreos.com`
+  - Contact: [security@coreos.com](mailto:security@coreos.com)
   - Domains: `coreos.com`
   - Channels: email
   - CoreOS is an open-source container Linux project with a security disclosure page.
@@ -7322,8 +7381,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@count.ly`
-  - security.txt: https://count.ly/.well-known/security.txt
+  - Contact: [security@count.ly](mailto:security@count.ly)
+  - [security.txt](https://count.ly/.well-known/security.txt)
   - Domains: `count.ly`
   - Channels: email, security_txt
   - HQ: United Kingdom. Countly is an open-source analytics platform with a security.txt disclosure channel.
@@ -7334,7 +7393,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.debian.org/Bugs/
+  - [Submission](https://www.debian.org/Bugs/)
   - Domains: `debian.org`
   - Channels: form
   - Debian is an open source project whose bug tracker and security team handle vulnerability reports.
@@ -7345,7 +7404,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@drupal.org`
+  - Contact: [security@drupal.org](mailto:security@drupal.org)
   - Domains: `drupal.org`
   - Channels: email
   - Drupal is an open-source content management project with a security team disclosure process.
@@ -7356,7 +7415,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@eclipse.org`
+  - Contact: [security@eclipse.org](mailto:security@eclipse.org)
   - Domains: `eclipse.org`
   - Channels: email
   - Eclipse is an open-source software foundation with a security disclosure page.
@@ -7367,19 +7426,19 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@emberjs.com`
-  - PGP: https://emberjs.com/security/public-key.txt
+  - Contact: [security@emberjs.com](mailto:security@emberjs.com)
+  - [PGP](https://emberjs.com/security/public-key.txt)
   - Domains: `emberjs.com`
   - Channels: email
   - Ember.js is an open-source JavaScript framework with a published security policy and PGP key.
 
   </details>
 
-- [ENS](https://docs.ens.domains/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [ENS](https://docs.ens.domains/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugs@ens.domains`
+  - Contact: [bugs@ens.domains](mailto:bugs@ens.domains)
   - Reward: Paid bounty
   - Domains: `docs.ens.domains`
   - Channels: email
@@ -7387,13 +7446,13 @@
 
   </details>
 
-- [Ethereum Foundation](https://bounty.ethereum.org/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Ethereum Foundation](https://bounty.ethereum.org/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ethereum.org`
-  - security.txt: https://ethereum.org/.well-known/security.txt
-  - PGP: https://ethereum.org/security_at_ethereum.org.asc
+  - Contact: [security@ethereum.org](mailto:security@ethereum.org)
+  - [security.txt](https://ethereum.org/.well-known/security.txt)
+  - [PGP](https://ethereum.org/security_at_ethereum.org.asc)
   - Recognition: Hall of Fame
   - Reward: Paid bounty
   - Languages: EN
@@ -7407,18 +7466,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ffmpeg-security@ffmpeg.org`
+  - Contact: [ffmpeg-security@ffmpeg.org](mailto:ffmpeg-security@ffmpeg.org)
   - Domains: `ffmpeg.org`
   - Channels: email
   - FFmpeg, an open-source multimedia project, publishes a security and disclosure policy.
 
   </details>
 
-- [Filecoin](https://security.filecoin.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Filecoin](https://security.filecoin.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@filecoin.org`
+  - Contact: [security@filecoin.org](mailto:security@filecoin.org)
   - Reward: Paid bounty
   - Domains: `security.filecoin.io`
   - Channels: email
@@ -7430,7 +7489,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@flowcrypt.com`
+  - Contact: [security@flowcrypt.com](mailto:security@flowcrypt.com)
   - Domains: `flowcrypt.com`
   - Channels: email
   - Open-source email encryption project with a documented bug bounty policy.
@@ -7441,18 +7500,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@free.law`
+  - Contact: [security@free.law](mailto:security@free.law)
   - Domains: `free.law`
   - Channels: email
   - HQ: United States. Free Law Project is a nonprofit open legal data initiative; listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [Ghostscript](https://artifex.com/developers-bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ghostscript](https://artifex.com/developers-bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://artifex.com/legal/security/
+  - [Submission](https://artifex.com/legal/security/)
   - Reward: Paid bounty
   - Domains: `ghostscript.com`
   - Channels: form
@@ -7460,11 +7519,11 @@
 
   </details>
 
-- [Gitcoin](https://support.gitcoin.co/gitcoin-knowledge-base/misc/gitcoin-security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Gitcoin](https://support.gitcoin.co/gitcoin-knowledge-base/misc/gitcoin-security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `engineering@gitcoin.co`
+  - Contact: [engineering@gitcoin.co](mailto:engineering@gitcoin.co)
   - Reward: Paid bounty
   - Domains: `docs.gitcoin.co`
   - Channels: email
@@ -7472,11 +7531,11 @@
 
   </details>
 
-- [Idena](https://www.idena.io/contribute#contribute-3-1) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Idena](https://www.idena.io/contribute#contribute-3-1) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@idena.io`
+  - Contact: [info@idena.io](mailto:info@idena.io)
   - Reward: Paid bounty
   - Domains: `idena.io`
   - Channels: email
@@ -7488,7 +7547,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://issues.jenkins.io/browse/SECURITY
+  - [Submission](https://issues.jenkins.io/browse/SECURITY)
   - Domains: `jenkins.io`
   - Channels: form
   - Jenkins is an open-source automation project with documented security reporting instructions.
@@ -7499,7 +7558,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@joomla.org`
+  - Contact: [security@joomla.org](mailto:security@joomla.org)
   - Domains: `developer.joomla.org`
   - Channels: email
   - Open-source Joomla project with a security policy page.
@@ -7510,7 +7569,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@jruby.org`
+  - Contact: [security@jruby.org](mailto:security@jruby.org)
   - Domains: `jruby.org`
   - Channels: email
   - JRuby is an open-source Ruby implementation with a security disclosure page.
@@ -7521,7 +7580,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-report@web3.foundation`
+  - Contact: [security-report@web3.foundation](mailto:security-report@web3.foundation)
   - Domains: `guide.kusama.network`
   - Channels: email
   - Kusama is an open-source blockchain project with a published bug bounty guide.
@@ -7532,7 +7591,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@leantime.io`
+  - Contact: [security@leantime.io](mailto:security@leantime.io)
   - Domains: `leantime.io`
   - Channels: email
   - Open-source project management tool; listed in diodb as partial safe harbor (unverified)
@@ -7543,7 +7602,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `contact@lichess.org`
+  - Contact: [contact@lichess.org](mailto:contact@lichess.org)
   - Domains: `lichess.org`
   - Channels: email
   - Open-source chess platform whose contact page includes security reporting guidance.
@@ -7554,18 +7613,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@mariadb.com`
+  - Contact: [security@mariadb.com](mailto:security@mariadb.com)
   - Domains: `mariadb.com`
   - Channels: email
   - MariaDB is an open-source database project with a security reporting page. Listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [MuJS](https://mujs.com/security.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [MuJS](https://mujs.com/security.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://bugs.ghostscript.com/enter_bug.cgi?product=Security%20-%20MuPDF%2FMuJS
+  - [Submission](https://bugs.ghostscript.com/enter_bug.cgi?product=Security%20-%20MuPDF%2FMuJS)
   - Reward: Paid bounty
   - Domains: `mujs.com`
   - Channels: form
@@ -7573,11 +7632,11 @@
 
   </details>
 
-- [Multichain](https://docs.multichain.org/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Multichain](https://docs.multichain.org/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@multichain.org`
+  - Contact: [security@multichain.org](mailto:security@multichain.org)
   - Reward: Paid bounty
   - Domains: `docs.multichain.org`
   - Channels: email
@@ -7589,7 +7648,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://community.mybb.com/forum-135.html
+  - [Submission](https://community.mybb.com/forum-135.html)
   - Domains: `mybb.com`
   - Channels: form
   - Open-source forum software project with a dedicated security page for vulnerability reports.
@@ -7600,7 +7659,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@namazu.org`
+  - Contact: [security@namazu.org](mailto:security@namazu.org)
   - Domains: `namazu.org`
   - Channels: email
   - Namazu is an open-source full-text search engine that publishes a security reporting page.
@@ -7611,18 +7670,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@navcoin.org`
+  - Contact: [disclosure@navcoin.org](mailto:disclosure@navcoin.org)
   - Domains: `navcoin.org`
   - Channels: email
   - Navcoin is an open-source cryptocurrency project with a responsible disclosure page.
 
   </details>
 
-- [Nginx](https://nginx.org/en/security_advisories.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Nginx](https://nginx.org/en/security_advisories.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-alert@nginx.org`
+  - Contact: [security-alert@nginx.org](mailto:security-alert@nginx.org)
   - Reward: Paid bounty
   - Domains: `nginx.org`
   - Channels: email
@@ -7634,7 +7693,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@nodejs.org`
+  - Contact: [security@nodejs.org](mailto:security@nodejs.org)
   - Domains: `nodejs.org`
   - Channels: email
   - Open-source Node.js runtime project with a security policy page for vulnerability reports.
@@ -7645,7 +7704,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@npmjs.com`
+  - Contact: [security@npmjs.com](mailto:security@npmjs.com)
   - Domains: `npmjs.com`
   - Channels: email
   - Global npm package registry project with a published security policy.
@@ -7656,18 +7715,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `deraadt@openbsd.org`
+  - Contact: [deraadt@openbsd.org](mailto:deraadt@openbsd.org)
   - Domains: `openbsd.org`
   - Channels: email
   - OpenBSD security reporting page for the open-source operating system.
 
   </details>
 
-- [OpenSSL](https://www.openssl.org/community/#securityreports) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [OpenSSL](https://www.openssl.org/community/#securityreports) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `openssl-security@openssl.org`
+  - Contact: [openssl-security@openssl.org](mailto:openssl-security@openssl.org)
   - Reward: Paid bounty
   - Domains: `openssl.org`
   - Channels: email
@@ -7685,11 +7744,11 @@
 
   </details>
 
-- [Perl](http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Perl](http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `perl5-security-report@perl.org`
+  - Contact: [perl5-security-report@perl.org](mailto:perl5-security-report@perl.org)
   - Reward: Paid bounty
   - Domains: `perldoc.perl.org`
   - Channels: email
@@ -7697,11 +7756,11 @@
 
   </details>
 
-- [PHP](https://bugs.php.net/report.php?bug_type=Security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PHP](https://bugs.php.net/report.php?bug_type=Security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@php.net`
+  - Contact: [security@php.net](mailto:security@php.net)
   - Reward: Paid bounty
   - Domains: `bugs.php.net`
   - Channels: email
@@ -7713,7 +7772,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@phpmyadmin.net`
+  - Contact: [security@phpmyadmin.net](mailto:security@phpmyadmin.net)
   - Domains: `phpmyadmin.net`
   - Channels: email
   - Open-source phpMyAdmin project with a security page and vulnerability disclosure contact.
@@ -7724,7 +7783,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@matomo.org`
+  - Contact: [security@matomo.org](mailto:security@matomo.org)
   - Domains: `piwik.org`
   - Channels: email
   - Piwik is the former name of the open source Matomo analytics project, and its security page explains how to report issues.
@@ -7735,18 +7794,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@playframework.com`
+  - Contact: [security@playframework.com](mailto:security@playframework.com)
   - Domains: `playframework.com`
   - Channels: email
   - Open-source Play Framework project with a security vulnerability reporting page.
 
   </details>
 
-- [Python](https://www.python.org/dev/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Python](https://www.python.org/dev/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@python.org`
+  - Contact: [security@python.org](mailto:security@python.org)
   - Reward: Paid bounty
   - Domains: `python.org`
   - Channels: email
@@ -7754,7 +7813,7 @@
 
   </details>
 
-- [Qmail](https://cr.yp.to/qmail/guarantee.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Qmail](https://cr.yp.to/qmail/guarantee.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -7765,7 +7824,7 @@
 
   </details>
 
-- [RSK](https://developers.rsk.co/contribute/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [RSK](https://developers.rsk.co/contribute/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -7780,8 +7839,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@rust-lang.org`
-  - PGP: https://www.rust-lang.org/static/keys/rust-security-team-key.gpg.ascii
+  - Contact: [security@rust-lang.org](mailto:security@rust-lang.org)
+  - [PGP](https://www.rust-lang.org/static/keys/rust-security-team-key.gpg.ascii)
   - Domains: `rust-lang.org`
   - Channels: email
   - Open source programming language project with a published security policy.
@@ -7792,18 +7851,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `critical@sailsjs.io`
+  - Contact: [critical@sailsjs.io](mailto:critical@sailsjs.io)
   - Domains: `sailsjs.com`
   - Channels: email
   - Open-source Node.js framework with a dedicated security page for reporting vulnerabilities.
 
   </details>
 
-- [SerenityOS](https://www.serenityos.org/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SerenityOS](https://www.serenityos.org/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `kling@serenityos.org`
+  - Contact: [kling@serenityos.org](mailto:kling@serenityos.org)
   - Reward: Paid bounty
   - Domains: `serenityos.org`
   - Channels: email
@@ -7815,18 +7874,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://docs.silverstripe.org/en/contributing/release_process/#security-releases
+  - [Submission](https://docs.silverstripe.org/en/contributing/release_process/#security-releases)
   - Domains: `docs.silverstripe.org`
   - Channels: form
   - HQ: New Zealand. Open-source CMS project documenting its security release process.
 
   </details>
 
-- [Stellar](https://www.stellar.org/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Stellar](https://www.stellar.org/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@stellar.org`
+  - Contact: [security@stellar.org](mailto:security@stellar.org)
   - Reward: Paid bounty
   - Domains: `stellar.org`
   - Channels: email
@@ -7838,7 +7897,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@syncthing.net`
+  - Contact: [security@syncthing.net](mailto:security@syncthing.net)
   - Domains: `syncthing.net`
   - Channels: email
   - Open-source file synchronization project with a dedicated security page.
@@ -7849,7 +7908,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tezos.com`
+  - Contact: [security@tezos.com](mailto:security@tezos.com)
   - Domains: `tezos.foundation`
   - Channels: email
   - HQ: Switzerland. Tezos is an open-source blockchain project, so its program is classified as global.
@@ -7860,7 +7919,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `johan@thethingsnetwork.org`
+  - Contact: [johan@thethingsnetwork.org](mailto:johan@thethingsnetwork.org)
   - Domains: `thethingsnetwork.org`
   - Channels: email
   - HQ: Netherlands. Open LoRaWAN network community with a responsible disclosure page.
@@ -7871,7 +7930,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@typo3.org`
+  - Contact: [security@typo3.org](mailto:security@typo3.org)
   - Domains: `typo3.org`
   - Channels: email
   - Open-source CMS project with a security team page.
@@ -7882,8 +7941,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ubuntu.com`
-  - PGP: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x407260f7616ece4d9d12462798e9740dc34539e0
+  - Contact: [security@ubuntu.com](mailto:security@ubuntu.com)
+  - [PGP](https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x407260f7616ece4d9d12462798e9740dc34539e0)
   - Domains: `ubuntu.com`
   - Channels: email
   - HQ: United Kingdom. Open-source OS project with a disclosure policy; listed in diodb as full safe harbor (unverified)
@@ -7894,18 +7953,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@umbraco.com`
+  - Contact: [security@umbraco.com](mailto:security@umbraco.com)
   - Domains: `umbraco.com`
   - Channels: email
   - HQ: Denmark. Open-source CMS with a product security page.
 
   </details>
 
-- [web3 foundation](https://web3.foundation/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [web3 foundation](https://web3.foundation/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-report@web3.foundation`
+  - Contact: [security-report@web3.foundation](mailto:security-report@web3.foundation)
   - Reward: Paid bounty
   - Domains: `web3.foundation`
   - Channels: email
@@ -7927,18 +7986,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@xenproject`
+  - Contact: [security@xenproject](mailto:security@xenproject)
   - Domains: `xenproject.org`
   - Channels: email
   - Xen Project is an open-source hypervisor project that maintains a public security policy for reporting vulnerabilities.
 
   </details>
 
-- [Zilliqa](https://www.zilliqa.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zilliqa](https://www.zilliqa.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://dev.zilliqa.com/docs/contributors/contribute-bug-bounty/
+  - [Submission](https://dev.zilliqa.com/docs/contributors/contribute-bug-bounty/)
   - Reward: Paid bounty
   - Domains: `dev.zilliqa.com`
   - Channels: form
@@ -7950,7 +8009,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://wiki.zimbra.com/wiki/Security_Center
+  - [Submission](https://wiki.zimbra.com/wiki/Security_Center)
   - Domains: `wiki.zimbra.com`
   - Channels: form
   - Zimbra is an open-source email and collaboration platform that maintains a responsible disclosure policy.

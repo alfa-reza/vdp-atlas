@@ -1,23 +1,20 @@
 # Kazakhstan
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Kazakhstan.md)
 
-**4 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+**4 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (5)](#perusahaan--platform-5)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,33 +25,33 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [KZ-CERT](https://www.cert.gov.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KZ-CERT](https://www.cert.gov.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `team@cert.gov.kz`
+  - Kontak: [team@cert.gov.kz](mailto:team@cert.gov.kz)
   - Domain: `cert.gov.kz`
   - Kanal: email
   - Telegram @kzcert, hotline 1400; kerentanan situs pemerintah lewat TumarOne (lihat PAID)
 
   </details>
-- [KZ-FinCERT (Agency for Regulation and Development of the Financial Market)](https://www.gov.kz/org/ardfm/activities/15506?lang=en) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KZ-FinCERT (Agency for Regulation and Development of the Financial Market)](https://www.gov.kz/org/ardfm/activities/15506?lang=en) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cyberalarm@finreg.kz`
+  - Kontak: [cyberalarm@finreg.kz](mailto:cyberalarm@finreg.kz)
   - Bahasa: EN/RU
   - Domain: `finreg.kz`, `gov.kz`
   - Kanal: email, cert
   - Departemen Informasi dan Keamanan Siber dari Badan Regulasi dan Pengembangan Pasar Keuangan menjalankan KZ-FinCERT untuk sektor keuangan Kazakhstan. Halaman resminya mencantumkan e-mail kontak cyberalarm@finreg.kz dan telepon +7 (727) 237-10-28. Tidak ditemukan VDP publik, imbalan, atau pernyataan safe harbor.
 
   </details>
-- [Medical Center of the Presidential Affairs Administration (bmcudp.kz)](https://bmcudp.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Medical Center of the Presidential Affairs Administration (bmcudp.kz)](https://bmcudp.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@kazinsys.kz`
-  - security.txt: https://bmcudp.kz/.well-known/security.txt
+  - Kontak: [security@kazinsys.kz](mailto:security@kazinsys.kz)
+  - [security.txt](https://bmcudp.kz/.well-known/security.txt)
   - Bahasa: RU/KK/EN
   - Domain: `bmcudp.kz`
   - Kanal: security_txt, email
@@ -64,13 +61,13 @@
 
 ## Perusahaan & platform (5)
 
-- [Beeline Kazakhstan (KaR-Tel LLP)](https://beeline.kz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Beeline Kazakhstan (KaR-Tel LLP)](https://beeline.kz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@beeline.kz`
-  - Kebijakan: https://beeline.kz/binaries/content/assets/example/responsible-disclosure-policy.pdf
-  - security.txt: https://beeline.kz/.well-known/security.txt
+  - Kontak: [security@beeline.kz](mailto:security@beeline.kz)
+  - [Kebijakan](https://beeline.kz/binaries/content/assets/example/responsible-disclosure-policy.pdf)
+  - [security.txt](https://beeline.kz/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Beeline will not take legal action against users for disclosing vulnerabilities where the following rules have been complied with in the disclosure."
   - Pengakuan: Ucapan terima kasih
@@ -81,7 +78,7 @@
 
   </details>
 
-- [Freedom Bank Kazakhstan Vulnerability Reporting Policy](https://bankffin.kz/en/vulnerability-reporting-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Freedom Bank Kazakhstan Vulnerability Reporting Policy](https://bankffin.kz/en/vulnerability-reporting-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -94,12 +91,12 @@
 
   </details>
 
-- [Gamechanger (ТОО «Gamechanger»)](https://gamechanger.kz/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gamechanger (ТОО «Gamechanger»)](https://gamechanger.kz/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `Developers@Gamechanger.kz`
-  - Kebijakan: https://gamechangercraft.kz/legal/vulnerability-disclosure
+  - Kontak: [Developers@Gamechanger.kz](mailto:Developers@Gamechanger.kz)
+  - [Kebijakan](https://gamechangercraft.kz/legal/vulnerability-disclosure)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: RU
   - Domain: `gamechanger.kz`, `gamechangercraft.kz`, `gamechangerweb.kz`
@@ -108,7 +105,7 @@
 
   </details>
 
-- [Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)](https://tumar.one/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)](https://tumar.one/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -127,11 +124,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Kazakhstan invest.gov.kz cluster](https://invest.gov.kz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kazakhstan invest.gov.kz cluster](https://invest.gov.kz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@kazinsys.kz`
+  - Kontak: [security@kazinsys.kz](mailto:security@kazinsys.kz)
   - Domain: `invest.gov.kz`
   - Kanal: email, security_txt
   - Klaster security.txt situs investasi pemerintah.

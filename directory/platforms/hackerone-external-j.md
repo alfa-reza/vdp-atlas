@@ -1,60 +1,43 @@
 # HackerOne (External Directory): J (104)
 
-[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
+[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
 > **104 external directory references** collected automatically from HackerOne (last synced `2026-12-12`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
-
-<details>
-<summary><strong>Icon legend</strong></summary>
-
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
-
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
-
-</details>
 
 - [J Front Retailing](https://hackerone.com/jfront)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://j-front-retailing.com
+  - [Website](http://j-front-retailing.com)
 
   </details>
 - [J. Paul Getty Trust](https://hackerone.com/j_paul_getty_trust)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://getty.edu
+  - [Website](http://getty.edu)
 
   </details>
 - [J.Crew](https://hackerone.com/j-crew-1)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jcrew.com/
+  - [Website](http://www.jcrew.com/)
 
   </details>
 - [Jabil](https://hackerone.com/jabil)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jabil.com
+  - [Website](http://www.jabil.com)
 
   </details>
 - [Jaccs](https://hackerone.com/jaccs)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jaccs.co.jp
+  - [Website](http://jaccs.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -62,21 +45,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jacobs.com
+  - [Website](http://www.jacobs.com)
 
   </details>
 - [jagonews24.com](https://hackerone.com/jagonews24_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jagonews24.com
+  - [Website](http://jagonews24.com)
 
   </details>
 - [Jaidah Group](https://hackerone.com/jaidah_group)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jaidah.com.qa
+  - [Website](http://jaidah.com.qa)
   - Country: QA (inferred by scraper, unverified)
 
   </details>
@@ -84,14 +67,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jajerkhut.com
+  - [Website](http://jajerkhut.com)
 
   </details>
 - [Jammu and Kashmir State Board of School Education जम्मू कश्मीर राज्य शिक्षा संस्](https://hackerone.com/jammu_and_kashmir_state_b)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jkbose.co.in/
+  - [Website](http://jkbose.co.in/)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -99,28 +82,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jampp.com
+  - [Website](http://jampp.com)
 
   </details>
 - [Jan Japan](https://hackerone.com/jan_japan)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://janjapan.com
+  - [Website](http://janjapan.com)
 
   </details>
 - [Japan Airlines](https://hackerone.com/japanairlines)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jal.com
+  - [Website](http://jal.com)
 
   </details>
 - [Japan Exchange Group](https://hackerone.com/tokyostockexchangeglobal)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://JPX.co.jp/
+  - [Website](http://JPX.co.jp/)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -128,7 +111,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jsf.co.jp
+  - [Website](http://jsf.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -136,7 +119,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jti.co.jp
+  - [Website](http://jti.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -144,14 +127,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jarden.com
+  - [Website](http://www.jarden.com)
 
   </details>
 - [Jardine Matheson Holdings](https://hackerone.com/jardinepacificfinancei)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jardines.com
+  - [Website](http://jardines.com)
 
   </details>
 - [Jaumo](https://hackerone.com/jaumo_)
@@ -159,28 +142,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://javatpoint.com
+  - [Website](http://javatpoint.com)
 
   </details>
 - [Jawbone](https://hackerone.com/jawbone)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jawbone.com/
+  - [Website](http://www.jawbone.com/)
 
   </details>
 - [Jay Freeman](https://hackerone.com/jay_freeman)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://saurik.com
+  - [Website](http://saurik.com)
 
   </details>
 - [Jaypee Institute of Inormation Technology](https://hackerone.com/jaypee_institute_of_inorm)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jiit.ac.in
+  - [Website](http://www.jiit.ac.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -188,35 +171,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jazz.co
+  - [Website](http://jazz.co)
 
   </details>
 - [Jazz.net Team](https://hackerone.com/jazz_net_team)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jazz.net/projects/rational-team-concert
+  - [Website](http://jazz.net/projects/rational-team-concert)
 
   </details>
 - [Jb Hunt Transport Services](https://hackerone.com/jbhunt360)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jbhunt.com
+  - [Website](http://www.jbhunt.com)
 
   </details>
 - [JBoss Developer](https://hackerone.com/jboss_developer)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.jboss.org/products/amq.html
+  - [Website](https://www.jboss.org/products/amq.html)
 
   </details>
 - [JBS](https://hackerone.com/jbsoficial)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jbs.com.br
+  - [Website](http://www.jbs.com.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -224,72 +207,72 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jcpenney.com
+  - [Website](http://www.jcpenney.com)
 
   </details>
 - [JD Wetherspoon](https://hackerone.com/jd_wetherspoon)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jdwetherspoon.com
+  - [Website](http://jdwetherspoon.com)
 
   </details>
 - [JD.COM](https://hackerone.com/jd_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jd.com
+  - [Website](http://www.jd.com)
 
   </details>
 - [Jeevansathi.com](https://hackerone.com/jeevansathi_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jeevansathi.com/
+  - [Website](http://jeevansathi.com/)
 
   </details>
 - [Jeff Atwood](https://hackerone.com/jeff_atwood)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://codinghorror.com
+  - [Website](http://codinghorror.com)
 
   </details>
 - [Jefferies](https://hackerone.com/jefferies-group)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jefferies.com
+  - [Website](http://www.jefferies.com)
 
   </details>
 - [Jenbacher Limited](https://hackerone.com/jenbacher_limited)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://information.jenbacher.com/index.php
+  - [Website](https://information.jenbacher.com/index.php)
 
   </details>
 - [Jenkins](https://hackerone.com/jenkins)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jenkins-ci.org
-  - Policy: https://wiki.jenkins-ci.org/display/JENKINS/Security+Advisories
-  - Disclosure / contact: https://wiki.jenkins-ci.org/display/JENKINS/How+to+report+an+issue#Howtoreportanissue-Creatingtheissue
+  - [Website](http://jenkins-ci.org)
+  - [Policy](https://wiki.jenkins-ci.org/display/JENKINS/Security+Advisories)
+  - [Disclosure / contact](https://wiki.jenkins-ci.org/display/JENKINS/How+to+report+an+issue#Howtoreportanissue-Creatingtheissue)
 
   </details>
 - [Jenkins Motor Parts](https://hackerone.com/jenkins_motor_parts)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jenkins.com
+  - [Website](http://jenkins.com)
 
   </details>
 - [Jerash University](https://hackerone.com/jerash_university)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jpu.edu.jo/
+  - [Website](http://www.jpu.edu.jo/)
   - Country: JO (inferred by scraper, unverified)
 
   </details>
@@ -297,7 +280,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jeronimomartins.pt
+  - [Website](http://www.jeronimomartins.pt)
   - Country: PT (inferred by scraper, unverified)
 
   </details>
@@ -305,51 +288,51 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jessops.com
+  - [Website](http://www.jessops.com)
 
   </details>
 - [Jet Airways](https://hackerone.com/jet_airways)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jetairways.com/
+  - [Website](http://www.jetairways.com/)
 
   </details>
 - [Jet.com](https://hackerone.com/jet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://jet.com
+  - [Website](https://jet.com)
 
   </details>
 - [JetBlue Airways](https://hackerone.com/jetblue-airways)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jetblue.com
+  - [Website](http://jetblue.com)
 
   </details>
 - [JetBrains](https://hackerone.com/jetbrains_old)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.jetbrains.com
-  - Policy: https://www.jetbrains.com/legal/docs/terms/coordinated-disclosure.html
-  - Disclosure / contact: https://youtrack.jetbrains.com/
+  - [Website](https://www.jetbrains.com)
+  - [Policy](https://www.jetbrains.com/legal/docs/terms/coordinated-disclosure.html)
+  - [Disclosure / contact](https://youtrack.jetbrains.com/)
 
   </details>
 - [JetSmarter](https://hackerone.com/jetsmarter)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://jetsmarter.com/
+  - [Website](https://jetsmarter.com/)
 
   </details>
 - [JFE Holdings](https://hackerone.com/jfeholdings)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.JFE-Holdings.co.jp
+  - [Website](http://www.JFE-Holdings.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -357,7 +340,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jgc.co.jp
+  - [Website](http://jgc.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -365,7 +348,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.suning.cn/
+  - [Website](http://www.suning.cn/)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -373,56 +356,56 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jstv.com
+  - [Website](http://jstv.com)
 
   </details>
 - [Jiangsu Yanghe Brewery Joint Stock Co](https://hackerone.com/jiangsuyanghebreweryjo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://chinayanghe.com
+  - [Website](http://chinayanghe.com)
 
   </details>
 - [Jiangxi Copper Co](https://hackerone.com/jiangxicoppercoltd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jxcc.com
+  - [Website](http://www.jxcc.com)
 
   </details>
 - [Jiayuan.Com International](https://hackerone.com/jiayuan_com_international)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jiayuan.com
+  - [Website](http://www.jiayuan.com)
 
   </details>
 - [Jibe](https://hackerone.com/jibe)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jibe.com
+  - [Website](http://jibe.com)
 
   </details>
 - [Jindal Steel & Power](https://hackerone.com/jsplcorporate)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jindalsteelpower.com
+  - [Website](http://www.jindalsteelpower.com)
 
   </details>
 - [Jive Software](https://hackerone.com/jive-software)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jivesoftware.com
+  - [Website](http://www.jivesoftware.com)
 
   </details>
 - [JK Tyre](https://hackerone.com/jk_tyre)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jktyre.com
+  - [Website](http://www.jktyre.com)
 
   </details>
 - [jkalsdfjlksajklfdsa](https://hackerone.com/jkalsdfjlksajklfdsa)
@@ -430,7 +413,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jmsmucker.com
+  - [Website](http://jmsmucker.com)
 
   </details>
 - [JNJ Mobile](https://hackerone.com/jnj-mobile)
@@ -438,7 +421,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jnu.edu.cn
+  - [Website](http://jnu.edu.cn)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -446,14 +429,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.joann.com/
+  - [Website](http://www.joann.com/)
 
   </details>
 - [Job Bank](https://hackerone.com/job_bank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jobbank.gc.ca
+  - [Website](http://www.jobbank.gc.ca)
   - Country: CA (inferred by scraper, unverified)
 
   </details>
@@ -461,7 +444,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jobswitch.in
+  - [Website](http://jobswitch.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -469,14 +452,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jobscore.com
+  - [Website](http://jobscore.com)
 
   </details>
 - [JobStreetID](https://hackerone.com/jobstreetid)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jobstreet.co.id
+  - [Website](http://jobstreet.co.id)
   - Country: ID (inferred by scraper, unverified)
 
   </details>
@@ -484,21 +467,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://escobardiamonds.com
+  - [Website](http://escobardiamonds.com)
 
   </details>
 - [Joe Monster.org](https://hackerone.com/joe_monster_org)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://joemonster.org
+  - [Website](http://joemonster.org)
 
   </details>
 - [John Grenfell & Son](https://hackerone.com/john_grenfell_son)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://johngrenfell.co.uk
+  - [Website](http://johngrenfell.co.uk)
   - Country: GB (inferred by scraper, unverified)
 
   </details>
@@ -506,70 +489,70 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.johnhancock.com/
-  - Disclosure / contact: https://hackerone.com/6e95df81-34a6-49a5-83e3-d24cd6212f48/embedded_submissions/new
+  - [Website](https://www.johnhancock.com/)
+  - [Disclosure / contact](https://hackerone.com/6e95df81-34a6-49a5-83e3-d24cd6212f48/embedded_submissions/new)
 
   </details>
 - [John Lewis & Partners](https://hackerone.com/john_lewis)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://johnlewis.com
-  - Contact: `vulnerability.disclosure@johnlewis.co.uk`
+  - [Website](https://johnlewis.com)
+  - Contact: [vulnerability.disclosure@johnlewis.co.uk](mailto:vulnerability.disclosure@johnlewis.co.uk)
 
   </details>
 - [Johnny Dang & co](https://hackerone.com/johnny_dang_co)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://tvjohnny.net
+  - [Website](http://tvjohnny.net)
 
   </details>
 - [Johnson & Johnson](https://hackerone.com/jnj)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jnj.com
-  - Policy: http://www.productsecurity.jnj.com/
-  - Contact: `productsecurity@its.jnj.com`
+  - [Website](http://jnj.com)
+  - [Policy](http://www.productsecurity.jnj.com/)
+  - Contact: [productsecurity@its.jnj.com](mailto:productsecurity@its.jnj.com)
 
   </details>
 - [Johnson Controls](https://hackerone.com/johnsoncontrols)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.johnsoncontrols.com
+  - [Website](http://www.johnsoncontrols.com)
 
   </details>
 - [Johnson Matthey](https://hackerone.com/johnsonmatthey)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.matthey.com
+  - [Website](http://www.matthey.com)
 
   </details>
 - [join.me](https://hackerone.com/joinme)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://join.me
-  - Contact: `security@logmein.com`
+  - [Website](http://join.me)
+  - Contact: [security@logmein.com](mailto:security@logmein.com)
 
   </details>
 - [Joomla](https://hackerone.com/joomla)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.joomla.org
-  - Policy: https://developer.joomla.org/cms/report-an-issue.html
-  - Contact: `security@joomla.org`
+  - [Website](https://www.joomla.org)
+  - [Policy](https://developer.joomla.org/cms/report-an-issue.html)
+  - Contact: [security@joomla.org](mailto:security@joomla.org)
 
   </details>
 - [Jornal de Brasília](https://hackerone.com/jornal_de_brasilia)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jornaldebrasilia.com.br
+  - [Website](http://jornaldebrasilia.com.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -577,7 +560,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jn.pt
+  - [Website](http://jn.pt)
   - Country: PT (inferred by scraper, unverified)
 
   </details>
@@ -585,28 +568,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.joyglobal.com
+  - [Website](http://www.joyglobal.com)
 
   </details>
 - [Joyalukkas](https://hackerone.com/joyalukkas)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.joyalukkas.com
+  - [Website](http://www.joyalukkas.com)
 
   </details>
 - [joyelry](https://hackerone.com/joyelry)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://joyelry.com
+  - [Website](http://joyelry.com)
 
   </details>
 - [Joyo Bank](https://hackerone.com/joyobank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://joyobank.co.jp
+  - [Website](http://joyobank.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -614,31 +597,31 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jruby.org
-  - Policy: http://jruby.org/security
-  - Disclosure / contact: http://jruby.org/security
-  - Contact: `security@jruby.org`
+  - [Website](http://jruby.org)
+  - [Policy](http://jruby.org/security)
+  - [Disclosure / contact](http://jruby.org/security)
+  - Contact: [security@jruby.org](mailto:security@jruby.org)
 
   </details>
 - [JSFiddle](https://hackerone.com/jsfiddle)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jsfiddle.net
+  - [Website](http://jsfiddle.net)
 
   </details>
 - [JSTOR](https://hackerone.com/jstor)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jstor.org
+  - [Website](http://www.jstor.org)
 
   </details>
 - [JSW Steel](https://hackerone.com/thejswgroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jsw.in
+  - [Website](http://www.jsw.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -646,28 +629,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jtglobal.com
+  - [Website](http://www.jtglobal.com)
 
   </details>
 - [Jtax Accounting & Taxation](https://hackerone.com/jtax_accounting_taxation)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jtax.com
+  - [Website](http://jtax.com)
 
   </details>
 - [JTB LIMITED](https://hackerone.com/jtb_limited)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jtb.com
+  - [Website](http://jtb.com)
 
   </details>
 - [JTEKT Corporation](https://hackerone.com/jtektcorporation)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jtekt.co.jp
+  - [Website](http://www.jtekt.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -675,7 +658,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jugem.jp
+  - [Website](http://jugem.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -683,7 +666,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jumbo.com
+  - [Website](http://www.jumbo.com)
 
   </details>
 - [Jumia](https://hackerone.com/jumia)
@@ -691,31 +674,31 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.jumpshare.com/
+  - [Website](https://www.jumpshare.com/)
 
   </details>
 - [Juniper](https://hackerone.com/junipernetworks)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://juniper.net
-  - Policy: https://www.juniper.net/us/en/security/report-vulnerability/
-  - Disclosure / contact: https://www.juniper.net/us/en/security/report-vulnerability/
-  - Contact: `sirt@juniper.net`
+  - [Website](http://juniper.net)
+  - [Policy](https://www.juniper.net/us/en/security/report-vulnerability/)
+  - [Disclosure / contact](https://www.juniper.net/us/en/security/report-vulnerability/)
+  - Contact: [sirt@juniper.net](mailto:sirt@juniper.net)
 
   </details>
 - [Junirullah](https://hackerone.com/junirullah)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://junirullah.com
+  - [Website](http://junirullah.com)
 
   </details>
 - [Junta de Andalucía](https://hackerone.com/junta_de_andalucia)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.juntadeandalucia.es
+  - [Website](http://www.juntadeandalucia.es)
   - Country: ES (inferred by scraper, unverified)
 
   </details>
@@ -723,7 +706,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://juroku.co.jp
+  - [Website](http://juroku.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -731,35 +714,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://justjared.com
+  - [Website](http://justjared.com)
 
   </details>
 - [JustCloud](https://hackerone.com/justcloud)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://justcloud.com
+  - [Website](http://justcloud.com)
 
   </details>
 - [Juvlon Email Mktg](https://hackerone.com/juvlon_email_mktg)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://juvlon.com
+  - [Website](http://juvlon.com)
 
   </details>
 - [JVZoo.com](https://hackerone.com/jvzoo_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jvzoo.com
+  - [Website](http://jvzoo.com)
 
   </details>
 - [Jx Holdings Inc](https://hackerone.com/jxholdingsincjhj)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jx-group.co.jp
+  - [Website](http://jx-group.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -767,7 +750,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.jyskebank.dk
+  - [Website](http://www.jyskebank.dk)
   - Country: DK (inferred by scraper, unverified)
 
   </details>

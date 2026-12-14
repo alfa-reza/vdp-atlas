@@ -1,23 +1,18 @@
 # Islandia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Iceland.md)
 
-**3 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (4)](#perusahaan--platform-4)
+**3 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (4)](#perusahaan--platform-4)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +23,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-IS](https://island.is/en/report-security-incidents-to-cert-is) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> formulir laporan membutuhkan eID Islandia
+- [CERT-IS](https://island.is/en/report-security-incidents-to-cert-is) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> formulir laporan membutuhkan eID Islandia
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -41,7 +36,7 @@
 
 ## Perusahaan & platform (4)
 
-- [Defend Iceland / Hackpod VDP](https://vdp.defendiceland.is/onboarding/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Defend Iceland / Hackpod VDP](https://vdp.defendiceland.is/onboarding/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -58,18 +53,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ccpgames.com`
+  - Kontak: [security@ccpgames.com](mailto:security@ccpgames.com)
   - Domain: `eveonline.com`
   - Kanal: email
   - Studio game asal Islandia, CCP Games, menerbitkan kebijakan pengungkapan bertanggung jawab untuk EVE Online.
 
   </details>
 
-- [ISNIC - .is registry](https://www.isnic.is/en/about/disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [ISNIC - .is registry](https://www.isnic.is/en/about/disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `isnic@isnic.is`
+  - Kontak: [isnic@isnic.is](mailto:isnic@isnic.is)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `isnic.is`
@@ -83,13 +78,13 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Íslandsbanki](https://www.islandsbanki.is/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Íslandsbanki](https://www.islandsbanki.is/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `secops@islandsbanki.is`
-  - security.txt: https://www.islandsbanki.is/.well-known/security.txt
-  - Hall of Fame: https://www.islandsbanki.is/en/article/thanks
+  - Kontak: [secops@islandsbanki.is](mailto:secops@islandsbanki.is)
+  - [security.txt](https://www.islandsbanki.is/.well-known/security.txt)
+  - [Hall of Fame](https://www.islandsbanki.is/en/article/thanks)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: IS/EN
   - Domain: `islandsbanki.is`

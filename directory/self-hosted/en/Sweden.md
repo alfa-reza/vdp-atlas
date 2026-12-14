@@ -1,23 +1,19 @@
 # Sweden
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Sweden.md)
 
-**10 active VDPs/bounties** · **23 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (21)](#subnational-governments-21) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (4)](#universities--institutions-4)
+**10 active VDPs/bounties** · **23 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (21)](#subnational-governments-21) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (4)](#universities--institutions-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,13 +24,13 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-SE (Swedish national CERT)](https://www.cert.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-SE (Swedish national CERT)](https://www.cert.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@cert.se`
-  - Policy: https://www.cert.se/coordinatedvulnerabilitydisclosure
-  - security.txt: https://cert.se/.well-known/security.txt
+  - Contact: [cert@cert.se](mailto:cert@cert.se)
+  - [Policy](https://www.cert.se/coordinatedvulnerabilitydisclosure)
+  - [security.txt](https://cert.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `cert.se`
   - Channels: email, security_txt, cert
@@ -43,11 +39,11 @@
 
 ## Subnational governments (21)
 
-- [City of Stockholm](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [City of Stockholm](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@stockholm.se`
+  - Contact: [security@stockholm.se](mailto:security@stockholm.se)
   - Safe harbor: Explicit
   - Safe harbor quote: "Vi kommer inte att vidta några rättsliga åtgärder mot dig som rapporterar i god tro och utan att orsaka skada."
   - Languages: SV
@@ -57,11 +53,11 @@
 
   </details>
 
-- [Sotenäs kommun](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Sotenäs kommun](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@sotenas.se`
+  - Contact: [info@sotenas.se](mailto:info@sotenas.se)
   - Safe harbor: Explicit
   - Safe harbor quote: "Vi vidtar inga rättsliga åtgärder mot dig som följer denna policy och agerar ansvarsfullt."
   - Languages: SV/EN
@@ -70,11 +66,11 @@
 
   </details>
 
-- [Täby kommun](https://www.taby.se/sakerhetsbrist) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Täby kommun](https://www.taby.se/sakerhetsbrist) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cyberincident@taby.se`
+  - Contact: [cyberincident@taby.se](mailto:cyberincident@taby.se)
   - Safe harbor: Explicit
   - Safe harbor quote: "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt."
   - Languages: EN/SV
@@ -89,206 +85,206 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Alingsås kommun](https://www.alingsas.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Alingsås kommun](https://www.alingsas.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it@alingsas.se`
-  - security.txt: https://www.alingsas.se/security.txt
+  - Contact: [it@alingsas.se](mailto:it@alingsas.se)
+  - [security.txt](https://www.alingsas.se/security.txt)
   - Languages: SV
   - Domains: `alingsas.se`
   - Channels: email, security_txt
   - The security.txt is past its Expires date (2026-09-30) but is still published at alingsas.se/security.txt.
 
   </details>
-- [Göteborgs Stad](https://goteborg.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Göteborgs Stad](https://goteborg.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-sak-soc@intraservice.goteborg.se`
+  - Contact: [it-sak-soc@intraservice.goteborg.se](mailto:it-sak-soc@intraservice.goteborg.se)
   - Languages: EN/SV
   - Domains: `goteborg.se`
   - Channels: email, security_txt
   - Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file.
 
   </details>
-- [Helsingborgs stad](https://helsingborg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Helsingborgs stad](https://helsingborg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `wpadmin@helsingborg.se`
-  - security.txt: https://helsingborg.se/.well-known/security.txt
+  - Contact: [wpadmin@helsingborg.se](mailto:wpadmin@helsingborg.se)
+  - [security.txt](https://helsingborg.se/.well-known/security.txt)
   - Languages: SV
   - Domains: `helsingborg.se`
   - Channels: email, security_txt
 
   </details>
-- [Karlskrona kommun](https://www.karlskrona.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Karlskrona kommun](https://www.karlskrona.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@karlskrona.se`
-  - security.txt: https://www.karlskrona.se/.well-known/security.txt
+  - Contact: [csirt@karlskrona.se](mailto:csirt@karlskrona.se)
+  - [security.txt](https://www.karlskrona.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `karlskrona.se`
   - Channels: email, security_txt
 
   </details>
-- [Partille kommun](https://www.partille.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Partille kommun](https://www.partille.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `kommunikation@partille.se`
-  - security.txt: https://www.partille.se/.well-known/security.txt
+  - Contact: [kommunikation@partille.se](mailto:kommunikation@partille.se)
+  - [security.txt](https://www.partille.se/.well-known/security.txt)
   - Languages: SV
   - Domains: `partille.se`
   - Channels: email, security_txt
 
   </details>
-- [Region Gävleborg](https://regiongavleborg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Region Gävleborg](https://regiongavleborg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `itsakerhet@regiongavleborg.se`
-  - security.txt: https://regiongavleborg.se/.well-known/security.txt
-  - Hall of Fame: https://regiongavleborg.se/tack-for-samarbetet.html
+  - Contact: [itsakerhet@regiongavleborg.se](mailto:itsakerhet@regiongavleborg.se)
+  - [security.txt](https://regiongavleborg.se/.well-known/security.txt)
+  - [Hall of Fame](https://regiongavleborg.se/tack-for-samarbetet.html)
   - Recognition: Thank-you credit
   - Languages: SV/EN
   - Domains: `regiongavleborg.se`
   - Channels: email, security_txt
 
   </details>
-- [Region Jämtland Härjedalen](https://regionjh.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Region Jämtland Härjedalen](https://regionjh.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `itsakerhet@regionjh.se`
-  - security.txt: https://regionjh.se/.well-known/security.txt
-  - PGP: https://keys.openpgp.org/search?q=itsakerhet%40regionjh.se
+  - Contact: [itsakerhet@regionjh.se](mailto:itsakerhet@regionjh.se)
+  - [security.txt](https://regionjh.se/.well-known/security.txt)
+  - [PGP](https://keys.openpgp.org/search?q=itsakerhet%40regionjh.se)
   - Languages: SV/EN
   - Domains: `regionjh.se`
   - Channels: email, security_txt
 
   </details>
-- [Region Kalmar län](https://regionkalmar.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Region Kalmar län](https://regionkalmar.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@regionkalmar.se`
-  - security.txt: https://regionkalmar.se/.well-known/security.txt
+  - Contact: [security@regionkalmar.se](mailto:security@regionkalmar.se)
+  - [security.txt](https://regionkalmar.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `regionkalmar.se`
   - Channels: email, security_txt
 
   </details>
-- [Region Kronoberg](https://regionkronoberg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Region Kronoberg](https://regionkronoberg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@regionkronoberg.se`
-  - security.txt: https://regionkronoberg.se/.well-known/security.txt
+  - Contact: [security@regionkronoberg.se](mailto:security@regionkronoberg.se)
+  - [security.txt](https://regionkronoberg.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `regionkronoberg.se`, `kronoberg.se`
   - Channels: email, security_txt
 
   </details>
-- [Region Stockholm](https://regionstockholm.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Region Stockholm](https://regionstockholm.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `externwebb@regionstockholm.se`
-  - security.txt: https://regionstockholm.se/.well-known/security.txt
+  - Contact: [externwebb@regionstockholm.se](mailto:externwebb@regionstockholm.se)
+  - [security.txt](https://regionstockholm.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `regionstockholm.se`
   - Channels: email, security_txt
 
   </details>
-- [Region Sörmland](https://regionsormland.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Region Sörmland](https://regionsormland.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@regionsormland.se`
-  - security.txt: https://regionsormland.se/.well-known/security.txt
+  - Contact: [security@regionsormland.se](mailto:security@regionsormland.se)
+  - [security.txt](https://regionsormland.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `regionsormland.se`
   - Channels: email, security_txt
 
   </details>
-- [Region Uppsala](https://regionuppsala.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Region Uppsala](https://regionuppsala.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `itsakerhet@regionuppsala.se`
-  - security.txt: https://regionuppsala.se/.well-known/security.txt
-  - PGP: https://keys.openpgp.org/search?q=itsakerhet%40regionuppsala.se
+  - Contact: [itsakerhet@regionuppsala.se](mailto:itsakerhet@regionuppsala.se)
+  - [security.txt](https://regionuppsala.se/.well-known/security.txt)
+  - [PGP](https://keys.openpgp.org/search?q=itsakerhet%40regionuppsala.se)
   - Languages: SV/EN
   - Domains: `regionuppsala.se`
   - Channels: email, security_txt
 
   </details>
-- [Region Västerbotten](https://regionvasterbotten.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Region Västerbotten](https://regionvasterbotten.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@regionvasterbotten.se`
-  - security.txt: https://regionvasterbotten.se/.well-known/security.txt
-  - PGP: https://regionvasterbotten.se/RV-public-key.txt
+  - Contact: [security@regionvasterbotten.se](mailto:security@regionvasterbotten.se)
+  - [security.txt](https://regionvasterbotten.se/.well-known/security.txt)
+  - [PGP](https://regionvasterbotten.se/RV-public-key.txt)
   - Languages: SV/EN
   - Domains: `regionvasterbotten.se`
   - Channels: email, security_txt
   - The Contact line in security.txt is written without a mailto: prefix. The file is PGP-signed.
 
   </details>
-- [Region Östergötland](https://regionostergotland.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Region Östergötland](https://regionostergotland.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@regionostergotland.se`
-  - security.txt: https://regionostergotland.se/.well-known/security.txt
+  - Contact: [security@regionostergotland.se](mailto:security@regionostergotland.se)
+  - [security.txt](https://regionostergotland.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `regionostergotland.se`
   - Channels: email, security_txt
 
   </details>
-- [Skövde kommun](https://www.skovde.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Skövde kommun](https://www.skovde.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `webb@skovde.se`
-  - security.txt: https://www.skovde.se/.well-known/security.txt
+  - Contact: [webb@skovde.se](mailto:webb@skovde.se)
+  - [security.txt](https://www.skovde.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `skovde.se`
   - Channels: email, security_txt
 
   </details>
-- [Sunne kommun](https://sunne.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sunne kommun](https://sunne.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@sunne.se`
-  - security.txt: https://sunne.se/.well-known/security.txt
+  - Contact: [cert@sunne.se](mailto:cert@sunne.se)
+  - [security.txt](https://sunne.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `sunne.se`
   - Channels: email, security_txt
 
   </details>
-- [Södertälje kommun](https://www.sodertalje.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Södertälje kommun](https://www.sodertalje.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `kommunikation@sodertalje.se`
-  - security.txt: https://www.sodertalje.se/.well-known/security.txt
+  - Contact: [kommunikation@sodertalje.se](mailto:kommunikation@sodertalje.se)
+  - [security.txt](https://www.sodertalje.se/.well-known/security.txt)
   - Languages: SV
   - Domains: `sodertalje.se`
   - Channels: email, security_txt
 
   </details>
-- [Trollhättans stad](https://www.trollhattan.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Trollhättans stad](https://www.trollhattan.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sakerhet@trollhattan.se`
-  - security.txt: https://www.trollhattan.se/.well-known/security.txt
+  - Contact: [sakerhet@trollhattan.se](mailto:sakerhet@trollhattan.se)
+  - [security.txt](https://www.trollhattan.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `trollhattan.se`
   - Channels: email, security_txt
@@ -301,7 +297,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@accodeing.com`
+  - Contact: [info@accodeing.com](mailto:info@accodeing.com)
   - Domains: `accodeing.com`
   - Channels: email
   - Accodeing to you is a Stockholm-based IT services company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -312,7 +308,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `securityreport@avanza.se`
+  - Contact: [securityreport@avanza.se](mailto:securityreport@avanza.se)
   - Domains: `avanza.se`
   - Channels: email
   - Avanza is a Swedish online bank and stockbroker with a security page for reporting vulnerabilities.
@@ -323,7 +319,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@bankid.com`
+  - Contact: [responsible-disclosure@bankid.com](mailto:responsible-disclosure@bankid.com)
   - Domains: `bankid.com`
   - Channels: email
   - Swedish electronic identification provider headquartered in Stockholm.
@@ -334,7 +330,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@betternow.org`
+  - Contact: [security@betternow.org](mailto:security@betternow.org)
   - Domains: `intl.betternow.org`
   - Channels: email
   - BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.
@@ -345,14 +341,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sirt@sbab.se`
+  - Contact: [sirt@sbab.se](mailto:sirt@sbab.se)
   - Domains: `sbab.se`
   - Channels: email
   - SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [Trustly](https://www.trustly.com/security/disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [Trustly](https://www.trustly.com/security/disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -366,7 +362,7 @@
 
   </details>
 
-- [Vattenfall](https://group.vattenfall.com/site-assets/privacy-policy---general) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Vattenfall](https://group.vattenfall.com/site-assets/privacy-policy---general) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -386,45 +382,45 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Karlstads universitet](https://kau.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Karlstads universitet](https://kau.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@kau.se`
-  - security.txt: https://kau.se/.well-known/security.txt
+  - Contact: [abuse@kau.se](mailto:abuse@kau.se)
+  - [security.txt](https://kau.se/.well-known/security.txt)
   - Languages: SV/EN
   - Domains: `kau.se`
   - Channels: email, security_txt
   - The security.txt is past its Expires date (2026-06-04) but is still published.
 
   </details>
-- [KTH Royal Institute of Technology](https://www.kth.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KTH Royal Institute of Technology](https://www.kth.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@kth.se`
+  - Contact: [abuse@kth.se](mailto:abuse@kth.se)
   - Languages: EN/SV
   - Domains: `kth.se`
   - Channels: email, security_txt
   - security.txt contact abuse@kth.se (expires 31 Dec 2026)
 
   </details>
-- [Lund University](https://www.lunduniversity.lu.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Lund University](https://www.lunduniversity.lu.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@lu.se`
+  - Contact: [abuse@lu.se](mailto:abuse@lu.se)
   - Languages: EN/SV
   - Domains: `lunduniversity.lu.se`
   - Channels: email, security_txt
   - security.txt contacts abuse@lu.se / security@lu.se (expires 31 Dec 2027)
 
   </details>
-- [UU-CSIRT (Uppsala University)](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UU-CSIRT (Uppsala University)](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@uu.se`
+  - Contact: [security@uu.se](mailto:security@uu.se)
   - Languages: SV/EN
   - Domains: `uu.se`
   - Channels: email, cert

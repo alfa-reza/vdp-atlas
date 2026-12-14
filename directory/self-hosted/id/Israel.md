@@ -1,29 +1,27 @@
 # Israel
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Israel.md)
 
-**4 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+**4 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (5)](#perusahaan--platform-5)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> Kredit CVE
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (2)
 
-- [INCD CVD/CNA](https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (parsial)
+- [INCD CVD/CNA](https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -41,7 +39,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Tel Aviv-Yafo & Jerusalem via INCD 119](https://www.gov.il/he/service/cyber-event-report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Tel Aviv-Yafo & Jerusalem via INCD 119](https://www.gov.il/he/service/cyber-event-report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -54,7 +52,7 @@
 
 ## Perusahaan & platform (5)
 
-- [7IT Solutions](https://7it.co.il/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [7IT Solutions](https://7it.co.il/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -68,11 +66,11 @@
 
   </details>
 
-- [SolarEdge](https://www.solaredge.com/us/cyber-security-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SolarEdge](https://www.solaredge.com/us/cyber-security-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `HWBugBounty@solaredge.com`
+  - Kontak: [HWBugBounty@solaredge.com](mailto:HWBugBounty@solaredge.com)
   - Imbalan: Bounty berbayar
   - Domain: `solaredge.com`
   - Kanal: email
@@ -80,7 +78,7 @@
 
   </details>
 
-- [Walla! Communication](https://apps.walla.co.il/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Walla! Communication](https://apps.walla.co.il/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -98,24 +96,24 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Fiverr](https://www.fiverr.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Fiverr](https://www.fiverr.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@fiverr.com`
-  - security.txt: https://www.fiverr.com/.well-known/security.txt
+  - Kontak: [security@fiverr.com](mailto:security@fiverr.com)
+  - [security.txt](https://www.fiverr.com/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `fiverr.com`
   - Kanal: email, security_txt
   - security.txt hanya memuat email kontak keamanan; tidak ada kebijakan atau ketentuan program yang dipublikasikan di situs.
 
   </details>
-- [Wix](https://www.wix.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Wix](https://www.wix.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-report@wix.com`
-  - security.txt: https://www.wix.com/security.txt
+  - Kontak: [security-report@wix.com](mailto:security-report@wix.com)
+  - [security.txt](https://www.wix.com/security.txt)
   - Bahasa: EN
   - Domain: `wix.com`
   - Kanal: email, security_txt

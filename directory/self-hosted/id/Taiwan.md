@@ -1,33 +1,31 @@
 # Taiwan
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Taiwan.md)
 
-**9 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (1)](#universitas--institusi-1)
+**9 VDP & bounty aktif** · **7 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> Kredit CVE
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (3)
 
-- [TWCERT/CC Coordinated Vulnerability Disclosure](https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [TWCERT/CC Coordinated Vulnerability Disclosure](https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cve@cert.org.tw`
+  - Kontak: [cve@cert.org.tw](mailto:cve@cert.org.tw)
   - Pengakuan: Kredit CVE, Ucapan terima kasih
   - Bahasa: EN/ZH
   - Domain: `twcert.org.tw`
@@ -41,23 +39,23 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Financial Information Sharing and Analysis Center (F-ISAC Taiwan)](https://www.fisac.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Financial Information Sharing and Analysis Center (F-ISAC Taiwan)](https://www.fisac.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `notice@fisac.tw`
-  - Pengajuan: https://www.fisac.tw/ORG/QueryOrgIntroduce/Query
+  - Kontak: [notice@fisac.tw](mailto:notice@fisac.tw)
+  - [Pengajuan](https://www.fisac.tw/ORG/QueryOrgIntroduce/Query)
   - Bahasa: ZH/EN
   - Domain: `fisac.tw`
   - Kanal: email
   - Didirikan oleh Komisi Pengawas Keuangan Taiwan pada 2017, F-ISAC berbagi intelijen ancaman siber dengan lembaga keuangan anggota dari sektor perbankan, sekuritas, dan asuransi. Kontak publiknya service@fisac.tw dan kotak surat berbagi intelijen/pelaporan notice@fisac.tw.
 
   </details>
-- [TANet CERT](https://info.cert.tanet.edu.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TANet CERT](https://info.cert.tanet.edu.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `service@cert.tanet.edu.tw`
+  - Kontak: [service@cert.tanet.edu.tw](mailto:service@cert.tanet.edu.tw)
   - Domain: `info.cert.tanet.edu.tw`
   - Kanal: email
   - CERT jaringan pendidikan yang meneruskan alert TWCERT/CC ke kampus; laporkan temuan situs kampus ke kampus terkait dan minta balasan tertulis.
@@ -66,7 +64,7 @@
 
 ## Pemerintah daerah (2)
 
-- [HITCON ZeroDay](https://zeroday.hitcon.org) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [HITCON ZeroDay](https://zeroday.hitcon.org) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -83,7 +81,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Taipei City Government Cybersecurity Center (臺北市政府資訊局資通安全中心)](https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Taipei City Government Cybersecurity Center (臺北市政府資訊局資通安全中心)](https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -96,7 +94,7 @@
 
 ## Perusahaan & platform (10)
 
-- [ASUS PSIRT](https://www.asus.com/security-advisory) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [ASUS PSIRT](https://www.asus.com/security-advisory) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -109,7 +107,7 @@
 
   </details>
 
-- [AUO Display Plus](https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [AUO Display Plus](https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -127,18 +125,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@htc.com`
+  - Kontak: [security@htc.com](mailto:security@htc.com)
   - Domain: `htc.com`
   - Kanal: email
   - Produsen elektronik konsumen asal Taiwan dengan halaman keamanan produk.
 
   </details>
 
-- [ITE Tech PSIRT](https://www.ite.com.tw/en/about/vision) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [ITE Tech PSIRT](https://www.ite.com.tw/en/about/vision) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `PSIRT@ite.com.tw`
+  - Kontak: [PSIRT@ite.com.tw](mailto:PSIRT@ite.com.tw)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "To encourage responsible vulnerability disclosure, the company promises that it will not take any legal action against the reporting party or cybersecurity researchers as long as they comply with the Product Cybersecurity Vulnerability Reporting Policy."
   - Pengakuan: Ucapan terima kasih
@@ -160,7 +158,7 @@
 
   </details>
 
-- [MediaTek Product Security](https://corp.mediatek.com/product-security-bulletin/January-2026) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [MediaTek Product Security](https://corp.mediatek.com/product-security-bulletin/January-2026) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -172,11 +170,11 @@
 
   </details>
 
-- [Synology](https://www.synology.com/de-de/security/bounty_program#scope_and_reward) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Synology](https://www.synology.com/de-de/security/bounty_program#scope_and_reward) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key`
+  - Kontak: [bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key](mailto:bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key)
   - Imbalan: Bounty berbayar
   - Domain: `synology.com`
   - Kanal: email
@@ -189,11 +187,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [D-Link Security](http://securityadvisories.dlink.com/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
+- [D-Link Security](http://securityadvisories.dlink.com/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@dlink.com`
+  - Kontak: [security@dlink.com](mailto:security@dlink.com)
   - Pengakuan: Kredit CVE
   - Bahasa: EN
   - Domain: `securityadvisories.dlink.com`
@@ -201,22 +199,22 @@
   - Advisory dengan referensi pelapor/CVE (pola lama); kanal lemah, halaman kebijakan terkini belum terverifikasi; lebih baik laporkan kerentanan produk D-Link via TWCERT/CC untuk kredit CVE/TVN.
 
   </details>
-- [ZyTemp / Radiant Innovation](https://www.zytemp.com/support/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ZyTemp / Radiant Innovation](https://www.zytemp.com/support/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `inbound-psirt-v26@radiantek.com.tw`
+  - Kontak: [inbound-psirt-v26@radiantek.com.tw](mailto:inbound-psirt-v26@radiantek.com.tw)
   - Bahasa: EN
   - Domain: `zytemp.com`
   - Kanal: email
   - Pengakuan tidak dinyatakan; cakupan mencakup websites + products + services sehingga temuan web tanpa perangkat keras; program ramping/tampak baru, kompetisi sangat rendah.
 
   </details>
-- [Zyxel PSIRT](https://www.zyxel.com/global/en/support/security-psirt-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Zyxel PSIRT](https://www.zyxel.com/global/en/support/security-psirt-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@zyxel.com.tw`
+  - Kontak: [security@zyxel.com.tw](mailto:security@zyxel.com.tw)
   - Bahasa: EN
   - Domain: `zyxel.com`
   - Kanal: email
@@ -231,13 +229,13 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NTU Information Security Center (臺大資訊安全中心)](https://cert.ntu.edu.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NTU Information Security Center (臺大資訊安全中心)](https://cert.ntu.edu.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ntu.edu.tw`
-  - Kebijakan: https://isms.ntu.edu.tw/notification.html
-  - Pengajuan: https://isms.ntu.edu.tw/notification.html
+  - Kontak: [security@ntu.edu.tw](mailto:security@ntu.edu.tw)
+  - [Kebijakan](https://isms.ntu.edu.tw/notification.html)
+  - [Pengajuan](https://isms.ntu.edu.tw/notification.html)
   - Bahasa: ZH
   - Domain: `ntu.edu.tw`
   - Kanal: email

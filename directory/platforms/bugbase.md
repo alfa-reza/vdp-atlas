@@ -8,17 +8,9 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -31,7 +23,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 5
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://www.airmeet.com
+  - [Website](https://www.airmeet.com)
 
   </details>
 - [Axion Ray VDP](https://bugbase.ai/programs/axionray)
@@ -54,11 +46,11 @@
   - In-scope assets: 1
   - Out-of-scope assets: 15
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://boat-lifestyle.com
+  - [Website](https://boat-lifestyle.com)
   - Platform-managed program
 
   </details>
-- [BugBase](https://bugbase.ai/programs/bugbase) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [BugBase](https://bugbase.ai/programs/bugbase) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -67,11 +59,11 @@
   - In-scope assets: 4
   - Out-of-scope assets: 1
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://bugbase.in
+  - [Website](https://bugbase.in)
   - Platform-managed program
 
   </details>
-- [Cloud Software Group](https://bugbase.ai/programs/cloud-software-group) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Cloud Software Group](https://bugbase.ai/programs/cloud-software-group) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -102,10 +94,10 @@
   - In-scope assets: 0
   - Out-of-scope assets: 1
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://fourcore.io
+  - [Website](https://fourcore.io)
 
   </details>
-- [Groww BugBounty](https://bugbase.ai/programs/groww) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Groww BugBounty](https://bugbase.ai/programs/groww) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -114,7 +106,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 49
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://groww.in
+  - [Website](https://groww.in)
 
   </details>
 - [Happy Numbers](https://bugbase.ai/programs/happynumbers)
@@ -126,7 +118,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 1
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://happynumbers.com
+  - [Website](https://happynumbers.com)
 
   </details>
 - [Moreficent Bug Bounty](https://bugbase.ai/programs/moreficent_bug_bounty)
@@ -149,7 +141,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 4
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://needl.ai
+  - [Website](https://needl.ai)
   - Platform-managed program
 
   </details>
@@ -164,7 +156,7 @@
   - Country: IN (inferred by scraper, unverified)
 
   </details>
-- [Razorpay BugBounty](https://bugbase.ai/programs/razorpay-bugbounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Razorpay BugBounty](https://bugbase.ai/programs/razorpay-bugbounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -173,7 +165,7 @@
   - In-scope assets: 1
   - Out-of-scope assets: 3
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://razorpay.com
+  - [Website](https://razorpay.com)
 
   </details>
 - [Shelfmerch VDP](https://bugbase.ai/programs/shelfmerch)
@@ -196,7 +188,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 2
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://hrms.silvertouch.com
+  - [Website](https://hrms.silvertouch.com)
 
   </details>
 - [Socialveins Bug Bounty](https://bugbase.ai/programs/socialveins-bug-bounty)
@@ -208,7 +200,7 @@
   - In-scope assets: 2
   - Out-of-scope assets: 1
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://app.socialveins.com
+  - [Website](https://app.socialveins.com)
 
   </details>
 - [Subspace Money](https://bugbase.ai/programs/subspace)
@@ -220,7 +212,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 2
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://subspace.money
+  - [Website](https://subspace.money)
 
   </details>
 - [Tata Motors](https://bugbase.ai/programs/tatamotors)
@@ -232,7 +224,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 1
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://tatamotors.com
+  - [Website](https://tatamotors.com)
   - Platform-managed program
 
   </details>
@@ -245,7 +237,7 @@
   - In-scope assets: 2
   - Out-of-scope assets: 1
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://www.tftus.com
+  - [Website](https://www.tftus.com)
 
   </details>
 - [Vibinex](https://bugbase.ai/programs/vibinex)
@@ -257,7 +249,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 1
   - Country: IN (inferred by scraper, unverified)
-  - Website: https://vibinex.com
+  - [Website](https://vibinex.com)
 
   </details>
 

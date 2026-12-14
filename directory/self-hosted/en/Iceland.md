@@ -1,23 +1,18 @@
 # Iceland
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Iceland.md)
 
-**3 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4)
+**3 active VDPs/bounties** · **2 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,7 +23,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-IS](https://island.is/en/report-security-incidents-to-cert-is) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> report form requires Icelandic eID
+- [CERT-IS](https://island.is/en/report-security-incidents-to-cert-is) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> report form requires Icelandic eID
   <details>
   <summary>Additional information</summary>
 
@@ -41,7 +36,7 @@
 
 ## Companies & platforms (4)
 
-- [Defend Iceland / Hackpod VDP](https://vdp.defendiceland.is/onboarding/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Defend Iceland / Hackpod VDP](https://vdp.defendiceland.is/onboarding/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -58,18 +53,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ccpgames.com`
+  - Contact: [security@ccpgames.com](mailto:security@ccpgames.com)
   - Domains: `eveonline.com`
   - Channels: email
   - Icelandic game studio CCP Games publishes a responsible disclosure policy for EVE Online.
 
   </details>
 
-- [ISNIC - .is registry](https://www.isnic.is/en/about/disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [ISNIC - .is registry](https://www.isnic.is/en/about/disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `isnic@isnic.is`
+  - Contact: [isnic@isnic.is](mailto:isnic@isnic.is)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `isnic.is`
@@ -83,13 +78,13 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Íslandsbanki](https://www.islandsbanki.is/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Íslandsbanki](https://www.islandsbanki.is/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `secops@islandsbanki.is`
-  - security.txt: https://www.islandsbanki.is/.well-known/security.txt
-  - Hall of Fame: https://www.islandsbanki.is/en/article/thanks
+  - Contact: [secops@islandsbanki.is](mailto:secops@islandsbanki.is)
+  - [security.txt](https://www.islandsbanki.is/.well-known/security.txt)
+  - [Hall of Fame](https://www.islandsbanki.is/en/article/thanks)
   - Recognition: Thank-you credit
   - Languages: IS/EN
   - Domains: `islandsbanki.is`

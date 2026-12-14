@@ -1,23 +1,17 @@
 # Tunisia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Tunisia.md)
 
-**6 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (1)](#universitas--institusi-1)
+**6 VDP & bounty aktif** · **8 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,23 +22,23 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [tunCERT / ANCS](https://www.ancs.tn/fr/tuncert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [tunCERT / ANCS](https://www.ancs.tn/fr/tuncert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `incident@ancs.tn`
+  - Kontak: [incident@ancs.tn](mailto:incident@ancs.tn)
   - Bahasa: FR
   - Domain: `ancs.tn`
   - Kanal: email
   - incident@ancs.tn / assistance@ancs.tn; temuan pasif saja.
 
   </details>
-- [Tunisian FinancialCERT (CERT Bancaire)](https://www.financialcert.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Tunisian FinancialCERT (CERT Bancaire)](https://www.financialcert.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `incident@financialcert.tn`
-  - PGP: https://www.financialcert.tn/pgp-public-key-block-2/
+  - Kontak: [incident@financialcert.tn](mailto:incident@financialcert.tn)
+  - [PGP](https://www.financialcert.tn/pgp-public-key-block-2/)
   - Bahasa: FR
   - Domain: `financialcert.tn`
   - Kanal: email, cert
@@ -54,7 +48,7 @@
 
 ## Perusahaan & platform (11)
 
-- [Idaraty Vulnerability Disclosure Program](https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Idaraty Vulnerability Disclosure Program](https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -67,13 +61,13 @@
 
   </details>
 
-- [ITBerg](https://itberg.tn/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [ITBerg](https://itberg.tn/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@itberg.tn`
-  - Kebijakan: https://itberg.tn/signaler-une-faille
-  - security.txt: https://itberg.tn/.well-known/security.txt
+  - Kontak: [contact@itberg.tn](mailto:contact@itberg.tn)
+  - [Kebijakan](https://itberg.tn/signaler-une-faille)
+  - [security.txt](https://itberg.tn/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Si vous agissez de bonne foi et respectez ces règles, nous considérons votre recherche comme autorisée et n’engagerons pas de poursuites contre vous."
   - Pengakuan: Ucapan terima kasih
@@ -84,7 +78,7 @@
 
   </details>
 
-- [MYNTHISM](https://mynthism.vercel.app/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [MYNTHISM](https://mynthism.vercel.app/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -109,7 +103,7 @@
 
   </details>
 
-- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -123,7 +117,7 @@
 
   </details>
 
-- [TuniCyberLabs Responsible Disclosure](https://tunicyberlabs.com/ar/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [TuniCyberLabs Responsible Disclosure](https://tunicyberlabs.com/ar/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -142,20 +136,20 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-Bourse (Bourse de Tunis / BVMT)](https://www.cert-bourse.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-Bourse (Bourse de Tunis / BVMT)](https://www.cert-bourse.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@bvmt.com.tn`
-  - Kebijakan: https://www.cert-bourse.tn/fr/RFC2350_CERT-Bourse_vf.pdf
-  - PGP: https://www.cert-bourse.tn/cle-pgp.asc
+  - Kontak: [cert@bvmt.com.tn](mailto:cert@bvmt.com.tn)
+  - [Kebijakan](https://www.cert-bourse.tn/fr/RFC2350_CERT-Bourse_vf.pdf)
+  - [PGP](https://www.cert-bourse.tn/cle-pgp.asc)
   - Bahasa: FR/EN
   - Domain: `cert-bourse.tn`
   - Kanal: email, cert
   - Tim tanggap insiden keamanan komputer Bursa Efek Tunis (BVMT). Tim ini mempublikasikan kontak koordinasi insiden, kunci PGP, dan deskripsi RFC 2350; email yang ditampilkan adalah cert@bvmt.com.tn dengan alias cert@bourse.tn. Tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan.
 
   </details>
-- [go2.tn](https://www.go2.tn/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [go2.tn](https://www.go2.tn/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -165,19 +159,19 @@
   - Hanya form kontak, email keamanan langsung tidak ditemukan; permukaan pemendek URL (open-redirect abuse, IDOR link, SSRF preview)
 
   </details>
-- [IID (International Information Developments)](https://www.iid.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [IID (International Information Developments)](https://www.iid.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites.html
-  - Pengajuan: https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites/formulaire.html
+  - [Kebijakan](https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites.html)
+  - [Pengajuan](https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites/formulaire.html)
   - Bahasa: FR
   - Domain: `iid.tn`
   - Kanal: form
   - Anak perusahaan teknologi asal Tunisia dari Euro-Information (grup Crédit Mutuel). Perusahaan ini menerbitkan kebijakan pengungkapan kerentanan dengan formulir deklarasi khusus yang ditangani oleh CERT CM-EI. Kebijakan menyebutkan tidak ada imbalan dan kerentanan tidak akan dipublikasikan.
 
   </details>
-- [JORTIA](https://jortia.tn/cgu) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JORTIA](https://jortia.tn/cgu) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -187,11 +181,11 @@
   - Pengakuan belum terverifikasi; konfirmasi 72 jam per cuplikan indeks; halaman kebijakan dirender JS; verifikasi langsung sebelum pengujian apa pun.
 
   </details>
-- [Keystone (CSIRT.TN)](https://csirt.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Keystone (CSIRT.TN)](https://csirt.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://csirt.tn/report-incident
+  - [Pengajuan](https://csirt.tn/report-incident)
   - Bahasa: EN
   - Domain: `csirt.tn`
   - Kanal: form
@@ -206,12 +200,12 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Université Virtuelle de Tunis](https://www.uvt.rnu.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Université Virtuelle de Tunis](https://www.uvt.rnu.tn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `aymen.jabeur@uvt.tn`
-  - security.txt: https://www.uvt.rnu.tn/.well-known/security.txt
+  - Kontak: [aymen.jabeur@uvt.tn](mailto:aymen.jabeur@uvt.tn)
+  - [security.txt](https://www.uvt.rnu.tn/.well-known/security.txt)
   - Bahasa: FR/EN/AR
   - Domain: `uvt.rnu.tn`
   - Kanal: security_txt, email

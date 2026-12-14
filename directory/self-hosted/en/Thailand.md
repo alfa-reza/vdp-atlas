@@ -1,23 +1,19 @@
 # Thailand
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Thailand.md)
 
-**4 active VDPs/bounties** · **17 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (11)](#subnational-governments-11) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (1)](#universities--institutions-1)
+**4 active VDPs/bounties** · **17 passive reporting channels** · [National government (3)](#national-government-3) · [Subnational governments (11)](#subnational-governments-11) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,35 +24,35 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Electronic Transactions Development Agency (ETDA)](https://www.etda.or.th/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Electronic Transactions Development Agency (ETDA)](https://www.etda.or.th/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `helpdesk@etda.or.th`
-  - Policy: https://www.etda.or.th/en/PrivacyCenter/term-of-use-security.aspx
-  - security.txt: https://www.etda.or.th/security.txt
+  - Contact: [helpdesk@etda.or.th](mailto:helpdesk@etda.or.th)
+  - [Policy](https://www.etda.or.th/en/PrivacyCenter/term-of-use-security.aspx)
+  - [security.txt](https://www.etda.or.th/security.txt)
   - Languages: EN
   - Domains: `etda.or.th`
   - Channels: security_txt
   - ETDA is Thailand's Electronic Transactions Development Agency, a government agency under MDES. Its security.txt sits on the legacy path and its Expires date (2026-01-01) has passed; it lists helpdesk@etda.or.th and points to the agency's Information Security Policy. No safe-harbor or reward statement.
 
   </details>
-- [NABC - National Agricultural Big Data Center](https://nabc.go.th/privacy-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NABC - National Agricultural Big Data Center](https://nabc.go.th/privacy-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `nabc@oae.go.th`
+  - Contact: [nabc@oae.go.th](mailto:nabc@oae.go.th)
   - Languages: TH
   - Domains: `nabc.go.th`
   - Channels: email
   - Privacy policy explicitly instructs vulnerability reports to nabc@oae.go.th.
 
   </details>
-- [ThaiCERT (NCERT) incident coordination](https://www.thaicert.or.th/en/support-coordination-activities/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ThaiCERT (NCERT) incident coordination](https://www.thaicert.or.th/en/support-coordination-activities/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `thaicert@ncsa.or.th`
+  - Contact: [thaicert@ncsa.or.th](mailto:thaicert@ncsa.or.th)
   - Languages: TH/EN
   - Domains: `thaicert.or.th`
   - Channels: email
@@ -71,106 +67,106 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Arphon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลอาโพน), Surin](https://www.arpon.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Arphon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลอาโพน), Surin](https://www.arpon.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `saraban_06321306@dla.go.th`
+  - Contact: [saraban_06321306@dla.go.th](mailto:saraban_06321306@dla.go.th)
   - Languages: TH
   - Domains: `arpon.go.th`
   - Channels: email, other
   - Website security policy of Arphon subdistrict administrative organization (Surin province) with a responsible disclosure section. Reports go to saraban_06321306@dla.go.th, the LINE account @assystem or phone 044-558959. No scope, bounty or safe-harbor terms are stated.
 
   </details>
-- [Ban Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลบ้านดง), Phitsanulok](https://www.bandong.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ban Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลบ้านดง), Phitsanulok](https://www.bandong.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `saraban_06650306@dla.go.th`
+  - Contact: [saraban_06650306@dla.go.th](mailto:saraban_06650306@dla.go.th)
   - Languages: TH
   - Domains: `bandong.go.th`
   - Channels: email, other
   - Website security policy of Ban Dong subdistrict administrative organization (Phitsanulok province) with a responsible disclosure section. Reports go to saraban_06650306@dla.go.th, the LINE account @assystem or phone 055-009-820. No scope, bounty or safe-harbor terms are stated.
 
   </details>
-- [Chom Sa-at Subdistrict Municipality (เทศบาลตำบลชมสะอาด), Roi Et](https://www.chomsa-at.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Chom Sa-at Subdistrict Municipality (เทศบาลตำบลชมสะอาด), Roi Et](https://www.chomsa-at.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `saraban_05451503@dla.go.th`
+  - Contact: [saraban_05451503@dla.go.th](mailto:saraban_05451503@dla.go.th)
   - Languages: TH
   - Domains: `chomsa-at.go.th`
   - Channels: email, other
   - Website security policy of Chom Sa-at subdistrict municipality (Roi Et province) with a responsible disclosure section. Reports go to saraban_05451503@dla.go.th, the LINE account @assystem or phone 043-577330. No scope, bounty or safe-harbor terms are stated.
 
   </details>
-- [Itue Subdistrict Municipality (เทศบาลตำบลอิตื้อ), Kalasin](https://www.itue.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Itue Subdistrict Municipality (เทศบาลตำบลอิตื้อ), Kalasin](https://www.itue.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `saraban@itue.go.th`
+  - Contact: [saraban@itue.go.th](mailto:saraban@itue.go.th)
   - Languages: TH
   - Domains: `itue.go.th`
   - Channels: email, other
   - Website security policy of Itue subdistrict municipality (Kalasin province) with a responsible disclosure section. Reports go to saraban@itue.go.th, the LINE account @assystem or phone 043840637. No scope, bounty or safe-harbor terms are stated.
 
   </details>
-- [Na An Subdistrict Municipality (เทศบาลตำบลนาอาน), Loei](https://www.naanloei.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Na An Subdistrict Municipality (เทศบาลตำบลนาอาน), Loei](https://www.naanloei.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `saraban_05420107@dla.go.th`
+  - Contact: [saraban_05420107@dla.go.th](mailto:saraban_05420107@dla.go.th)
   - Languages: TH
   - Domains: `naanloei.go.th`
   - Channels: email, other
   - Website security policy of Na An subdistrict municipality (Loei province) with a responsible disclosure section. Reports go to saraban_05420107@dla.go.th, the LINE account @assystem or phone 042-833514; the page promises a response within 24-48 hours. No scope, bounty or safe-harbor terms are stated.
 
   </details>
-- [Na Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลนาดง), Bueng Kan](https://nadong.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Na Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลนาดง), Bueng Kan](https://nadong.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `saraban_06380505@dla.go.th`
+  - Contact: [saraban_06380505@dla.go.th](mailto:saraban_06380505@dla.go.th)
   - Languages: TH
   - Domains: `nadong.go.th`
   - Channels: email, other
   - Website security policy of Na Dong subdistrict administrative organization (Bueng Kan province) with a responsible disclosure section. Reports go to saraban_06380505@dla.go.th, the LINE account @assystem or phone 042-490-864. No scope, bounty or safe-harbor terms are stated.
 
   </details>
-- [Phitsanulok Municipality](https://phsmun.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Phitsanulok Municipality](https://phsmun.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `webmaster@phsmun.go.th`
+  - Contact: [webmaster@phsmun.go.th](mailto:webmaster@phsmun.go.th)
   - Languages: TH/EN
   - Domains: `phsmun.go.th`
   - Channels: email, security_txt
   - Passive findings only.
 
   </details>
-- [Tha Song Khon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลท่าสองคอน), Maha Sarakham](https://thasongkhon.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Tha Song Khon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลท่าสองคอน), Maha Sarakham](https://thasongkhon.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `saraban_06440106@dla.go.th`
+  - Contact: [saraban_06440106@dla.go.th](mailto:saraban_06440106@dla.go.th)
   - Languages: TH
   - Domains: `thasongkhon.go.th`
   - Channels: email, other
   - Website security policy of Tha Song Khon subdistrict administrative organization (Maha Sarakham province) with a responsible disclosure section. Reports go to saraban_06440106@dla.go.th, the LINE account @assystem or phone 043-758099. No scope, bounty or safe-harbor terms are stated.
 
   </details>
-- [Thung Khao Luang Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลทุ่งเขาหลวง), Roi Et](https://www.tklsao.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Thung Khao Luang Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลทุ่งเขาหลวง), Roi Et](https://www.tklsao.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `saraban_06452001@dla.go.th`
+  - Contact: [saraban_06452001@dla.go.th](mailto:saraban_06452001@dla.go.th)
   - Languages: TH
   - Domains: `tklsao.go.th`
   - Channels: email, other
   - Website security policy of Thung Khao Luang subdistrict administrative organization (Roi Et province) with a responsible disclosure section. Reports go to saraban_06452001@dla.go.th, the LINE account @assystem or phone 043-658044. No scope, bounty or safe-harbor terms are stated.
 
   </details>
-- [Trang City](https://trangcity.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Trang City](https://trangcity.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -180,11 +176,11 @@
   - Personal Gmail contact; passive findings only.
 
   </details>
-- [Uthai Thani City](https://www.uthaicity.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Uthai Thani City](https://www.uthaicity.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@uthaicity.go.th`
+  - Contact: [security@uthaicity.go.th](mailto:security@uthaicity.go.th)
   - Languages: TH/EN
   - Domains: `uthaicity.go.th`
   - Channels: email
@@ -194,11 +190,11 @@
 
 ## Companies & platforms (6)
 
-- [AIS](https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [AIS](https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@ais.co.th`
+  - Contact: [vulnerability@ais.co.th](mailto:vulnerability@ais.co.th)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `ais.th`
@@ -207,7 +203,7 @@
 
   </details>
 
-- [Funding Societies Thailand Vulnerability Disclosure Program](https://fundingsocieties.co.th/en-us/vdp) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Funding Societies Thailand Vulnerability Disclosure Program](https://fundingsocieties.co.th/en-us/vdp) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -218,7 +214,7 @@
 
   </details>
 
-- [SCB Vulnerability Exposure Program](https://www.scb.co.th/en/about-us/scb-vulnerability-exposure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SCB Vulnerability Exposure Program](https://www.scb.co.th/en/about-us/scb-vulnerability-exposure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -230,11 +226,11 @@
 
   </details>
 
-- [Wongnai (LINE MAN Wongnai)](https://www.wongnai.com/security?locale=en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Wongnai (LINE MAN Wongnai)](https://www.wongnai.com/security?locale=en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@lmwn.com`
+  - Contact: [security@lmwn.com](mailto:security@lmwn.com)
   - Safe harbor: Explicit
   - Safe harbor quote: ""Whitehat" security testing is permitted on our services."
   - Recognition: Hall of Fame, Thank-you credit
@@ -250,16 +246,16 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- **DOT Knowledge** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- **DOT Knowledge** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@dot.go.th`
+  - Contact: [security@dot.go.th](mailto:security@dot.go.th)
   - Channels: email
   - security.txt contact security@dot.go.th (aggregator-sourced; verify live)
 
   </details>
-- [UOB Thailand](https://www.uob.co.th/personal-en/vdp-eg.page?i_cid=default-top-menu-en) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UOB Thailand](https://www.uob.co.th/personal-en/vdp-eg.page?i_cid=default-top-menu-en) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -277,11 +273,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Prince of Songkla University (PSU)](https://dg.psu.ac.th/index.php/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Prince of Songkla University (PSU)](https://dg.psu.ac.th/index.php/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `dpo@psu.ac.th`
+  - Contact: [dpo@psu.ac.th](mailto:dpo@psu.ac.th)
   - Languages: TH/EN
   - Domains: `psu.ac.th`
   - Channels: email, other

@@ -1,23 +1,20 @@
 # Ukraina
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Ukraine.md)
 
-**4 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (1)](#universitas--institusi-1)
+**4 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -27,7 +24,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `webmaster@vkksu.gov.ua`
+  - Kontak: [webmaster@vkksu.gov.ua](mailto:webmaster@vkksu.gov.ua)
   - Domain: `vkksu.gov.ua`
   - Kanal: email
   - Komisi kualifikasi hakim Ukraina menerbitkan kebijakan keamanan resmi untuk laporan kerentanan.
@@ -39,14 +36,14 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-UA (Computer Emergency Response Team of Ukraine)](https://cert.gov.ua/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-UA (Computer Emergency Response Team of Ukraine)](https://cert.gov.ua/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@cert.gov.ua`
-  - Pengajuan: https://cert.gov.ua/contact-us
-  - security.txt: https://cert.gov.ua/.well-known/security.txt
-  - PGP: https://cert.gov.ua/files/cert-ua-pub.asc
+  - Kontak: [cert@cert.gov.ua](mailto:cert@cert.gov.ua)
+  - [Pengajuan](https://cert.gov.ua/contact-us)
+  - [security.txt](https://cert.gov.ua/.well-known/security.txt)
+  - [PGP](https://cert.gov.ua/files/cert-ua-pub.asc)
   - Bahasa: UK/EN
   - Domain: `cert.gov.ua`
   - Kanal: email, security_txt
@@ -56,13 +53,13 @@
 
 ## Perusahaan & platform (2)
 
-- [MacPaw](https://macpaw.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengujian hanya boleh memakai akun uji; program bug bounty-nya sendiri dijalankan di HackerOne.
+- [MacPaw](https://macpaw.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Pengujian hanya boleh memakai akun uji; program bug bounty-nya sendiri dijalankan di HackerOne.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@macpaw.com`
-  - Kebijakan: https://macpaw.com/vulnerability-disclosure-policy
-  - security.txt: https://macpaw.com/.well-known/security.txt
+  - Kontak: [security@macpaw.com](mailto:security@macpaw.com)
+  - [Kebijakan](https://macpaw.com/vulnerability-disclosure-policy)
+  - [security.txt](https://macpaw.com/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "MacPaw pledges not to initiate any legal actions against researchers for penetrating or attempting to penetrate our systems as long as they adhere to this policy."
   - Pengakuan: Ucapan terima kasih
@@ -74,11 +71,11 @@
 
   </details>
 
-- [PrivatBank BugBounty](https://privatbank.ua/informational-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Peneliti hanya boleh menguji dengan akun miliknya sendiri (atau yang diizinkan) dan memberi tahu bank minimal 3 hari sebelum pengujian.
+- [PrivatBank BugBounty](https://privatbank.ua/informational-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Peneliti hanya boleh menguji dengan akun miliknya sendiri (atau yang diizinkan) dan memberi tahu bank minimal 3 hari sebelum pengujian.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://bugbounty.privatbank.ua/login
+  - [Pengajuan](https://bugbounty.privatbank.ua/login)
   - Safe harbor: Parsial
   - Kutipan safe harbor: "Проведення будь-якого роду тестування вразливості (яка може вплинути на роботу комплексів банку , фін. операції і тд. ) повинно проходити виключно з попередженням банку через відповідний канал (канал пошуку ІТ вразливостей «Слабке місце» ) не менше ніж за 3 дні до проведення тесту."
   - Imbalan: Bounty berbayar (Hadiah hingga USD 1.000 (dibayarkan setara hryvnia) untuk kerentanan yang terkonfirmasi dan diperbaiki. Batas USD 1.000 bersifat indikatif; untuk kerentanan sistemik berisiko tinggi, hadiah dapat melebihi USD 1.000.)
@@ -91,13 +88,13 @@
 
 ## Universitas & institusi (1)
 
-- [Kherson State University](https://kspu.edu/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Kherson State University](https://kspu.edu/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `webmaster@ksu.ks.ua`
-  - Kebijakan: https://kspu.edu/security
-  - security.txt: https://kspu.edu/.well-known/security.txt
+  - Kontak: [webmaster@ksu.ks.ua](mailto:webmaster@ksu.ks.ua)
+  - [Kebijakan](https://kspu.edu/security)
+  - [security.txt](https://kspu.edu/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Якщо ви дієте в межах цієї політики, повідомляєте про знахідку нам і не завдаєте шкоди даним чи роботі сервісів, Університет не ініціюватиме проти вас дій через таке дослідження."
   - Pengakuan: Ucapan terima kasih

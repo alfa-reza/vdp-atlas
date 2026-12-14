@@ -1,33 +1,26 @@
 # Lithuania
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Lithuania.md)
 
-**1 active VDPs/bounties** · **3 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
+**1 active VDPs/bounties** · **3 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (1)
 
-- [NKSC / CERT-LT](https://www.nksc.lt/pranesti-spraga.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [NKSC / CERT-LT](https://www.nksc.lt/pranesti-spraga.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@nksc.lt`
+  - Contact: [cert@nksc.lt](mailto:cert@nksc.lt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Jeigu laikomasi šiu taisyklių - teisinė atsakomybė netaikoma."
   - Languages: EN/LT
@@ -44,11 +37,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Vilnius Cyber Grid](https://www.first.org/members/teams/vcg) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Vilnius Cyber Grid](https://www.first.org/members/teams/vcg) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@vilnius.lt`
+  - Contact: [csirt@vilnius.lt](mailto:csirt@vilnius.lt)
   - Languages: LT/EN
   - Domains: `first.org`
   - Channels: email
@@ -63,12 +56,12 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [SEB bankas](https://www.seb.lt/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SEB bankas](https://www.seb.lt/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability.reporting@seb.lt`
-  - PGP: https://www.seb.lt/sites/default/files/AB%20SEB%20bankas.asc
+  - Contact: [vulnerability.reporting@seb.lt](mailto:vulnerability.reporting@seb.lt)
+  - [PGP](https://www.seb.lt/sites/default/files/AB%20SEB%20bankas.asc)
   - Languages: EN/LT
   - Domains: `seb.lt`
   - Channels: email
@@ -83,11 +76,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Vilnius University / LITNET](https://litnet.lt/en/about-litnet/structure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Vilnius University / LITNET](https://litnet.lt/en/about-litnet/structure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@vu.lt`
+  - Contact: [cert@vu.lt](mailto:cert@vu.lt)
   - Languages: EN/LT
   - Domains: `litnet.lt`
   - Channels: email

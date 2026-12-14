@@ -1,23 +1,23 @@
 # India
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/India.md)
 
-**68 active VDPs/bounties** · **22 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (14)](#subnational-governments-14) · [Companies & platforms (69)](#companies--platforms-69) · [Universities & institutions (2)](#universities--institutions-2)
+**68 active VDPs/bounties** · **22 passive reporting channels** · [National government (5)](#national-government-5) · [Subnational governments (14)](#subnational-governments-14) · [Companies & platforms (69)](#companies--platforms-69) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -27,7 +27,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@cert-in.org.in`
+  - Contact: [info@cert-in.org.in](mailto:info@cert-in.org.in)
   - Domains: `cert-in.org.in`
   - Channels: email
   - Indian national computer emergency response team with a vulnerability reporting process.
@@ -38,7 +38,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `itadmin@nixi.in`
+  - Contact: [itadmin@nixi.in](mailto:itadmin@nixi.in)
   - Languages: EN
   - Domains: `nixi.in`, `registry.in`
   - Channels: email, security_txt
@@ -51,33 +51,33 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [FSSAI (Food Safety and Standards Authority of India)](https://fssai.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [FSSAI (Food Safety and Standards Authority of India)](https://fssai.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cito@fssai.gov.in`
+  - Contact: [cito@fssai.gov.in](mailto:cito@fssai.gov.in)
   - Languages: EN
   - Domains: `fssai.gov.in`
   - Channels: security_txt
   - Institutional RFC 9116 security.txt of the Food Safety and Standards Authority of India with a security contact (cito@fssai.gov.in). No policy, safe harbor, hall of fame or reward stated.
 
   </details>
-- [National Cyber Crime Reporting Portal (cybercrime.gov.in)](https://www.cybercrime.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [National Cyber Crime Reporting Portal (cybercrime.gov.in)](https://www.cybercrime.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - security.txt: https://www.cybercrime.gov.in/.well-known/security.txt
+  - [security.txt](https://www.cybercrime.gov.in/.well-known/security.txt)
   - Languages: EN
   - Domains: `cybercrime.gov.in`
   - Channels: portal, security_txt
   - Central government portal operated by the Ministry of Home Affairs for reporting cybercrime incidents/complaints; citizen-facing incident reporting intake, not an authorised-testing program. Does not invite good-faith security testing and has no safe-harbor statement on the page verified.
 
   </details>
-- [OpenForge](https://openforge.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [OpenForge](https://openforge.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `openforge.support@digitalindia.gov.in`
+  - Contact: [openforge.support@digitalindia.gov.in](mailto:openforge.support@digitalindia.gov.in)
   - Languages: EN
   - Domains: `openforge.gov.in`
   - Channels: security_txt
@@ -98,7 +98,7 @@
 
   </details>
 
-- [SBTE Bihar](https://sbte.bihar.gov.in/.well-known/security.txt) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [SBTE Bihar](https://sbte.bihar.gov.in/.well-known/security.txt) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -115,29 +115,29 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-Kerala (CERT-K)](https://www.eitd.kerala.gov.in/en/cert-k/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-Kerala (CERT-K)](https://www.eitd.kerala.gov.in/en/cert-k/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `secy.itd@kerala.gov.in`
+  - Contact: [secy.itd@kerala.gov.in](mailto:secy.itd@kerala.gov.in)
   - Languages: EN
   - Domains: `eitd.kerala.gov.in`
   - Channels: email
   - Kerala state CERT, established May 2010 under the Electronics & IT Department. Contact numbers for E&IT sections and secy.itd@kerala.gov.in. No published VDP terms, safe harbor, HoF or reward; it is an incident-response/reporting channel.
 
   </details>
-- [CSIRT Tamil Nadu (CSIRT TN)](https://csirt.tn.gov.in/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Tamil Nadu (CSIRT TN)](https://csirt.tn.gov.in/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info.csatn@tn.gov.in`
+  - Contact: [info.csatn@tn.gov.in](mailto:info.csatn@tn.gov.in)
   - Languages: EN
   - Domains: `csirt.tn.gov.in`
   - Channels: email
   - Tamil Nadu state CSIRT with incident reporting at info.csatn@tn.gov.in and published phone numbers. A vulnerability reporting form is published at https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. No public safe harbor, HoF or reward were found. A separate Tamil Nadu entry (TTFC) already exists in the directory.
 
   </details>
-- [Government of Haryana (haryana.gov.in)](https://haryana.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Government of Haryana (haryana.gov.in)](https://haryana.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -147,7 +147,7 @@
   - Subnational state government portal with robots.txt reachable (301 www->non-www). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.
 
   </details>
-- [Government of Jharkhand (Jharkhand portal)](https://jharkhand.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Government of Jharkhand (Jharkhand portal)](https://jharkhand.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -157,7 +157,7 @@
   - Subnational state government portal with a reachable robots.txt but no verified security.txt or disclosure policy page openable server-side; flagged passive as an incidental-contact category placeholder pending a real verified intake path.
 
   </details>
-- [Government of Meghalaya (meghalaya.gov.in)](https://meghalaya.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Government of Meghalaya (meghalaya.gov.in)](https://meghalaya.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -167,7 +167,7 @@
   - Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.
 
   </details>
-- [Government of Nagaland (nagaland.gov.in)](https://nagaland.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Government of Nagaland (nagaland.gov.in)](https://nagaland.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -177,63 +177,63 @@
   - Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.
 
   </details>
-- [MJP - Maharashtra Jeevan Pradhikaran](https://mjp.maharashtra.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [MJP - Maharashtra Jeevan Pradhikaran](https://mjp.maharashtra.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `admin@mjp.gov.in`
+  - Contact: [admin@mjp.gov.in](mailto:admin@mjp.gov.in)
   - Languages: EN
   - Domains: `mjp.maharashtra.gov.in`
   - Channels: email, security_txt
   - security.txt expired 2023; passive-findings channel only; if you already hold a passive finding, a single polite report can confirm whether the mailbox is still monitored; do not probe or test the target.
 
   </details>
-- [MP-CERT (Madhya Pradesh Computer Emergency Response Team)](https://cert.mp.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [MP-CERT (Madhya Pradesh Computer Emergency Response Team)](https://cert.mp.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `mpcert@cert.mp.gov.in`
-  - Submission: https://cert.mp.gov.in/contact-us
+  - Contact: [mpcert@cert.mp.gov.in](mailto:mpcert@cert.mp.gov.in)
+  - [Submission](https://cert.mp.gov.in/contact-us)
   - Languages: EN
   - Domains: `cert.mp.gov.in`
   - Channels: email
   - Madhya Pradesh state CERT under the Department of Science and Technology; the contact page lists mpcert@cert.mp.gov.in for incident reporting. No published VDP terms, safe harbor, hall of fame or reward.
 
   </details>
-- [NIIS Nagaland (Department of Information & Public Relations)](https://niisnagaland.in/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NIIS Nagaland (Department of Information & Public Relations)](https://niisnagaland.in/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@niisnagaland.in`
+  - Contact: [support@niisnagaland.in](mailto:support@niisnagaland.in)
   - Languages: EN
   - Domains: `niisnagaland.in`
   - Channels: email
   - Security policy of the Nagaland Department of Information & Public Relations platform; asks researchers to report weaknesses to support@niisnagaland.in and not to disclose them publicly until fixed. No safe harbor, hall of fame or reward.
 
   </details>
-- [State Common Entrance Test Cell, Government of Maharashtra](https://cet.maharashtra.gov.in/security-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [State Common Entrance Test Cell, Government of Maharashtra](https://cet.maharashtra.gov.in/security-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cetcell@mahacet.org`
+  - Contact: [cetcell@mahacet.org](mailto:cetcell@mahacet.org)
   - Languages: EN
   - Domains: `cet.maharashtra.gov.in`
   - Channels: email
   - Security policy of the State Common Entrance Test Cell, Government of Maharashtra; asks for vulnerabilities to be reported to cetcell@mahacet.org with the subject 'Website security'. Unauthorized testing is prohibited; no safe harbor, hall of fame or reward.
 
   </details>
-- [TTFC - Tamil Nadu](https://ttfc.tn.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TTFC - Tamil Nadu](https://ttfc.tn.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@q-tether.com`
+  - Contact: [info@q-tether.com](mailto:info@q-tether.com)
   - Languages: EN
   - Domains: `ttfc.tn.gov.in`
   - Channels: email, security_txt
   - Vendor contact info@q-tether.com; entity identity unconfirmed; verify live; passive findings only.
 
   </details>
-- [Ulhasnagar Municipal Corporation](https://library.umc.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ulhasnagar Municipal Corporation](https://library.umc.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -246,7 +246,7 @@
 
 ## Companies & platforms (69)
 
-- [Apna](https://apna.co/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Apna](https://apna.co/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -264,7 +264,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security.report@axisbank.com`
+  - Contact: [security.report@axisbank.com](mailto:security.report@axisbank.com)
   - Domains: `axisbank.com`
   - Channels: email
   - Indian bank headquartered in Mumbai with a responsible disclosure policy PDF.
@@ -275,18 +275,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `contact@briskinfosec.com`
+  - Contact: [contact@briskinfosec.com](mailto:contact@briskinfosec.com)
   - Domains: `briskinfosec.com`
   - Channels: email
   - Brisk Infosec is a cybersecurity services firm headquartered in Chennai, India, with a responsible disclosure policy.
 
   </details>
 
-- [BrowserStack](https://www.browserstack.com/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Submission runs through BrowserStack's HackerOne program; researchers first email a summary to security@browserstack.com to receive an invite. The policy itself is published on browserstack.com.
+- [BrowserStack](https://www.browserstack.com/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Submission runs through BrowserStack's HackerOne program; researchers first email a summary to security@browserstack.com to receive an invite. The policy itself is published on browserstack.com.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@browserstack.com`
+  - Contact: [security@browserstack.com](mailto:security@browserstack.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "BrowserStack will not initiate a lawsuit or law enforcement investigation against you in response to reporting a vulnerability if you fully comply with this Policy."
   - Reward: Paid bounty (Rewards are paid according to BrowserStack's HackerOne rewards structure; no amounts are published in the policy.)
@@ -297,12 +297,12 @@
 
   </details>
 
-- [BYJU'S](https://byjus.com/reporting-issues-on-byjus-website/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [BYJU'S](https://byjus.com/reporting-issues-on-byjus-website/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugreport@byjus.com`
-  - Hall of Fame: https://byjus.com/reporting-issues-on-byjus-website/hall-of-fame/
+  - Contact: [bugreport@byjus.com](mailto:bugreport@byjus.com)
+  - [Hall of Fame](https://byjus.com/reporting-issues-on-byjus-website/hall-of-fame/)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `byjus.com`, `blog.byjus.com`
@@ -315,7 +315,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-reports@cleartax.in`
+  - Contact: [security-reports@cleartax.in](mailto:security-reports@cleartax.in)
   - Languages: EN
   - Domains: `cleartax.in`, `cleartax.co.in`
   - Channels: email, security_txt
@@ -323,7 +323,7 @@
 
   </details>
 
-- [CognoShift Sanad](https://www.cognoshift.in/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [CognoShift Sanad](https://www.cognoshift.in/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
@@ -338,11 +338,11 @@
 
   </details>
 
-- [CoinSwitch](https://coinswitch.co/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [CoinSwitch](https://coinswitch.co/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://docs.google.com/forms/d/1ZAA4fJQVa7I_eLScyBynAjLWSIWVeopaqHcjlgKZ3gU
+  - [Submission](https://docs.google.com/forms/d/1ZAA4fJQVa7I_eLScyBynAjLWSIWVeopaqHcjlgKZ3gU)
   - Safe harbor: Explicit
   - Safe harbor quote: "Security researchers who engage responsibly and in good faith within the bug bounty program will not face legal consequences."
   - Reward: Discretionary reward (Bounty amounts are decided by the CoinSwitch bug bounty team based on criticality and impact, with no obligation to pay.)
@@ -353,11 +353,11 @@
 
   </details>
 
-- [cult.fit (Curefit Healthcare)](https://www.cult.fit/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [cult.fit (Curefit Healthcare)](https://www.cult.fit/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@curefit.com`
+  - Contact: [security@curefit.com](mailto:security@curefit.com)
   - Recognition: Hall of Fame
   - Reward: Discretionary reward (Rewards and awards are based on severity and impact and are at the Security Team's discretion; no amounts are published.)
   - Languages: EN
@@ -367,7 +367,7 @@
 
   </details>
 
-- [Devi Prime Care](https://deviprimecare.com/vulnerability-report.php) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Devi Prime Care](https://deviprimecare.com/vulnerability-report.php) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -381,7 +381,7 @@
 
   </details>
 
-- [DIGIT - eGov Foundation](https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [DIGIT - eGov Foundation](https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -396,18 +396,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `Bugbounty@droom.in`
+  - Contact: [Bugbounty@droom.in](mailto:Bugbounty@droom.in)
   - Domains: `droom.in`
   - Channels: email
   - Indian used-car marketplace Droom bug bounty page.
 
   </details>
 
-- [Fingpay (Tapits Technologies)](https://www.fingpay.co.in/responsible_disclosure_policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Fingpay (Tapits Technologies)](https://www.fingpay.co.in/responsible_disclosure_policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@tapits.in`
+  - Contact: [info@tapits.in](mailto:info@tapits.in)
   - Safe harbor: Explicit
   - Safe harbor quote: "Security research conducted in strict compliance with this Policy constitutes “authorised” conduct under Fingpay’s interpretation of applicable computer access laws."
   - Recognition: Hall of Fame, Thank-you credit
@@ -418,7 +418,7 @@
 
   </details>
 
-- [Flipkart](https://www.flipkart.com/pages/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Flipkart](https://www.flipkart.com/pages/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -452,11 +452,11 @@
 
   </details>
 
-- [IISc](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [IISc](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ciso@iisc.ac.in`
+  - Contact: [ciso@iisc.ac.in](mailto:ciso@iisc.ac.in)
   - Safe harbor: Explicit
   - Safe harbor quote: "Not pursue legal action for good faith research that is in compliance to this Policy."
   - Recognition: Thank-you credit
@@ -467,7 +467,7 @@
 
   </details>
 
-- [ImpactGuru](https://www.impactguru.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [ImpactGuru](https://www.impactguru.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -480,7 +480,7 @@
 
   </details>
 
-- [INDmoney](https://www.indmoney.com/page/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [INDmoney](https://www.indmoney.com/page/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -504,11 +504,11 @@
 
   </details>
 
-- [Intucate](https://www.intucate.com/vdp/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Intucate](https://www.intucate.com/vdp/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@intucate.com`
+  - Contact: [security@intucate.com](mailto:security@intucate.com)
   - Recognition: Certificate, Hall of Fame
   - Languages: EN
   - Domains: `intucate.com`
@@ -521,8 +521,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ixigo.com`
-  - security.txt: https://www.ixigo.com/security.txt
+  - Contact: [security@ixigo.com](mailto:security@ixigo.com)
+  - [security.txt](https://www.ixigo.com/security.txt)
   - Reward: Discretionary reward (The minimum reward value for eligible submissions is monetary or other goodies, as determined by ixigo.)
   - Languages: EN
   - Domains: `ixigo.com`
@@ -531,12 +531,12 @@
 
   </details>
 
-- [Jupiter Money (Amica Financial Technologies)](https://jupiter.money/security/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Jupiter Money (Amica Financial Technologies)](https://jupiter.money/security/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@jupiter.money`
-  - Submission: https://docs.google.com/forms/d/e/1FAIpQLScXVc6s5jUayx9HaizOLDpfz9c8y_sBEDkuvnKsgqvPezLMzg/viewform
+  - Contact: [security@jupiter.money](mailto:security@jupiter.money)
+  - [Submission](https://docs.google.com/forms/d/e/1FAIpQLScXVc6s5jUayx9HaizOLDpfz9c8y_sBEDkuvnKsgqvPezLMzg/viewform)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `jupiter.money`
@@ -545,11 +545,11 @@
 
   </details>
 
-- [Juspay Hyperswitch](https://hyperswitch.io/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Juspay Hyperswitch](https://hyperswitch.io/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@juspay.in`
+  - Contact: [security@juspay.in](mailto:security@juspay.in)
   - Safe harbor: Explicit
   - Safe harbor quote: "Unless prescribed by law otherwise, not pursue or take legal action against you or the person who reported such security vulnerabilities"
   - Recognition: Hall of Fame
@@ -560,7 +560,7 @@
 
   </details>
 
-- [Layers Education](https://layers.education/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Layers Education](https://layers.education/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -573,11 +573,11 @@
 
   </details>
 
-- [Licious](https://www.licious.in/bug-bounty-guidelines) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Licious](https://www.licious.in/bug-bounty-guidelines) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://docs.google.com/forms/d/e/1FAIpQLSerotlL7b2HoUZAKCkN0DOtJlbjK73leB0hqqICW5ase0MnXA/viewform
+  - [Submission](https://docs.google.com/forms/d/e/1FAIpQLSerotlL7b2HoUZAKCkN0DOtJlbjK73leB0hqqICW5ase0MnXA/viewform)
   - Safe harbor: Explicit
   - Safe harbor quote: "Licious commits not to pursue legal action against security researchers who: 1. Conduct testing within the defined scope. 2. Avoid privacy violations, data destruction, or service disruption. 3. Promptly report vulnerabilities with sufficient detail. 4. Act in good faith to avoid harm to Licious and its users. 5. Fully comply with this Disclosure Policy and all Program Terms."
   - Reward: Paid bounty (Reward amounts are tied to severity, exploitability and report quality; no fixed payout table is published.)
@@ -588,7 +588,7 @@
 
   </details>
 
-- [MAGDOX](https://magdox.io/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [MAGDOX](https://magdox.io/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -602,7 +602,7 @@
 
   </details>
 
-- [MakeMyTrip](https://www.makemytrip.com/pwa-hlp/mmtbb/report) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [MakeMyTrip](https://www.makemytrip.com/pwa-hlp/mmtbb/report) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -618,7 +618,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@mscw.ac.in`
+  - Contact: [support@mscw.ac.in](mailto:support@mscw.ac.in)
   - Languages: EN
   - Domains: `mail.mscw.ac.in`
   - Channels: email
@@ -626,7 +626,7 @@
 
   </details>
 
-- [McDelivery (McDonald's India West & South)](https://mcdelivery.co.in/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [McDelivery (McDonald's India West & South)](https://mcdelivery.co.in/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -639,12 +639,12 @@
 
   </details>
 
-- [MoEngage](https://www.moengage.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [MoEngage](https://www.moengage.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@moengage.com`
-  - PGP: https://www.moengage.com/security/moengage_security_public_key.asc
+  - Contact: [security@moengage.com](mailto:security@moengage.com)
+  - [PGP](https://www.moengage.com/security/moengage_security_public_key.asc)
   - Safe harbor: Explicit
   - Safe harbor quote: "MoEngage considers research conducted under this policy to be authorized and protected. We will not initiate legal action against you if you: Conduct research in good faith and in compliance with this policy. Report the vulnerability to us without making it public. Do not compromise the privacy or safety of our customers or the operation of our services."
   - Recognition: Hall of Fame
@@ -655,12 +655,12 @@
 
   </details>
 
-- [MPL (Mobile Premier League)](https://www.mpl.live/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [MPL (Mobile Premier League)](https://www.mpl.live/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://forms.gle/igWfggRQA7ToSg5x5
-  - Hall of Fame: https://www.mpl.live/bug-bounty-hall-of-fame
+  - [Submission](https://forms.gle/igWfggRQA7ToSg5x5)
+  - [Hall of Fame](https://www.mpl.live/bug-bounty-hall-of-fame)
   - Recognition: Hall of Fame
   - Reward: Paid bounty (Reward per valid report based on severity and report quality, paid by wire transfer within 14 business days.)
   - Languages: EN
@@ -674,18 +674,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@myntra.com`
+  - Contact: [security@myntra.com](mailto:security@myntra.com)
   - Domains: `myntra.com`
   - Channels: email
   - Myntra is an Indian online fashion retailer with a whitehat security page.
 
   </details>
 
-- [NPPA - National Positive Psychology Association](https://nppassociation.org/page/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [NPPA - National Positive Psychology Association](https://nppassociation.org/page/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `admin@nppassociation.org`
+  - Contact: [admin@nppassociation.org](mailto:admin@nppassociation.org)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you follow these rules in good faith, NPPA will not take legal action against you or report you to the authorities for your research."
   - Recognition: Hall of Fame
@@ -700,18 +700,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-security@nykaa.com`
+  - Contact: [it-security@nykaa.com](mailto:it-security@nykaa.com)
   - Domains: `nykaa.com`
   - Channels: email
   - Indian beauty and fashion e-commerce company with a responsible disclosure program.
 
   </details>
 
-- [OLAcabs](https://www.olacabs.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [OLAcabs](https://www.olacabs.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://whitehat.olacabs.com/report
+  - [Submission](https://whitehat.olacabs.com/report)
   - Reward: Paid bounty
   - Domains: `olacabs.com`
   - Channels: form
@@ -719,13 +719,13 @@
 
   </details>
 
-- [OYO](https://www.oyorooms.com) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [OYO](https://www.oyorooms.com) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@prismlife.com`
-  - Policy: https://www.oyorooms.com/responsible-disclosure
-  - Hall of Fame: https://www.oyorooms.com/hall-of-fame
+  - Contact: [cybersecurity@prismlife.com](mailto:cybersecurity@prismlife.com)
+  - [Policy](https://www.oyorooms.com/responsible-disclosure)
+  - [Hall of Fame](https://www.oyorooms.com/hall-of-fame)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `oyorooms.com`
@@ -734,7 +734,7 @@
 
   </details>
 
-- [OZiva](https://www.oziva.com/pages/oziva-responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [OZiva](https://www.oziva.com/pages/oziva-responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -746,11 +746,11 @@
 
   </details>
 
-- [PayTm](https://bugbounty.paytm.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PayTm](https://bugbounty.paytm.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://bugbounty.paytm.com/report
+  - [Submission](https://bugbounty.paytm.com/report)
   - Reward: Paid bounty
   - Domains: `bugbounty.paytm.com`
   - Channels: form
@@ -762,18 +762,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pepperfry.com`
+  - Contact: [security@pepperfry.com](mailto:security@pepperfry.com)
   - Domains: `pepperfry.com`
   - Channels: email
   - Pepperfry is an Indian furniture e-commerce company with a whitehat disclosure page.
 
   </details>
 
-- [PharmEasy](https://pharmeasy.in/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [PharmEasy](https://pharmeasy.in/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec@pharmeasy.in`
+  - Contact: [infosec@pharmeasy.in](mailto:infosec@pharmeasy.in)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Pharmeasy will not initiate or recommend legal action related to your research."
   - Recognition: Hall of Fame
@@ -784,12 +784,12 @@
 
   </details>
 
-- [PhonePe](https://www.phonepe.com/report-vulnerability/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [PhonePe](https://www.phonepe.com/report-vulnerability/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.phonepe.com/report-vulnerability/report/
-  - Hall of Fame: https://www.phonepe.com/report-vulnerability/#hall-of-fame
+  - [Submission](https://www.phonepe.com/report-vulnerability/report/)
+  - [Hall of Fame](https://www.phonepe.com/report-vulnerability/#hall-of-fame)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `phonepe.com`
@@ -798,7 +798,7 @@
 
   </details>
 
-- [Pine Labs](https://www.pinelabs.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Pine Labs](https://www.pinelabs.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -811,7 +811,7 @@
 
   </details>
 
-- [Pingovo](https://pingovo.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Pingovo](https://pingovo.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -824,11 +824,11 @@
 
   </details>
 
-- [Policybazaar](https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Researchers must register as an applicant and obtain written authorization before testing.
+- [Policybazaar](https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Researchers must register as an applicant and obtain written authorization before testing.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec@policybazaar.com`
+  - Contact: [infosec@policybazaar.com](mailto:infosec@policybazaar.com)
   - Reward: Paid bounty (Critical PII findings pay $500-2000 and high findings $100-500, at Policybazaar's discretion.)
   - Languages: EN
   - Domains: `policybazaar.com`, `pbpartners.com`
@@ -841,18 +841,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `secure@practo.com`
+  - Contact: [secure@practo.com](mailto:secure@practo.com)
   - Domains: `practo.com`
   - Channels: email
   - Practo is an Indian digital healthcare platform with a published responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
 
   </details>
 
-- [Rang De](https://rangde.in/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Rang De](https://rangde.in/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@rangde.in`
+  - Contact: [security@rangde.in](mailto:security@rangde.in)
   - Recognition: Hall of Fame
   - Reward: Paid bounty (Critical INR 10,000-15,000, high INR 5,000-10,000, medium INR 500-5,000; low severity qualifies for the Hall of Fame only.)
   - Languages: EN
@@ -862,11 +862,11 @@
 
   </details>
 
-- [Secure Cyber Future](https://www.securecyberfuture.com/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Secure Cyber Future](https://www.securecyberfuture.com/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `contact@securecyberfuture.com`
+  - Contact: [contact@securecyberfuture.com](mailto:contact@securecyberfuture.com)
   - Reward: Paid bounty
   - Domains: `securecyberfuture.com`
   - Channels: email
@@ -874,7 +874,7 @@
 
   </details>
 
-- [ShopClues](https://www.shopclues.com/wall-of-fame.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [ShopClues](https://www.shopclues.com/wall-of-fame.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -886,11 +886,11 @@
 
   </details>
 
-- [Swiggy](https://www.swiggy.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Swiggy](https://www.swiggy.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@swiggy.in`
+  - Contact: [security@swiggy.in](mailto:security@swiggy.in)
   - Reward: Paid bounty
   - Domains: `swiggy.com`
   - Channels: email
@@ -902,7 +902,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@1mg.com`
+  - Contact: [bugbounty@1mg.com](mailto:bugbounty@1mg.com)
   - Languages: EN
   - Domains: `1mg.com`
   - Channels: email, security_txt
@@ -910,11 +910,11 @@
 
   </details>
 
-- [TeenFounders](https://teenfounders.in/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [TeenFounders](https://teenfounders.in/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `hello@teenfounders.in`
+  - Contact: [hello@teenfounders.in](mailto:hello@teenfounders.in)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `teenfounders.in`
@@ -923,11 +923,11 @@
 
   </details>
 
-- [Thyrocare](https://archive.thyrocare.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Thyrocare](https://archive.thyrocare.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec@thyrocare.com`
+  - Contact: [infosec@thyrocare.com](mailto:infosec@thyrocare.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized. We will work with you to understand and resolve the issue quickly and Thyrocare will not initiate or recommend legal action related to your research."
   - Recognition: Hall of Fame
@@ -938,11 +938,11 @@
 
   </details>
 
-- [Times Internet](https://timesinternet.in/responsible-disclosure/policy.html) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Permission-first: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing.
+- [Times Internet](https://timesinternet.in/responsible-disclosure/policy.html) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Permission-first: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@timesinternet.in`
+  - Contact: [responsible-disclosure@timesinternet.in](mailto:responsible-disclosure@timesinternet.in)
   - Languages: EN
   - Domains: `timesinternet.in`, `indiatimes.com`, `timesofindia.indiatimes.com`
   - Channels: email
@@ -950,12 +950,12 @@
 
   </details>
 
-- [Treebo Hotels](https://www.treebo.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Treebo Hotels](https://www.treebo.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `engg.security@treebohotels.com`
-  - Policy: https://www.treebo.com/security/
+  - Contact: [engg.security@treebohotels.com](mailto:engg.security@treebohotels.com)
+  - [Policy](https://www.treebo.com/security/)
   - Safe harbor: Explicit
   - Safe harbor quote: "We would not take legal action against or suspend or terminate access to the Services for those who discover and report security vulnerabilities."
   - Recognition: Thank-you credit
@@ -966,7 +966,7 @@
 
   </details>
 
-- [Upstox](https://upstox.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Upstox](https://upstox.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -978,11 +978,11 @@
 
   </details>
 
-- [Vodafone Idea (Vi)](https://www.myvi.in/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Vodafone Idea (Vi)](https://www.myvi.in/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability.disclosure@vodafoneidea.com`
+  - Contact: [vulnerability.disclosure@vodafoneidea.com](mailto:vulnerability.disclosure@vodafoneidea.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not take any legal action against or suspend or terminate the accounts of those who discover and report security vulnerabilities in accordance with this Responsible Disclosure Policy."
   - Recognition: Appreciation letter
@@ -993,11 +993,11 @@
 
   </details>
 
-- [WazirX](https://support.wazirx.com/hc/en-us/articles/360002288734-Do-you-have-a-Bug-Bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [WazirX](https://support.wazirx.com/hc/en-us/articles/360002288734-Do-you-have-a-Bug-Bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@wazirx.com`
+  - Contact: [security@wazirx.com](mailto:security@wazirx.com)
   - Reward: Paid bounty (Minimum bounty $100, up to $500 for high or critical issues, and above $500 considered for exceptionally critical findings.)
   - Languages: EN
   - Domains: `wazirx.com`
@@ -1006,11 +1006,11 @@
 
   </details>
 
-- [Whatfix](https://whatfix.com/trust/vulnerability-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Whatfix](https://whatfix.com/trust/vulnerability-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://docs.google.com/forms/d/e/1FAIpQLSe9qYtzyB4i-EwBgJ7kdDZwJIja2p58OKWhuSoeoAa9nXJOQA/viewform?usp=sf_link
+  - [Submission](https://docs.google.com/forms/d/e/1FAIpQLSe9qYtzyB4i-EwBgJ7kdDZwJIja2p58OKWhuSoeoAa9nXJOQA/viewform?usp=sf_link)
   - Safe harbor: Explicit
   - Safe harbor quote: "When conducting vulnerability research according to this policy, we consider this research to be authorized in accordance with the Computer Fraud and Abuse Act (CFAA) and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
   - Recognition: Hall of Fame
@@ -1036,18 +1036,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.yatra.com/online/bug-report-issue
+  - [Submission](https://www.yatra.com/online/bug-report-issue)
   - Domains: `yatra.com`
   - Channels: form
   - Yatra is an Indian online travel company that runs a bug bounty page for security reports.
 
   </details>
 
-- [Yubi](https://www.go-yubi.com/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Yubi](https://www.go-yubi.com/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@go-yubi.com`
+  - Contact: [disclosure@go-yubi.com](mailto:disclosure@go-yubi.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Yubi will not engage in legal action against individuals or entities that submit vulnerability reports that cover in scope of products and services (as defined above), through the approved channels (defined below)."
   - Recognition: Hall of Fame
@@ -1058,7 +1058,7 @@
 
   </details>
 
-- [Zerodha](https://zerodha.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zerodha](https://zerodha.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1070,11 +1070,11 @@
 
   </details>
 
-- [Zomato](https://www.zomato.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zomato](https://www.zomato.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@zomato.com`
+  - Contact: [security@zomato.com](mailto:security@zomato.com)
   - Reward: Paid bounty
   - Domains: `zomato.com`
   - Channels: email
@@ -1087,7 +1087,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [AMUL](https://amul.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [AMUL](https://amul.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -1097,33 +1097,33 @@
   - Passive reporting channel via security.txt contacts without active testing permission.
 
   </details>
-- [CRED (Dreamplug Technologies)](https://cred.club/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CRED (Dreamplug Technologies)](https://cred.club/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cred.club`
+  - Contact: [security@cred.club](mailto:security@cred.club)
   - Languages: EN
   - Domains: `cred.club`
   - Channels: email
   - CRED asks researchers to send bug reports with reproduction steps to security@cred.club and requests that issues not be publicly disclosed. No scope, safe-harbor statement, or reward is published.
 
   </details>
-- [Hindustan Petroleum Corporation Limited (HPCL)](https://hindustanpetroleum.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Hindustan Petroleum Corporation Limited (HPCL)](https://hindustanpetroleum.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@teckat.com`
+  - Contact: [support@teckat.com](mailto:support@teckat.com)
   - Languages: EN
   - Domains: `hindustanpetroleum.com`
   - Channels: security_txt
   - Institutional RFC 9116 security.txt of Hindustan Petroleum Corporation Limited (oil PSU); the contact is the IT support mailbox support@teckat.com. No policy, safe harbor, hall of fame or reward stated.
 
   </details>
-- [Keka HR](https://www.keka.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Keka HR](https://www.keka.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@keka.com`
+  - Contact: [bugbounty@keka.com](mailto:bugbounty@keka.com)
   - Reward: Discretionary reward (Valid findings may be eligible for a reward at Keka's discretion; no amounts are published.)
   - Languages: EN
   - Domains: `keka.com`
@@ -1131,12 +1131,12 @@
   - Keka's security page asks researchers to email bugbounty@keka.com and states that valid findings may be eligible for a reward. No scope, safe-harbor statement, or reward amount is published.
 
   </details>
-- [M2P Fintech](https://m2pfintech.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [M2P Fintech](https://m2pfintech.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `isoc@m2pfintech.com`
-  - security.txt: https://m2pfintech.com/.well-known/security.txt
+  - Contact: [isoc@m2pfintech.com](mailto:isoc@m2pfintech.com)
+  - [security.txt](https://m2pfintech.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `m2pfintech.com`, `idflow.com`
   - Channels: security_txt
@@ -1151,22 +1151,22 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Indian Institute of Technology Jodhpur](https://www.iitj.ac.in/cybersecurity/en/faq) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Indian Institute of Technology Jodhpur](https://www.iitj.ac.in/cybersecurity/en/faq) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersec@iitj.ac.in`
+  - Contact: [cybersec@iitj.ac.in](mailto:cybersec@iitj.ac.in)
   - Languages: EN
   - Domains: `iitj.ac.in`
   - Channels: email
   - IIT Jodhpur's Cyber Security FAQ says: "Report any suspected phishing, malware infection, account compromise, unauthorized access, or security incident to cybersec[at]iitj[dot]ac[dot]in (cybersec@iitj.ac.in) immediately." No safe harbour, reward or testing authorization is published.
 
   </details>
-- [NIT Andhra Pradesh](https://nitandhra.ac.in/main/wan.php) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NIT Andhra Pradesh](https://nitandhra.ac.in/main/wan.php) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ciso@nitandhra.ac.in`
+  - Contact: [ciso@nitandhra.ac.in](mailto:ciso@nitandhra.ac.in)
   - Languages: EN
   - Domains: `nitandhra.ac.in`
   - Channels: email

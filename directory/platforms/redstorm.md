@@ -8,21 +8,13 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
-- [Bug Bounty RedStorm Web Application](https://www.redstorm.io/program/rswebapppltf) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Bug Bounty RedStorm Web Application](https://www.redstorm.io/program/rswebapppltf) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -31,11 +23,11 @@
   - In-scope assets: 1
   - Out-of-scope assets: 0
   - Country: ID (inferred by scraper, unverified)
-  - Website: https://www.redstorm.io
+  - [Website](https://www.redstorm.io)
   - Platform-managed program
 
   </details>
-- [XLSMART - AXISnet Bug Bounty Program](https://www.redstorm.io/program/axisnetapp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [XLSMART - AXISnet Bug Bounty Program](https://www.redstorm.io/program/axisnetapp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 

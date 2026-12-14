@@ -1,23 +1,15 @@
 # RD Kongo
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/DR-Congo.md)
 
-**0 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**0 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CD-CERT](https://cert.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CD-CERT](https://cert.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -37,22 +29,22 @@
   - Tanpa kontak laporan/alert yang terlihat di homepage.
 
   </details>
-- [Conseil National de Cyberdéfense (CNC) - Cyber Alertes](https://cyberalerte.cnc.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Conseil National de Cyberdéfense (CNC) - Cyber Alertes](https://cyberalerte.cnc.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://cyberalerte.cnc.cd/signaler
+  - [Pengajuan](https://cyberalerte.cnc.cd/signaler)
   - Bahasa: FR
   - Domain: `cnc.cd`
   - Kanal: form, portal
   - Platform pelaporan kejahatan siber resmi Conseil National de Cyberdéfense, layanan khusus Kepresidenan RDK yang dibentuk oleh Ordonnance-Loi n°23/170 tahun 2023. Laporan dapat dikirim anonim atau dengan identitas dan memperoleh nomor pelacakan. Portal pendamping Alerte VIP ditujukan bagi tokoh publik. Tidak ada ketentuan divulgasi kerentanan, safe harbor, atau imbalan yang dipublikasikan.
 
   </details>
-- [Ministère de l'Intérieur security.txt](https://interieur.gouv.cd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ministère de l'Intérieur security.txt](https://interieur.gouv.cd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@interieur.gouv.cd`
+  - Kontak: [info@interieur.gouv.cd](mailto:info@interieur.gouv.cd)
   - Bahasa: FR
   - Domain: `interieur.gouv.cd`
   - Kanal: email, security_txt
@@ -67,13 +59,13 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [YABOO.CD (SENTECH RDC)](https://www.yaboo.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [YABOO.CD (SENTECH RDC)](https://www.yaboo.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `securite@yaboo.cd`
-  - Kebijakan: https://www.yaboo.cd/securite
-  - security.txt: https://www.yaboo.cd/.well-known/security.txt
+  - Kontak: [securite@yaboo.cd](mailto:securite@yaboo.cd)
+  - [Kebijakan](https://www.yaboo.cd/securite)
+  - [security.txt](https://www.yaboo.cd/.well-known/security.txt)
   - Bahasa: FR/EN
   - Domain: `yaboo.cd`
   - Kanal: security_txt, email

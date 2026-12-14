@@ -1,23 +1,18 @@
 # Slovenia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Slovenia.md)
 
-**1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**1 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,14 +23,14 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [SI-CERT / Nacionalni odzivni center za kibernetsko varnost](https://cert.si/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SI-CERT / Nacionalni odzivni center za kibernetsko varnost](https://cert.si/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@cert.si`
-  - Kebijakan: https://cert.si/koordinirano-razkrivanje-ranljivosti/
-  - security.txt: https://cert.si/.well-known/security.txt
-  - PGP: https://cert.si/fileadmin/dokumenti/si-cert/si-cert-pgp.asc
+  - Kontak: [cert@cert.si](mailto:cert@cert.si)
+  - [Kebijakan](https://cert.si/koordinirano-razkrivanje-ranljivosti/)
+  - [security.txt](https://cert.si/.well-known/security.txt)
+  - [PGP](https://cert.si/fileadmin/dokumenti/si-cert/si-cert-pgp.asc)
   - Bahasa: SL/EN
   - Domain: `cert.si`
   - Kanal: email, security_txt, cert
@@ -45,7 +40,7 @@
 
 ## Perusahaan & platform (1)
 
-- [Bankart](https://www.bankart.si/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Semua pengujian keamanan harus dikomunikasikan kepada tim keamanan terlebih dahulu dan disetujui secara tertulis (responsible-disclosure@bankart.si); hanya temuan pasif atau tidak sengaja yang boleh dilaporkan tanpa pemberitahuan awal
+- [Bankart](https://www.bankart.si/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Semua pengujian keamanan harus dikomunikasikan kepada tim keamanan terlebih dahulu dan disetujui secara tertulis (responsible-disclosure@bankart.si); hanya temuan pasif atau tidak sengaja yang boleh dilaporkan tanpa pemberitahuan awal
   <details>
   <summary>Informasi tambahan</summary>
 

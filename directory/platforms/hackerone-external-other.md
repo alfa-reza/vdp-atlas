@@ -1,39 +1,22 @@
 # HackerOne (External Directory): OTHER (78)
 
-[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
+[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
 > **78 external directory references** collected automatically from HackerOne (last synced `2026-12-12`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
-
-<details>
-<summary><strong>Icon legend</strong></summary>
-
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
-
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
-
-</details>
 
 - [#AMICO.com.pl](https://hackerone.com/amico_com_pl)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://amico-market.com
+  - [Website](http://amico-market.com)
 
   </details>
 - [#iG](https://hackerone.com/ig)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ig.com.br
+  - [Website](http://www.ig.com.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -41,7 +24,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://chillies.co.za
+  - [Website](http://chillies.co.za)
   - Country: ZA (inferred by scraper, unverified)
 
   </details>
@@ -49,73 +32,73 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yatragenie.com
+  - [Website](http://yatragenie.com)
 
   </details>
 - [(ISC)²](https://hackerone.com/isc2)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://isc2.org
-  - Policy: https://bugcrowd.com/isc2
-  - Disclosure / contact: https://bugcrowd.com/isc2
+  - [Website](https://isc2.org)
+  - [Policy](https://bugcrowd.com/isc2)
+  - [Disclosure / contact](https://bugcrowd.com/isc2)
 
   </details>
 - [000webhost](https://hackerone.com/000webhost)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://comlu.comm
+  - [Website](http://comlu.comm)
 
   </details>
 - [1&1 Internet](https://hackerone.com/1_1_internet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.1and1.com
-  - Contact: `security-team@1and1.com`
+  - [Website](http://www.1and1.com)
+  - Contact: [security-team@1and1.com](mailto:security-team@1and1.com)
 
   </details>
 - [123ContactForm](https://hackerone.com/123contactform)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://123contactform.com
+  - [Website](http://123contactform.com)
 
   </details>
 - [123FormBuilder](https://hackerone.com/123formbuilder)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://123formbuilder.com
+  - [Website](https://123formbuilder.com)
 
   </details>
 - [123RF.com](https://hackerone.com/123rf_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.123rf.com
+  - [Website](http://www.123rf.com)
 
   </details>
 - [17173.com](https://hackerone.com/17173_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://17173.com
+  - [Website](http://17173.com)
 
   </details>
 - [180 Medical](https://hackerone.com/180_medical)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://180medical.com
+  - [Website](http://180medical.com)
 
   </details>
 - [1C Company](https://hackerone.com/1c_company)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://1c.ru
+  - [Website](http://1c.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -123,7 +106,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://1gb.ru
+  - [Website](http://1gb.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -131,21 +114,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://1happybirthday.com
+  - [Website](http://1happybirthday.com)
 
   </details>
 - [1µî ÀÎÅÍ³Ý´º½º Á¶¼±´åÄÄ](https://hackerone.com/1_i_aiai_y_a_aaa)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.chosun.com/
+  - [Website](http://www.chosun.com/)
 
   </details>
 - [20 Minuten](https://hackerone.com/20_minuten)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.20min.ch/
+  - [Website](http://www.20min.ch/)
   - Country: CH (inferred by scraper, unverified)
 
   </details>
@@ -153,7 +136,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://20minutos.es
+  - [Website](http://20minutos.es)
   - Country: ES (inferred by scraper, unverified)
 
   </details>
@@ -161,14 +144,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.21cf.com
+  - [Website](http://www.21cf.com)
 
   </details>
 - [220 Вольт](https://hackerone.com/220)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://220-volt.ru
+  - [Website](http://220-volt.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -176,14 +159,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.247sports.com/
+  - [Website](http://www.247sports.com/)
 
   </details>
 - [2dehands.be](https://hackerone.com/2dehands_be)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://2dehands.be
+  - [Website](http://2dehands.be)
   - Country: BE (inferred by scraper, unverified)
 
   </details>
@@ -191,7 +174,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://2domains.ru
+  - [Website](http://2domains.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -199,7 +182,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://3a.com.sa
+  - [Website](http://3a.com.sa)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -207,7 +190,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://3dnews.ru
+  - [Website](http://3dnews.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -215,14 +198,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://3ghax.net
+  - [Website](http://3ghax.net)
 
   </details>
 - [3Suisses](https://hackerone.com/3suisses)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://3suisses.fr
+  - [Website](http://3suisses.fr)
   - Country: FR (inferred by scraper, unverified)
 
   </details>
@@ -230,15 +213,15 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://4399.com
+  - [Website](http://4399.com)
 
   </details>
 - [456](https://hackerone.com/45678)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://ya.ru
-  - Disclosure / contact: https://hackerone.com/7228829b-60a4-4084-9436-e81bd6d70420/embedded_submissions/new
+  - [Website](https://ya.ru)
+  - [Disclosure / contact](https://hackerone.com/7228829b-60a4-4084-9436-e81bd6d70420/embedded_submissions/new)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -247,7 +230,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://47news.jp
+  - [Website](http://47news.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -255,7 +238,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://4pda.ru
+  - [Website](http://4pda.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -263,42 +246,42 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://4vid.xyz
+  - [Website](http://4vid.xyz)
 
   </details>
 - [500px](https://hackerone.com/500px)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.500px.com
+  - [Website](http://www.500px.com)
 
   </details>
 - [56.com](https://hackerone.com/56-com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.56.com/
+  - [Website](http://www.56.com/)
 
   </details>
 - [5apps](https://hackerone.com/5apps)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://5apps.com
+  - [Website](http://5apps.com)
 
   </details>
 - [6069789 Canada](https://hackerone.com/teckresources)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.teck.com
+  - [Website](http://www.teck.com)
 
   </details>
 - [77 Bank](https://hackerone.com/77bank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://77bank.co.jp
+  - [Website](http://77bank.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -306,14 +289,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://7iah.com
+  - [Website](http://7iah.com)
 
   </details>
 - [7sur7](https://hackerone.com/7sur7)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://7sur7.be
+  - [Website](http://7sur7.be)
   - Country: BE (inferred by scraper, unverified)
 
   </details>
@@ -321,21 +304,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://9inchremix.com
+  - [Website](http://9inchremix.com)
 
   </details>
 - [91mobiles](https://hackerone.com/91mobiles-2)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://91mobiles.com
+  - [Website](http://91mobiles.com)
 
   </details>
 - [999.md](https://hackerone.com/999_md)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://999.md
+  - [Website](http://999.md)
   - Country: MD (inferred by scraper, unverified)
 
   </details>
@@ -343,35 +326,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.99acres.com/
+  - [Website](http://www.99acres.com/)
 
   </details>
 - [9GAG](https://hackerone.com/9gag)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://9gag.com
+  - [Website](https://9gag.com)
 
   </details>
 - [\[24\]7](https://hackerone.com/24_7)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.247-inc.com
+  - [Website](http://www.247-inc.com)
 
   </details>
 - [µTorrent](https://hackerone.com/torrent-2)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.utorrent.com/
+  - [Website](https://www.utorrent.com/)
 
   </details>
 - [Ålandsbanken](https://hackerone.com/alandsbanken)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://alandsbanken.fi
+  - [Website](http://alandsbanken.fi)
   - Country: FI (inferred by scraper, unverified)
 
   </details>
@@ -379,7 +362,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://pravda.com.ua
+  - [Website](http://pravda.com.ua)
   - Country: UA (inferred by scraper, unverified)
 
   </details>
@@ -387,7 +370,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://fotostrana.ru
+  - [Website](http://fotostrana.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -395,7 +378,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sistema.ru
+  - [Website](http://sistema.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -403,7 +386,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vtb.ru
+  - [Website](http://vtb.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -411,7 +394,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://gazprom.ru
+  - [Website](http://gazprom.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -419,7 +402,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rosseti.ru/eng
+  - [Website](http://www.rosseti.ru/eng)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -427,7 +410,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://olx.kz
+  - [Website](http://olx.kz)
   - Country: KZ (inferred by scraper, unverified)
 
   </details>
@@ -435,7 +418,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.transneft.ru
+  - [Website](http://www.transneft.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -443,7 +426,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.fsk-ees.ru
+  - [Website](http://www.fsk-ees.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -451,14 +434,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://akhbarak.net
+  - [Website](http://akhbarak.net)
 
   </details>
 - [السعودية للكهرباء](https://hackerone.com/alkahraba)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://se.com.sa
+  - [Website](http://se.com.sa)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -466,7 +449,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vision2030.gov.sa
+  - [Website](http://vision2030.gov.sa)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -474,7 +457,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://cblog.org
+  - [Website](http://cblog.org)
 
   </details>
 - [██████](https://hackerone.com/redact)
@@ -482,28 +465,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://hikaritv.net
+  - [Website](http://hikaritv.net)
 
   </details>
 - [アサヒグループホールディングス](https://hackerone.com/asahigroupholdings)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://asahigroup-holdings.com
+  - [Website](http://asahigroup-holdings.com)
 
   </details>
 - [ウォーカープラス（Walkerplus）](https://hackerone.com/walkerplus)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://walkerplus.com
+  - [Website](http://walkerplus.com)
 
   </details>
 - [サントリー](https://hackerone.com/suntory)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://suntory.co.jp
+  - [Website](http://suntory.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -511,8 +494,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.softbank.jp/en/corp/group/sbm
-  - Policy: http://www.nca.gr.jp/member/softbank-csirt.html
+  - [Website](http://www.softbank.jp/en/corp/group/sbm)
+  - [Policy](http://www.nca.gr.jp/member/softbank-csirt.html)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -520,7 +503,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jtb.co.jp
+  - [Website](http://jtb.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -528,7 +511,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://nyle.co.jp
+  - [Website](http://nyle.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -536,7 +519,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ricoh.co.jp
+  - [Website](http://ricoh.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -544,7 +527,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://lawson.co.jp
+  - [Website](http://lawson.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -552,14 +535,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://l-tike.com
+  - [Website](http://l-tike.com)
 
   </details>
 - [三菱電機 オフィシャルサイト](https://hackerone.com/mitsubishidenki)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://mitsubishielectric.co.jp
+  - [Website](http://mitsubishielectric.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -567,35 +550,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://fmworld.net
+  - [Website](http://fmworld.net)
 
   </details>
 - [美食天下 MeishiChina](https://hackerone.com/meishichina)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://meishichina.com/
+  - [Website](http://meishichina.com/)
 
   </details>
 - [雄獅旅遊Lion Travel](https://hackerone.com/lion_travel)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://liontravel.com
+  - [Website](http://liontravel.com)
 
   </details>
 - [驱动之家 mydrivers](https://hackerone.com/mydrivers)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://mydrivers.com
+  - [Website](http://mydrivers.com)
 
   </details>
 - [매일경제신문 AD 마케팅](https://hackerone.com/ad)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://mk.co.kr
+  - [Website](http://mk.co.kr)
   - Country: KR (inferred by scraper, unverified)
 
   </details>

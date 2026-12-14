@@ -1,34 +1,40 @@
 # Indonesia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Indonesia.md)
 
-**88 active VDPs/bounties** · **239 passive channels** · [National government (44)](#national-government-44) · [Subnational governments (123)](#subnational-governments-123) · [Companies & platforms (97)](#companies--platforms-97) · [Universities & institutions (63)](#universities--institutions-63)
+**88 active VDPs/bounties** · **239 passive reporting channels** · [National government (44)](#national-government-44) · [Subnational governments (123)](#subnational-governments-123) · [Companies & platforms (97)](#companies--platforms-97) · [Universities & institutions (63)](#universities--institutions-63)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> Leaderboard
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
+**Jump to letter:** [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [X](#letter-x) · [Z](#letter-z)
+
 ## National government (44)
 
-- [BMKG-CSIRT Vulnerability Disclosure Program](https://csirt.bmkg.go.id/page/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> NDA form required before reporting
+<a id="letter-b"></a>
+
+- [BMKG-CSIRT Vulnerability Disclosure Program](https://csirt.bmkg.go.id/page/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> NDA form required before reporting
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bmkg.go.id`
-  - Submission: https://link.bmkg.go.id/submit-vdp
+  - Contact: [csirt@bmkg.go.id](mailto:csirt@bmkg.go.id)
+  - [Submission](https://link.bmkg.go.id/submit-vdp)
   - Safe harbor: Partial
   - Safe harbor quote: "Dalam berpartisipasi pada BMKG Vulnerability Disclosure Program, peserta diwajibkan untuk mengikuti beberapa ketentuan berikut"
   - Recognition: Certificate
@@ -39,12 +45,12 @@
 
   </details>
 
-- [BPK-CSIRT](https://csirt.bpk.go.id/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [BPK-CSIRT](https://csirt.bpk.go.id/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bpk.go.id`
-  - Hall of Fame: https://csirt.bpk.go.id/posts/daftar-pelapor-keamanan
+  - Contact: [csirt@bpk.go.id](mailto:csirt@bpk.go.id)
+  - [Hall of Fame](https://csirt.bpk.go.id/posts/daftar-pelapor-keamanan)
   - Recognition: Hall of Fame
   - Languages: ID
   - Domains: `bpk.go.id`
@@ -53,11 +59,11 @@
 
   </details>
 
-- [BSSN VVIP](https://vvip-program.bssn.go.id) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> registration and identity verification required; testing only on approved program targets under confidentiality terms
+- [BSSN VVIP](https://vvip-program.bssn.go.id) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> registration and identity verification required; testing only on approved program targets under confidentiality terms
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vvip-program@bssn.go.id`
+  - Contact: [vvip-program@bssn.go.id](mailto:vvip-program@bssn.go.id)
   - Safe harbor: Partial
   - Safe harbor quote: "Program ini diselenggarakan secara resmi oleh BSSN. Pengujian keamanan hanya dilakukan terhadap target yang telah ditentukan dan disetujui serta wajib mengikuti ruang lingkup dan ketentuan pengujian yang berlaku."
   - Recognition: Certificate, Leaderboard
@@ -68,13 +74,15 @@
 
   </details>
 
-- [ESDM-CSIRT Vulnerability Disclosure Program](https://csirt.esdm.go.id/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Testing is limited to *.esdm.go.id. Testers must sign the VDP NDA, submit full identity and contact details with the report, avoid DoS and further exploitation, keep findings confidential, and send reports only on the 1st-15th of each month.
+<a id="letter-e"></a>
+
+- [ESDM-CSIRT Vulnerability Disclosure Program](https://csirt.esdm.go.id/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Testing is limited to *.esdm.go.id. Testers must sign the VDP NDA, submit full identity and contact details with the report, avoid DoS and further exploitation, keep findings confidential, and send reports only on the 1st-15th of each month.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@esdm.go.id`
-  - Policy: https://csirt.esdm.go.id/portal/aduan
-  - Submission: https://csirt.esdm.go.id/portal/kontak
+  - Contact: [csirt@esdm.go.id](mailto:csirt@esdm.go.id)
+  - [Policy](https://csirt.esdm.go.id/portal/aduan)
+  - [Submission](https://csirt.esdm.go.id/portal/kontak)
   - Safe harbor: Partial
   - Safe harbor quote: "Mengisi form Non Disclosure Agreement sesuai dengan format berikut NDA VDP."
   - Recognition: Certificate
@@ -85,7 +93,9 @@
 
   </details>
 
-- [Kemendikdasmen Bug Bounty](https://amanbersama.kemendikdasmen.go.id/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> active student/teacher/lecturer in DAPODIK/PDDIKTI only
+<a id="letter-k"></a>
+
+- [Kemendikdasmen Bug Bounty](https://amanbersama.kemendikdasmen.go.id/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> active student/teacher/lecturer in DAPODIK/PDDIKTI only
   <details>
   <summary>Additional information</summary>
 
@@ -98,11 +108,13 @@
 
   </details>
 
+<a id="letter-m"></a>
+
 - [MK-CSIRT (Mahkamah Konstitusi)](https://csirt.mkri.id/)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@mkri.id`
+  - Contact: [csirt@mkri.id](mailto:csirt@mkri.id)
   - Languages: ID
   - Domains: `mkri.id`
   - Channels: form, email
@@ -110,14 +122,16 @@
 
   </details>
 
-- [OIKN-CSIRT VDP (Otorita Ibu Kota Nusantara)](https://csirt.ikn.go.id/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> testing only for parties under a cooperation agreement with Otorita IKN; public registration opens periodically
+<a id="letter-o"></a>
+
+- [OIKN-CSIRT VDP (Otorita Ibu Kota Nusantara)](https://csirt.ikn.go.id/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> testing only for parties under a cooperation agreement with Otorita IKN; public registration opens periodically
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@ikn.go.id`
-  - security.txt: https://csirt.ikn.go.id/.well-known/security.txt
-  - PGP: https://csirt.ikn.go.id/pgp.asc
-  - Hall of Fame: https://csirt.ikn.go.id/hall-of-fame
+  - Contact: [csirt@ikn.go.id](mailto:csirt@ikn.go.id)
+  - [security.txt](https://csirt.ikn.go.id/.well-known/security.txt)
+  - [PGP](https://csirt.ikn.go.id/pgp.asc)
+  - [Hall of Fame](https://csirt.ikn.go.id/hall-of-fame)
   - Safe harbor: Partial
   - Safe harbor quote: "OIKN-CSIRT tidak melaporkan atau menggugat pengujian yang patuh aturan dan ruang lingkup."
   - Recognition: Certificate, Hall of Fame, Leaderboard
@@ -133,7 +147,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Bappenas-CSIRT](https://csirt.bappenas.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bappenas-CSIRT](https://csirt.bappenas.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -143,86 +157,86 @@
   - Active portal, strong responsiveness signals.
 
   </details>
-- [Basarnas-CSIRT](https://csirt.basarnas.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Basarnas-CSIRT](https://csirt.basarnas.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@basarnas.go.id`
-  - Submission: https://csirt.basarnas.go.id/kontak
+  - Contact: [csirt@basarnas.go.id](mailto:csirt@basarnas.go.id)
+  - [Submission](https://csirt.basarnas.go.id/kontak)
   - Languages: ID
   - Domains: `basarnas.go.id`
   - Channels: email
   - Basarnas-CSIRT is the incident response contact for the National Search and Rescue Agency. Reports go to csirt@basarnas.go.id, with phone (021) 6570 1116 ext. 115 and a PGP key. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [Bawaslu-CSIRT](https://csirt.bawaslu.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bawaslu-CSIRT](https://csirt.bawaslu.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bawaslu.go.id`
+  - Contact: [csirt@bawaslu.go.id](mailto:csirt@bawaslu.go.id)
   - Languages: ID
   - Domains: `bawaslu.go.id`
   - Channels: email
   - Bawaslu-CSIRT is the cyber incident team of the General Election Supervisory Agency. Contact is csirt@bawaslu.go.id or 081312122578. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [BKPM-CSIRT](https://csirt.bkpm.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BKPM-CSIRT](https://csirt.bkpm.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bkpm.go.id`
-  - Submission: https://csirt.bkpm.go.id/contact
+  - Contact: [csirt@bkpm.go.id](mailto:csirt@bkpm.go.id)
+  - [Submission](https://csirt.bkpm.go.id/contact)
   - Languages: ID
   - Domains: `bkpm.go.id`
   - Channels: email
   - BKPM-CSIRT handles cyber incidents for the Ministry of Investment and Downstreaming/BKPM. Contact is csirt@bkpm.go.id or (021) 5252008; a PGP key is available. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [BNN-CSIRT](https://csirt.bnn.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BNN-CSIRT](https://csirt.bnn.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bnn.go.id`
+  - Contact: [csirt@bnn.go.id](mailto:csirt@bnn.go.id)
   - Languages: ID
   - Domains: `bnn.go.id`
   - Channels: email
   - BNN-CSIRT is the cyber incident team of the National Narcotics Agency. Contact is csirt@bnn.go.id, plus call center 184 and (021) 8087-1566/1567. Handled incidents include defacement, malware, phishing, unauthorized access, data breach and DoS. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [BNPB-CSIRT](https://csirt.bnpb.go.id/lapor) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BNPB-CSIRT](https://csirt.bnpb.go.id/lapor) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bnpb.go.id`
+  - Contact: [csirt@bnpb.go.id](mailto:csirt@bnpb.go.id)
   - Languages: ID
   - Domains: `bnpb.go.id`
   - Channels: email, portal
   - Disaster agency CSIRT incident report form (incident types include XSS, SQLi, RCE) with optional NDA upload. Passive channel; no public VDP scope or reward found.
 
   </details>
-- [BNPT-CSIRT](https://csirt.bnpt.go.id/service) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BNPT-CSIRT](https://csirt.bnpt.go.id/service) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc@bnpt.go.id`
+  - Contact: [soc@bnpt.go.id](mailto:soc@bnpt.go.id)
   - Languages: ID
   - Domains: `bnpt.go.id`
   - Channels: email, portal
   - Counter-terrorism agency CSIRT contact (soc@bnpt.go.id, phone 174, ticket system). Passive channel; no public VDP found.
 
   </details>
-- [BPKP-CSIRT](https://csirt.bpkp.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BPKP-CSIRT](https://csirt.bpkp.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bpkp.go.id`
+  - Contact: [csirt@bpkp.go.id](mailto:csirt@bpkp.go.id)
   - Languages: ID
   - Domains: `bpkp.go.id`
   - Channels: email, portal
   - Finance and development audit agency CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
 
   </details>
-- [BPODT-CSIRT](https://bpodt.kemenpar.go.id/storage/2025/09/RFC2350-BPODT-CSIRT.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BPODT-CSIRT](https://bpodt.kemenpar.go.id/storage/2025/09/RFC2350-BPODT-CSIRT.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -231,31 +245,33 @@
   - Vulnerability-handling service without owner-only clause; small team, named lead + WhatsApp.
 
   </details>
-- [BPOM-CSIRT](https://csirt.pom.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BPOM-CSIRT](https://csirt.pom.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@pom.go.id`
-  - Submission: https://csirt.pom.go.id/laporan
+  - Contact: [csirt@pom.go.id](mailto:csirt@pom.go.id)
+  - [Submission](https://csirt.pom.go.id/laporan)
   - Languages: ID
   - Domains: `pom.go.id`, `bpom.go.id`
   - Channels: form, email
   - BPOM-CSIRT handles cyber incidents for the Food and Drug Supervisory Agency. Incidents can be submitted through the report form at csirt.pom.go.id/laporan or by email to csirt@pom.go.id. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [BRIN-CSIRT](https://csirt.brin.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BRIN-CSIRT](https://csirt.brin.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@brin.go.id`
-  - Submission: https://csirt.brin.go.id/index.php/hubungi-kami/
+  - Contact: [csirt@brin.go.id](mailto:csirt@brin.go.id)
+  - [Submission](https://csirt.brin.go.id/index.php/hubungi-kami/)
   - Languages: ID
   - Domains: `brin.go.id`
   - Channels: email
   - BRIN-CSIRT covers the National Research and Innovation Agency. Contact is csirt@brin.go.id with a PGP key offered. The site publishes security advisories and CSIRT news but no public VDP, reward or safe harbor policy.
 
   </details>
-- [Gov-CSIRT](https://www.bssn.go.id/gov-csirt-indonesia/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-g"></a>
+
+- [Gov-CSIRT](https://www.bssn.go.id/gov-csirt-indonesia/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -264,18 +280,18 @@
   - National escalation channel.
 
   </details>
-- [Kemendag-CSIRT](https://csirt.kemendag.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemendag-CSIRT](https://csirt.kemendag.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemendag.go.id`
+  - Contact: [csirt@kemendag.go.id](mailto:csirt@kemendag.go.id)
   - Languages: ID
   - Domains: `kemendag.go.id`
   - Channels: email, portal
   - Ministry of Trade CSIRT incident-reporting channel with Aduan Siber menu and published PGP key. Passive channel; no public VDP found.
 
   </details>
-- [Kemendagri-CSIRT](https://csirt.kemendagri.go.id/storage/uploads/KEMENDAGRI-RFC2350-Koreksi.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> national ID required
+- [Kemendagri-CSIRT](https://csirt.kemendagri.go.id/storage/uploads/KEMENDAGRI-RFC2350-Koreksi.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> national ID required
   <details>
   <summary>Additional information</summary>
 
@@ -284,29 +300,29 @@
   - Vulnerability-handling service; incident reports require ID-card photo/scan.
 
   </details>
-- [Kemenham-CSIRT](https://csirt.kemenham.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemenham-CSIRT](https://csirt.kemenham.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemenham.go.id`
+  - Contact: [csirt@kemenham.go.id](mailto:csirt@kemenham.go.id)
   - Languages: ID
   - Domains: `kemenham.go.id`
   - Channels: email
   - Kemenham-CSIRT covers the Ministry of Human Rights. Contact is csirt@kemenham.go.id or (021) 252-1344; a PGP key is offered. Services listed are reactive incident handling, proactive assessment and security awareness. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [Kemenkes CSIRT (Health CSIRT)](https://csirt.kemkes.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemenkes CSIRT (Health CSIRT)](https://csirt.kemkes.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemkes.go.id`
+  - Contact: [csirt@kemkes.go.id](mailto:csirt@kemkes.go.id)
   - Languages: ID
   - Domains: `kemkes.go.id`
   - Channels: email, portal
   - Ministry of Health CSIRT incident-reporting channel (email csirt@kemkes.go.id, sector email health-csirt@kemkes.go.id, helpdesk +62 877-7596-7675). Passive channel; no public VDP policy found.
 
   </details>
-- [Kemenkeu-CSIRT (Kementerian Keuangan)](https://csirt.kemenkeu.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemenkeu-CSIRT (Kementerian Keuangan)](https://csirt.kemenkeu.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -316,99 +332,99 @@
   - Official CSIRT portal of the Ministry of Finance publishing threat news and security guidance for ministry units. Live access timed out on 2026-12-08, so the reporting channel and contact details still need a live check.
 
   </details>
-- [Kemenkop-CSIRT](https://csirt.kop.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemenkop-CSIRT](https://csirt.kop.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kop.go.id`
+  - Contact: [csirt@kop.go.id](mailto:csirt@kop.go.id)
   - Languages: ID/EN
   - Domains: `csirt.kop.go.id`
   - Channels: email, security_txt
   - Most formal (RFC 9116 security.txt + PGP)
 
   </details>
-- [Kemenpar-CSIRT](https://csirt.kemenpar.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemenpar-CSIRT](https://csirt.kemenpar.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemenpar.go.id`
-  - Submission: https://csirt.kemenpar.go.id/contact
+  - Contact: [csirt@kemenpar.go.id](mailto:csirt@kemenpar.go.id)
+  - [Submission](https://csirt.kemenpar.go.id/contact)
   - Languages: ID
   - Domains: `kemenpar.go.id`
   - Channels: email
   - Kemenpar-CSIRT covers the Ministry of Tourism. The contact page lists csirt@kemenpar.go.id, phone 021-3838595 and a PGP key, and directs incident reports to the Kemenparekraf ICT helpdesk. No public VDP or safe harbor policy is published.
 
   </details>
-- [Kemenperin-CSIRT](https://csirt.kemenperin.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemenperin-CSIRT](https://csirt.kemenperin.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemenperin.go.id`
+  - Contact: [csirt@kemenperin.go.id](mailto:csirt@kemenperin.go.id)
   - Languages: ID
   - Domains: `kemenperin.go.id`
   - Channels: email
   - Kemenperin-CSIRT handles incidents and application vulnerability reports for the Ministry of Industry. Contact is csirt@kemenperin.go.id or (021) 5255 509 ext. 4026; a PGP key and RFC2350 profile are provided. No public VDP terms, reward or safe harbor policy are published.
 
   </details>
-- [Kemenpora-CSIRT](https://csirt.kemenpora.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemenpora-CSIRT](https://csirt.kemenpora.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemenpora.go.id`
+  - Contact: [csirt@kemenpora.go.id](mailto:csirt@kemenpora.go.id)
   - Languages: ID
   - Domains: `kemenpora.go.id`
   - Channels: email
   - Kemenpora-CSIRT is the incident response contact for the Ministry of Youth and Sports. Reports go to csirt@kemenpora.go.id. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [KemenPPPA-CSIRT](https://csirt.kemenpppa.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KemenPPPA-CSIRT](https://csirt.kemenpppa.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemenpppa.go.id`
-  - Submission: https://csirt.kemenpppa.go.id/contact
+  - Contact: [csirt@kemenpppa.go.id](mailto:csirt@kemenpppa.go.id)
+  - [Submission](https://csirt.kemenpppa.go.id/contact)
   - Languages: ID
   - Domains: `kemenpppa.go.id`
   - Channels: email
   - KemenPPPA-CSIRT handles cyber incidents for the Ministry of Women Empowerment and Child Protection. Contact is csirt@kemenpppa.go.id or (021) 3842638 during working hours 08.30-15.30; a PGP key is offered. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [Kemensos-CSIRT](https://csirt.kemensos.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemensos-CSIRT](https://csirt.kemensos.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `pusdatin@kemsos.go.id`
-  - Submission: https://csirt.kemensos.go.id/contact
+  - Contact: [pusdatin@kemsos.go.id](mailto:pusdatin@kemsos.go.id)
+  - [Submission](https://csirt.kemensos.go.id/contact)
   - Languages: ID
   - Domains: `kemensos.go.id`, `kemsos.go.id`
   - Channels: email
   - Kemensos-CSIRT handles cyber incidents for the Ministry of Social Affairs. Contact is pusdatin@kemsos.go.id or (021) 22804288; a PGP key is offered. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [KEMLU-CSIRT (Kementerian Luar Negeri)](https://www.kemlu.go.id/publikasi/kemlu-csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KEMLU-CSIRT (Kementerian Luar Negeri)](https://www.kemlu.go.id/publikasi/kemlu-csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemlu.go.id`
+  - Contact: [csirt@kemlu.go.id](mailto:csirt@kemlu.go.id)
   - Languages: ID
   - Domains: `kemlu.go.id`
   - Channels: email
   - KEMLU-CSIRT is the incident response contact for the Ministry of Foreign Affairs and Indonesian missions. Incidents are reported by email to csirt@kemlu.go.id; an RFC2350 document and PGP public key are offered. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [Kemnaker-CSIRT](https://csirt.kemnaker.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kemnaker-CSIRT](https://csirt.kemnaker.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemnaker.go.id`
-  - Submission: https://csirt.kemnaker.go.id/kontak
+  - Contact: [csirt@kemnaker.go.id](mailto:csirt@kemnaker.go.id)
+  - [Submission](https://csirt.kemnaker.go.id/kontak)
   - Languages: ID
   - Domains: `kemnaker.go.id`
   - Channels: email
   - Kemnaker-CSIRT receives cyber incident reports for the Ministry of Manpower. The contact page gives csirt@kemnaker.go.id, a PGP key and the 950 complaint line. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [KOMDIGI-CSIRT](https://csirt.komdigi.go.id/page/layanan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KOMDIGI-CSIRT](https://csirt.komdigi.go.id/page/layanan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -418,29 +434,31 @@
   - Services page confirms a public incident hotline for the public, institutions, and industry. No Hall of Fame or certificate promised on the CSIRT site; internal ministry constituency with public incident intake.
 
   </details>
-- [KPI-CSIRT](https://csirt.kpi.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KPI-CSIRT](https://csirt.kpi.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kpi.go.id`
+  - Contact: [csirt@kpi.go.id](mailto:csirt@kpi.go.id)
   - Languages: ID
   - Domains: `kpi.go.id`
   - Channels: email, portal
   - Broadcasting Commission CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
 
   </details>
-- [KPK-CSIRT](https://csirt.kpk.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KPK-CSIRT](https://csirt.kpk.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kpk.go.id`
+  - Contact: [csirt@kpk.go.id](mailto:csirt@kpk.go.id)
   - Languages: ID
   - Domains: `kpk.go.id`
   - Channels: email, portal
   - Corruption Eradication Commission CSIRT incident-reporting channel (email, helpdesk, WhatsApp, report form; RFC 2350 published). Passive channel; no public VDP found.
 
   </details>
-- [LPS](https://lps.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-l"></a>
+
+- [LPS](https://lps.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -450,31 +468,33 @@
   - PGP-signed security.txt, personal mailbox.
 
   </details>
-- [MA-CSIRT (Mahkamah Agung)](https://csirt.mahkamahagung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [MA-CSIRT (Mahkamah Agung)](https://csirt.mahkamahagung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@mahkamahagung.go.id`
-  - Policy: https://csirt.mahkamahagung.go.id/storage/embed/3.a.%20RFC2350%20ma-cisrt%20-%20final.docx%20%281%29_1684919355.pdf
-  - Submission: https://csirt.mahkamahagung.go.id/menu/Kontak%20Kami
+  - Contact: [csirt@mahkamahagung.go.id](mailto:csirt@mahkamahagung.go.id)
+  - [Policy](https://csirt.mahkamahagung.go.id/storage/embed/3.a.%20RFC2350%20ma-cisrt%20-%20final.docx%20%281%29_1684919355.pdf)
+  - [Submission](https://csirt.mahkamahagung.go.id/menu/Kontak%20Kami)
   - Languages: ID
   - Domains: `mahkamahagung.go.id`
   - Channels: email
   - MA-CSIRT covers the Supreme Court and the courts below it. Contact is csirt@mahkamahagung.go.id or (021) 3843348 ext. 477; the RFC2350 PDF is published on the CSIRT site. The site also offers vulnerability assessment for constituent units. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [OJK-CSIRT](https://ojk.go.id/id/csirt/Pages/Layanan-OJK-CSIRT.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [OJK-CSIRT](https://ojk.go.id/id/csirt/Pages/Layanan-OJK-CSIRT.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@ojk.go.id`
+  - Contact: [csirt@ojk.go.id](mailto:csirt@ojk.go.id)
   - Languages: ID
   - Domains: `ojk.go.id`
   - Channels: email
   - Explicit vulnerability-handling service + WhatsApp.
 
   </details>
-- [Polri CSIRT ticket portal](https://ticket.divtik.polri.go.id/?lang=en_US) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-p"></a>
+
+- [Polri CSIRT ticket portal](https://ticket.divtik.polri.go.id/?lang=en_US) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -484,7 +504,7 @@
   - Public ICT complaint ticket portal (Divtik Polri) that also accepts reports of security flaws on Polri sites/accounts and phishing impersonating Polri; ticket number issued, no testing policy or safe harbor; passive findings only.
 
   </details>
-- [PU-CSIRT (Kementerian Pekerjaan Umum)](https://csirt.pu.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PU-CSIRT (Kementerian Pekerjaan Umum)](https://csirt.pu.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -494,44 +514,50 @@
   - Official CSIRT portal of the Ministry of Public Works publishing security advisories and awareness articles. Live access.
 
   </details>
-- [RSKD-CSIRT (Rumah Sakit Kanker Dharmais)](https://www.rskdharmais.go.id/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reports must attach the reporter's identity, incident evidence and a chronology; confidential reports should be encrypted with the RSKD-CSIRT PGP key.
+<a id="letter-r"></a>
+
+- [RSKD-CSIRT (Rumah Sakit Kanker Dharmais)](https://www.rskdharmais.go.id/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reports must attach the reporter's identity, incident evidence and a chronology; confidential reports should be encrypted with the RSKD-CSIRT PGP key.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@dharmais.co.id`
+  - Contact: [csirt@dharmais.co.id](mailto:csirt@dharmais.co.id)
   - Languages: ID
   - Domains: `rskdharmais.go.id`, `dharmais.co.id`
   - Channels: email
   - RSKD-CSIRT is the incident response team of Rumah Sakit Kanker Dharmais. Report by email to csirt@dharmais.co.id, or use the 24-hour SIMRS hotline +62 812 2508 2350. The team coordinates with the health sector TTIS and BSSN.
 
   </details>
-- [Setneg-CSIRT](https://www.setneg.go.id/baca/index/kemensetneg_dan_ksp_launching_bersama_setneg_csirt_dan_ksp_csirt_1) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> internal Kemensetneg constituency
+<a id="letter-s"></a>
+
+- [Setneg-CSIRT](https://www.setneg.go.id/baca/index/kemensetneg_dan_ksp_launching_bersama_setneg_csirt_dan_ksp_csirt_1) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> internal Kemensetneg constituency
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@setneg.go.id`
+  - Contact: [csirt@setneg.go.id](mailto:csirt@setneg.go.id)
   - Languages: ID
   - Domains: `setneg.go.id`
   - Channels: email
   - Official Kemensetneg article confirms Setneg-CSIRT (BSSN registration STR 012/CSIRT.01.01/BSSN/11/2020). Incident reports go to csirt@setneg.go.id; constituency is internal Kemensetneg.
 
   </details>
-- [TTIS BIG](https://big.go.id/en/content/announcement/tim-tanggap-insiden-siber-ttis-badan-informasi-geospasial) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-t"></a>
+
+- [TTIS BIG](https://big.go.id/en/content/announcement/tim-tanggap-insiden-siber-ttis-badan-informasi-geospasial) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@big.go.id`
+  - Contact: [csirt@big.go.id](mailto:csirt@big.go.id)
   - Languages: ID
   - Domains: `big.go.id`
   - Channels: email
 
   </details>
-- [TTIS Kemhan (Pus Siber Inteltekhan)](https://csirt.kemhan.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TTIS Kemhan (Pus Siber Inteltekhan)](https://csirt.kemhan.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kemhan.go.id`
-  - Submission: https://csirt.kemhan.go.id/portal/aduan
+  - Contact: [csirt@kemhan.go.id](mailto:csirt@kemhan.go.id)
+  - [Submission](https://csirt.kemhan.go.id/portal/aduan)
   - Languages: ID
   - Domains: `kemhan.go.id`
   - Channels: email
@@ -541,12 +567,12 @@
 
 ## Subnational governments (123)
 
-- [BALIPROV-CSIRT](https://csirt.baliprov.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [BALIPROV-CSIRT](https://csirt.baliprov.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@baliprov.go.id`
-  - Submission: https://aduancsirt.baliprov.go.id/
+  - Contact: [csirt@baliprov.go.id](mailto:csirt@baliprov.go.id)
+  - [Submission](https://aduancsirt.baliprov.go.id/)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `csirt.baliprov.go.id`
@@ -555,7 +581,7 @@
 
   </details>
 
-- [Banda Aceh-CSIRT](https://csirt.bandaacehkota.go.id/persyaratan-sertifikat-apresiasi.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [Banda Aceh-CSIRT](https://csirt.bandaacehkota.go.id/persyaratan-sertifikat-apresiasi.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -569,11 +595,11 @@
 
   </details>
 
-- [BandungKota-CSIRT](https://tiketing.csirt.bandung.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [BandungKota-CSIRT](https://tiketing.csirt.bandung.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bandung.go.id`
+  - Contact: [csirt@bandung.go.id](mailto:csirt@bandung.go.id)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `bandung.go.id`
@@ -582,7 +608,9 @@
 
   </details>
 
-- [Cimahi-CSIRT](https://cimahi-csirt.cimahikota.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+<a id="letter-c"></a>
+
+- [Cimahi-CSIRT](https://cimahi-csirt.cimahikota.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -594,7 +622,7 @@
 
   </details>
 
-- [CSIRT Kota Magelang](https://aduan.magelangkota.go.id) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [CSIRT Kota Magelang](https://aduan.magelangkota.go.id) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -606,11 +634,11 @@
 
   </details>
 
-- [GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)](https://govhunter.madiunkab.go.id/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Safe harbor applies only to researchers with an active GovHunter account; testing without registration voids the protection
+- [GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)](https://govhunter.madiunkab.go.id/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Safe harbor applies only to researchers with an active GovHunter account; testing without registration voids the protection
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://govhunter.madiunkab.go.id/safe-harbor
+  - [Policy](https://govhunter.madiunkab.go.id/safe-harbor)
   - Safe harbor: Explicit
   - Safe harbor quote: "Kami memberikan Jaminan Bebas Tuntutan Hukum (Safe Harbor) secara penuh selama riset pengujian dilakukan sesuai ruang lingkup yang diotorisasi, tidak bersifat merusak (non-destructive), menjaga kerahasiaan data masyarakat, serta mematuhi hukum Republik Indonesia dan standar internasional."
   - Recognition: Hall of Fame
@@ -621,11 +649,13 @@
 
   </details>
 
-- [JatimProv-CSIRT Bounty](https://csirt.jatimprov.go.id/bounty) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> (partial)
+<a id="letter-j"></a>
+
+- [JatimProv-CSIRT Bounty](https://csirt.jatimprov.go.id/bounty) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@jatimprov.go.id`
+  - Contact: [csirt@jatimprov.go.id](mailto:csirt@jatimprov.go.id)
   - Safe harbor: Partial
   - Safe harbor quote: "Program Bug Bounty JatimProv-CSIRT mengundang peneliti keamanan untuk menemukan dan melaporkan celah keamanan pada aset digital Pemerintah Provinsi Jawa Timur."
   - Recognition: Certificate, Leaderboard
@@ -636,7 +666,7 @@
 
   </details>
 
-- [KaltaraProv-CSIRT, North Kalimantan](https://csirt.kaltaraprov.go.id/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Safe harbor applies only to hunters registered on the Bug Hunter Kaltara platform who comply with its terms
+- [KaltaraProv-CSIRT, North Kalimantan](https://csirt.kaltaraprov.go.id/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Safe harbor applies only to hunters registered on the Bug Hunter Kaltara platform who comply with its terms
   <details>
   <summary>Additional information</summary>
 
@@ -650,7 +680,7 @@
 
   </details>
 
-- [Karanganyar CSIRT "Sambernyawa"](https://sambernyawa.karanganyarkab.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Karanganyar CSIRT "Sambernyawa"](https://sambernyawa.karanganyarkab.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
@@ -674,7 +704,7 @@
 
   </details>
 
-- [KUTIM-CSIRT, East Kutai](https://csirt.kutaitimurkab.go.id/en/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [KUTIM-CSIRT, East Kutai](https://csirt.kutaitimurkab.go.id/en/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -688,7 +718,7 @@
 
   </details>
 
-- [LandakKab-CSIRT](https://diskominfo.landakkab.go.id/layanan-insiden-siber/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [LandakKab-CSIRT](https://diskominfo.landakkab.go.id/layanan-insiden-siber/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -700,13 +730,13 @@
 
   </details>
 
-- [MajalengkaKab-CSIRT](https://csirt.majalengkakab.go.id/lapor) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [MajalengkaKab-CSIRT](https://csirt.majalengkakab.go.id/lapor) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@majalengkakab.go.id`
-  - Policy: https://csirt.majalengkakab.go.id/kebijakan/pengungkapan-kerentanan
-  - Submission: https://csirt.majalengkakab.go.id/lapor/kerentanan
+  - Contact: [csirt@majalengkakab.go.id](mailto:csirt@majalengkakab.go.id)
+  - [Policy](https://csirt.majalengkakab.go.id/kebijakan/pengungkapan-kerentanan)
+  - [Submission](https://csirt.majalengkakab.go.id/lapor/kerentanan)
   - Safe harbor: Explicit
   - Safe harbor quote: "Tidak menempuh langkah hukum terhadap pelapor yang bertindak dengan itikad baik dan mematuhi kebijakan ini, sebatas kewenangan Pemerintah Kabupaten Majalengka."
   - Recognition: Certificate, Hall of Fame
@@ -717,7 +747,7 @@
 
   </details>
 
-- [SukoharjoKab-CSIRT](https://csirt.sukoharjokab.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [SukoharjoKab-CSIRT](https://csirt.sukoharjokab.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -729,7 +759,7 @@
 
   </details>
 
-- [SultengProv-CSIRT](https://csirt.sultengprov.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [SultengProv-CSIRT](https://csirt.sultengprov.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -741,7 +771,7 @@
 
   </details>
 
-- [SumedangKab-CSIRT](https://csirt.sumedangkab.go.id/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [SumedangKab-CSIRT](https://csirt.sumedangkab.go.id/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
@@ -756,7 +786,7 @@
 
   </details>
 
-- [Tangsel Bug Bounty Program (Diskominfo Kota Tangerang Selatan)](https://bounty.tangerangselatankota.go.id/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Tangsel Bug Bounty Program (Diskominfo Kota Tangerang Selatan)](https://bounty.tangerangselatankota.go.id/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -769,7 +799,7 @@
 
   </details>
 
-- [TTIS Kukar "VDP Etam", Kutai Kartanegara](https://ttis.kukarkab.go.id/page/vdp-etam) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> national ID required
+- [TTIS Kukar "VDP Etam", Kutai Kartanegara](https://ttis.kukarkab.go.id/page/vdp-etam) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> national ID required
   <details>
   <summary>Additional information</summary>
 
@@ -781,7 +811,9 @@
 
   </details>
 
-- [WonosoboKab-CSIRT](https://diskominfo.wonosobokab.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+<a id="letter-w"></a>
+
+- [WonosoboKab-CSIRT](https://diskominfo.wonosobokab.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -798,29 +830,31 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Aceh Tamiang (Diskominfo)](https://sikepo-api.acehtamiangkab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-a"></a>
+
+- [Aceh Tamiang (Diskominfo)](https://sikepo-api.acehtamiangkab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `diskominfo@acehtamiangkab.go.id`
+  - Contact: [diskominfo@acehtamiangkab.go.id](mailto:diskominfo@acehtamiangkab.go.id)
   - Languages: ID
   - Domains: `sikepo-api.acehtamiangkab.go.id`
   - Channels: security_txt, email
   - security.txt is hosted on the sikepo-api subdomain; passive findings only.
 
   </details>
-- [Aceh-CSIRT](https://csirt.acehprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Aceh-CSIRT](https://csirt.acehprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@acehprov.go.id`
+  - Contact: [csirt@acehprov.go.id](mailto:csirt@acehprov.go.id)
   - Languages: ID
   - Domains: `acehprov.go.id`
   - Channels: email, portal
   - Aceh provincial CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
 
   </details>
-- [Ambon-CSIRT](https://csirt.ambon.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ambon-CSIRT](https://csirt.ambon.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -830,79 +864,79 @@
   - Ambon-CSIRT for Kota Ambon; the Aduan Siber portal at aduansiber.ambon.go.id accepts incident and consultation tickets. The contact email is obfuscated on the page. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [BabelProv-CSIRT](https://csirt.babelprov.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BabelProv-CSIRT](https://csirt.babelprov.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@babelprov.go.id`
+  - Contact: [csirt@babelprov.go.id](mailto:csirt@babelprov.go.id)
   - Languages: ID
   - Domains: `babelprov.go.id`
   - Channels: email
   - BabelProv-CSIRT serves Kepulauan Bangka Belitung; contact is csirt@babelprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [BandarLampung-CSIRT (Pemerintah Kota Bandar Lampung)](https://csirt.bandarlampungkota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BandarLampung-CSIRT (Pemerintah Kota Bandar Lampung)](https://csirt.bandarlampungkota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://helpdesk.bandarlampungkota.go.id/lapor/aduan-siber
+  - [Submission](https://helpdesk.bandarlampungkota.go.id/lapor/aduan-siber)
   - Languages: ID
   - Domains: `bandarlampungkota.go.id`
   - Channels: form
   - Incident-response team of the Bandar Lampung city government. Cyber incident reports are accepted through the city helpdesk form; the site publishes an RFC 2350 team profile. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [BANGLIKAB-CSIRT (Pemerintah Kabupaten Bangli)](https://csirt.banglikab.go.id/rfc) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports must attach an identity card photo or scan; vulnerability handling is limited to electronic system owners.
+- [BANGLIKAB-CSIRT (Pemerintah Kabupaten Bangli)](https://csirt.banglikab.go.id/rfc) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports must attach an identity card photo or scan; vulnerability handling is limited to electronic system owners.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@banglikab.go.id`
-  - Policy: https://csirt.banglikab.go.id/assets/rfc2350/rfc2350-id.pdf
+  - Contact: [csirt@banglikab.go.id](mailto:csirt@banglikab.go.id)
+  - [Policy](https://csirt.banglikab.go.id/assets/rfc2350/rfc2350-id.pdf)
   - Languages: ID
   - Domains: `banglikab.go.id`
   - Channels: email
   - CSIRT of Bangli regency (Bali). The RFC 2350 profile routes incident reports to csirt@banglikab.go.id with an identity card photo or scan and evidence, limits vulnerability handling to system owners, publishes a PGP key, and promises that received information is kept confidential. No testing authorization or legal safe-harbor statement is published. Ask permission first and submit passive findings only.
 
   </details>
-- [BanjarnegaraKab-CSIRT (Pemerintah Kabupaten Banjarnegara)](https://csirt.banjarnegarakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BanjarnegaraKab-CSIRT (Pemerintah Kabupaten Banjarnegara)](https://csirt.banjarnegarakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@banjarnegarakab.go.id`
-  - Submission: https://aduan-csirt.banjarnegarakab.go.id/
+  - Contact: [csirt@banjarnegarakab.go.id](mailto:csirt@banjarnegarakab.go.id)
+  - [Submission](https://aduan-csirt.banjarnegarakab.go.id/)
   - Languages: ID
   - Domains: `banjarnegarakab.go.id`
   - Channels: email, form
   - CSIRT of the Banjarnegara regency government (Central Java), established by Regent decision in 2023. Incident reports go to the aduan-csirt portal or csirt@banjarnegarakab.go.id; an RFC 2350 profile and PGP key are published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [Bantenprov-CSIRT](https://csirt.bantenprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bantenprov-CSIRT](https://csirt.bantenprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bantenprov.go.id`
+  - Contact: [csirt@bantenprov.go.id](mailto:csirt@bantenprov.go.id)
   - Languages: ID
   - Domains: `bantenprov.go.id`
   - Channels: email, portal
   - Banten provincial CSIRT incident-reporting channel (helpdesk portal, csirt@ and abuse@ emails). Passive channel; no public VDP found.
 
   </details>
-- [BANTUL-CSIRT (Pemerintah Kabupaten Bantul)](https://csirt.bantulkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BANTUL-CSIRT (Pemerintah Kabupaten Bantul)](https://csirt.bantulkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bantulkab.go.id`
+  - Contact: [csirt@bantulkab.go.id](mailto:csirt@bantulkab.go.id)
   - Languages: ID
   - Domains: `bantulkab.go.id`
   - Channels: email
   - CSIRT of Bantul regency (Yogyakarta Special Region). Security incident contact is csirt@bantulkab.go.id (phone 0274-367509). The site publishes an RFC 2350 document, a PGP public key and a security assessment SOP. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [BanyumasKab-CSIRT](https://banyumaskab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [BanyumasKab-CSIRT](https://banyumaskab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@banyumaskab.go.id`
+  - Contact: [csirt@banyumaskab.go.id](mailto:csirt@banyumaskab.go.id)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `banyumaskab.go.id`
@@ -910,195 +944,195 @@
   - No separate program/CVD page found, but an official security.txt exists (Contact csirt@banyumaskab.go.id, expires 2027-12-31; re-verify its contents live). Repeated appreciation certificates with ticket numbers (Aug & Nov 2026, e.g. BMS-20261118-0001/0002) prove active handling and consistent responsiveness. Ask permission before any active testing.
 
   </details>
-- [Banyuwangi-CSIRT](https://csirt.banyuwangikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Banyuwangi-CSIRT](https://csirt.banyuwangikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@banyuwangikab.go.id`
+  - Contact: [csirt@banyuwangikab.go.id](mailto:csirt@banyuwangikab.go.id)
   - Languages: ID
   - Domains: `banyuwangikab.go.id`
   - Channels: email, portal
   - Banyuwangi regency CSIRT incident-reporting channel (Aduan Siber menu, named contacts, PGP instructions). Passive channel; no public VDP found.
 
   </details>
-- [BatangKab-CSIRT](https://csirt.batangkab.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BatangKab-CSIRT](https://csirt.batangkab.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@batangkab.go.id`
+  - Contact: [csirt@batangkab.go.id](mailto:csirt@batangkab.go.id)
   - Languages: ID
   - Domains: `batangkab.go.id`
   - Channels: email
   - BatangKab-CSIRT serves Kabupaten Batang; contact is csirt@batangkab.go.id and the portal publishes incident handling guides. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [Batu Bara-CSIRT (Pemerintah Kabupaten Batu Bara)](https://csirt.batubarakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Batu Bara-CSIRT (Pemerintah Kabupaten Batu Bara)](https://csirt.batubarakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://csirt.batubarakab.go.id/aduan
+  - [Submission](https://csirt.batubarakab.go.id/aduan)
   - Languages: ID
   - Domains: `batubarakab.go.id`
   - Channels: form, cert
   - Batu Bara regency CSIRT. Its official site provides a cyber complaint page for incident reports. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [BekasiKab-CSIRT (Pemerintah Kabupaten Bekasi)](https://csirt.bekasikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BekasiKab-CSIRT (Pemerintah Kabupaten Bekasi)](https://csirt.bekasikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bekasikab.go.id`
-  - Submission: https://csirt.bekasikab.go.id/aduanMasyarakat.html
+  - Contact: [csirt@bekasikab.go.id](mailto:csirt@bekasikab.go.id)
+  - [Submission](https://csirt.bekasikab.go.id/aduanMasyarakat.html)
   - Languages: ID
   - Domains: `bekasikab.go.id`
   - Channels: email, form, cert
   - Bekasi regency CSIRT. Its official site provides public and agency cyber complaint forms plus email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [BogorKab-CSIRT](https://csirt.bogorkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BogorKab-CSIRT](https://csirt.bogorkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bogorkab.go.id`
+  - Contact: [csirt@bogorkab.go.id](mailto:csirt@bogorkab.go.id)
   - Languages: ID
   - Domains: `bogorkab.go.id`
   - Channels: email
   - BogorKab-CSIRT serves Kabupaten Bogor; contact is csirt@bogorkab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [BolmongKab-CSIRT](https://csirt.bolmongkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BolmongKab-CSIRT](https://csirt.bolmongkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bolmongkab.go.id`
+  - Contact: [csirt@bolmongkab.go.id](mailto:csirt@bolmongkab.go.id)
   - Languages: ID
   - Domains: `bolmongkab.go.id`
   - Channels: email
   - BolmongKab-CSIRT serves Kabupaten Bolaang Mongondow; contact is csirt@bolmongkab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [Bondowoso-CSIRT](https://csirt.bondowosokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bondowoso-CSIRT](https://csirt.bondowosokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bondowosokab.go.id`
+  - Contact: [csirt@bondowosokab.go.id](mailto:csirt@bondowosokab.go.id)
   - Languages: ID
   - Domains: `bondowosokab.go.id`
   - Channels: email
   - Bondowoso-CSIRT serves Kabupaten Bondowoso; contact is csirt@bondowosokab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [BoyolaliKab-CSIRT (Pemerintah Kabupaten Boyolali)](https://csirt.boyolali.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BoyolaliKab-CSIRT (Pemerintah Kabupaten Boyolali)](https://csirt.boyolali.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://csirt.boyolali.go.id/file
-  - Submission: https://csirt.boyolali.go.id/submission
-  - PGP: https://csirt.boyolali.go.id/storage/public-key/BoyolaliKab-CSIRT-pgp-public-key.asc
+  - [Policy](https://csirt.boyolali.go.id/file)
+  - [Submission](https://csirt.boyolali.go.id/submission)
+  - [PGP](https://csirt.boyolali.go.id/storage/public-key/BoyolaliKab-CSIRT-pgp-public-key.asc)
   - Languages: ID
   - Domains: `boyolali.go.id`
   - Channels: form
   - CSIRT of Boyolali regency (Central Java). Incident reports are submitted through the online submission form; the site publishes an RFC 2350 document and PGP key. The contact email is obfuscated on the page. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [BrebesKab-CSIRT (Pemerintah Kabupaten Brebes)](https://csirt.brebeskab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BrebesKab-CSIRT (Pemerintah Kabupaten Brebes)](https://csirt.brebeskab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@brebeskab.go.id`
-  - Submission: https://helpdesk.brebeskab.go.id
+  - Contact: [csirt@brebeskab.go.id](mailto:csirt@brebeskab.go.id)
+  - [Submission](https://helpdesk.brebeskab.go.id)
   - Languages: ID
   - Domains: `brebeskab.go.id`
   - Channels: email, form, cert
   - Brebes regency CSIRT (registered with BSSN). Its official site provides a cyber complaint service through the regency helpdesk portal and publishes incident handling guidance. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [CiamisKab-CSIRT](https://csirt.ciamiskab.go.id/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CiamisKab-CSIRT](https://csirt.ciamiskab.go.id/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@ciamiskab.go.id`
+  - Contact: [csirt@ciamiskab.go.id](mailto:csirt@ciamiskab.go.id)
   - Languages: ID
   - Domains: `ciamiskab.go.id`
   - Channels: email, portal
   - Ciamis regency CSIRT incident-reporting channel (email, WhatsApp hotline, report portal). Passive channel; no public VDP found.
 
   </details>
-- [CSIRT Balikpapan (Pemerintah Kota Balikpapan)](https://csirt.balikpapan.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Balikpapan (Pemerintah Kota Balikpapan)](https://csirt.balikpapan.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://csirt.balikpapan.go.id/lapor
+  - [Submission](https://csirt.balikpapan.go.id/lapor)
   - Languages: ID
   - Domains: `balikpapan.go.id`
   - Channels: form, cert
   - Balikpapan city CSIRT. Its official report page accepts public reports without an account, including a vulnerability category, and publishes a PGP public key download. No explicit testing invitation or safe harbor statement is published, so this is a passive reporting channel.
 
   </details>
-- [CSIRT Bojonegoro (Pemerintah Kabupaten Bojonegoro)](https://csirt.bojonegorokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Bojonegoro (Pemerintah Kabupaten Bojonegoro)](https://csirt.bojonegorokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ttis@bojonegorokab.go.id`
-  - Policy: https://csirt.bojonegorokab.go.id/rfc2350
-  - Submission: https://csirt.bojonegorokab.go.id/incident
+  - Contact: [ttis@bojonegorokab.go.id](mailto:ttis@bojonegorokab.go.id)
+  - [Policy](https://csirt.bojonegorokab.go.id/rfc2350)
+  - [Submission](https://csirt.bojonegorokab.go.id/incident)
   - Languages: ID
   - Domains: `bojonegorokab.go.id`
   - Channels: email, form
   - CSIRT of Bojonegoro regency (East Java). Cyber incident reports can be filed through the incident form or ttis@bojonegorokab.go.id; the team also runs a 24/7 emergency line (0353) 881826 and publishes an RFC 2350 profile. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [CSIRT Kabupaten Buleleng (Pemerintah Kabupaten Buleleng)](https://csirt.bulelengkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Kabupaten Buleleng (Pemerintah Kabupaten Buleleng)](https://csirt.bulelengkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bulelengkab.go.id`
-  - Policy: https://csirt.bulelengkab.go.id/rfc2350
-  - Submission: https://aduansiber.bulelengkab.go.id/
-  - PGP: https://csirt.bulelengkab.go.id/public_key_buleleng_csirt
+  - Contact: [csirt@bulelengkab.go.id](mailto:csirt@bulelengkab.go.id)
+  - [Policy](https://csirt.bulelengkab.go.id/rfc2350)
+  - [Submission](https://aduansiber.bulelengkab.go.id/)
+  - [PGP](https://csirt.bulelengkab.go.id/public_key_buleleng_csirt)
   - Languages: ID
   - Domains: `bulelengkab.go.id`
   - Channels: email, form
   - CSIRT of Buleleng regency (Bali), run by the Communication, Informatics, Encryption and Statistics Office. Incidents can be reported through the aduan siber portal, WhatsApp +62 896-6786-7007 or phone (0362) 21146; an RFC 2350 profile and PGP key are published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [CSIRT Kota Palembang (Pemerintah Kota Palembang)](https://csirt.palembang.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Kota Palembang (Pemerintah Kota Palembang)](https://csirt.palembang.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://csirt.palembang.go.id/rcf2350
-  - Submission: https://csirt.palembang.go.id/kontak#hubungi-kami
+  - [Policy](https://csirt.palembang.go.id/rcf2350)
+  - [Submission](https://csirt.palembang.go.id/kontak#hubungi-kami)
   - Languages: ID
   - Domains: `palembang.go.id`
   - Channels: form
   - Cyber incident response team of Palembang city (South Sumatra). Incident reports are sent through the contact form on the CSIRT portal; an RFC 2350 profile and technical guidance are published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [CSIRT Lamongan (Pemerintah Kabupaten Lamongan)](https://csirt.lamongankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Lamongan (Pemerintah Kabupaten Lamongan)](https://csirt.lamongankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@lamongankab.go.id`
-  - Policy: https://csirt.lamongankab.go.id/file
-  - PGP: https://csirt.lamongankab.go.id/storage/public-key/public_key.asc
+  - Contact: [csirt@lamongankab.go.id](mailto:csirt@lamongankab.go.id)
+  - [Policy](https://csirt.lamongankab.go.id/file)
+  - [PGP](https://csirt.lamongankab.go.id/storage/public-key/public_key.asc)
   - Languages: ID
   - Domains: `lamongankab.go.id`
   - Channels: email
   - CSIRT of Lamongan regency (East Java). Contact csirt@lamongankab.go.id (phone 0322-321168); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [CSIRT Manggarai Barat (Pemerintah Kabupaten Manggarai Barat)](https://csirt.manggaraibaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Manggarai Barat (Pemerintah Kabupaten Manggarai Barat)](https://csirt.manggaraibaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://csirt.manggaraibaratkab.go.id/csirt-report
+  - [Submission](https://csirt.manggaraibaratkab.go.id/csirt-report)
   - Languages: ID
   - Domains: `manggaraibaratkab.go.id`
   - Channels: form, portal
   - Incident complaint service of West Manggarai regency (East Nusa Tenggara). The public can report malware, account or website hacking, phishing, and data privacy violations through a five step form with a ticket number; reports can be sent anonymously and reporter identity confidentiality is guaranteed. No public contact email, vulnerability disclosure policy, testing authorization, or legal safe-harbor statement was found on the pages read. Ask permission first and submit passive findings only.
 
   </details>
-- [CSIRT-Bjm (Banjarmasin)](https://layanan-csirt.banjarmasinkota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT-Bjm (Banjarmasin)](https://layanan-csirt.banjarmasinkota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -1108,92 +1142,96 @@
   - CSIRT-Bjm helpdesk for Banjarmasin accepts cyber incident reports through a guest web form. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [CSIRT-Pontianak](https://csirt.pontianak.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT-Pontianak](https://csirt.pontianak.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@pontianak.go.id`
+  - Contact: [csirt@pontianak.go.id](mailto:csirt@pontianak.go.id)
   - Languages: ID
   - Domains: `pontianak.go.id`
   - Channels: email
   - CSIRT-Pontianak serves Kota Pontianak; contact is csirt@pontianak.go.id with optional PGP. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [DemakKab-CSIRT (Pemerintah Kabupaten Demak)](https://csirt.demakkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-d"></a>
+
+- [DemakKab-CSIRT (Pemerintah Kabupaten Demak)](https://csirt.demakkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@demakkab.go.id`
-  - Submission: https://tiket-csirt.demakkab.go.id
-  - PGP: https://csirt.demakkab.go.id/storage/public-key/DemakKab-CSIRT_0xFC0B3947_public.asc
+  - Contact: [csirt@demakkab.go.id](mailto:csirt@demakkab.go.id)
+  - [Submission](https://tiket-csirt.demakkab.go.id)
+  - [PGP](https://csirt.demakkab.go.id/storage/public-key/DemakKab-CSIRT_0xFC0B3947_public.asc)
   - Languages: ID
   - Domains: `demakkab.go.id`
   - Channels: email, form
   - CSIRT of Demak regency (Central Java), formed by Regent decision 555/133 of 2024. Incident reports go to the ticket portal or csirt@demakkab.go.id; the site publishes an RFC 2350 document and PGP key. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [Denpasar-CSIRT](https://csirt.denpasarkota.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Denpasar-CSIRT](https://csirt.denpasarkota.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@denpasarkota.go.id`
+  - Contact: [csirt@denpasarkota.go.id](mailto:csirt@denpasarkota.go.id)
   - Languages: ID
   - Domains: `denpasarkota.go.id`
   - Channels: email
   - CSIRT Kota Denpasar; contact is csirt@denpasarkota.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [Dharmasraya-CSIRT (Pemerintah Kabupaten Dharmasraya)](https://csirt.dharmasrayakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Dharmasraya-CSIRT (Pemerintah Kabupaten Dharmasraya)](https://csirt.dharmasrayakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://aduan-cyber.dharmasrayakab.go.id
+  - [Submission](https://aduan-cyber.dharmasrayakab.go.id)
   - Languages: ID
   - Domains: `dharmasrayakab.go.id`
   - Channels: form, cert
   - Dharmasraya regency CSIRT. Its official site links a cyber complaint portal for incident reports. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [GroboganKab-CSIRT (Pemerintah Kabupaten Grobogan)](https://csirt.grobogan.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [GroboganKab-CSIRT (Pemerintah Kabupaten Grobogan)](https://csirt.grobogan.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@grobogan.go.id`
-  - Policy: https://csirt.grobogan.go.id/file
-  - Submission: http://lapor.csirt.grobogan.go.id/
+  - Contact: [csirt@grobogan.go.id](mailto:csirt@grobogan.go.id)
+  - [Policy](https://csirt.grobogan.go.id/file)
+  - [Submission](http://lapor.csirt.grobogan.go.id/)
   - Languages: ID
   - Domains: `grobogan.go.id`
   - Channels: email, form
   - CSIRT of Grobogan regency (Central Java). Incident reports via the lapor portal or csirt@grobogan.go.id (phone 0292-421059); RFC 2350 profile published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [Indramayu-CSIRT (Pemerintah Kabupaten Indramayu)](https://csirt.indramayukab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-i"></a>
+
+- [Indramayu-CSIRT (Pemerintah Kabupaten Indramayu)](https://csirt.indramayukab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://aduansiber.indramayukab.go.id/
+  - [Submission](https://aduansiber.indramayukab.go.id/)
   - Languages: ID
   - Domains: `indramayukab.go.id`
   - Channels: form, cert
   - Indramayu regency CSIRT. Its official site provides an incident reporting page and a cyber complaint portal. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [JabarProv-CSIRT](https://csirt.jabarprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JabarProv-CSIRT](https://csirt.jabarprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@jabarprov.go.id`
+  - Contact: [csirt@jabarprov.go.id](mailto:csirt@jabarprov.go.id)
   - Languages: ID
   - Domains: `jabarprov.go.id`
   - Channels: email, portal
   - West Java provincial CSIRT incident-reporting channel (report form via Diskominfo page, csirt@ and abuse@ emails). Passive channel; no public VDP found.
 
   </details>
-- [JakartaProv-CSIRT](https://csirt.jakarta.go.id/profile) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [JakartaProv-CSIRT](https://csirt.jakarta.go.id/profile) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@jakarta.go.id`
+  - Contact: [csirt@jakarta.go.id](mailto:csirt@jakarta.go.id)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `csirt.jakarta.go.id`
@@ -1201,42 +1239,42 @@
   - Provincial CSIRT serving Jakarta government agencies and public infrastructure. Passive vulnerability reporting channel; no vulnerability disclosure policy, bug bounty program, or safe harbor published.
 
   </details>
-- [JambiProv-CSIRT](https://csirt.jambiprov.go.id/layanan/jenis) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JambiProv-CSIRT](https://csirt.jambiprov.go.id/layanan/jenis) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@jambiprov.go.id`
+  - Contact: [csirt@jambiprov.go.id](mailto:csirt@jambiprov.go.id)
   - Languages: ID
   - Domains: `jambiprov.go.id`
   - Channels: email
   - JambiProv-CSIRT provides incident triage, coordination and resolution; contact is csirt@jambiprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [JatengProv-CSIRT](https://csirt.jatengprov.go.id/wp-content/uploads/2022/02/rfc2350-JatengProv-CSIRT-Update.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> incident reports must attach a photo/scan of an ID card; vulnerability handling only for electronic system owners
+- [JatengProv-CSIRT](https://csirt.jatengprov.go.id/wp-content/uploads/2022/02/rfc2350-JatengProv-CSIRT-Update.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> incident reports must attach a photo/scan of an ID card; vulnerability handling only for electronic system owners
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@jatengprov.go.id`
+  - Contact: [csirt@jatengprov.go.id](mailto:csirt@jatengprov.go.id)
   - Languages: ID
   - Domains: `csirt.jatengprov.go.id`
   - Channels: cert, email
   - Official RFC 2350 v1.0 (17 Jan 2020) read live on the CSIRT site. Contact csirt@jatengprov.go.id with PGP available. Passive CSIRT: vulnerability handling applies only when the reporter owns the electronic system; incident reports require an ID card photo/scan.
 
   </details>
-- [Jogjakota-CSIRT (Pemerintah Kota Yogyakarta)](https://csirt.jogjakota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Jogjakota-CSIRT (Pemerintah Kota Yogyakarta)](https://csirt.jogjakota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@jogjakota.go.id`
-  - Policy: https://csirt.jogjakota.go.id/page/index/rfc2350
-  - Submission: https://csirt.jogjakota.go.id/page/index/lapor-insiden
+  - Contact: [csirt@jogjakota.go.id](mailto:csirt@jogjakota.go.id)
+  - [Policy](https://csirt.jogjakota.go.id/page/index/rfc2350)
+  - [Submission](https://csirt.jogjakota.go.id/page/index/lapor-insiden)
   - Languages: ID
   - Domains: `jogjakota.go.id`
   - Channels: email, form
   - CSIRT of Yogyakarta city. Incident reports via the online form or csirt@jogjakota.go.id; RFC 2350 profile and incident-handling guide published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [JogjaprovCSIRT, Yogyakarta](https://csirt.jogjaprov.go.id) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JogjaprovCSIRT, Yogyakarta](https://csirt.jogjaprov.go.id) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -1246,32 +1284,32 @@
   - Coordinated-disclosure contact.
 
   </details>
-- [JombangKab-CSIRT (Pemerintah Kabupaten Jombang)](https://csirt.jombangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JombangKab-CSIRT (Pemerintah Kabupaten Jombang)](https://csirt.jombangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://csirt.jombangkab.go.id/file
-  - Submission: https://csirt.jombangkab.go.id/kontak
-  - PGP: https://csirt.jombangkab.go.id/storage/public-key/jombangkab-publickey.asc
+  - [Policy](https://csirt.jombangkab.go.id/file)
+  - [Submission](https://csirt.jombangkab.go.id/kontak)
+  - [PGP](https://csirt.jombangkab.go.id/storage/public-key/jombangkab-publickey.asc)
   - Languages: ID
   - Domains: `jombangkab.go.id`
   - Channels: other
   - CSIRT of Jombang regency (East Java), established by Regent decision. The site publishes an RFC 2350 profile, a contact page and a PGP key (0321-879913). The contact email is obfuscated on the page. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [Kabupaten Pasuruan-CSIRT](https://csirt.pasuruankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kabupaten Pasuruan-CSIRT](https://csirt.pasuruankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@pasuruankab.go.id`
-  - Policy: https://csirt.pasuruankab.go.id/file
+  - Contact: [csirt@pasuruankab.go.id](mailto:csirt@pasuruankab.go.id)
+  - [Policy](https://csirt.pasuruankab.go.id/file)
   - Languages: ID
   - Domains: `pasuruankab.go.id`
   - Channels: email, other
   - CSIRT of Pasuruan regency (East Java). Contact csirt@pasuruankab.go.id (phone 0343-429064) or the WhatsApp report link on the site; RFC 2350 profile published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [KalselProv-CSIRT](https://csirt.kalselprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KalselProv-CSIRT](https://csirt.kalselprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -1281,323 +1319,325 @@
   - South Kalimantan provincial CSIRT incident-reporting channel with published PGP key; contact email is obfuscated in the site HTML. Passive channel; no public VDP found.
 
   </details>
-- [KapuasHulu-CSIRT (Pemerintah Kabupaten Kapuas Hulu)](https://csirt.kapuashulukab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Vulnerability handling is limited to reports from the electronic system owner; reports from non-owners cannot be handled.
+- [KapuasHulu-CSIRT (Pemerintah Kabupaten Kapuas Hulu)](https://csirt.kapuashulukab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Vulnerability handling is limited to reports from the electronic system owner; reports from non-owners cannot be handled.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kapuashulukab.go.id`
-  - PGP: https://csirt.kapuashulukab.go.id/storage/public-key/KapuasHuluCSIRT%280x936F61D4571E924B%29.asc
+  - Contact: [csirt@kapuashulukab.go.id](mailto:csirt@kapuashulukab.go.id)
+  - [PGP](https://csirt.kapuashulukab.go.id/storage/public-key/KapuasHuluCSIRT%280x936F61D4571E924B%29.asc)
   - Languages: ID
   - Domains: `kapuashulukab.go.id`
   - Channels: email, cert
   - Kapuas Hulu regency CSIRT. Its service page covers cyber warnings, incident handling, and vulnerability handling for electronic system owners. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Karo-CSIRT (Pemerintah Kabupaten Karo)](https://csirt.karokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Karo-CSIRT (Pemerintah Kabupaten Karo)](https://csirt.karokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@karokab.go.id`
-  - Submission: https://csirt.karokab.go.id/report-incident
+  - Contact: [csirt@karokab.go.id](mailto:csirt@karokab.go.id)
+  - [Submission](https://csirt.karokab.go.id/report-incident)
   - Languages: ID
   - Domains: `karokab.go.id`
   - Channels: email, form, cert
   - Karo regency CSIRT. Its official site provides an incident reporting page and PGP-encrypted email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Kebumen (Diskominfo Kebumen)](https://kebumenkab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kebumen (Diskominfo Kebumen)](https://kebumenkab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `kominfo@kebumenkab.go.id`
+  - Contact: [kominfo@kebumenkab.go.id](mailto:kominfo@kebumenkab.go.id)
   - Languages: ID
   - Domains: `kebumenkab.go.id`
   - Channels: security_txt, email
   - security.txt only; passive findings only.
 
   </details>
-- [KendalKab-CSIRT (Pemerintah Kabupaten Kendal)](https://csirt.kendalkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KendalKab-CSIRT (Pemerintah Kabupaten Kendal)](https://csirt.kendalkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kendalkab.go.id`
-  - Submission: https://csirt.kendalkab.go.id/lapor
+  - Contact: [csirt@kendalkab.go.id](mailto:csirt@kendalkab.go.id)
+  - [Submission](https://csirt.kendalkab.go.id/lapor)
   - Languages: ID
   - Domains: `kendalkab.go.id`
   - Channels: email, form
   - CSIRT of the Kendal regency government. Reports of incidents or security gaps can be submitted by OPD system managers, civil servants, security practitioners and the general public through the ticket form or csirt@kendalkab.go.id. The FAQ states critical/high incidents are triaged within 1-2 hours.
 
   </details>
-- [KepriProv-CSIRT](https://csirt.kepriprov.go.id/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KepriProv-CSIRT](https://csirt.kepriprov.go.id/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kepriprov.go.id`
+  - Contact: [csirt@kepriprov.go.id](mailto:csirt@kepriprov.go.id)
   - Languages: ID
   - Domains: `kepriprov.go.id`
   - Channels: email, form
   - KepriProv-CSIRT serves Kepulauan Riau; email csirt@kepriprov.go.id plus an incident ticketing portal at eticketing.csirt.kepriprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [KetapangKab-CSIRT (Pemerintah Kabupaten Ketapang)](https://csirt.ketapangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Vulnerability handling is limited to reports from the electronic system owner; reports from non-owners cannot be handled.
+- [KetapangKab-CSIRT (Pemerintah Kabupaten Ketapang)](https://csirt.ketapangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Vulnerability handling is limited to reports from the electronic system owner; reports from non-owners cannot be handled.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `diskominfo@ketapangkab.go.id`
+  - Contact: [diskominfo@ketapangkab.go.id](mailto:diskominfo@ketapangkab.go.id)
   - Languages: ID
   - Domains: `ketapangkab.go.id`
   - Channels: email, cert
   - Ketapang regency CSIRT. Its official site publishes incident and vulnerability handling services for electronic system owners, with PGP-encrypted email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Kobar-CSIRT (Kotawaringin Barat)](https://csirt.kotawaringinbaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> incident reports must include an ID card photo/scan
+- [Kobar-CSIRT (Kotawaringin Barat)](https://csirt.kotawaringinbaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> incident reports must include an ID card photo/scan
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sandi@kotawaringinbaratkab.go.id`
+  - Contact: [sandi@kotawaringinbaratkab.go.id](mailto:sandi@kotawaringinbaratkab.go.id)
   - Languages: ID
   - Domains: `kotawaringinbaratkab.go.id`
   - Channels: email, portal
   - West Kotawaringin regency CSIRT incident-reporting channel. Incident reports must include an ID card photo/scan, evidence, chronology, and impact statement. Passive channel; no public VDP found.
 
   </details>
-- [Kota Kupang CSIRT](https://csirt.kupangkota.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kota Kupang CSIRT](https://csirt.kupangkota.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kupangkota.go.id`
+  - Contact: [csirt@kupangkota.go.id](mailto:csirt@kupangkota.go.id)
   - Languages: ID
   - Domains: `kupangkota.go.id`
   - Channels: email
   - Kota Kupang CSIRT serves Kota Kupang; contact is csirt@kupangkota.go.id with optional PGP. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [KOTIMKAB-CSIRT (Pemerintah Kabupaten Kotawaringin Timur)](https://csirt.kotimkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KOTIMKAB-CSIRT (Pemerintah Kabupaten Kotawaringin Timur)](https://csirt.kotimkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kotimkab.go.id`
-  - Submission: https://helpdesk.kotimkab.go.id
-  - PGP: https://csirt.kotimkab.go.id/pgp
+  - Contact: [csirt@kotimkab.go.id](mailto:csirt@kotimkab.go.id)
+  - [Submission](https://helpdesk.kotimkab.go.id)
+  - [PGP](https://csirt.kotimkab.go.id/pgp)
   - Languages: ID
   - Domains: `kotimkab.go.id`
   - Channels: email, form
   - Cyber incident response team of Kotawaringin Timur regency (Central Kalimantan). Incident reports are filed through the helpdesk ticket system or csirt@kotimkab.go.id; the site publishes an RFC 2350 profile and PGP key. A separate vulnerability disclosure policy page exists on the regency portal but could not be opened during verification.
 
   </details>
-- [KSB-CSIRT (Sumbawa Barat)](https://csirt.sumbawabaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KSB-CSIRT (Sumbawa Barat)](https://csirt.sumbawabaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@sumbawabaratkab.go.id`
+  - Contact: [csirt@sumbawabaratkab.go.id](mailto:csirt@sumbawabaratkab.go.id)
   - Languages: ID
   - Domains: `sumbawabaratkab.go.id`
   - Channels: email, portal
   - West Sumbawa regency CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
 
   </details>
-- [Kulon Progo-CSIRT (Pemerintah Kabupaten Kulon Progo)](https://csirt.kulonprogokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kulon Progo-CSIRT (Pemerintah Kabupaten Kulon Progo)](https://csirt.kulonprogokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kulonprogokab.go.id`
+  - Contact: [csirt@kulonprogokab.go.id](mailto:csirt@kulonprogokab.go.id)
   - Languages: ID
   - Domains: `kulonprogokab.go.id`
   - Channels: email, cert
   - Kulon Progo regency CSIRT, established by the regent. Its official site publishes incident reporting services with PGP-encrypted email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [KuninganKab-CSIRT (Pemerintah Kabupaten Kuningan)](https://csirt.kuningankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports from CSIRT agents must attach a photo or scan of an identity card plus incident evidence.
+- [KuninganKab-CSIRT (Pemerintah Kabupaten Kuningan)](https://csirt.kuningankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports from CSIRT agents must attach a photo or scan of an identity card plus incident evidence.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@kuningankab.go.id`
+  - Contact: [csirt@kuningankab.go.id](mailto:csirt@kuningankab.go.id)
   - Languages: ID
   - Domains: `kuningankab.go.id`
   - Channels: email, cert
   - Kuningan regency CSIRT. Its service page describes incident reporting by email with identity and evidence attachments, plus PGP-encrypted contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Lampung Utara-CSIRT (Pemerintah Kabupaten Lampung Utara)](https://csirt.lampungutarakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Lampung Utara-CSIRT (Pemerintah Kabupaten Lampung Utara)](https://csirt.lampungutarakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `diskominfo@lampungutarakab.go.id`
+  - Contact: [diskominfo@lampungutarakab.go.id](mailto:diskominfo@lampungutarakab.go.id)
   - Languages: ID
   - Domains: `lampungutarakab.go.id`
   - Channels: email, cert
   - North Lampung regency CSIRT. Its official site publishes incident reporting services. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [LampungProv-CSIRT](https://csirt.lampungprov.go.id/page/pelaporan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports must include a photo or scan of the reporter's identity card and incident evidence.
+- [LampungProv-CSIRT](https://csirt.lampungprov.go.id/page/pelaporan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports must include a photo or scan of the reporter's identity card and incident evidence.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@lampungprov.go.id`
+  - Contact: [csirt@lampungprov.go.id](mailto:csirt@lampungprov.go.id)
   - Languages: ID
   - Domains: `lampungprov.go.id`
   - Channels: email
   - CSIRT Pemerintah Provinsi Lampung accepts incident reports at csirt@lampungprov.go.id; the Pelaporan page requires an ID card photo or scan and incident evidence. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [LampungSelatanKab-CSIRT (Pemerintah Kabupaten Lampung Selatan)](https://csirt.lampungselatankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [LampungSelatanKab-CSIRT (Pemerintah Kabupaten Lampung Selatan)](https://csirt.lampungselatankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@lampungselatankab.go.id`
+  - Contact: [csirt@lampungselatankab.go.id](mailto:csirt@lampungselatankab.go.id)
   - Languages: ID
   - Domains: `lampungselatankab.go.id`
   - Channels: email, cert
   - South Lampung regency CSIRT. Its official site publishes incident reporting services with PGP-encrypted email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Lima Puluh Kota-CSIRT](https://csirt.limapuluhkotakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Lima Puluh Kota-CSIRT](https://csirt.limapuluhkotakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@limapuluhkotakab.go.id`
+  - Contact: [csirt@limapuluhkotakab.go.id](mailto:csirt@limapuluhkotakab.go.id)
   - Languages: ID
   - Domains: `limapuluhkotakab.go.id`
   - Channels: email
   - Lima Puluh Kota-CSIRT handles cyber complaints for Kabupaten Lima Puluh Kota; contact is csirt@limapuluhkotakab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [Lobar-CSIRT (Pemerintah Kabupaten Lombok Barat)](https://csirt.lombokbaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Lobar-CSIRT (Pemerintah Kabupaten Lombok Barat)](https://csirt.lombokbaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@lombokbaratkab.go.id`
+  - Contact: [csirt@lombokbaratkab.go.id](mailto:csirt@lombokbaratkab.go.id)
   - Languages: ID
   - Domains: `lombokbaratkab.go.id`
   - Channels: email, cert
   - West Lombok regency CSIRT. Its official site publishes incident reporting services with PGP-encrypted email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [LumajangKab-CSIRT (Pemerintah Kabupaten Lumajang)](https://lumajangkab.go.id/main/baca-pengumuman/357) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports must attach an identity card photo or scan and incident evidence.
+- [LumajangKab-CSIRT (Pemerintah Kabupaten Lumajang)](https://lumajangkab.go.id/main/baca-pengumuman/357) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports must attach an identity card photo or scan and incident evidence.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@lumajangkab.go.id`
-  - Policy: https://lumajangkab.go.id/uploads/csirt/Template_RFC2350_Lumajang.pdf
-  - PGP: https://keys.openpgp.org/search?q=csirt%40lumajangkab.go.id
+  - Contact: [csirt@lumajangkab.go.id](mailto:csirt@lumajangkab.go.id)
+  - [Policy](https://lumajangkab.go.id/uploads/csirt/Template_RFC2350_Lumajang.pdf)
+  - [PGP](https://keys.openpgp.org/search?q=csirt%40lumajangkab.go.id)
   - Languages: ID
   - Domains: `lumajangkab.go.id`
   - Channels: email
   - CSIRT of Lumajang regency (East Java). The RFC 2350 profile routes incident reports to csirt@lumajangkab.go.id with an identity card photo or scan and incident evidence, publishes a PGP key, and promises that received information is kept confidential. No vulnerability disclosure policy, testing authorization, or legal safe-harbor statement is published. Ask permission first and submit passive findings only.
 
   </details>
-- [Madina-CSIRT (Mandailing Natal)](https://csirt.madina.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Madina-CSIRT (Mandailing Natal)](https://csirt.madina.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `diskominfo@mail.madina.go.id`
+  - Contact: [diskominfo@mail.madina.go.id](mailto:diskominfo@mail.madina.go.id)
   - Languages: ID
   - Domains: `madina.go.id`
   - Channels: email
   - CSIRT Mandailing Natal (Madina) serves Kabupaten Mandailing Natal; contact is diskominfo@mail.madina.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [MadiunKota-CSIRT (Pemerintah Kota Madiun)](https://csirt.madiunkota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [MadiunKota-CSIRT (Pemerintah Kota Madiun)](https://csirt.madiunkota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@madiunkota.go.id`
-  - Policy: https://csirt.madiunkota.go.id/file
-  - Submission: https://awaksigap.madiunkota.go.id
-  - PGP: https://csirt.madiunkota.go.id/storage/public-key/madiunkotacsirtpublickey.asc
+  - Contact: [csirt@madiunkota.go.id](mailto:csirt@madiunkota.go.id)
+  - [Policy](https://csirt.madiunkota.go.id/file)
+  - [Submission](https://awaksigap.madiunkota.go.id)
+  - [PGP](https://csirt.madiunkota.go.id/storage/public-key/madiunkotacsirtpublickey.asc)
   - Languages: ID
   - Domains: `madiunkota.go.id`
   - Channels: email, form
   - CSIRT of Madiun city (East Java). Incident reports via the Awak Sigap portal or csirt@madiunkota.go.id (phone 0351-467327); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [MagelangKab-CSIRT](https://csirt.magelangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [MagelangKab-CSIRT](https://csirt.magelangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@magelangkab.go.id`
+  - Contact: [csirt@magelangkab.go.id](mailto:csirt@magelangkab.go.id)
   - Languages: ID
   - Domains: `magelangkab.go.id`
   - Channels: email
   - MagelangKab-CSIRT serves Kabupaten Magelang; contact is csirt@magelangkab.go.id. This is separate from the existing CSIRT Kota Magelang entry. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [Makassar-CSIRT](https://csirt.makassarkota.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Makassar-CSIRT](https://csirt.makassarkota.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@makassarkota.go.id`
+  - Contact: [csirt@makassarkota.go.id](mailto:csirt@makassarkota.go.id)
   - Languages: ID
   - Domains: `makassarkota.go.id`
   - Channels: email
   - Makassar-CSIRT serves Kota Makassar; contact is csirt@makassarkota.go.id and PGP is offered for encrypted email. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [MALANGKAB-CSIRT (Pemerintah Kabupaten Malang)](https://csirt.malangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [MALANGKAB-CSIRT (Pemerintah Kabupaten Malang)](https://csirt.malangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@malangkab.go.id`
-  - Policy: https://csirt.malangkab.go.id/file
-  - Submission: https://e-tiket.malangkab.go.id
-  - PGP: https://csirt.malangkab.go.id/storage/public-key/MALANGKAB-CSIRT_public.asc
+  - Contact: [csirt@malangkab.go.id](mailto:csirt@malangkab.go.id)
+  - [Policy](https://csirt.malangkab.go.id/file)
+  - [Submission](https://e-tiket.malangkab.go.id)
+  - [PGP](https://csirt.malangkab.go.id/storage/public-key/MALANGKAB-CSIRT_public.asc)
   - Languages: ID
   - Domains: `malangkab.go.id`
   - Channels: email, form
   - CSIRT of Malang regency (East Java). Incident reports via the e-ticket system or csirt@malangkab.go.id (phone 0341-408788); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [Medan-CSIRT](https://medancsirt.medan.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Medan-CSIRT](https://medancsirt.medan.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `medancsirt@pemkomedan.go.id`
+  - Contact: [medancsirt@pemkomedan.go.id](mailto:medancsirt@pemkomedan.go.id)
   - Languages: ID
   - Domains: `medan.go.id`
   - Channels: email
   - Medan-CSIRT serves Kota Medan; the RFC 2350 lists medancsirt@pemkomedan.go.id and telephone (061) 6611410. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [MEMPAWAH-CSIRT (Pemerintah Kabupaten Mempawah)](https://csirt.mempawahkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [MEMPAWAH-CSIRT (Pemerintah Kabupaten Mempawah)](https://csirt.mempawahkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@mempawahkab.go.id`
-  - Policy: https://csirt.mempawahkab.go.id/public/img/informasi/pdf/1739418976_1ea753b6c81808fddc8d.pdf
-  - PGP: https://csirt.mempawahkab.go.id/page/rfc-2350-mempawah-csirt
+  - Contact: [csirt@mempawahkab.go.id](mailto:csirt@mempawahkab.go.id)
+  - [Policy](https://csirt.mempawahkab.go.id/public/img/informasi/pdf/1739418976_1ea753b6c81808fddc8d.pdf)
+  - [PGP](https://csirt.mempawahkab.go.id/page/rfc-2350-mempawah-csirt)
   - Languages: ID
   - Domains: `mempawahkab.go.id`
   - Channels: email
   - CSIRT of Mempawah regency (West Kalimantan). The RFC 2350 profile routes incident reports to csirt@mempawahkab.go.id or phone (0561) 8126283, publishes a PGP key, and promises that received information is kept confidential. No vulnerability disclosure policy, testing authorization, or legal safe-harbor statement is published. Ask permission first and submit passive findings only.
 
   </details>
-- [Mojokerto-CSIRT](https://csirt.mojokertokota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Mojokerto-CSIRT](https://csirt.mojokertokota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@mojokertokota.go.id`
+  - Contact: [csirt@mojokertokota.go.id](mailto:csirt@mojokertokota.go.id)
   - Languages: ID
   - Domains: `mojokertokota.go.id`
   - Channels: email, form
   - Mojokerto-CSIRT serves Kota Mojokerto; contact is csirt@mojokertokota.go.id and a security report form is available at sandi.mojokertokota.go.id/helpdesk. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [MojokertoKab-CSIRT (Pemerintah Kabupaten Mojokerto)](https://csirt.mojokertokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [MojokertoKab-CSIRT (Pemerintah Kabupaten Mojokerto)](https://csirt.mojokertokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@mojokertokab.go.id`
+  - Contact: [csirt@mojokertokab.go.id](mailto:csirt@mojokertokab.go.id)
   - Languages: ID
   - Domains: `mojokertokab.go.id`
   - Channels: email, cert
   - Mojokerto regency CSIRT. Its official site publishes incident reporting services with PGP-encrypted email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Nganjuk-CSIRT](https://csirt.nganjukkab.go.id/storage/uploads/RFC2350-Nganjuk.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> national ID required
+<a id="letter-n"></a>
+
+- [Nganjuk-CSIRT](https://csirt.nganjukkab.go.id/storage/uploads/RFC2350-Nganjuk.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> national ID required
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@nganjukkab.go.id`
+  - Contact: [csirt@nganjukkab.go.id](mailto:csirt@nganjukkab.go.id)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `csirt.nganjukkab.go.id`
@@ -1605,18 +1645,18 @@
   - Official RFC 2350 (v1.0, 10 Jan 2024): vulnerability handling applies only when the reporter owns the electronic system; reports from non-owners are not handled; incident reporting requires an ID-card attachment. Certificate proven in practice (23 Oct 2026). Confirm eligibility/permission by email first; passive findings only.
 
   </details>
-- [NTBProv-CSIRT](https://csirt.ntbprov.go.id/portal/aduan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NTBProv-CSIRT](https://csirt.ntbprov.go.id/portal/aduan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sandikami@ntbprov.go.id`
+  - Contact: [sandikami@ntbprov.go.id](mailto:sandikami@ntbprov.go.id)
   - Languages: ID
   - Domains: `ntbprov.go.id`
   - Channels: email
   - NTBProv-CSIRT serves Nusa Tenggara Barat; the Aduan Siber page routes incident reports to sandikami@ntbprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [Ogan Ilir](https://oganilirkab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ogan Ilir](https://oganilirkab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -1626,103 +1666,103 @@
   - security.txt lists an unverified personal email contact; exercise caution and submit passive findings only.
 
   </details>
-- [Pabar Prov-CSIRT](https://csirt.papuabaratprov.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pabar Prov-CSIRT](https://csirt.papuabaratprov.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `aduansiber@papuabaratprov.go.id`
+  - Contact: [aduansiber@papuabaratprov.go.id](mailto:aduansiber@papuabaratprov.go.id)
   - Languages: ID
   - Domains: `papuabaratprov.go.id`
   - Channels: email
   - Pabar Prov-CSIRT serves Papua Barat; reports go to aduansiber@papuabaratprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [Padang JDIH](https://jdih.padang.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Padang JDIH](https://jdih.padang.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `jdih@padang.go.id`
+  - Contact: [jdih@padang.go.id](mailto:jdih@padang.go.id)
   - Languages: ID
   - Domains: `jdih.padang.go.id`
   - Channels: security_txt, email
   - security.txt with linked Policy; passive findings only.
 
   </details>
-- [Padang Panjang-CSIRT (Pemerintah Kota Padang Panjang)](https://csirt.padangpanjang.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Padang Panjang-CSIRT (Pemerintah Kota Padang Panjang)](https://csirt.padangpanjang.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@padangpanjang.go.id`
+  - Contact: [info@padangpanjang.go.id](mailto:info@padangpanjang.go.id)
   - Languages: ID
   - Domains: `padangpanjang.go.id`
   - Channels: email, cert
   - Padang Panjang city CSIRT. Its official site publishes incident reporting services. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Padang-CSIRT (Pemerintah Kota Padang)](https://csirt.padang.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Vulnerability handling is limited to reports from the electronic system owner; reports from non-owners cannot be handled.
+- [Padang-CSIRT (Pemerintah Kota Padang)](https://csirt.padang.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Vulnerability handling is limited to reports from the electronic system owner; reports from non-owners cannot be handled.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@padang.go.id`
+  - Contact: [csirt@padang.go.id](mailto:csirt@padang.go.id)
   - Languages: ID
   - Domains: `padang.go.id`
   - Channels: email, cert
   - Padang city CSIRT. Its official site publishes incident and vulnerability handling services for electronic system owners, with PGP-encrypted email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [PamekasanKab-CSIRT (Pemerintah Kabupaten Pamekasan)](https://csirt.pamekasankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PamekasanKab-CSIRT (Pemerintah Kabupaten Pamekasan)](https://csirt.pamekasankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@pamekasankab.go.id`
-  - Policy: https://csirt.pamekasankab.go.id/file
-  - Submission: https://helpdesk.pamekasankab.go.id
-  - PGP: https://csirt.pamekasankab.go.id/storage/public-key/PamekasanKabCSIRT_0xC29C6B2C_public.asc
+  - Contact: [csirt@pamekasankab.go.id](mailto:csirt@pamekasankab.go.id)
+  - [Policy](https://csirt.pamekasankab.go.id/file)
+  - [Submission](https://helpdesk.pamekasankab.go.id)
+  - [PGP](https://csirt.pamekasankab.go.id/storage/public-key/PamekasanKabCSIRT_0xC29C6B2C_public.asc)
   - Languages: ID
   - Domains: `pamekasankab.go.id`
   - Channels: email, form
   - CSIRT of Pamekasan regency (East Java), established by Regent decision 188/211/432.013/2022. Incident reports via the helpdesk or csirt@pamekasankab.go.id; RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [Pasuruan Kota](https://pasuruankota.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pasuruan Kota](https://pasuruankota.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `noc@pasuruankota.go.id`
+  - Contact: [noc@pasuruankota.go.id](mailto:noc@pasuruankota.go.id)
   - Languages: ID
   - Domains: `pasuruankota.go.id`
   - Channels: security_txt, email
   - security.txt only; passive findings only.
 
   </details>
-- [PatiKab-TTIS (Pemerintah Kabupaten Pati)](https://csirt.patikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports must attach a photo or scan of an official identity card; vulnerability handling is limited to legitimate electronic system owners.
+- [PatiKab-TTIS (Pemerintah Kabupaten Pati)](https://csirt.patikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports must attach a photo or scan of an official identity card; vulnerability handling is limited to legitimate electronic system owners.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@patikab.go.id`
-  - Policy: https://csirt.patikab.go.id/rfc2350
-  - Submission: https://csirt.patikab.go.id/rfc2350
+  - Contact: [csirt@patikab.go.id](mailto:csirt@patikab.go.id)
+  - [Policy](https://csirt.patikab.go.id/rfc2350)
+  - [Submission](https://csirt.patikab.go.id/rfc2350)
   - Languages: ID/EN
   - Domains: `patikab.go.id`
   - Channels: email
   - CSIRT of Pati regency (Central Java), formed by Regent Decree 500.12/1209 of 2026. Incident reports go to csirt@patikab.go.id with an identity card photo or scan and incident evidence; vulnerability handling is limited to legitimate system owners, so this is a passive channel for outside researchers. The RFC 2350 profile promises confidentiality of received information but publishes no testing authorization or legal safe-harbor statement. Ask permission first and submit passive findings only.
 
   </details>
-- [Pesisir Barat-CSIRT (Pemerintah Kabupaten Pesisir Barat)](https://csirt.pesisirbaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pesisir Barat-CSIRT (Pemerintah Kabupaten Pesisir Barat)](https://csirt.pesisirbaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ttis@pesisirbaratkab.go.id`
-  - Policy: https://csirt.pesisirbaratkab.go.id/rfc2350
-  - Submission: https://csirt.pesisirbaratkab.go.id/rfc2350
-  - PGP: https://csirt.pesisirbaratkab.go.id/rfc2350
+  - Contact: [ttis@pesisirbaratkab.go.id](mailto:ttis@pesisirbaratkab.go.id)
+  - [Policy](https://csirt.pesisirbaratkab.go.id/rfc2350)
+  - [Submission](https://csirt.pesisirbaratkab.go.id/rfc2350)
+  - [PGP](https://csirt.pesisirbaratkab.go.id/rfc2350)
   - Languages: ID
   - Domains: `pesisirbaratkab.go.id`
   - Channels: email
   - CSIRT of Pesisir Barat regency (Lampung). The RFC 2350 profile recommends contacting the team by email at ttis@pesisirbaratkab.go.id, publishes a PGP key, covers web defacement, DDoS, malware, and phishing for regency agencies, and promises that received information is kept confidential. No vulnerability disclosure policy, testing authorization, or legal safe-harbor statement is published. Ask permission first and submit passive findings only.
 
   </details>
-- [PN Banyuwangi](https://pn-banyuwangi.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PN Banyuwangi](https://pn-banyuwangi.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -1732,82 +1772,82 @@
   - Single-court security.txt pointing to unverified policy page.
 
   </details>
-- [Purbalinggakab-CSIRT (Pemerintah Kabupaten Purbalingga)](https://csirt.purbalinggakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Purbalinggakab-CSIRT (Pemerintah Kabupaten Purbalingga)](https://csirt.purbalinggakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@purbalinggakab.go.id`
-  - Submission: https://csirt.purbalinggakab.go.id/halaman/laporkan-insiden
+  - Contact: [csirt@purbalinggakab.go.id](mailto:csirt@purbalinggakab.go.id)
+  - [Submission](https://csirt.purbalinggakab.go.id/halaman/laporkan-insiden)
   - Languages: ID
   - Domains: `purbalinggakab.go.id`
   - Channels: email, form, cert
   - Purbalingga regency CSIRT. Its official report form accepts incident and vulnerability reports (affected URL, description, and a vulnerability report upload) and its homepage invites the public to submit findings. No explicit testing authorisation or safe harbor statement is published, so this is a passive reporting channel.
 
   </details>
-- [RembangKab-CSIRT (Pemerintah Kabupaten Rembang)](https://csirt.rembangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [RembangKab-CSIRT (Pemerintah Kabupaten Rembang)](https://csirt.rembangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@rembangkab.go.id`
-  - Policy: https://csirt.rembangkab.go.id/file
-  - Submission: https://servicedesk.rembangkab.go.id/
-  - PGP: https://csirt.rembangkab.go.id/storage/public-key/rembangkab-csirt-public.asc
+  - Contact: [csirt@rembangkab.go.id](mailto:csirt@rembangkab.go.id)
+  - [Policy](https://csirt.rembangkab.go.id/file)
+  - [Submission](https://servicedesk.rembangkab.go.id/)
+  - [PGP](https://csirt.rembangkab.go.id/storage/public-key/rembangkab-csirt-public.asc)
   - Languages: ID
   - Domains: `rembangkab.go.id`
   - Channels: email, form
   - CSIRT of Rembang regency (Central Java). Incident reports via the service desk or csirt@rembangkab.go.id (phone 0295-6980754); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [RiauProv-CSIRT](https://csirt.riau.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [RiauProv-CSIRT](https://csirt.riau.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@riau.go.id`
+  - Contact: [csirt@riau.go.id](mailto:csirt@riau.go.id)
   - Languages: ID
   - Domains: `riau.go.id`
   - Channels: email
   - RiauProv-CSIRT portal run by Diskominfotik Provinsi Riau; incident reports are accepted through the portal and csirt@riau.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [Samarinda (Diskominfo Samarinda)](https://samarindakota.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Samarinda (Diskominfo Samarinda)](https://samarindakota.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@samarindakota.go.id`
+  - Contact: [info@samarindakota.go.id](mailto:info@samarindakota.go.id)
   - Languages: ID
   - Domains: `samarindakota.go.id`
   - Channels: security_txt, email
   - security.txt with linked Policy; passive findings only.
 
   </details>
-- [Sampang (Diskominfo Sampang)](https://sampangkab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sampang (Diskominfo Sampang)](https://sampangkab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@sampangkab.go.id`
+  - Contact: [csirt@sampangkab.go.id](mailto:csirt@sampangkab.go.id)
   - Languages: ID
   - Domains: `sampangkab.go.id`
   - Channels: security_txt, email
   - security.txt with linked Policy; passive findings only.
 
   </details>
-- [Sanggau-CSIRT (Pemerintah Kabupaten Sanggau)](https://csirt.sanggau.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sanggau-CSIRT (Pemerintah Kabupaten Sanggau)](https://csirt.sanggau.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@mail.sanggau.go.id`
-  - Submission: https://csirt.sanggau.go.id/report-cyber-incidents/form
+  - Contact: [csirt@mail.sanggau.go.id](mailto:csirt@mail.sanggau.go.id)
+  - [Submission](https://csirt.sanggau.go.id/report-cyber-incidents/form)
   - Languages: ID
   - Domains: `sanggau.go.id`
   - Channels: email, form, cert
   - Sanggau regency CSIRT. Its official site provides a cyber incident report form with ticket tracking. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Sarolangun-CSIRT](https://diskominfo.sarolangunkab.go.id/layanan?page=1) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [Sarolangun-CSIRT](https://diskominfo.sarolangunkab.go.id/layanan?page=1) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `diskominfo@sarolangunkab.go.id`
+  - Contact: [diskominfo@sarolangunkab.go.id](mailto:diskominfo@sarolangunkab.go.id)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `diskominfo.sarolangunkab.go.id`
@@ -1815,106 +1855,106 @@
   - No program page, CSIRT portal, or security.txt found. The official Diskominfo services page lists information-security services and the contact above; the TTIS was inaugurated by BSSN on 25 Aug 2025; appreciation certificates No. 02 & 03/DISKOMINFO/2026 (12 Oct 2026) prove vulnerability reports are handled and appreciated. Ask permission first; re-check periodically for a CSIRT portal/security.txt.
 
   </details>
-- [SemarangKab-CSIRT](https://csirt.semarangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SemarangKab-CSIRT](https://csirt.semarangkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt.kominfo@semarangkab.go.id`
+  - Contact: [csirt.kominfo@semarangkab.go.id](mailto:csirt.kominfo@semarangkab.go.id)
   - Languages: ID
   - Domains: `semarangkab.go.id`
   - Channels: email, portal
   - Semarang regency CSIRT ticket portal for incident reporting by regional agencies and villages. Passive channel; no public VDP found.
 
   </details>
-- [Seruyan-CSIRT (Pemerintah Kabupaten Seruyan)](https://csirt-seruyan.seruyankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports must attach an identity card photo or scan; vulnerability handling is limited to electronic system owners.
+- [Seruyan-CSIRT (Pemerintah Kabupaten Seruyan)](https://csirt-seruyan.seruyankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports must attach an identity card photo or scan; vulnerability handling is limited to electronic system owners.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ttisseruyan@seruyankab.go.id`
-  - Policy: https://csirt-seruyan.seruyankab.go.id/rfc-2350
+  - Contact: [ttisseruyan@seruyankab.go.id](mailto:ttisseruyan@seruyankab.go.id)
+  - [Policy](https://csirt-seruyan.seruyankab.go.id/rfc-2350)
   - Languages: ID
   - Domains: `seruyankab.go.id`
   - Channels: email, portal
   - CSIRT of Seruyan regency (Central Kalimantan) with an online incident portal and ticket tracking. The RFC 2350 profile routes incident reports to ttisseruyan@seruyankab.go.id with an identity card photo or scan and evidence, and limits vulnerability handling to system owners; the portal footer also lists bid.persandian@seruyankab.go.id. No testing authorization or legal safe-harbor statement is published. Ask permission first and submit passive findings only.
 
   </details>
-- [SidoarjoKab-TTIS (Pemerintah Kabupaten Sidoarjo)](https://csirt.sidoarjokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SidoarjoKab-TTIS (Pemerintah Kabupaten Sidoarjo)](https://csirt.sidoarjokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@sidoarjokab.go.id`
-  - Policy: https://csirt.sidoarjokab.go.id/file
-  - PGP: https://csirt.sidoarjokab.go.id/storage/public-key/KunciPublik-sidoarjokab-csirt_0x3872E2EF_public.asc
+  - Contact: [csirt@sidoarjokab.go.id](mailto:csirt@sidoarjokab.go.id)
+  - [Policy](https://csirt.sidoarjokab.go.id/file)
+  - [PGP](https://csirt.sidoarjokab.go.id/storage/public-key/KunciPublik-sidoarjokab-csirt_0x3872E2EF_public.asc)
   - Languages: ID
   - Domains: `sidoarjokab.go.id`
   - Channels: email
   - Cyber incident response team of Sidoarjo regency (East Java). Incident reports by email to csirt@sidoarjokab.go.id (phone 031-8071604); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [Sijunjung-CSIRT (Pemerintah Kabupaten Sijunjung)](https://csirt.sijunjung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sijunjung-CSIRT (Pemerintah Kabupaten Sijunjung)](https://csirt.sijunjung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://csirt.sijunjung.go.id/pengunjung/aduan
+  - [Submission](https://csirt.sijunjung.go.id/pengunjung/aduan)
   - Languages: ID
   - Domains: `sijunjung.go.id`
   - Channels: form, cert
   - Sijunjung regency CSIRT. Its official site provides a visitor complaint page and publishes security advisories. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [SintangKab-CSIRT (Pemerintah Kabupaten Sintang)](https://ttis.sintang.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SintangKab-CSIRT (Pemerintah Kabupaten Sintang)](https://ttis.sintang.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@sintang.go.id`
-  - Policy: https://ttis.sintang.go.id/rfc2350
-  - Submission: https://ttis.sintang.go.id/lapor
-  - PGP: https://ttis.sintang.go.id/sintangkab-csirt-keys.asc
+  - Contact: [csirt@sintang.go.id](mailto:csirt@sintang.go.id)
+  - [Policy](https://ttis.sintang.go.id/rfc2350)
+  - [Submission](https://ttis.sintang.go.id/lapor)
+  - [PGP](https://ttis.sintang.go.id/sintangkab-csirt-keys.asc)
   - Languages: ID
   - Domains: `sintang.go.id`
   - Channels: email, form
   - Cyber incident response team of Sintang regency (West Kalimantan). The site offers an incident report form, an RFC 2350 profile and a PGP key. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [Solsel-CSIRT (Pemerintah Kabupaten Solok Selatan)](https://diskominfo.solselkab.go.id/inovasi) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Solsel-CSIRT (Pemerintah Kabupaten Solok Selatan)](https://diskominfo.solselkab.go.id/inovasi) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@solokselatankab.go.id`
-  - Policy: https://solselkab.go.id/kebijakan-keamanan
-  - Submission: https://solselkab.go.id/.well-known/security.txt
-  - security.txt: https://solselkab.go.id/.well-known/security.txt
+  - Contact: [csirt@solokselatankab.go.id](mailto:csirt@solokselatankab.go.id)
+  - [Policy](https://solselkab.go.id/kebijakan-keamanan)
+  - [Submission](https://solselkab.go.id/.well-known/security.txt)
+  - [security.txt](https://solselkab.go.id/.well-known/security.txt)
   - Languages: ID/EN
   - Domains: `solselkab.go.id`
   - Channels: security_txt, email
   - CSIRT of Solok Selatan regency (West Sumatra), described by Diskominfo as the official incident response unit for regency systems. The regency security.txt (RFC 9116, expires 2027-06-08) lists csirt@solokselatankab.go.id as the disclosure contact with Indonesian and English preferred, but its linked policy page.
 
   </details>
-- [Sumenepkab-CSIRT (Pemerintah Kabupaten Sumenep)](https://csirt.sumenepkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sumenepkab-CSIRT (Pemerintah Kabupaten Sumenep)](https://csirt.sumenepkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@sumenepkab.go.id`
-  - Policy: https://csirt.sumenepkab.go.id/file
-  - PGP: https://csirt.sumenepkab.go.id/storage/public-key/SumenepKab-CSIRT_0x1B0AB05F_public.asc
+  - Contact: [csirt@sumenepkab.go.id](mailto:csirt@sumenepkab.go.id)
+  - [Policy](https://csirt.sumenepkab.go.id/file)
+  - [PGP](https://csirt.sumenepkab.go.id/storage/public-key/SumenepKab-CSIRT_0x1B0AB05F_public.asc)
   - Languages: ID
   - Domains: `sumenepkab.go.id`
   - Channels: email
   - CSIRT of Sumenep regency (East Java), established by Regent decision 188/60/KEP/435.013/2023. Contact csirt@sumenepkab.go.id (phone 0328-662635); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [SumselProv-CSIRT](https://csirt.sumselprov.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SumselProv-CSIRT](https://csirt.sumselprov.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@sumselprov.go.id`
+  - Contact: [csirt@sumselprov.go.id](mailto:csirt@sumselprov.go.id)
   - Languages: ID
   - Domains: `sumselprov.go.id`
   - Channels: email
   - SumselProv-CSIRT serves Sumatera Selatan; contact is csirt@sumselprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [Surabaya security.txt](https://surabaya.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Surabaya security.txt](https://surabaya.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -1924,11 +1964,11 @@
   - Explicitly no bounty/swag.
 
   </details>
-- [Surakarta CSIRT](https://diskominfosp.surakarta.go.id/?p=9820) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [Surakarta CSIRT](https://diskominfosp.surakarta.go.id/?p=9820) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@surakarta.go.id`
+  - Contact: [csirt@surakarta.go.id](mailto:csirt@surakarta.go.id)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `diskominfosp.surakarta.go.id`
@@ -1936,71 +1976,71 @@
   - No CSIRT page or security.txt found. The official Diskominfo SP page lists information-security services (contact diskominfosp@surakarta.go.id), and the CSIRT email is proven active by appreciation certificates (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), though not yet listed on the official page. Ask permission first.
 
   </details>
-- [TanahDatar-CSIRT (Pemerintah Kabupaten Tanah Datar)](https://csirt.tanahdatar.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TanahDatar-CSIRT (Pemerintah Kabupaten Tanah Datar)](https://csirt.tanahdatar.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `kominfo@tanahdatar.go.id`
-  - Submission: https://helpdesk.tanahdatar.go.id/
+  - Contact: [kominfo@tanahdatar.go.id](mailto:kominfo@tanahdatar.go.id)
+  - [Submission](https://helpdesk.tanahdatar.go.id/)
   - Languages: ID
   - Domains: `tanahdatar.go.id`
   - Channels: email, form, cert
   - Tanah Datar regency CSIRT. Its official site frames its work as cyber incident response coordination for regency agencies and routes incident reports to the Diskominfo helpdesk. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Tegalkab-CSIRT (Pemerintah Kabupaten Tegal)](https://csirt.tegalkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Tegalkab-CSIRT (Pemerintah Kabupaten Tegal)](https://csirt.tegalkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@tegalkab.go.id`
+  - Contact: [csirt@tegalkab.go.id](mailto:csirt@tegalkab.go.id)
   - Languages: ID
   - Domains: `tegalkab.go.id`
   - Channels: email, cert
   - Tegal regency CSIRT. Its official site publishes incident reporting services with PGP-encrypted email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Temanggung-CSIRT](https://csirt.temanggungkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Temanggung-CSIRT](https://csirt.temanggungkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@temanggungkab.go.id`
+  - Contact: [csirt@temanggungkab.go.id](mailto:csirt@temanggungkab.go.id)
   - Languages: ID
   - Domains: `temanggungkab.go.id`
   - Channels: email
   - Temanggung-CSIRT serves Kabupaten Temanggung; contact is csirt@temanggungkab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.
 
   </details>
-- [TiTIS-TubanKab (Pemerintah Kabupaten Tuban)](https://csirt.tubankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TiTIS-TubanKab (Pemerintah Kabupaten Tuban)](https://csirt.tubankab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://csirt.tubankab.go.id/rcf2350
-  - Submission: https://insec.tubankab.go.id/lapor-insiden/
+  - [Policy](https://csirt.tubankab.go.id/rcf2350)
+  - [Submission](https://insec.tubankab.go.id/lapor-insiden/)
   - Languages: ID
   - Domains: `tubankab.go.id`
   - Channels: form
   - Information security and CSIRT portal of Tuban regency (East Java). Cyber incident reports are filed through the insec.tubankab.go.id helpdesk; the site also publishes an RFC 2350 profile and a real-time attack map. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [Tulungagung-CSIRT (Pemerintah Kabupaten Tulungagung)](https://csirt.tulungagung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Vulnerability handling is limited to reports from the electronic system owner; reports from non-owners cannot be handled.
+- [Tulungagung-CSIRT (Pemerintah Kabupaten Tulungagung)](https://csirt.tulungagung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Vulnerability handling is limited to reports from the electronic system owner; reports from non-owners cannot be handled.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@tulungagung.go.id`
+  - Contact: [csirt@tulungagung.go.id](mailto:csirt@tulungagung.go.id)
   - Languages: ID
   - Domains: `tulungagung.go.id`
   - Channels: email, cert
   - Tulungagung regency CSIRT. Its official site publishes incident and vulnerability handling services for electronic system owners, with PGP-encrypted email contact. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Wonogiri-CSIRT (Pemerintah Kabupaten Wonogiri)](https://csirt.wonogirikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Wonogiri-CSIRT (Pemerintah Kabupaten Wonogiri)](https://csirt.wonogirikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@wonogirikab.go.id`
-  - Policy: https://csirt.wonogirikab.go.id/file
-  - Submission: https://helpdesk.wonogirikab.go.id
-  - PGP: https://csirt.wonogirikab.go.id/storage/public-key/wonogirikabcsirtpub-key.asc
+  - Contact: [csirt@wonogirikab.go.id](mailto:csirt@wonogirikab.go.id)
+  - [Policy](https://csirt.wonogirikab.go.id/file)
+  - [Submission](https://helpdesk.wonogirikab.go.id)
+  - [PGP](https://csirt.wonogirikab.go.id/storage/public-key/wonogirikabcsirtpub-key.asc)
   - Languages: ID
   - Domains: `wonogirikab.go.id`
   - Channels: email, form
@@ -2010,11 +2050,11 @@
 
 ## Companies & platforms (97)
 
-- [AIFI (Asosiasi Ilmu Forensik Indonesia)](https://www.aifi.or.id/report-a-bug) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [AIFI (Asosiasi Ilmu Forensik Indonesia)](https://www.aifi.or.id/report-a-bug) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@aifi.or.id`
+  - Contact: [security@aifi.or.id](mailto:security@aifi.or.id)
   - Recognition: Thank-you credit
   - Languages: ID
   - Domains: `aifi.or.id`
@@ -2023,15 +2063,15 @@
 
   </details>
 
-- [Amartha](https://amartha.com/en/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Amartha](https://amartha.com/en/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security.engineering@amartha.com`
-  - Policy: https://amartha.com/security
-  - Submission: https://docs.google.com/forms/d/e/1FAIpQLSc0GbbwF7ZiwjKwlDo3umSbKtMu0m1dOvsb_7E6XoHx3G3lvg/viewform
-  - security.txt: https://amartha.com/.well-known/security.txt
-  - Hall of Fame: https://amartha.com/security#hall-of-fame
+  - Contact: [security.engineering@amartha.com](mailto:security.engineering@amartha.com)
+  - [Policy](https://amartha.com/security)
+  - [Submission](https://docs.google.com/forms/d/e/1FAIpQLSc0GbbwF7ZiwjKwlDo3umSbKtMu0m1dOvsb_7E6XoHx3G3lvg/viewform)
+  - [security.txt](https://amartha.com/.well-known/security.txt)
+  - [Hall of Fame](https://amartha.com/security#hall-of-fame)
   - Recognition: Certificate, Hall of Fame
   - Reward: Paid bounty (Critical (9.0-10.0): Rp 3,000,000 AmarthaFin Poket balance top-up plus certificate; High (7.0-8.9): Rp 1,500,000 plus certificate; Medium (4.0-6.9): Rp 500,000 plus certificate; Low (0.1-3.9): certificate of appreciation.)
   - Languages: ID/EN
@@ -2041,11 +2081,11 @@
 
   </details>
 
-- [Asetku Vulnerability Disclosure](https://www.asetku.co.id/vulnerabilityPolicy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Asetku Vulnerability Disclosure](https://www.asetku.co.id/vulnerabilityPolicy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@asetku.co.id`
+  - Contact: [security@asetku.co.id](mailto:security@asetku.co.id)
   - Safe harbor: Explicit
   - Safe harbor quote: "Untuk penelitian beritikad baik yang dilakukan sesuai dengan kebijakan ini, kami tidak akan mengambil tindakan hukum ataupun melaporkan Anda kepada aparat penegak hukum."
   - Languages: ID
@@ -2055,12 +2095,12 @@
 
   </details>
 
-- [AviClass Teacher](https://teacher.aviclass.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [AviClass Teacher](https://teacher.aviclass.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@aviclass.com`
-  - security.txt: https://teacher.aviclass.com/.well-known/security.txt
+  - Contact: [security@aviclass.com](mailto:security@aviclass.com)
+  - [security.txt](https://teacher.aviclass.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you make a good faith effort to follow this policy, we will consider your research authorised and will not take legal action against you in relation to it."
   - Recognition: Thank-you credit
@@ -2071,11 +2111,11 @@
 
   </details>
 
-- [BizOps](https://bizops.id/legal/security-report) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [BizOps](https://bizops.id/legal/security-report) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@bizops.id`
+  - Contact: [security@bizops.id](mailto:security@bizops.id)
   - Recognition: Hall of Fame
   - Languages: ID
   - Domains: `bizops.id`
@@ -2084,7 +2124,7 @@
 
   </details>
 
-- [Bridestory Bug Bounty](https://bounty.bridestory.com/rules) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> registered Bridestory users only; KYC documents required for payment
+- [Bridestory Bug Bounty](https://bounty.bridestory.com/rules) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> registered Bridestory users only; KYC documents required for payment
   <details>
   <summary>Additional information</summary>
 
@@ -2103,8 +2143,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@catalo.id`
-  - security.txt: https://catalo.id/.well-known/security.txt
+  - Contact: [security@catalo.id](mailto:security@catalo.id)
+  - [security.txt](https://catalo.id/.well-known/security.txt)
   - Languages: ID/EN
   - Domains: `catalo.id`
   - Channels: email, security_txt
@@ -2116,7 +2156,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://vdp.cimbniaga.co.id/
+  - [Submission](https://vdp.cimbniaga.co.id/)
   - Languages: ID/EN
   - Domains: `cimbniaga.co.id`
   - Channels: form
@@ -2124,11 +2164,11 @@
 
   </details>
 
-- [Cloudin](https://www.cloudin.id/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Cloudin](https://www.cloudin.id/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cloudin.id`
+  - Contact: [security@cloudin.id](mailto:security@cloudin.id)
   - Safe harbor: Explicit
   - Safe harbor quote: "Selama kamu mengikuti kebijakan ini secara wajar dan beriktikad baik, Cloudin TIDAK akan mengambil tindakan hukum atau melaporkan kamu ke aparat."
   - Recognition: Hall of Fame, Certificate
@@ -2140,7 +2180,7 @@
 
   </details>
 
-- [CodeAtHome](https://codeathome.id/vulnerability-disclosure-program) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [CodeAtHome](https://codeathome.id/vulnerability-disclosure-program) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2156,7 +2196,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `management@computa.co.id`
+  - Contact: [management@computa.co.id](mailto:management@computa.co.id)
   - Languages: ID
   - Domains: `computa.co.id`
   - Channels: email
@@ -2168,10 +2208,10 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@mitrakeluarga.com`
-  - Policy: https://csirt.mitrakeluarga.com/kerentanan/
-  - security.txt: https://csirt.mitrakeluarga.com/.well-known/security.txt
-  - PGP: https://csirt.mitrakeluarga.com/csirt-mika-pubkey.asc
+  - Contact: [csirt@mitrakeluarga.com](mailto:csirt@mitrakeluarga.com)
+  - [Policy](https://csirt.mitrakeluarga.com/kerentanan/)
+  - [security.txt](https://csirt.mitrakeluarga.com/.well-known/security.txt)
+  - [PGP](https://csirt.mitrakeluarga.com/csirt-mika-pubkey.asc)
   - Languages: ID/EN
   - Domains: `mitrakeluarga.com`
   - Channels: form, email, security_txt
@@ -2179,7 +2219,7 @@
 
   </details>
 
-- [Dahono Cloud](https://dhn.ai.id/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Dahono Cloud](https://dhn.ai.id/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2193,11 +2233,11 @@
 
   </details>
 
-- [dama.id Security Disclosure](https://dama.id/id/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [dama.id Security Disclosure](https://dama.id/id/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `hi@dama.id`
+  - Contact: [hi@dama.id](mailto:hi@dama.id)
   - Safe harbor: Explicit
   - Safe harbor quote: "Selama Anda memenuhi syarat di bawah, kami tidak akan menuntut Anda secara hukum atau melaporkan Anda ke aparat penegak hukum atas celah yang Anda laporkan dengan niat baik."
   - Languages: ID/EN
@@ -2211,7 +2251,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuser@domainesia.com`
+  - Contact: [abuser@domainesia.com](mailto:abuser@domainesia.com)
   - Reward: Discretionary reward (The security.txt says rewards may be money, a discount code, or account balance depending on impact and report quality.)
   - Languages: EN
   - Domains: `domainesia.com`
@@ -2224,7 +2264,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://eximtech.co.id/contact?source=security-disclosure
+  - [Submission](https://eximtech.co.id/contact?source=security-disclosure)
   - Languages: EN
   - Domains: `eximtech.co.id`
   - Channels: form
@@ -2232,7 +2272,9 @@
 
   </details>
 
-- [FauzanNet Bug Bounty](https://www.fauzannet.co.id/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-f"></a>
+
+- [FauzanNet Bug Bounty](https://www.fauzannet.co.id/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2244,7 +2286,7 @@
 
   </details>
 
-- [Flip](https://vdp.flip.id) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Flip](https://vdp.flip.id) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -2257,11 +2299,11 @@
 
   </details>
 
-- [GajiGesa Responsible Security Disclosure](https://gajigesa.com/responsible-security-disclosure-program/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [GajiGesa Responsible Security Disclosure](https://gajigesa.com/responsible-security-disclosure-program/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `tech@gajigesa.com`
+  - Contact: [tech@gajigesa.com](mailto:tech@gajigesa.com)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `gajigesa.com`
@@ -2270,11 +2312,13 @@
 
   </details>
 
-- [Halo AI Security Disclosure](https://www.haloai.co.id/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-h"></a>
+
+- [Halo AI Security Disclosure](https://www.haloai.co.id/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@haloai.co.id`
+  - Contact: [security@haloai.co.id](mailto:security@haloai.co.id)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue our own legal claims against you for security research that follows this policy."
   - Recognition: Thank-you credit
@@ -2285,7 +2329,7 @@
 
   </details>
 
-- [Halodoc Bug Bounty](https://www.halodoc.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Halodoc Bug Bounty](https://www.halodoc.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2298,11 +2342,11 @@
 
   </details>
 
-- [Honest Vulnerability Disclosure Program](https://www.honest.co.id/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Honest Vulnerability Disclosure Program](https://www.honest.co.id/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability-disclosure@honestbank.com`
+  - Contact: [vulnerability-disclosure@honestbank.com](mailto:vulnerability-disclosure@honestbank.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Authorized concerning any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
   - Reward: Paid bounty (P1 Rp20,000,000; P2 Rp7,500,000; P3 Rp5,000,000; P4 Rp1,000,000; P5 Rp0 (CVSSv4 internal assessment). KYC required for payment.)
@@ -2313,11 +2357,11 @@
 
   </details>
 
-- [IDRP Stablecoin Bug Bounty](https://www.idrp.io/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Anyone may report, but receiving a reward requires age 18+, an IDRP platform account with the same email as the report, and completed KYC/AML identity verification before payout.
+- [IDRP Stablecoin Bug Bounty](https://www.idrp.io/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Anyone may report, but receiving a reward requires age 18+, an IDRP platform account with the same email as the report, and completed KYC/AML identity verification before payout.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@idrp.io`
+  - Contact: [security@idrp.io](mailto:security@idrp.io)
   - Safe harbor: Explicit
   - Safe harbor quote: "IDRP tidak akan menempuh jalur hukum terhadap peneliti yang mematuhi aturan ini dan bertindak dengan iktikad baik."
   - Recognition: Hall of Fame
@@ -2329,11 +2373,11 @@
 
   </details>
 
-- [Indonesia Business Post](https://indonesiabusinesspost.com/report-a-vulnerability) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Indonesia Business Post](https://indonesiabusinesspost.com/report-a-vulnerability) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `inquiry@ibp-media.com`
+  - Contact: [inquiry@ibp-media.com](mailto:inquiry@ibp-media.com)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `indonesiabusinesspost.com`
@@ -2342,7 +2386,7 @@
 
   </details>
 
-- [ITB - Institut Teknologi Bandung](https://csirt.itb.ac.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [ITB - Institut Teknologi Bandung](https://csirt.itb.ac.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -2354,11 +2398,11 @@
 
   </details>
 
-- [JULO Bug Bounty](https://www.julo.co.id/bugs) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [JULO Bug Bounty](https://www.julo.co.id/bugs) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@julo.co.id`
+  - Contact: [security@julo.co.id](mailto:security@julo.co.id)
   - Safe harbor: Explicit
   - Safe harbor quote: "JULO will not initiate any civil legal actions, claims, or lawsuits against you."
   - Recognition: Certificate
@@ -2374,8 +2418,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `admin@kelashack.id`
-  - Submission: https://kelashack.id/contact-us
+  - Contact: [admin@kelashack.id](mailto:admin@kelashack.id)
+  - [Submission](https://kelashack.id/contact-us)
   - Languages: ID
   - Domains: `kelashack.id`
   - Channels: email, form
@@ -2383,12 +2427,12 @@
 
   </details>
 
-- [Kita Sama Kamu](https://dadide.men/security-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Kita Sama Kamu](https://dadide.men/security-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sini@dadide.men`
-  - security.txt: https://dadide.men/.well-known/security.txt
+  - Contact: [sini@dadide.men](mailto:sini@dadide.men)
+  - [security.txt](https://dadide.men/.well-known/security.txt)
   - Safe harbor: Partial
   - Safe harbor quote: "Kita Sama Kamu juga tidak bermaksud mengambil tindakan hukum terhadap penelitian yang benar-benar dilakukan dalam batas kebijakan ini, dengan itikad baik, tanpa merugikan pihak lain, dan tanpa melanggar hukum yang berlaku."
   - Recognition: Thank-you credit
@@ -2399,13 +2443,13 @@
 
   </details>
 
-- [Kitabisa](https://security.kitabisa.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reports must be reproduced and sent by the researcher personally; reports sent through automated agents and unverified or fabricated findings are closed.
+- [Kitabisa](https://security.kitabisa.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reports must be reproduced and sent by the researcher personally; reports sent through automated agents and unverified or fabricated findings are closed.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec@kitabisa.com`
-  - security.txt: https://kitabisa.com/.well-known/security.txt
-  - Hall of Fame: https://security.kitabisa.com/thanks
+  - Contact: [infosec@kitabisa.com](mailto:infosec@kitabisa.com)
+  - [security.txt](https://kitabisa.com/.well-known/security.txt)
+  - [Hall of Fame](https://security.kitabisa.com/thanks)
   - Safe harbor: Explicit
   - Safe harbor quote: "Extend Safe Harbor for your vulnerability research that is related to this policy."
   - Recognition: Hall of Fame, Thank-you credit
@@ -2416,11 +2460,11 @@
 
   </details>
 
-- [Kredivo Bug Bounty](https://kredivo.id/en/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Kredivo Bug Bounty](https://kredivo.id/en/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security.bug@kredivo.com`
+  - Contact: [security.bug@kredivo.com](mailto:security.bug@kredivo.com)
   - Reward: Paid bounty (Critical Rp5,000,000; High Rp3,000,000; Medium Rp1,000,000; Low Rp500,000 (CVSS 3.1). Payment requires KTP/NPWP for Indonesian citizens or passport for foreign nationals.)
   - Languages: EN/ID
   - Domains: `kredivo.id`, `kredivo.com`
@@ -2429,11 +2473,11 @@
 
   </details>
 
-- [MIFX Bug Bounty](https://mifx.com/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [MIFX Bug Bounty](https://mifx.com/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@mifx.com`
+  - Contact: [disclosure@mifx.com](mailto:disclosure@mifx.com)
   - Recognition: Hall of Fame
   - Reward: Paid bounty (Monetary reward set by MIFX based on impact, ease of exploitation, and report quality; no ranges published.)
   - Languages: ID/EN
@@ -2443,11 +2487,11 @@
 
   </details>
 
-- [Modalku](https://modalku.co.id/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [Modalku](https://modalku.co.id/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@modalku.co.id`
+  - Contact: [bugbounty@modalku.co.id](mailto:bugbounty@modalku.co.id)
   - Safe harbor: Partial
   - Safe harbor quote: "Pelanggan, pengguna, peneliti, mitra, dan orang lain yang berinteraksi dengan produk dan layanan Modalku dianjurkan untuk melaporkan kerentanan dan kesalahan yang teridentifikasi berdasarkan rincian yang diberikan di halaman ini."
   - Recognition: Hall of Fame
@@ -2458,12 +2502,12 @@
 
   </details>
 
-- [MoneFin](https://www.monefin.web.id/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [MoneFin](https://www.monefin.web.id/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@monefin.web.id`
-  - security.txt: https://www.monefin.web.id/.well-known/security.txt
+  - Contact: [security@monefin.web.id](mailto:security@monefin.web.id)
+  - [security.txt](https://www.monefin.web.id/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "MoneFin tidak akan mengajukan tuntutan hukum perdata maupun laporan pidana, serta tidak akan memblokir secara permanen akun pengujian milik peneliti yang melakukan pengujian secara beriktikad baik dan mematuhi aturan pada bagian ini."
   - Languages: ID/EN
@@ -2473,11 +2517,11 @@
 
   </details>
 
-- [OpiniJob Security Disclosure](https://opinijob.com/docs/security-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [OpiniJob Security Disclosure](https://opinijob.com/docs/security-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@opinijob.com`
+  - Contact: [support@opinijob.com](mailto:support@opinijob.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "OpiniJob berkomitmen untuk tidak menuntut secara hukum atau melaporkan aktivitas pengujian Anda kepada aparat penegak hukum."
   - Recognition: Hall of Fame, Certificate, Swag
@@ -2488,7 +2532,7 @@
 
   </details>
 
-- [Pintu Bug Bounty](https://bugbounty.pintu.co.id/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Pintu Bug Bounty](https://bugbounty.pintu.co.id/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -2502,7 +2546,7 @@
 
   </details>
 
-- [Poltek SCI](https://csirt.polteksci.ac.id/leaderboard) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="">
+- [Poltek SCI](https://csirt.polteksci.ac.id/leaderboard) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard">
   <details>
   <summary>Additional information</summary>
 
@@ -2514,7 +2558,7 @@
 
   </details>
 
-- [PT Akulaku Finance Indonesia](https://akulakufinance.co.id/kebijakan-pengungkapan-kerentanan) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [PT Akulaku Finance Indonesia](https://akulakufinance.co.id/kebijakan-pengungkapan-kerentanan) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -2527,11 +2571,13 @@
 
   </details>
 
-- [Qoin VVDP](https://www.qoinservice.id/vvdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+<a id="letter-q"></a>
+
+- [Qoin VVDP](https://www.qoinservice.id/vvdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bug@qoinservice.id`
+  - Contact: [bug@qoinservice.id](mailto:bug@qoinservice.id)
   - Safe harbor: Explicit
   - Safe harbor quote: "We commit not to take legal action against researchers who adhere to the guidelines of our VVDP."
   - Recognition: Certificate
@@ -2542,7 +2588,7 @@
 
   </details>
 
-- [RupiahToken](https://rupiahtoken.com/blog/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [RupiahToken](https://rupiahtoken.com/blog/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2554,7 +2600,7 @@
 
   </details>
 
-- [Sawah Cyber](https://sawahcyber.id/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Sawah Cyber](https://sawahcyber.id/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2568,13 +2614,13 @@
 
   </details>
 
-- [Sekolah.mu](https://vdp.sekolah.mu/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Sekolah.mu](https://vdp.sekolah.mu/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://vdp.sekolah.mu/program
-  - Submission: https://vdp.sekolah.mu/submit
-  - Hall of Fame: https://vdp.sekolah.mu/hall-of-fame
+  - [Policy](https://vdp.sekolah.mu/program)
+  - [Submission](https://vdp.sekolah.mu/submit)
+  - [Hall of Fame](https://vdp.sekolah.mu/hall-of-fame)
   - Safe harbor: Explicit
   - Safe harbor quote: "Research in good faith is treated as authorized under this policy."
   - Recognition: Hall of Fame
@@ -2585,11 +2631,11 @@
 
   </details>
 
-- [SIRCLO](https://bounty.sirclo.com/) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reports must stay confidential: the issue may not be disclosed to the public or a third party before it is fixed and SIRCLO gives prior written consent.
+- [SIRCLO](https://bounty.sirclo.com/) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reports must stay confidential: the issue may not be disclosed to the public or a third party before it is fixed and SIRCLO gives prior written consent.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugs@sirclo.com`
+  - Contact: [bugs@sirclo.com](mailto:bugs@sirclo.com)
   - Reward: Discretionary reward (Impact-based bounty at SIRCLO's discretion; no amounts or bounty table are published.)
   - Languages: EN
   - Domains: `sirclo.com`, `orami.co.id`
@@ -2598,7 +2644,7 @@
 
   </details>
 
-- [Snipset](https://snipset.belajarcarabelajar.com/security/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Snipset](https://snipset.belajarcarabelajar.com/security/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2623,11 +2669,11 @@
 
   </details>
 
-- [This Cirebon](https://thiscrb.com/vulnerability-disclosure-policy-vdp/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [This Cirebon](https://thiscrb.com/vulnerability-disclosure-policy-vdp/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-security@thiscrb.com`
+  - Contact: [it-security@thiscrb.com](mailto:it-security@thiscrb.com)
   - Recognition: Thank-you credit, Certificate, Hall of Fame
   - Languages: ID
   - Domains: `thiscrb.com`
@@ -2636,12 +2682,12 @@
 
   </details>
 
-- [TrueMoney Indonesia VDP](https://www.truemoney.co.id/en/vdp-vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [TrueMoney Indonesia VDP](https://www.truemoney.co.id/en/vdp-vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `itsecurityandgovernance@ascendcorp.com`
-  - Policy: https://www.truemoney.com/vulnerability-disclosure-policy/
+  - Contact: [itsecurityandgovernance@ascendcorp.com](mailto:itsecurityandgovernance@ascendcorp.com)
+  - [Policy](https://www.truemoney.com/vulnerability-disclosure-policy/)
   - Safe harbor: Explicit
   - Safe harbor quote: "we will consider your research and report to be authorized and will work with you in order to understand and resolve the reported vulnerability on a timely basis. In this regard, your report will be maintained as confidential and no legal action will be taken against you in relation to your report."
   - Recognition: Hall of Fame, Swag
@@ -2652,7 +2698,9 @@
 
   </details>
 
-- [UB - Universitas Brawijaya](https://csirt.ub.ac.id/pengaduan-insiden/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+<a id="letter-u"></a>
+
+- [UB - Universitas Brawijaya](https://csirt.ub.ac.id/pengaduan-insiden/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -2664,7 +2712,7 @@
 
   </details>
 
-- [Ubhara Jaya](https://csirt.ubharajaya.ac.id/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Ubhara Jaya](https://csirt.ubharajaya.ac.id/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -2676,11 +2724,11 @@
 
   </details>
 
-- [UNAIR](https://csirt.unair.ac.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [UNAIR](https://csirt.unair.ac.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@csirt.unair.ac.id`
+  - Contact: [csirt@csirt.unair.ac.id](mailto:csirt@csirt.unair.ac.id)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `csirt.unair.ac.id`
@@ -2700,12 +2748,14 @@
 
   </details>
 
-- [Vidio Bug Bounty Program](https://www.vidio.com/pages/vidio-bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+<a id="letter-v"></a>
+
+- [Vidio Bug Bounty Program](https://www.vidio.com/pages/vidio-bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@vidio.com`
-  - security.txt: https://www.vidio.com/.well-known/security.txt
+  - Contact: [security@vidio.com](mailto:security@vidio.com)
+  - [security.txt](https://www.vidio.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Vidio will not take legal action against security researchers who adhere to the Bug Bounty program's rules."
   - Recognition: Hall of Fame
@@ -2717,7 +2767,9 @@
 
   </details>
 
-- [Xendit](https://www.xendit.co/en/report-a-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-x"></a>
+
+- [Xendit](https://www.xendit.co/en/report-a-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -2730,7 +2782,7 @@
 
   </details>
 
-- [Xyverse](https://www.xyverse.my.id/en/legal/keamanan/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Xyverse](https://www.xyverse.my.id/en/legal/keamanan/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
@@ -2745,11 +2797,13 @@
 
   </details>
 
-- [ZeroGuard.ID](https://www.zeroguard.id/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+<a id="letter-z"></a>
+
+- [ZeroGuard.ID](https://www.zeroguard.id/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - security.txt: https://www.zeroguard.id/.well-known/security.txt
+  - [security.txt](https://www.zeroguard.id/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you act in good faith and follow this policy, ZeroGuard.ID will not pursue legal action, will treat your research as authorised access, and will work with you on disclosure timing."
   - Recognition: Hall of Fame
@@ -2766,56 +2820,56 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [AdTech Vokasi](https://adsacademy.app/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [AdTech Vokasi](https://adsacademy.app/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@adtech-vokasi.id`
+  - Contact: [security@adtech-vokasi.id](mailto:security@adtech-vokasi.id)
   - Languages: ID
   - Domains: `adsacademy.app`, `adtech-vokasi.id`
   - Channels: email
   - Indonesian vocational LMS and digital marketing simulator security page with a responsible disclosure section: report security bugs by email to security@adtech-vokasi.id, response within 72 hours, no exploitation or data exfiltration, allow reasonable patch time. No testing scope invitation, safe-harbor statement, or reward is published, so this is a passive reporting channel.
 
   </details>
-- [Bank Jatim](https://csirt.bankjatim.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bank Jatim](https://csirt.bankjatim.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bankjatim-csirt@bankjatim.co.id`
+  - Contact: [bankjatim-csirt@bankjatim.co.id](mailto:bankjatim-csirt@bankjatim.co.id)
   - Languages: ID
   - Domains: `bankjatim.co.id`
   - Channels: email
   - Bank Jatim CSIRT portal receives and triages cybersecurity incident reports; the official channel is bankjatim-csirt@bankjatim.co.id (plus 24-hour call center 14044). No VDP or reward is offered.
 
   </details>
-- [Bank Maybank Indonesia-CSIRT](https://www.maybank.co.id/en/others/rfc-2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports must include a photo or scan of an identity card, plus incident evidence such as screenshots or log files.
+- [Bank Maybank Indonesia-CSIRT](https://www.maybank.co.id/en/others/rfc-2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports must include a photo or scan of an identity card, plus incident evidence such as screenshots or log files.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@maybank.co.id`
-  - Policy: https://www.maybank.co.id/en/others/-/media/Downloaded%20Content/pdf/RFC-2350-Bank-Maybank-Indonesia-CSIRT_ENG.pdf
+  - Contact: [csirt@maybank.co.id](mailto:csirt@maybank.co.id)
+  - [Policy](https://www.maybank.co.id/en/others/-/media/Downloaded%20Content/pdf/RFC-2350-Bank-Maybank-Indonesia-CSIRT_ENG.pdf)
   - Languages: EN
   - Domains: `maybank.co.id`
   - Channels: email
   - Bank Maybank Indonesia-CSIRT's RFC 2350 profile lists csirt@maybank.co.id as the primary contact. Incident reports must attach an identity card scan and supporting evidence. No VDP or reward is offered.
 
   </details>
-- [Bank OCBC NISP-CSIRT](https://www.ocbc.id/asset/media/feature/aboutocbc/informasi/pengumuman/2025/id/CSIRT-RFC2350-OCBC_ID) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bank OCBC NISP-CSIRT](https://www.ocbc.id/asset/media/feature/aboutocbc/informasi/pengumuman/2025/id/CSIRT-RFC2350-OCBC_ID) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@ocbc.id`
+  - Contact: [csirt@ocbc.id](mailto:csirt@ocbc.id)
   - Languages: ID
   - Domains: `ocbc.id`
   - Channels: email
   - Bank OCBC NISP-CSIRT's RFC 2350 document lists csirt@ocbc.id as the contact for cybersecurity incident reports, monitored 24/7. It is an incident channel, not a bug bounty.
 
   </details>
-- [Barantum Bug Bounty](https://www.barantum.com/id/bug-bounty) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reward payout requires identity documents: KTP and NPWP for Indonesian citizens, passport for foreign nationals, plus email and bank account. New submissions are suspended from 2026-05-23 until further notice.
+- [Barantum Bug Bounty](https://www.barantum.com/id/bug-bounty) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reward payout requires identity documents: KTP and NPWP for Indonesian citizens, passport for foreign nationals, plus email and bank account. New submissions are suspended from 2026-05-23 until further notice.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bughunter@barantum.com`
+  - Contact: [bughunter@barantum.com](mailto:bughunter@barantum.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Barantum tidak akan mengambil tindakan hukum terhadap peneliti yang mematuhi aturan."
   - Reward: Paid bounty (CVSS 3.1 tiers: Critical Rp 5,000,000; High Rp 3,000,000; Medium Rp 1,000,000; Low Rp 500,000. Payout data required: Indonesian citizens KTP, NPWP, email, bank account; foreign nationals passport, email, bank account. Submissions are temporarily suspended from 2026-05-23 until further notice, so the program is currently not accepting new reports.)
@@ -2825,18 +2879,18 @@
   - Indonesian CRM, omnichannel chat, and cloud call-center platform bug bounty with published scope, exclusions, and CVSS-based cash tiers, plus an explicit no-legal-action promise for rule-compliant researchers. Classified passive because submissions are temporarily suspended from 2026-05-23 until further notice (reports filed before then are still processed); reclassify to active when intake reopens. Reports in Indonesian or English to bughunter@barantum.com; first valid reporter only.
 
   </details>
-- [Bibit](https://bibit.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bibit](https://bibit.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugs@bibit.id`
+  - Contact: [bugs@bibit.id](mailto:bugs@bibit.id)
   - Languages: ID/EN
   - Domains: `bibit.id`
   - Channels: email, security_txt
   - security.txt on bibit.id lists bugs@bibit.id as the security contact (same group as Stockbit). No public policy page or reward terms were found.
 
   </details>
-- [BRI](https://bri.co.id/en/-tidak-diclick/-/asset_publisher/G3x3P8wG7JRn/content/keamanan-data-dan-dana-nasabah-jadi-prioritas-utama-bri-perkuat-benteng-digital) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> local eligibility restrictions; see notes
+- [BRI](https://bri.co.id/en/-tidak-diclick/-/asset_publisher/G3x3P8wG7JRn/content/keamanan-data-dan-dana-nasabah-jadi-prioritas-utama-bri-perkuat-benteng-digital) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> local eligibility restrictions; see notes
   <details>
   <summary>Additional information</summary>
 
@@ -2846,113 +2900,113 @@
   - CISO certificate proven (25 May 2026); no public VDP page; ⚠️ banking; account-holder testing only.
 
   </details>
-- [BTN-CSIRT](https://www.btn.co.id/-/media/Files/ESG/Registrasi-CSIRT--RFC2350.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BTN-CSIRT](https://www.btn.co.id/-/media/Files/ESG/Registrasi-CSIRT--RFC2350.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@btn.co.id`
+  - Contact: [csirt@btn.co.id](mailto:csirt@btn.co.id)
   - Languages: ID
   - Domains: `btn.co.id`
   - Channels: email
   - BTN-CSIRT is the incident response team of Bank BTN. The RFC2350 document lists csirt@btn.co.id, +62 150286 and 24/7 numbers +62 822 9874 8166 and +62 817 115 333, with a PGP key. Handled incidents include web defacement, DDoS, malware and phishing. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [Bukalapak](https://bukalapak.github.io/bukabounty/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> local eligibility restrictions; see notes
+- [Bukalapak](https://bukalapak.github.io/bukabounty/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> local eligibility restrictions; see notes
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@bukalapak.com`
+  - Contact: [security@bukalapak.com](mailto:security@bukalapak.com)
   - Languages: ID
   - Domains: `bukalapak.github.io`
   - Channels: email
   - Bounty suspended; responsible disclosure to security@bukalapak.com still accepted; ⚠️ account-holder testing only.
 
   </details>
-- [CIRT Bankaltimtara](https://www.bankaltimtara.co.id/id/page/rfc-2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CIRT Bankaltimtara](https://www.bankaltimtara.co.id/id/page/rfc-2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cirt@bankaltimtara.co.id`
-  - Policy: https://wbs.bankaltimtara.co.id/api/media/file/halaman-rfc-2350-bankaltimtara-update-23nov23pdf.pdf
+  - Contact: [cirt@bankaltimtara.co.id](mailto:cirt@bankaltimtara.co.id)
+  - [Policy](https://wbs.bankaltimtara.co.id/api/media/file/halaman-rfc-2350-bankaltimtara-update-23nov23pdf.pdf)
   - Languages: ID
   - Domains: `bankaltimtara.co.id`
   - Channels: email
   - Bankaltimtara's CIRT publishes an RFC 2350 profile listing cirt@bankaltimtara.co.id and a 24/7 contact center for incident reports. No VDP or reward is offered.
 
   </details>
-- [CIRT Pertamina](https://cirt.pertamina.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CIRT Pertamina](https://cirt.pertamina.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec@pertamina.com`
-  - Policy: https://cirt.pertamina.com/rfc-2350/
+  - Contact: [infosec@pertamina.com](mailto:infosec@pertamina.com)
+  - [Policy](https://cirt.pertamina.com/rfc-2350/)
   - Languages: ID
   - Domains: `pertamina.com`
   - Channels: email
   - CIRT Pertamina is the cyber incident response team for Pertamina Group. Incident reports go to infosec@pertamina.com or 1500234; the RFC2350 profile is published at cirt.pertamina.com/rfc-2350/. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [CSIRT Bank Kalbar](https://www.bankkalbar.co.id/laporan/RFC%202350.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Bank Kalbar](https://www.bankkalbar.co.id/laporan/RFC%202350.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bankkalbar.co.id`
+  - Contact: [csirt@bankkalbar.co.id](mailto:csirt@bankkalbar.co.id)
   - Languages: ID
   - Domains: `bankkalbar.co.id`
   - Channels: email
   - CSIRT Bank Kalbar's RFC 2350 profile lists csirt@bankkalbar.co.id and phone lines for incident reports during business hours. No VDP or reward is offered.
 
   </details>
-- [CSIRT Blibli.com (PT Global Digital Niaga)](https://github.com/bliblidotcom/CSIRT-RFC2350/blob/main/Blibli-RFC2350.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Blibli.com (PT Global Digital Niaga)](https://github.com/bliblidotcom/CSIRT-RFC2350/blob/main/Blibli-RFC2350.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@gdn-commerce.com`
-  - PGP: https://github.com/bliblidotcom/CSIRT-RFC2350/blob/main/CSIRT-Blibli.pub
+  - Contact: [csirt@gdn-commerce.com](mailto:csirt@gdn-commerce.com)
+  - [PGP](https://github.com/bliblidotcom/CSIRT-RFC2350/blob/main/CSIRT-Blibli.pub)
   - Languages: ID/EN
   - Domains: `blibli.com`, `gdn-commerce.com`
   - Channels: email
   - Blibli's CSIRT publishes an RFC 2350 document on its official GitHub organization; incident reports go to csirt@gdn-commerce.com or +62 21 5088 1370 (24h). Constituents include PT Global Digital Niaga, PT Global Kassa Sejahtera, and PT Digital Otomotif Indonesia. No public VDP or rewards are described.
 
   </details>
-- [CSIRT Jalin (PT Jalin Pembayaran Nusantara)](https://static.jalin.co.id/csirt/Registrasi_CSIRT_-_Dokumen_Profil_%28RFC%202350%29_-_24_Okt_2024.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports must include a photo or scan of an identity card and incident evidence such as screenshots or log files.
+- [CSIRT Jalin (PT Jalin Pembayaran Nusantara)](https://static.jalin.co.id/csirt/Registrasi_CSIRT_-_Dokumen_Profil_%28RFC%202350%29_-_24_Okt_2024.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports must include a photo or scan of an identity card and incident evidence such as screenshots or log files.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `socteam@jalin.co.id`
+  - Contact: [socteam@jalin.co.id](mailto:socteam@jalin.co.id)
   - Languages: ID
   - Domains: `jalin.co.id`
   - Channels: email
   - CSIRT Jalin publishes an RFC 2350 profile with socteam@jalin.co.id and a 24/7 phone line. Reports must include an identity card scan and incident evidence.
 
   </details>
-- [Danamas](https://danamas.co.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Danamas](https://danamas.co.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cs@danamas.co.id`
+  - Contact: [cs@danamas.co.id](mailto:cs@danamas.co.id)
   - Languages: ID/EN
   - Domains: `danamas.co.id`
   - Channels: security_txt, email
   - RFC 9116 security.txt at danamas.co.id with Preferred-Languages id, en. The published contact is cs@danamas.co.id, a general customer-service address rather than a dedicated security mailbox; no policy or scope page is linked.
 
   </details>
-- [DANAREKSA-CSIRT](https://www.danareksa.co.id/wp-content/uploads/2025/06/rfc.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [DANAREKSA-CSIRT](https://www.danareksa.co.id/wp-content/uploads/2025/06/rfc.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@danareksa.co.id`
+  - Contact: [csirt@danareksa.co.id](mailto:csirt@danareksa.co.id)
   - Languages: ID
   - Domains: `danareksa.co.id`
   - Channels: email
   - DANAREKSA-CSIRT covers PT Danareksa, Danareksa Finance, Danareksa Capital and PPA; its RFC 2350 profile lists csirt@danareksa.co.id and 24/7 phone contacts. No VDP or reward is offered.
 
   </details>
-- [DANOVA](https://mydanova.com/keamanan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [DANOVA](https://mydanova.com/keamanan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `halo@mydanova.com`
+  - Contact: [halo@mydanova.com](mailto:halo@mydanova.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Kami tidak mengambil tindakan hukum terhadap peneliti keamanan yang bertindak dengan itikad baik sesuai panduan ini."
   - Languages: ID
@@ -2961,233 +3015,233 @@
   - Personal expense-tracking service (WhatsApp-based) security page with a responsible disclosure section: reports to halo@mydanova.com with subject Security Report, response commitment within 48 business hours, and an explicit promise not to take legal action against good-faith researchers. The page invites reporting but publishes no testing scope or testing rules, so it is classified passive. No reward stated.
 
   </details>
-- [Dealls (SejutaCita)](https://dealls.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Dealls (SejutaCita)](https://dealls.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sejutacita.id`
+  - Contact: [security@sejutacita.id](mailto:security@sejutacita.id)
   - Languages: ID/EN
   - Domains: `dealls.com`, `sejutacita.id`
   - Channels: security_txt, email
   - RFC 9116 security.txt at dealls.com pointing to security@sejutacita.id (PT Sejuta Cita Indonesia) with Preferred-Languages id, en. No policy, scope, or reward page is linked.
 
   </details>
-- [DFI Nusantara Vulnerability Disclosure](https://dfinusantara.co.id/terms-of-use/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [DFI Nusantara Vulnerability Disclosure](https://dfinusantara.co.id/terms-of-use/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerabilitydisclosures@dfinusantara.co.id`
+  - Contact: [vulnerabilitydisclosures@dfinusantara.co.id](mailto:vulnerabilitydisclosures@dfinusantara.co.id)
   - Languages: EN/ID
   - Domains: `dfinusantara.co.id`
   - Channels: email
   - Passive reporting channel: the terms invite reports of suspected vulnerabilities by email but expressly forbid exploiting, testing or using a suspected vulnerability. Also listed in do-not-test. Do not test.
 
   </details>
-- [GMEDIA-CSIRT (PT Media Sarana Data)](https://csirt.gmedia.id/id) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [GMEDIA-CSIRT (PT Media Sarana Data)](https://csirt.gmedia.id/id) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@gmedia.id`
-  - Policy: https://csirt.gmedia.id/documents/gmedia-rfc2350.pdf
+  - Contact: [csirt@gmedia.id](mailto:csirt@gmedia.id)
+  - [Policy](https://csirt.gmedia.id/documents/gmedia-rfc2350.pdf)
   - Languages: ID
   - Domains: `gmedia.id`
   - Channels: email
   - GMEDIA-CSIRT covers GMEDIA (PT Media Sarana Data), an internet and digital service provider. Report incidents by email to csirt@gmedia.id. The team is registered and coordinates with BSSN and publishes an RFC 2350 document.
 
   </details>
-- [HERMINA-CSIRT (Rumah Sakit Hermina)](https://csirt.herminahospitals.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reports must include the reporter's identity and position, a chronology, and at least one technical artifact (log, timestamp or screenshot); attachments are limited to 5 files, 10 MB each and 15 MB total.
+- [HERMINA-CSIRT (Rumah Sakit Hermina)](https://csirt.herminahospitals.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reports must include the reporter's identity and position, a chronology, and at least one technical artifact (log, timestamp or screenshot); attachments are limited to 5 files, 10 MB each and 15 MB total.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@herminahospitals.com`
+  - Contact: [csirt@herminahospitals.com](mailto:csirt@herminahospitals.com)
   - Languages: ID
   - Domains: `herminahospitals.com`
   - Channels: form, email
   - Hermina hospital group CSIRT. Intake through the web form on csirt.herminahospitals.com, email csirt@herminahospitals.com, or the 24/7 WhatsApp hotline 0851-2252-7575. Coordinates with BSSN, Kemenkes and Komdigi.
 
   </details>
-- [HK CSIRT (Hutama Karya)](https://csirt.hutamakarya.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [HK CSIRT (Hutama Karya)](https://csirt.hutamakarya.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@hutamakarya.com`
+  - Contact: [csirt@hutamakarya.com](mailto:csirt@hutamakarya.com)
   - Languages: ID
   - Domains: `hutamakarya.com`
   - Channels: email
   - HK CSIRT is the incident response team of PT Hutama Karya (Persero). Contact is csirt@hutamakarya.com and the site provides RFC2350, incident reporting and security guidance. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [INDODAX](https://help.indodax.com/hc/en-us/articles/7445321283737-Where-should-I-report-a-security-bug) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [INDODAX](https://help.indodax.com/hc/en-us/articles/7445321283737-Where-should-I-report-a-security-bug) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vdp@indodax.com`
+  - Contact: [vdp@indodax.com](mailto:vdp@indodax.com)
   - Languages: EN
   - Domains: `indodax.com`
   - Channels: email
   - INDODAX's official help center directs security researchers to email vdp@indodax.com. No public policy, scope, or reward details are published.
 
   </details>
-- [INTI-CSIRT](https://csirt.inti.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [INTI-CSIRT](https://csirt.inti.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@inti.co.id`
-  - Submission: https://csirt.inti.co.id/index.php/informasi-kontak/
+  - Contact: [csirt@inti.co.id](mailto:csirt@inti.co.id)
+  - [Submission](https://csirt.inti.co.id/index.php/informasi-kontak/)
   - Languages: ID
   - Domains: `inti.co.id`
   - Channels: email
   - INTI-CSIRT covers PT Industri Telekomunikasi Indonesia (Persero). Contact is csirt@inti.co.id or (+62-22) 5201501; incident reports can be sent by email and the site publishes RFC2350 and contact details. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [Jawa Pos](https://www.jawapos.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Jawa Pos](https://www.jawapos.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@jawapos.com`
-  - security.txt: https://www.jawapos.com/.well-known/security.txt
+  - Contact: [security@jawapos.com](mailto:security@jawapos.com)
+  - [security.txt](https://www.jawapos.com/.well-known/security.txt)
   - Languages: ID/EN
   - Domains: `jawapos.com`
   - Channels: email, security_txt
   - Media group Jawa Pos publishes an institutional security.txt with contact security@jawapos.com (valid until 2027-11-17). No public vulnerability disclosure policy or reward information was found; security.jawapos.com is a security news portal, not a reporting policy.
 
   </details>
-- [KSIG-CSIRT](https://csirt.ptksi.id/wp-content/uploads/2024/09/RFC-2350-CSIRT-KSIG.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KSIG-CSIRT](https://csirt.ptksi.id/wp-content/uploads/2024/09/RFC-2350-CSIRT-KSIG.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@ptksi.id`
+  - Contact: [csirt@ptksi.id](mailto:csirt@ptksi.id)
   - Languages: ID
   - Domains: `csirt.ptksi.id`
   - Channels: email
   - Constituency-oriented; passive findings.
 
   </details>
-- [Lippo Life Assurance](https://lippolife.co.id/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Lippo Life Assurance](https://lippolife.co.id/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@lippolife.co.id`
+  - Contact: [csirt@lippolife.co.id](mailto:csirt@lippolife.co.id)
   - Languages: ID
   - Domains: `lippolife.co.id`
   - Channels: email
   - Lippo Life Assurance runs a public CSIRT channel for incident reports from external researchers and the public; reports go to csirt@lippolife.co.id, with PGP encryption mentioned. No VDP or reward is offered.
 
   </details>
-- [Maubisa](https://maubisa.id/pusat-kepercayaan/keamanan-data) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Maubisa](https://maubisa.id/pusat-kepercayaan/keamanan-data) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@maubisa.id`
+  - Contact: [security@maubisa.id](mailto:security@maubisa.id)
   - Languages: ID
   - Domains: `maubisa.id`
   - Channels: email
   - Indonesian mentoring platform trust center page invites responsible reporting of potential vulnerabilities to security@maubisa.id, handled according to severity. No testing scope, testing rules, safe-harbor statement, or reward is published, so this is a passive reporting channel.
 
   </details>
-- [Pelindo-CSIRT](https://pelindo.co.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pelindo-CSIRT](https://pelindo.co.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@pelindo.co.id`
-  - Policy: https://csirt.pelindo.co.id/rfc2350/
+  - Contact: [csirt@pelindo.co.id](mailto:csirt@pelindo.co.id)
+  - [Policy](https://csirt.pelindo.co.id/rfc2350/)
   - Languages: ID/EN
   - Domains: `pelindo.co.id`
   - Channels: security_txt, email
   - Institutional security.txt on the Pelindo domain points to the Pelindo CSIRT. Contact is csirt@pelindo.co.id; the file lists a PGP key, a policy URL at csirt.pelindo.co.id/rfc2350/ and preferred languages Indonesian and English. No VDP terms or safe harbor statement appear in the security.txt.
 
   </details>
-- [PII-CSIRT / TRIS (Persatuan Insinyur Indonesia)](https://csirt.pii.or.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PII-CSIRT / TRIS (Persatuan Insinyur Indonesia)](https://csirt.pii.or.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@email.pii.or.id`
-  - security.txt: https://csirt.pii.or.id/.well-known/security.txt
+  - Contact: [csirt@email.pii.or.id](mailto:csirt@email.pii.or.id)
+  - [security.txt](https://csirt.pii.or.id/.well-known/security.txt)
   - Languages: ID
   - Domains: `pii.or.id`
   - Channels: email, security_txt
   - PII-CSIRT (TRIS) is the incident response team of Persatuan Insinyur Indonesia. Contact csirt@email.pii.or.id. The security.txt published on csirt.pii.or.id expires 2026-10-31 and should be renewed.
 
   </details>
-- [PLN Nusa Daya CSIRT](https://www.csirt.plnnusadaya.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PLN Nusa Daya CSIRT](https://www.csirt.plnnusadaya.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc@plnnusadaya.co.id`
+  - Contact: [soc@plnnusadaya.co.id](mailto:soc@plnnusadaya.co.id)
   - Languages: ID
   - Domains: `plnnusadaya.co.id`
   - Channels: email
   - PLNND-CSIRT is the incident response team of PT PLN Nusa Daya, a PLN subsidiary. Contact is soc@plnnusadaya.co.id. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [Pluang](https://pluang.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pluang](https://pluang.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pluang.com`
+  - Contact: [security@pluang.com](mailto:security@pluang.com)
   - Languages: ID/EN
   - Domains: `pluang.com`
   - Channels: email, security_txt
   - security.txt on pluang.com lists security@pluang.com as the security contact. No public policy page or reward terms were found. The file also contains text addressed to AI agents, which was ignored.
 
   </details>
-- [PP-CSIRT (PT PP)](https://csirt.ptpp.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PP-CSIRT (PT PP)](https://csirt.ptpp.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@ptpp.co.id`
+  - Contact: [csirt@ptpp.co.id](mailto:csirt@ptpp.co.id)
   - Languages: ID
   - Domains: `ptpp.co.id`
   - Channels: email
   - PP-CSIRT handles cyber incidents for PT PP (Persero) Tbk. Contact is csirt@ptpp.co.id and the site provides incident reporting, RFC2350 and security guidance. No public VDP, reward or safe harbor policy is published.
 
   </details>
-- [PT Platinum Network Indonesia](https://platinum.net.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PT Platinum Network Indonesia](https://platinum.net.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@platinum.net.id`
-  - security.txt: https://platinum.net.id/.well-known/security.txt
+  - Contact: [info@platinum.net.id](mailto:info@platinum.net.id)
+  - [security.txt](https://platinum.net.id/.well-known/security.txt)
   - Languages: ID/EN
   - Domains: `platinum.net.id`
   - Channels: email, security_txt
   - ISP and data center operator PT Platinum Network Indonesia publishes an institutional security.txt with contact info@platinum.net.id and a contact page. No separate VDP page or reward information was found.
 
   </details>
-- [SirMagic](https://sirmagic.id/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SirMagic](https://sirmagic.id/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sirmagic.id`
+  - Contact: [security@sirmagic.id](mailto:security@sirmagic.id)
   - Languages: ID
   - Domains: `sirmagic.id`
   - Channels: email
   - Indonesian point-of-sale software security page with a responsible disclosure section inviting vulnerability reports to security@sirmagic.id with a 48-hour response statement. No testing scope, testing rules, safe-harbor statement, or reward is published, so this is a passive reporting channel.
 
   </details>
-- [Telkom CSIRT](https://csirt.telkom.co.id/index) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Telkom CSIRT](https://csirt.telkom.co.id/index) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@telkom.co.id`
+  - Contact: [csirt@telkom.co.id](mailto:csirt@telkom.co.id)
   - Languages: ID
   - Domains: `telkom.co.id`
   - Channels: email
   - Telkom CSIRT is the incident response team of PT Telkom Indonesia. Contact is csirt@telkom.co.id, 021 30205885 or +62 811 106 776 21. No public VDP, reward or safe harbor policy is published on the CSIRT page.
 
   </details>
-- [Telkomsel-CSIRT](https://www.telkomsel.com/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Telkomsel-CSIRT](https://www.telkomsel.com/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@telkomsel.com`
+  - Contact: [csirt@telkomsel.com](mailto:csirt@telkomsel.com)
   - Languages: ID
   - Domains: `telkomsel.com`
   - Channels: email
   - Incidental findings only.
 
   </details>
-- [Tiket.com](https://www.tiket.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Tiket.com](https://www.tiket.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -3197,40 +3251,40 @@
   - Security contact file for PT Global Tiket Network at tiket.com; the only contact is a phone number (tel:+628041500878) with an expiry in August 2027. No email, policy page, scope, or reward information is published.
 
   </details>
-- [Tim Garda Siber BSB (Bank Sumsel Babel)](https://banksumselbabel.com/storage/Attachment/konten/16793692681923538192.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Tim Garda Siber BSB (Bank Sumsel Babel)](https://banksumselbabel.com/storage/Attachment/konten/16793692681923538192.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `garda.siber@banksumselbabel.com`
+  - Contact: [garda.siber@banksumselbabel.com](mailto:garda.siber@banksumselbabel.com)
   - Languages: ID
   - Domains: `banksumselbabel.com`
   - Channels: email
   - Bank Sumsel Babel's CSIRT, Tim Garda Siber BSB, publishes an RFC 2350 profile with garda.siber@banksumselbabel.com and a 24/7 phone extension for incident reports. No VDP or reward is offered.
 
   </details>
-- [Transjakarta-CSIRT (PT Transportasi Jakarta)](https://csirt.transjakarta.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Transjakarta-CSIRT (PT Transportasi Jakarta)](https://csirt.transjakarta.co.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@transjakarta.co.id`
+  - Contact: [csirt@transjakarta.co.id](mailto:csirt@transjakarta.co.id)
   - Languages: ID
   - Domains: `transjakarta.co.id`
   - Channels: email
   - Transjakarta-CSIRT handles incidents for PT Transportasi Jakarta (Transjakarta), registered with BSSN as 385/CSIRT.01.19/BSSN/07/2024. Report by email to csirt@transjakarta.co.id. An RFC 2350 profile and technical guides are published.
 
   </details>
-- [Triv](https://triv.co.id/en/home/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Triv](https://triv.co.id/en/home/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `help@triv.co.id`
+  - Contact: [help@triv.co.id](mailto:help@triv.co.id)
   - Languages: EN
   - Domains: `triv.co.id`
   - Channels: email
   - Triv's security page announces a 'Triv Bug Bounty Program' but publishes no policy, scope, or reward details; the only intake channel shown is help@triv.co.id. Reward terms are unknown.
 
   </details>
-- [UNJ - Universitas Negeri Jakarta](https://pustikom.unj.ac.id/layanan/sop-layanan/sop-7/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [UNJ - Universitas Negeri Jakarta](https://pustikom.unj.ac.id/layanan/sop-layanan/sop-7/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -3241,11 +3295,11 @@
   - SOP explicitly names security researchers; certificate in ~4 days.
 
   </details>
-- [Valyd](https://docs.valyd.id/docs/security-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Valyd](https://docs.valyd.id/docs/security-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@valyd.id`
+  - Contact: [security@valyd.id](mailto:security@valyd.id)
   - Languages: EN
   - Domains: `valyd.id`
   - Channels: email
@@ -3255,12 +3309,12 @@
 
 ## Universities & institutions (63)
 
-- [Akademi Penerbang Indonesia Banyuwangi](https://icpa-banyuwangi.ac.id/kebijakan-keamanan) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Akademi Penerbang Indonesia Banyuwangi](https://icpa-banyuwangi.ac.id/kebijakan-keamanan) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `tik@icpa-banyuwangi.ac.id`
-  - security.txt: https://icpa-banyuwangi.ac.id/.well-known/security.txt
+  - Contact: [tik@icpa-banyuwangi.ac.id](mailto:tik@icpa-banyuwangi.ac.id)
+  - [security.txt](https://icpa-banyuwangi.ac.id/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Kami menghargai laporan yang disampaikan dengan itikad baik (responsible disclosure) dan tidak akan mengambil tindakan hukum terhadap pelapor yang mematuhi kebijakan ini."
   - Languages: ID
@@ -3270,7 +3324,7 @@
 
   </details>
 
-- [AMIKOM Yogyakarta](https://csirt.amikom.ac.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [AMIKOM Yogyakarta](https://csirt.amikom.ac.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -3282,7 +3336,7 @@
 
   </details>
 
-- [Bina Nusantara Vulnerability Disclosure Program](https://vdp.apps.binus.edu/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reporters must keep findings confidential and may not publish without written permission; testing is limited to *.binus.ac.id and *.binus.edu and must avoid DoS, social engineering and destructive actions.
+- [Bina Nusantara Vulnerability Disclosure Program](https://vdp.apps.binus.edu/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reporters must keep findings confidential and may not publish without written permission; testing is limited to *.binus.ac.id and *.binus.edu and must avoid DoS, social engineering and destructive actions.
   <details>
   <summary>Additional information</summary>
 
@@ -3294,14 +3348,14 @@
 
   </details>
 
-- [CSIRT UNILA (Universitas Lampung)](https://csirt.unila.ac.id/kebijakan) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [CSIRT UNILA (Universitas Lampung)](https://csirt.unila.ac.id/kebijakan) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@unila.ac.id`
-  - Submission: https://csirt.unila.ac.id/lapor-kerentanan
-  - security.txt: https://csirt.unila.ac.id/.well-known/security.txt
-  - PGP: https://csirt.unila.ac.id/kunci-publik
+  - Contact: [csirt@unila.ac.id](mailto:csirt@unila.ac.id)
+  - [Submission](https://csirt.unila.ac.id/lapor-kerentanan)
+  - [security.txt](https://csirt.unila.ac.id/.well-known/security.txt)
+  - [PGP](https://csirt.unila.ac.id/kunci-publik)
   - Safe harbor: Explicit
   - Safe harbor quote: "kami tidak akan menempuh tindakan hukum atas aktivitas riset keamanan Anda, dan identitas Anda kami rahasiakan"
   - Recognition: Thank-you credit
@@ -3312,7 +3366,7 @@
 
   </details>
 
-- [IIB Darmajaya / DCSC](https://cysec.darmajaya.ac.id/lapor) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> reporter account registration required
+- [IIB Darmajaya / DCSC](https://cysec.darmajaya.ac.id/lapor) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> reporter account registration required
   <details>
   <summary>Additional information</summary>
 
@@ -3324,11 +3378,11 @@
 
   </details>
 
-- [STIKES Mutiara Mahakam Samarinda](https://stikesmm.ac.id/vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [STIKES Mutiara Mahakam Samarinda](https://stikesmm.ac.id/vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@stikesmm.ac.id`
+  - Contact: [security@stikesmm.ac.id](mailto:security@stikesmm.ac.id)
   - Safe harbor: Explicit
   - Safe harbor quote: "Selama Anda tidak mengeksploitasi kerentanan untuk keuntungan pribadi, Anda tidak akan ditindak."
   - Recognition: Hall of Fame
@@ -3339,12 +3393,12 @@
 
   </details>
 
-- [STMIK PPKIA Tarakanita Rahmawati](https://ppkia.ac.id/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [STMIK PPKIA Tarakanita Rahmawati](https://ppkia.ac.id/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `webmaster@ppkia.ac.id`
-  - security.txt: https://ppkia.ac.id/.well-known/security.txt
+  - Contact: [webmaster@ppkia.ac.id](mailto:webmaster@ppkia.ac.id)
+  - [security.txt](https://ppkia.ac.id/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not take legal action against researchers who report vulnerabilities ethically."
   - Recognition: Hall of Fame
@@ -3356,11 +3410,11 @@
 
   </details>
 
-- [UPTTIKK UNISRI Vulnerability Reporting (Universitas Slamet Riyadi)](https://tikk.unisri.ac.id/) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reporters are expected not to publish findings before validation and remediation are complete.
+- [UPTTIKK UNISRI Vulnerability Reporting (Universitas Slamet Riyadi)](https://tikk.unisri.ac.id/) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reporters are expected not to publish findings before validation and remediation are complete.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `upttikk@unisri.ac.id`
+  - Contact: [upttikk@unisri.ac.id](mailto:upttikk@unisri.ac.id)
   - Languages: ID
   - Domains: `unisri.ac.id`
   - Channels: form, email
@@ -3373,201 +3427,201 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- **BUDILUHUR CSIRT (Universitas Budi Luhur)** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- **BUDILUHUR CSIRT (Universitas Budi Luhur)** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@budiluhur.ac.id`
+  - Contact: [csirt@budiluhur.ac.id](mailto:csirt@budiluhur.ac.id)
   - Languages: ID
   - Domains: `budiluhur.ac.id`
   - Channels: email
   - Official CSIRT portal of Universitas Budi Luhur at csirt.budiluhur.ac.id, listed by ACAD-CSIRT as BSSN-registered (STR). The site; the intake email comes from the ACAD-CSIRT directory. Policy and safe harbor could not be read.
 
   </details>
-- [CSIRT I-Tech (STTI NIIT I-TECH)](https://csirt.i-tech.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT I-Tech (STTI NIIT I-TECH)](https://csirt.i-tech.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@i-tech.ac.id`
+  - Contact: [csirt@i-tech.ac.id](mailto:csirt@i-tech.ac.id)
   - Languages: ID
   - Domains: `i-tech.ac.id`
   - Channels: email, portal
   - College CSIRT incident-reporting channel. Passive channel.
 
   </details>
-- [CSIRT IAIN Parepare](https://csirt.iainpare.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT IAIN Parepare](https://csirt.iainpare.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@iainpare.ac.id`
+  - Contact: [csirt@iainpare.ac.id](mailto:csirt@iainpare.ac.id)
   - Languages: ID
   - Domains: `iainpare.ac.id`
   - Channels: form, email
   - CSIRT IAIN Parepare accepts incident and vulnerability reports through the form on its portal. The displayed email and phone are unfilled template placeholders, so the address comes from the ACAD-CSIRT directory. No safe harbor or reward is published.
 
   </details>
-- [CSIRT Politeknik Caltex Riau (UKM)](https://csirt.pcr.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Politeknik Caltex Riau (UKM)](https://csirt.pcr.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@pcr.ac.id`
+  - Contact: [csirt@pcr.ac.id](mailto:csirt@pcr.ac.id)
   - Languages: ID
   - Domains: `pcr.ac.id`
   - Channels: email
   - CSIRT PCR is a student cybersecurity unit (UKM) at Politeknik Caltex Riau, in the TTIS registration stage per ACAD-CSIRT. It is reachable at csirt@pcr.ac.id but offers no public incident intake form, policy, safe harbor or reward.
 
   </details>
-- [CSIRT UAD (Universitas Ahmad Dahlan)](https://csirt.uad.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT UAD (Universitas Ahmad Dahlan)](https://csirt.uad.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@uad.ac.id`
+  - Contact: [csirt@uad.ac.id](mailto:csirt@uad.ac.id)
   - Languages: ID
   - Domains: `uad.ac.id`
   - Channels: email, portal
   - University CSIRT incident-reporting channel with policy and complaint pages; PGP-signed email. Passive channel; policy covers incident types and data confidentiality only.
 
   </details>
-- [CSIRT UIN Salatiga (UPT TIPD)](https://tipd.uinsalatiga.ac.id/lapor-insiden/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT UIN Salatiga (UPT TIPD)](https://tipd.uinsalatiga.ac.id/lapor-insiden/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `tipd@uinsalatiga.ac.id`
+  - Contact: [tipd@uinsalatiga.ac.id](mailto:tipd@uinsalatiga.ac.id)
   - Languages: ID
   - Domains: `uinsalatiga.ac.id`
   - Channels: form, email
   - UPT TIPD UIN Salatiga operates a CSIRT incident report form with an emergency hotline (WhatsApp 0811-2885-0007) and email tipd@uinsalatiga.ac.id. The unit states ISO/IEC 27001-based security operations. No VDP policy, safe harbor or reward is published.
 
   </details>
-- [CSIRT UNDIP (Universitas Diponegoro)](https://csirt.undip.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT UNDIP (Universitas Diponegoro)](https://csirt.undip.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cyber@live.undip.ac.id`
+  - Contact: [cyber@live.undip.ac.id](mailto:cyber@live.undip.ac.id)
   - Languages: ID
   - Domains: `undip.ac.id`
   - Channels: email, portal
   - University CSIRT incident-reporting channel with published PGP key. Passive channel; no testing invitation.
 
   </details>
-- [CSIRT UNHAS (Universitas Hasanuddin)](https://csirt.unhas.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT UNHAS (Universitas Hasanuddin)](https://csirt.unhas.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@unhas.ac.id`
+  - Contact: [csirt@unhas.ac.id](mailto:csirt@unhas.ac.id)
   - Languages: ID
   - Domains: `unhas.ac.id`
   - Channels: email, portal
   - University CSIRT incident-reporting channel (email, phone, helpdesk portal, PGP key). Passive channel; no testing invitation.
 
   </details>
-- [CSIRT Universitas Bina Bangsa Getsempena (UBBG)](https://csirt.bbg.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Universitas Bina Bangsa Getsempena (UBBG)](https://csirt.bbg.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bbg.ac.id`
+  - Contact: [csirt@bbg.ac.id](mailto:csirt@bbg.ac.id)
   - Languages: ID
   - Domains: `bbg.ac.id`
   - Channels: form, email
   - CSIRT-UBBG serves Universitas Bina Bangsa Getsempena with incident handling, technical guidance and an Aduan Siber channel. Contact is csirt@bbg.ac.id. No VDP policy, safe harbor or reward is published.
 
   </details>
-- [CSIRT Universitas Bina Sarana Informatika (UBSI)](https://bsi.ac.id/layanan-non-akademik-csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Universitas Bina Sarana Informatika (UBSI)](https://bsi.ac.id/layanan-non-akademik-csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@bsi.ac.id`
+  - Contact: [csirt@bsi.ac.id](mailto:csirt@bsi.ac.id)
   - Languages: ID
   - Domains: `bsi.ac.id`
   - Channels: email
   - Universitas Bina Sarana Informatika publishes a CSIRT non-academic service page with incident contact by email at csirt@bsi.ac.id and a phone line. The csirt.bsi.ac.id subdomain redirects to the main university site. No VDP policy, safe harbor or reward is published.
 
   </details>
-- [CSIRT Universitas Darunnajah](https://csirt.darunnajah.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Universitas Darunnajah](https://csirt.darunnajah.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `incident@darunnajah.ac.id`
+  - Contact: [incident@darunnajah.ac.id](mailto:incident@darunnajah.ac.id)
   - Languages: ID
   - Domains: `darunnajah.ac.id`
   - Channels: email
   - University CSIRT with an email-based Vulnerability Disclosure Program for university systems (reports to csirt@darunnajah.ac.id or incident@darunnajah.ac.id). Published response SLA: critical under 2 hours. No safe harbor text or VDP scope published.
 
   </details>
-- [CSIRT Universitas Negeri Surabaya (UNESA)](https://csirt.unesa.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Universitas Negeri Surabaya (UNESA)](https://csirt.unesa.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@unesa.ac.id`
-  - Submission: https://csirt.unesa.ac.id/page/aduan-siber
+  - Contact: [csirt@unesa.ac.id](mailto:csirt@unesa.ac.id)
+  - [Submission](https://csirt.unesa.ac.id/page/aduan-siber)
   - Languages: ID
   - Domains: `unesa.ac.id`
   - Channels: form, email
   - CSIRT of Universitas Negeri Surabaya (UNESA), registered with BSSN. Incident reports go through the Aduan Siber form or email csirt@unesa.ac.id; the team also publishes security advisories and awareness material. No VDP policy, safe harbor or reward is published.
 
   </details>
-- **CSIRT Universitas Respati Indonesia (URINDO)** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- **CSIRT Universitas Respati Indonesia (URINDO)** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@urindo.ac.id`
+  - Contact: [csirt@urindo.ac.id](mailto:csirt@urindo.ac.id)
   - Languages: ID
   - Domains: `urindo.ac.id`
   - Channels: email
   - ACAD-CSIRT lists csirt.urindo.ac.id as the BSSN-registered (STR) CSIRT portal of Universitas Respati Indonesia, with csirt@urindo.ac.id. The portal; the email is the only confirmed channel.
 
   </details>
-- [CSIRT Universitas Sebelas Maret (UNS)](https://dtik.uns.ac.id/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Universitas Sebelas Maret (UNS)](https://dtik.uns.ac.id/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@mail.uns.ac.id`
-  - PGP: https://cdna.uns.ac.id/wp-content/uploads/sites/19/2026/11/Kunci_Publik_PGP_CSIRT_UNS.pdf
+  - Contact: [csirt@mail.uns.ac.id](mailto:csirt@mail.uns.ac.id)
+  - [PGP](https://cdna.uns.ac.id/wp-content/uploads/sites/19/2026/11/Kunci_Publik_PGP_CSIRT_UNS.pdf)
   - Languages: ID
   - Domains: `uns.ac.id`
   - Channels: email
   - CSIRT UNS, established by Rector's Decree 147/UN27/HK.02/2026, handles cyber incidents in the UNS environment. Reports are accepted by email at csirt@mail.uns.ac.id; an RFC 2350 profile and PGP public key are published. No safe harbor or reward is stated.
 
   </details>
-- [CSIRT Universitas Sriwijaya (CSIRT Unsri)](https://csirt.unsri.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> The incident portal requires a registered account (open registration); reports can also be sent by email to csirt@unsri.ac.id.
+- [CSIRT Universitas Sriwijaya (CSIRT Unsri)](https://csirt.unsri.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> The incident portal requires a registered account (open registration); reports can also be sent by email to csirt@unsri.ac.id.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@unsri.ac.id`
-  - Submission: https://csirt.unsri.ac.id/user/pengaduan_baru.php
+  - Contact: [csirt@unsri.ac.id](mailto:csirt@unsri.ac.id)
+  - [Submission](https://csirt.unsri.ac.id/user/pengaduan_baru.php)
   - Languages: ID
   - Domains: `unsri.ac.id`, `csirt.unsri.ac.id`
   - Channels: portal, email
   - CSIRT Unsri in Indralaya, South Sumatra, is the 'Portal resmi CSIRT Universitas Sriwijaya untuk pengaduan insiden keamanan siber, informasi terbaru, dan dokumen panduan'. It publishes announcements and articles, and the report flow is a registered-user portal plus csirt@unsri.ac.id. No safe-harbor statement or reward is published.
 
   </details>
-- [CSIRT UNRAM (Universitas Mataram)](https://csirt.unram.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT UNRAM (Universitas Mataram)](https://csirt.unram.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@unram.ac.id`
+  - Contact: [csirt@unram.ac.id](mailto:csirt@unram.ac.id)
   - Languages: ID
   - Domains: `unram.ac.id`
   - Channels: email, portal
   - University CSIRT that explicitly accepts vulnerability reports with validation, remediation recommendations, and responsible disclosure for UNRAM IT systems. No safe harbor text found.
 
   </details>
-- [CSIRT UNTAR (Universitas Tarumanagara)](https://csirt.untar.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT UNTAR (Universitas Tarumanagara)](https://csirt.untar.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@untar.ac.id`
+  - Contact: [csirt@untar.ac.id](mailto:csirt@untar.ac.id)
   - Languages: ID
   - Domains: `untar.ac.id`
   - Channels: email, portal
   - University CSIRT incident-reporting channel (report page, RFC 2350, PGP key, helpdesk). Passive channel.
 
   </details>
-- [CSIRT UNY (Universitas Negeri Yogyakarta)](https://csirt.uny.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> complaint form requires UNY student or employee identity proof
+- [CSIRT UNY (Universitas Negeri Yogyakarta)](https://csirt.uny.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> complaint form requires UNY student or employee identity proof
   <details>
   <summary>Additional information</summary>
 
-  - Hall of Fame: https://csirt.uny.ac.id/our-heroes
+  - [Hall of Fame](https://csirt.uny.ac.id/our-heroes)
   - Recognition: Appreciation letter, Hall of Fame
   - Languages: ID
   - Domains: `uny.ac.id`
@@ -3575,29 +3629,29 @@
   - University CSIRT complaint form with an Our Heroes credit page (name plus appreciation letter number; anonymous reports allowed). The policy explicitly does not permit penetration attempts or vulnerability exploitation, so this is a passive reporting channel, not a VDP. The form requires UNY identity proof (student or employee card)
 
   </details>
-- [CSIRT UTA'45 Jakarta (Universitas 17 Agustus 1945 Jakarta)](https://www.uta45jakarta.ac.id/csirt-uta45-jakarta/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports must attach an ID card photo or scan; vulnerability handling is limited to system owners.
+- [CSIRT UTA'45 Jakarta (Universitas 17 Agustus 1945 Jakarta)](https://www.uta45jakarta.ac.id/csirt-uta45-jakarta/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports must attach an ID card photo or scan; vulnerability handling is limited to system owners.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@uta45jakarta.ac.id`
+  - Contact: [info@uta45jakarta.ac.id](mailto:info@uta45jakarta.ac.id)
   - Languages: ID
   - Domains: `uta45jakarta.ac.id`
   - Channels: email, portal
   - University CSIRT (RFC 2350 v1.2, 22 September 2025) accepting incident reports by email for the UTA'45 Jakarta academic community. Incident reports must attach an ID card photo or scan plus evidence; vulnerability handling is limited to system owners, so this is not a target for external vulnerability testing. No safe harbor or reporter recognition published.
 
   </details>
-- [CSIRT-UNM (Universitas Nusa Mandiri)](https://csirt.nusamandiri.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT-UNM (Universitas Nusa Mandiri)](https://csirt.nusamandiri.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@nusamandiri.ac.id`
+  - Contact: [csirt@nusamandiri.ac.id](mailto:csirt@nusamandiri.ac.id)
   - Languages: ID
   - Domains: `nusamandiri.ac.id`
   - Channels: email, portal
   - University CSIRT with incident web form (malware, phishing, data leak, DDoS). Passive channel.
 
   </details>
-- [IAINCURUP-CSIRT (IAIN Curup)](https://tipd.iaincurup.ac.id/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> vulnerability reports only followed up for system owners
+- [IAINCURUP-CSIRT (IAIN Curup)](https://tipd.iaincurup.ac.id/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> vulnerability reports only followed up for system owners
   <details>
   <summary>Additional information</summary>
 
@@ -3607,58 +3661,58 @@
   - Institute CSIRT incident-reporting channel (WhatsApp contacts, RFC 2350 PDF). Vulnerability handling is restricted: reports are only followed up when the reporter owns the electronic system. Passive channel.
 
   </details>
-- [IKMI-CSIRT (STMIK IKMI Cirebon)](https://acad-csirt.ikmi.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [IKMI-CSIRT (STMIK IKMI Cirebon)](https://acad-csirt.ikmi.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ikmi.csirt@gmail.com`
+  - Contact: [ikmi.csirt@gmail.com](mailto:ikmi.csirt@gmail.com)
   - Languages: ID
   - Domains: `ikmi.ac.id`
   - Channels: email, portal
   - College CSIRT incident-reporting channel with complaint form. Passive channel.
 
   </details>
-- [Institut Seni Indonesia Yogyakarta CSIRT](https://upatik.isi.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Institut Seni Indonesia Yogyakarta CSIRT](https://upatik.isi.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `tik@isi.ac.id`
+  - Contact: [tik@isi.ac.id](mailto:tik@isi.ac.id)
   - Languages: ID
   - Domains: `isi.ac.id`
   - Channels: email
   - UPA TIK ISI Yogyakarta states that its campus systems are protected around the clock by the BSSN-registered ISI-CSIRT team and links a cyber incident report channel (Lapor Insiden Siber CSIRT) from its official page. The official contact page lists tik@isi.ac.id. The report link target could not be extracted because the page is script-rendered, so the safe harbor status is unknown.
 
   </details>
-- [Institut Teknologi Sumatera CSIRT](https://el.itera.ac.id/artikel/itera-resmikan-csirt-perkuat-ketahanan-siber-kampus-di-era-transformasi-digital-kTgt85) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> CSIRT services are framed for the ITERA academic community.
+- [Institut Teknologi Sumatera CSIRT](https://el.itera.ac.id/artikel/itera-resmikan-csirt-perkuat-ketahanan-siber-kampus-di-era-transformasi-digital-kTgt85) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> CSIRT services are framed for the ITERA academic community.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `tik@itera.ac.id`
+  - Contact: [tik@itera.ac.id](mailto:tik@itera.ac.id)
   - Languages: ID
   - Domains: `itera.ac.id`
   - Channels: email
   - Institut Teknologi Sumatera inaugurated CSIRT ITERA on 14 October 2026 under UPA TIK. The team handles phishing, credential theft, malware and ransomware, network intrusion, data leaks and service disruption, including detection, mitigation, forensics and reporting coordination. No dedicated public reporting form or CSIRT email is published yet; contact runs through UPA TIK at tik@itera.ac.id. No testing invitation, safe harbor or reward is published.
 
   </details>
-- [ITNY-CSIRT (Institut Teknologi Nasional Yogyakarta)](https://csirt.itny.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ITNY-CSIRT (Institut Teknologi Nasional Yogyakarta)](https://csirt.itny.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@itny.ac.id`
-  - Policy: https://csirt.itny.ac.id/wp-content/uploads/2023/08/RFC2350.pdf
-  - Submission: https://csirt.itny.ac.id/pengaduan/
+  - Contact: [csirt@itny.ac.id](mailto:csirt@itny.ac.id)
+  - [Policy](https://csirt.itny.ac.id/wp-content/uploads/2023/08/RFC2350.pdf)
+  - [Submission](https://csirt.itny.ac.id/pengaduan/)
   - Languages: ID
   - Domains: `itny.ac.id`
   - Channels: form, email
   - ITNY-CSIRT is the CSIRT of Institut Teknologi Nasional Yogyakarta. The site publishes an RFC 2350 profile, service guidance and a Pengaduan page; the ACAD-CSIRT directory lists csirt@itny.ac.id. No safe harbor statement or reward is published.
 
   </details>
-- [ITS](https://www.its.ac.id/dptsi/keamanan-siber/rfc2350-csirt-its/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [ITS](https://www.its.ac.id/dptsi/keamanan-siber/rfc2350-csirt-its/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@its.ac.id`
-  - Submission: https://servicedesk.its.ac.id/
+  - Contact: [csirt@its.ac.id](mailto:csirt@its.ac.id)
+  - [Submission](https://servicedesk.its.ac.id/)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `its.ac.id`
@@ -3666,51 +3720,51 @@
   - Official RFC 2350 CSIRT page (DPTSI ITS, v1.0 2 May 2024; PDF: https://www.its.ac.id/dptsi/wp-content/uploads/sites/8/2024/05/RFC2350_CSIRT_ITS.pdf): vulnerability handling for ITS work units on request; incident reporting requires an ID-card attachment; no public safe harbor or testing permission; passive findings only. Certificate proven in practice (2 Oct 2026); campus-oriented SOP; write as an independent researcher.
 
   </details>
-- [PNJ-CSIRT (Politeknik Negeri Jakarta)](https://csirt.pnj.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PNJ-CSIRT (Politeknik Negeri Jakarta)](https://csirt.pnj.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@pnj.ac.id`
+  - Contact: [csirt@pnj.ac.id](mailto:csirt@pnj.ac.id)
   - Languages: ID
   - Domains: `pnj.ac.id`
   - Channels: email, portal
   - Polytechnic CSIRT incident-reporting channel (email, ticketing portal, PGP key; RFC 2350 published). Constituents are PNJ civitas academica; external reports accepted by email. Passive channel.
 
   </details>
-- [PRASMUL-CSIRT (Universitas Prasetiya Mulya)](https://csirt.prasetiyamulya.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PRASMUL-CSIRT (Universitas Prasetiya Mulya)](https://csirt.prasetiyamulya.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@prasetiyamulya.ac.id`
+  - Contact: [csirt@prasetiyamulya.ac.id](mailto:csirt@prasetiyamulya.ac.id)
   - Languages: ID
   - Domains: `prasetiyamulya.ac.id`
   - Channels: email, portal
   - University CSIRT incident-reporting channel (report page and RFC 2350). Passive channel.
 
   </details>
-- [SMTI Pontianak CSIRT (SMK SMTI Pontianak)](https://smtipontianak.sch.id/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SMTI Pontianak CSIRT (SMK SMTI Pontianak)](https://smtipontianak.sch.id/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `admin@smtipontianak.sch.id`
+  - Contact: [admin@smtipontianak.sch.id](mailto:admin@smtipontianak.sch.id)
   - Languages: ID
   - Domains: `smtipontianak.sch.id`
   - Channels: email, form
   - CSIRT of SMK SMTI Pontianak, a vocational high school under the Ministry of Industry, coordinated with Kemenperin-CSIRT and BSSN. Incident reports go to admin@smtipontianak.sch.id or the school whistleblowing channel. No VDP policy, safe harbor or reward is published.
 
   </details>
-- [STPN CSIRT (Sekolah Tinggi Pertanahan Nasional)](https://stpn.ac.id/teknologi-informasi-dan-komunikasi/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [STPN CSIRT (Sekolah Tinggi Pertanahan Nasional)](https://stpn.ac.id/teknologi-informasi-dan-komunikasi/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@stpn.ac.id`
+  - Contact: [csirt@stpn.ac.id](mailto:csirt@stpn.ac.id)
   - Languages: ID
   - Domains: `stpn.ac.id`
   - Channels: email
   - STPN CSIRT is the cyber incident response team of Politeknik Agraria STPN, listed by ACAD-CSIRT as BSSN-registered (STR). The official page describes its detection, analysis and response roles but exposes no public contact address; csirt@stpn.ac.id comes from the ACAD-CSIRT directory.
 
   </details>
-- [Telkom University](https://telkomuniversity.ac.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Telkom University](https://telkomuniversity.ac.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -3721,34 +3775,34 @@
   - Appreciation appears granted in practice.
 
   </details>
-- [TTIS MIU Guard (UIN Maulana Malik Ibrahim Malang)](https://ttis.uin-malang.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TTIS MIU Guard (UIN Maulana Malik Ibrahim Malang)](https://ttis.uin-malang.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@uin-malang.ac.id`
+  - Contact: [info@uin-malang.ac.id](mailto:info@uin-malang.ac.id)
   - Languages: ID
   - Domains: `uin-malang.ac.id`
   - Channels: email, portal
   - University incident response team with RFC 2350 in Indonesian and English and a PGP key. Passive channel.
 
   </details>
-- [TTIS Politeknik Sahid](https://ttis.polteksahid.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TTIS Politeknik Sahid](https://ttis.polteksahid.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ttis@poltksahid.ac.id`
+  - Contact: [ttis@poltksahid.ac.id](mailto:ttis@poltksahid.ac.id)
   - Languages: ID
   - Domains: `polteksahid.ac.id`
   - Channels: email, portal
   - Polytechnic incident response team contact page (email as published: ttis@poltksahid.ac.id). Passive channel.
 
   </details>
-- [UAJY](https://ksi.uajy.ac.id/selamat-datang/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [UAJY](https://ksi.uajy.ac.id/selamat-datang/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ksi@uajy.ac.id`
-  - Submission: https://ksi.uajy.ac.id/helpdesk/view.php
+  - Contact: [ksi@uajy.ac.id](mailto:ksi@uajy.ac.id)
+  - [Submission](https://ksi.uajy.ac.id/helpdesk/view.php)
   - Recognition: Certificate
   - Languages: ID
   - Domains: `ksi.uajy.ac.id`
@@ -3756,7 +3810,7 @@
   - No public CSIRT program page confirmed. The Information Systems Office (KSI) is the official IT unit and is proven to receive bug reports (5 Oct 2026) answered with CSIRT UAJY certificates (30 Sep, 6 & 26 Oct, 10 Nov 2026) plus souvenirs. csirt.uajy.ac.id resolves but its contents are unverified; if it holds an official CSIRT page, this returns to the VDP section. Ask permission first.
 
   </details>
-- [UBP Karawang](https://ubpkarawang.ac.id/tangkal-serangan-siber-ubp-karawang-bentuk-computer-security-incident-response-team/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [UBP Karawang](https://ubpkarawang.ac.id/tangkal-serangan-siber-ubp-karawang-bentuk-computer-security-incident-response-team/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -3767,19 +3821,19 @@
   - Official university article (15 Feb 2023) announces a CSIRT formed with BSSN and incident reporting via csirt.ubpkarawang.ac.id, but that subdomain does not resolve on 2026-12-08 (NXDOMAIN), so the live reporting channel needs re-verification.
 
   </details>
-- [UDN-CSIRT (Universitas Dian Nuswantoro)](https://csirt.dinus.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UDN-CSIRT (Universitas Dian Nuswantoro)](https://csirt.dinus.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@dinus.id`
-  - PGP: https://csirt.dinus.ac.id/files/UDN-CSIRT-PubKey.asc
+  - Contact: [csirt@dinus.id](mailto:csirt@dinus.id)
+  - [PGP](https://csirt.dinus.ac.id/files/UDN-CSIRT-PubKey.asc)
   - Languages: ID
   - Domains: `dinus.ac.id`
   - Channels: email, form
   - University CSIRT accepting incident reports by email and web form for the university community, with a PGP key published in its official document. No vulnerability disclosure policy, safe harbor, or reporter recognition published.
 
   </details>
-- [UGM](https://csirt.ugm.ac.id/layanan/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UGM](https://csirt.ugm.ac.id/layanan/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -3789,98 +3843,98 @@
   - Legitimate channel (vulnerability service, PGP, WhatsApp helpdesk); campus-oriented, no recognition proven; long-term prestige target.
 
   </details>
-- [UII](https://bsi.uii.ac.id/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UII](https://bsi.uii.ac.id/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@uii.ac.id`
+  - Contact: [abuse@uii.ac.id](mailto:abuse@uii.ac.id)
   - Languages: ID
   - Domains: `bsi.uii.ac.id`
   - Channels: email
   - BSSN-registered CSIRT; public report page unconfirmed; permission first.
 
   </details>
-- [UIN Kiai Haji Achmad Siddiq Jember TIPD](https://tipd.uinkhas.ac.id/page/detail/profil-tipd) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reporting guidance is addressed to the university academic community (sivitas akademika); the TIPD helpdesk serves the campus community.
+- [UIN Kiai Haji Achmad Siddiq Jember TIPD](https://tipd.uinkhas.ac.id/page/detail/profil-tipd) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reporting guidance is addressed to the university academic community (sivitas akademika); the TIPD helpdesk serves the campus community.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `upt.tipd@uinkhas.ac.id`
-  - Policy: https://tipd.uinkhas.ac.id/news/tim-tipd-uin-khas-jember-tangkal-serangan-ddos-server-kampus-kembali-normal
+  - Contact: [upt.tipd@uinkhas.ac.id](mailto:upt.tipd@uinkhas.ac.id)
+  - [Policy](https://tipd.uinkhas.ac.id/news/tim-tipd-uin-khas-jember-tangkal-serangan-ddos-server-kampus-kembali-normal)
   - Languages: ID
   - Domains: `uinkhas.ac.id`
   - Channels: email
   - The UPT TIPD of UIN Kiai Haji Achmad Siddiq Jember includes a Cyber Security Division that handles cyber incidents. After mitigating a DDoS attack on 4 November 2025, TIPD instructed the academic community to report disturbance symptoms through official TIPD channels (email or helpdesk) with the time of occurrence and a screenshot where possible. Contact: upt.tipd@uinkhas.ac.id. No testing invitation, safe harbor or reward is published.
 
   </details>
-- [UIN Sunan Gunung Djati Bandung CSIRT](https://csirt.uinsgd.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Vulnerability handling is limited to the owner of the electronic system. The official services page states that if the reporter is not the system owner, the vulnerability report cannot be handled.
+- [UIN Sunan Gunung Djati Bandung CSIRT](https://csirt.uinsgd.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Vulnerability handling is limited to the owner of the electronic system. The official services page states that if the reporter is not the system owner, the vulnerability report cannot be handled.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ptipd@uinsgd.ac.id`
-  - Policy: https://csirt.uinsgd.ac.id/layanan/
+  - Contact: [ptipd@uinsgd.ac.id](mailto:ptipd@uinsgd.ac.id)
+  - [Policy](https://csirt.uinsgd.ac.id/layanan/)
   - Languages: ID
   - Domains: `uinsgd.ac.id`
   - Channels: email
   - UINSGD-CSIRT, part of the university IT unit PTIPD, handles cyber security warnings and incident response for the academic community of UIN Sunan Gunung Djati Bandung. Its vulnerability handling service only accepts reports from the owner of the affected system. No testing invitation, safe harbor or reward is published. Contact via PTIPD at ptipd@uinsgd.ac.id.
 
   </details>
-- [UINSAIZU-CSIRT (UIN Prof. K.H. Saifuddin Zuhri Purwokerto)](https://tipd.uinsaizu.ac.id/home/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reports through the UPT TIPD complaint form require a real identity (ID card, student number NIM or staff number NIP).
+- [UINSAIZU-CSIRT (UIN Prof. K.H. Saifuddin Zuhri Purwokerto)](https://tipd.uinsaizu.ac.id/home/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reports through the UPT TIPD complaint form require a real identity (ID card, student number NIM or staff number NIP).
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@uinsaizu.ac.id`
+  - Contact: [csirt@uinsaizu.ac.id](mailto:csirt@uinsaizu.ac.id)
   - Languages: ID
   - Domains: `uinsaizu.ac.id`
   - Channels: form, email
   - UINSAIZU-CSIRT is the incident response team of UIN Prof. K.H. Saifuddin Zuhri Purwokerto, managed by UPT TIPD. The CSIRT page describes incident handling, forensics, advisories and proactive services; reports go through the UPT TIPD complaint form or csirt@uinsaizu.ac.id. No public VDP policy, safe harbor or reward was found.
 
   </details>
-- [UINSI-CSIRT (UIN Sultan Aji Muhammad Idris Samarinda)](https://tipd.uinsi.ac.id/computer-security-incident-response-team-csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Incident reports must attach an ID card photo or scan.
+- [UINSI-CSIRT (UIN Sultan Aji Muhammad Idris Samarinda)](https://tipd.uinsi.ac.id/computer-security-incident-response-team-csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Incident reports must attach an ID card photo or scan.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@uinsi.ac.id`
+  - Contact: [csirt@uinsi.ac.id](mailto:csirt@uinsi.ac.id)
   - Languages: ID
   - Domains: `uinsi.ac.id`
   - Channels: email, portal
   - University CSIRT incident-reporting channel for all UINSI work units; reports include ID scan and evidence. Passive channel.
 
   </details>
-- [UKSW-CSIRT (Universitas Kristen Satya Wacana)](https://p3mi.uksw.edu/pages/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UKSW-CSIRT (Universitas Kristen Satya Wacana)](https://p3mi.uksw.edu/pages/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@uksw.edu`
+  - Contact: [csirt@uksw.edu](mailto:csirt@uksw.edu)
   - Languages: ID
   - Domains: `uksw.edu`
   - Channels: email
   - UKSW-CSIRT is the CSIRT of Universitas Kristen Satya Wacana under its Directorate of Security, Order and Cyber Data, cooperating with BSSN. Reports go to csirt@uksw.edu; RFC 2350 and a PGP key are available. ACAD-CSIRT also lists csirt@uksw.ac.id. No VDP policy, safe harbor or reward is stated.
 
   </details>
-- [UMMETRO-CSIRT (Universitas Muhammadiyah Metro)](https://csirt.ummetro.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reports must include a photo or scan of an identity card and incident evidence.
+- [UMMETRO-CSIRT (Universitas Muhammadiyah Metro)](https://csirt.ummetro.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reports must include a photo or scan of an identity card and incident evidence.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@ummetro.ac.id`
+  - Contact: [csirt@ummetro.ac.id](mailto:csirt@ummetro.ac.id)
   - Languages: ID/EN
   - Domains: `ummetro.ac.id`
   - Channels: email
   - UMMETRO-CSIRT is the CSIRT of Universitas Muhammadiyah Metro. Incident reports are sent to csirt@ummetro.ac.id with an ID card scan and evidence; PGP encryption and an RFC 2350 profile are available. No VDP policy, safe harbor or reward is stated.
 
   </details>
-- [UMY](https://csirt.umy.ac.id) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> services for the UMY constituency
+- [UMY](https://csirt.umy.ac.id) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> services for the UMY constituency
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@umy.ac.id`
-  - Submission: https://csirt.umy.ac.id/pengaduan/
+  - Contact: [csirt@umy.ac.id](mailto:csirt@umy.ac.id)
+  - [Submission](https://csirt.umy.ac.id/pengaduan/)
   - Languages: ID
   - Domains: `csirt.umy.ac.id`
   - Channels: email
   - Passive university CSIRT. Reporting via email csirt@umy.ac.id, phone +62 274 387656 ext. 164, or WhatsApp chat. No vulnerability disclosure policy, safe harbor text, or reporter recognition found on the site; services target incidents within the UMY constituency.
 
   </details>
-- [UNIKU-CSIRT (Universitas Kuningan)](https://csirt.uniku.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> incident reports require an ID card scan
+- [UNIKU-CSIRT (Universitas Kuningan)](https://csirt.uniku.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> incident reports require an ID card scan
   <details>
   <summary>Additional information</summary>
 
@@ -3890,7 +3944,7 @@
   - University CSIRT incident-reporting channel; incident reports require an ID card scan and evidence. Passive channel.
 
   </details>
-- [Universitas Indonesia CSIRT](https://dtd.ui.ac.id/ui-csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universitas Indonesia CSIRT](https://dtd.ui.ac.id/ui-csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -3900,52 +3954,52 @@
   - CSIRT reporting channel for University of Indonesia digital ecosystem.
 
   </details>
-- [Universitas Jember UPA TIK](https://tik.unej.ac.id/syarat-dan-ketentuan-penggunaan/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> The reporting duty applies to users of University of Jember services; institutional email accounts are issued to the academic community.
+- [Universitas Jember UPA TIK](https://tik.unej.ac.id/syarat-dan-ketentuan-penggunaan/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> The reporting duty applies to users of University of Jember services; institutional email accounts are issued to the academic community.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `upttik@unej.ac.id`
+  - Contact: [upttik@unej.ac.id](mailto:upttik@unej.ac.id)
   - Languages: ID/EN
   - Domains: `unej.ac.id`
   - Channels: email
   - UPA TIK Universitas Jember runs a CSIRT team with published incident-handling SOPs. Its terms of use (updated 14 April 2025) require users to report indications or occurrences of security incidents through official channels and give upttik@unej.ac.id for cyber incident reporting. Misuse may face administrative or legal sanctions; no safe harbor, testing invitation or reward is published. Note: Universitas Jember also appears in the do-not-test list.
 
   </details>
-- [Universitas Kristen Maranatha CSIRT](https://csirt.maranatha.edu/en/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universitas Kristen Maranatha CSIRT](https://csirt.maranatha.edu/en/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@maranatha.edu`
-  - Policy: https://csirt.maranatha.edu/dokumen/rfc2350.pdf
+  - Contact: [csirt@maranatha.edu](mailto:csirt@maranatha.edu)
+  - [Policy](https://csirt.maranatha.edu/dokumen/rfc2350.pdf)
   - Languages: ID/EN
   - Domains: `maranatha.edu`
   - Channels: email
   - UK Maranatha-CSIRT is the university incident response team (BSSN-registered, RFC 2350 v1.1 dated 21 March 2023). It receives, reviews and responds to cyber security incident reports for the internal and external environment of Maranatha Christian University. Reports by email to csirt@maranatha.edu, Monday to Friday 08:00-16:00 WIB. No testing invitation, safe harbor or reward is published.
 
   </details>
-- [Universitas Muslim Indonesia](https://umi.ac.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universitas Muslim Indonesia](https://umi.ac.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@umi.ac.id`
+  - Contact: [info@umi.ac.id](mailto:info@umi.ac.id)
   - Languages: ID/EN
   - Domains: `umi.ac.id`
   - Channels: email, security_txt
   - Universitas Muslim Indonesia (Makassar) publishes a security.txt titled as its vulnerability reporting policy. It asks reporters to report security flaws responsibly and not to test denial of service or brute force, with contact info@umi.ac.id and preferred languages Indonesian and English (expires 2027-11-06). No scope definition, safe harbor or reward is published.
 
   </details>
-- [Universitas Papua UPA TIK](https://unipa.ac.id/himbauan-keamanan-siber-audit-dan-peningkatan-keamanan-situs-web-di-lingkungan-universitas-papua/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> The incident coordination channel is addressed to IT managers, subdomain web admins and information system managers within Universitas Papua.
+- [Universitas Papua UPA TIK](https://unipa.ac.id/himbauan-keamanan-siber-audit-dan-peningkatan-keamanan-situs-web-di-lingkungan-universitas-papua/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> The incident coordination channel is addressed to IT managers, subdomain web admins and information system managers within Universitas Papua.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `upt.tik@unipa.ac.id`
+  - Contact: [upt.tik@unipa.ac.id](mailto:upt.tik@unipa.ac.id)
   - Languages: ID
   - Domains: `unipa.ac.id`
   - Channels: email
   - UPA TIK Universitas Papua issued a cyber security advisory on 6 November 2026 urging all subdomain managers to audit and update their systems. Unit managers who find indications of hacking on their unit websites are told to coordinate with the UPA TIK team through its help email. No testing invitation, safe harbor or reward is published.
 
   </details>
-- [Universitas Teknokrat Indonesia](http://csirt.teknokrat.ac.id/our-heroes/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Universitas Teknokrat Indonesia](http://csirt.teknokrat.ac.id/our-heroes/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -3956,18 +4010,18 @@
   - CSIRT site unreachable on 2026-12-08: expired TLS certificate on HTTPS and a suspended-account page over HTTP, so the Our Heroes Hall of Fame and reporting channel could not be re-verified.
 
   </details>
-- [UNNES CSIRT (Universitas Negeri Semarang)](https://unnes.ac.id/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UNNES CSIRT (Universitas Negeri Semarang)](https://unnes.ac.id/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@mail.unnes.ac.id`
+  - Contact: [csirt@mail.unnes.ac.id](mailto:csirt@mail.unnes.ac.id)
   - Languages: ID
   - Domains: `unnes.ac.id`
   - Channels: email
   - UNNES CSIRT in Semarang provides cyber threat monitoring, incident response and recovery, advisories and technical assistance. The page invites bug and vulnerability reports at csirt@mail.unnes.ac.id ('Send your Bug/Vulnerability Report here'). No eligibility limit, safe-harbor statement or reward is stated.
 
   </details>
-- [UNTAG Semarang](https://untagsmg.ac.id/index.php/layanan-publik/akreditasi-ban-pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="">
+- [UNTAG Semarang](https://untagsmg.ac.id/index.php/layanan-publik/akreditasi-ban-pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -3978,12 +4032,12 @@
   - No CSIRT page, security.txt, or dedicated security email found on untagsmg.ac.id. Rector-signed appreciation certificates No. 16/17/18/BPDIT/X/2026 (29-30 Oct & 5 Nov 2026) prove vulnerability reports are handled (coordination via WhatsApp with the campus IT team); the ACAD CSIRT directory lists its incident-response team. Ask permission first; check live for an unindexed CSIRT portal/subdomain.
 
   </details>
-- [UNUJA-CSIRT (Universitas Nurul Jadid)](https://csirt.unuja.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UNUJA-CSIRT (Universitas Nurul Jadid)](https://csirt.unuja.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@unuja.ac.id`
-  - Submission: https://csirt.unuja.ac.id/lapor-insiden/
+  - Contact: [csirt@unuja.ac.id](mailto:csirt@unuja.ac.id)
+  - [Submission](https://csirt.unuja.ac.id/lapor-insiden/)
   - Languages: ID
   - Domains: `unuja.ac.id`
   - Channels: form, email

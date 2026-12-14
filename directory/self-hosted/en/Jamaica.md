@@ -1,23 +1,17 @@
 # Jamaica
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Jamaica.md)
 
-**2 active VDPs/bounties** · **3 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (1)](#universities--institutions-1)
+**2 active VDPs/bounties** · **3 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,7 +22,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [JaCIRT](https://www.cirt.gov.jm/form/report-an-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JaCIRT](https://www.cirt.gov.jm/form/report-an-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -38,11 +32,11 @@
   - National vulnerability-disclosure portal under development, no safe harbor published.
 
   </details>
-- [Ministry of Health and Wellness Jamaica](https://prep.moh.gov.jm/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ministry of Health and Wellness Jamaica](https://prep.moh.gov.jm/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `system-admin@moh.gov.jm`
+  - Contact: [system-admin@moh.gov.jm](mailto:system-admin@moh.gov.jm)
   - Languages: EN
   - Domains: `moh.gov.jm`
   - Channels: security_txt, email
@@ -52,11 +46,11 @@
 
 ## Companies & platforms (2)
 
-- [Next Step Digital Solutions (NSDS)](https://www.trynextstep.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Next Step Digital Solutions (NSDS)](https://www.trynextstep.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `service@trynextstep.com`
+  - Contact: [service@trynextstep.com](mailto:service@trynextstep.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will acknowledge reports promptly and will not pursue action against researchers acting in good faith."
   - Languages: EN
@@ -66,11 +60,11 @@
 
   </details>
 
-- [Vortex Technologies Limited](https://vtechs.com.jm/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Vortex Technologies Limited](https://vtechs.com.jm/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@vtechs.com.jm`
+  - Contact: [info@vtechs.com.jm](mailto:info@vtechs.com.jm)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action against researchers who follow this responsible disclosure process in good faith."
   - Recognition: Thank-you credit
@@ -88,11 +82,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Northern Caribbean University (NCU)](https://ncu.edu.jm/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Northern Caribbean University (NCU)](https://ncu.edu.jm/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `techsupport@ncu.edu.jm`
+  - Contact: [techsupport@ncu.edu.jm](mailto:techsupport@ncu.edu.jm)
   - Languages: EN
   - Domains: `ncu.edu.jm`
   - Channels: security_txt, email

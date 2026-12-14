@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **5583 external directory references** (last synced `2026-12-12`), split alphabetically to keep each page readable. These entries are **not hosted by HackerOne**, have **not been verified by VDP Atlas**, and are **not counted as active VDPs**. They may duplicate self-hosted records.
+> **5,583 external directory references** (last synced `2026-12-12`), split alphabetically to keep each page readable. These entries are **not hosted by HackerOne**, have **not been verified by VDP Atlas**, and are **not counted as active VDPs**. They may duplicate self-hosted records.
 
 - [A](hackerone-external-a.md) (423)
 - [B](hackerone-external-b.md) (336)
@@ -20,7 +20,6 @@
 - [M](hackerone-external-m.md) (322)
 - [N](hackerone-external-n.md) (230)
 - [O](hackerone-external-o.md) (151)
-- [OTHER](hackerone-external-other.md) (78)
 - [P](hackerone-external-p.md) (289)
 - [Q](hackerone-external-q.md) (32)
 - [R](hackerone-external-r.md) (179)
@@ -32,6 +31,7 @@
 - [X](hackerone-external-x.md) (26)
 - [Y](hackerone-external-y.md) (49)
 - [Z](hackerone-external-z.md) (49)
+- [OTHER](hackerone-external-other.md) (78)
 
 ---
 *Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*

@@ -1,23 +1,17 @@
 # Senegal
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Senegal.md)
 
-**2 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (1)](#universitas--institusi-1)
+**2 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +22,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Senegal Customs (Douanes) security.txt](https://douanes.sn/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Senegal Customs (Douanes) security.txt](https://douanes.sn/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -38,7 +32,7 @@
   - Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit.
 
   </details>
-- [SNCSIRT](https://stcc-ssi.sn/sncert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SNCSIRT](https://stcc-ssi.sn/sncert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -50,7 +44,7 @@
 
 ## Perusahaan & platform (4)
 
-- [221 / Orvene Labs](https://221.orvlabs.com/en/securite) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [221 / Orvene Labs](https://221.orvlabs.com/en/securite) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -62,7 +56,7 @@
 
   </details>
 
-- [Digiropay](https://www.digiropay.com/securite) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Digiropay](https://www.digiropay.com/securite) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -79,19 +73,19 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [COGES Group](https://coges.group/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [COGES Group](https://coges.group/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@coges.group`
-  - Kebijakan: https://coges.group/fr/legal-notices/notification-de-vulnerabilite-de-securite/
+  - Kontak: [cert@coges.group](mailto:cert@coges.group)
+  - [Kebijakan](https://coges.group/fr/legal-notices/notification-de-vulnerabilite-de-securite/)
   - Bahasa: FR/EN
   - Domain: `coges.group`
   - Kanal: email
   - Konglomerat yang berkantor pusat di Dakar, Senegal (dengan kantor di Maroko dan Tanzania). Halaman resmi pemberitahuan kerentanan keamanannya meminta pelapor mengirim email ke cert@coges.group dengan rincian entitas dan aset yang terdampak. Tidak ada pernyataan safe harbor, imbalan, atau pengakuan yang dipublikasikan.
 
   </details>
-- [CyberSEN](https://cybersen.net/sn/en/legal-notice/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CyberSEN](https://cybersen.net/sn/en/legal-notice/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -109,7 +103,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSIRT Universitaire du Sénégal](https://csirt-universitaire.sn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Universitaire du Sénégal](https://csirt-universitaire.sn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 

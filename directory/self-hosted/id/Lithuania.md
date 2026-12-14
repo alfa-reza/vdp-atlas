@@ -1,33 +1,26 @@
 # Lituania
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Lithuania.md)
 
-**1 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**1 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (1)
 
-- [NKSC / CERT-LT](https://www.nksc.lt/pranesti-spraga.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [NKSC / CERT-LT](https://www.nksc.lt/pranesti-spraga.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@nksc.lt`
+  - Kontak: [cert@nksc.lt](mailto:cert@nksc.lt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Jeigu laikomasi šiu taisyklių - teisinė atsakomybė netaikoma."
   - Bahasa: EN/LT
@@ -44,11 +37,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Vilnius Cyber Grid](https://www.first.org/members/teams/vcg) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Vilnius Cyber Grid](https://www.first.org/members/teams/vcg) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@vilnius.lt`
+  - Kontak: [csirt@vilnius.lt](mailto:csirt@vilnius.lt)
   - Bahasa: LT/EN
   - Domain: `first.org`
   - Kanal: email
@@ -63,12 +56,12 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [SEB bankas](https://www.seb.lt/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SEB bankas](https://www.seb.lt/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability.reporting@seb.lt`
-  - PGP: https://www.seb.lt/sites/default/files/AB%20SEB%20bankas.asc
+  - Kontak: [vulnerability.reporting@seb.lt](mailto:vulnerability.reporting@seb.lt)
+  - [PGP](https://www.seb.lt/sites/default/files/AB%20SEB%20bankas.asc)
   - Bahasa: EN/LT
   - Domain: `seb.lt`
   - Kanal: email
@@ -83,11 +76,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Vilnius University / LITNET](https://litnet.lt/en/about-litnet/structure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Vilnius University / LITNET](https://litnet.lt/en/about-litnet/structure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@vu.lt`
+  - Kontak: [cert@vu.lt](mailto:cert@vu.lt)
   - Bahasa: EN/LT
   - Domain: `litnet.lt`
   - Kanal: email

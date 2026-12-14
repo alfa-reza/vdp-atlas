@@ -1,23 +1,19 @@
 # Kuwait
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Kuwait.md)
 
-**2 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+**2 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,22 +24,22 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CITRA (Kuwait) cybersecurity and emergency response](https://www.citra.gov.kw/sites/en/Pages/cybersecurity.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CITRA (Kuwait) cybersecurity and emergency response](https://www.citra.gov.kw/sites/en/Pages/cybersecurity.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cs@citra.gov.kw`
+  - Kontak: [cs@citra.gov.kw](mailto:cs@citra.gov.kw)
   - Bahasa: EN/AR
   - Domain: `citra.gov.kw`
   - Kanal: email
   - CITRA adalah regulator komunikasi dan TI Kuwait dan menyatakan di halaman ini bahwa mereka menjalankan tugas keamanan siber serta tanggap darurat nasional untuk individu, sektor publik, dan sektor swasta. Kontak keamanan sibernya adalah cs@citra.gov.kw (telepon 125, WhatsApp 22330125). Peringatan keamanan dan materi kesadaran dipublikasikan, tetapi tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah.
 
   </details>
-- [Kuwait Visa](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kuwait Visa](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `kvsupport@moi.gov.kw`
+  - Kontak: [kvsupport@moi.gov.kw](mailto:kvsupport@moi.gov.kw)
   - Bahasa: AR/EN
   - Domain: `kuwaitvisa.moi.gov.kw`
   - Kanal: email, security_txt
@@ -53,7 +49,7 @@
 
 ## Perusahaan & platform (2)
 
-- [Alshaya Group](https://www.alshaya.com/kw/en/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Alshaya Group](https://www.alshaya.com/kw/en/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -67,11 +63,11 @@
 
   </details>
 
-- [Gulf Bank](https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Gulf Bank](https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@gulfbank.com.kw`
+  - Kontak: [bugbounty@gulfbank.com.kw](mailto:bugbounty@gulfbank.com.kw)
   - Imbalan: Bounty berbayar (opsional berdasarkan tingkat keparahan; nominal tidak dipublikasikan)
   - Bahasa: EN
   - Domain: `e-gulfbank.com`

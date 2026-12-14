@@ -1,23 +1,17 @@
 # Senegal
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Senegal.md)
 
-**2 active VDPs/bounties** · **5 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (1)](#universities--institutions-1)
+**2 active VDPs/bounties** · **5 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,7 +22,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Senegal Customs (Douanes) security.txt](https://douanes.sn/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Senegal Customs (Douanes) security.txt](https://douanes.sn/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -38,7 +32,7 @@
   - Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit.
 
   </details>
-- [SNCSIRT](https://stcc-ssi.sn/sncert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SNCSIRT](https://stcc-ssi.sn/sncert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -50,7 +44,7 @@
 
 ## Companies & platforms (4)
 
-- [221 / Orvene Labs](https://221.orvlabs.com/en/securite) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [221 / Orvene Labs](https://221.orvlabs.com/en/securite) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -62,7 +56,7 @@
 
   </details>
 
-- [Digiropay](https://www.digiropay.com/securite) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Digiropay](https://www.digiropay.com/securite) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -79,19 +73,19 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [COGES Group](https://coges.group/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [COGES Group](https://coges.group/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@coges.group`
-  - Policy: https://coges.group/fr/legal-notices/notification-de-vulnerabilite-de-securite/
+  - Contact: [cert@coges.group](mailto:cert@coges.group)
+  - [Policy](https://coges.group/fr/legal-notices/notification-de-vulnerabilite-de-securite/)
   - Languages: FR/EN
   - Domains: `coges.group`
   - Channels: email
   - Conglomerate headquartered in Dakar, Senegal (with offices in Morocco and Tanzania). Its official security vulnerability notification page asks reporters to email cert@coges.group with the affected entity and asset details. No safe harbor statement, reward or recognition is published.
 
   </details>
-- [CyberSEN](https://cybersen.net/sn/en/legal-notice/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CyberSEN](https://cybersen.net/sn/en/legal-notice/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -109,7 +103,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CSIRT Universitaire du Sénégal](https://csirt-universitaire.sn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Universitaire du Sénégal](https://csirt-universitaire.sn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 

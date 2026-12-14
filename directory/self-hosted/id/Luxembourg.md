@@ -1,23 +1,16 @@
 # Luksemburg
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Luxembourg.md)
 
-**2 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**2 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -27,18 +20,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.circl.lu/report/
+  - [Pengajuan](https://www.circl.lu/report/)
   - Domain: `circl.lu`
   - Kanal: form
   - Pusat tanggap insiden keamanan komputer nasional Luksemburg dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [GOVCERT.LU](https://govcert.lu/report/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [GOVCERT.LU](https://govcert.lu/report/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `soc@govcert.etat.lu`
+  - Kontak: [soc@govcert.etat.lu](mailto:soc@govcert.etat.lu)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `govcert.lu`
@@ -54,7 +47,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Restena-CSIRT](https://restena.lu/en/project/lucyse4re) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Restena-CSIRT](https://restena.lu/en/project/lucyse4re) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 

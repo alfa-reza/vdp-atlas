@@ -1,23 +1,19 @@
 # Austria
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Austria.md)
 
-**5 active VDPs/bounties** · **10 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (3)](#universities--institutions-3)
+**5 active VDPs/bounties** · **10 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (3)](#universities--institutions-3)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +24,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT.at](https://cert.at/de/ueber-uns/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT.at](https://cert.at/de/ueber-uns/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `team@cert.at`
+  - Contact: [team@cert.at](mailto:team@cert.at)
   - Domains: `cert.at`
   - Channels: email
   - CERT.at is Austria's national computer emergency response team and its RFC 2350 page explains how to report incidents.
@@ -45,7 +41,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security+disclosure@ustp.at`
+  - Contact: [security+disclosure@ustp.at](mailto:security+disclosure@ustp.at)
   - Languages: EN
   - Domains: `ustp.at`
   - Channels: email
@@ -58,7 +54,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Land Niederösterreich](https://noel.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Land Niederösterreich](https://noel.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -68,42 +64,42 @@
   - Contact-only; ⚠️ "low-effort reports such as AI slop might be ignored"; manual verification + visual PoC required.
 
   </details>
-- [Land Oberösterreich](https://ooe.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Land Oberösterreich](https://ooe.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `Security@ooe.gv.at`
+  - Contact: [Security@ooe.gv.at](mailto:Security@ooe.gv.at)
   - Languages: DE
   - Domains: `ooe.gv.at`
   - Channels: email, security_txt
   - Contact-only; passive findings.
 
   </details>
-- [Land Tirol](https://tirol.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Land Tirol](https://tirol.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.dvt.at/kontakt/
+  - [Submission](https://www.dvt.at/kontakt/)
   - Languages: DE
   - Domains: `tirol.gv.at`
   - Channels: form, security_txt
   - Via DVT; contact-only; passive findings.
 
   </details>
-- [Stadt Wels](https://www.wels.gv.at) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Wels](https://www.wels.gv.at) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@wels.gv.at`
-  - Policy: https://www.wels.gv.at/.well-known/security.txt
-  - security.txt: https://www.wels.gv.at/.well-known/security.txt
+  - Contact: [security@wels.gv.at](mailto:security@wels.gv.at)
+  - [Policy](https://www.wels.gv.at/.well-known/security.txt)
+  - [security.txt](https://www.wels.gv.at/.well-known/security.txt)
   - Languages: DE/EN
   - Domains: `wels.gv.at`
   - Channels: email, security_txt
   - security.txt read directly on the official domain; dedicated security mailbox security@wels.gv.at, file valid until 2027-11-30; no policy page, testing invitation or safe harbor promise in the file.
 
   </details>
-- [Vienna / WienCERT](https://digitales.wien.gv.at/en/wiencert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Vienna / WienCERT](https://digitales.wien.gv.at/en/wiencert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -119,18 +115,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@fluxiom.com`
+  - Contact: [security@fluxiom.com](mailto:security@fluxiom.com)
   - Domains: `fluxiom.com`
   - Channels: email
   - Fluxiom is a Vienna-based digital asset management SaaS by Wollzelle with a security contact page.
 
   </details>
 
-- [OeSD - Österreichische Staatsdruckerei](https://www.staatsdruckerei.at/responsible-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [OeSD - Österreichische Staatsdruckerei](https://www.staatsdruckerei.at/responsible-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@staatsdruckerei.at`
+  - Contact: [csirt@staatsdruckerei.at](mailto:csirt@staatsdruckerei.at)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not take legal action against security researchers who act in good faith and in compliance with this policy."
   - Recognition: Thank-you credit
@@ -142,11 +138,11 @@
 
   </details>
 
-- [Sparkasse Austria](https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Sparkasse Austria](https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@scert.at`
+  - Contact: [responsible-disclosure@scert.at](mailto:responsible-disclosure@scert.at)
   - Safe harbor: Explicit
   - Safe harbor quote: "we will not take legal action against you"
   - Languages: EN/DE
@@ -156,11 +152,11 @@
 
   </details>
 
-- [Studo](https://studo.com/at/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Studo](https://studo.com/at/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@moshbit.com`
+  - Contact: [security@moshbit.com](mailto:security@moshbit.com)
   - Reward: Paid bounty
   - Domains: `studo.com`
   - Channels: email
@@ -173,11 +169,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ÖBB Group](https://konzern.oebb.at/en/contact/informationssicherheit) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ÖBB Group](https://konzern.oebb.at/en/contact/informationssicherheit) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@oebb.at`
+  - Contact: [security@oebb.at](mailto:security@oebb.at)
   - Languages: EN/DE
   - Domains: `konzern.oebb.at`
   - Channels: email
@@ -192,37 +188,37 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [TU Graz (Graz University of Technology)](https://security.tugraz.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TU Graz (Graz University of Technology)](https://security.tugraz.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@tugraz.at`
-  - security.txt: https://www.tugraz.at/.well-known/security.txt
-  - PGP: https://security.tugraz.at/cert.pem
+  - Contact: [cert@tugraz.at](mailto:cert@tugraz.at)
+  - [security.txt](https://www.tugraz.at/.well-known/security.txt)
+  - [PGP](https://security.tugraz.at/cert.pem)
   - Languages: DE/EN
   - Domains: `tugraz.at`
   - Channels: security_txt, email
   - The tugraz.at security.txt (Expires 2028) lists cert@tugraz.at, a CERT phone number and an encryption certificate. The ZID IT-Security page was read; it gives general security-policy guidance and links to CERT.at but publishes no vulnerability disclosure program.
 
   </details>
-- [TU Wien](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TU Wien](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tuwien.ac.at`
-  - security.txt: https://www.tuwien.at/.well-known/security.txt
+  - Contact: [security@tuwien.ac.at](mailto:security@tuwien.ac.at)
+  - [security.txt](https://www.tuwien.at/.well-known/security.txt)
   - Languages: DE/EN
   - Domains: `tuwien.at`
   - Channels: security_txt, email
   - The Information Security page lists the ISMS policies and the CISO, and a live security.txt publishes security@tuwien.ac.at. A staff mailing list named bugbounty exists but is a staff list, not a public program.
 
   </details>
-- [University of Vienna](https://www.univie.ac.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [University of Vienna](https://www.univie.ac.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security.zid@univie.ac.at`
-  - security.txt: https://www.univie.ac.at/.well-known/security.txt
+  - Contact: [security.zid@univie.ac.at](mailto:security.zid@univie.ac.at)
+  - [security.txt](https://www.univie.ac.at/.well-known/security.txt)
   - Languages: DE/EN
   - Domains: `univie.ac.at`
   - Channels: security_txt, email

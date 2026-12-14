@@ -1,23 +1,19 @@
 # Nigeria
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Nigeria.md)
 
-**5 active VDPs/bounties** · **8 passive channels** · [National government (4)](#national-government-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (1)](#universities--institutions-1)
+**5 active VDPs/bounties** · **8 passive reporting channels** · [National government (4)](#national-government-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,50 +24,50 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NCC-CSIRT (Nigerian Communications Commission Computer Security Incident Response Team)](https://csirt.ncc.gov.ng/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NCC-CSIRT (Nigerian Communications Commission Computer Security Incident Response Team)](https://csirt.ncc.gov.ng/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `incident@csirt.ncc.gov.ng`
-  - Policy: https://csirt.ncc.gov.ng/index.php/resources/rfc
-  - Submission: https://csirt.ncc.gov.ng/vulnerability-report-form
-  - PGP: https://csirt.ncc.gov.ng/index.php/resources/rfc
+  - Contact: [incident@csirt.ncc.gov.ng](mailto:incident@csirt.ncc.gov.ng)
+  - [Policy](https://csirt.ncc.gov.ng/index.php/resources/rfc)
+  - [Submission](https://csirt.ncc.gov.ng/vulnerability-report-form)
+  - [PGP](https://csirt.ncc.gov.ng/index.php/resources/rfc)
   - Languages: EN
   - Domains: `csirt.ncc.gov.ng`, `ncc.gov.ng`
   - Channels: email, form, portal, cert
   - Telecommunications-sector CSIRT of the Nigerian Communications Commission. Public intake: incident report form, vulnerability report form, +234-9-624-4000 (incident line) and published PGP keys. The pages read contain no safe-harbor statement.
 
   </details>
-- [ngCERT Vulnerability Report](https://cert.gov.ng/vulnerability-report/individual) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ngCERT Vulnerability Report](https://cert.gov.ng/vulnerability-report/individual) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@cert.gov.ng`
+  - Contact: [info@cert.gov.ng](mailto:info@cert.gov.ng)
   - Languages: EN
   - Domains: `cert.gov.ng`
   - Channels: email, portal
   - Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499. Additional official link: (and /corporate)
 
   </details>
-- [NITDA-CERRT (Computer Emergency Readiness and Response Team)](https://cerrt.nitda.gov.ng/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NITDA-CERRT (Computer Emergency Readiness and Response Team)](https://cerrt.nitda.gov.ng/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cerrt@nitda.gov.ng`
-  - Submission: https://cerrt.nitda.gov.ng/contact/
-  - PGP: https://cerrt.nitda.gov.ng/wp-content/uploads/2026/03/NITDA-CERRT-PGP-PUBLIC-KEY-1.pdf
+  - Contact: [cerrt@nitda.gov.ng](mailto:cerrt@nitda.gov.ng)
+  - [Submission](https://cerrt.nitda.gov.ng/contact/)
+  - [PGP](https://cerrt.nitda.gov.ng/wp-content/uploads/2026/03/NITDA-CERRT-PGP-PUBLIC-KEY-1.pdf)
   - Languages: EN
   - Domains: `cerrt.nitda.gov.ng`, `nitda.gov.ng`
   - Channels: email, form, portal, cert
   - NITDA's government-sector CERT for federal public institutions. It runs a 24/7 incident hotline (+234 817 877 4580), a public incident report form covering phishing, malware, ransomware, unauthorized access, data breach and defacement, and publishes a PGP key. No public safe-harbor statement on the pages read.
 
   </details>
-- [OSPRE Nigeria (Office for Strategic Preparedness and Resilience) Responsible Disclosure](https://osprenigeria.gov.ng/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Probing, scanning or testing vulnerabilities without authorisation is prohibited; report discovered vulnerabilities to security@osprenigeria.gov.ng.
+- [OSPRE Nigeria (Office for Strategic Preparedness and Resilience) Responsible Disclosure](https://osprenigeria.gov.ng/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Probing, scanning or testing vulnerabilities without authorisation is prohibited; report discovered vulnerabilities to security@osprenigeria.gov.ng.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@osprenigeria.gov.ng`
-  - Policy: https://osprenigeria.gov.ng/acceptable-use
+  - Contact: [security@osprenigeria.gov.ng](mailto:security@osprenigeria.gov.ng)
+  - [Policy](https://osprenigeria.gov.ng/acceptable-use)
   - Safe harbor: Explicit
   - Safe harbor quote: "Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself."
   - Languages: EN
@@ -94,7 +90,7 @@
 
   </details>
 
-- [Devwalls Security](https://www.devwalls.com.ng/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Devwalls Security](https://www.devwalls.com.ng/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -108,7 +104,7 @@
 
   </details>
 
-- [Jumia Group Security Vulnerability Disclosure](https://group.jumia.com/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Jumia Group Security Vulnerability Disclosure](https://group.jumia.com/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -120,12 +116,12 @@
 
   </details>
 
-- [Kuda Microfinance Bank](https://www.kuda.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Kuda Microfinance Bank](https://www.kuda.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@kuda.com`
-  - Policy: https://www.kuda.com/policies/
+  - Contact: [disclosure@kuda.com](mailto:disclosure@kuda.com)
+  - [Policy](https://www.kuda.com/policies/)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not take legal action against you concerning the report, provided you have strictly adhered to the Rules of Engagement and this responsible disclosure policy"
   - Recognition: Discretionary recognition
@@ -154,7 +150,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CEVA EFL Nigeria Responsible Disclosure](https://efl.ng/en-ng/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CEVA EFL Nigeria Responsible Disclosure](https://efl.ng/en-ng/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -164,26 +160,26 @@
   - Logistics subsidiary of CEVA Logistics/CMA CGM. In scope: efl.africa and subdomains, efl.ng, myEFL customer portal. CEVA Logistics and CMA CGM Group systems are covered by the group programme at vdp.cma-cgm.com (group-level, not counted here). Use own accounts/data only; no DoS, high-volume automated tests, social engineering or physical attacks; give reasonable time before public sharing. Reports are acknowledged and tracked. No participant limit stated.
 
   </details>
-- [Jiji Vulnerability Disclosure](https://jiji.ng) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Jiji Vulnerability Disclosure](https://jiji.ng) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@jijiafrica.com`
-  - Policy: https://jiji.ng/vdp.txt
-  - security.txt: https://jiji.ng/.well-known/security.txt
+  - Contact: [security@jijiafrica.com](mailto:security@jijiafrica.com)
+  - [Policy](https://jiji.ng/vdp.txt)
+  - [security.txt](https://jiji.ng/.well-known/security.txt)
   - Languages: EN
   - Domains: `jiji.ng`
   - Channels: security_txt, email
   - Jiji marketplace in Nigeria. Its security.txt names security@jijiafrica.com and a vulnerability disclosure policy at jiji.ng/vdp.txt; the policy is behind a Cloudflare challenge, so its text and safe harbor could not be read.
 
   </details>
-- [WhiteHat NG](https://whitehat.ng/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [WhiteHat NG](https://whitehat.ng/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@projectwhitehat.ng`
-  - Policy: https://whitehat.ng/vdp/report/
-  - Submission: https://whitehat.ng/contact/?type=vulnerability
+  - Contact: [cert@projectwhitehat.ng](mailto:cert@projectwhitehat.ng)
+  - [Policy](https://whitehat.ng/vdp/report/)
+  - [Submission](https://whitehat.ng/contact/?type=vulnerability)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `whitehat.ng`
@@ -199,7 +195,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Covenant University](https://covenantuniversity.edu.ng/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Covenant University](https://covenantuniversity.edu.ng/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 

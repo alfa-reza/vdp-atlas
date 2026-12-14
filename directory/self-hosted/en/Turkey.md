@@ -1,23 +1,23 @@
 # Turkey
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Turkey.md)
 
-**8 active VDPs/bounties** · **5 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (10)](#companies--platforms-10)
+**8 active VDPs/bounties** · **5 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (10)](#companies--platforms-10)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> CVE credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,18 +28,18 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Turkey](https://www.usom.gov.tr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Turkey](https://www.usom.gov.tr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `trcert@usom.gov.tr`
+  - Contact: [trcert@usom.gov.tr](mailto:trcert@usom.gov.tr)
   - Languages: TR
   - Domains: `usom.gov.tr`
   - Channels: email
   - Report form https://www.usom.gov.tr/ihbar-bildir.html; USOM functions sit under Siber Guvenlik Baskanligi; passive findings only; TESKI/SASKI are vendor Nextcloud instances.
 
   </details>
-- [Yerebatan Sarnıcı / Basilica Cistern](https://yerebatansarnici.gov.tr/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Yerebatan Sarnıcı / Basilica Cistern](https://yerebatansarnici.gov.tr/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -57,7 +57,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [İstanbul Büyükşehir Belediyesi (İBB)](https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [İstanbul Büyükşehir Belediyesi (İBB)](https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -70,7 +70,7 @@
 
 ## Companies & platforms (10)
 
-- [Akçansa](https://www.akcansa.com.tr/security-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Akçansa](https://www.akcansa.com.tr/security-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -84,7 +84,7 @@
 
   </details>
 
-- [Bildirim.io](https://bildirim.io/en/guvenlik) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Bildirim.io](https://bildirim.io/en/guvenlik) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -98,7 +98,7 @@
 
   </details>
 
-- [BtcTurk](https://www.btcturk.com/odul-avciligi) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [BtcTurk](https://www.btcturk.com/odul-avciligi) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -110,7 +110,7 @@
 
   </details>
 
-- [DenizBank](https://www.denizbank.com/hakkimizda/guvenlik-bildirimi) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [DenizBank](https://www.denizbank.com/hakkimizda/guvenlik-bildirimi) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -123,7 +123,7 @@
 
   </details>
 
-- [EMKO Elektronik](https://www.emkoelektronik.com.tr/kurumsal/politikalarimiz/zafiyet-bildirim-proseduru) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [EMKO Elektronik](https://www.emkoelektronik.com.tr/kurumsal/politikalarimiz/zafiyet-bildirim-proseduru) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -136,7 +136,7 @@
 
   </details>
 
-- [ONGSEC](https://www.ongsec.com/en/security.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [ONGSEC](https://www.ongsec.com/en/security.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -150,7 +150,7 @@
 
   </details>
 
-- [PONA Teknoloji](https://www.pona.com.tr/en/psirt/acknowledgments/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [PONA Teknoloji](https://www.pona.com.tr/en/psirt/acknowledgments/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -162,7 +162,7 @@
 
   </details>
 
-- [Tekno Borsa](https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Tekno Borsa](https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -181,19 +181,19 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Dream Games](https://www.dreamgames.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Dream Games](https://www.dreamgames.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@dreamgames.com`
-  - security.txt: https://www.dreamgames.com/.well-known/security.txt
+  - Contact: [cybersecurity@dreamgames.com](mailto:cybersecurity@dreamgames.com)
+  - [security.txt](https://www.dreamgames.com/.well-known/security.txt)
   - Languages: EN/TR
   - Domains: `dreamgames.com`
   - Channels: email, security_txt
   - security.txt publishes a cybersecurity contact email only; no policy, scope or safe-harbour statement is published.
 
   </details>
-- [Milli Piyango / Sisal Şans](https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Milli Piyango / Sisal Şans](https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 

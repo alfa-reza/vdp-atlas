@@ -1,23 +1,18 @@
 # Yordania
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Jordan.md)
 
-**1 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**1 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +23,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Jo-FinCERT (Central Bank of Jordan)](https://www.cbj.gov.jo/EN/ListDetails/banks_departments/2301/11) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Jo-FinCERT (Central Bank of Jordan)](https://www.cbj.gov.jo/EN/ListDetails/banks_departments/2301/11) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -38,11 +33,11 @@
   - CERT sektor keuangan: respons insiden, PKI, pengawasan penyedia pembayaran, berbagi informasi. Tanpa VDP publik, cakupan, atau SLA. JoCERT/ncsc.jo sudah terkatalog. Pasif saja; jangan menguji infrastruktur bank.
 
   </details>
-- [Jordan](https://ncsc.jo/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Jordan](https://ncsc.jo/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@ncsc.jo`
+  - Kontak: [info@ncsc.jo](mailto:info@ncsc.jo)
   - Bahasa: AR
   - Domain: `ncsc.jo`
   - Kanal: email
@@ -52,13 +47,13 @@
 
 ## Perusahaan & platform (1)
 
-- [Electronic Health Solutions (EHS)](https://ehs.com.jo/policy.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [Electronic Health Solutions (EHS)](https://ehs.com.jo/policy.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `Information_Sec_Dep@ehs.com.jo`
-  - PGP: https://ehs.com.jo/corporate/publickey.txt
-  - Hall of Fame: https://ehs.com.jo/hall-of-fame.html
+  - Kontak: [Information_Sec_Dep@ehs.com.jo](mailto:Information_Sec_Dep@ehs.com.jo)
+  - [PGP](https://ehs.com.jo/corporate/publickey.txt)
+  - [Hall of Fame](https://ehs.com.jo/hall-of-fame.html)
   - Safe harbor: Parsial
   - Kutipan safe harbor: "No legal action against researchers who follow this policy in good faith."
   - Pengakuan: Hall of Fame
@@ -76,7 +71,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [University of Jordan](https://itc.ju.edu.jo/Lists/CenterStaff/All_Staff_Edited.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [University of Jordan](https://itc.ju.edu.jo/Lists/CenterStaff/All_Staff_Edited.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 

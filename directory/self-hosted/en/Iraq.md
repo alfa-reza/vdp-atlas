@@ -1,23 +1,20 @@
 # Iraq
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Iraq.md)
 
-**3 active VDPs/bounties** · **4 passive channels** · [National government (3)](#national-government-3) · [Companies & platforms (4)](#companies--platforms-4)
+**3 active VDPs/bounties** · **4 passive reporting channels** · [National government (3)](#national-government-3) · [Companies & platforms (4)](#companies--platforms-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,22 +25,22 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [DarCulture book portal](https://book.darculture.gov.iq/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [DarCulture book portal](https://book.darculture.gov.iq/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `tech@darculture.gov.iq`
+  - Contact: [tech@darculture.gov.iq](mailto:tech@darculture.gov.iq)
   - Languages: AR
   - Domains: `book.darculture.gov.iq`
   - Channels: email, security_txt
   - book.darculture.gov.iq security.txt, contact tech@darculture.gov.iq; small cultural-portal surface; file contents unverified; passive first.
 
   </details>
-- [Ministry of Communications - MOC](https://moc.gov.iq/security-policy.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Ministry of Communications - MOC](https://moc.gov.iq/security-policy.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@moc.gov.iq`
+  - Contact: [cybersecurity@moc.gov.iq](mailto:cybersecurity@moc.gov.iq)
   - Safe harbor: Partial
   - Languages: EN/AR
   - Domains: `moc.gov.iq`
@@ -51,11 +48,11 @@
   - Ministry communications channel; official portal security contact; operational reporting mechanism.
 
   </details>
-- [National CyberSecurity Center (Iraq)](https://www.ncc.gov.iq/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [National CyberSecurity Center (Iraq)](https://www.ncc.gov.iq/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@ncc.gov.iq`
+  - Contact: [info@ncc.gov.iq](mailto:info@ncc.gov.iq)
   - Languages: AR
   - Domains: `ncc.gov.iq`
   - Channels: email, cert
@@ -65,12 +62,12 @@
 
 ## Companies & platforms (4)
 
-- [DigiFort](https://digifort.iq/en/legal/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [DigiFort](https://digifort.iq/en/legal/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sales@digifort.iq`
-  - security.txt: https://digifort.iq/.well-known/security.txt
+  - Contact: [sales@digifort.iq](mailto:sales@digifort.iq)
+  - [security.txt](https://digifort.iq/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you act in good faith and follow this policy, we will treat your research as authorised, we will not take legal action against you for it, and we will not report it to the authorities."
   - Languages: EN/AR
@@ -80,7 +77,7 @@
 
   </details>
 
-- [Earthlink Iraq](https://earthlink.iq/en/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Earthlink Iraq](https://earthlink.iq/en/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -92,12 +89,12 @@
 
   </details>
 
-- [Miswag](https://miswag.com/.well-known/security.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reporters must be 18+, participate as individuals, add an X-VDP header, avoid automated scanning, and not disclose publicly before remediation.
+- [Miswag](https://miswag.com/.well-known/security.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reporters must be 18+, participate as individuals, add an X-VDP header, avoid automated scanning, and not disclose publicly before remediation.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@miswag.com`
-  - Submission: https://misw.ag/srt
+  - Contact: [security@miswag.com](mailto:security@miswag.com)
+  - [Submission](https://misw.ag/srt)
   - Safe harbor: Explicit
   - Safe harbor quote: "It is clarified that, any vulnerability security testing done in compliance with this Policy will be deemed to be authorized by Miswag"
   - Recognition: Hall of Fame
@@ -114,11 +111,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Industrial Bank of Iraq](https://indbk.gov.iq/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Industrial Bank of Iraq](https://indbk.gov.iq/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `is@indbk.gov.iq`
+  - Contact: [is@indbk.gov.iq](mailto:is@indbk.gov.iq)
   - Languages: AR/EN
   - Domains: `indbk.gov.iq`
   - Channels: email, security_txt

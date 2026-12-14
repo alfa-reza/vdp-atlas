@@ -8,17 +8,9 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -34,7 +26,7 @@
   - Platform-managed program
 
   </details>
-- [CyStack](https://whitehub.net/programs/cystack) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CyStack](https://whitehub.net/programs/cystack) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -70,7 +62,7 @@
   - Platform-managed program
 
   </details>
-- [Locker Password Manager](https://whitehub.net/programs/locker) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Locker Password Manager](https://whitehub.net/programs/locker) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -94,7 +86,7 @@
   - Platform-managed program
 
   </details>
-- [One Mount Group](https://whitehub.net/programs/one-mount) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [One Mount Group](https://whitehub.net/programs/one-mount) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 

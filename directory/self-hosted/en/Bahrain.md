@@ -1,23 +1,15 @@
 # Bahrain
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Bahrain.md)
 
-**2 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2)
+**2 active VDPs/bounties** · **1 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +20,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Capital & Muharraq via NCSC-BH](https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Capital & Muharraq via NCSC-BH](https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@ncsc.gov.bh`
+  - Contact: [cert@ncsc.gov.bh](mailto:cert@ncsc.gov.bh)
   - Languages: AR/EN
   - Domains: `ncsc.gov.bh`
   - Channels: email
@@ -46,7 +38,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugs@rain.com`
+  - Contact: [bugs@rain.com](mailto:bugs@rain.com)
   - Reward: Discretionary reward (Fair compensation in BTC for qualifying discoveries; no amounts are published. Researchers must include a BTC address with the report.)
   - Languages: EN/AR
   - Domains: `rain.com`
@@ -59,7 +51,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sirati.bh`
+  - Contact: [security@sirati.bh](mailto:security@sirati.bh)
   - Languages: EN
   - Domains: `sirati.bh`
   - Channels: form, email

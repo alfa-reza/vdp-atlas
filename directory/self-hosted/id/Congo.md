@@ -1,23 +1,15 @@
 # Kongo
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Congo.md)
 
-**0 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3)
+**0 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,19 +20,19 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ANSSI Congo (Agence Nationale de la Sécurité des Systèmes d'Information)](https://anssi.cg/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ANSSI Congo (Agence Nationale de la Sécurité des Systèmes d'Information)](https://anssi.cg/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@anssi.cg`
-  - Pengajuan: https://anssi.cg/agence/contact
+  - Kontak: [contact@anssi.cg](mailto:contact@anssi.cg)
+  - [Pengajuan](https://anssi.cg/agence/contact)
   - Bahasa: FR
   - Domain: `anssi.cg`
   - Kanal: email
   - Otoritas keamanan siber nasional Republik Kongo. Halaman kontak resminya menerima laporan insiden keamanan siber melalui email atau telepon; tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan.
 
   </details>
-- [Ministère du Développement Durable security.txt (Republic of Congo)](https://developpement-durable.gouv.cg/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ministère du Développement Durable security.txt (Republic of Congo)](https://developpement-durable.gouv.cg/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -50,7 +42,7 @@
   - Kontak lokal, tanpa kebijakan.
 
   </details>
-- [PSSN Congo Vulnerability Reporting](https://pssn.cg/declaration) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PSSN Congo Vulnerability Reporting](https://pssn.cg/declaration) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 

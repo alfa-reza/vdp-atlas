@@ -1,23 +1,18 @@
 # Mauritius
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Mauritius.md)
 
-**2 active VDPs/bounties** · **0 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
+**2 active VDPs/bounties** · **0 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -27,7 +22,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@cert.govmu.org`
+  - Contact: [vulnerability@cert.govmu.org](mailto:vulnerability@cert.govmu.org)
   - Languages: EN
   - Domains: `tmkh.govmu.org`
   - Channels: email
@@ -37,12 +32,12 @@
 
 ## Companies & platforms (1)
 
-- [Mauritius Telecom Vulnerability Disclosure Policy](https://www.myt.mu/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reports must come from a natural person, not a robot or AI; use of automated tools must be disclosed. Testing is limited to accounts the researcher owns or has the account holder's explicit permission to test.
+- [Mauritius Telecom Vulnerability Disclosure Policy](https://www.myt.mu/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Reports must come from a natural person, not a robot or AI; use of automated tools must be disclosed. Testing is limited to accounts the researcher owns or has the account holder's explicit permission to test.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `securityreporting@telecom.mu`
-  - Policy: https://www.myt.mu/vulnerability-disclosure-policy
+  - Contact: [securityreporting@telecom.mu](mailto:securityreporting@telecom.mu)
+  - [Policy](https://www.myt.mu/vulnerability-disclosure-policy)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you comply with the terms and conditions outlined in this Policy and act in good faith, the Company shall not initiate legal proceedings or seek criminal prosecution against security researchers who report any security vulnerability on our services or systems, where the researcher has acted in good faith and in accordance with this Policy."
   - Recognition: Appreciation letter, Thank-you credit

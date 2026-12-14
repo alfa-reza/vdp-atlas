@@ -1,23 +1,19 @@
 # Uruguay
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Uruguay.md)
 
-**4 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (6)](#perusahaan--platform-6)
+**4 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (6)](#perusahaan--platform-6)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +24,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERTuy](https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERTuy](https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -41,7 +37,7 @@
 
 ## Perusahaan & platform (6)
 
-- [AFAP Itaú](https://www.afapitau.com.uy/ciberseguridad) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [AFAP Itaú](https://www.afapitau.com.uy/ciberseguridad) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -54,11 +50,11 @@
 
   </details>
 
-- [Banco Itaú Uruguay](https://www.itau.com.uy/inst/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Banco Itaú Uruguay](https://www.itau.com.uy/inst/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@itau-unibanco.com.br`
+  - Kontak: [abuse@itau-unibanco.com.br](mailto:abuse@itau-unibanco.com.br)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Al revelar vulnerabilidades de manera responsable, siguiendo las directrices aquí establecidas y siempre que no se verifique incompatibilidad entre las acciones del investigador de seguridad y la legislación local vigente, Itaú se compromete a no emprender acciones legales y/u otras medidas aplicables contra el investigador."
   - Bahasa: ES
@@ -68,7 +64,7 @@
 
   </details>
 
-- [La Banca de Quinielas](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [La Banca de Quinielas](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -81,11 +77,11 @@
 
   </details>
 
-- [OCA](https://oca.uy/ciber-seguridad/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [OCA](https://oca.uy/ciber-seguridad/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@oca.com.uy`
+  - Kontak: [abuse@oca.com.uy](mailto:abuse@oca.com.uy)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Al revelar vulnerabilidades de manera responsable, siguiendo las directrices aquí establecidas y siempre que no se verifique incompatibilidad entre las acciones del investigador de seguridad y la legislación local vigente, OCA se compromete a no emprender acciones legales y/u otras medidas aplicables contra el investigador."
   - Bahasa: ES
@@ -100,22 +96,22 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSIRT Antel](https://antel.com.uy/web/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> CSIRT melayani Antel dan pelanggannya sebagai komunitas sasaran.
+- [CSIRT Antel](https://antel.com.uy/web/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> CSIRT melayani Antel dan pelanggannya sebagai komunitas sasaran.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@antel.com.uy`
+  - Kontak: [csirt@antel.com.uy](mailto:csirt@antel.com.uy)
   - Bahasa: ES
   - Domain: `antel.com.uy`
   - Kanal: email, cert
   - CSIRT Antel adalah tim respons insiden milik perusahaan telekomunikasi negara, anggota FIRST yang didirikan pada 2005. Tim ini menerima laporan peristiwa keamanan lewat email csirt@antel.com.uy, mendukung surat terenkripsi PGP, dan memperlakukan laporan sebagai rahasia menurut hukum Uruguay 18.381.
 
   </details>
-- [GNS Software](https://www.gns.com.uy/legal/gestion-de-incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [GNS Software](https://www.gns.com.uy/legal/gestion-de-incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `27001@gns.com.uy`
+  - Kontak: [27001@gns.com.uy](mailto:27001@gns.com.uy)
   - Bahasa: ES
   - Domain: `gns.com.uy`
   - Kanal: email

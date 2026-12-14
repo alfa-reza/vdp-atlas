@@ -1,23 +1,16 @@
 # Luxembourg
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Luxembourg.md)
 
-**2 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (1)](#companies--platforms-1)
+**2 active VDPs/bounties** · **1 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (1)](#companies--platforms-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -27,18 +20,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.circl.lu/report/
+  - [Submission](https://www.circl.lu/report/)
   - Domains: `circl.lu`
   - Channels: form
   - Luxembourg national computer security incident response center with a vulnerability disclosure policy.
 
   </details>
 
-- [GOVCERT.LU](https://govcert.lu/report/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [GOVCERT.LU](https://govcert.lu/report/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc@govcert.etat.lu`
+  - Contact: [soc@govcert.etat.lu](mailto:soc@govcert.etat.lu)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `govcert.lu`
@@ -54,7 +47,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Restena-CSIRT](https://restena.lu/en/project/lucyse4re) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Restena-CSIRT](https://restena.lu/en/project/lucyse4re) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 

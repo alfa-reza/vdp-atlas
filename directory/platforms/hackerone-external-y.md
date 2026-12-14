@@ -1,39 +1,22 @@
 # HackerOne (External Directory): Y (49)
 
-[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
+[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
 > **49 external directory references** collected automatically from HackerOne (last synced `2026-12-12`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
-
-<details>
-<summary><strong>Icon legend</strong></summary>
-
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
-
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
-
-</details>
 
 - [Y Combinator](https://hackerone.com/y-combinator)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ycombinator.com
+  - [Website](http://www.ycombinator.com)
 
   </details>
 - [ya62.ru](https://hackerone.com/ya62_ru)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ya62.ru
+  - [Website](http://ya62.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -41,9 +24,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.yahoo.co.jp
-  - Policy: https://www.lycorp.co.jp/en/privacy-security/security/vulnerability-report/
-  - Contact: `ml-bug-report@lycorp.co.jp`
+  - [Website](https://www.yahoo.co.jp)
+  - [Policy](https://www.lycorp.co.jp/en/privacy-security/security/vulnerability-report/)
+  - Contact: [ml-bug-report@lycorp.co.jp](mailto:ml-bug-report@lycorp.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -51,14 +34,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yallakora.com
+  - [Website](http://yallakora.com)
 
   </details>
 - [Yamada-Denki](https://hackerone.com/yamadadenki)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yamada-denki.jp
+  - [Website](http://yamada-denki.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -66,7 +49,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ymfg.co.jp
+  - [Website](http://ymfg.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -74,7 +57,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yamaha-motor.co.jp
+  - [Website](http://yamaha-motor.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -82,7 +65,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yamanashibank.co.jp
+  - [Website](http://yamanashibank.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -90,7 +73,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yamato-hd.co.jp
+  - [Website](http://yamato-hd.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -98,17 +81,17 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://yammer.com
-  - Policy: https://technet.microsoft.com/en-us/security/dn800983
-  - Disclosure / contact: https://technet.microsoft.com/en-us/security/dn800983
-  - Contact: `secure@microsoft.com`
+  - [Website](https://yammer.com)
+  - [Policy](https://technet.microsoft.com/en-us/security/dn800983)
+  - [Disclosure / contact](https://technet.microsoft.com/en-us/security/dn800983)
+  - Contact: [secure@microsoft.com](mailto:secure@microsoft.com)
 
   </details>
 - [Yancoal International Holding Co](https://hackerone.com/yanzhoucoalminingcolt)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.yanzhoucoal.com.cn/
+  - [Website](http://www.yanzhoucoal.com.cn/)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -116,9 +99,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.yandex.ru
-  - Policy: https://yandex.com/bugbounty/
-  - Disclosure / contact: https://yandex.com/bugbounty/report/
+  - [Website](https://www.yandex.ru)
+  - [Policy](https://yandex.com/bugbounty/)
+  - [Disclosure / contact](https://yandex.com/bugbounty/report/)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -126,7 +109,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ymjt.com.cn
+  - [Website](http://ymjt.com.cn)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -134,21 +117,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yaolan.com
+  - [Website](http://yaolan.com)
 
   </details>
 - [Yaplakal.com](https://hackerone.com/yaplakal_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yaplakal.com
+  - [Website](http://yaplakal.com)
 
   </details>
 - [Yapı Kredi](https://hackerone.com/yap_kredi)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.yapikredi.com.tr
+  - [Website](http://www.yapikredi.com.tr)
   - Country: TR (inferred by scraper, unverified)
 
   </details>
@@ -156,37 +139,37 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.yara.com
+  - [Website](http://www.yara.com)
 
   </details>
 - [YArooms](https://hackerone.com/yarooms)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yarooms.com
+  - [Website](http://yarooms.com)
 
   </details>
 - [Yatra.com](https://hackerone.com/yatra_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.yatra.com/
-  - Policy: https://www.yatra.com/online/bug-bounty
-  - Disclosure / contact: https://www.yatra.com/online/bug-report-issue
+  - [Website](http://www.yatra.com/)
+  - [Policy](https://www.yatra.com/online/bug-bounty)
+  - [Disclosure / contact](https://www.yatra.com/online/bug-report-issue)
 
   </details>
 - [Yellow Circle](https://hackerone.com/yellow_circle)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yellowcircle.net
+  - [Website](http://yellowcircle.net)
 
   </details>
 - [Yellowbrick](https://hackerone.com/yellowbrick)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yellowbrick.nl
+  - [Website](http://yellowbrick.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -194,37 +177,37 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yenibiris.com
+  - [Website](http://yenibiris.com)
 
   </details>
 - [Yesware](https://hackerone.com/yesware)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.yesware.com/
-  - Policy: http://www.yesware.com/security/
-  - Contact: `security@yesware.com`
+  - [Website](http://www.yesware.com/)
+  - [Policy](http://www.yesware.com/security/)
+  - Contact: [security@yesware.com](mailto:security@yesware.com)
 
   </details>
 - [Yieldbot](https://hackerone.com/yieldbot)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yieldbot.com
+  - [Website](http://yieldbot.com)
 
   </details>
 - [Yili Group](https://hackerone.com/yiligroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yili.com
+  - [Website](http://yili.com)
 
   </details>
 - [Ynet](https://hackerone.com/ynet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ynet.co.il
+  - [Website](http://www.ynet.co.il)
   - Country: IL (inferred by scraper, unverified)
 
   </details>
@@ -232,121 +215,121 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yo.com
+  - [Website](http://yo.com)
 
   </details>
 - [YogaGlo](https://hackerone.com/yogaglo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yogaglo.com
+  - [Website](http://yogaglo.com)
 
   </details>
 - [Yoka.com](https://hackerone.com/yoka_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yoka.com
+  - [Website](http://yoka.com)
 
   </details>
 - [Yokogawa](https://hackerone.com/yokogawa)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yokogawa.com
+  - [Website](http://yokogawa.com)
 
   </details>
 - [Yonder](https://hackerone.com/yonder)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://tss-yonder.com
+  - [Website](http://tss-yonder.com)
 
   </details>
 - [YouCaring](https://hackerone.com/youcaring)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.youcaring.com/
+  - [Website](http://www.youcaring.com/)
 
   </details>
 - [YouJizz.Com](https://hackerone.com/youjizz_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.youjizz.com
+  - [Website](http://www.youjizz.com)
 
   </details>
 - [Youku Tudou](https://hackerone.com/youku_tudou)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.youku.com
+  - [Website](http://www.youku.com)
 
   </details>
 - [Youm7 - اليوم السابع](https://hackerone.com/youm7)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.youm7.com
+  - [Website](http://www.youm7.com)
 
   </details>
 - [Young / Skilled](https://hackerone.com/young_skilled)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://youngskilled.com
+  - [Website](http://youngskilled.com)
 
   </details>
 - [YourStory](https://hackerone.com/yourstory)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yourstory.com
+  - [Website](http://yourstory.com)
 
   </details>
 - [YouTube](https://hackerone.com/youtube)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://youtube.com/
-  - Policy: https://goo.gl/vulnz
-  - Disclosure / contact: https://goo.gl/vulnz
+  - [Website](http://youtube.com/)
+  - [Policy](https://goo.gl/vulnz)
+  - [Disclosure / contact](https://goo.gl/vulnz)
 
   </details>
 - [Yoxtel](https://hackerone.com/yoxtel)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yoxtel.com
+  - [Website](http://yoxtel.com)
 
   </details>
 - [YRC Freight](https://hackerone.com/yrc_freight)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yrc.com
+  - [Website](http://yrc.com)
 
   </details>
 - [Yuanta Securities](https://hackerone.com/yuantasecurities)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yuanta.com
+  - [Website](http://yuanta.com)
 
   </details>
 - [YUDU Media](https://hackerone.com/yudu_media)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yudu.com
+  - [Website](http://yudu.com)
 
   </details>
 - [yuehecha](https://hackerone.com/yuehecha)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shinobi.jp
+  - [Website](http://shinobi.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -354,28 +337,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.yuexiuproperty.com
+  - [Website](http://www.yuexiuproperty.com)
 
   </details>
 - [Yulplay](https://hackerone.com/yulplay)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yulplay.com
+  - [Website](http://yulplay.com)
 
   </details>
 - [Yum! Brands](https://hackerone.com/yumbrands)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.yum.com
+  - [Website](http://www.yum.com)
 
   </details>
 - [Yunnan Baiyao Group Co](https://hackerone.com/yunnanbaiyaogroupcolt)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yunnanbaiyao.com.cn
+  - [Website](http://yunnanbaiyao.com.cn)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -383,7 +366,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yyth.com.cn
+  - [Website](http://yyth.com.cn)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -391,7 +374,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://yurticilojistik.com
+  - [Website](http://yurticilojistik.com)
 
   </details>
 

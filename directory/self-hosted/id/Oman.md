@@ -1,23 +1,18 @@
 # Oman
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Oman.md)
 
-**4 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+**4 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (5)](#perusahaan--platform-5)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +23,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Oman](https://www.cert.gov.om) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Oman](https://www.cert.gov.om) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ocert999@ita.gov.om`
+  - Kontak: [ocert999@ita.gov.om](mailto:ocert999@ita.gov.om)
   - Bahasa: AR/EN
   - Domain: `cert.gov.om`
   - Kanal: email
@@ -42,7 +37,7 @@
 
 ## Perusahaan & platform (5)
 
-- [BugBounty.om](https://bugbounty.om/Home/BugbountyProgram) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [BugBounty.om](https://bugbounty.om/Home/BugbountyProgram) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -55,11 +50,11 @@
 
   </details>
 
-- [OMPAY](https://ompay.om/security-infrastructure) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Jangan mengakses data pelanggan, mengubah sistem, atau menjalankan pengujian denial-of-service, dan berikan waktu wajar untuk perbaikan sebelum pengungkapan publik.
+- [OMPAY](https://ompay.om/security-infrastructure) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Jangan mengakses data pelanggan, mengubah sistem, atau menjalankan pengujian denial-of-service, dan berikan waktu wajar untuk perbaikan sebelum pengungkapan publik.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@ompay.com`
+  - Kontak: [support@ompay.com](mailto:support@ompay.com)
   - Bahasa: EN/AR
   - Domain: `ompay.om`
   - Kanal: email
@@ -71,7 +66,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@thawani.om`
+  - Kontak: [security@thawani.om](mailto:security@thawani.om)
   - Bahasa: EN
   - Domain: `thawani.om`
   - Kanal: email
@@ -79,11 +74,11 @@
 
   </details>
 
-- [Vodafone Oman](https://www.vodafone.om/report-a-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Vodafone Oman](https://www.vodafone.om/report-a-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@vodafone.om`
+  - Kontak: [security@vodafone.om](mailto:security@vodafone.om)
   - Imbalan: Bounty berbayar (merujuk bounty HackerOne; nominal tidak dicantumkan di halaman resmi)
   - Bahasa: EN
   - Domain: `vodafone.om`
@@ -97,13 +92,13 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Mithaq](https://mithaq.om/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Mithaq](https://mithaq.om/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@mithaq.om`
-  - Kebijakan: https://mithaq.om/security
-  - Pengajuan: https://mithaq.om/#contact
+  - Kontak: [security@mithaq.om](mailto:security@mithaq.om)
+  - [Kebijakan](https://mithaq.om/security)
+  - [Pengajuan](https://mithaq.om/#contact)
   - Bahasa: EN/AR
   - Domain: `mithaq.om`
   - Kanal: email, security_txt

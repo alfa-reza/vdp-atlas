@@ -1,23 +1,20 @@
 # Sri Lanka
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Sri-Lanka.md)
 
-**9 active VDPs/bounties** · **10 passive channels** · [National government (5)](#national-government-5) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (1)](#universities--institutions-1)
+**9 active VDPs/bounties** · **10 passive reporting channels** · [National government (5)](#national-government-5) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,50 +25,50 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [PDASL](https://pdasl.gov.lk/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [PDASL](https://pdasl.gov.lk/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `exploresrilanka@pdasl.gov.lk`
+  - Contact: [exploresrilanka@pdasl.gov.lk](mailto:exploresrilanka@pdasl.gov.lk)
   - Domains: `pdasl.gov.lk`
   - Channels: email
 
   </details>
-- [President's Fund / President's Office](https://www.presidentsfund.gov.lk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [President's Fund / President's Office](https://www.presidentsfund.gov.lk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@presidentfund.gov.lk`
+  - Contact: [security@presidentfund.gov.lk](mailto:security@presidentfund.gov.lk)
   - Domains: `presidentsfund.gov.lk`
   - Channels: email, security_txt
   - security.txt contact security@presidentfund.gov.lk.
 
   </details>
-- [President's Media Division (PMD)](https://pmd.gov.lk) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [President's Media Division (PMD)](https://pmd.gov.lk) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `news@pmd.gov.lk`
+  - Contact: [news@pmd.gov.lk](mailto:news@pmd.gov.lk)
   - Domains: `pmd.gov.lk`
   - Channels: email
   - pmd.gov.lk; no public security page found; the previously listed info@pmd.gov.lk is unconfirmed.
 
   </details>
-- [Prime Minister's Office](https://www.pmoffice.gov.lk/divisions/8) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Prime Minister's Office](https://www.pmoffice.gov.lk/divisions/8) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@pmoffice.gov.lk`
+  - Contact: [info@pmoffice.gov.lk](mailto:info@pmoffice.gov.lk)
   - Domains: `pmoffice.gov.lk`
   - Channels: email
   - Passive-findings channel (also secpm@pmoffice.gov.lk). Identity correction: pmd.gov.lk is the President's Media Division, not the Prime Minister's Division; this entry previously conflated the two; the PM Office is pmoffice.gov.lk.
 
   </details>
-- [Sri Lanka CERT](https://www.cert.gov.lk/faqs) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sri Lanka CERT](https://www.cert.gov.lk/faqs) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `report@cert.gov.lk`
+  - Contact: [report@cert.gov.lk](mailto:report@cert.gov.lk)
   - Languages: EN
   - Domains: `cert.gov.lk`
   - Channels: email
@@ -81,13 +78,13 @@
 
 ## Companies & platforms (13)
 
-- [AnyBanQ](https://anybanq.lk/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [AnyBanQ](https://anybanq.lk/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@anybanq.lk`
-  - Policy: https://anybanq.lk/security
-  - security.txt: https://anybanq.lk/.well-known/security.txt
+  - Contact: [info@anybanq.lk](mailto:info@anybanq.lk)
+  - [Policy](https://anybanq.lk/security)
+  - [security.txt](https://anybanq.lk/.well-known/security.txt)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `anybanq.lk`
@@ -96,11 +93,11 @@
 
   </details>
 
-- [Arimac Vulnerability Disclosure Policy](https://arimac.digital/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Arimac Vulnerability Disclosure Policy](https://arimac.digital/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc@arimaclanka.com`
+  - Contact: [soc@arimaclanka.com](mailto:soc@arimaclanka.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you act in good faith, comply with this Vulnerability Disclosure Policy, make every effort to avoid privacy violations, data destruction, service interruption, or disruption to our systems, and promptly report any vulnerabilities you discover, we will not pursue legal action against you solely for your vulnerability research and disclosure activities conducted under this policy."
   - Languages: EN
@@ -110,11 +107,11 @@
 
   </details>
 
-- [Asyntax](https://www.asyntax.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Asyntax](https://www.asyntax.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@asyntax.com`
+  - Contact: [info@asyntax.com](mailto:info@asyntax.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action against researchers who act in good faith, follow this policy, and avoid privacy violations, data destruction and service disruption."
   - Recognition: Thank-you credit
@@ -125,11 +122,11 @@
 
   </details>
 
-- [Digital Trust Alliance (DigiT Portal) Responsible Disclosure](https://portal.digitaltrust.lk/policies/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Digital Trust Alliance (DigiT Portal) Responsible Disclosure](https://portal.digitaltrust.lk/policies/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `privacy@digitaltrust.lk`
+  - Contact: [privacy@digitaltrust.lk](mailto:privacy@digitaltrust.lk)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you act in good faith and follow these rules, we will treat your research as authorised, work with you to understand and fix the problem, and will not pursue or support legal action against you for it."
   - Recognition: Hall of Fame
@@ -140,11 +137,11 @@
 
   </details>
 
-- [SriLankan Airlines](https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [SriLankan Airlines](https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@srilankan.com`
+  - Contact: [cybersecurity@srilankan.com](mailto:cybersecurity@srilankan.com)
   - Safe harbor: Partial
   - Languages: EN
   - Domains: `dt.srilankan.com`
@@ -157,8 +154,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `hello@sundevs.net`
-  - security.txt: https://sunlicense.com/.well-known/security.txt
+  - Contact: [hello@sundevs.net](mailto:hello@sundevs.net)
+  - [security.txt](https://sunlicense.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `docs.sunlicense.com`
   - Channels: email, security_txt
@@ -166,12 +163,12 @@
 
   </details>
 
-- [Tryso](https://tryso.lk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Testing is limited to your own account and organization, or a test organization you create.
+- [Tryso](https://tryso.lk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Testing is limited to your own account and organization, or a test organization you create.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tryso.lk`
-  - Policy: https://tryso.lk/legal/lk/security
+  - Contact: [security@tryso.lk](mailto:security@tryso.lk)
+  - [Policy](https://tryso.lk/legal/lk/security)
   - Safe harbor: Partial
   - Safe harbor quote: "We will not pursue legal action against, or ask authorities to investigate, researchers who: test only against their own account and organization, or a test organization they created; do not access, modify or delete other customers' data, and stop and report immediately if they encounter it;"
   - Recognition: Thank-you credit
@@ -186,8 +183,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@wincore.lk`
-  - Policy: https://wincore.lk/security
+  - Contact: [security@wincore.lk](mailto:security@wincore.lk)
+  - [Policy](https://wincore.lk/security)
   - Languages: EN
   - Domains: `wincore.lk`
   - Channels: email
@@ -200,59 +197,59 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Aitken Spence](https://www.aitkenspence.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Aitken Spence](https://www.aitkenspence.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `itmanager@aitkenspence.lk`
-  - security.txt: https://www.aitkenspence.com/.well-known/security.txt
+  - Contact: [itmanager@aitkenspence.lk](mailto:itmanager@aitkenspence.lk)
+  - [security.txt](https://www.aitkenspence.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `aitkenspence.com`
   - Channels: security_txt, email
   - Sri Lankan group whose businesses include hotel operations. Its security.txt lists itmanager@aitkenspence.lk as the security contact and expires in 2030; no policy page, reward or safe-harbor statement is published.
 
   </details>
-- [Cozy Hub Digital](https://cozyhub.lk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Cozy Hub Digital](https://cozyhub.lk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@cozyhub.lk`
-  - Policy: https://cozyhub.lk/security
+  - Contact: [security@cozyhub.lk](mailto:security@cozyhub.lk)
+  - [Policy](https://cozyhub.lk/security)
   - Languages: EN
   - Domains: `cozyhub.lk`
   - Channels: email
   - Short responsible-disclosure section on the security page; no scope, rules or safe-harbor wording.
 
   </details>
-- [INVORG](https://websitesdemo.invorg.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [INVORG](https://websitesdemo.invorg.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@invorg.com`
+  - Contact: [security@invorg.com](mailto:security@invorg.com)
   - Languages: EN
   - Domains: `websitesdemo.invorg.com`
   - Channels: email
   - Demo subdomain; verify legitimacy as a production page first.
 
   </details>
-- [Kapruka](https://www.kapruka.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kapruka](https://www.kapruka.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `gayathri@kapruka.com`
-  - security.txt: https://www.kapruka.com/.well-known/security.txt
+  - Contact: [gayathri@kapruka.com](mailto:gayathri@kapruka.com)
+  - [security.txt](https://www.kapruka.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `kapruka.com`
   - Channels: security_txt, email
   - Sri Lankan e-commerce retailer. Its security.txt lists two named contacts (gayathri@kapruka.com and madushanka@kapruka.com) and asks for private disclosure until the issue is remediated; no policy page, reward or safe harbor is mentioned.
 
   </details>
-- [Moneta (FinTech Hive)](https://moneta.lk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Moneta (FinTech Hive)](https://moneta.lk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@moneta.lk`
-  - Policy: https://www.moneta.lk/security
+  - Contact: [security@moneta.lk](mailto:security@moneta.lk)
+  - [Policy](https://www.moneta.lk/security)
   - Languages: EN
   - Domains: `moneta.lk`
   - Channels: email
@@ -262,14 +259,14 @@
 
 ## Universities & institutions (1)
 
-- [Lyceum International School](https://www.lyceum.lk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Lyceum International School](https://www.lyceum.lk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `web@zuse.lk`
-  - Policy: https://www.lyceum.lk/legal/security
-  - security.txt: https://www.lyceum.lk/.well-known/security.txt
-  - Hall of Fame: https://www.lyceum.lk/.well-known/credits.txt
+  - Contact: [web@zuse.lk](mailto:web@zuse.lk)
+  - [Policy](https://www.lyceum.lk/legal/security)
+  - [security.txt](https://www.lyceum.lk/.well-known/security.txt)
+  - [Hall of Fame](https://www.lyceum.lk/.well-known/credits.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and Lyceum International School will not recommend or pursue legal action related to your research."
   - Recognition: Thank-you credit

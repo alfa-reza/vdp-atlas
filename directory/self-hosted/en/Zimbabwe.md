@@ -1,23 +1,17 @@
 # Zimbabwe
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Zimbabwe.md)
 
-**2 active VDPs/bounties** · **1 passive channels** · [Companies & platforms (3)](#companies--platforms-3)
+**2 active VDPs/bounties** · **1 passive reporting channels** · [Companies & platforms (3)](#companies--platforms-3)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -27,8 +21,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@cliffsecurity.co.zw`
-  - Policy: https://www.cliffsecurity.net/legal/vulnerability-disclosure
+  - Contact: [info@cliffsecurity.co.zw](mailto:info@cliffsecurity.co.zw)
+  - [Policy](https://www.cliffsecurity.net/legal/vulnerability-disclosure)
   - Languages: EN
   - Domains: `cliffsecurity.net`, `cliffsecurity.co.zw`
   - Channels: email
@@ -36,12 +30,12 @@
 
   </details>
 
-- [Erudyt Responsible Disclosure](https://www.erudyt.co.zw/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Erudyt Responsible Disclosure](https://www.erudyt.co.zw/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@erudyt.co.zw`
-  - Policy: https://security.erudyt.co.zw/responsible-disclosure
+  - Contact: [security@erudyt.co.zw](mailto:security@erudyt.co.zw)
+  - [Policy](https://security.erudyt.co.zw/responsible-disclosure)
   - Safe harbor: Explicit
   - Safe harbor quote: "When you act in good faith and follow these rules, we regard your research as authorised, will work with you to understand and resolve the issue and will not pursue action against you."
   - Recognition: Thank-you credit
@@ -57,7 +51,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Zorithal](https://zorithal.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Zorithal](https://zorithal.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 

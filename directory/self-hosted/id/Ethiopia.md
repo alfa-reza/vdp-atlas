@@ -1,23 +1,16 @@
 # Etiopia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Ethiopia.md)
 
-**0 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**0 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +21,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ETHIO-CERT / INSA](https://www.ethiocert.gov.et/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ETHIO-CERT / INSA](https://www.ethiocert.gov.et/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ethiocert@insa.gov.et`
+  - Kontak: [ethiocert@insa.gov.et](mailto:ethiocert@insa.gov.et)
   - Bahasa: EN
   - Domain: `ethiocert.gov.et`
   - Kanal: email
@@ -47,12 +40,12 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Commercial Bank of Ethiopia Vulnerability Disclosure](https://combanketh.et/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Commercial Bank of Ethiopia Vulnerability Disclosure](https://combanketh.et/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@cbe.com.et`
-  - Kebijakan: https://combanketh.et/Security_Vulnerability_Disclosure_Standard_Procedure.pdf
+  - Kontak: [cybersecurity@cbe.com.et](mailto:cybersecurity@cbe.com.et)
+  - [Kebijakan](https://combanketh.et/Security_Vulnerability_Disclosure_Standard_Procedure.pdf)
   - Bahasa: EN
   - Domain: `combanketh.et`, `cbe.com.et`, `cbeib.com.et`, `cbebirr.com.et`
   - Kanal: email
@@ -67,11 +60,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Addis Ababa University](https://aau.edu.et) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Addis Ababa University](https://aau.edu.et) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ict@aau.edu.et`
+  - Kontak: [ict@aau.edu.et](mailto:ict@aau.edu.et)
   - Pengakuan: Surat apresiasi
   - Bahasa: EN
   - Domain: `aau.edu.et`

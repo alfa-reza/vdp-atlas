@@ -1,34 +1,29 @@
 # Brunei
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Brunei.md)
 
-**1 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2)
+**1 active VDPs/bounties** · **1 passive reporting channels** · [National government (2)](#national-government-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (2)
 
-- [Brunei Cybersecurity Association (BCSA) Vulnerability Disclosure](https://bcsa.bn/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Only test accounts you own or have explicit permission to use.
+- [Brunei Cybersecurity Association (BCSA) Vulnerability Disclosure](https://bcsa.bn/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Only test accounts you own or have explicit permission to use.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@bcsa.bn`
-  - security.txt: https://bcsa.bn/.well-known/security.txt
+  - Contact: [security@bcsa.bn](mailto:security@bcsa.bn)
+  - [security.txt](https://bcsa.bn/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action against researchers who report in good faith and follow the guidance on this page."
   - Recognition: Thank-you credit
@@ -44,11 +39,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [BruCERT / Cyber Security Brunei](https://csb.gov.bn/brucert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [BruCERT / Cyber Security Brunei](https://csb.gov.bn/brucert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@brucert.org.bn`
+  - Contact: [cert@brucert.org.bn](mailto:cert@brucert.org.bn)
   - Domains: `csb.gov.bn`
   - Channels: email
   - National CERT since 2004 (APCERT/FIRST/OIC-CERT)

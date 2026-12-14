@@ -1,36 +1,29 @@
 # Serbia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Serbia.md)
 
-**2 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (1)](#companies--platforms-1)
+**2 active VDPs/bounties** · **1 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (1)](#companies--platforms-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (2)
 
-- [RNIDS (Serbian National Internet Domain Registry)](https://www.rnids.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [RNIDS (Serbian National Internet Domain Registry)](https://www.rnids.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@rnids.rs`
-  - Policy: https://www.rnids.rs/en/security-policy
-  - Submission: https://www.rnids.rs/en/contact
-  - security.txt: https://www.rnids.rs/.well-known/security.txt
+  - Contact: [security@rnids.rs](mailto:security@rnids.rs)
+  - [Policy](https://www.rnids.rs/en/security-policy)
+  - [Submission](https://www.rnids.rs/en/contact)
+  - [security.txt](https://www.rnids.rs/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "RNIDS considers vulnerability research conducted in accordance with this policy to be authorized. RNIDS will not initiate legal action against individuals who act in good faith, comply with this policy, and allow reasonable time for remediation prior to public disclosure."
   - Languages: EN/SR
@@ -45,11 +38,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [SRB-CERT + GOVCERT.RS](https://www.cert.rs/en/cesto-postavljana-pitanja.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SRB-CERT + GOVCERT.RS](https://www.cert.rs/en/cesto-postavljana-pitanja.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@cert.rs`
+  - Contact: [info@cert.rs](mailto:info@cert.rs)
   - Languages: SR/EN
   - Domains: `cert.rs`
   - Channels: email, form
@@ -59,13 +52,13 @@
 
 ## Companies & platforms (1)
 
-- [A1 Srbija](https://a1.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [A1 Srbija](https://a1.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible.disclosure@a1.group`
-  - Policy: https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje
-  - PGP: https://keys.openpgp.org/search?q=C45195B3EB908ADBCDD2982C8F522AE81AE885B2
+  - Contact: [responsible.disclosure@a1.group](mailto:responsible.disclosure@a1.group)
+  - [Policy](https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje)
+  - [PGP](https://keys.openpgp.org/search?q=C45195B3EB908ADBCDD2982C8F522AE81AE885B2)
   - Safe harbor: Explicit
   - Safe harbor quote: "Nećemo podizati optužnicu kao rezultat demonstriranja ranjivosti. Preduslov je da poštuješ gore navedene uslove."
   - Languages: SR/EN

@@ -1,23 +1,18 @@
 # Andorra
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Andorra.md)
 
-**1 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
+**1 active VDPs/bounties** · **1 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +23,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CSIRT-AD / ANC-AD](https://tf-csirt.org/trusted-introducer/directory/teams/csirt-ad-ad/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> constituency is entities based in Andorra and persons in Andorra
+- [CSIRT-AD / ANC-AD](https://tf-csirt.org/trusted-introducer/directory/teams/csirt-ad-ad/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> constituency is entities based in Andorra and persons in Andorra
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt.anc@govern.ad`
+  - Contact: [csirt.anc@govern.ad](mailto:csirt.anc@govern.ad)
   - Languages: CA
   - Domains: `tf-csirt.org`
   - Channels: email
@@ -42,15 +37,15 @@
 
 ## Companies & platforms (1)
 
-- [BlackDogs CSIRT Andorra (BD-CSIRT-AD)](https://blackdogs.io/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [BlackDogs CSIRT Andorra (BD-CSIRT-AD)](https://blackdogs.io/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@blackdogs.io`
-  - Policy: https://blackdogs.io/csirt/vulnerability-disclosure
-  - Submission: https://blackdogs.io/csirt/andorra/rfc2350
-  - security.txt: https://blackdogs.io/.well-known/security.txt
-  - PGP: https://blackdogs.io/csirt/csirt-blackdogs.asc
+  - Contact: [csirt@blackdogs.io](mailto:csirt@blackdogs.io)
+  - [Policy](https://blackdogs.io/csirt/vulnerability-disclosure)
+  - [Submission](https://blackdogs.io/csirt/andorra/rfc2350)
+  - [security.txt](https://blackdogs.io/.well-known/security.txt)
+  - [PGP](https://blackdogs.io/csirt/csirt-blackdogs.asc)
   - Safe harbor: Explicit
   - Safe harbor quote: "BlackDogs Security will not initiate or support legal action against researchers who act in good faith and in accordance with this policy. We consider such research to be authorised conduct, and we will not report it to law enforcement as an attack."
   - Recognition: Thank-you credit

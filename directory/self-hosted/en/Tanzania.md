@@ -1,23 +1,16 @@
 # Tanzania
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Tanzania.md)
 
-**1 active VDPs/bounties** · **3 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2)
+**1 active VDPs/bounties** · **3 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,22 +21,22 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [TZ-CERT](https://tzcert.go.tz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TZ-CERT](https://tzcert.go.tz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `incidents@tzcert.go.tz`
+  - Contact: [incidents@tzcert.go.tz](mailto:incidents@tzcert.go.tz)
   - Languages: EN
   - Domains: `tzcert.go.tz`
   - Channels: email
   - incidents@tzcert.go.tz with "Report Incident" feature;. Also publishes weekly honeypot reports on tzcert.go.tz.
 
   </details>
-- [TZ-FinCERT (Financial Sector CERT, Bank of Tanzania)](https://tzfincert.bot.go.tz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TZ-FinCERT (Financial Sector CERT, Bank of Tanzania)](https://tzfincert.bot.go.tz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `tz-fincert@bot.go.tz`
+  - Contact: [tz-fincert@bot.go.tz](mailto:tz-fincert@bot.go.tz)
   - Languages: EN
   - Domains: `tzfincert.bot.go.tz`
   - Channels: form, email, cert
@@ -53,11 +46,11 @@
 
 ## Companies & platforms (2)
 
-- [Vodacom Tanzania Bug Bounty](https://www.vodacom.co.tz/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Vodacom Tanzania Bug Bounty](https://www.vodacom.co.tz/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@vodacom.co.tz`
+  - Contact: [bugbounty@vodacom.co.tz](mailto:bugbounty@vodacom.co.tz)
   - Reward: Paid bounty (amounts not published; HackerOne payout)
   - Languages: EN
   - Domains: `vodacom.co.tz`
@@ -71,11 +64,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Exim Bank Tanzania security.txt](https://eximbank.co.tz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Exim Bank Tanzania security.txt](https://eximbank.co.tz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@eximbank.co.tz`
+  - Contact: [security@eximbank.co.tz](mailto:security@eximbank.co.tz)
   - Languages: EN
   - Domains: `eximbank.co.tz`
   - Channels: security_txt, email

@@ -9,16 +9,55 @@ restrictions, passive-only, unverified external) is never hidden in a fold.
 from __future__ import annotations
 
 import re
+import string
 
 from dataset import clean_display_name, clean_note_prose, is_uninformative, present_list, present_str
 
 # Icons are local thesvg UI SVG files under assets/icons/ (CC BY 4.0, see
 # notice/README.md), referenced as <img> tags because GitHub strips inline
-# <svg> from Markdown. Alt text stays empty: every icon sits next to either
-# a text label (legend) or a details section that spells the same facts out,
-# so alt text would only duplicate nearby words.
+# <svg> from Markdown. Every icon carries a meaningful localized alt/title
+# (screen readers and hover), and important state is always repeated as
+# text next to the icon, never carried by the icon alone. Icon colors are
+# mid-tone fills chosen to stay legible on GitHub's light and dark themes.
+ICON_LABEL = {
+    "coins": ("Monetary bounty", "Bounty berbayar"),
+    "shield": ("Safe harbor: stated/partial (as stated, not verified)", "Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"),
+    "shield-check": ("Safe harbor: explicit (verified)", "Safe harbor: eksplisit (terverifikasi)"),
+    "trophy": ("Hall of Fame", "Hall of Fame"),
+    "certificate": ("Certificate", "Sertifikat"),
+    "award": ("Public credit", "Kredit publik"),
+    "mail": ("Appreciation letter", "Surat apresiasi"),
+    "gift": ("Swag / token reward", "Suvenir / imbalan token"),
+    "lock": ("Restricted or invite-only (see text)", "Terbatas atau khusus undangan (lihat teks)"),
+    "inbox": ("Passive reporting only, no testing authorization", "Pelaporan pasif saja, tanpa izin pengujian"),
+    "badge-check": ("CVE credit", "Kredit CVE"),
+    "chart-column": ("Leaderboard", "Papan peringkat"),
+}
+# Canonical legend order; a page legend only lists icons it actually uses.
+LEGEND_ORDER = [
+    "coins", "shield", "shield-check", "trophy", "certificate", "award",
+    "mail", "gift", "badge-check", "chart-column", "lock", "inbox",
+]
+
+
 def icon(name: str, lang: str = "en", base: str = "") -> str:
-    return f'<img src="{base}assets/icons/{name}.svg" width="16" height="16" alt="">'
+    label = ICON_LABEL.get(name, ("", ""))[1 if lang == "id" else 0]
+    label = label.replace('"', "&quot;")
+    return f'<img src="{base}assets/icons/{name}.svg" width="16" height="16" alt="{label}" title="{label}">'
+
+
+def page_icons_self(programs) -> set:
+    used: set = set()
+    for p in programs:
+        used.update(self_entry_icons(p))
+    return used
+
+
+def page_icons_hosted(entries) -> set:
+    used: set = set()
+    for e in entries:
+        used.update(hosted_entry_icons(e))
+    return used
 
 
 RECOGNITION_ICONS = {
@@ -65,28 +104,23 @@ def link(name, url) -> str:
     return f"[{label}]({safe_url(url)})" if url else f"**{label}**"
 
 
-def legend(lang: str = "en", icon_base: str = "") -> str:
+def legend(lang: str = "en", icon_base: str = "", icons=None) -> str:
+    """Collapsed icon legend listing only ``icons`` (default: all known).
+
+    Pages pass the set of icons their entries actually use, so a legend
+    never documents icons that cannot appear there (e.g. no legend at all
+    on external-reference pages, whose entries carry no icons).
+    """
+    wanted = [n for n in LEGEND_ORDER if icons is None or n in icons]
+    if not wanted:
+        return ""
+    idx = 1 if lang == "id" else 0
+    title = "Legenda ikon" if lang == "id" else "Icon legend"
+    rows = [f"- {icon(name, lang, icon_base)} {ICON_LABEL[name][idx]}" for name in wanted]
     if lang == "id":
-        title = "Legenda ikon"
-        items = [
-            ("coins", "Bounty berbayar"), ("shield", "*Safe harbor* tertulis"),
-            ("trophy", "Hall of Fame"), ("certificate", "Sertifikat"),
-            ("award", "Kredit publik"), ("mail", "Surat apresiasi"),
-            ("gift", "Suvenir"), ("lock", "Terbatas/khusus undangan"),
-            ("inbox", "Pasif saja"),
-        ]
-        note = "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*"
+        note = "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*"
     else:
-        title = "Icon legend"
-        items = [
-            ("coins", "Monetary bounty"), ("shield", "Safe harbor (as stated)"),
-            ("trophy", "Hall of Fame"), ("certificate", "Certificate"),
-            ("award", "Public credit"), ("mail", "Appreciation letter"),
-            ("gift", "Swag"), ("lock", "Restricted / invite-only"),
-            ("inbox", "Passive only"),
-        ]
-        note = "*Absence of an icon does not prove a feature is unavailable; always check the official policy.*"
-    rows = [f"- {icon(name, lang, icon_base)} {label}" for name, label in items]
+        note = "*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*"
     return "\n".join([
         "<details>",
         f"<summary><strong>{title}</strong></summary>",
@@ -97,6 +131,25 @@ def legend(lang: str = "en", icon_base: str = "") -> str:
         "",
         "</details>",
     ])
+
+
+def alpha_nav(names, prefix: str = "letter") -> str:
+    """One-line A-Z jump navigation to ``#<prefix>-x`` anchors on the page."""
+    letters = sorted({(n.strip()[0].upper() if n.strip() and n.strip()[0] in _ASCII_LETTERS else "#") for n in names})
+    bits = []
+    for ch in letters:
+        key = "other" if ch == "#" else ch.lower()
+        label = "#" if ch == "#" else ch
+        bits.append(f"[{label}](#{prefix}-{key})")
+    return " · ".join(bits)
+
+
+def alpha_anchor(name: str, prefix: str = "letter") -> str:
+    ch = (name or "").strip()[:1] or "#"
+    key = ch.lower() if ch in _ASCII_LETTERS else "other"
+    return f'<a id="{prefix}-{key}"></a>'
+
+_ASCII_LETTERS = string.ascii_letters
 
 
 def _details_block(detail_lines: list[str], lang: str, indent: str = "  ") -> list[str]:
@@ -130,14 +183,14 @@ def _reward_amount_text(e: dict) -> str:
     return ""
 
 
-def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str, icon_base: str = "") -> str:
-    is_id = lang == "id"
-    dname = clean_display_name(p["name"], country_en, is_global)
-    url = present_str(p.get("official_url"))
-    headline = link(dname, url)
+def self_entry_icons(p: dict, lang: str = "en") -> list[str]:
+    """Icons shown on a self-hosted entry headline, deduplicated.
 
+    Deduplication matters: 'swag' recognition and a 'token' reward both
+    map to the gift icon, and the lock icon must appear at most once even
+    though restrictions are rendered separately from the flag icons.
+    """
     icons: list[str] = []
-    suffix_bits: list[str] = []
     if p.get("program_type") == "passive":
         icons.append("inbox")
     if p.get("reward") == "paid":
@@ -147,14 +200,40 @@ def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str, icon
         icons.append("shield-check")
     elif sh == "partial":
         icons.append("shield")
-        suffix_bits.append("(partial)" if not is_id else "(parsial)")
     for rec in present_list(p.get("recognition")):
         if rec in RECOGNITION_ICONS:
             icons.append(RECOGNITION_ICONS[rec])
     if p.get("reward") == "token":
         icons.append("gift")
+    restr = p.get("restriction")
+    restr_text = present_str(restr.get(lang) or restr.get("en")) if isinstance(restr, dict) else ""
+    if restr_text:
+        icons.append("lock")
+    return _dedup_icons(icons)
 
-    icons = _dedup_icons(icons)
+
+def hosted_entry_icons(e: dict) -> list[str]:
+    icons: list[str] = []
+    if e.get("offers_bounties") is True:
+        icons.append("coins")
+    if present_str(e.get("safe_harbor")) in ("stated", "partial"):
+        icons.append("shield")
+    if present_str(e.get("submission_state")) == "invite_only":
+        icons.append("lock")
+    return _dedup_icons(icons)
+
+
+def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str, icon_base: str = "") -> str:
+    is_id = lang == "id"
+    dname = clean_display_name(p["name"], country_en, is_global)
+    url = present_str(p.get("official_url"))
+    headline = link(dname, url)
+
+    suffix_bits: list[str] = []
+    sh = present_str(p.get("safe_harbor"))
+    if sh == "partial":
+        suffix_bits.append("(partial)" if not is_id else "(parsial)")
+    icons = [n for n in self_entry_icons(p, lang) if n != "lock"]
     parts = [headline]
     if icons:
         parts.append(" ".join(icon(name, lang, icon_base) for name in icons))
@@ -177,9 +256,10 @@ def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str, icon
     def add_url(label, value):
         v = present_str(value)
         if v and v != official:
-            det.append(f"- {label}: {safe_url(v)}")
+            det.append(f"- [{label}]({safe_url(v)})")
     if present_str(p.get("contact_email")):
-        det.append(f"- {'Kontak' if is_id else 'Contact'}: `{esc_text(p['contact_email'])}`")
+        email = esc_text(p["contact_email"])
+        det.append(f"- {'Kontak' if is_id else 'Contact'}: [{email}](mailto:{email})")
     add_url("Policy" if not is_id else "Kebijakan", p.get("policy_url"))
     add_url("Submission" if not is_id else "Pengajuan", p.get("contact_url"))
     add_url("security.txt", p.get("securitytxt_url"))
@@ -232,20 +312,13 @@ def format_passive_line(p: dict, country_en: str, is_global: bool, lang: str, ic
 
 def render_hosted_entry(e: dict, icon_base: str = "") -> str:
     headline = link(e.get("name", ""), e.get("program_url"))
-    icons: list[str] = []
-    if e.get("offers_bounties") is True:
-        icons.append("coins")
+    icons = hosted_entry_icons(e)
     sh = present_str(e.get("safe_harbor"))
-    suffix: list[str] = []
-    if sh in ("stated", "partial"):
-        icons.append("shield")
     state = present_str(e.get("submission_state"))
     state_text = STATE_LABEL_EN.get(state, "")
-    if state == "invite_only":
-        icons.append("lock")
     parts = [headline]
-    if _dedup_icons(icons):
-        parts.append(" ".join(icon(name, "en", icon_base) for name in _dedup_icons(icons)))
+    if icons:
+        parts.append(" ".join(icon(name, "en", icon_base) for name in icons))
     if sh == "partial":
         parts.append("(partial)")
     if state_text:
@@ -278,13 +351,14 @@ def render_hosted_entry(e: dict, icon_base: str = "") -> str:
     if org:
         det.append(f"- Organisation type: {esc_text(org)}")
     if present_str(e.get("website")):
-        det.append(f"- Website: {safe_url(e['website'])}")
+        det.append(f"- [Website]({safe_url(e['website'])})")
     if present_str(e.get("policy_url")):
-        det.append(f"- Policy: {safe_url(e['policy_url'])}")
+        det.append(f"- [Policy]({safe_url(e['policy_url'])})")
     if present_str(e.get("disclosure_url")):
-        det.append(f"- Disclosure: {safe_url(e['disclosure_url'])}")
+        det.append(f"- [Disclosure]({safe_url(e['disclosure_url'])})")
     if present_str(e.get("contact_email")):
-        det.append(f"- Contact: `{esc_text(e['contact_email'])}`")
+        email = esc_text(e["contact_email"])
+        det.append(f"- Contact: [{email}](mailto:{email})")
     if e.get("managed") is True:
         det.append("- Platform-managed program")
     lines.extend(_details_block(det, "en"))
@@ -298,13 +372,14 @@ def render_external_entry(e: dict) -> str:
     # repeating it on every bullet would bury the useful links.
     det: list[str] = []
     if present_str(e.get("website")):
-        det.append(f"- Website: {safe_url(e['website'])}")
+        det.append(f"- [Website]({safe_url(e['website'])})")
     if present_str(e.get("policy_url")):
-        det.append(f"- Policy: {safe_url(e['policy_url'])}")
+        det.append(f"- [Policy]({safe_url(e['policy_url'])})")
     if present_str(e.get("disclosure_url")):
-        det.append(f"- Disclosure / contact: {safe_url(e['disclosure_url'])}")
+        det.append(f"- [Disclosure / contact]({safe_url(e['disclosure_url'])})")
     if present_str(e.get("contact_email")):
-        det.append(f"- Contact: `{esc_text(e['contact_email'])}`")
+        email = esc_text(e["contact_email"])
+        det.append(f"- Contact: [{email}](mailto:{email})")
     cc = present_str(e.get("country_code"))
     if cc and cc != "GLOBAL":
         det.append(f"- Country: {esc_text(cc)} (inferred by scraper, unverified)")

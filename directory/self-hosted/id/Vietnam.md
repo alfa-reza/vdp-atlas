@@ -1,23 +1,20 @@
 # Vietnam
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Vietnam.md)
 
-**5 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (8)](#perusahaan--platform-8)
+**5 VDP & bounty aktif** · **7 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (8)](#perusahaan--platform-8)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +25,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)](https://canhbao.ncsc.gov.vn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)](https://canhbao.ncsc.gov.vn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -38,7 +35,7 @@
   - Portal National Cyber Security Monitoring Centre (NCSC, Cục An toàn thông tin). Menerima peringatan kerentanan untuk situs .vn mana pun yang pemiliknya tidak merespons, serta laporan phishing, insiden serangan, dan lainnya. Tidak ada safe harbor, Hall of Fame, atau hadiah.
 
   </details>
-- [Vietnam Authority of Information Security (AIS) incident reporting](https://ais.gov.vn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Vietnam Authority of Information Security (AIS) incident reporting](https://ais.gov.vn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -56,22 +53,22 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Ha Tinh Province cyber security incident hotline (Công an tỉnh Hà Tĩnh)](https://hatinh.gov.vn/vi/chuyen-muc/duong-day-nong-tiep-nhan-su-co-man) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ha Tinh Province cyber security incident hotline (Công an tỉnh Hà Tĩnh)](https://hatinh.gov.vn/vi/chuyen-muc/duong-day-nong-tiep-nhan-su-co-man) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `anm.cat@hatinh.gov.vn`
+  - Kontak: [anm.cat@hatinh.gov.vn](mailto:anm.cat@hatinh.gov.vn)
   - Bahasa: VI
   - Domain: `hatinh.gov.vn`
   - Kanal: email, other
   - Saluran darurat pelaporan insiden an toàn thông tin mạng cấp tỉnh Hà Tĩnh, dikelola Phòng An ninh mạng và phòng chống tội phạm công nghệ cao, Công an tỉnh. Kontak: telepon 069.292.6555, email anm.cat@hatinh.gov.vn, ponsel/Zalo/Telegram 099.338.6777.
 
   </details>
-- [Hung Yen Province](https://hungyen.gov.vn/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Hung Yen Province](https://hungyen.gov.vn/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `doanhuumanh@gmail.com`
+  - Kontak: [doanhuumanh@gmail.com](mailto:doanhuumanh@gmail.com)
   - Bahasa: VI/EN
   - Domain: `hungyen.gov.vn`
   - Kanal: email, security_txt
@@ -81,11 +78,11 @@
 
 ## Perusahaan & platform (8)
 
-- [AgileTech](https://agiletech.vn/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [AgileTech](https://agiletech.vn/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `hello@agiletech.vn`
+  - Kontak: [hello@agiletech.vn](mailto:hello@agiletech.vn)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue you for reporting it in good faith."
   - Pengakuan: Ucapan terima kasih
@@ -100,7 +97,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `minh@smarttechctc.io`
+  - Kontak: [minh@smarttechctc.io](mailto:minh@smarttechctc.io)
   - Bahasa: EN
   - Domain: `smarttechctc.io`
   - Kanal: email
@@ -108,12 +105,12 @@
 
   </details>
 
-- [Vingroup (VinSOC Vulnerability Disclosure Program)](https://vinsoc.ai/en/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Hanya laporan dengan tingkat keparahan Tinggi atau Kritis (CVSS 7.0 ke atas) yang diterima.
+- [Vingroup (VinSOC Vulnerability Disclosure Program)](https://vinsoc.ai/en/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Hanya laporan dengan tingkat keparahan Tinggi atau Kritis (CVSS 7.0 ke atas) yang diterima.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vdp@vinsoc.vn`
-  - Kebijakan: https://vinsoc.ai/en/vdp-policy
+  - Kontak: [vdp@vinsoc.vn](mailto:vdp@vinsoc.vn)
+  - [Kebijakan](https://vinsoc.ai/en/vdp-policy)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "To the extent permitted by applicable law, for good-faith security research conducted in full compliance with this Policy, Vingroup will not proactively pursue legal action against a Researcher solely on the basis that the Researcher conducts security research, identifies, and reports a Security Vulnerability under this Policy."
   - Pengakuan: Hall of Fame, Ucapan terima kasih, Surat apresiasi
@@ -124,11 +121,11 @@
 
   </details>
 
-- [VNG Security Response Center / Zalo](https://vsrc.vng.com.vn/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [VNG Security Response Center / Zalo](https://vsrc.vng.com.vn/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vsrc@vng.com.vn`
+  - Kontak: [vsrc@vng.com.vn](mailto:vsrc@vng.com.vn)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you make a good faith effort to comply with this policy throughout your security research, we will consider it is authorized and VNG will not pursue legal action with your research."
   - Pengakuan: Hall of Fame
@@ -139,11 +136,11 @@
 
   </details>
 
-- [Z-SOFT](https://z-soft.com.vn/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Z-SOFT](https://z-soft.com.vn/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@z-soft.com.vn`
+  - Kontak: [security@z-soft.com.vn](mailto:security@z-soft.com.vn)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We do not take legal action against researchers who follow the rules above and act in good faith."
   - Pengakuan: Ucapan terima kasih
@@ -159,22 +156,22 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Be Group](https://be.com.vn/en/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Be Group](https://be.com.vn/en/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bsrc@be.com.vn`
+  - Kontak: [bsrc@be.com.vn](mailto:bsrc@be.com.vn)
   - Bahasa: EN
   - Domain: `be.com.vn`
   - Kanal: email
   - Be Group (BE GROUP JSC, Ho Chi Minh City), perusahaan ride-hailing dan pengiriman Vietnam, menerbitkan halaman pengungkapan yang bertanggung jawab. Laporan dikirim ke bsrc@be.com.vn dengan target respons 48 jam dan daftar masalah di luar cakupan. Tidak ada pernyataan safe harbor, imbalan, atau pengakuan.
 
   </details>
-- [FPT Software](https://fptsoftware.com/en/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [FPT Software](https://fptsoftware.com/en/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security_report@fpt.com`
+  - Kontak: [security_report@fpt.com](mailto:security_report@fpt.com)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `fptsoftware.com`, `fpt.com`
@@ -182,11 +179,11 @@
   - FPT Software, unit perangkat lunak FPT Corporation (Hanoi), menjalankan halaman pengungkapan kerentanan ini. Laporan dikirim lewat email ke security_report@fpt.com; FPT menyatakan menerbitkan advisory dan memakai milis security-announce untuk memberi kredit kepada pelapor. Halaman ini tidak menyatakan safe harbor dan tidak menawarkan imbalan.
 
   </details>
-- [NST Group (National Security Technology JSC)](https://nstgroup.vn/en/support/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NST Group (National Security Technology JSC)](https://nstgroup.vn/en/support/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@nstgroup.vn`
+  - Kontak: [contact@nstgroup.vn](mailto:contact@nstgroup.vn)
   - Bahasa: EN
   - Domain: `nstgroup.vn`
   - Kanal: email

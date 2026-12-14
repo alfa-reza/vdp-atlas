@@ -1,23 +1,16 @@
 # Mozambique
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Mozambique.md)
 
-**0 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2)
+**0 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,21 +21,21 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-MZ](https://cert.mz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-MZ](https://cert.mz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `incident@cert.mz`
-  - Kebijakan: https://cert.mz/rfc2350
-  - Pengajuan: https://cert.mz/incidente
-  - security.txt: https://cert.mz/.well-known/security.txt
+  - Kontak: [incident@cert.mz](mailto:incident@cert.mz)
+  - [Kebijakan](https://cert.mz/rfc2350)
+  - [Pengajuan](https://cert.mz/incidente)
+  - [security.txt](https://cert.mz/.well-known/security.txt)
   - Bahasa: PT/EN
   - Domain: `cert.mz`
   - Kanal: email, portal, security_txt
   - CERT-MZ adalah CSIRT nasional independen di Maputo, Mozambik, dengan profil RFC 2350 dan halaman insiden berbahasa Portugis yang secara eksplisit menerima laporan kerentanan pada sistem di Mozambik. Laporan dikirim ke incident@cert.mz dan ditangani secara rahasia pada jam kerja. Tidak ada otorisasi pengujian; tim ini hanya berperan sebagai penasihat dan koordinator.
 
   </details>
-- [CSIRT.GOV](https://csirt.gov.mz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [CSIRT.GOV](https://csirt.gov.mz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -52,11 +45,11 @@
   - Kanal pelaporan CSIRT pemerintah; kontak respons insiden siber nasional; kontak operasional aman.
 
   </details>
-- [nCSIRT.Mz / INTIC](http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [nCSIRT.Mz / INTIC](http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `reportar@csirt.mz`
+  - Kontak: [reportar@csirt.mz](mailto:reportar@csirt.mz)
   - Bahasa: PT
   - Domain: `ncsirt.mz`
   - Kanal: email
@@ -71,7 +64,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Inhaca Municipality](https://cminsaca.gov.mz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Inhaca Municipality](https://cminsaca.gov.mz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -81,7 +74,7 @@
   - security.txt munisipal berkontak Gmail (verifikasi live)
 
   </details>
-- [Pemba Municipality](https://cmcpemba.gov.mz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pemba Municipality](https://cmcpemba.gov.mz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 

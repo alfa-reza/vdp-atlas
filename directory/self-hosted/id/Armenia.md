@@ -1,23 +1,15 @@
 # Armenia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Armenia.md)
 
-**0 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+**0 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +20,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [AM-CERT](https://am-cert.am/report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [AM-CERT](https://am-cert.am/report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@am-cert.am`
+  - Kontak: [cert@am-cert.am](mailto:cert@am-cert.am)
   - Bahasa: EN
   - Domain: `am-cert.am`
   - Kanal: email
@@ -47,26 +39,26 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [KERI](https://keri.am/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KERI](https://keri.am/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@keri.am`
-  - Kebijakan: https://keri.am/en/security
+  - Kontak: [security@keri.am](mailto:security@keri.am)
+  - [Kebijakan](https://keri.am/en/security)
   - Bahasa: EN
   - Domain: `keri.am`
   - Kanal: email
   - Platform pesan antar makanan; catatan pengungkapan bertanggung jawab singkat meminta pelapor tidak mempublikasikan data pribadi atau rahasia. Tidak ada pernyataan safe harbor.
 
   </details>
-- [STP](https://stp.am/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [STP](https://stp.am/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `website@stp.am`
-  - Kebijakan: https://stp.am/trust/
-  - Pengajuan: https://stp.am/contact/
-  - security.txt: https://stp.am/.well-known/security.txt
+  - Kontak: [website@stp.am](mailto:website@stp.am)
+  - [Kebijakan](https://stp.am/trust/)
+  - [Pengajuan](https://stp.am/contact/)
+  - [security.txt](https://stp.am/.well-known/security.txt)
   - Bahasa: EN/HY/RU
   - Domain: `stp.am`
   - Kanal: security_txt, email

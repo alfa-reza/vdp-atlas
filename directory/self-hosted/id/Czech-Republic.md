@@ -1,35 +1,33 @@
 # Ceko
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Czech-Republic.md)
 
-**8 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (12)](#perusahaan--platform-12) · [Universitas & institusi (4)](#universitas--institusi-4)
+**8 VDP & bounty aktif** · **11 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (12)](#perusahaan--platform-12) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (2)
 
-- [NÚKIB / Národní úřad pro kybernetickou a informační bezpečnost](https://nukib.gov.cz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Otorisasi pengujian dalam kebijakan CVD mencakup situs nukib.gov.cz; kerentanan pada sistem lain dapat dilaporkan ke koordinator CVD nasional.
+- [NÚKIB / Národní úřad pro kybernetickou a informační bezpečnost](https://nukib.gov.cz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Otorisasi pengujian dalam kebijakan CVD mencakup situs nukib.gov.cz; kerentanan pada sistem lain dapat dilaporkan ke koordinator CVD nasional.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cvd@nukib.gov.cz`
-  - Kebijakan: https://nukib.gov.cz/cs/kontakty/cvd-politika/
-  - Pengajuan: https://portal.nukib.gov.cz/chci-vyridit/hlaseni-zranitelnosti
+  - Kontak: [cvd@nukib.gov.cz](mailto:cvd@nukib.gov.cz)
+  - [Kebijakan](https://nukib.gov.cz/cs/kontakty/cvd-politika/)
+  - [Pengajuan](https://portal.nukib.gov.cz/chci-vyridit/hlaseni-zranitelnosti)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "V případě, že objevitel zranitelnosti dodrží veškeré podmínky Politiky CVD, vzdávají se NÚKIB a společnost Active24, s.r.o., práva na náhradu škody vzniklé při objevování zranitelnosti, ledaže škoda byla způsobena hrubou nedbalostí nebo úmyslně."
   - Bahasa: CS/EN
@@ -44,11 +42,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NPI / mojeedu (National Pedagogical Institute of the Czech Republic)](https://www.npi.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NPI / mojeedu (National Pedagogical Institute of the Czech Republic)](https://www.npi.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@npi.cz`
+  - Kontak: [security@npi.cz](mailto:security@npi.cz)
   - Bahasa: EN/CS
   - Domain: `npi.cz`
   - Kanal: email, security_txt
@@ -63,11 +61,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Statutární město Brno](https://www.brno.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Statutární město Brno](https://www.brno.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `kybez@brno.cz`
+  - Kontak: [kybez@brno.cz](mailto:kybez@brno.cz)
   - Bahasa: EN/CS
   - Domain: `brno.cz`
   - Kanal: email, security_txt
@@ -81,7 +79,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@active24.cz`
+  - Kontak: [csirt@active24.cz](mailto:csirt@active24.cz)
   - Domain: `faq.active24.com`
   - Kanal: email
   - Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan.
@@ -92,14 +90,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@csfd.cz`
+  - Kontak: [security@csfd.cz](mailto:security@csfd.cz)
   - Domain: `csfd.cz`
   - Kanal: email
   - Basis data film Ceko yang halaman pengembangnya memuat informasi kontak keamanan bagi peneliti.
 
   </details>
 
-- [Kiwi.com](https://www.kiwi.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Kiwi.com](https://www.kiwi.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -111,13 +109,13 @@
 
   </details>
 
-- [Raiffeisenbank a.s. (Czech Republic)](https://www.rb.cz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengujian terbatas pada aplikasi seluler bank sendiri dan API-nya; sistem pihak ketiga dan cloud di luar cakupan.
+- [Raiffeisenbank a.s. (Czech Republic)](https://www.rb.cz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Pengujian terbatas pada aplikasi seluler bank sendiri dan API-nya; sistem pihak ketiga dan cloud di luar cakupan.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@rb.cz`
-  - Kebijakan: https://www.rb.cz/cvd-policy
-  - security.txt: https://www.rb.cz/.well-known/security.txt
+  - Kontak: [csirt@rb.cz](mailto:csirt@rb.cz)
+  - [Kebijakan](https://www.rb.cz/cvd-policy)
+  - [security.txt](https://www.rb.cz/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If conditions are met according to the version of CVD policy in effect on the date the vulnerability was reported, Researcher acts in good faith and complies with applicable law: no civil claims, no criminal complaint filed."
   - Pengakuan: Ucapan terima kasih
@@ -128,13 +126,13 @@
 
   </details>
 
-- [Seznam.cz](https://www.seznam.cz/.well-known/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Seznam.cz](https://www.seznam.cz/.well-known/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@firma.seznam.cz`
-  - security.txt: https://www.seznam.cz/.well-known/security.txt
-  - Hall of Fame: https://www.seznam.cz/.well-known/security-hall-of-fame.html
+  - Kontak: [csirt@firma.seznam.cz](mailto:csirt@firma.seznam.cz)
+  - [security.txt](https://www.seznam.cz/.well-known/security.txt)
+  - [Hall of Fame](https://www.seznam.cz/.well-known/security-hall-of-fame.html)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Authorized in view of any applicable laws, and we will not initiate or support legal action against you for accidental, good faith violations of this policy, and we will not bring a claim against you for circumvention of technology controls"
   - Pengakuan: Ucapan terima kasih, Hall of Fame, Pengakuan opsional
@@ -146,7 +144,7 @@
 
   </details>
 
-- [T-Mobile Czech Republic](https://www.t-mobile.cz/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [T-Mobile Czech Republic](https://www.t-mobile.cz/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -159,7 +157,7 @@
 
   </details>
 
-- [Václav Havel Airport Prague / Letiště Praha](https://www.prg.aero/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [Václav Havel Airport Prague / Letiště Praha](https://www.prg.aero/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -177,60 +175,60 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CESNET](https://csirt.cesnet.cz/en/vulnerability_report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CESNET](https://csirt.cesnet.cz/en/vulnerability_report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://csirt.cesnet.cz/en/contact
+  - [Pengajuan](https://csirt.cesnet.cz/en/contact)
   - Domain: `csirt.cesnet.cz`
   - Kanal: form
   - CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan.
 
   </details>
-- [CSIRT.CZ / Národní CSIRT České republiky](https://csirt.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT.CZ / Národní CSIRT České republiky](https://csirt.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://csirt.cz/cs/hlaseni-incidentu/
-  - Pengajuan: https://csirt.cz/cs/hlaseni-incidentu/formular-na-hlaseni/
-  - security.txt: https://csirt.cz/.well-known/security.txt
+  - [Kebijakan](https://csirt.cz/cs/hlaseni-incidentu/)
+  - [Pengajuan](https://csirt.cz/cs/hlaseni-incidentu/formular-na-hlaseni/)
+  - [security.txt](https://csirt.cz/.well-known/security.txt)
   - Bahasa: CS/EN
   - Domain: `csirt.cz`
   - Kanal: form, security_txt, cert
   - CSIRT nasional Republik Ceko yang dioperasikan oleh CZ.NIC. Menerima laporan insiden dari publik dan entitas non-regulasi melalui formulir publik dan menyediakan security.txt (kontak abuse@nic.cz)
 
   </details>
-- [Komerční banka](https://www.kb.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Komerční banka](https://www.kb.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `itsoc@kb.cz`
-  - security.txt: https://www.kb.cz/.well-known/security.txt
+  - Kontak: [itsoc@kb.cz](mailto:itsoc@kb.cz)
+  - [security.txt](https://www.kb.cz/.well-known/security.txt)
   - Bahasa: EN/CS
   - Domain: `kb.cz`
   - Kanal: security_txt, email
   - Hanya security.txt (Kontak itsoc@kb.cz, Expires 2030-12-31) tanpa tautan kebijakan; dicatat sebagai saluran pasif ke pusat operasi keamanan IT bank.
 
   </details>
-- [O2 Czech Republic CERT](https://www.o2.cz/soukromi/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [O2 Czech Republic CERT](https://www.o2.cz/soukromi/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@o2.cz`
-  - Kebijakan: https://www.o2.cz/-a174899?field=data&field=data
-  - PGP: https://www.o2.cz/soukromi/o2cz_cert_0xcfeacc7c/O2cz_CERT_0xCFEACC7C_public.asc?field=data
+  - Kontak: [cert@o2.cz](mailto:cert@o2.cz)
+  - [Kebijakan](https://www.o2.cz/-a174899?field=data&field=data)
+  - [PGP](https://www.o2.cz/soukromi/o2cz_cert_0xcfeacc7c/O2cz_CERT_0xCFEACC7C_public.asc?field=data)
   - Bahasa: CS/EN
   - Domain: `o2.cz`
   - Kanal: email, cert
   - CERT milik operator telekomunikasi yang terakreditasi Trusted Introducer sejak 2013. Laporan insiden dikirim ke abuse@o2.cz, masalah routing ke router@o2.cz, dan komunikasi keamanan lainnya ke cert@o2.cz (didukung PGP); deskripsi tim RFC 2350 tersedia. Program bug bounty O2 terpisah berjalan di HackerOne dan tidak dicantumkan di sini.
 
   </details>
-- [Česká spořitelna](https://www.csas.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Česká spořitelna](https://www.csas.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cdc@csas.cz`
-  - security.txt: https://www.csas.cz/.well-known/security.txt
+  - Kontak: [cdc@csas.cz](mailto:cdc@csas.cz)
+  - [security.txt](https://www.csas.cz/.well-known/security.txt)
   - Bahasa: CS/EN
   - Domain: `csas.cz`
   - Kanal: security_txt, email
@@ -245,11 +243,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Charles University Prague](https://cuni.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Charles University Prague](https://cuni.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@cuni.cz`
+  - Kontak: [abuse@cuni.cz](mailto:abuse@cuni.cz)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN/CS
   - Domain: `cuni.cz`
@@ -257,35 +255,35 @@
   - Pengakuan peneliti terbukti (program security.txt); ⚠️ SENSITIF: insiden SIS Nov 2026 dalam investigasi; jangan pengujian aktif; halaman kebijakan resmi belum terverifikasi.
 
   </details>
-- [Masaryk University](https://it.muni.cz/en/services/security-incidents-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Masaryk University](https://it.muni.cz/en/services/security-incidents-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@muni.cz`
+  - Kontak: [csirt@muni.cz](mailto:csirt@muni.cz)
   - Bahasa: EN/CS
   - Domain: `it.muni.cz`
   - Kanal: cert, email
   - Praktis terbatas komunitas; konfirmasi kelayakan asing.
 
   </details>
-- [Technická univerzita v Liberci](https://www.tul.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Technická univerzita v Liberci](https://www.tul.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `web@tul.cz`
-  - security.txt: https://www.tul.cz/.well-known/security.txt
+  - Kontak: [web@tul.cz](mailto:web@tul.cz)
+  - [security.txt](https://www.tul.cz/.well-known/security.txt)
   - Bahasa: CS/EN
   - Domain: `tul.cz`
   - Kanal: email, security_txt
 
   </details>
-- [Západočeská univerzita v Plzni](https://zcu.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Západočeská univerzita v Plzni](https://zcu.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@zcu.cz`
-  - Pengajuan: https://wirt.zcu.cz
-  - security.txt: https://zcu.cz/.well-known/security.txt
+  - Kontak: [abuse@zcu.cz](mailto:abuse@zcu.cz)
+  - [Pengajuan](https://wirt.zcu.cz)
+  - [security.txt](https://zcu.cz/.well-known/security.txt)
   - Bahasa: CS
   - Domain: `zcu.cz`
   - Kanal: email, security_txt

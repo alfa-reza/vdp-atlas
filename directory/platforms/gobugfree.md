@@ -8,21 +8,13 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
-- [Abacus Research](https://app.gobugfree.com/public/engagements/abacus/abacus-research) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Abacus Research](https://app.gobugfree.com/public/engagements/abacus/abacus-research) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -31,7 +23,7 @@
   - In-scope assets: 19
   - Out-of-scope assets: 0
   - Country: CH (inferred by scraper, unverified)
-  - Website: https://downloads.abacus.ch
+  - [Website](https://downloads.abacus.ch)
   - Platform-managed program
 
   </details>
@@ -59,7 +51,7 @@
   - Platform-managed program
 
   </details>
-- [BDO Switzerland](https://app.gobugfree.com/public/engagements/bdo/bdo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [BDO Switzerland](https://app.gobugfree.com/public/engagements/bdo/bdo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -107,7 +99,7 @@
   - Platform-managed program
 
   </details>
-- [fidentity](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [fidentity](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -116,7 +108,7 @@
   - In-scope assets: 5
   - Out-of-scope assets: 0
   - Country: CH (inferred by scraper, unverified)
-  - Website: https://demo.fidentity.ch
+  - [Website](https://demo.fidentity.ch)
   - Platform-managed program
 
   </details>
@@ -132,7 +124,7 @@
   - Platform-managed program
 
   </details>
-- [GObugfree](https://app.gobugfree.com/public/engagements/gobugfree-org/bbh) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [GObugfree](https://app.gobugfree.com/public/engagements/gobugfree-org/bbh) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -180,7 +172,7 @@
   - Platform-managed program
 
   </details>
-- [Liechtenstein National Administration (LLV) - Public](https://app.gobugfree.com/public/engagements/llv/llv-pub) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Liechtenstein National Administration (LLV) - Public](https://app.gobugfree.com/public/engagements/llv/llv-pub) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -216,7 +208,7 @@
   - Platform-managed program
 
   </details>
-- [netplus.ch SA](https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [netplus.ch SA](https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -276,7 +268,7 @@
   - Platform-managed program
 
   </details>
-- [Swiss Bankers](https://app.gobugfree.com/public/engagements/swissb-org/swissb) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Swiss Bankers](https://app.gobugfree.com/public/engagements/swissb-org/swissb) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -300,7 +292,7 @@
   - Platform-managed program
 
   </details>
-- [Threema](https://app.gobugfree.com/public/engagements/threema-org/threema) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Threema](https://app.gobugfree.com/public/engagements/threema-org/threema) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 

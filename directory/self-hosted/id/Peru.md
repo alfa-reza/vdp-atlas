@@ -1,23 +1,21 @@
 # Peru
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Peru.md)
 
-**5 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (7)](#perusahaan--platform-7)
+**5 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (7)](#perusahaan--platform-7)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +26,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CNSD](https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CNSD](https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `incidentes@cnsd.gob.pe`
+  - Kontak: [incidentes@cnsd.gob.pe](mailto:incidentes@cnsd.gob.pe)
   - Bahasa: ES
   - Domain: `gob.pe`
   - Kanal: email
@@ -42,7 +40,7 @@
 
 ## Perusahaan & platform (7)
 
-- [ELOT / LotoBola](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [ELOT / LotoBola](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -54,11 +52,11 @@
 
   </details>
 
-- [Koana](https://www.koana.fit/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Koana](https://www.koana.fit/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@koana.fit`
+  - Kontak: [security@koana.fit](mailto:security@koana.fit)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Valoramos la divulgación responsable y trabajaremos contigo para resolver los problemas con prontitud. No emprendemos acciones legales contra investigadores que actúen de buena fe."
   - Pengakuan: Surat apresiasi
@@ -69,12 +67,12 @@
 
   </details>
 
-- [LOTOWOW.COM (MOHIO LATAM S.A.C.)](https://lotowow.com) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengujian aktif memerlukan otorisasi sebelumnya yang tegas, spesifik, dan terdokumentasi dari LOTOWOW.COM.
+- [LOTOWOW.COM (MOHIO LATAM S.A.C.)](https://lotowow.com) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Pengujian aktif memerlukan otorisasi sebelumnya yang tegas, spesifik, dan terdokumentasi dari LOTOWOW.COM.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `administration@fichadorada.com`
-  - Kebijakan: https://www.lotowow.com/static/uploads/avales/docs/politica-vulnerabilidades.pdf
+  - Kontak: [administration@fichadorada.com](mailto:administration@fichadorada.com)
+  - [Kebijakan](https://www.lotowow.com/static/uploads/avales/docs/politica-vulnerabilidades.pdf)
   - Safe harbor: Parsial
   - Kutipan safe harbor: "La presente Política no constituye, por sí sola, una autorización general para acceder, penetrar, escanear, alterar, interferir o probar activamente sistemas de LOTOWOW.COM o de terceros. Toda prueba activa requiere autorización previa, expresa, específica y documentada."
   - Pengakuan: Pengakuan opsional
@@ -85,7 +83,7 @@
 
   </details>
 
-- [Piloto](https://www.piloto.pe/seguridad) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Piloto](https://www.piloto.pe/seguridad) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -97,7 +95,7 @@
 
   </details>
 
-- [Verisure Perú](https://www.verisure.pe/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Verisure Perú](https://www.verisure.pe/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -115,23 +113,23 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Axus Advisory Group - CyberSOC CSIRT](https://www.axusadvisorygroup.com/reportar-un-incidente/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Axus Advisory Group - CyberSOC CSIRT](https://www.axusadvisorygroup.com/reportar-un-incidente/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `soc@axus.tech`
-  - Kebijakan: https://www.axusadvisorygroup.com/politica-de-seguridad-de-la-informacion/
+  - Kontak: [soc@axus.tech](mailto:soc@axus.tech)
+  - [Kebijakan](https://www.axusadvisorygroup.com/politica-de-seguridad-de-la-informacion/)
   - Bahasa: ES
   - Domain: `axusadvisorygroup.com`, `axus.tech`
   - Kanal: form, email, cert
   - Konsultan keamanan siber Peru di Miraflores, Lima, yang mengoperasikan CyberSOC CSIRT. Menyediakan formulir pelaporan insiden publik dan kotak surat CSIRT 24x7, dengan kunci PGP (KeyID 0x0ab2485b) dan menerima surel terenkripsi di support@axus.tech. Tidak ada otorisasi pengujian atau hadiah yang dinyatakan di halaman resmi.
 
   </details>
-- [La Tinka](https://blog.latinka.com.pe/politica-de-divulgacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [La Tinka](https://blog.latinka.com.pe/politica-de-divulgacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `seguridadincidencias@latinka.com.pe`
+  - Kontak: [seguridadincidencias@latinka.com.pe](mailto:seguridadincidencias@latinka.com.pe)
   - Pengakuan: Pengakuan opsional
   - Bahasa: ES
   - Domain: `latinka.com.pe`

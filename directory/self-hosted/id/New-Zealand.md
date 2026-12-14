@@ -1,34 +1,30 @@
 # Selandia Baru
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/New-Zealand.md)
 
-**13 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (14)](#perusahaan--platform-14)
+**13 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (14)](#perusahaan--platform-14)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (7)
 
-- [GCSB / New Zealand Intelligence Community](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [GCSB / New Zealand Intelligence Community](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `web@nzic.govt.nz`
-  - security.txt: https://www.gcsb.govt.nz/.well-known/security.txt
+  - Kontak: [web@nzic.govt.nz](mailto:web@nzic.govt.nz)
+  - [security.txt](https://www.gcsb.govt.nz/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not take legal action against you, suspend or terminate your access to our services as long as you follow these guidelines when reporting the issue to us."
   - Bahasa: EN
@@ -38,12 +34,12 @@
 
   </details>
 
-- [Ministry of Education (New Zealand)](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Ministry of Education (New Zealand)](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security.reports@education.govt.nz`
-  - security.txt: https://www.education.govt.nz/security.txt
+  - Kontak: [security.reports@education.govt.nz](mailto:security.reports@education.govt.nz)
+  - [security.txt](https://www.education.govt.nz/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you act in accordance with these standards, we will not: initiate legal action by way of a complaint to the police or any other responsible enforcement agency"
   - Pengakuan: Hall of Fame, Surat apresiasi
@@ -58,18 +54,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it_security@msd.govt.nz`
+  - Kontak: [it_security@msd.govt.nz](mailto:it_security@msd.govt.nz)
   - Domain: `msd.govt.nz`
   - Kanal: email
   - Kementerian Pembangunan Sosial Selandia Baru. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)
 
   </details>
 
-- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@rbnz.govt.nz`
+  - Kontak: [info@rbnz.govt.nz](mailto:info@rbnz.govt.nz)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not take legal action against you or suspend or terminate your access to RBNZ services when you follow these guidelines when reporting the issue to us."
   - Pengakuan: Surat apresiasi
@@ -85,19 +81,19 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Ministry of Health (New Zealand), Manatu Hauora](https://health.govt.nz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ministry of Health (New Zealand), Manatu Hauora](https://health.govt.nz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability-disclosures@health.govt.nz`
-  - Kebijakan: https://www.health.govt.nz/about-this-site/responsible-disclosure-guidelines
+  - Kontak: [vulnerability-disclosures@health.govt.nz](mailto:vulnerability-disclosures@health.govt.nz)
+  - [Kebijakan](https://www.health.govt.nz/about-this-site/responsible-disclosure-guidelines)
   - Bahasa: EN
   - Domain: `health.govt.nz`
   - Kanal: security_txt, email
   - security.txt Kementerian Kesehatan mengarahkan laporan ke vulnerability-disclosures@health.govt.nz dan merujuk panduan pengungkapan yang bertanggung jawab. Halaman panduan menolak akses otomatis (HTTP 403), sehingga isinya tidak dapat dibaca.
 
   </details>
-- [NCSC NZ](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NCSC NZ](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -106,12 +102,12 @@
   - Perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya.
 
   </details>
-- [NZITF Coordinated Disclosure](https://nzitf.org.nz/coordinated-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NZITF Coordinated Disclosure](https://nzitf.org.nz/coordinated-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@nzitf.org.nz`
-  - PGP: https://pgp.key-server.io/0x64510C5E06A8A214
+  - Kontak: [disclosure@nzitf.org.nz](mailto:disclosure@nzitf.org.nz)
+  - [PGP](https://pgp.key-server.io/0x64510C5E06A8A214)
   - Bahasa: EN
   - Domain: `nzitf.org.nz`
   - Kanal: email
@@ -121,7 +117,7 @@
 
 ## Pemerintah daerah (2)
 
-- [University of Canterbury](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of Canterbury](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -138,13 +134,13 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Bay of Plenty Regional Council](https://www.boprc.govt.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bay of Plenty Regional Council](https://www.boprc.govt.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@boprc.govt.nz`
-  - Kebijakan: https://www.boprc.govt.nz/.well-known/security.txt
-  - security.txt: https://www.boprc.govt.nz/.well-known/security.txt
+  - Kontak: [security@boprc.govt.nz](mailto:security@boprc.govt.nz)
+  - [Kebijakan](https://www.boprc.govt.nz/.well-known/security.txt)
+  - [security.txt](https://www.boprc.govt.nz/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `boprc.govt.nz`
   - Kanal: email, security_txt
@@ -158,20 +154,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@internetnz.net.nz`
+  - Kontak: [security@internetnz.net.nz](mailto:security@internetnz.net.nz)
   - Domain: `registry.internetnz.nz`
   - Kanal: email
   - Operator registri kode negara .nz dengan kebijakan pengungkapan kerentanan yang dipublikasikan.
 
   </details>
 
-- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `sec.notify@2degrees.nz`
-  - security.txt: https://www.2degrees.nz/.well-known/security.txt
-  - PGP: https://www.2degrees.nz/.well-known/pgp-key-E24A7B33.txt
+  - Kontak: [sec.notify@2degrees.nz](mailto:sec.notify@2degrees.nz)
+  - [security.txt](https://www.2degrees.nz/.well-known/security.txt)
+  - [PGP](https://www.2degrees.nz/.well-known/pgp-key-E24A7B33.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you give us reasonable time to respond to your report before making any information public, and make a good faith effort to avoid privacy violations, destruction of data, and interruption or degradation of our service during your research, we will not bring any lawsuit against you, or ask law enforcement to investigate you."
   - Pengakuan: Ucapan terima kasih
@@ -182,7 +178,7 @@
 
   </details>
 
-- [Air New Zealand](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Air New Zealand](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -195,12 +191,12 @@
 
   </details>
 
-- [ASB Bank Responsible Disclosure Programme](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [ASB Bank Responsible Disclosure Programme](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@asb.co.nz`
-  - PGP: https://www.asb.co.nz/content/dam/asb/documents/banking-with-asb/2023/pgp-key.asc
+  - Kontak: [vulnerability@asb.co.nz](mailto:vulnerability@asb.co.nz)
+  - [PGP](https://www.asb.co.nz/content/dam/asb/documents/banking-with-asb/2023/pgp-key.asc)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `asb.co.nz`
@@ -213,7 +209,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `appdev@cashconverters.co.nz`
+  - Kontak: [appdev@cashconverters.co.nz](mailto:appdev@cashconverters.co.nz)
   - Domain: `loans.cashconverters.co.nz`
   - Kanal: email
   - Cabang pinjaman Cash Converters di Selandia Baru dengan kebijakan keamanan.
@@ -224,7 +220,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@movieXchange.com`
+  - Kontak: [security@movieXchange.com](mailto:security@movieXchange.com)
   - Domain: `moviexchange.com`
   - Kanal: email
   - Perusahaan perangkat lunak bioskop asal Selandia Baru di bawah Vista Group dengan kebijakan pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -235,20 +231,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines
+  - [Pengajuan](https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines)
   - Domain: `skytv.custhelp.com`
   - Kanal: form
   - Penyiar televisi berbayar Selandia Baru dengan panduan pengungkapan kerentanan di situs bantuan pelanggan.
 
   </details>
 
-- [Vend](https://www.vend.com/responsible-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Vend](https://www.vend.com/responsible-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@vend.com`
-  - security.txt: https://www.vend.com/.well-known/security.txt
-  - Hall of Fame: https://www.vend.com/security-hall-of-fame.txt
+  - Kontak: [responsible-disclosure@vend.com](mailto:responsible-disclosure@vend.com)
+  - [security.txt](https://www.vend.com/.well-known/security.txt)
+  - [Hall of Fame](https://www.vend.com/security-hall-of-fame.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good faith violations of this policy;"
   - Pengakuan: Hall of Fame
@@ -264,74 +260,74 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Fisher & Paykel Appliances](https://www.fisherpaykel.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Fisher & Paykel Appliances](https://www.fisherpaykel.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `is@fisherpaykel.com`
-  - security.txt: https://www.fisherpaykel.com/.well-known/security.txt
-  - PGP: https://www.fisherpaykel.com/global/it_at_fisherpaykel_com_PGP.txt
+  - Kontak: [is@fisherpaykel.com](mailto:is@fisherpaykel.com)
+  - [security.txt](https://www.fisherpaykel.com/.well-known/security.txt)
+  - [PGP](https://www.fisherpaykel.com/global/it_at_fisherpaykel_com_PGP.txt)
   - Bahasa: EN
   - Domain: `fisherpaykel.com`
   - Kanal: email, security_txt
   - security.txt memuat alamat email keamanan informasi dan kunci OpenPGP. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour.
 
   </details>
-- [Genesis Energy](https://www.genesisenergy.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Genesis Energy](https://www.genesisenergy.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@genesisenergy.co.nz`
-  - security.txt: https://www.genesisenergy.co.nz/.well-known/security.txt
+  - Kontak: [security@genesisenergy.co.nz](mailto:security@genesisenergy.co.nz)
+  - [security.txt](https://www.genesisenergy.co.nz/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `genesisenergy.co.nz`
   - Kanal: email, security_txt
   - security.txt hanya memuat email kontak keamanan; tidak ada kebijakan, cakupan, atau informasi hadiah.
 
   </details>
-- [Heartland Bank](https://www.heartland.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Heartland Bank](https://www.heartland.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@heartland.co.nz`
-  - Kebijakan: https://www.heartland.co.nz/fraud-scams-and-security/online-security
-  - security.txt: https://www.heartland.co.nz/.well-known/security.txt
+  - Kontak: [security@heartland.co.nz](mailto:security@heartland.co.nz)
+  - [Kebijakan](https://www.heartland.co.nz/fraud-scams-and-security/online-security)
+  - [security.txt](https://www.heartland.co.nz/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `heartland.co.nz`
   - Kanal: email, security_txt
   - security.txt mencantumkan email dan telepon keamanan. Halaman online-security yang ditautkan menjelaskan cara melaporkan aktivitas mencurigakan, bukan program pengujian; tidak ada cakupan atau safe harbour.
 
   </details>
-- [Kiwibank Responsible Disclosure Programme](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kiwibank Responsible Disclosure Programme](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/#report-a-vulnerability
+  - [Pengajuan](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/#report-a-vulnerability)
   - Bahasa: EN
   - Domain: `kiwibank.co.nz`
   - Kanal: form
   - Program pengungkapan yang bertanggung jawab dari Kiwibank, mencakup kiwibank.co.nz dan aplikasi seluler Kiwibank. Laporan dikirim melalui formulir online yang ditautkan dari halaman kebijakan. Kiwibank berjanji mengonfirmasi laporan dalam 10 hari kerja, tidak menawarkan bug bounty atau insentif finansial, dan halaman ini tidak memuat pernyataan perlindungan hukum.
 
   </details>
-- [Pushpay](https://www.pushpay.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pushpay](https://www.pushpay.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@pushpay.com`
-  - security.txt: https://www.pushpay.com/.well-known/security.txt
+  - Kontak: [security@pushpay.com](mailto:security@pushpay.com)
+  - [security.txt](https://www.pushpay.com/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `pushpay.com`
   - Kanal: email, security_txt
   - security.txt memberikan email keamanan dan menyatakan bahwa Pushpay tidak membayar bug bounty.
 
   </details>
-- [Trade Me](https://www.trademe.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Trade Me](https://www.trademe.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `sitesecurity@trademe.co.nz`
-  - security.txt: https://www.trademe.co.nz/.well-known/security.txt
-  - PGP: https://keyserver.ubuntu.com/pks/lookup?search=E2BB542E0D06716081704D9E206E45416DD2D5B7&fingerprint=on&op=index
+  - Kontak: [sitesecurity@trademe.co.nz](mailto:sitesecurity@trademe.co.nz)
+  - [security.txt](https://www.trademe.co.nz/.well-known/security.txt)
+  - [PGP](https://keyserver.ubuntu.com/pks/lookup?search=E2BB542E0D06716081704D9E206E45416DD2D5B7&fingerprint=on&op=index)
   - Bahasa: EN
   - Domain: `trademe.co.nz`
   - Kanal: email, security_txt

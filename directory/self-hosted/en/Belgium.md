@@ -1,33 +1,32 @@
 # Belgium
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Belgium.md)
 
-**13 active VDPs/bounties** · **3 passive channels** · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (4)](#universities--institutions-4)
+**13 active VDPs/bounties** · **3 passive reporting channels** · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (4)](#universities--institutions-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> Leaderboard
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## Subnational governments (4)
 
-- [Antwerp city group / Digipolis](https://www.antwerpen.be/info/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Antwerp city group / Digipolis](https://www.antwerpen.be/info/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc@digipolis.be`
+  - Contact: [soc@digipolis.be](mailto:soc@digipolis.be)
   - Safe harbor: Explicit
   - Safe harbor quote: "Als je je aan bovenstaande voorwaarden van de Responsible Disclosure Policy hebt gehouden en geen andere inbreuken hebt begaan, zullen wij geen juridische stappen tegen je ondernemen."
   - Languages: NL/EN
@@ -41,7 +40,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://vdp.ugent.be
+  - [Submission](https://vdp.ugent.be)
   - Languages: EN
   - Domains: `helpdesk.ugent.be`
   - Channels: portal
@@ -49,11 +48,11 @@
 
   </details>
 
-- [Stad Gent / District09](https://stad.gent/nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Stad Gent / District09](https://stad.gent/nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@district09.gent`
+  - Contact: [security@district09.gent](mailto:security@district09.gent)
   - Safe harbor: Explicit
   - Safe harbor quote: "Als je je aan bovenstaande voorwaarden van de Responsible Disclosure Policy hebt gehouden en geen andere inbreuken hebt begaan, zullen wij geen juridische stappen tegen je ondernemen."
   - Recognition: Hall of Fame
@@ -64,11 +63,11 @@
 
   </details>
 
-- [Vivalis / Iriscare Brussels](https://www.vivalis.brussels/fr/form/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Vivalis / Iriscare Brussels](https://www.vivalis.brussels/fr/form/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@ccc-ggc.brussels`
+  - Contact: [cybersecurity@ccc-ggc.brussels](mailto:cybersecurity@ccc-ggc.brussels)
   - Safe harbor: Explicit
   - Safe harbor quote: "N’intenter aucune action en justice contre vous ;"
   - Languages: FR
@@ -84,7 +83,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@centr.org`
+  - Contact: [security@centr.org](mailto:security@centr.org)
   - Domains: `centr.org`
   - Channels: email
   - CENTR is a Brussels-based association of European country-code TLD registries with a responsible disclosure policy.
@@ -95,18 +94,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `delaware.itsecurity@delaware.pro`
+  - Contact: [delaware.itsecurity@delaware.pro](mailto:delaware.itsecurity@delaware.pro)
   - Domains: `delawareconsulting.com`
   - Channels: email
   - Delaware Consulting is a Belgian IT consultancy with a responsible disclosure page.
 
   </details>
 
-- [Hex-Rays](https://hex-rays.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hex-Rays](https://hex-rays.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@hex-rays.com`
+  - Contact: [bugbounty@hex-rays.com](mailto:bugbounty@hex-rays.com)
   - Reward: Paid bounty
   - Domains: `hex-rays.com`
   - Channels: email
@@ -114,7 +113,7 @@
 
   </details>
 
-- [Port of Antwerp-Bruges](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Port of Antwerp-Bruges](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -127,7 +126,7 @@
 
   </details>
 
-- [PSA Antwerp / PSA Zeebrugge](https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [PSA Antwerp / PSA Zeebrugge](https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -139,7 +138,7 @@
 
   </details>
 
-- [SNCB-NMBS](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [SNCB-NMBS](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -157,7 +156,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `InfoSec@vrt.be`
+  - Contact: [InfoSec@vrt.be](mailto:InfoSec@vrt.be)
   - Domains: `vrt.be`
   - Channels: email
   - VRT is the Flemish public broadcaster in Belgium and it runs a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
@@ -169,7 +168,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Brussels Airlines](https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Brussels Airlines](https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -182,12 +181,12 @@
 
 ## Universities & institutions (4)
 
-- [KU Leuven (Coordinated Vulnerability Disclosure)](https://admin.kuleuven.be/icts/english/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="">
+- [KU Leuven (Coordinated Vulnerability Disclosure)](https://admin.kuleuven.be/icts/english/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `beveiligingscoordinator@kuleuven.be`
-  - security.txt: https://www.kuleuven.be/.well-known/security.txt
+  - Contact: [beveiligingscoordinator@kuleuven.be](mailto:beveiligingscoordinator@kuleuven.be)
+  - [security.txt](https://www.kuleuven.be/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you have complied with the conditions above, we will not take legal action against you regarding the report."
   - Recognition: Thank-you credit, Leaderboard
@@ -199,11 +198,11 @@
 
   </details>
 
-- [VUB Bug Hunt](https://ivp.vub.be/en/bug-hunt/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> VUB students only
+- [VUB Bug Hunt](https://ivp.vub.be/en/bug-hunt/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> VUB students only
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `helpdesk@vub.be`
+  - Contact: [helpdesk@vub.be](mailto:helpdesk@vub.be)
   - Recognition: Thank-you credit
   - Languages: EN/NL
   - Domains: `ivp.vub.be`
@@ -217,23 +216,23 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [UCLouvain (Université catholique de Louvain)](https://uclouvain.be/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UCLouvain (Université catholique de Louvain)](https://uclouvain.be/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@uclouvain.be`
-  - security.txt: https://uclouvain.be/.well-known/security.txt
+  - Contact: [abuse@uclouvain.be](mailto:abuse@uclouvain.be)
+  - [security.txt](https://uclouvain.be/.well-known/security.txt)
   - Languages: FR/EN
   - Domains: `uclouvain.be`
   - Channels: security_txt, email
   - The uclouvain.be security.txt lists abuse@uclouvain.be with Preferred-Languages fr,en and a long-dated Expires (2039). No linked public disclosure policy or testing rules were found.
 
   </details>
-- [University of Liège (Coordinated Vulnerability Disclosure)](https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [University of Liège (Coordinated Vulnerability Disclosure)](https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc.segi@uliege.be`
+  - Contact: [soc.segi@uliege.be](mailto:soc.segi@uliege.be)
   - Safe harbor: Explicit
   - Safe harbor quote: "ULiège and the CHU de Liège undertake to implement this policy in good faith and not to bring civil or criminal proceedings against you, provided that you strictly comply with its conditions and have not intentionally caused damage"
   - Recognition: Thank-you credit

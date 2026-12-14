@@ -19,7 +19,17 @@ from dataset import (  # noqa: E402,F401  (re-exported for backwards compat)
     load_platform_docs,
     load_self_hosted,
 )
-from render import esc_text, format_active_card, format_passive_line, icon, legend, render_self_entry  # noqa: E402,F401
+from render import (  # noqa: E402,F401
+    alpha_anchor,
+    alpha_nav,
+    esc_text,
+    format_active_card,
+    format_passive_line,
+    icon,
+    legend,
+    page_icons_self,
+    render_self_entry,
+)
 from stats import compute_stats, fmt_num  # noqa: E402
 
 CATEGORIES_EN = [
@@ -80,21 +90,21 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
     auto_notice_id = "\n\n---\n*Dibuat otomatis dari [`data/`](../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n"
     last_checked = max((d.get("last_checked", "") for d in dnt), default="")
 
-    for fname, title, home_link, guide_link, disclaimer, groups, headers, summary_key, cname_key, notice in (
+    for fname, title, home_link, guide_link, switch_link, disclaimer, groups, headers, summary_key, cname_key, notice in (
         (
             "do-not-test.md", "# Do-Not-Test & High-Risk Targets",
-            "[Back to Home (EN)](../README.md)", "[Researcher Guide](../GUIDE.md)",
+            "[Back to Home (EN)](../README.md)", "[Researcher Guide](../GUIDE.md)", "[Bahasa Indonesia](do-not-test-id.md)",
             f"> [!CAUTION]\n> **Do not perform active testing against any entity listed below.** Entries reflect explicit prohibitions, active security incidents, restrictive policies lacking safe harbor, or closed channels verified against public sources." + (f" (last reviewed **{last_checked}**)." if last_checked else "."),
             DNT_GROUPS_EN, "| Entity (Source) | Country | Reason |", "summary_en", "name_en", auto_notice_en,
         ),
         (
             "do-not-test-id.md", "# Daftar Do-Not-Test & Kebijakan Berisiko Tinggi",
-            "[Kembali ke Beranda (ID)](../README-id.md)", "[Panduan Peneliti](../GUIDE-id.md)",
+            "[Kembali ke Beranda (ID)](../README-id.md)", "[Panduan Peneliti](../GUIDE-id.md)", "[English](do-not-test.md)",
             f"> [!CAUTION]\n> **Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik." + (f" (peninjauan terakhir **{last_checked}**)." if last_checked else "."),
             DNT_GROUPS_ID, "| Entitas (Sumber) | Negara | Alasan |", "summary_id", "name_id", auto_notice_id,
         ),
     ):
-        lines = [title, "", f"{home_link} · {guide_link}", "", disclaimer, ""]
+        lines = [title, "", f"{home_link} · {guide_link} · {switch_link}", "", disclaimer, ""]
         for g in groups:
             cat_set = g[2] if len(g) == 3 else {g[0]}
             rows = [d for d in dnt if d["category"] in cat_set]
@@ -114,15 +124,15 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
         cc = c["country_code"]
         progs = by_country.get(cc, [])
         is_global = (cc == "GLOBAL")
-        for lang, cats, back_lbl, back_path, guide_path, passive_warn, empty_msg, notice in (
+        for lang, cats, back_lbl, back_path, guide_path, other_lang, other_lbl, passive_warn, empty_msg, notice in (
             (
-                "en", CATEGORIES_EN, "Back to Home", "../../../README.md", "../../../GUIDE.md",
+                "en", CATEGORIES_EN, "Back to Home", "../../../README.md#browse-directory", "../../../GUIDE.md", "id", "Bahasa Indonesia",
                 "> [!WARNING]\n> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.",
                 "No programs or reporting channels currently listed.",
                 "\n\n---\n*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*\n",
             ),
             (
-                "id", CATEGORIES_ID, "Kembali ke Beranda", "../../../README-id.md", "../../../GUIDE-id.md",
+                "id", CATEGORIES_ID, "Kembali ke Beranda", "../../../README-id.md#browse-directory", "../../../GUIDE-id.md", "en", "English",
                 "> [!WARNING]\n> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.",
                 "Belum ada program atau kontak pelaporan yang tercatat.",
                 "\n\n---\n*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n",
@@ -136,19 +146,47 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             n_active = len(progs) - n_passive
 
             out = [f"# {title}", ""]
-            out.append(" · ".join([f"[{back_lbl}]({back_path})", f"[{'Guide' if lang=='en' else 'Panduan'}]({guide_path})"]))
+            out.append(" · ".join([
+                f"[{back_lbl}]({back_path})",
+                f"[{'Guide' if lang=='en' else 'Panduan'}]({guide_path})",
+                f"[{other_lbl}](../{other_lang}/{c['slug']}.md)",
+            ]))
             out.append("")
-            stat_lbl = f"**{n_active} {'active VDPs/bounties' if lang=='en' else 'VDP & bounty aktif'}** · **{n_passive} {'passive channels' if lang=='en' else 'kontak pasif'}**"
+            stat_lbl = (
+                f"**{fmt_num(n_active, lang)} {'active VDPs/bounties' if lang=='en' else 'VDP & bounty aktif'}** · "
+                f"**{fmt_num(n_passive, lang)} {'passive reporting channels' if lang=='en' else 'kontak pelaporan pasif'}**"
+            )
             jumps = []
             for ck, clbl in cats:
                 cnt = len(by_cat.get(ck, []))
                 if cnt:
                     hdr = f"{clbl} ({cnt})"
-                    jumps.append(f"[{clbl} ({cnt})](#{anchor_id(hdr)})")
+                    jumps.append(f"[{clbl} ({fmt_num(cnt, lang)})](#{anchor_id(hdr)})")
             out.append(stat_lbl + (" · " + " · ".join(jumps) if jumps else ""))
             out.append("")
             if progs:
-                out.extend([legend(lang, "../../../"), ""])
+                # Legend lists only icons this page's entries actually use.
+                lg = legend(lang, "../../../", page_icons_self(progs))
+                if lg:
+                    out.extend([lg, ""])
+            # Alphabet jump nav on long pages; anchors are emitted inline
+            # before the first entry of each letter below.
+            show_alpha = len(progs) >= 100
+            seen_letters: set = set()
+            if show_alpha:
+                names = [clean_display_name(p["name"], c["name_en"], is_global) for p in progs]
+                out.append(f"**{'Jump to letter' if lang=='en' else 'Loncat ke huruf'}:** {alpha_nav(names)}")
+                out.append("")
+
+            def maybe_anchor(p):
+                if not show_alpha:
+                    return
+                disp = clean_display_name(p["name"], c["name_en"], is_global)
+                ch = disp[0].upper() if disp and disp[0].isascii() and disp[0].isalpha() else "#"
+                if ch not in seen_letters:
+                    seen_letters.add(ch)
+                    out.append(alpha_anchor(disp))
+                    out.append("")
 
             if not progs:
                 out.append(empty_msg)
@@ -160,19 +198,21 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     items.sort(key=lambda x: clean_display_name(x["name"], c["name_en"], is_global).lower())
                     active_items = [p for p in items if p["program_type"] == "active"]
                     passive_items = [p for p in items if p["program_type"] == "passive"]
-                    out.append(f"## {clbl} ({len(items)})")
+                    out.append(f"## {clbl} ({fmt_num(len(items), lang)})")
                     out.append("")
                     for p in active_items:
+                        maybe_anchor(p)
                         out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
                         out.append("")
                     if passive_items:
-                        sub = (f"### Passive reporting channels ({len(passive_items)})" if lang == "en"
-                               else f"### Kontak pelaporan pasif ({len(passive_items)})")
+                        sub = (f"### Passive reporting channels ({fmt_num(len(passive_items), lang)})" if lang == "en"
+                               else f"### Kontak pelaporan pasif ({fmt_num(len(passive_items), lang)})")
                         out.append(sub)
                         out.append("")
                         out.append(passive_warn)
                         out.append("")
                         for p in passive_items:
+                            maybe_anchor(p)
                             out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
                         out.append("")
 
@@ -204,9 +244,27 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         [p for p in programs if p.get("featured_beginner")],
         key=lambda x: clean_display_name(x["name"], cmap[x["country_code"]]["name_en"], x["country_code"] == "GLOBAL").lower(),
     )
+    def _loc_name(c: dict, lang_code: str) -> str:
+        return (c.get("name_id") or c.get("name_en", "")) if lang_code == "id" else c.get("name_en", "")
+
+    def _split_countries(lang_code: str):
+        """(countries with >=1 active program, passive-only countries),
+        each sorted by the localized country name used on that page."""
+        active_cs, passive_cs = [], []
+        for c in countries:
+            if c["country_code"] == "GLOBAL":
+                continue
+            a = stats["by_country_active"].get(c["country_code"], 0)
+            p_ = stats["by_country_passive"].get(c["country_code"], 0)
+            if a > 0:
+                active_cs.append(c)
+            elif p_ > 0:
+                passive_cs.append(c)
+        key = lambda c: _loc_name(c, lang_code).lower()  # noqa: E731
+        return sorted(active_cs, key=key), sorted(passive_cs, key=key)
+
     countries_with = [c for c in countries if stats["by_country_active"].get(c["country_code"], 0) + stats["by_country_passive"].get(c["country_code"], 0) > 0]
-    countries_with.sort(key=lambda c: c["name_en"].lower())
-    top_hubs = [c for c in sorted(countries_with, key=lambda c: (-stats["by_country_active"].get(c["country_code"], 0), c["name_en"].lower())) if c["country_code"] != "GLOBAL"][:5]
+    top_hubs = [c for c in sorted(countries_with, key=lambda c: (-stats["by_country_active"].get(c["country_code"], 0), _loc_name(c, "en").lower())) if c["country_code"] != "GLOBAL"][:5]
     global_c = cmap.get("GLOBAL")
 
     for lang in ("en", "id"):
@@ -223,8 +281,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             "# VDP Atlas",
             "",
             "**" + T(
-                f"Curated directory of Vulnerability Disclosure Programs (VDPs), public bug bounties, and official security contacts across {stats['num_countries']} countries and global platforms.",
-                f"Direktori kurasi Vulnerability Disclosure Program (VDP), bug bounty publik, dan kontak keamanan resmi di {stats['num_countries']} negara serta platform global.",
+                f"Curated directory of Vulnerability Disclosure Programs (VDPs), public bug bounties, and official security contacts across {n(stats['num_countries'])} countries and global platforms.",
+                f"Direktori kurasi Vulnerability Disclosure Program (VDP), bug bounty publik, dan kontak keamanan resmi di {n(stats['num_countries'])} negara serta platform global.",
             ) + "**",
             "",
             "**English** · [Bahasa Indonesia](README-id.md)" if not is_id else "[English](README.md) · **Bahasa Indonesia**",
@@ -244,33 +302,42 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             f"[{'Contributing' if not is_id else 'Kontribusi'}](CONTRIBUTING.md) · "
             f"[{'Dataset' if not is_id else 'Dataset'}](#dataset)",
             "",
+            legend(lang, ""),
+            "",
+            '<a id="browse-directory"></a>',
+            "",
             "## " + T("Browse Directory", "Jelajahi Direktori"),
             "",
         ]
 
-        # --- Self-hosted (outer details, nested country list) ---
-        self_body: list[str] = [
+        # --- Self-hosted: visible heading, country lists collapsed once ---
+        active_countries, passive_only_countries = _split_countries(lang)
+        lines.extend([
+            "### " + T(f"Self-hosted Programs ({n(stats['self_total'])})", f"Program Self-hosted ({n(stats['self_total'])})"),
+            "",
             f"- [{T('Global & Multi-Country Programs', 'Program Global & Lintas Negara')}](directory/self-hosted/{lang}/global.md)"
             f" · {n(stats['by_country_active'].get('GLOBAL', 0))} {T('active', 'aktif')} · {n(stats['by_country_passive'].get('GLOBAL', 0))} {T('passive', 'pasif')}",
             "",
             T("**Top hubs:** ", "**Sorotan:** ") + " · ".join(
-                f"[{esc_text(c['name_id'] if is_id else c['name_en'])}](directory/self-hosted/{lang}/{c['slug']}.md)"
+                f"[{esc_text(_loc_name(c, lang))}](directory/self-hosted/{lang}/{c['slug']}.md)"
                 for c in top_hubs if c["country_code"] != "GLOBAL"
             ),
             "",
-        ]
-        country_lines = [_country_bullet(c, stats, lang) for c in countries_with if c["country_code"] != "GLOBAL"]
-        self_body.extend(_details(
-            T(f"Browse by Country ({len(country_lines)})", f"Jelajahi per Negara ({len(country_lines)})"),
-            country_lines,
-        ))
-        passive_note_en = f"Passive reporting channels ({n(stats['self_passive'])} of the self-hosted total) are marked with {icon('inbox')} on country pages: reporting only, no testing authorization."
-        passive_note_id = f"Kontak pelaporan pasif ({n(stats['self_passive'])} dari total self-hosted) ditandai {icon('inbox', 'id')} di halaman negara: hanya pelaporan, tanpa izin pengujian."
-        self_body.append(f"{icon('inbox')} {T(passive_note_en, passive_note_id)}")
+            f"{icon('inbox', lang)} " + T(
+                f"Passive reporting channels ({n(stats['self_passive'])} of the self-hosted total) are reporting-only contacts: **no testing authorization**. Countries whose only entries are passive channels are listed separately below.",
+                f"Kontak pelaporan pasif ({n(stats['self_passive'])} dari total self-hosted) hanya untuk pelaporan: **tanpa izin pengujian**. Negara yang seluruh entrinya kontak pasif dicantumkan terpisah di bawah.",
+            ),
+            "",
+        ])
         lines.extend(_details(
-            T(f"Self-hosted Programs ({n(stats['self_total'])})", f"Program Self-hosted ({n(stats['self_total'])})"),
-            self_body,
+            T(f"Countries with active programs ({n(len(active_countries))})", f"Negara dengan program aktif ({n(len(active_countries))})"),
+            [_country_bullet(c, stats, lang) for c in active_countries],
         ))
+        lines.extend(_details(
+            T(f"Passive-only countries ({n(len(passive_only_countries))}): reporting contacts only", f"Negara hanya kontak pasif ({n(len(passive_only_countries))}): hanya kontak pelaporan"),
+            [_country_bullet(c, stats, lang) for c in passive_only_countries],
+        ))
+        lines.append("")
 
         # --- Platform-hosted ---
         plat_body: list[str] = [
@@ -294,10 +361,12 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
                 f"{icon('shield')} on platform pages means safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) or *partial* ({n(stats['hosted_safe_harbor_partial'])}) by the platform listing; never upgraded here to verified “explicit”.",
                 f"{icon('shield', 'id')} di halaman platform berarti safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) atau *partial* ({n(stats['hosted_safe_harbor_partial'])}) menurut listing platform; tidak pernah dinaikkan di sini menjadi “explicit” terverifikasi.",
             ))
-        lines.extend(_details(
-            T(f"Platform-hosted Programs ({n(stats['hosted_total'])})", f"Program Platform-hosted ({n(stats['hosted_total'])})"),
-            plat_body,
-        ))
+        lines.extend([
+            "### " + T(f"Platform-hosted Programs ({n(stats['hosted_total'])})", f"Program Platform-hosted ({n(stats['hosted_total'])})"),
+            "",
+            *plat_body,
+            "",
+        ])
 
         # --- External directories ---
         ext_body = [
@@ -311,10 +380,12 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         for doc in [d for d in platform_docs if d["kind"] == "external"]:
             ext_body.append(f"- [{esc_text(doc['name'])}](directory/platforms/{doc['stem']}.md) · {n(len(doc['entries']))} {T('references', 'referensi')}"
                             + (f" · {T('synced', 'sinkron')} `{doc['synced_at']}`" if doc.get("synced_at") else ""))
-        lines.extend(_details(
-            T(f"External Directories ({n(stats['external_total'])})", f"Direktori Eksternal ({n(stats['external_total'])})"),
-            ext_body,
-        ))
+        lines.extend([
+            "### " + T(f"External Directories ({n(stats['external_total'])})", f"Direktori Eksternal ({n(stats['external_total'])})"),
+            "",
+            *ext_body,
+            "",
+        ])
 
         # --- Beginner-friendly ---
         beg_body = [
@@ -341,7 +412,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             row("Self-hosted active VDPs & bounties", "Self-hosted VDP & bounty aktif", stats["self_active"]),
             row("Self-hosted passive reporting channels", "Self-hosted kontak pelaporan pasif", stats["self_passive"]),
             row("Platform-hosted listings (unverified)", "Listing platform-hosted (belum diverifikasi)", stats["hosted_total"]),
-            row("External directory references (unverified, counted separately)", "Referensi direktori eksternal (terpisah)", stats["external_total"]),
+            row("External directory references (unverified, counted separately)", "Referensi direktori eksternal (belum terverifikasi, dihitung terpisah)", stats["external_total"]),
             row("**Main directory entries (self-hosted + platform-hosted)**", "**Total entri direktori utama (self-hosted + platform-hosted)**", stats["main_entries"]),
             row("Total raw records (main + external)", "Total record mentah (utama + eksternal)", stats["total_raw_records"]),
             row("Self-hosted with explicit safe harbor", "Self-hosted dengan safe harbor eksplisit", stats["self_explicit_safe_harbor"]),
@@ -365,10 +436,16 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             T("`domains.txt` is only produced from self-hosted active programs; platform domains and external references are never exported as active targets.",
               "`domains.txt` hanya dihasilkan dari program aktif self-hosted; domain platform dan referensi eksternal tidak pernah diekspor sebagai target aktif."),
         ]
-        ds_body = [b for b in ds_body if b != "" or True]
-        lines.extend(_details(T("Dataset & Statistics", "Dataset & Statistik"), ds_body))
-        # Stable anchor target for the nav link above.
-        lines.extend(["<a id=\"dataset\"></a>", ""])
+        # Anchor sits directly before its heading, at the section start, so
+        # the top nav link lands on the heading (not after the table).
+        lines.extend([
+            '<a id="dataset"></a>',
+            "",
+            "## " + T("Dataset & Statistics", "Dataset & Statistik"),
+            "",
+            *ds_body,
+            "",
+        ])
 
         # --- Researcher resources + safety + license (always visible) ---
         lines.extend([

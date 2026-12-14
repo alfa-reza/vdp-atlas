@@ -1,6 +1,6 @@
 # Do-Not-Test & High-Risk Targets
 
-[Back to Home (EN)](../README.md) · [Researcher Guide](../GUIDE.md)
+[Back to Home (EN)](../README.md) · [Researcher Guide](../GUIDE.md) · [Bahasa Indonesia](do-not-test-id.md)
 
 > [!CAUTION]
 > **Do not perform active testing against any entity listed below.** Entries reflect explicit prohibitions, active security incidents, restrictive policies lacking safe harbor, or closed channels verified against public sources. (last reviewed **2026-12-10**).

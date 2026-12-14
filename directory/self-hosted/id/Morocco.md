@@ -1,23 +1,19 @@
 # Maroko
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Morocco.md)
 
-**9 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (18)](#perusahaan--platform-18)
+**9 VDP & bounty aktif** · **12 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (18)](#perusahaan--platform-18)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +24,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-BAM (Bank Al-Maghrib)](https://www.bkam.ma/fr/Cert-bam) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-BAM (Bank Al-Maghrib)](https://www.bkam.ma/fr/Cert-bam) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -38,11 +34,11 @@
   - CERT bank sentral dengan kunci PGP (0xF4A63015). Hanya pelaporan insiden; tanpa VDP publik, cakupan, pengakuan, atau SLA. MaCERT (sudah terkatalog) adalah saluran nasional.
 
   </details>
-- [maCERT / DGSSI](https://www.dgssi.gov.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [maCERT / DGSSI](https://www.dgssi.gov.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact-macert@dgssi.gov.ma`
+  - Kontak: [contact-macert@dgssi.gov.ma](mailto:contact-macert@dgssi.gov.ma)
   - Bahasa: FR
   - Domain: `dgssi.gov.ma`
   - Kanal: email
@@ -57,11 +53,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CARCS](https://carcs.gov.ma/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CARCS](https://carcs.gov.ma/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@safe-hosting.net`
+  - Kontak: [security@safe-hosting.net](mailto:security@safe-hosting.net)
   - Domain: `carcs.gov.ma`
   - Kanal: email, security_txt
   - Satu dari hanya 3 situs pemerintah Maroko (dari 195) dengan security.txt sendiri; kontaknya vendor hosting (security@safe-hosting.net); identitas institusi belum terkonfirmasi (dugaan kamar pertanian regional); temuan pasif saja.
@@ -70,7 +66,7 @@
 
 ## Perusahaan & platform (18)
 
-- [delaware Morocco](https://www.delaware.pro/en-ma/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [delaware Morocco](https://www.delaware.pro/en-ma/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -84,13 +80,13 @@
 
   </details>
 
-- [KaperX (Kaper Group SARL)](https://kaperx.ma/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [KaperX (Kaper Group SARL)](https://kaperx.ma/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `securite@kaperx.ma`
-  - Kebijakan: https://kaperx.ma/en/securite/
-  - security.txt: https://kaperx.ma/.well-known/security.txt
+  - Kontak: [securite@kaperx.ma](mailto:securite@kaperx.ma)
+  - [Kebijakan](https://kaperx.ma/en/securite/)
+  - [security.txt](https://kaperx.ma/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We take no legal action against good-faith research that follows the rules on this page."
   - Pengakuan: Ucapan terima kasih
@@ -101,11 +97,11 @@
 
   </details>
 
-- [Karizma Conseil / Karizma One](https://www.karizma.ma/centre-de-confiance) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Karizma Conseil / Karizma One](https://www.karizma.ma/centre-de-confiance) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@karizma.ma`
+  - Kontak: [support@karizma.ma](mailto:support@karizma.ma)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Nous ne poursuivons pas une recherche menée de bonne foi dans ces règles."
   - Bahasa: FR/EN/AR
@@ -115,7 +111,7 @@
 
   </details>
 
-- [Pathé Cinémas Maroc](https://www.pathe.ma/fr/info/cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Pathé Cinémas Maroc](https://www.pathe.ma/fr/info/cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -130,13 +126,13 @@
 
   </details>
 
-- [SecureWeb](https://secureweb.ma/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [SecureWeb](https://secureweb.ma/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `report@secureweb.ma`
-  - Kebijakan: https://secureweb.ma/secureweb-vulnerability-disclosure-program/
-  - security.txt: https://secureweb.ma/.well-known/security.txt
+  - Kontak: [report@secureweb.ma](mailto:report@secureweb.ma)
+  - [Kebijakan](https://secureweb.ma/secureweb-vulnerability-disclosure-program/)
+  - [security.txt](https://secureweb.ma/.well-known/security.txt)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `secureweb.ma`
@@ -145,7 +141,7 @@
 
   </details>
 
-- [Sentinel Studio](https://www.sentinelstudio.ma/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Sentinel Studio](https://www.sentinelstudio.ma/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -159,7 +155,7 @@
 
   </details>
 
-- [Sisal Jeux Maroc](https://www.coteetsport.ma/politique-divulgation-responsable) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> usia minimum 18 tahun
+- [Sisal Jeux Maroc](https://www.coteetsport.ma/politique-divulgation-responsable) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> usia minimum 18 tahun
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -173,7 +169,7 @@
 
   </details>
 
-- [Skyline IS](https://www.skylineis.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Skyline IS](https://www.skylineis.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -187,7 +183,7 @@
 
   </details>
 
-- [Webnox Gestion Cloud](https://www.webnox-gestion.com/mentions-legales) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Webnox Gestion Cloud](https://www.webnox-gestion.com/mentions-legales) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -205,7 +201,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [datasouv.ma](https://datasouv.ma/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [datasouv.ma](https://datasouv.ma/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -215,7 +211,7 @@
   - security.txt mengarahkan kolom Policy ke bagian kebijakan privasi (`#securite-divulgation-responsable`). Tidak ada teks VDP mandiri, cakupan, atau SLA. Pasif saja.
 
   </details>
-- [EDU-CERT / MARWAN](http://www.educert.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [EDU-CERT / MARWAN](http://www.educert.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -224,7 +220,7 @@
   - CSIRT akademik untuk institusi MARWAN; email/PGP belum didapat.
 
   </details>
-- [EnvoiSMS.ma](https://envoisms.ma/en/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [EnvoiSMS.ma](https://envoisms.ma/en/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -234,7 +230,7 @@
   - Ack 24 jam kerja; permukaan API CPaaS SMS/OTP/WhatsApp; konfirmasi safe harbor di Policy security.txt live sebelum uji aktif.
 
   </details>
-- [Harch Atelier](https://atelier.harchcorp.com/atelier/trust) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Harch Atelier](https://atelier.harchcorp.com/atelier/trust) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -244,18 +240,18 @@
   - Ack 24 jam kerja, respons awal kritis 4 jam; konfirmasi email keamanan + otorisasi tertulis sebelum pengujian aktif.
 
   </details>
-- [Hisab.ma](https://hisab.ma/en/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Hisab.ma](https://hisab.ma/en/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@hisab.ma`
+  - Kontak: [contact@hisab.ma](mailto:contact@hisab.ma)
   - Bahasa: EN
   - Domain: `hisab.ma`
   - Kanal: email
   - Founder membaca dan membalas laporan sendiri (contact@hisab.ma); platform e-invoicing; mulai dari temuan pasif.
 
   </details>
-- [KFC (kfc.ma)](https://www.kfc.ma/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [KFC (kfc.ma)](https://www.kfc.ma/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -266,7 +262,7 @@
   - Halaman ini menjelaskan produk pengambilan keputusan/engineering asinkron, bukan jaringan restoran. Target konfirmasi 72 jam; tanpa cakupan, SLA, atau perlindungan hukum. Detail kontak RFC 9116 dirujuk. Pasif saja.
 
   </details>
-- [Sahha.ma](https://sahha.ma/en/securite) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sahha.ma](https://sahha.ma/en/securite) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -276,28 +272,28 @@
   - Ack 48 jam, minta 90 hari sebelum disclosure; scope *.sahha.ma; ⚠️ data kesehatan; akun sendiri saja, jangan sentuh data pasien lain.
 
   </details>
-- [Tractis](https://tractis.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Tractis](https://tractis.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@tractis.ma`
-  - Kebijakan: https://tractis.ma/fr/securite
-  - security.txt: https://tractis.ma/.well-known/security.txt
+  - Kontak: [support@tractis.ma](mailto:support@tractis.ma)
+  - [Kebijakan](https://tractis.ma/fr/securite)
+  - [security.txt](https://tractis.ma/.well-known/security.txt)
   - Bahasa: FR/AR/EN
   - Domain: `tractis.ma`
   - Kanal: security_txt, email
   - Platform SaaS pengadaan publik Maroko. security.txt sesuai RFC 9116 mencantumkan support@tractis.ma sebagai kontak pelaporan privat dan mengarah ke halaman keamanan serta perlindungan data; berkas itu menyatakan belum ada bug bounty saat ini dan meminta pelapor memberi waktu perbaikan sebelum pengungkapan publik.
 
   </details>
-- [VEXT-CERT (Vext Labs / Best Partner SARL)](https://vext.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [VEXT-CERT (Vext Labs / Best Partner SARL)](https://vext.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@vext.ma`
-  - Kebijakan: https://vext.ma/.well-known/rfc2350.txt
-  - Pengajuan: https://vext.ma/security
-  - security.txt: https://vext.ma/.well-known/security.txt
-  - PGP: https://vext.ma/pgp-key.txt
+  - Kontak: [cert@vext.ma](mailto:cert@vext.ma)
+  - [Kebijakan](https://vext.ma/.well-known/rfc2350.txt)
+  - [Pengajuan](https://vext.ma/security)
+  - [security.txt](https://vext.ma/.well-known/security.txt)
+  - [PGP](https://vext.ma/pgp-key.txt)
   - Bahasa: FR/EN/ES/AR/PT
   - Domain: `vext.ma`
   - Kanal: security_txt, email, cert

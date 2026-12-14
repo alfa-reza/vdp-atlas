@@ -1,29 +1,28 @@
 # Pakistan
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Pakistan.md)
 
-**8 active VDPs/bounties** · **2 passive channels** · [National government (3)](#national-government-3) · [Companies & platforms (7)](#companies--platforms-7)
+**8 active VDPs/bounties** · **2 passive reporting channels** · [National government (3)](#national-government-3) · [Companies & platforms (7)](#companies--platforms-7)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (3)
 
-- [PKCERT Cyber Patriot VDP](https://pkcert.gov.pk/cyber-patriot-program) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [PKCERT Cyber Patriot VDP](https://pkcert.gov.pk/cyber-patriot-program) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -40,22 +39,22 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NCCIA](https://nccia.gov.pk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NCCIA](https://nccia.gov.pk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `admin@nccia.gov.pk`
+  - Contact: [admin@nccia.gov.pk](mailto:admin@nccia.gov.pk)
   - Domains: `nccia.gov.pk`
   - Channels: email, security_txt
   - security.txt contact admin@nccia.gov.pk; government cyber agency; passive findings only, never actively test.
 
   </details>
-- [Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)](https://ntcert.pta.gov.pk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)](https://ntcert.pta.gov.pk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@pta.gov.pk`
-  - Submission: https://ntcert.pta.gov.pk/contact.html
+  - Contact: [cert@pta.gov.pk](mailto:cert@pta.gov.pk)
+  - [Submission](https://ntcert.pta.gov.pk/contact.html)
   - Languages: EN
   - Domains: `pta.gov.pk`
   - Channels: email, cert
@@ -65,7 +64,7 @@
 
 ## Companies & platforms (7)
 
-- [Malkiyat Responsible Disclosure Policy](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Malkiyat Responsible Disclosure Policy](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -79,12 +78,12 @@
 
   </details>
 
-- [Meri Pharmacy](https://meripharmacy.pk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Meri Pharmacy](https://meripharmacy.pk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `contact@meripharmacy.pk`
-  - Policy: https://meripharmacy.pk/pages/vulnerability-disclosure-policy
+  - Contact: [contact@meripharmacy.pk](mailto:contact@meripharmacy.pk)
+  - [Policy](https://meripharmacy.pk/pages/vulnerability-disclosure-policy)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Meri Pharmacy will not initiate or recommend legal action related to your research."
   - Languages: EN
@@ -94,14 +93,14 @@
 
   </details>
 
-- [NayaPay Responsible Disclosure Program](https://www.nayapay.com/responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [NayaPay Responsible Disclosure Program](https://www.nayapay.com/responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@nayapay.com`
-  - security.txt: https://www.nayapay.com/.well-known/security.txt
-  - PGP: https://www.nayapay.com/security/pgp.txt
-  - Hall of Fame: https://www.nayapay.com/hall-of-fame
+  - Contact: [security@nayapay.com](mailto:security@nayapay.com)
+  - [security.txt](https://www.nayapay.com/.well-known/security.txt)
+  - [PGP](https://www.nayapay.com/security/pgp.txt)
+  - [Hall of Fame](https://www.nayapay.com/hall-of-fame)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `nayapay.com`
@@ -110,11 +109,11 @@
 
   </details>
 
-- [OTS Pakistan](https://otspk.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [OTS Pakistan](https://otspk.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@otspk.com`
+  - Contact: [info@otspk.com](mailto:info@otspk.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action for responsible disclosure. We consider such research as authorized access under the law."
   - Recognition: Hall of Fame, Appreciation letter, Thank-you credit
@@ -125,11 +124,11 @@
 
   </details>
 
-- [Pak-LLM Coder](https://coder.pak-llm.com/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Pak-LLM Coder](https://coder.pak-llm.com/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pak-llm.com`
+  - Contact: [security@pak-llm.com](mailto:security@pak-llm.com)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `coder.pak-llm.com`
@@ -138,12 +137,12 @@
 
   </details>
 
-- [ROZEE.PK](https://www.rozee.pk/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [ROZEE.PK](https://www.rozee.pk/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible.disclosure@rozee.pk`
-  - Policy: https://www.rozee.pk/bug-bounty
+  - Contact: [responsible.disclosure@rozee.pk](mailto:responsible.disclosure@rozee.pk)
+  - [Policy](https://www.rozee.pk/bug-bounty)
   - Safe harbor: Partial
   - Safe harbor quote: "However, if you observe the rules while reporting vulnerabilities, we'll not report your offence to the authorities or submit a claim."
   - Reward: Paid bounty (Rs. 1,000 to Rs. 30,000 per security bug; amount not fixed in advance.)
@@ -154,11 +153,11 @@
 
   </details>
 
-- [Scatter Instruments](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Scatter Instruments](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `contact@scatterinstruments.com`
+  - Contact: [contact@scatterinstruments.com](mailto:contact@scatterinstruments.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Scatter Instruments will not initiate legal action against individuals who discover and report security vulnerabilities in accordance with this policy."
   - Recognition: Hall of Fame

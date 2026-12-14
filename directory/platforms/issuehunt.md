@@ -8,17 +8,10 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -32,7 +25,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [bitbank,inc. - Program](https://issuehunt.io/programs/ff1efa2d-4f57-4a8b-95b9-19f0a3f40d75) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [bitbank,inc. - Program](https://issuehunt.io/programs/ff1efa2d-4f57-4a8b-95b9-19f0a3f40d75) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -42,7 +35,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [bitFlyer - Public Bug Bounty Program](https://issuehunt.io/programs/bitFlyer) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [bitFlyer - Public Bug Bounty Program](https://issuehunt.io/programs/bitFlyer) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -52,7 +45,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [BitTrade Bug Bounty Program](https://issuehunt.io/programs/0058d64d-f29d-419c-8dae-c8600a3a3d5b) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [BitTrade Bug Bounty Program](https://issuehunt.io/programs/0058d64d-f29d-419c-8dae-c8600a3a3d5b) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -73,7 +66,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Coincheck,Inc. - Bug Bounty](https://issuehunt.io/programs/a331fa90-426e-40e4-949a-6ba745b6d800) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Coincheck,Inc. - Bug Bounty](https://issuehunt.io/programs/a331fa90-426e-40e4-949a-6ba745b6d800) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -83,7 +76,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [CyberAgent, Inc. - ABEMA Bug Bounty Program](https://issuehunt.io/programs/75563b98-3a9c-4ca3-956d-07b30d5d3962) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CyberAgent, Inc. - ABEMA Bug Bounty Program](https://issuehunt.io/programs/75563b98-3a9c-4ca3-956d-07b30d5d3962) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -103,7 +96,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Finatext Holdings Bug Bounty Program](https://issuehunt.io/programs/ae6dfbc8-7019-48bf-bf96-1a6880f779a8) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> (invite-only)
+- [Finatext Holdings Bug Bounty Program](https://issuehunt.io/programs/ae6dfbc8-7019-48bf-bf96-1a6880f779a8) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (invite-only)
   <details>
   <summary>Additional information</summary>
 
@@ -133,7 +126,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [IoT Platform SORACOM](https://issuehunt.io/programs/16803ecd-f361-494c-98eb-c7931bafad18) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [IoT Platform SORACOM](https://issuehunt.io/programs/16803ecd-f361-494c-98eb-c7931bafad18) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -163,7 +156,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [LINE WORKS Bug Bounty Program](https://issuehunt.io/programs/d7c3def6-9500-469d-b114-e5dd71d39621) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [LINE WORKS Bug Bounty Program](https://issuehunt.io/programs/d7c3def6-9500-469d-b114-e5dd71d39621) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -173,7 +166,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [New Innovations Inc - coffee  API](https://issuehunt.io/programs/d219fa72-0aec-4e5b-9130-73d1e22192d9) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [New Innovations Inc - coffee  API](https://issuehunt.io/programs/d219fa72-0aec-4e5b-9130-73d1e22192d9) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -214,7 +207,7 @@
   - Country: JP (inferred by scraper, unverified)
 
   </details>
-- [エコナビスタ株式会社 - EcoNaviSta Bug Bounty Program](https://issuehunt.io/programs/938e2130-1df6-46e6-ba68-214c6afdc088) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [エコナビスタ株式会社 - EcoNaviSta Bug Bounty Program](https://issuehunt.io/programs/938e2130-1df6-46e6-ba68-214c6afdc088) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -224,7 +217,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [オフィスコム株式会社 - Bounty Program](https://issuehunt.io/programs/934464b6-8494-487f-8d7c-dc5d00df8c76) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [オフィスコム株式会社 - Bounty Program](https://issuehunt.io/programs/934464b6-8494-487f-8d7c-dc5d00df8c76) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -235,7 +228,7 @@
   - Country: JP (inferred by scraper, unverified)
 
   </details>
-- [株式会社GMW - Bounty Program](https://issuehunt.io/programs/e06d7467-780c-497e-ad7c-1309d591c785) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [株式会社GMW - Bounty Program](https://issuehunt.io/programs/e06d7467-780c-497e-ad7c-1309d591c785) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -245,7 +238,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [株式会社KECAK - Bug Bounty](https://issuehunt.io/programs/db5804cf-1391-483c-84ac-6d398dbce725) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [株式会社KECAK - Bug Bounty](https://issuehunt.io/programs/db5804cf-1391-483c-84ac-6d398dbce725) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -267,7 +260,7 @@
   - Country: JP (inferred by scraper, unverified)
 
   </details>
-- [株式会社シンクロ・フード - Bounty Program (job.inshokuten.com)](https://issuehunt.io/programs/382ed642-bbb5-46fa-ab76-7f1b5633ac7b) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [株式会社シンクロ・フード - Bounty Program (job.inshokuten.com)](https://issuehunt.io/programs/382ed642-bbb5-46fa-ab76-7f1b5633ac7b) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 

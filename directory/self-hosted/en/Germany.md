@@ -1,29 +1,30 @@
 # Germany
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Germany.md)
 
-**44 active VDPs/bounties** · **28 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (30)](#subnational-governments-30) · [Companies & platforms (30)](#companies--platforms-30) · [Universities & institutions (10)](#universities--institutions-10)
+**44 active VDPs/bounties** · **28 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (30)](#subnational-governments-30) · [Companies & platforms (30)](#companies--platforms-30) · [Universities & institutions (10)](#universities--institutions-10)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> CVE credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (2)
 
-- [BAMF - Federal Office for Migration and Refugees](https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [BAMF - Federal Office for Migration and Refugees](https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -35,11 +36,11 @@
 
   </details>
 
-- [BSI/CERT-Bund CVD](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [BSI/CERT-Bund CVD](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@bsi.bund.de`
+  - Contact: [vulnerability@bsi.bund.de](mailto:vulnerability@bsi.bund.de)
   - Safe harbor: Explicit
   - Safe harbor quote: "not to pursue criminal charges against you as long as you have complied with the Policy and Principles. This does not apply if recognizable criminal intentions have been or are being pursued."
   - Recognition: Hall of Fame
@@ -52,11 +53,11 @@
 
 ## Subnational governments (30)
 
-- [Berlin](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Berlin](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@berlinonline.net`
+  - Contact: [security@berlinonline.net](mailto:security@berlinonline.net)
   - Recognition: Thank-you credit
   - Languages: DE
   - Domains: `berlin.de`
@@ -65,11 +66,11 @@
 
   </details>
 
-- [FH Münster](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [FH Münster](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-security@fh-muenster.de`
+  - Contact: [it-security@fh-muenster.de](mailto:it-security@fh-muenster.de)
   - Safe harbor: Explicit
   - Safe harbor quote: "Not to take legal action against individuals who act in accordance with these rules and in good faith."
   - Recognition: Hall of Fame, Appreciation letter
@@ -80,11 +81,11 @@
 
   </details>
 
-- [Fulda UAS](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Fulda UAS](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-sicherheit@hs-fulda.de`
+  - Contact: [it-sicherheit@hs-fulda.de](mailto:it-sicherheit@hs-fulda.de)
   - Recognition: Appreciation letter
   - Languages: EN
   - Domains: `it-sicherheit.hs-fulda.de`
@@ -93,7 +94,7 @@
 
   </details>
 
-- [Landkreis Miltenberg](https://www.landkreis-miltenberg.de/vdp.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Landkreis Miltenberg](https://www.landkreis-miltenberg.de/vdp.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -107,11 +108,11 @@
 
   </details>
 
-- [Main-Kinzig-Kreis](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Main-Kinzig-Kreis](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-sicherheit@mkk.de`
+  - Contact: [it-sicherheit@mkk.de](mailto:it-sicherheit@mkk.de)
   - Safe harbor: Partial
   - Recognition: Thank-you credit
   - Languages: DE
@@ -121,7 +122,7 @@
 
   </details>
 
-- [Mainz](https://mainz.de/cvd-meldung-von-schwachstellen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Mainz](https://mainz.de/cvd-meldung-von-schwachstellen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -139,7 +140,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://service.muenchen.de/intelliform/forms/01/01/01/meldungschwachstellen/index
+  - [Submission](https://service.muenchen.de/intelliform/forms/01/01/01/meldungschwachstellen/index)
   - Languages: EN/DE
   - Domains: `lhm.muenchen.swm.de`
   - Channels: form
@@ -147,7 +148,7 @@
 
   </details>
 
-- [Oberhausen](https://www.oberhausen.de/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Oberhausen](https://www.oberhausen.de/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -161,7 +162,7 @@
 
   </details>
 
-- [Ravensburg](https://www.ravensburg.de/rv/security-policy.php) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Ravensburg](https://www.ravensburg.de/rv/security-policy.php) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -173,7 +174,7 @@
 
   </details>
 
-- [Sächsische Staatskanzlei](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Sächsische Staatskanzlei](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -186,11 +187,11 @@
 
   </details>
 
-- [THWS](https://itsc.thws.de/en/itsc/white-hat-heroes/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [THWS](https://itsc.thws.de/en/itsc/white-hat-heroes/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@thws.de`
+  - Contact: [security@thws.de](mailto:security@thws.de)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not take legal action against you, nor will we ask the investigating authorities to take action against you."
   - Recognition: Hall of Fame
@@ -201,7 +202,7 @@
 
   </details>
 
-- [TU Braunschweig](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [TU Braunschweig](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -213,7 +214,7 @@
 
   </details>
 
-- [Wuppertal](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Wuppertal](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -232,66 +233,66 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Bayern-CERT / LSI Bayern](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bayern-CERT / LSI Bayern](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@bayern.de`
+  - Contact: [cert@bayern.de](mailto:cert@bayern.de)
   - Languages: DE/EN
   - Domains: `cert.bayern.de`
   - Channels: email
   - Constituency is Bavarian authorities; passive findings/coordination only.
 
   </details>
-- [CERT Mecklenburg-Vorpommern](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT Mecklenburg-Vorpommern](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@mv-regierung.de`
+  - Contact: [cert@mv-regierung.de](mailto:cert@mv-regierung.de)
   - Languages: DE
   - Domains: `mv-regierung.de`, `regierung-mv.de`
   - Channels: email
   - Computer emergency team for municipal and state bodies in Mecklenburg-Vorpommern. A PGP key and an RFC2350 description are published.
 
   </details>
-- [CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)](https://www.certnord.de) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)](https://www.certnord.de) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@certnord.de`
+  - Contact: [cert@certnord.de](mailto:cert@certnord.de)
   - Languages: DE
   - Domains: `certnord.de`
   - Channels: email
   - CERT for the state administrations of Schleswig-Holstein, Hamburg, Bremen and Sachsen-Anhalt, operated at Dataport. Incident reports by email or phone; a reporting form is published as PDF.
 
   </details>
-- [CERT NRW](https://cert.nrw.de/disclosure.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT NRW](https://cert.nrw.de/disclosure.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@it.nrw.de`
-  - Submission: https://cert.nrw.de/kontakt.html
+  - Contact: [cert@it.nrw.de](mailto:cert@it.nrw.de)
+  - [Submission](https://cert.nrw.de/kontakt.html)
   - Languages: DE
   - Domains: `cert.nrw.de`, `it.nrw.de`
   - Channels: email
   - CERT of the North Rhine-Westphalia state administration. It publishes a coordinated disclosure policy and can be reached at cert@it.nrw.de.
 
   </details>
-- [CERT Rheinland-Pfalz (CERT-rlp)](https://cert.rlp.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT Rheinland-Pfalz (CERT-rlp)](https://cert.rlp.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc@cert.rlp.de`
-  - Policy: https://cert.rlp.de/fileadmin/cert/Teaminfo_RFC2350_v3.1.pdf
-  - security.txt: https://www.rlp.de/.well-known/security.txt
-  - PGP: https://cert.rlp.de/fileadmin/cert/soc%40cert.rlp.de.pub.sig.asc
+  - Contact: [soc@cert.rlp.de](mailto:soc@cert.rlp.de)
+  - [Policy](https://cert.rlp.de/fileadmin/cert/Teaminfo_RFC2350_v3.1.pdf)
+  - [security.txt](https://www.rlp.de/.well-known/security.txt)
+  - [PGP](https://cert.rlp.de/fileadmin/cert/soc%40cert.rlp.de.pub.sig.asc)
   - Languages: DE/EN
   - Domains: `cert.rlp.de`, `rlp.de`
   - Channels: email, security_txt
   - CERT of the Rhineland-Palatinate state administration. RFC2350 lists soc@cert.rlp.de; the rlp.de security.txt lists security@cert.rlp.de as contact.
 
   </details>
-- [CERT-Brandenburg / ZIT-BB](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-Brandenburg / ZIT-BB](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -301,86 +302,86 @@
   - CERT-Brandenburg service page accepting passive vulnerability reports without safe harbor.
 
   </details>
-- [Landeshauptstadt Wiesbaden](https://www.wiesbaden.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Landeshauptstadt Wiesbaden](https://www.wiesbaden.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-sicherheit@wiesbaden.de`
-  - Policy: https://www.wiesbaden.de/nutzungsbedingungen
+  - Contact: [it-sicherheit@wiesbaden.de](mailto:it-sicherheit@wiesbaden.de)
+  - [Policy](https://www.wiesbaden.de/nutzungsbedingungen)
   - Languages: DE/EN
   - Domains: `wiesbaden.de`
   - Channels: security_txt, email
   - security.txt of the Hessian state capital Wiesbaden with a city IT security contact.
 
   </details>
-- [SachsenCERT / Freistaat Sachsen](https://www.sachsen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SachsenCERT / Freistaat Sachsen](https://www.sachsen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sax.cert@cert.sachsen.de`
+  - Contact: [sax.cert@cert.sachsen.de](mailto:sax.cert@cert.sachsen.de)
   - Languages: DE/EN
   - Domains: `sachsen.de`
   - Channels: security_txt, email
   - security.txt of the Free State of Saxony for incident response contacts, including a phone number.
 
   </details>
-- [Stadt Aachen](https://www.aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Aachen](https://www.aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `komcert@regioit.de`
-  - PGP: https://komcert.regioit.de/documents/asc/KomCERT_at_regioit_de_asc.txt
+  - Contact: [komcert@regioit.de](mailto:komcert@regioit.de)
+  - [PGP](https://komcert.regioit.de/documents/asc/KomCERT_at_regioit_de_asc.txt)
   - Languages: DE/EN
   - Domains: `aachen.de`
   - Channels: security_txt, email
   - security.txt of the City of Aachen. Intake is handled by KomCERT of regio iT, the regional municipal IT provider, with a published PGP key.
 
   </details>
-- [Stadt Augsburg](https://www.augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Augsburg](https://www.augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sicherheit.it@augsburg.de`
+  - Contact: [sicherheit.it@augsburg.de](mailto:sicherheit.it@augsburg.de)
   - Languages: DE/EN
   - Domains: `augsburg.de`
   - Channels: security_txt, email
   - security.txt of the City of Augsburg with its own IT security contact address.
 
   </details>
-- [Stadt Freiburg im Breisgau](https://www.freiburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Freiburg im Breisgau](https://www.freiburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `irt-ext@komm.one`
+  - Contact: [irt-ext@komm.one](mailto:irt-ext@komm.one)
   - Languages: DE/EN
   - Domains: `freiburg.de`
   - Channels: security_txt, email
   - security.txt of the City of Freiburg. Intake is handled by the incident response team of komm.one, the municipal IT service provider for Baden-Wuerttemberg municipalities.
 
   </details>
-- [Stadt Köln](https://www.koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Köln](https://www.koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `technik@koeln.de`
+  - Contact: [technik@koeln.de](mailto:technik@koeln.de)
   - Languages: DE
   - Domains: `koeln.de`
   - Channels: security_txt, email
   - security.txt of the City of Cologne with a technical contact for security reports.
 
   </details>
-- [Stadt Leipzig](https://www.leipzig.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Leipzig](https://www.leipzig.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `informationssicherheit@leipzig.de`
+  - Contact: [informationssicherheit@leipzig.de](mailto:informationssicherheit@leipzig.de)
   - Languages: DE
   - Domains: `leipzig.de`
   - Channels: security_txt, email
   - security.txt of the City of Leipzig pointing to its information security contact.
 
   </details>
-- [Stuttgart](https://stuttgart.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stuttgart](https://stuttgart.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -390,22 +391,22 @@
   - Open to international researchers. security.txt contact only; passive findings.
 
   </details>
-- [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@tlrz.thueringen.de`
+  - Contact: [cert@tlrz.thueringen.de](mailto:cert@tlrz.thueringen.de)
   - Languages: DE
   - Domains: `tlrz.thueringen.de`
   - Channels: email
   - CERT of the Thuringian state administration at the Thüringer Landesrechenzentrum. External reports can be sent to cert@tlrz.thueringen.de.
 
   </details>
-- [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@uni-muenster.de`
+  - Contact: [cert@uni-muenster.de](mailto:cert@uni-muenster.de)
   - Recognition: Hall of Fame
   - Languages: DE/EN
   - Domains: `uni-muenster.de`
@@ -413,11 +414,11 @@
   - Dated acknowledgments list; latest entry 23 Nov 2026.
 
   </details>
-- [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@darmstadt.de`
+  - Contact: [abuse@darmstadt.de](mailto:abuse@darmstadt.de)
   - Languages: DE/EN
   - Domains: `darmstadt.de`
   - Channels: security_txt, email
@@ -431,18 +432,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@audi.de`
+  - Contact: [vulnerability@audi.de](mailto:vulnerability@audi.de)
   - Domains: `audi.de`
   - Channels: email
   - German automaker with a cyber security vulnerability reporting contact.
 
   </details>
 
-- [Avira](https://www.avira.com/en/support-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Avira](https://www.avira.com/en/support-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerabilities@avira.com`
+  - Contact: [vulnerabilities@avira.com](mailto:vulnerabilities@avira.com)
   - Reward: Paid bounty
   - Domains: `avira.com`
   - Channels: email
@@ -450,12 +451,12 @@
 
   </details>
 
-- [AVM](https://avm.de/service/sicherheitsinfos-zu-updates/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [AVM](https://avm.de/service/sicherheitsinfos-zu-updates/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@avm.de`
-  - PGP: https://avm.de/fileadmin/user_upload/Global/Service/Sicherheit/avm_security.asc
+  - Contact: [security@avm.de](mailto:security@avm.de)
+  - [PGP](https://avm.de/fileadmin/user_upload/Global/Service/Sicherheit/avm_security.asc)
   - Recognition: Hall of Fame
   - Domains: `avm.de`
   - Channels: email
@@ -463,11 +464,11 @@
 
   </details>
 
-- [BASF](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [BASF](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `securemail@basf.com`
+  - Contact: [securemail@basf.com](mailto:securemail@basf.com)
   - Recognition: Swag
   - Domains: `basf.com`
   - Channels: email
@@ -479,7 +480,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://infosys.beckhoff.com/content/1033/ipc_security/4253485067.html
+  - [Submission](https://infosys.beckhoff.com/content/1033/ipc_security/4253485067.html)
   - Domains: `infosys.beckhoff.com`
   - Channels: form
   - German industrial automation company headquartered in Verl.
@@ -490,7 +491,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugs2019@bitcoin.de`
+  - Contact: [bugs2019@bitcoin.de](mailto:bugs2019@bitcoin.de)
   - Domains: `bitcoin.de`
   - Channels: email
   - German cryptocurrency exchange with a bug bounty program.
@@ -501,7 +502,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `report-vulnerabilities@bmwgroup.com`
+  - Contact: [report-vulnerabilities@bmwgroup.com](mailto:report-vulnerabilities@bmwgroup.com)
   - Domains: `bmwgroup.com`
   - Channels: email
   - German automaker headquartered in Munich with a published security reporting page.
@@ -512,7 +513,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://psirt.bosch.com/report-a-vulnerability/
+  - [Submission](https://psirt.bosch.com/report-a-vulnerability/)
   - Domains: `psirt.bosch.com`
   - Channels: form
   - German engineering and technology company headquartered in Gerlingen; listed in diodb as partial safe harbor (unverified)
@@ -523,7 +524,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@caspar-health.com`
+  - Contact: [security@caspar-health.com](mailto:security@caspar-health.com)
   - Domains: `caspar-health.com`
   - Channels: email
   - Caspar Health is a Berlin-based digital rehabilitation platform with a responsible disclosure page.
@@ -534,7 +535,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@burda-forward.de`
+  - Contact: [security@burda-forward.de](mailto:security@burda-forward.de)
   - Domains: `burda-forward.de`
   - Channels: email
   - German media group BurdaForward, operator of chip.de, with a security page for vulnerability reports.
@@ -555,14 +556,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@df.eu`
+  - Contact: [security@df.eu](mailto:security@df.eu)
   - Domains: `df.eu`
   - Channels: email
   - DomainFactory is a German hosting company headquartered in Munich with a whitehat policy page.
 
   </details>
 
-- [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -576,7 +577,7 @@
 
   </details>
 
-- [Forgejo](https://forgejo.org/faq/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (partial)
+- [Forgejo](https://forgejo.org/faq/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -594,7 +595,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.gdatasoftware.com/faq/consumer/submit-a-suspicious-file-app-or-url
+  - [Submission](https://www.gdatasoftware.com/faq/consumer/submit-a-suspicious-file-app-or-url)
   - Domains: `gdata-software.com`
   - Channels: form
   - G DATA is a German cybersecurity vendor with a vulnerability disclosure page; listed in diodb as full safe harbor (unverified)
@@ -605,7 +606,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.greenbone.net/en/contact/
+  - [Submission](https://www.greenbone.net/en/contact/)
   - Domains: `greenbone.net`
   - Channels: form
   - German security software vendor behind the open-source OpenVAS scanner, with a responsible disclosure page.
@@ -616,7 +617,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@helios-gesundheit.de`
+  - Contact: [security@helios-gesundheit.de](mailto:security@helios-gesundheit.de)
   - Domains: `helios-gesundheit.de`
   - Channels: email
   - German hospital group Helios Gesundheit with a dedicated bug bounty page.
@@ -627,7 +628,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@internetwache.org`
+  - Contact: [security@internetwache.org](mailto:security@internetwache.org)
   - Domains: `en.internetwache.org`
   - Channels: email
   - Internetwache is a Berlin-based security research firm with a dedicated security disclosure page. Listed in diodb as partial safe harbor (unverified)
@@ -648,7 +649,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@daimler.com`
+  - Contact: [security@daimler.com](mailto:security@daimler.com)
   - Domains: `mercedes-benz.com`
   - Channels: email
   - Mercedes-Benz publishes coordinated disclosure guidelines for security researchers on its whitehat page.
@@ -659,7 +660,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `psirt@nospamproxy.com`
+  - Contact: [psirt@nospamproxy.com](mailto:psirt@nospamproxy.com)
   - Domains: `nospamproxy.de`
   - Channels: email
   - German email security vendor NoSpamProxy. Listed in diodb as full safe harbor (unverified)
@@ -670,7 +671,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@paymill.com`
+  - Contact: [security@paymill.com](mailto:security@paymill.com)
   - Domains: `developers.paymill.com`
   - Channels: email
   - Paymill is a German payment provider publishing developer security standards and a security contact.
@@ -681,8 +682,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@raidboxes.io`
-  - security.txt: https://raidboxes.io/security.txt
+  - Contact: [security@raidboxes.io](mailto:security@raidboxes.io)
+  - [security.txt](https://raidboxes.io/security.txt)
   - Languages: EN
   - Domains: `raidboxes.io`
   - Channels: email, security_txt
@@ -694,14 +695,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html#ContactInformation
+  - [Submission](https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html#ContactInformation)
   - Domains: `new.siemens.com`
   - Channels: form
   - German industrial and technology conglomerate with a dedicated CERT vulnerability process. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -714,7 +715,7 @@
 
   </details>
 
-- [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -730,7 +731,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security-reports@new-work.se`
+  - Contact: [security-reports@new-work.se](mailto:security-reports@new-work.se)
   - Domains: `xing.com`
   - Channels: email
   - Xing is a German social network headquartered in Hamburg that publishes an RFC 2350 security policy.
@@ -742,7 +743,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [AKDB](https://www.akdb.de/service/schwachstelle-melden/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [AKDB](https://www.akdb.de/service/schwachstelle-melden/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -752,7 +753,7 @@
   - AKDB vulnerability reporting portal for passive findings without safe harbor or recognition.
 
   </details>
-- [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -762,11 +763,11 @@
   - Dataport security.txt providing passive reporting contact without safe harbor terms.
 
   </details>
-- [Stadtwerke München (SWM)](https://www.swm.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadtwerke München (SWM)](https://www.swm.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@swm.de`
+  - Contact: [security@swm.de](mailto:security@swm.de)
   - Languages: EN/DE
   - Domains: `swm.de`
   - Channels: email, security_txt
@@ -776,15 +777,15 @@
 
 ## Universities & institutions (10)
 
-- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@hs-bremen.de`
-  - Policy: https://www.hs-bremen.de/en/security/disclosure-policy
-  - Submission: https://www.hs-bremen.de/en/security
-  - security.txt: https://www.hs-bremen.de/.well-known/security.txt
-  - Hall of Fame: https://www.hs-bremen.de/en/security/hall-of-fame
+  - Contact: [security@hs-bremen.de](mailto:security@hs-bremen.de)
+  - [Policy](https://www.hs-bremen.de/en/security/disclosure-policy)
+  - [Submission](https://www.hs-bremen.de/en/security)
+  - [security.txt](https://www.hs-bremen.de/.well-known/security.txt)
+  - [Hall of Fame](https://www.hs-bremen.de/en/security/hall-of-fame)
   - Safe harbor: Explicit
   - Safe harbor quote: "not to initiate criminal proceedings against you as long as you have complied with the principles. This does not apply if recognisable criminal intentions have been or are being pursued."
   - Recognition: Hall of Fame
@@ -795,11 +796,11 @@
 
   </details>
 
-- [Universität Stuttgart (RUS-CERT)](https://cert.uni-stuttgart.de/responsible-disclosure) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Universität Stuttgart (RUS-CERT)](https://cert.uni-stuttgart.de/responsible-disclosure) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `mail@cert.uni-stuttgart.de`
+  - Contact: [mail@cert.uni-stuttgart.de](mailto:mail@cert.uni-stuttgart.de)
   - Recognition: Appreciation letter
   - Languages: EN
   - Domains: `cert.uni-stuttgart.de`
@@ -813,47 +814,47 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [FH Aachen](https://www.fh-aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [FH Aachen](https://www.fh-aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `soc@fh-aachen.de`
+  - Contact: [soc@fh-aachen.de](mailto:soc@fh-aachen.de)
   - Languages: EN/DE
   - Domains: `fh-aachen.de`
   - Channels: email, security_txt
   - Permission first.
 
   </details>
-- [Goethe-Universität Frankfurt](https://assets.uni-frankfurt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Goethe-Universität Frankfurt](https://assets.uni-frankfurt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-sicherheit@uni-frankfurt.de`
+  - Contact: [it-sicherheit@uni-frankfurt.de](mailto:it-sicherheit@uni-frankfurt.de)
   - Languages: EN/DE
   - Domains: `assets.uni-frankfurt.de`
   - Channels: email, security_txt
   - Contact it-sicherheit@uni-frankfurt.de; signed file. No policy or testing permission in the file itself.
 
   </details>
-- [Humboldt-Universität zu Berlin](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Humboldt-Universität zu Berlin](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@hu-berlin.de`
-  - security.txt: https://www.hu-berlin.de/.well-known/security.txt
+  - Contact: [vulnerability@hu-berlin.de](mailto:vulnerability@hu-berlin.de)
+  - [security.txt](https://www.hu-berlin.de/.well-known/security.txt)
   - Languages: DE
   - Domains: `hu-berlin.de`
   - Channels: email, security_txt
   - The HU information-security policy was read in full: it welcomes vulnerability reports to vulnerability@hu-berlin.de (S/MIME supported), asks for concrete URL, impact and reproduction steps, accepts anonymous reports, and forbids misuse, DoS, social engineering, spam and undocumented automated scan submissions. No legal-protection (safe harbor) statement is made.
 
   </details>
-- [KIT-CERT (Karlsruhe Institute of Technology)](https://cert.kit.edu/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Constituency is the KIT community (students, employees, professors) plus guests and partners.
+- [KIT-CERT (Karlsruhe Institute of Technology)](https://cert.kit.edu/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Constituency is the KIT community (students, employees, professors) plus guests and partners.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@kit.edu`
-  - Policy: https://cert.kit.edu/p/vulnerability_disclosure_policy
-  - Submission: https://www.cert.kit.edu/p/organisational_framework
+  - Contact: [cert@kit.edu](mailto:cert@kit.edu)
+  - [Policy](https://cert.kit.edu/p/vulnerability_disclosure_policy)
+  - [Submission](https://www.cert.kit.edu/p/organisational_framework)
   - Recognition: Appreciation letter
   - Languages: DE/EN
   - Domains: `kit.edu`
@@ -861,46 +862,46 @@
   - KIT-CERT accepts vulnerability reports by mail and publishes a security.txt; the policy PDF itself is a stub, the intake details sit in the organisational framework.
 
   </details>
-- [Ludwig Maximilian University of Munich (LMU)](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ludwig Maximilian University of Munich (LMU)](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it.security@verwaltung.uni-muenchen.de`
-  - security.txt: https://lmu.de/.well-known/security.txt
+  - Contact: [it.security@verwaltung.uni-muenchen.de](mailto:it.security@verwaltung.uni-muenchen.de)
+  - [security.txt](https://lmu.de/.well-known/security.txt)
   - Languages: DE/EN
   - Domains: `lmu.de`, `uni-muenchen.de`
   - Channels: security_txt, email
   - The lmu.de security.txt (Expires 2026-12-16, Preferred-Languages de,en,be,uk) lists it.security@verwaltung.uni-muenchen.de and abuse@lrz.de. The LMU IT-Sicherheit page was read; it covers password, phishing and data-protection hygiene for users but publishes no VDP or testing authorization.
 
   </details>
-- [Technical University of Munich (TUM)](https://www.it.tum.de/en/it/it-security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Technical University of Munich (TUM)](https://www.it.tum.de/en/it/it-security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-sicherheit@tum.de`
-  - security.txt: https://tum.de/.well-known/security.txt
+  - Contact: [it-sicherheit@tum.de](mailto:it-sicherheit@tum.de)
+  - [security.txt](https://tum.de/.well-known/security.txt)
   - Languages: DE/EN
   - Domains: `tum.de`
   - Channels: security_txt, email
   - The tum.de security.txt (Expires 2026-12-31) lists it-sicherheit@tum.de as the contact. The TUM IT security pages (it.tum.de) were read and provide general security guidance; no public vulnerability disclosure policy or testing rules were found.
 
   </details>
-- [Universität Augsburg](https://www.uni-augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universität Augsburg](https://www.uni-augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `abuse@uni-augsburg.de`
+  - Contact: [abuse@uni-augsburg.de](mailto:abuse@uni-augsburg.de)
   - Languages: EN
   - Domains: `uni-augsburg.de`
   - Channels: email, security_txt
   - Contact abuse@uni-augsburg.de; points to the university security page (https://www.uni-augsburg.de/sicherheit) and privacy policy. No testing authorization in the file.
 
   </details>
-- [Universität zu Köln](https://uni-koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universität zu Köln](https://uni-koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it-sicherheit@uni-koeln.de`
+  - Contact: [it-sicherheit@uni-koeln.de](mailto:it-sicherheit@uni-koeln.de)
   - Languages: EN/DE
   - Domains: `uni-koeln.de`
   - Channels: email, security_txt

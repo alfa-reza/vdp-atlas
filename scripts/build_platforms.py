@@ -13,8 +13,16 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 from dataset import EXTERNAL_PLATFORMS, PLATFORM_NAMES, load_platform_docs  # noqa: E402,F401
-from render import esc_text, legend, render_external_entry, render_hosted_entry  # noqa: E402
-from stats import compute_stats  # noqa: E402
+from render import (  # noqa: E402
+    alpha_anchor,
+    alpha_nav,
+    esc_text,
+    legend,
+    page_icons_hosted,
+    render_external_entry,
+    render_hosted_entry,
+)
+from stats import compute_stats, fmt_num  # noqa: E402
 
 SPLIT_THRESHOLD = 1000
 
@@ -39,32 +47,52 @@ def _render_hosted_page(name: str, entries: list, synced_at: str) -> list[str]:
         "",
         "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
         "",
-        f"> [!NOTE]\n> **{len(entries)} public programs** synced from {esc_text(name)} (last synced `{synced_at}`). "
+        f"> [!NOTE]\n> **{fmt_num(len(entries))} public programs** synced from {esc_text(name)} (last synced `{synced_at}`). "
         "Entries are automated scraper listings for initial discovery only; verify live scope, rewards, "
         "eligibility, and safe harbor directly on the platform before testing. Hosted listings are not "
         "counted as hand-verified self-hosted programs.",
         "",
-        legend("en", "../../"),
-        "",
     ]
-    lines.extend(render_hosted_entry(e, "../../") for e in entries)
+    # Legend lists only icons this page's entries actually use.
+    lg = legend("en", "../../", page_icons_hosted(entries))
+    if lg:
+        lines.extend([lg, ""])
+    show_alpha = len(entries) >= 100
+    if show_alpha:
+        lines.append(f"**Jump to letter:** {alpha_nav([e.get('name', '') for e in entries])}")
+        lines.append("")
+    # Sort by the stripped display name so stray leading spaces in scraper
+    # data do not strand entries at the top under the wrong letter.
+    entries = sorted(entries, key=lambda e: str(e.get("name", "")).strip().lower())
+    seen: set = set()
+    for e in entries:
+        if show_alpha:
+            nm = str(e.get("name", "")).strip()
+            ch = nm[0].upper() if nm and nm[0].isascii() and nm[0].isalpha() else "#"
+            if ch not in seen:
+                seen.add(ch)
+                lines.append(alpha_anchor(nm))
+                lines.append("")
+        lines.append(render_hosted_entry(e, "../../"))
     return lines
 
 
-def _render_external_page(name: str, entries: list, synced_at: str, stem: str | None = None) -> list[str]:
+def _render_external_page(name: str, entries: list, synced_at: str, index_stem: str | None = None) -> list[str]:
+    nav = "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)"
+    if index_stem:
+        nav += f" · [All letters]({index_stem}.md)"
     lines = [
         f"# {name}",
         "",
-        "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
+        nav,
         "",
-        f"> [!NOTE]\n> **{len(entries)} external directory references** collected automatically from HackerOne (last synced `{synced_at}`). "
+        f"> [!NOTE]\n> **{fmt_num(len(entries))} external directory references** collected automatically from HackerOne (last synced `{synced_at}`). "
         "These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are "
         "**not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or "
         "other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.",
         "",
-        legend("en", "../../"),
-        "",
     ]
+    # No icon legend: external entries carry no icons.
     lines.extend(render_external_entry(e) for e in entries)
     return lines
 
@@ -75,13 +103,13 @@ def _render_external_index(name: str, chunks: list[tuple[str, int]], total: int,
         "",
         "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
         "",
-        f"> [!NOTE]\n> **{total} external directory references** (last synced `{synced_at}`), split alphabetically "
+        f"> [!NOTE]\n> **{fmt_num(total)} external directory references** (last synced `{synced_at}`), split alphabetically "
         "to keep each page readable. These entries are **not hosted by HackerOne**, have **not been verified "
         "by VDP Atlas**, and are **not counted as active VDPs**. They may duplicate self-hosted records.",
         "",
     ]
     for key, count in chunks:
-        lines.append(f"- [{key.upper()}]({stem}-{key}.md) ({count})")
+        lines.append(f"- [{key.upper()}]({stem}-{key}.md) ({fmt_num(count)})")
     return lines
 
 
@@ -107,17 +135,17 @@ def build_platforms(root: pathlib.Path) -> int:
             old_chunk.unlink()
 
         if doc["kind"] == "external":
-            external_rows.append(f"| [{esc_text(name)}]({stem}.md) | {len(entries)} | `{synced_at}` |")
+            external_rows.append(f"| [{esc_text(name)}]({stem}.md) | {fmt_num(len(entries))} | `{synced_at}` |")
             if len(entries) > SPLIT_THRESHOLD:
                 chunks: dict[str, list] = {}
                 for e in entries:
                     chunks.setdefault(_chunk_key(e.get("name", "")), []).append(e)
                 chunk_rows = []
-                for key in sorted(chunks):
+                for key in sorted(chunks, key=lambda k: (k == "other", k)):
                     chunk_entries = chunks[key]
                     chunk_rows.append((key, len(chunk_entries)))
-                    lines = _render_external_page(name, chunk_entries, synced_at)
-                    lines[0] = f"# {name}: {key.upper()} ({len(chunk_entries)})"
+                    lines = _render_external_page(name, chunk_entries, synced_at, index_stem=stem)
+                    lines[0] = f"# {name}: {key.upper()} ({fmt_num(len(chunk_entries))})"
                     lines.extend(_footer("../../"))
                     (out_dir / f"{stem}-{key}.md").write_text("\n".join(lines), encoding="utf-8")
                     active_stems.add(f"{stem}-{key}")
@@ -129,7 +157,7 @@ def build_platforms(root: pathlib.Path) -> int:
                 lines.extend(_footer("../../"))
                 (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
         else:
-            hosted_rows.append(f"| [{esc_text(name)}]({stem}.md) | {len(entries)} | `{synced_at}` |")
+            hosted_rows.append(f"| [{esc_text(name)}]({stem}.md) | {fmt_num(len(entries))} | `{synced_at}` |")
             lines = _render_hosted_page(name, entries, synced_at)
             lines.extend(_footer("../../"))
             (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
@@ -143,7 +171,7 @@ def build_platforms(root: pathlib.Path) -> int:
         "",
         "[Back to Home](../../README.md) · [Researcher Guide](../../GUIDE.md)",
         "",
-        f"> [!NOTE]\n> **{stats['hosted_total']} public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md) and are not counted as verified self-hosted programs.",
+        f"> [!NOTE]\n> **{fmt_num(stats['hosted_total'])} public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md) and are not counted as verified self-hosted programs.",
         "",
     ]
     if hosted_rows:
@@ -163,7 +191,7 @@ def build_platforms(root: pathlib.Path) -> int:
             "## External Directories (Unverified References)",
             "",
             "> [!WARNING]",
-            f"> External Directory lists **{stats['external_total']} program and security-contact references** collected automatically from third-party directories. These entries are **not hosted by HackerOne**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the self-hosted directory or other platforms.",
+            f"> External Directory lists **{fmt_num(stats['external_total'])} program and security-contact references** collected automatically from third-party directories. These entries are **not hosted by HackerOne**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the self-hosted directory or other platforms.",
             "",
             "| Directory | Reference entries | Last synced |",
             "|---|---:|---|",

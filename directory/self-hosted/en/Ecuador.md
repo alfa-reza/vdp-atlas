@@ -1,23 +1,18 @@
 # Ecuador
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Ecuador.md)
 
-**3 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (1)](#universities--institutions-1)
+**3 active VDPs/bounties** · **4 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +23,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [EcuCERT](http://www.ecucert.gob.ec/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [EcuCERT](http://www.ecucert.gob.ec/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `incidente@ecucert.gob.ec`
+  - Contact: [incidente@ecucert.gob.ec](mailto:incidente@ecucert.gob.ec)
   - Languages: ES/EN
   - Domains: `ecucert.gob.ec`
   - Channels: email
@@ -42,7 +37,7 @@
 
 ## Subnational governments (1)
 
-- [UTPL](https://csirt.utpl.edu.ec/vulnerabilidades) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [UTPL](https://csirt.utpl.edu.ec/vulnerabilidades) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -56,7 +51,7 @@
 
 ## Companies & platforms (4)
 
-- [MiBoleto.ec](https://www.miboleto.ec/uso-aceptable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [MiBoleto.ec](https://www.miboleto.ec/uso-aceptable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -68,12 +63,12 @@
 
   </details>
 
-- [Prendy (VENDLY S.A.S.)](https://prendy.ec/es/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Prendy (VENDLY S.A.S.)](https://prendy.ec/es/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@prendy.ec`
-  - security.txt: https://prendy.ec/.well-known/security.txt
+  - Contact: [security@prendy.ec](mailto:security@prendy.ec)
+  - [security.txt](https://prendy.ec/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Prendy se compromete a no tomar acciones legales contra investigadores que cumplan estas reglas de divulgación responsable."
   - Languages: ES/EN
@@ -88,7 +83,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CEDIA CSIRT](https://www.investigacionsalud.gob.ec/socializacion-de-servicios/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CEDIA CSIRT](https://www.investigacionsalud.gob.ec/socializacion-de-servicios/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -97,14 +92,14 @@
   - University-network CSIRT for member institutions; coordination referral only, with asset-owner permission.
 
   </details>
-- [CERT Radical (Grupo Radical)](https://www.gruporadical.com/servicios/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT Radical (Grupo Radical)](https://www.gruporadical.com/servicios/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@gruporadical.com`
-  - Policy: https://www.gruporadical.com/RFC-2350-espanol.pdf
-  - Submission: https://www.gruporadical.com/reporte-incidentes
-  - PGP: https://www.gruporadical.com/publickey_CERT.txt
+  - Contact: [info@gruporadical.com](mailto:info@gruporadical.com)
+  - [Policy](https://www.gruporadical.com/RFC-2350-espanol.pdf)
+  - [Submission](https://www.gruporadical.com/reporte-incidentes)
+  - [PGP](https://www.gruporadical.com/publickey_CERT.txt)
   - Languages: ES/EN
   - Domains: `gruporadical.com`
   - Channels: form, email, cert
@@ -119,7 +114,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [UTA](https://uta.edu.ec/seguridad-de-la-informacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UTA](https://uta.edu.ec/seguridad-de-la-informacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 

@@ -1,33 +1,26 @@
 # Malta
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Malta.md)
 
-**3 VDP & bounty aktif** · **0 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+**3 VDP & bounty aktif** · **0 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (1)
 
-- [Malta Government via govmtCSIRT](https://maltaschoolgames.gov.mt/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Malta Government via govmtCSIRT](https://maltaschoolgames.gov.mt/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `govmtCSIRT@gov.mt`
+  - Kontak: [govmtCSIRT@gov.mt](mailto:govmtCSIRT@gov.mt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "No legal action shall be taken by the Agent if the researcher(s) conform to the provisions of this Policy."
   - Bahasa: EN
@@ -39,11 +32,11 @@
 
 ## Perusahaan & platform (2)
 
-- [Bookify Malta](https://bookify.mt/legal/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Bookify Malta](https://bookify.mt/legal/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `legal@bookify.mt`
+  - Kontak: [legal@bookify.mt](mailto:legal@bookify.mt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you follow this policy in good faith, Bookify Malta will not pursue legal action or file a law-enforcement complaint against you for your research."
   - Pengakuan: Ucapan terima kasih
@@ -54,13 +47,13 @@
 
   </details>
 
-- [VF Empire Corp Ltd](https://vfempire.com/legal/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [VF Empire Corp Ltd](https://vfempire.com/legal/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@vfempire.com`
-  - security.txt: https://vfempire.com/.well-known/security.txt
-  - PGP: https://vfempire.com/.well-known/pgp.txt
+  - Kontak: [info@vfempire.com](mailto:info@vfempire.com)
+  - [security.txt](https://vfempire.com/.well-known/security.txt)
+  - [PGP](https://vfempire.com/.well-known/pgp.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "For research that meets those conditions, VF Empire will not bring a legal claim against you, and will not make a complaint to a law-enforcement body about you."
   - Pengakuan: Ucapan terima kasih

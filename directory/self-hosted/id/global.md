@@ -1,33 +1,40 @@
 # Program Global & Lintas Negara
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/global.md)
 
-**641 VDP & bounty aktif** · **26 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (597)](#perusahaan--platform-597) · [Universitas & institusi (1)](#universitas--institusi-1) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68)
+**641 VDP & bounty aktif** · **26 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (597)](#perusahaan--platform-597) · [Universitas & institusi (1)](#universitas--institusi-1) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> Suvenir / imbalan token
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> Kredit CVE
+- <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> Papan peringkat
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
+**Loncat ke huruf:** [#](#letter-other) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [X](#letter-x) · [Y](#letter-y) · [Z](#letter-z)
+
 ## Pemerintah pusat (1)
 
-- [European Commission VDP](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-e"></a>
+
+- [European Commission VDP](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `EC-VULNERABILITY-DISCLOSURE@ec.europa.eu`
+  - Kontak: [EC-VULNERABILITY-DISCLOSURE@ec.europa.eu](mailto:EC-VULNERABILITY-DISCLOSURE@ec.europa.eu)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "The European Commission will not pursue legal action related to your activities of identifying vulnerabilities on our systems as long as you follow the guidelines in this policy."
   - Pengakuan: Ucapan terima kasih
@@ -40,11 +47,13 @@
 
 ## Perusahaan & platform (597)
 
-- [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-other"></a>
+
+- [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@0x.org`
+  - Kontak: [security@0x.org](mailto:security@0x.org)
   - Imbalan: Bounty berbayar
   - Domain: `docs.0x.org`
   - Kanal: email
@@ -52,12 +61,12 @@
 
   </details>
 
-- [123FormBuilder](https://security.123formbuilder.com) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [123FormBuilder](https://security.123formbuilder.com) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://security.123formbuilder.com/p/Send-a-report
-  - security.txt: https://www.123formbuilder.com/.well-known/security.txt
+  - [Pengajuan](https://security.123formbuilder.com/p/Send-a-report)
+  - [security.txt](https://www.123formbuilder.com/.well-known/security.txt)
   - Pengakuan: Suvenir
   - Bahasa: EN
   - Domain: `security.123formbuilder.com`
@@ -66,7 +75,7 @@
 
   </details>
 
-- [23andme](https://www.23andme.com/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [23andme](https://www.23andme.com/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -77,11 +86,11 @@
 
   </details>
 
-- [4chan](https://www.4chan.org/security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [4chan](https://www.4chan.org/security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@4chan.org`
+  - Kontak: [security@4chan.org](mailto:security@4chan.org)
   - Pengakuan: Suvenir
   - Domain: `4chan.org`
   - Kanal: email
@@ -93,8 +102,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@84codes.com`
-  - PGP: https://keys.openpgp.org/search?q=security%4084codes.com
+  - Kontak: [security@84codes.com](mailto:security@84codes.com)
+  - [PGP](https://keys.openpgp.org/search?q=security%4084codes.com)
   - Domain: `84codes.com`
   - Kanal: email
   - Penyedia infrastruktur cloud asal Swedia dengan halaman keamanan untuk laporan kerentanan; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -105,31 +114,33 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@98point6.com`
+  - Kontak: [security@98point6.com](mailto:security@98point6.com)
   - Domain: `98point6.com`
   - Kanal: email
   - Penyedia layanan telehealth asal Amerika Serikat dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
 
   </details>
 
+<a id="letter-a"></a>
+
 - [ABB](https://www.abb.com/cybersecurity)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@ch.abb.com`
+  - Kontak: [cybersecurity@ch.abb.com](mailto:cybersecurity@ch.abb.com)
   - Domain: `abb.com`
   - Kanal: email
   - Grup teknologi industri asal Swiss dengan halaman keamanan siber untuk laporan kerentanan.
 
   </details>
 
-- [Ably](https://ably.com/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Ably](https://ably.com/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@ably.com`
-  - security.txt: https://ably.com/.well-known/security.txt
-  - Hall of Fame: https://ably.com/acknowledgements
+  - Kontak: [disclosure@ably.com](mailto:disclosure@ably.com)
+  - [security.txt](https://ably.com/.well-known/security.txt)
+  - [Hall of Fame](https://ably.com/acknowledgements)
   - Safe harbor: Eksplisit
   - Pengakuan: Hall of Fame
   - Imbalan: Bounty berbayar
@@ -144,18 +155,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://accenture.responsibledisclosure.com/hc/en-us/requests/new
+  - [Pengajuan](https://accenture.responsibledisclosure.com/hc/en-us/requests/new)
   - Domain: `accenture.com`
   - Kanal: form
   - Firma jasa profesional berbasis di Irlandia dengan program pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
   </details>
 
-- [Accredible](https://www.accredible.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Accredible](https://www.accredible.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@accredible.com`
+  - Kontak: [security@accredible.com](mailto:security@accredible.com)
   - Imbalan: Bounty berbayar
   - Domain: `accredible.com`
   - Kanal: email
@@ -167,18 +178,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@acquia.com`
+  - Kontak: [security@acquia.com](mailto:security@acquia.com)
   - Domain: `acquia.com`
   - Kanal: email
   - Platform cloud Drupal asal Amerika Serikat dengan halaman keamanan untuk laporan.
 
   </details>
 
-- [Across Protocol](https://docs.across.to/introduction/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Across Protocol](https://docs.across.to/introduction/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugs@umaproject.org`
+  - Kontak: [bugs@umaproject.org](mailto:bugs@umaproject.org)
   - Imbalan: Bounty berbayar
   - Domain: `docs.across.to`
   - Kanal: email
@@ -190,7 +201,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@activeprospect.com`
+  - Kontak: [security@activeprospect.com](mailto:security@activeprospect.com)
   - Domain: `activeprospect.com`
   - Kanal: email
   - SaaS teknologi pemasaran asal Amerika Serikat dengan halaman keamanan untuk laporan kerentanan; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -201,9 +212,9 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ada.com`
-  - security.txt: https://ada.com/.well-known/security.txt
-  - PGP: https://ada.com/pgp-key.txt
+  - Kontak: [security@ada.com](mailto:security@ada.com)
+  - [security.txt](https://ada.com/.well-known/security.txt)
+  - [PGP](https://ada.com/pgp-key.txt)
   - Bahasa: EN/DE
   - Domain: `ada.com`
   - Kanal: email, form, security_txt
@@ -211,11 +222,11 @@
 
   </details>
 
-- [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@adobe.com`
+  - Kontak: [psirt@adobe.com](mailto:psirt@adobe.com)
   - Safe harbor: Parsial
   - Pengakuan: Hall of Fame
   - Imbalan: Bounty berbayar (bug bounty via Intigriti; ranges by severity/tier on program page)
@@ -230,7 +241,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerabilityreporting@ADP.com`
+  - Kontak: [vulnerabilityreporting@ADP.com](mailto:vulnerabilityreporting@ADP.com)
   - Domain: `adp.com`
   - Kanal: email
   - Penyedia SaaS penggajian dan SDM asal Amerika Serikat dengan halaman keamanan data dan email pelaporan kerentanan.
@@ -241,14 +252,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://support.adyen.com/hc/en-us/requests/new
+  - [Pengajuan](https://support.adyen.com/hc/en-us/requests/new)
   - Domain: `adyen.help`
   - Kanal: form
   - Perusahaan pembayaran Belanda Adyen yang berkantor pusat di Amsterdam dengan artikel bantuan tentang pelaporan masalah keamanan.
 
   </details>
 
-- [Agicap](https://agicap.com/en/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Agicap](https://agicap.com/en/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -264,18 +275,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@airship.com`
+  - Kontak: [security@airship.com](mailto:security@airship.com)
   - Domain: `airship.com`
   - Kanal: email
   - Platform SaaS keterlibatan pelanggan seluler dengan kebijakan pengungkapan keamanan.
 
   </details>
 
-- [AirSwap](https://blog.airswap.io/airswap-bug-bounty-4d7ec41f3ea7) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [AirSwap](https://blog.airswap.io/airswap-bug-bounty-4d7ec41f3ea7) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bounty@airswap.io`
+  - Kontak: [bounty@airswap.io](mailto:bounty@airswap.io)
   - Imbalan: Bounty berbayar
   - Domain: `blog.airswap.io`
   - Kanal: email
@@ -283,11 +294,11 @@
 
   </details>
 
-- [AirVPN](https://airvpn.org/security_policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [AirVPN](https://airvpn.org/security_policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@airvpn.org`
+  - Kontak: [security@airvpn.org](mailto:security@airvpn.org)
   - Imbalan: Bounty berbayar
   - Domain: `airvpn.org`
   - Kanal: email
@@ -299,18 +310,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@al-enterprise.com`
+  - Kontak: [psirt@al-enterprise.com](mailto:psirt@al-enterprise.com)
   - Domain: `al-enterprise.com`
   - Kanal: email
   - Vendor jaringan perusahaan asal Prancis yang menerbitkan saran keamanan dan kontak PSIRT.
 
   </details>
 
-- [Alibaba Security Response Center (ASRC)](https://asrc.alibaba.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [Alibaba Security Response Center (ASRC)](https://asrc.alibaba.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@service.alibaba.com`
+  - Kontak: [security@service.alibaba.com](mailto:security@service.alibaba.com)
   - Safe harbor: Parsial
   - Pengakuan: Hall of Fame
   - Imbalan: Imbalan opsional
@@ -325,18 +336,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@aliter.com`
+  - Kontak: [vulnerability@aliter.com](mailto:vulnerability@aliter.com)
   - Domain: `aliter.com`
   - Kanal: email
   - Perusahaan layanan TI asal Slovakia dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [Amazon Web Services (AWS VDP)](https://aws.amazon.com/security/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Amazon Web Services (AWS VDP)](https://aws.amazon.com/security/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `aws-security@amazon.com`
+  - Kontak: [aws-security@amazon.com](mailto:aws-security@amazon.com)
   - Safe harbor: Parsial
   - Pengakuan: Kredit CVE, Hall of Fame, Ucapan terima kasih
   - Bahasa: EN
@@ -346,12 +357,12 @@
 
   </details>
 
-- [Amp](https://ampcode.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Amp](https://ampcode.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sourcegraph.com`
-  - security.txt: https://ampcode.com/.well-known/security.txt
+  - Kontak: [security@sourcegraph.com](mailto:security@sourcegraph.com)
+  - [security.txt](https://ampcode.com/.well-known/security.txt)
   - Pengakuan: Hall of Fame
   - Imbalan: Bounty berbayar
   - Bahasa: EN
@@ -365,14 +376,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `secvuln@teamaol.com`
+  - Kontak: [secvuln@teamaol.com](mailto:secvuln@teamaol.com)
   - Domain: `contact.security.aol.com`
   - Kanal: email
   - Merek media internet asal Amerika Serikat dengan portal kontak keamanan.
 
   </details>
 
-- [APNIC](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [APNIC](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -386,7 +397,7 @@
 
   </details>
 
-- [Apple (Apple Security Bounty)](https://security.apple.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Apple (Apple Security Bounty)](https://security.apple.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -401,11 +412,11 @@
 
   </details>
 
-- [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@aquasec.com`
+  - Kontak: [psirt@aquasec.com](mailto:psirt@aquasec.com)
   - Imbalan: Bounty berbayar
   - Domain: `aquasec.com`
   - Kanal: email
@@ -413,11 +424,11 @@
 
   </details>
 
-- [Aramex](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Peneliti tidak boleh mengungkapkan secara publik tanpa persetujuan tertulis; pengungkapan terkoordinasi dilakukan setelah 90 hari atau setelah perbaikan diterapkan.
+- [Aramex](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Peneliti tidak boleh mengungkapkan secara publik tanpa persetujuan tertulis; pengungkapan terkoordinasi dilakukan setelah 90 hari atau setelah perbaikan diterapkan.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `reportcyber@aramex.com`
+  - Kontak: [reportcyber@aramex.com](mailto:reportcyber@aramex.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We consider activities conducted under this policy to constitute "authorized" conduct under applicable anti-hacking laws, and we will not initiate legal action against you for such activities, provided you do not act maliciously or with malicious intent."
   - Pengakuan: Ucapan terima kasih
@@ -429,12 +440,12 @@
 
   </details>
 
-- [Arctic Wolf](https://arcticwolf.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Arctic Wolf](https://arcticwolf.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security.report@arcticwolf.com`
-  - security.txt: https://arcticwolf.com/.well-known/security.txt
+  - Kontak: [security.report@arcticwolf.com](mailto:security.report@arcticwolf.com)
+  - [security.txt](https://arcticwolf.com/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Pengakuan: Hall of Fame
   - Bahasa: EN
@@ -443,11 +454,11 @@
 
   </details>
 
-- [Ark](https://ark.dev/docs/program-incentives/security-vulnerability-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ark](https://ark.dev/docs/program-incentives/security-vulnerability-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ark.io`
+  - Kontak: [security@ark.io](mailto:security@ark.io)
   - Imbalan: Bounty berbayar
   - Domain: `ark.io`
   - Kanal: email
@@ -459,7 +470,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://auth0.com/responsible-disclosure-policy/
+  - [Pengajuan](https://auth0.com/responsible-disclosure-policy/)
   - Domain: `auth0.com`
   - Kanal: form
   - Platform SaaS identitas yang berkantor pusat di Bellevue, Washington, AS, dengan kebijakan pengungkapan bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
@@ -470,14 +481,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.autodesk.com/trust/contact-us
+  - [Pengajuan](https://www.autodesk.com/trust/contact-us)
   - Domain: `autodesk.com`
   - Kanal: form
   - Perusahaan perangkat lunak desain global yang berkantor pusat di San Francisco, California, AS, dengan halaman respons insiden.
 
   </details>
 
-- [Automata Network](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Automata Network](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -493,19 +504,19 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `incident@auvik.com`
-  - PGP: https://www.auvik.com/pgp-key.txt
+  - Kontak: [incident@auvik.com](mailto:incident@auvik.com)
+  - [PGP](https://www.auvik.com/pgp-key.txt)
   - Domain: `auvik.com`
   - Kanal: email
   - SaaS pemantauan jaringan asal Kanada yang berkantor pusat di Waterloo, Ontario, dengan kebijakan pengungkapan.
 
   </details>
 
-- [Avast!](https://www.avast.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Avast!](https://www.avast.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.avast.com/bug-report
+  - [Pengajuan](https://www.avast.com/bug-report)
   - Imbalan: Bounty berbayar
   - Domain: `avast.com`
   - Kanal: form
@@ -517,14 +528,16 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `sec.report@avg.com`
+  - Kontak: [sec.report@avg.com](mailto:sec.report@avg.com)
   - Domain: `avg.com`
   - Kanal: email
   - Merek perangkat lunak keamanan dengan halaman pelaporan keamanan global.
 
   </details>
 
-- [Baidu Security Response Center (BSRC)](https://bsrc.baidu.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-b"></a>
+
+- [Baidu Security Response Center (BSRC)](https://bsrc.baidu.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -542,7 +555,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@barco.com`
+  - Kontak: [psirt@barco.com](mailto:psirt@barco.com)
   - Domain: `barco.com`
   - Kanal: email
   - Perusahaan teknologi layar dan visualisasi Belgia yang berkantor pusat di Kortrijk; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -553,14 +566,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `secure@basware.com`
+  - Kontak: [secure@basware.com](mailto:secure@basware.com)
   - Domain: `basware.com`
   - Kanal: email
   - SaaS pengadaan dan penagihan Finlandia yang berkantor pusat di Espoo.
 
   </details>
 
-- [Birdview PSA](https://www.easyprojects.net/company/vulnerability-reward-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Birdview PSA](https://www.easyprojects.net/company/vulnerability-reward-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -577,14 +590,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@bitdefender.com`
+  - Kontak: [bugbounty@bitdefender.com](mailto:bugbounty@bitdefender.com)
   - Domain: `bitdefender.com`
   - Kanal: email
   - Kantor pusat di Rumania. Bitdefender adalah vendor keamanan siber global dengan program pengungkapan kerentanan.
 
   </details>
 
-- [Bitfinex](https://www.bitfinex.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Bitfinex](https://www.bitfinex.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -598,11 +611,11 @@
 
   </details>
 
-- [BitMEX](https://www.bitmex.com/app/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [BitMEX](https://www.bitmex.com/app/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@bitmex.com`
+  - Kontak: [support@bitmex.com](mailto:support@bitmex.com)
   - Imbalan: Bounty berbayar
   - Domain: `bitmex.com`
   - Kanal: email
@@ -614,18 +627,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.blackberry.com/us/en/services/blackberry-incident-response-team/report-an-issue
+  - [Pengajuan](https://www.blackberry.com/us/en/services/blackberry-incident-response-team/report-an-issue)
   - Domain: `blackberry.com`
   - Kanal: form
   - Perusahaan perangkat lunak keamanan siber Kanada yang berkantor pusat di Waterloo, Ontario.
 
   </details>
 
-- [bluesnap](https://www.bluesnap.com/legal/security-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [bluesnap](https://www.bluesnap.com/legal/security-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bounty@bluesnap.com`
+  - Kontak: [bounty@bluesnap.com](mailto:bounty@bluesnap.com)
   - Imbalan: Bounty berbayar
   - Domain: `home.bluesnap.com`
   - Kanal: email
@@ -637,7 +650,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `infosecurity@borealisgroup.com`
+  - Kontak: [infosecurity@borealisgroup.com](mailto:infosecurity@borealisgroup.com)
   - Domain: `borealisgroup.com`
   - Kanal: email
   - Produsen bahan kimia dan plastik Austria yang berkantor pusat di Wina; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -648,7 +661,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-reports@box.com`
+  - Kontak: [security-reports@box.com](mailto:security-reports@box.com)
   - Domain: `box.com`
   - Kanal: email
   - HQ: Amerika Serikat. Box adalah platform manajemen konten berbasis cloud yang menyediakan pelaporan kerentanan di halaman keamanannya.
@@ -659,19 +672,19 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@brandcast.com`
+  - Kontak: [security@brandcast.com](mailto:security@brandcast.com)
   - Domain: `support.brandcast.com`
   - Kanal: email
   - HQ: Amerika Serikat. Brandcast adalah platform situs web SaaS yang pusat bantuannya mendokumentasikan proses pengungkapan keamanan.
 
   </details>
 
-- [BringYour](https://bringyour.com/vdp) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [BringYour](https://bringyour.com/vdp) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@bringyour.com`
-  - security.txt: https://bringyour.com/.well-known/security.txt
+  - Kontak: [security@bringyour.com](mailto:security@bringyour.com)
+  - [security.txt](https://bringyour.com/.well-known/security.txt)
   - Pengakuan: Suvenir
   - Domain: `bringyour.com`
   - Kanal: email, security_txt
@@ -683,14 +696,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@buddy.works`
+  - Kontak: [security@buddy.works](mailto:security@buddy.works)
   - Domain: `buddy.works`
   - Kanal: email
   - Buddy adalah platform otomasi DevOps yang menerbitkan kebijakan pengungkapan khusus.
 
   </details>
 
-- [Buffer](https://buffer.com/legal#security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Buffer](https://buffer.com/legal#security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -703,7 +716,7 @@
 
   </details>
 
-- [Bug Circuit](http://bugcircuit.com/legal/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Bug Circuit](http://bugcircuit.com/legal/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -721,7 +734,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@bugify.com`
+  - Kontak: [security@bugify.com](mailto:security@bugify.com)
   - Domain: `bugify.com`
   - Kanal: email
   - Bugify adalah alat pelacak masalah yang dihosting sendiri dan memiliki halaman keamanan di domain utamanya.
@@ -732,7 +745,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@bugsnag.com`
+  - Kontak: [security@bugsnag.com](mailto:security@bugsnag.com)
   - Domain: `docs.bugsnag.com`
   - Kanal: email
   - Bugsnag (HQ Amerika Serikat) adalah platform SaaS pemantauan error yang beroperasi global; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -743,7 +756,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.buildxact.com.au/responsible-disclosure/
+  - [Pengajuan](https://www.buildxact.com.au/responsible-disclosure/)
   - Domain: `buildxact.com.au`
   - Kanal: form
   - Perusahaan perangkat lunak konstruksi Australia dengan halaman pengungkapan yang bertanggung jawab.
@@ -754,7 +767,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@buku.io`
+  - Kontak: [security@buku.io](mailto:security@buku.io)
   - Domain: `buku.io`
   - Kanal: email
   - Buku (HQ Belanda) adalah platform SaaS pendidikan dengan kantor di beberapa negara; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
@@ -765,14 +778,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@bynder.com`
+  - Kontak: [security@bynder.com](mailto:security@bynder.com)
   - Domain: `bynder.com`
   - Kanal: email
   - Bynder (HQ Belanda) adalah platform SaaS manajemen aset digital multinasional; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
   </details>
 
-- [ByteDance Security Response Center (ByteSRC)](https://src.bytedance.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [ByteDance Security Response Center (ByteSRC)](https://src.bytedance.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -786,11 +799,13 @@
 
   </details>
 
-- [Campaign Monitor](https://www.campaignmonitor.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-c"></a>
+
+- [Campaign Monitor](https://www.campaignmonitor.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - security.txt: https://www.campaignmonitor.com/.well-known/security.txt
+  - [security.txt](https://www.campaignmonitor.com/.well-known/security.txt)
   - Imbalan: Bounty berbayar
   - Domain: `campaignmonitor.com`
   - Kanal: form, security_txt
@@ -798,11 +813,11 @@
 
   </details>
 
-- [Canva](https://www.canva.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Canva](https://www.canva.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - security.txt: https://www.canva.com/.well-known/security.txt
+  - [security.txt](https://www.canva.com/.well-known/security.txt)
   - Imbalan: Bounty berbayar
   - Domain: `canva.com`
   - Kanal: form, security_txt
@@ -814,18 +829,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@vmware.com`
+  - Kontak: [security@vmware.com](mailto:security@vmware.com)
   - Domain: `carbonblack.com`
   - Kanal: email
   - Carbon Black (HQ Amerika Serikat) adalah platform perangkat lunak keamanan yang kini bagian dari VMware.
 
   </details>
 
-- [CCV Group](https://www.ccv.eu/en/over-ccv/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [CCV Group](https://www.ccv.eu/en/over-ccv/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@ccv.eu`
+  - Kontak: [responsible-disclosure@ccv.eu](mailto:responsible-disclosure@ccv.eu)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you have met the above terms, we will not take legal action regarding the responsible disclosure."
   - Pengakuan: Hall of Fame
@@ -837,7 +852,7 @@
 
   </details>
 
-- [Chameleon](https://www.trychameleon.com/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Chameleon](https://www.trychameleon.com/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -852,14 +867,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@channable.com`
+  - Kontak: [security@channable.com](mailto:security@channable.com)
   - Domain: `channable.com`
   - Kanal: email
   - Channable (HQ Belanda) adalah platform SaaS manajemen feed multinasional; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
   </details>
 
-- [Check Point Software Technologies](https://www.checkpoint.com/white-hat/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Check Point Software Technologies](https://www.checkpoint.com/white-hat/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -871,11 +886,11 @@
 
   </details>
 
-- [CircleCi](https://circleci.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [CircleCi](https://circleci.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://circleci.com/security/#concerns
+  - [Pengajuan](https://circleci.com/security/#concerns)
   - Pengakuan: Suvenir
   - Domain: `circleci.com`
   - Kanal: form
@@ -883,7 +898,7 @@
 
   </details>
 
-- [Cisco](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Cisco](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -901,18 +916,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.citrix.com/about/trust-center/vulnerability-process.html#lightbox-38764
+  - [Pengajuan](https://www.citrix.com/about/trust-center/vulnerability-process.html#lightbox-38764)
   - Domain: `citrix.com`
   - Kanal: form
   - HQ: Amerika Serikat. Citrix adalah perusahaan perangkat lunak enterprise dengan halaman proses kerentanan resmi di pusat kepercayaannya.
 
   </details>
 
-- [Classdojo](https://www.classdojo.com/securitydisclosureprogram/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Classdojo](https://www.classdojo.com/securitydisclosureprogram/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@classdojo.com`
+  - Kontak: [security@classdojo.com](mailto:security@classdojo.com)
   - Imbalan: Bounty berbayar
   - Domain: `classdojo.com`
   - Kanal: email
@@ -924,7 +939,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@clever-cloud.com`
+  - Kontak: [security@clever-cloud.com](mailto:security@clever-cloud.com)
   - Domain: `clever-cloud.com`
   - Kanal: email
   - Kantor pusat di Prancis. Clever Cloud adalah penyedia platform-as-a-service Eropa dengan halaman kebijakan keamanan.
@@ -935,14 +950,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@cleverly.ai`
+  - Kontak: [security@cleverly.ai](mailto:security@cleverly.ai)
   - Domain: `cleverly.ai`
   - Kanal: email
   - Cleverly adalah perusahaan perangkat lunak layanan pelanggan berbasis AI yang berkedudukan di Lisbon, Portugal.
 
   </details>
 
-- [ClickUp](https://clickup.com/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [ClickUp](https://clickup.com/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -955,7 +970,7 @@
 
   </details>
 
-- [Clio](https://www.clio.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Clio](https://www.clio.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -971,7 +986,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@elastic.co`
+  - Kontak: [security@elastic.co](mailto:security@elastic.co)
   - Domain: `elastic.co`
   - Kanal: email
   - Elastic adalah penyedia perangkat lunak pencarian dan observabilitas multinasional, sehingga programnya diklasifikasikan global.
@@ -982,14 +997,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@cloudbees.com`
+  - Kontak: [security@cloudbees.com](mailto:security@cloudbees.com)
   - Domain: `cloudbees.com`
   - Kanal: email
   - CloudBees adalah platform DevOps dan continuous delivery yang berbasis di California, Amerika Serikat.
 
   </details>
 
-- [CloudCannon](https://cloudcannon.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CloudCannon](https://cloudcannon.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1004,7 +1019,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@cloudera.com`
+  - Kontak: [security@cloudera.com](mailto:security@cloudera.com)
   - Domain: `cloudera.com`
   - Kanal: email
   - Cloudera adalah platform cloud data dan analitik perusahaan yang berbasis di California, Amerika Serikat.
@@ -1015,8 +1030,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@cockroachlabs.com`
-  - PGP: https://www.cockroachlabs.com/security/security@cockroachlabs.com.pub.txt
+  - Kontak: [security@cockroachlabs.com](mailto:security@cockroachlabs.com)
+  - [PGP](https://www.cockroachlabs.com/security/security@cockroachlabs.com.pub.txt)
   - Domain: `cockroachlabs.com`
   - Kanal: email
   - Perusahaan perangkat lunak basis data dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -1027,14 +1042,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@codeclimate.com`
+  - Kontak: [security@codeclimate.com](mailto:security@codeclimate.com)
   - Domain: `codeclimate.com`
   - Kanal: email
   - Perusahaan analitik rekayasa perangkat lunak dengan halaman pengungkapan keamanan.
 
   </details>
 
-- [CodeChef](https://www.codechef.com/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [CodeChef](https://www.codechef.com/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1047,13 +1062,13 @@
 
   </details>
 
-- [Coder](https://www.coder.com/security/policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Coder](https://www.coder.com/security/policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.coder.com/security/report
-  - security.txt: https://www.coder.com/.well-known/security.txt
-  - Hall of Fame: https://www.coder.com/security/thanks
+  - [Pengajuan](https://www.coder.com/security/report)
+  - [security.txt](https://www.coder.com/.well-known/security.txt)
+  - [Hall of Fame](https://www.coder.com/security/thanks)
   - Pengakuan: Hall of Fame, Suvenir
   - Bahasa: EN
   - Domain: `coder.com`
@@ -1062,11 +1077,11 @@
 
   </details>
 
-- [Coin Wallet](https://coinapp.zendesk.com/hc/en-us/articles/115001730468-Does-CoinSpace-have-a-bug-bounty-program-) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Coin Wallet](https://coinapp.zendesk.com/hc/en-us/articles/115001730468-Does-CoinSpace-have-a-bug-bounty-program-) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@Coin.Space`
+  - Kontak: [support@Coin.Space](mailto:support@Coin.Space)
   - Imbalan: Bounty berbayar
   - Domain: `coin.space`
   - Kanal: email
@@ -1074,11 +1089,11 @@
 
   </details>
 
-- [CoinJar](https://www.coinjar.com/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CoinJar](https://www.coinjar.com/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@coinjar.com`
+  - Kontak: [security@coinjar.com](mailto:security@coinjar.com)
   - Imbalan: Bounty berbayar
   - Domain: `coinjar.com`
   - Kanal: email
@@ -1086,11 +1101,11 @@
 
   </details>
 
-- [Coinpayments](https://www.coinpayments.net/help-bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Coinpayments](https://www.coinpayments.net/help-bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@coinpayments.net`
+  - Kontak: [security@coinpayments.net](mailto:security@coinpayments.net)
   - Imbalan: Bounty berbayar
   - Domain: `coinpayments.net`
   - Kanal: email
@@ -1098,11 +1113,11 @@
 
   </details>
 
-- [Cointracker](https://www.cointracker.io/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Cointracker](https://www.cointracker.io/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@cointracker.io`
+  - Kontak: [security@cointracker.io](mailto:security@cointracker.io)
   - Imbalan: Bounty berbayar
   - Domain: `cointracker.io`
   - Kanal: email
@@ -1110,15 +1125,15 @@
 
   </details>
 
-- [Commerzbank](https://www.commerzbank.de/konzern/sec/security.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [Commerzbank](https://www.commerzbank.de/konzern/sec/security.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-vulnerability-disclosure@commerzbank.com`
-  - Kebijakan: https://www.commerzbank.de/konzern/sec/security-policy.html
-  - security.txt: https://commerzbank.com/.well-known/security.txt
-  - PGP: https://mailhub.commerzbank.com/SecMail/requestKey.jsp
-  - Hall of Fame: https://www.commerzbank.de/konzern/sec/index.html
+  - Kontak: [security-vulnerability-disclosure@commerzbank.com](mailto:security-vulnerability-disclosure@commerzbank.com)
+  - [Kebijakan](https://www.commerzbank.de/konzern/sec/security-policy.html)
+  - [security.txt](https://commerzbank.com/.well-known/security.txt)
+  - [PGP](https://mailhub.commerzbank.com/SecMail/requestKey.jsp)
+  - [Hall of Fame](https://www.commerzbank.de/konzern/sec/index.html)
   - Safe harbor: Parsial
   - Kutipan safe harbor: "If you act in good faith and follow this Vulnerability Disclosure Policy, Commerzbank has no reason to report your research to law enforcement authorities."
   - Pengakuan: Hall of Fame
@@ -1133,7 +1148,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@conferencebadge.com`
+  - Kontak: [security@conferencebadge.com](mailto:security@conferencebadge.com)
   - Domain: `conferencebadge.com`
   - Kanal: email
   - ConferenceBadge adalah perusahaan perangkat lunak badge acara asal Kanada yang berkantor pusat di Quebec.
@@ -1154,7 +1169,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@contrastsecurity.com`
+  - Kontak: [security@contrastsecurity.com](mailto:security@contrastsecurity.com)
   - Domain: `contrastsecurity.com`
   - Kanal: email
   - Contrast Security adalah penyedia SaaS keamanan aplikasi asal Amerika Serikat dengan kebijakan pengungkapan.
@@ -1165,7 +1180,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@coupa.com`
+  - Kontak: [security@coupa.com](mailto:security@coupa.com)
   - Domain: `success.coupa.com`
   - Kanal: email
   - Coupa adalah penyedia SaaS pengadaan asal Amerika Serikat dengan kebijakan pelaporan kerentanan.
@@ -1176,18 +1191,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@cozy.co`
+  - Kontak: [security@cozy.co](mailto:security@cozy.co)
   - Domain: `cozy.co`
   - Kanal: email
   - Cozy adalah platform SaaS manajemen properti dengan halaman keamanan dan privasi.
 
   </details>
 
-- [cPanel](https://support.cpanel.net/hc/en-us/articles/1500003739801-cPanel-Security-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [cPanel](https://support.cpanel.net/hc/en-us/articles/1500003739801-cPanel-Security-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@cpanel.net`
+  - Kontak: [security@cpanel.net](mailto:security@cpanel.net)
   - Imbalan: Bounty berbayar
   - Domain: `cpanel.net`
   - Kanal: email
@@ -1199,7 +1214,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://sfbay.craigslist.org/contact?step=form&reqType=security
+  - [Pengajuan](https://sfbay.craigslist.org/contact?step=form&reqType=security)
   - Domain: `craigslist.org`
   - Kanal: form
   - Craigslist adalah platform iklan baris asal Amerika Serikat dengan formulir kontak keamanan.
@@ -1221,8 +1236,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@crowdstrike.com`
-  - security.txt: https://www.crowdstrike.com/.well-known/security.txt
+  - Kontak: [csirt@crowdstrike.com](mailto:csirt@crowdstrike.com)
+  - [security.txt](https://www.crowdstrike.com/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `crowdstrike.com`
   - Kanal: email, form, security_txt
@@ -1234,7 +1249,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@crunchbase.com`
+  - Kontak: [security@crunchbase.com](mailto:security@crunchbase.com)
   - Domain: `crunchbase.com`
   - Kanal: email
   - Crunchbase adalah platform data startup global yang menerbitkan berkas kebijakan keamanan.
@@ -1245,14 +1260,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@currencycloud.com`
+  - Kontak: [security@currencycloud.com](mailto:security@currencycloud.com)
   - Domain: `currencycloud.com`
   - Kanal: email
   - Currencycloud adalah fintech pembayaran lintas negara asal Inggris dengan kebijakan pengungkapan bertanggung jawab.
 
   </details>
 
-- [Custellence](https://www.custellence.com/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Custellence](https://www.custellence.com/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1268,7 +1283,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ctf@customer.io`
+  - Kontak: [ctf@customer.io](mailto:ctf@customer.io)
   - Domain: `customer.io`
   - Kanal: email
   - Customer.io adalah SaaS otomasi pesan asal Amerika Serikat dengan halaman pelaporan kerentanan.
@@ -1279,7 +1294,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.cvent.com/en/event-management-software/report-security-vulnerability
+  - [Pengajuan](https://www.cvent.com/en/event-management-software/report-security-vulnerability)
   - Domain: `cvent.com`
   - Kanal: form
   - Perusahaan SaaS manajemen acara dengan program pengungkapan kerentanan.
@@ -1290,29 +1305,31 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `report@cybrary.it`
+  - Kontak: [report@cybrary.it](mailto:report@cybrary.it)
   - Domain: `cybrary.it`
   - Kanal: email
   - Platform pelatihan keamanan siber global yang berkantor pusat di Amerika Serikat; domain .it bukan berarti Italia.
 
   </details>
 
+<a id="letter-d"></a>
+
 - [Dassault Systemes SE (3DS)](https://www.3ds.com/trust-center/security/vulnerability-reporting)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `3ds.information-security@3ds.com`
+  - Kontak: [3ds.information-security@3ds.com](mailto:3ds.information-security@3ds.com)
   - Domain: `3ds.com`
   - Kanal: email
   - Perusahaan perangkat lunak industri asal Prancis dengan halaman pelaporan kerentanan.
 
   </details>
 
-- [Deedster](https://deedster.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Deedster](https://deedster.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@deedster.com`
+  - Kontak: [security@deedster.com](mailto:security@deedster.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Deedster extends Safe Harbor to security research conducted in accordance with this policy."
   - Bahasa: EN
@@ -1322,11 +1339,11 @@
 
   </details>
 
-- [Defibox](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Defibox](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bounty@defibox.io`
+  - Kontak: [bounty@defibox.io](mailto:bounty@defibox.io)
   - Imbalan: Bounty berbayar
   - Domain: `support.newdex.net`
   - Kanal: email
@@ -1334,13 +1351,13 @@
 
   </details>
 
-- [Dell Technologies](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Dell Technologies](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `secure@dell.com`
-  - security.txt: https://www.dell.com/.well-known/security.txt
-  - PGP: https://www.delltechnologies.com/asset/en-us/products/security/legal-pricing/dell-psirt-pub-key.txt
+  - Kontak: [secure@dell.com](mailto:secure@dell.com)
+  - [security.txt](https://www.dell.com/.well-known/security.txt)
+  - [PGP](https://www.delltechnologies.com/asset/en-us/products/security/legal-pricing/dell-psirt-pub-key.txt)
   - Imbalan: Bounty berbayar (Dell menjalankan program bug bounty untuk aplikasi dan produknya melalui Bugcrowd, dan juga menerima laporan langsung di secure@dell.com.)
   - Bahasa: EN
   - Domain: `dell.com`
@@ -1349,7 +1366,7 @@
 
   </details>
 
-- [Delta Air Lines Vulnerability Disclosure Guidelines](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Delta Air Lines Vulnerability Disclosure Guidelines](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1365,7 +1382,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ResponsibleDisclosure@dentsu.com`
+  - Kontak: [ResponsibleDisclosure@dentsu.com](mailto:ResponsibleDisclosure@dentsu.com)
   - Domain: `dentsu.com`
   - Kanal: email
   - Dentsu adalah grup periklanan dan pemasaran Jepang; kebijakan pengungkapan yang bertanggung jawabnya dihosting di situs Inggris.
@@ -1376,18 +1393,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.deputy.com/security/report-a-vulnerability
+  - [Pengajuan](https://www.deputy.com/security/report-a-vulnerability)
   - Domain: `deputy.com`
   - Kanal: form
   - Deputy adalah SaaS manajemen tenaga kerja asal Australia dengan kebijakan pengungkapan yang bertanggung jawab dan safe harbor.
 
   </details>
 
-- [DeskPro](https://www.deskpro.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [DeskPro](https://www.deskpro.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@deskpro.com`
+  - Kontak: [security@deskpro.com](mailto:security@deskpro.com)
   - Imbalan: Bounty berbayar
   - Domain: `deskpro.com`
   - Kanal: email
@@ -1399,14 +1416,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@detectify.com`
+  - Kontak: [disclosure@detectify.com](mailto:disclosure@detectify.com)
   - Domain: `detectify.com`
   - Kanal: email
   - HQ: Swedia. Detectify adalah penyedia SaaS keamanan dengan kebijakan pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [Deutsche Telekom Bug Bounty](https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Deutsche Telekom Bug Bounty](https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1423,14 +1440,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vuln-report@devo.com`
+  - Kontak: [vuln-report@devo.com](mailto:vuln-report@devo.com)
   - Domain: `devo.com`
   - Kanal: email
   - HQ: Amerika Serikat. Devo adalah penyedia SaaS analitik keamanan cloud dengan program pengungkapan kerentanan dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)
 
   </details>
 
-- [DHIS2](https://dhis2.org/trust/vulnerability-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [DHIS2](https://dhis2.org/trust/vulnerability-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1443,7 +1460,7 @@
 
   </details>
 
-- [DiDi Chuxing](https://sec.didichuxing.com) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [DiDi Chuxing](https://sec.didichuxing.com) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1460,14 +1477,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@digitalasset.com`
+  - Kontak: [security@digitalasset.com](mailto:security@digitalasset.com)
   - Domain: `digitalasset.com`
   - Kanal: email
   - HQ: Amerika Serikat. Digital Asset adalah perusahaan teknologi blockchain dengan kebijakan pengungkapan yang bertanggung jawab dan tercatat sebagai safe harbor sebagian di diodb (belum diverifikasi)
 
   </details>
 
-- [Discord](https://discord.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Discord](https://discord.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1482,11 +1499,11 @@
 
   </details>
 
-- [DJI](https://security.dji.com/en/guidelines) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [DJI](https://security.dji.com/en/guidelines) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://security.dji.com/report?lang=en_US
+  - [Pengajuan](https://security.dji.com/report?lang=en_US)
   - Imbalan: Bounty berbayar
   - Domain: `security.dji.com`
   - Kanal: form
@@ -1498,7 +1515,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.dnnsoftware.com/services/customer-support
+  - [Pengajuan](https://www.dnnsoftware.com/services/customer-support)
   - Domain: `dnnsoftware.com`
   - Kanal: form
   - Perusahaan platform CMS sumber terbuka dengan halaman pelaporan bug.
@@ -1509,19 +1526,19 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@dnsimple.com`
+  - Kontak: [security@dnsimple.com](mailto:security@dnsimple.com)
   - Domain: `dnsimple.com`
   - Kanal: email
   - Layanan manajemen DNS dan domain dengan halaman pengungkapan keamanan.
 
   </details>
 
-- [Docker](https://www.docker.com/trust/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Docker](https://www.docker.com/trust/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@docker.com`
-  - Pengajuan: https://www.docker.com/legal/security
+  - Kontak: [security@docker.com](mailto:security@docker.com)
+  - [Pengajuan](https://www.docker.com/legal/security)
   - Safe harbor: Eksplisit
   - Pengakuan: Suvenir
   - Imbalan: Imbalan opsional
@@ -1542,7 +1559,7 @@
 
   </details>
 
-- [Dokobit](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Dokobit](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1556,11 +1573,11 @@
 
   </details>
 
-- [Dolibarr ERP CRM](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (parsial)
+- [Dolibarr ERP CRM](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@dolibarr.org`
+  - Kontak: [security@dolibarr.org](mailto:security@dolibarr.org)
   - Safe harbor: Parsial
   - Pengakuan: Kredit CVE
   - Bahasa: EN/FR
@@ -1581,11 +1598,11 @@
 
   </details>
 
-- [DP World](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Laporan dan fakta bahwa laporan telah dikirim tidak boleh diungkapkan kepada pihak ketiga; pemindaian otomatis dan pengujian DoS dilarang.
+- [DP World](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Laporan dan fakta bahwa laporan telah dikirim tidak boleh diungkapkan kepada pihak ketiga; pemindaian otomatis dan pengujian DoS dilarang.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://vdp.dpworld.com/
+  - [Pengajuan](https://vdp.dpworld.com/)
   - Bahasa: EN
   - Domain: `dpworld.com`
   - Kanal: form
@@ -1593,11 +1610,11 @@
 
   </details>
 
-- [DPD](https://getdpd.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [DPD](https://getdpd.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@dpd.zendesk.com`
+  - Kontak: [security@dpd.zendesk.com](mailto:security@dpd.zendesk.com)
   - Imbalan: Bounty berbayar
   - Domain: `getdpd.com`
   - Kanal: email
@@ -1609,7 +1626,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@drugs.com`
+  - Kontak: [security@drugs.com](mailto:security@drugs.com)
   - Domain: `drugs.com`
   - Kanal: email
   - Drugs.com adalah sumber informasi obat daring dengan kebijakan pengungkapan yang bertanggung jawab dan tercatat sebagai safe harbor sebagian di diodb (belum diverifikasi)
@@ -1620,7 +1637,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@dualog.com`
+  - Kontak: [security@dualog.com](mailto:security@dualog.com)
   - Domain: `dualog.com`
   - Kanal: email
   - HQ: Norwegia. Dualog adalah penyedia perangkat lunak dan konektivitas maritim dengan program pengungkapan kerentanan dan tercatat sebagai safe harbor sebagian di diodb (belum diverifikasi)
@@ -1631,7 +1648,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@duosecurity.com`
+  - Kontak: [psirt@duosecurity.com](mailto:psirt@duosecurity.com)
   - Domain: `duo.com`
   - Kanal: email
   - HQ: Amerika Serikat. Duo adalah penyedia SaaS keamanan milik Cisco dengan halaman respons keamanan dan tercatat sebagai safe harbor sebagian di diodb (belum diverifikasi)
@@ -1642,14 +1659,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://pages.ebay.com/securitycenter/security_researchers_report_form.html
+  - [Pengajuan](https://pages.ebay.com/securitycenter/security_researchers_report_form.html)
   - Domain: `pages.ebay.com`
   - Kanal: form
   - EBay adalah platform pasar global yang pusat keamanannya menyediakan panduan pelaporan bagi peneliti.
 
   </details>
 
-- [Efficy](https://www.apsis.com/bug-bounty) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Efficy](https://www.apsis.com/bug-bounty) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1661,13 +1678,13 @@
 
   </details>
 
-- [Einride](https://www.einride.tech/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Einride](https://www.einride.tech/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@einride.tech`
-  - security.txt: https://einride.tech/security.txt
-  - Hall of Fame: https://e-security-assets-prod.storage.googleapis.com/security-acknowledgments.txt
+  - Kontak: [security@einride.tech](mailto:security@einride.tech)
+  - [security.txt](https://einride.tech/security.txt)
+  - [Hall of Fame](https://e-security-assets-prod.storage.googleapis.com/security-acknowledgments.txt)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `einride.tech`
@@ -1680,18 +1697,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@ellucian.com`
+  - Kontak: [disclosure@ellucian.com](mailto:disclosure@ellucian.com)
   - Domain: `ellucian.com`
   - Kanal: email
   - Ellucian, penyedia perangkat lunak pendidikan tinggi asal Amerika Serikat, memiliki halaman pengungkapan kerentanan yang sah.
 
   </details>
 
-- [elmah.io](https://docs.elmah.io/vulnerability-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [elmah.io](https://docs.elmah.io/vulnerability-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@elmah.io`
+  - Kontak: [info@elmah.io](mailto:info@elmah.io)
   - Pengakuan: Suvenir
   - Imbalan: Bounty berbayar
   - Domain: `docs.elmah.io`
@@ -1700,12 +1717,12 @@
 
   </details>
 
-- [Emma](https://myemma.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Emma](https://myemma.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@eneco.com`
-  - security.txt: https://myemma.com/.well-known/security.txt
+  - Kontak: [responsibledisclosure@eneco.com](mailto:responsibledisclosure@eneco.com)
+  - [security.txt](https://myemma.com/.well-known/security.txt)
   - Imbalan: Bounty berbayar
   - Domain: `myemma.com`
   - Kanal: email, form, security_txt
@@ -1717,14 +1734,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://enj.in/security
+  - [Pengajuan](https://enj.in/security)
   - Domain: `enj.in`
   - Kanal: form
   - HQ: Singapura. Platform blockchain dan NFT lintas negara yang diklasifikasikan global.
 
   </details>
 
-- [Entrust IDV (Onfido)](https://documentation.onfido.com/guide/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Entrust IDV (Onfido)](https://documentation.onfido.com/guide/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1740,20 +1757,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://help.market.envato.com/hc/en-us/requests/new?ticket_form_id=38490
+  - [Pengajuan](https://help.market.envato.com/hc/en-us/requests/new?ticket_form_id=38490)
   - Domain: `webuild.envato.com`
   - Kanal: form
   - Envato, operator marketplace digital asal Australia, memiliki halaman pengungkapan khusus bagi peneliti keamanan.
 
   </details>
 
-- [Eset](https://www.eset.com/int/security-vulnerability-reporting/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Eset](https://www.eset.com/int/security-vulnerability-reporting/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@eset.com`
-  - security.txt: https://www.eset.com/.well-known/security-ht.txt
-  - PGP: https://www.eset.com/fileadmin/ESET/INT/Pages/Security_vulnerability/PGP_key_2020.txt
+  - Kontak: [security@eset.com](mailto:security@eset.com)
+  - [security.txt](https://www.eset.com/.well-known/security-ht.txt)
+  - [PGP](https://www.eset.com/fileadmin/ESET/INT/Pages/Security_vulnerability/PGP_key_2020.txt)
   - Pengakuan: Suvenir
   - Imbalan: Bounty berbayar
   - Domain: `eset.com`
@@ -1762,11 +1779,11 @@
 
   </details>
 
-- [Etherscan](https://etherscan.io/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Etherscan](https://etherscan.io/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@EtherScan.io`
+  - Kontak: [info@EtherScan.io](mailto:info@EtherScan.io)
   - Imbalan: Bounty berbayar
   - Domain: `etherscan.io`
   - Kanal: email
@@ -1785,11 +1802,11 @@
 
   </details>
 
-- [Eurid](https://eurid.eu/en/eurid-responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Eurid](https://eurid.eu/en/eurid-responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security.office@eurid.eu`
+  - Kontak: [security.office@eurid.eu](mailto:security.office@eurid.eu)
   - Imbalan: Bounty berbayar
   - Domain: `eurid.eu`
   - Kanal: email
@@ -1797,12 +1814,12 @@
 
   </details>
 
-- [European Broadcasting Union / EBU (Europe)](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [European Broadcasting Union / EBU (Europe)](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@ebu.ch`
-  - Pengajuan: https://www.ebu.ch/about/contact-us/vulnerability-disclosure
+  - Kontak: [vulnerability@ebu.ch](mailto:vulnerability@ebu.ch)
+  - [Pengajuan](https://www.ebu.ch/about/contact-us/vulnerability-disclosure)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "The EBU will not seek prosecution of any security researcher who reports in good faith and in accordance with this policy"
   - Pengakuan: Hall of Fame
@@ -1817,7 +1834,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@eventbrite.com`
+  - Kontak: [security@eventbrite.com](mailto:security@eventbrite.com)
   - Domain: `eventbrite.com`
   - Kanal: email
   - Eventbrite adalah platform acara global asal Amerika Serikat yang menyediakan halaman keamanan untuk pelaporan kerentanan.
@@ -1828,7 +1845,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@evernote.com`
+  - Kontak: [security@evernote.com](mailto:security@evernote.com)
   - Domain: `evernote.com`
   - Kanal: email
   - Evernote adalah layanan SaaS pencatat asal Amerika Serikat yang menyediakan halaman keamanan untuk melaporkan kerentanan.
@@ -1839,8 +1856,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@exceptionsecurity.com`
-  - security.txt: https://exceptionsecurity.com/.well-known/security.txt
+  - Kontak: [security@exceptionsecurity.com](mailto:security@exceptionsecurity.com)
+  - [security.txt](https://exceptionsecurity.com/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `exceptionsecurity.com`
   - Kanal: email, form, security_txt
@@ -1852,18 +1869,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `gerardo@expatistan.com`
+  - Kontak: [gerardo@expatistan.com](mailto:gerardo@expatistan.com)
   - Domain: `expatistan.com`
   - Kanal: email
   - Expatistan adalah situs perbandingan biaya hidup berbasis kerumunan yang dijalankan dari Praha, Republik Ceko.
 
   </details>
 
-- [F Secure](https://www.f-secure.com/en/support/vulnerability-reward-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-f"></a>
+
+- [F Secure](https://www.f-secure.com/en/support/vulnerability-reward-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@f-secure.com`
+  - Kontak: [security@f-secure.com](mailto:security@f-secure.com)
   - Imbalan: Bounty berbayar
   - Domain: `f-secure.com`
   - Kanal: email
@@ -1875,18 +1894,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `f5sirt@f5.com`
+  - Kontak: [f5sirt@f5.com](mailto:f5sirt@f5.com)
   - Domain: `support.f5.com`
   - Kanal: email
   - Berkantor pusat di Amerika Serikat, F5 Networks mendokumentasikan cara melaporkan kerentanan keamanan pada produknya.
 
   </details>
 
-- [Facebook](https://www.facebook.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Facebook](https://www.facebook.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.facebook.com/whitehat/report/
+  - [Pengajuan](https://www.facebook.com/whitehat/report/)
   - Imbalan: Bounty berbayar
   - Domain: `facebook.com`
   - Kanal: form
@@ -1894,11 +1913,11 @@
 
   </details>
 
-- [Fastly](https://www.fastly.com/security/report-security-issue) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Fastly](https://www.fastly.com/security/report-security-issue) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://fastly.zendesk.com/hc/en-us/requests/new
+  - [Pengajuan](https://fastly.zendesk.com/hc/en-us/requests/new)
   - Pengakuan: Suvenir
   - Domain: `fastly.com`
   - Kanal: form
@@ -1906,11 +1925,11 @@
 
   </details>
 
-- [Fastmail](https://www.fastmail.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Fastmail](https://www.fastmail.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@fastmailteam.com`
+  - Kontak: [security@fastmailteam.com](mailto:security@fastmailteam.com)
   - Pengakuan: Hall of Fame
   - Imbalan: Bounty berbayar
   - Bahasa: EN
@@ -1924,20 +1943,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@fireeye.com`
+  - Kontak: [security@fireeye.com](mailto:security@fireeye.com)
   - Domain: `fireeye.com`
   - Kanal: email
   - Berkantor pusat di Amerika Serikat, FireEye menjelaskan proses pelaporan keamanan dan kerentanannya.
 
   </details>
 
-- [Five9](https://www.five9.com/trust/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Five9](https://www.five9.com/trust/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@five9.com`
-  - security.txt: https://www.five9.com/.well-known/security.txt
-  - PGP: https://www.five9.com/.well-known/publickey.txt
+  - Kontak: [cybersecurity@five9.com](mailto:cybersecurity@five9.com)
+  - [security.txt](https://www.five9.com/.well-known/security.txt)
+  - [PGP](https://www.five9.com/.well-known/publickey.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue legal action against researchers acting in good faith within the scope of this policy."
   - Pengakuan: Ucapan terima kasih
@@ -1952,20 +1971,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@flo.health`
+  - Kontak: [security@flo.health](mailto:security@flo.health)
   - Domain: `flo.health`
   - Kanal: email
   - Berkantor pusat di Inggris, Flo adalah aplikasi kesehatan konsumen global dengan program pengungkapan kerentanan khusus.
 
   </details>
 
-- [Flock Safety](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Flock Safety](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability.reporting@flocksafety.com`
-  - security.txt: https://www.flocksafety.com/.well-known/security.txt
-  - PGP: https://flocksafety.com/.well-known/pgp.txt
+  - Kontak: [vulnerability.reporting@flocksafety.com](mailto:vulnerability.reporting@flocksafety.com)
+  - [security.txt](https://www.flocksafety.com/.well-known/security.txt)
+  - [PGP](https://flocksafety.com/.well-known/pgp.txt)
   - Safe harbor: Eksplisit
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
@@ -1974,12 +1993,12 @@
 
   </details>
 
-- [Flow](https://developers.flow.com/ecosystem/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Flow](https://developers.flow.com/ecosystem/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@onflow.org`
-  - PGP: https://keys.openpgp.org/search?q=security%40onflow.org
+  - Kontak: [security@onflow.org](mailto:security@onflow.org)
+  - [PGP](https://keys.openpgp.org/search?q=security%40onflow.org)
   - Imbalan: Bounty berbayar
   - Domain: `flow.com`
   - Kanal: email
@@ -1991,7 +2010,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@theforage.com`
+  - Kontak: [security@theforage.com](mailto:security@theforage.com)
   - Domain: `theforage.com`
   - Kanal: email
   - Forage adalah platform edtech global dengan halaman pengungkapan keamanan khusus.
@@ -2002,7 +2021,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `secresearch@fortinet.com`
+  - Kontak: [secresearch@fortinet.com](mailto:secresearch@fortinet.com)
   - Domain: `fortiguard.com`
   - Kanal: email
   - Berkantor pusat di Amerika Serikat, Fortinet adalah vendor keamanan siber global yang tim FortiGuard-nya mengelola halaman pengungkapan kerentanan.
@@ -2013,7 +2032,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@foursquare.com`
+  - Kontak: [security@foursquare.com](mailto:security@foursquare.com)
   - Domain: `foursquare.com`
   - Kanal: email
   - Berkantor pusat di Amerika Serikat, Foursquare adalah platform teknologi lokasi global dengan halaman keamanan dan kontak pengungkapan.
@@ -2024,14 +2043,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-ml@foxitsoftware.com`
+  - Kontak: [security-ml@foxitsoftware.com](mailto:security-ml@foxitsoftware.com)
   - Domain: `foxitsoftware.com`
   - Kanal: email
   - Berkantor pusat di Amerika Serikat, Foxit adalah vendor perangkat lunak PDF global dengan halaman pelaporan kerentanan. Terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
   </details>
 
-- [Frappe / ERPNext](https://frappe.io/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Frappe / ERPNext](https://frappe.io/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2045,11 +2064,11 @@
 
   </details>
 
-- [Frax Finance](https://docs.frax.finance/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Frax Finance](https://docs.frax.finance/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://docs.frax.finance/smart-contracts/miscellaneous
+  - [Pengajuan](https://docs.frax.finance/smart-contracts/miscellaneous)
   - Imbalan: Bounty berbayar
   - Domain: `docs.frax.finance`
   - Kanal: form
@@ -2061,7 +2080,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-reporting@freelancer.com`
+  - Kontak: [security-reporting@freelancer.com](mailto:security-reporting@freelancer.com)
   - Domain: `freelancer.com`
   - Kanal: email
   - HQ: Australia. Freelancer adalah marketplace online global dengan halaman keamanan untuk melaporkan kerentanan.
@@ -2072,7 +2091,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@freshbooks.com`
+  - Kontak: [security@freshbooks.com](mailto:security@freshbooks.com)
   - Domain: `freshbooks.com`
   - Kanal: email
   - HQ: Canada. FreshBooks adalah platform SaaS akuntansi berbasis cloud dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -2083,7 +2102,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bughunt@freshworks.com`
+  - Kontak: [bughunt@freshworks.com](mailto:bughunt@freshworks.com)
   - Domain: `freshworks.com`
   - Kanal: email
   - HQ: United States. Freshworks adalah vendor SaaS keterlibatan pelanggan dengan program pengungkapan yang bertanggung jawab.
@@ -2094,24 +2113,26 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@frontspin.com`
+  - Kontak: [security@frontspin.com](mailto:security@frontspin.com)
   - Domain: `frontspin.com`
   - Kanal: email
   - FrontSpin adalah platform SaaS keterlibatan penjualan dengan program pengungkapan kerentanan khusus.
 
   </details>
 
-- [Fuga](https://cyso.com/responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Fuga](https://cyso.com/responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@fuga.cloud`
+  - Kontak: [abuse@fuga.cloud](mailto:abuse@fuga.cloud)
   - Pengakuan: Suvenir
   - Domain: `fuga.cloud`
   - Kanal: email
   - Fuga adalah penyedia cloud hosting dengan kebijakan pengungkapan yang bertanggung jawab; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
   </details>
+
+<a id="letter-g"></a>
 
 - [Gallagher](https://security.gallagher.com/en/Responsible-Disclosure-Policy)
   <details>
@@ -2127,19 +2148,19 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `Support@Gay.Capital`
+  - Kontak: [Support@Gay.Capital](mailto:Support@Gay.Capital)
   - Domain: `gay.capital`
   - Kanal: email
   - Gay.Capital adalah merek digital yang situsnya memuat kebijakan bug bounty; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
   </details>
 
-- [Gcore](https://gcore.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Gcore](https://gcore.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@gcore.com`
-  - security.txt: https://gcore.com/.well-known/security.txt
+  - Kontak: [bugbounty@gcore.com](mailto:bugbounty@gcore.com)
+  - [security.txt](https://gcore.com/.well-known/security.txt)
   - Imbalan: Bounty berbayar
   - Bahasa: EN
   - Domain: `gcore.com`
@@ -2152,7 +2173,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://support.geckoboard.com/hc/en-us/requests/new?ticket_form_id=39437
+  - [Pengajuan](https://support.geckoboard.com/hc/en-us/requests/new?ticket_form_id=39437)
   - Domain: `support.geckoboard.com`
   - Kanal: form
   - Berkantor pusat di Inggris; vendor dasbor SaaS dengan kebijakan pengungkapan kerentanan yang bertanggung jawab di situs dukungannya.
@@ -2163,14 +2184,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@gemfury.com`
+  - Kontak: [security@gemfury.com](mailto:security@gemfury.com)
   - Domain: `fury.co`
   - Kanal: email
   - Berkantor pusat di Amerika Serikat; layanan SaaS hosting paket dengan halaman keamanan dan kontak keamanan khusus.
 
   </details>
 
-- [Genetec](https://www.genetec.com/trust-cybersecurity/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
+- [Genetec](https://www.genetec.com/trust-cybersecurity/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2185,11 +2206,11 @@
 
   </details>
 
-- [Geniebelt](https://www.letsbuild.com/responsible-disclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Geniebelt](https://www.letsbuild.com/responsible-disclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@letsbuild.com`
+  - Kontak: [security@letsbuild.com](mailto:security@letsbuild.com)
   - Pengakuan: Suvenir
   - Domain: `letsbuild.com`
   - Kanal: email
@@ -2201,7 +2222,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://ghuntley.com/contact
+  - [Pengajuan](https://ghuntley.com/contact)
   - Domain: `ghuntley.com`
   - Kanal: form
   - Situs pengembang pribadi dengan halaman keamanan dan formulir kontak khusus.
@@ -2212,7 +2233,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.geotab.com/security/
+  - [Pengajuan](https://www.geotab.com/security/)
   - Domain: `geotab.com`
   - Kanal: form
   - Berkantor pusat di Kanada; penyedia SaaS telematika dengan halaman keamanan yang mencakup pelaporan kerentanan.
@@ -2223,7 +2244,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://bugbounty.getbase.com/
+  - [Pengajuan](https://bugbounty.getbase.com/)
   - Domain: `bugbounty.getbase.com`
   - Kanal: form
   - Berkantor pusat di Amerika Serikat; vendor SaaS CRM dengan situs bug bounty khusus.
@@ -2234,14 +2255,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@getyourguide.com`
+  - Kontak: [security@getyourguide.com](mailto:security@getyourguide.com)
   - Domain: `getyourguide.com`
   - Kanal: email
   - Berkantor pusat di Jerman; platform pengalaman wisata dengan kebijakan keamanan dan tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
   </details>
 
-- [Gitea](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gitea](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2252,12 +2273,12 @@
 
   </details>
 
-- [Gitpod](https://www.gitpod.io/security/report) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Gitpod](https://www.gitpod.io/security/report) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - security.txt: https://www.gitpod.io/.well-known/security.txt
-  - Hall of Fame: https://www.gitpod.io/security/thanks
+  - [security.txt](https://www.gitpod.io/.well-known/security.txt)
+  - [Hall of Fame](https://www.gitpod.io/security/thanks)
   - Pengakuan: Hall of Fame
   - Bahasa: EN/DE
   - Domain: `gitpod.io`
@@ -2266,12 +2287,12 @@
 
   </details>
 
-- [Glencore Vulnerability Disclosure Programme](https://www.glencore.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Glencore Vulnerability Disclosure Programme](https://www.glencore.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://www.glencore.com/service/report-vulnerability
-  - security.txt: https://www.glencore.com/.well-known/security.txt
+  - [Kebijakan](https://www.glencore.com/service/report-vulnerability)
+  - [security.txt](https://www.glencore.com/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue legal action / demands (unless deliberate non-compliance with this programme). We will provide a response and acknowledgement of your lodgement of your report within 7 days."
   - Bahasa: EN/DE
@@ -2281,11 +2302,11 @@
 
   </details>
 
-- [Globant](https://www.globant.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Globant](https://www.globant.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerabilities@globant.com`
+  - Kontak: [vulnerabilities@globant.com](mailto:vulnerabilities@globant.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and we will not recommend or pursue legal action related to your research."
   - Bahasa: EN
@@ -2299,14 +2320,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vuln-disc@gocardless.com`
+  - Kontak: [vuln-disc@gocardless.com](mailto:vuln-disc@gocardless.com)
   - Domain: `gocardless.com`
   - Kanal: email
   - HQ: Britania Raya. Halaman keamanan merchant GoCardless menyediakan panduan pelaporan kerentanan.
 
   </details>
 
-- [Google (Bug Hunters / VRP)](https://bughunters.google.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Google (Bug Hunters / VRP)](https://bughunters.google.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2323,7 +2344,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `alert.cyber-security@renault.com`
+  - Kontak: [alert.cyber-security@renault.com](mailto:alert.cyber-security@renault.com)
   - Domain: `group.renault.com`
   - Kanal: email
   - Produsen mobil multinasional asal Prancis dengan kebijakan pengungkapan kerentanan.
@@ -2334,12 +2355,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@gsma.com`
+  - Kontak: [security@gsma.com](mailto:security@gsma.com)
   - Domain: `gsma.com`
   - Kanal: email
   - GSMA adalah asosiasi industri seluler yang berbasis di London dan menjalankan program pengungkapan kerentanan terkoordinasi.
 
   </details>
+
+<a id="letter-h"></a>
 
 - [H&M Group](https://www2.hm.com/security.txt)
   <details>
@@ -2352,7 +2375,7 @@
 
   </details>
 
-- [HackerRank](https://www.hackerrank.com/trust/security/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [HackerRank](https://www.hackerrank.com/trust/security/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2364,7 +2387,7 @@
 
   </details>
 
-- [Hanseong Revival Press](https://www.hanseongrevival.org/p/hall-of-fame.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Hanseong Revival Press](https://www.hanseongrevival.org/p/hall-of-fame.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2382,18 +2405,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `PSIRT@hcl.com`
+  - Kontak: [PSIRT@hcl.com](mailto:PSIRT@hcl.com)
   - Domain: `hcltech.com`
   - Kanal: email
   - Perusahaan layanan TI multinasional asal India dengan kebijakan pengungkapan kerentanan PSIRT.
 
   </details>
 
-- [HealthUnlocked](https://support.healthunlocked.com/article/151-security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [HealthUnlocked](https://support.healthunlocked.com/article/151-security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@healthunlocked.com`
+  - Kontak: [security@healthunlocked.com](mailto:security@healthunlocked.com)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `support.healthunlocked.com`
@@ -2402,11 +2425,11 @@
 
   </details>
 
-- [Hellosign](https://www.hellosign.com/trust/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hellosign](https://www.hellosign.com/trust/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@hellosign.com`
+  - Kontak: [security@hellosign.com](mailto:security@hellosign.com)
   - Imbalan: Bounty berbayar
   - Domain: `hellosign.com`
   - Kanal: email
@@ -2414,11 +2437,11 @@
 
   </details>
 
-- [Heroku](https://www.heroku.com/policy/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Heroku](https://www.heroku.com/policy/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbountymanager@salesforce.com`
+  - Kontak: [bugbountymanager@salesforce.com](mailto:bugbountymanager@salesforce.com)
   - Pengakuan: Suvenir
   - Imbalan: Bounty berbayar
   - Domain: `heroku.com`
@@ -2431,14 +2454,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@hiddenlayer.com`
+  - Kontak: [disclosure@hiddenlayer.com](mailto:disclosure@hiddenlayer.com)
   - Domain: `hiddenlayer.com`
   - Kanal: email
   - Perusahaan keamanan AI asal Amerika Serikat dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [HitBTC](https://hitbtc.com/bug-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [HitBTC](https://hitbtc.com/bug-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2453,7 +2476,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@hiverhq.com`
+  - Kontak: [security@hiverhq.com](mailto:security@hiverhq.com)
   - Domain: `hiverhq.com`
   - Kanal: email
   - Hiver adalah platform SaaS layanan pelanggan dengan kebijakan pengungkapan kerentanan.
@@ -2475,7 +2498,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@honeycomb.io`
+  - Kontak: [security@honeycomb.io](mailto:security@honeycomb.io)
   - Domain: `honeycomb.io`
   - Kanal: email
   - Honeycomb adalah platform SaaS observabilitas dengan program bug bounty publik. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
@@ -2486,18 +2509,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@hootsuite.com`
+  - Kontak: [security@hootsuite.com](mailto:security@hootsuite.com)
   - Domain: `hootsuite.com`
   - Kanal: email
   - Hootsuite adalah platform SaaS manajemen media sosial dengan halaman respons dan pengungkapan keamanan.
 
   </details>
 
-- [Hostinger](https://www.hostinger.com/legal/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hostinger](https://www.hostinger.com/legal/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@hostinger.com`
+  - Kontak: [abuse@hostinger.com](mailto:abuse@hostinger.com)
   - Imbalan: Bounty berbayar
   - Domain: `hostinger.com`
   - Kanal: email
@@ -2505,7 +2528,7 @@
 
   </details>
 
-- [HP (Coordinated Vulnerability Disclosure)](https://enable.hp.com/potentialsecurityvulnerability-report) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [HP (Coordinated Vulnerability Disclosure)](https://enable.hp.com/potentialsecurityvulnerability-report) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2521,7 +2544,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@hrpartner.io`
+  - Kontak: [support@hrpartner.io](mailto:support@hrpartner.io)
   - Domain: `hrpartner.io`
   - Kanal: email
   - Perusahaan perangkat lunak SDM asal Australia dengan halaman kebijakan keamanan.
@@ -2532,18 +2555,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@huawei.com`
+  - Kontak: [psirt@huawei.com](mailto:psirt@huawei.com)
   - Domain: `huawei.com`
   - Kanal: email
   - Huawei adalah perusahaan teknologi multinasional yang PSIRT-nya menerbitkan panduan pelaporan kerentanan.
 
   </details>
 
-- [Hunter.io](https://hunter.io/security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hunter.io](https://hunter.io/security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@hunter.io`
+  - Kontak: [support@hunter.io](mailto:support@hunter.io)
   - Imbalan: Bounty berbayar
   - Domain: `hunter.io`
   - Kanal: email
@@ -2551,7 +2574,9 @@
 
   </details>
 
-- [IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)](https://iranians.global/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-i"></a>
+
+- [IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)](https://iranians.global/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2587,7 +2612,7 @@
 
   </details>
 
-- [Immich](https://github.com/immich-app/immich/security/advisories/new) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Immich](https://github.com/immich-app/immich/security/advisories/new) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2614,7 +2639,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@inflectra.com`
+  - Kontak: [support@inflectra.com](mailto:support@inflectra.com)
   - Domain: `inflectra.com`
   - Kanal: email
   - Vendor alat pengujian perangkat lunak yang berbasis di AS dengan halaman pengungkapan bertanggung jawab.
@@ -2625,7 +2650,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://info.infoblox.com/WW-CRQ-FY19-VulnerabilityResponsibleDisclosure_Submit.html
+  - [Pengajuan](https://info.infoblox.com/WW-CRQ-FY19-VulnerabilityResponsibleDisclosure_Submit.html)
   - Domain: `infoblox.com`
   - Kanal: form
   - HQ: Amerika Serikat. Infoblox menerbitkan kebijakan pengungkapan kerentanan yang bertanggung jawab, tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -2636,14 +2661,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://support.infopluscommerce.com/support/tickets/new
+  - [Pengajuan](https://support.infopluscommerce.com/support/tickets/new)
   - Domain: `infopluscommerce.com`
   - Kanal: form
   - Penyedia perangkat lunak pemenuhan ecommerce yang berbasis di AS dengan kebijakan pengungkapan bertanggung jawab.
 
   </details>
 
-- [InfStones](https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [InfStones](https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2658,7 +2683,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `whitehat@intermedia.net`
+  - Kontak: [whitehat@intermedia.net](mailto:whitehat@intermedia.net)
   - Domain: `intermedia.net`
   - Kanal: email
   - Intermedia adalah penyedia layanan komunikasi cloud yang memiliki kebijakan pengungkapan kerentanan khusus. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -2669,7 +2694,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ipaidthat.io`
+  - Kontak: [security@ipaidthat.io](mailto:security@ipaidthat.io)
   - Domain: `ipaidthat.io`
   - Kanal: email
   - SaaS akuntansi dengan halaman program pengungkapan kerentanan, tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -2680,7 +2705,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://docs.google.com/a/ironcorelabs.com/forms/d/e/1FAIpQLSdYRImlBTxBv70H73ytOpjg9Te-CXv5PYxK7RxE1TwWgJwuTg/viewform
+  - [Pengajuan](https://docs.google.com/a/ironcorelabs.com/forms/d/e/1FAIpQLSdYRImlBTxBv70H73ytOpjg9Te-CXv5PYxK7RxE1TwWgJwuTg/viewform)
   - Domain: `ironcorelabs.com`
   - Kanal: form
   - IronCore Labs adalah perusahaan perangkat lunak enkripsi asal Amerika Serikat dengan program pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
@@ -2691,7 +2716,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://help.issuu.com/hc/en-us/requests/new?ticket_form_id=114093960194
+  - [Pengajuan](https://help.issuu.com/hc/en-us/requests/new?ticket_form_id=114093960194)
   - Domain: `issuu.com`
   - Kanal: form
   - Issuu adalah platform penerbitan digital global yang memiliki halaman pengungkapan yang bertanggung jawab.
@@ -2702,18 +2727,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@iterable.com`
+  - Kontak: [security@iterable.com](mailto:security@iterable.com)
   - Domain: `iterable.com`
   - Kanal: email
   - Iterable adalah penyedia SaaS otomasi pemasaran dengan kebijakan pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [Ivanti](https://www.ivanti.com/support/contact-security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Ivanti](https://www.ivanti.com/support/contact-security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible.disclosure@ivanti.com`
+  - Kontak: [responsible.disclosure@ivanti.com](mailto:responsible.disclosure@ivanti.com)
   - Pengakuan: Suvenir
   - Domain: `ivanti.com`
   - Kanal: email
@@ -2721,11 +2746,13 @@
 
   </details>
 
-- [Jackal Protocol](https://www.jackalprotocol.com/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-j"></a>
+
+- [Jackal Protocol](https://www.jackalprotocol.com/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@jackallabs.io`
+  - Kontak: [security@jackallabs.io](mailto:security@jackallabs.io)
   - Imbalan: Bounty berbayar
   - Kanal: email
   - Jackal Protocol adalah blockchain penyimpanan terdesentralisasi yang mengumumkan program bug bounty di Medium. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
@@ -2742,7 +2769,7 @@
 
   </details>
 
-- [Jellyfin](https://github.com/jellyfin/jellyfin-desktop/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (parsial)
+- [Jellyfin](https://github.com/jellyfin/jellyfin-desktop/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2754,11 +2781,11 @@
 
   </details>
 
-- [JetBrains](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [JetBrains](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@jetbrains.com`
+  - Kontak: [security@jetbrains.com](mailto:security@jetbrains.com)
   - Imbalan: Bounty berbayar
   - Domain: `jetbrains.com`
   - Kanal: email
@@ -2766,7 +2793,7 @@
 
   </details>
 
-- [JivoChat](https://jivochat.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [JivoChat](https://jivochat.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2779,13 +2806,13 @@
 
   </details>
 
-- [Johnson Controls](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Johnson Controls](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `TrustCenter@jci.com`
-  - Pengajuan: https://www.johnsoncontrols.com/trust-center/cybersecurity/security-advisories
-  - security.txt: https://www.johnsoncontrols.com/.well-known/security.txt
+  - Kontak: [TrustCenter@jci.com](mailto:TrustCenter@jci.com)
+  - [Pengajuan](https://www.johnsoncontrols.com/trust-center/cybersecurity/security-advisories)
+  - [security.txt](https://www.johnsoncontrols.com/.well-known/security.txt)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `johnsoncontrols.com`
@@ -2798,18 +2825,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@jumpcloud.com`
+  - Kontak: [vulnerability@jumpcloud.com](mailto:vulnerability@jumpcloud.com)
   - Domain: `jumpcloud.com`
   - Kanal: email
   - JumpCloud adalah penyedia SaaS manajemen identitas dan perangkat global dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
+<a id="letter-k"></a>
+
 - [Karbon](https://karbonhq.com/security/vulnerability-disclosure)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://karbonhq.typeform.com/to/FMrg1T
+  - [Pengajuan](https://karbonhq.typeform.com/to/FMrg1T)
   - Domain: `karbonhq.com`
   - Kanal: form
   - SaaS manajemen praktik akuntansi dengan halaman pengungkapan kerentanan.
@@ -2820,18 +2849,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@kaseya.com`
+  - Kontak: [security@kaseya.com](mailto:security@kaseya.com)
   - Domain: `kaseya.com`
   - Kanal: email
   - Kaseya adalah penyedia SaaS manajemen TI multinasional yang memiliki kebijakan pengungkapan kerentanan resmi.
 
   </details>
 
-- [Kaspersky](https://support.kaspersky.com/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Kaspersky](https://support.kaspersky.com/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://support.kaspersky.com/vulnerability.aspx?el=12429#block1
+  - [Pengajuan](https://support.kaspersky.com/vulnerability.aspx?el=12429#block1)
   - Imbalan: Bounty berbayar
   - Domain: `support.kaspersky.com`
   - Kanal: form
@@ -2843,18 +2872,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@kayak.com`
+  - Kontak: [security@kayak.com](mailto:security@kayak.com)
   - Domain: `kayak.co.in`
   - Kanal: email
   - Platform pencarian perjalanan global KAYAK yang berbasis di Stamford, Connecticut, AS.
 
   </details>
 
-- [KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)](https://kurds.global/legal/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)](https://kurds.global/legal/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `legal@kurds.global`
+  - Kontak: [legal@kurds.global](mailto:legal@kurds.global)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "KCO will not bring legal action against, or refer to law enforcement, a person who reports a vulnerability in good faith and follows this policy, and will treat that research as authorised for the purposes of its own terms."
   - Pengakuan: Ucapan terima kasih
@@ -2869,20 +2898,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@keminglabs.com`
+  - Kontak: [security@keminglabs.com](mailto:security@keminglabs.com)
   - Domain: `keminglabs.com`
   - Kanal: email
   - Keming Labs adalah perusahaan perangkat lunak yang menerbitkan kebijakan pengungkapan keamanan di domainnya sendiri.
 
   </details>
 
-- [Kinde](https://kinde.com/docs/important-information/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Kinde](https://kinde.com/docs/important-information/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@kinde.com`
-  - security.txt: https://kinde.com/.well-known/security.txt
-  - Hall of Fame: https://kinde.com/docs/important-information/security-wall-of-fame/
+  - Kontak: [security@kinde.com](mailto:security@kinde.com)
+  - [security.txt](https://kinde.com/.well-known/security.txt)
+  - [Hall of Fame](https://kinde.com/docs/important-information/security-wall-of-fame/)
   - Pengakuan: Hall of Fame, Suvenir
   - Bahasa: EN
   - Domain: `kinde.com`
@@ -2891,11 +2920,11 @@
 
   </details>
 
-- [Kissflow](https://kissflow.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Kissflow](https://kissflow.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@kissflow.com`
+  - Kontak: [security@kissflow.com](mailto:security@kissflow.com)
   - Pengakuan: Suvenir
   - Imbalan: Bounty berbayar
   - Domain: `kissflow.com`
@@ -2908,7 +2937,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@klenty.com`
+  - Kontak: [security@klenty.com](mailto:security@klenty.com)
   - Domain: `klenty.com`
   - Kanal: email
   - Klenty adalah penyedia SaaS sales engagement dengan halaman pengungkapan kerentanan.
@@ -2919,7 +2948,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@knowledgeowl.com`
+  - Kontak: [security@knowledgeowl.com](mailto:security@knowledgeowl.com)
   - Domain: `knowledgeowl.com`
   - Kanal: email
   - KnowledgeOwl adalah penyedia SaaS basis pengetahuan dengan kebijakan pengungkapan kerentanan.
@@ -2930,7 +2959,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@team.amocrm.com`
+  - Kontak: [security@team.amocrm.com](mailto:security@team.amocrm.com)
   - Domain: `amocrm.com`
   - Kanal: email
   - HQ: Rusia. SaaS CRM dengan program pengungkapan kerentanan. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
@@ -2941,18 +2970,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@korewireless.com`
+  - Kontak: [security@korewireless.com](mailto:security@korewireless.com)
   - Domain: `korewireless.com`
   - Kanal: email
   - Kore Wireless adalah penyedia konektivitas IoT multinasional asal Amerika Serikat dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [Kraken](https://www.kraken.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Kraken](https://www.kraken.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@kraken.com`
+  - Kontak: [bugbounty@kraken.com](mailto:bugbounty@kraken.com)
   - Imbalan: Bounty berbayar
   - Domain: `kraken.com`
   - Kanal: email
@@ -2964,7 +2993,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@krisp.ai`
+  - Kontak: [security@krisp.ai](mailto:security@krisp.ai)
   - Domain: `krisp.ai`
   - Kanal: email
   - Krisp adalah SaaS penghilang noise berbasis AI yang berkantor pusat di Amerika Serikat dan memiliki halaman pelaporan keamanan.
@@ -2975,31 +3004,33 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@kustomer.com`
+  - Kontak: [support@kustomer.com](mailto:support@kustomer.com)
   - Domain: `kustomer.com`
   - Kanal: email
   - Kustomer adalah platform SaaS layanan pelanggan asal Amerika Serikat dengan kebijakan pengungkapan.
 
   </details>
 
+<a id="letter-l"></a>
+
 - [Lark](https://www.larksuite.com/bugbounty)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@larksuite.com`
+  - Kontak: [security@larksuite.com](mailto:security@larksuite.com)
   - Domain: `larksuite.com`
   - Kanal: email
   - Platform kolaborasi kerja global yang berkantor pusat di Singapura.
 
   </details>
 
-- [Latent Patterns](https://latentpatterns.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Latent Patterns](https://latentpatterns.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@latentpatterns.com`
-  - security.txt: https://latentpatterns.com/.well-known/security.txt
-  - Hall of Fame: https://latentpatterns.com/security/hall-of-fame
+  - Kontak: [security@latentpatterns.com](mailto:security@latentpatterns.com)
+  - [security.txt](https://latentpatterns.com/.well-known/security.txt)
+  - [Hall of Fame](https://latentpatterns.com/security/hall-of-fame)
   - Pengakuan: Hall of Fame, Suvenir
   - Imbalan: Bounty berbayar
   - Bahasa: EN
@@ -3009,11 +3040,11 @@
 
   </details>
 
-- [LayerZero](https://docs.layerzero.network/community/bug-bounty-support) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [LayerZero](https://docs.layerzero.network/community/bug-bounty-support) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bounty@layerzerolabs.org`
+  - Kontak: [bounty@layerzerolabs.org](mailto:bounty@layerzerolabs.org)
   - Imbalan: Bounty berbayar
   - Kanal: email
   - Protokol interoperabilitas kripto dengan program bug bounty publik.
@@ -3024,7 +3055,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@patrontechnology.com`
+  - Kontak: [security@patrontechnology.com](mailto:security@patrontechnology.com)
   - Domain: `patrontechnology.com`
   - Kanal: email
   - Patron Technology adalah perusahaan teknologi acara asal Amerika Serikat yang menerbitkan program kerentanan keamanan.
@@ -3035,7 +3066,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@leaseweb.com`
+  - Kontak: [security@leaseweb.com](mailto:security@leaseweb.com)
   - Domain: `leaseweb.com`
   - Kanal: email
   - Penyedia cloud hosting internasional yang berkantor pusat di Belanda dengan halaman pengungkapan kerentanan.
@@ -3046,18 +3077,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bounty@ledger.fr`
+  - Kontak: [bounty@ledger.fr](mailto:bounty@ledger.fr)
   - Domain: `donjon.ledger.com`
   - Kanal: email
   - Unit riset keamanan Ledger yang berkantor pusat di Prancis dengan halaman bounty publik.
 
   </details>
 
-- [Leetcode](https://leetcode.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Leetcode](https://leetcode.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@leetcode.com`
+  - Kontak: [support@leetcode.com](mailto:support@leetcode.com)
   - Imbalan: Bounty berbayar
   - Domain: `leetcode.com`
   - Kanal: email
@@ -3069,14 +3100,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `whitehat@lego.com`
+  - Kontak: [whitehat@lego.com](mailto:whitehat@lego.com)
   - Domain: `lego.com`
   - Kanal: email
   - Perusahaan mainan asal Denmark dengan kebijakan pengungkapan kerentanan; terdaftar di diodb sebagai partial safe harbor (belum diverifikasi)
 
   </details>
 
-- [Lenovo (PSIRT Vulnerability Disclosure Policy)](https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Lenovo (PSIRT Vulnerability Disclosure Policy)](https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3093,7 +3124,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@lvrg.ai`
+  - Kontak: [security@lvrg.ai](mailto:security@lvrg.ai)
   - Domain: `lvrg.ai`
   - Kanal: email
   - Perusahaan AI dengan halaman pengungkapan kerentanan; terdaftar di diodb sebagai partial safe harbor (belum diverifikasi)
@@ -3104,7 +3135,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@lightspeedhq.com`
+  - Kontak: [security@lightspeedhq.com](mailto:security@lightspeedhq.com)
   - Domain: `lightspeedhq.com`
   - Kanal: email
   - Penyedia SaaS ritel dan e-commerce yang berkantor pusat di Kanada dengan halaman keamanan.
@@ -3115,14 +3146,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://limawi.io/en/contact/dpo
+  - [Pengajuan](https://limawi.io/en/contact/dpo)
   - Domain: `blog.limawi.io`
   - Kanal: form
   - Limawi menerbitkan kebijakan pelaporan kerentanan keamanan khusus di blognya.
 
   </details>
 
-- [LimeSurvey](https://bugs.limesurvey.org) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (parsial)
+- [LimeSurvey](https://bugs.limesurvey.org) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3135,7 +3166,7 @@
 
   </details>
 
-- [LINE](https://bugbounty.linecorp.com/en/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [LINE](https://bugbounty.linecorp.com/en/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3146,11 +3177,11 @@
 
   </details>
 
-- [Linear](https://linear.app/security/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Linear](https://linear.app/security/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@linear.app`
+  - Kontak: [security@linear.app](mailto:security@linear.app)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you."
   - Imbalan: Bounty berbayar
@@ -3161,11 +3192,11 @@
 
   </details>
 
-- [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@liquidweb.com`
+  - Kontak: [bugbounty@liquidweb.com](mailto:bugbounty@liquidweb.com)
   - Imbalan: Bounty berbayar
   - Domain: `liquidweb.com`
   - Kanal: email
@@ -3173,11 +3204,11 @@
 
   </details>
 
-- [Lisk](https://lisk.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Lisk](https://lisk.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://lisk.io/contact/ive-found-bug/form
+  - [Pengajuan](https://lisk.io/contact/ive-found-bug/form)
   - Imbalan: Bounty berbayar
   - Domain: `lisk.io`
   - Kanal: form
@@ -3185,11 +3216,11 @@
 
   </details>
 
-- [Livesport](https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Livesport](https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://bugbounty.livesport.eu/
+  - [Pengajuan](https://bugbounty.livesport.eu/)
   - Imbalan: Bounty berbayar
   - Domain: `bugbounty.livesport.eu`
   - Kanal: form
@@ -3197,11 +3228,11 @@
 
   </details>
 
-- [LoginRadius](https://www.loginradius.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [LoginRadius](https://www.loginradius.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@loginradius.com`
+  - Kontak: [security@loginradius.com](mailto:security@loginradius.com)
   - Imbalan: Bounty berbayar
   - Domain: `loginradius.com`
   - Kanal: email
@@ -3213,14 +3244,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.logitech.com/en-us/legal/security-vulnerability-reporting.html
+  - [Pengajuan](https://www.logitech.com/en-us/legal/security-vulnerability-reporting.html)
   - Domain: `logitech.com`
   - Kanal: form
   - Logitech adalah perusahaan perangkat keras asal Swiss dengan halaman pelaporan kerentanan keamanan.
 
   </details>
 
-- [LogMeOnce](https://www.logmeonce.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [LogMeOnce](https://www.logmeonce.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3238,7 +3269,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@lookout.com`
+  - Kontak: [security@lookout.com](mailto:security@lookout.com)
   - Domain: `lookout.com`
   - Kanal: email
   - Lookout adalah perusahaan keamanan seluler asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
@@ -3249,7 +3280,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-disclosure@lumindigital.com`
+  - Kontak: [security-disclosure@lumindigital.com](mailto:security-disclosure@lumindigital.com)
   - Domain: `lumindigital.com`
   - Kanal: email
   - Lumin Digital adalah penyedia SaaS perbankan digital yang berkantor pusat di Amerika Serikat dan memiliki halaman keamanan.
@@ -3260,18 +3291,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@lumoslabs.com`
+  - Kontak: [disclosure@lumoslabs.com](mailto:disclosure@lumoslabs.com)
   - Domain: `lumosity.com`
   - Kanal: email
   - Lumosity adalah aplikasi pelatihan kognitif asal Amerika Serikat dengan kebijakan pengungkapan kerentanan yang bertanggung jawab.
 
   </details>
 
+<a id="letter-m"></a>
+
 - [M-Files](https://www.m-files.com/en/vulnerability-disclosure)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@m-files.com`
+  - Kontak: [security@m-files.com](mailto:security@m-files.com)
   - Domain: `m-files.com`
   - Kanal: email
   - M-Files adalah platform manajemen dokumen asal Finlandia dengan halaman pengungkapan kerentanan.
@@ -3282,7 +3315,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@macabacus.com`
+  - Kontak: [security@macabacus.com](mailto:security@macabacus.com)
   - Domain: `macabacus.com`
   - Kanal: email
   - Macabacus yang berkantor pusat di Amerika Serikat menyediakan VDP khusus untuk SaaS pemodelan keuangannya. Terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -3303,7 +3336,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@mailstrom.co`
+  - Kontak: [vulnerability@mailstrom.co](mailto:vulnerability@mailstrom.co)
   - Domain: `mailstrom.co`
   - Kanal: email
   - Mailstrom menyediakan VDP di mailstrom.co/vdp beserta kontak pelaporan kerentanan.
@@ -3314,7 +3347,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `Hi@MailTag.io`
+  - Kontak: [Hi@MailTag.io](mailto:Hi@MailTag.io)
   - Domain: `mailtag.io`
   - Kanal: email
   - Mailtag mendokumentasikan kebijakan pengungkapannya di mailtag.io dengan kontak keamanan.
@@ -3325,14 +3358,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-report@mailtrack.io`
+  - Kontak: [security-report@mailtrack.io](mailto:security-report@mailtrack.io)
   - Domain: `mailtrack.io`
   - Kanal: email
   - Mailtrack menyediakan halaman pengungkapan kerentanan yang bertanggung jawab dengan email pelaporan keamanan.
 
   </details>
 
-- [Make](https://www.make.com/en/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Make](https://www.make.com/en/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3344,11 +3377,11 @@
 
   </details>
 
-- [Malwarebytes](https://www.malwarebytes.org/secure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Malwarebytes](https://www.malwarebytes.org/secure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bug-bounty@malwarebytes.com`
+  - Kontak: [bug-bounty@malwarebytes.com](mailto:bug-bounty@malwarebytes.com)
   - Imbalan: Bounty berbayar
   - Domain: `malwarebytes.org`
   - Kanal: email
@@ -3356,11 +3389,11 @@
 
   </details>
 
-- [MarketMind AI](https://marketmindai.cloud/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [MarketMind AI](https://marketmindai.cloud/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@marketmindai.cloud`
+  - Kontak: [security@marketmindai.cloud](mailto:security@marketmindai.cloud)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue legal action against security researchers who comply with our policy."
   - Pengakuan: Hall of Fame
@@ -3386,7 +3419,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@marvelapp.com`
+  - Kontak: [security@marvelapp.com](mailto:security@marvelapp.com)
   - Domain: `marvelapp.com`
   - Kanal: email
   - Marvel menyediakan halaman keamanan dengan kontak pelaporan untuk platform prototipe desainnya.
@@ -3407,7 +3440,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@mathworks.com`
+  - Kontak: [security@mathworks.com](mailto:security@mathworks.com)
   - Domain: `mathworks.com`
   - Kanal: email
   - MathWorks menerbitkan kebijakan pengungkapan kerentanan untuk produk MATLAB dan Simulink.
@@ -3418,8 +3451,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@matthewd.xyz`
-  - security.txt: https://matthewd.xyz/.well-known/security.txt
+  - Kontak: [security@matthewd.xyz](mailto:security@matthewd.xyz)
+  - [security.txt](https://matthewd.xyz/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `matthewd.xyz`
   - Kanal: email, security_txt
@@ -3431,7 +3464,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@chargify.com`
+  - Kontak: [security@chargify.com](mailto:security@chargify.com)
   - Domain: `chargify.com`
   - Kanal: email
   - Chargify (HQ Amerika Serikat) adalah platform SaaS penagihan yang kini bagian dari Maxio.
@@ -3442,7 +3475,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ATR_Vuln@McAfee.com`
+  - Kontak: [ATR_Vuln@McAfee.com](mailto:ATR_Vuln@McAfee.com)
   - Domain: `mcafee.com`
   - Kanal: email
   - Tim riset ancaman McAfee mendokumentasikan proses pengungkapan kerentanan beserta kontak keamanannya.
@@ -3453,8 +3486,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@mcpbay.pro`
-  - security.txt: https://mcpbay.pro/.well-known/security.txt
+  - Kontak: [support@mcpbay.pro](mailto:support@mcpbay.pro)
+  - [security.txt](https://mcpbay.pro/.well-known/security.txt)
   - Bahasa: EN/RU
   - Domain: `mcpbay.pro`
   - Kanal: email, security_txt
@@ -3473,11 +3506,11 @@
 
   </details>
 
-- [Medium](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Medium](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@medium.com`
+  - Kontak: [security@medium.com](mailto:security@medium.com)
   - Imbalan: Bounty berbayar
   - Domain: `help.medium.com`
   - Kanal: email
@@ -3485,11 +3518,11 @@
 
   </details>
 
-- [Mega.co.nz](https://mega.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Mega.co.nz](https://mega.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugs@mega.co.nz`
+  - Kontak: [bugs@mega.co.nz](mailto:bugs@mega.co.nz)
   - Imbalan: Bounty berbayar
   - Domain: `mega.co.nz`
   - Kanal: email
@@ -3501,9 +3534,9 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@mention-me.com`
-  - security.txt: https://mention-me.com/.well-known/security.txt
-  - PGP: https://mention-me.com/keys/security.key
+  - Kontak: [security@mention-me.com](mailto:security@mention-me.com)
+  - [security.txt](https://mention-me.com/.well-known/security.txt)
+  - [PGP](https://mention-me.com/keys/security.key)
   - Bahasa: EN
   - Domain: `mention-me.com`
   - Kanal: email, security_txt
@@ -3511,11 +3544,11 @@
 
   </details>
 
-- [Meta (Meta Bug Bounty)](https://bugbounty.meta.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Meta (Meta Bug Bounty)](https://bugbounty.meta.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://bugbounty.meta.com/terms/
+  - [Kebijakan](https://bugbounty.meta.com/terms/)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If Meta determines in its sole discretion that you have complied in all respects with these Meta Bug Bounty terms in reporting a security issue to Meta, we will not initiate a complaint to law enforcement or pursue a civil action against you, to include civil actions under the CFAA in connection with the research underlying your report and DMCA claims against you for circumventing the technological measures we have used to protect the applications in scope."
   - Pengakuan: Kredit CVE, Hall of Fame, Ucapan terima kasih
@@ -3531,14 +3564,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://softwaresupport.softwaregrp.com/psrt
+  - [Pengajuan](https://softwaresupport.softwaregrp.com/psrt)
   - Domain: `microfocus.com`
   - Kanal: form
   - Micro Focus menyediakan saluran pelaporan keamanan untuk kerentanan pada produk perangkat lunak perusahaannya.
 
   </details>
 
-- [Microsoft (MSRC Bounty)](https://www.microsoft.com/en-us/msrc/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Microsoft (MSRC Bounty)](https://www.microsoft.com/en-us/msrc/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3553,7 +3586,7 @@
 
   </details>
 
-- [MicroStrategy](https://share.microstrategy.com/filedrop/vulnerabilityreporting) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [MicroStrategy](https://share.microstrategy.com/filedrop/vulnerabilityreporting) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3568,7 +3601,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://twitter.com/mid_as
+  - [Pengajuan](https://twitter.com/mid_as)
   - Domain: `security.midas.network`
   - Kanal: form
   - Midas adalah platform kripto dengan halaman pelaporan keamanan khusus. Terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -3579,7 +3612,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@mimecast.com`
+  - Kontak: [disclosure@mimecast.com](mailto:disclosure@mimecast.com)
   - Domain: `mimecast.com`
   - Kanal: email
   - Mimecast menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk layanan keamanan emailnya, tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -3590,7 +3623,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@mindbody.me`
+  - Kontak: [responsibledisclosure@mindbody.me](mailto:responsibledisclosure@mindbody.me)
   - Domain: `company.mindbodyonline.com`
   - Kanal: email
   - Mindbody memiliki kebijakan pengungkapan kerentanan yang bertanggung jawab untuk platform perangkat lunak kebugarannya.
@@ -3601,7 +3634,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@saymine.com`
+  - Kontak: [support@saymine.com](mailto:support@saymine.com)
   - Domain: `saymine.com`
   - Kanal: email
   - Mine menyediakan halaman pengungkapan kerentanan untuk platform SaaS privasi datanya.
@@ -3612,7 +3645,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@mollie.com`
+  - Kontak: [security@mollie.com](mailto:security@mollie.com)
   - Domain: `mollie.com`
   - Kanal: email
   - Mollie menerbitkan kebijakan pengungkapan kerentanan untuk platform pembayarannya di Eropa.
@@ -3623,7 +3656,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@monarx.com`
+  - Kontak: [security@monarx.com](mailto:security@monarx.com)
   - Domain: `monarx.com`, `monarx.io`
   - Kanal: email
   - Monarx mendokumentasikan pengungkapan kerentanan untuk perangkat lunak keamanan hosting-nya di artikel bantuan. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)
@@ -3634,14 +3667,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@mongodb.com`
+  - Kontak: [security@mongodb.com](mailto:security@mongodb.com)
   - Domain: `mongodb.com`
   - Kanal: email
   - MongoDB menerbitkan panduan pelaporan kerentanan untuk produk basis datanya. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
 
   </details>
 
-- [Moodle HQ](https://moodle.org/mod/page/view.php?id=8722&lang=br) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
+- [Moodle HQ](https://moodle.org/mod/page/view.php?id=8722&lang=br) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3655,7 +3688,7 @@
 
   </details>
 
-- [Mozilla](https://www.mozilla.org/en-US/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Mozilla](https://www.mozilla.org/en-US/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3669,12 +3702,12 @@
 
   </details>
 
-- [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@mullvadvpn.net`
-  - PGP: https://mullvad.net/static/gpg/mullvadvpn-support-mail.asc
+  - Kontak: [support@mullvadvpn.net](mailto:support@mullvadvpn.net)
+  - [PGP](https://mullvad.net/static/gpg/mullvadvpn-support-mail.asc)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Mullvad VPN will not pursue legal actions against security researchers that report bugs or vulnerabilities to us."
   - Pengakuan: Ucapan terima kasih
@@ -3685,11 +3718,11 @@
 
   </details>
 
-- [Mural](https://www.mural.co/security/vdp) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Mural](https://www.mural.co/security/vdp) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@mural.co`
+  - Kontak: [security@mural.co](mailto:security@mural.co)
   - Imbalan: Bounty berbayar
   - Domain: `mural.co`
   - Kanal: email
@@ -3701,7 +3734,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulns@mx.com`
+  - Kontak: [vulns@mx.com](mailto:vulns@mx.com)
   - Domain: `mx.com`
   - Kanal: email
   - MX adalah platform teknologi keuangan asal Amerika Serikat dengan kebijakan keamanan untuk pelaporan kerentanan.
@@ -3712,14 +3745,16 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@myetherwallet.com`
+  - Kontak: [security@myetherwallet.com](mailto:security@myetherwallet.com)
   - Domain: `myetherwallet.com`
   - Kanal: email
   - Kantor pusat di Amerika Serikat; penyedia dompet kripto dengan halaman kebijakan keamanan khusus.
 
   </details>
 
-- [N26](https://n26.com/en-eu/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-n"></a>
+
+- [N26](https://n26.com/en-eu/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3737,7 +3772,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@nbx.com`
+  - Kontak: [disclosure@nbx.com](mailto:disclosure@nbx.com)
   - Domain: `nbx.com`
   - Kanal: email
   - NBX adalah bursa kripto dengan kebijakan pengungkapan kerentanan di situs dukungannya. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)
@@ -3748,20 +3783,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `PSIRT@netskope.com`
+  - Kontak: [PSIRT@netskope.com](mailto:PSIRT@netskope.com)
   - Domain: `netskope.com`
   - Kanal: email
   - Netskope menerbitkan kebijakan pengungkapan kerentanan untuk produk keamanan cloudnya.
 
   </details>
 
-- [Nexthink](https://www.nexthink.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Nexthink](https://www.nexthink.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@nexthink.com`
-  - security.txt: https://nexthink.com/en/.well-known/security.txt
-  - PGP: https://www.nexthink.com/security-team.pub
+  - Kontak: [responsible-disclosure@nexthink.com](mailto:responsible-disclosure@nexthink.com)
+  - [security.txt](https://nexthink.com/en/.well-known/security.txt)
+  - [PGP](https://www.nexthink.com/security-team.pub)
   - Safe harbor: Eksplisit
   - Bahasa: EN/FR/ES
   - Kanal: email, security_txt
@@ -3769,7 +3804,7 @@
 
   </details>
 
-- [Nextiva](https://www.nextiva.com/security-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Nextiva](https://www.nextiva.com/security-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3796,7 +3831,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@gonitro.com`
+  - Kontak: [security@gonitro.com](mailto:security@gonitro.com)
   - Domain: `gonitro.com`
   - Kanal: email
   - Perusahaan perangkat lunak produktivitas dokumen asal Amerika Serikat dengan kebijakan bug bounty kerentanan.
@@ -3807,14 +3842,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-alert@nokia.com`
+  - Kontak: [security-alert@nokia.com](mailto:security-alert@nokia.com)
   - Domain: `nokia.com`
   - Kanal: email
   - Perusahaan peralatan telekomunikasi Finlandia dengan program pengungkapan bertanggung jawab.
 
   </details>
 
-- [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3827,11 +3862,11 @@
 
   </details>
 
-- [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@makenotion.com`
+  - Kontak: [security@makenotion.com](mailto:security@makenotion.com)
   - Imbalan: Bounty berbayar
   - Domain: `notion.so`
   - Kanal: email
@@ -3843,18 +3878,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@novocure.com`
+  - Kontak: [security@novocure.com](mailto:security@novocure.com)
   - Domain: `novocure.com`
   - Kanal: email
   - Perusahaan perangkat medis onkologi yang berkantor pusat di Swiss dengan proses pengungkapan kerentanan.
 
   </details>
 
-- [NOWPayments](https://nowpayments.io/help/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [NOWPayments](https://nowpayments.io/help/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://nowpayments.io/contact-us
+  - [Pengajuan](https://nowpayments.io/contact-us)
   - Imbalan: Bounty berbayar
   - Bahasa: EN
   - Domain: `nowpayments.io`
@@ -3867,14 +3902,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.nowsecure.com/contact/
+  - [Pengajuan](https://www.nowsecure.com/contact/)
   - Domain: `nowsecure.com`
   - Kanal: form
   - Perusahaan keamanan seluler Amerika Serikat dengan kebijakan pengungkapan bertanggung jawab.
 
   </details>
 
-- [Nozbe](https://nozbe.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Nozbe](https://nozbe.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3888,11 +3923,11 @@
 
   </details>
 
-- [Nutro Cloud](https://www.nutro.cloud/security-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Nutro Cloud](https://www.nutro.cloud/security-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@7tteam.com`
+  - Kontak: [security@7tteam.com](mailto:security@7tteam.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Good-faith researchers who follow these guidelines are fully protected. We will never pursue legal action against compliant research."
   - Pengakuan: Kredit CVE, Hall of Fame
@@ -3908,18 +3943,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@nutshell.com`
+  - Kontak: [security@nutshell.com](mailto:security@nutshell.com)
   - Domain: `nutshell.com`
   - Kanal: email
   - Perusahaan perangkat lunak CRM Amerika Serikat dengan halaman keamanan dan kontak kerentanan.
 
   </details>
 
-- [NVIDIA](https://www.nvidia.com/en-us/product-security/report-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [NVIDIA](https://www.nvidia.com/en-us/product-security/report-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@nvidia.com`
+  - Kontak: [psirt@nvidia.com](mailto:psirt@nvidia.com)
   - Safe harbor: Parsial
   - Pengakuan: Kredit CVE, Ucapan terima kasih
   - Bahasa: EN
@@ -3929,7 +3964,9 @@
 
   </details>
 
-- [OBS Studio / OBS Project](https://github.com/obsproject/obs-studio/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-o"></a>
+
+- [OBS Studio / OBS Project](https://github.com/obsproject/obs-studio/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3953,7 +3990,7 @@
 
   </details>
 
-- [Octopus Deploy](https://octopus.com/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Octopus Deploy](https://octopus.com/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3970,7 +4007,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@odoo.com`
+  - Kontak: [security@odoo.com](mailto:security@odoo.com)
   - Domain: `odoo.com`
   - Kanal: email
   - HQ: Belgia. SaaS ERP bisnis dengan halaman pelaporan keamanan. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
@@ -3981,18 +4018,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@okcupid.com`
+  - Kontak: [security@okcupid.com](mailto:security@okcupid.com)
   - Domain: `okcupid.com`
   - Kanal: email
   - HQ: Amerika Serikat. OkCupid adalah platform kencan global milik Match Group yang menerbitkan halaman keamanan ini.
 
   </details>
 
-- [Olark](https://www.olark.com/help/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Olark](https://www.olark.com/help/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support+security@olark.com`
+  - Kontak: [support+security@olark.com](mailto:support+security@olark.com)
   - Pengakuan: Suvenir
   - Imbalan: Bounty berbayar
   - Domain: `olark.com`
@@ -4005,14 +4042,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ondeck.com`
+  - Kontak: [security@ondeck.com](mailto:security@ondeck.com)
   - Domain: `ondeck.com`
   - Kanal: email
   - Platform pinjaman fintech untuk usaha kecil yang berbasis di Amerika Serikat.
 
   </details>
 
-- [One Acre Fund](https://oneacrefund.org/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [One Acre Fund](https://oneacrefund.org/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4029,18 +4066,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://support.oneidentity.com/contact-us/report-security-vulnerability
+  - [Pengajuan](https://support.oneidentity.com/contact-us/report-security-vulnerability)
   - Domain: `support.oneidentity.com`
   - Kanal: form
   - Vendor perangkat lunak manajemen identitas dan akses yang berbasis di Amerika Serikat.
 
   </details>
 
-- [One Plus](https://security.oneplus.com/noticedetails.html?noticeId=20191565338585128) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [One Plus](https://security.oneplus.com/noticedetails.html?noticeId=20191565338585128) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://security.oneplus.com/add.html
+  - [Pengajuan](https://security.oneplus.com/add.html)
   - Pengakuan: Suvenir
   - Imbalan: Bounty berbayar
   - Domain: `security.oneplus.com`
@@ -4053,7 +4090,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@onelogin.com`
+  - Kontak: [security@onelogin.com](mailto:security@onelogin.com)
   - Domain: `onelogin.com`
   - Kanal: email
   - Penyedia SaaS manajemen identitas dan akses yang berbasis di Amerika Serikat.
@@ -4064,18 +4101,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@onepagecrm.com`
+  - Kontak: [support@onepagecrm.com](mailto:support@onepagecrm.com)
   - Domain: `onepagecrm.com`
   - Kanal: email
   - Platform SaaS CRM untuk usaha kecil yang berbasis di Irlandia.
 
   </details>
 
-- [Onfo](https://onfo.zendesk.com/hc/en-us/articles/360025769031-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Onfo](https://onfo.zendesk.com/hc/en-us/articles/360025769031-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `drew@onfocoin.com`
+  - Kontak: [drew@onfocoin.com](mailto:drew@onfocoin.com)
   - Imbalan: Bounty berbayar
   - Domain: `onfocoin.com`
   - Kanal: email
@@ -4083,7 +4120,7 @@
 
   </details>
 
-- [Open Source POS](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
+- [Open Source POS](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4099,7 +4136,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.opentext.com/about/contact-us/contact-opentext
+  - [Pengajuan](https://www.opentext.com/about/contact-us/contact-opentext)
   - Domain: `opentext.com`
   - Kanal: form
   - Vendor perangkat lunak manajemen informasi dan cloud perusahaan yang berbasis di Kanada.
@@ -4120,14 +4157,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@opslevel.com`
+  - Kontak: [security@opslevel.com](mailto:security@opslevel.com)
   - Domain: `opslevel.com`
   - Kanal: email
   - SaaS alat pengembang untuk katalog layanan yang berbasis di Amerika Serikat.
 
   </details>
 
-- [Oracle](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Oracle](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4140,11 +4177,11 @@
 
   </details>
 
-- [Orange Cyberdefense Vulnerability Disclosure Policy](https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Orange Cyberdefense Vulnerability Disclosure Policy](https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@orangecyberdefense.com`
+  - Kontak: [vulnerability@orangecyberdefense.com](mailto:vulnerability@orangecyberdefense.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We are committed to not pursuing legal action against researchers who adhere to the principles of this policy and act in good faith to improve the security of our systems."
   - Pengakuan: Ucapan terima kasih
@@ -4159,14 +4196,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: http://web.orionhealth.com/General-Enquiries-Form-US.html
+  - [Pengajuan](http://web.orionhealth.com/General-Enquiries-Form-US.html)
   - Domain: `orionhealth.com`
   - Kanal: form
   - Penyedia perangkat lunak dan SaaS layanan kesehatan global yang berbasis di Selandia Baru.
 
   </details>
 
-- [Oro Inc.](https://oroinc.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Oro Inc.](https://oroinc.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4182,29 +4219,31 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@outpost24.com`
+  - Kontak: [security@outpost24.com](mailto:security@outpost24.com)
   - Domain: `outpost24.com`
   - Kanal: email
   - Vendor SaaS keamanan siber dan intelijen ancaman yang berbasis di Swedia.
 
   </details>
 
+<a id="letter-p"></a>
+
 - [Pagerduty](https://www.pagerduty.com/security/disclosure/)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@pagerduty.com`
+  - Kontak: [security@pagerduty.com](mailto:security@pagerduty.com)
   - Domain: `pagerduty.com`
   - Kanal: email
   - HQ: Amerika Serikat. PagerDuty adalah platform SaaS manajemen insiden global yang menjalankan program pengungkapan ini.
 
   </details>
 
-- [Palantir](https://www.palantir.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Palantir](https://www.palantir.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cirt@palantir.com`
+  - Kontak: [cirt@palantir.com](mailto:cirt@palantir.com)
   - Imbalan: Bounty berbayar
   - Domain: `palantir.com`
   - Kanal: email
@@ -4212,12 +4251,12 @@
 
   </details>
 
-- [Panic Inc.](https://help.panic.com/general/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Panic Inc.](https://help.panic.com/general/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - security.txt: https://panic.com/.well-known/security.txt
-  - PGP: https://panic.com/.well-known/panic-public.asc
+  - [security.txt](https://panic.com/.well-known/security.txt)
+  - [PGP](https://panic.com/.well-known/panic-public.asc)
   - Safe harbor: Eksplisit
   - Bahasa: EN
   - Domain: `panic.com`
@@ -4226,11 +4265,11 @@
 
   </details>
 
-- [Parabol](https://www.parabol.co/security-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Parabol](https://www.parabol.co/security-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.parabol.co/contact?hsCtaTracking=e7fec906-9ba2-482f-855e-364e58b9f452%7C49e2f596-5bd3-4ad6-9a20-1e1aa8056dbf
+  - [Pengajuan](https://www.parabol.co/contact?hsCtaTracking=e7fec906-9ba2-482f-855e-364e58b9f452%7C49e2f596-5bd3-4ad6-9a20-1e1aa8056dbf)
   - Imbalan: Bounty berbayar
   - Domain: `parabol.co`
   - Kanal: form
@@ -4238,11 +4277,11 @@
 
   </details>
 
-- [Parity Technologies](https://www.parity.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Parity Technologies](https://www.parity.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@parity.io`
+  - Kontak: [bugbounty@parity.io](mailto:bugbounty@parity.io)
   - Imbalan: Bounty berbayar
   - Domain: `parity.io`
   - Kanal: email
@@ -4254,7 +4293,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@particle.io`
+  - Kontak: [security@particle.io](mailto:security@particle.io)
   - Domain: `particle.io`
   - Kanal: email
   - Particle, perusahaan platform IoT AS yang berbasis di San Francisco, menerbitkan kebijakan pengungkapan bertanggung jawab ini.
@@ -4265,7 +4304,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `report-vulnerability@patchstack.com`
+  - Kontak: [report-vulnerability@patchstack.com](mailto:report-vulnerability@patchstack.com)
   - Bahasa: EN
   - Domain: `patchstack.com`
   - Kanal: email
@@ -4277,9 +4316,9 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@payhawk.com`
-  - security.txt: https://payhawk.com/security.txt
-  - PGP: https://keybase.io/payhawk/pgp_keys.asc
+  - Kontak: [security@payhawk.com](mailto:security@payhawk.com)
+  - [security.txt](https://payhawk.com/security.txt)
+  - [PGP](https://keybase.io/payhawk/pgp_keys.asc)
   - Domain: `payhawk.com`
   - Kanal: email, security_txt
   - Payhawk adalah fintech manajemen pengeluaran asal Bulgaria dengan halaman pengungkapan keamanan.
@@ -4290,7 +4329,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@pega.com`
+  - Kontak: [security@pega.com](mailto:security@pega.com)
   - Domain: `pega.com`
   - Kanal: email
   - Pega adalah penyedia SaaS multinasional asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -4311,14 +4350,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@pexip.com`
+  - Kontak: [security@pexip.com](mailto:security@pexip.com)
   - Domain: `pexip.com`
   - Kanal: email
   - Pexip adalah penyedia SaaS konferensi video multinasional asal Norwegia dengan halaman pengungkapan kerentanan.
 
   </details>
 
-- [Picky Assist](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Picky Assist](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4331,11 +4370,11 @@
 
   </details>
 
-- [Ping](https://www.pingidentity.com/en/company/security-at-ping-identity.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ping](https://www.pingidentity.com/en/company/security-at-ping-identity.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://support.pingidentity.com/s/security-vulnerability
+  - [Pengajuan](https://support.pingidentity.com/s/security-vulnerability)
   - Imbalan: Bounty berbayar
   - Domain: `pingidentity.com`
   - Kanal: form
@@ -4347,18 +4386,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@platform161.com`
+  - Kontak: [support@platform161.com](mailto:support@platform161.com)
   - Domain: `platform161.com`
   - Kanal: email
   - Platform161 adalah perusahaan adtech dengan kebijakan pengungkapan bertanggung jawab dan tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
   </details>
 
-- [Plausible Analytics](https://plausible.io) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Plausible Analytics](https://plausible.io) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@plausible.io`
+  - Kontak: [security@plausible.io](mailto:security@plausible.io)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you (plausible.io/vulnerability-disclosure-program)."
   - Bahasa: EN
@@ -4368,12 +4407,12 @@
 
   </details>
 
-- [Pleo](https://www.pleo.io/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Pleo](https://www.pleo.io/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-vd@pleo.io`
-  - security.txt: https://www.pleo.io/.well-known/security.txt
+  - Kontak: [security-vd@pleo.io](mailto:security-vd@pleo.io)
+  - [security.txt](https://www.pleo.io/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
   - Bahasa: EN
@@ -4387,19 +4426,19 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@plex.tv`
+  - Kontak: [security@plex.tv](mailto:security@plex.tv)
   - Domain: `support.plex.tv`
   - Kanal: email
   - Plex mengoperasikan platform streaming media dan menerbitkan artikel dukungan tentang pelaporan masalah keamanan.
 
   </details>
 
-- [Poki](https://poki.com/en/c/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Poki](https://poki.com/en/c/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@poki.com`
-  - security.txt: https://poki.com/.well-known/security.txt
+  - Kontak: [security@poki.com](mailto:security@poki.com)
+  - [security.txt](https://poki.com/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue legal action against individuals who follow the aforementioned guidelines."
   - Bahasa: EN
@@ -4409,7 +4448,7 @@
 
   </details>
 
-- [Porkbun](https://porkbun.com/products/bug_bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Porkbun](https://porkbun.com/products/bug_bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4426,18 +4465,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@postman.com`
+  - Kontak: [security@postman.com](mailto:security@postman.com)
   - Domain: `postman.com`
   - Kanal: email
   - Postman adalah platform pengembangan API dengan halaman pelaporan kerentanan bagi peneliti.
 
   </details>
 
-- [Postmark](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Postmark](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://wildbit.wufoo.com/forms/wildbit-security-response/
+  - [Pengajuan](https://wildbit.wufoo.com/forms/wildbit-security-response/)
   - Pengakuan: Suvenir
   - Domain: `postmarkapp.com`
   - Kanal: form
@@ -4449,20 +4488,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.powerschool.com/security/responsible-disclosure-program-report/
+  - [Pengajuan](https://www.powerschool.com/security/responsible-disclosure-program-report/)
   - Domain: `powerschool.com`
   - Kanal: form
   - PowerSchool adalah penyedia teknologi pendidikan dengan program pengungkapan bertanggung jawab dan tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
   </details>
 
-- [Precisely](https://support.precisely.com/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Precisely](https://support.precisely.com/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability.disclosure@precisely.com`
-  - security.txt: https://precisely.com/.well-known/security.txt
-  - PGP: https://precisely.com/.well-known/public-PGP-key.txt
+  - Kontak: [vulnerability.disclosure@precisely.com](mailto:vulnerability.disclosure@precisely.com)
+  - [security.txt](https://precisely.com/.well-known/security.txt)
+  - [PGP](https://precisely.com/.well-known/public-PGP-key.txt)
   - Safe harbor: Eksplisit
   - Bahasa: EN
   - Kanal: email, security_txt
@@ -4470,11 +4509,11 @@
 
   </details>
 
-- [Prezi](https://bugbounty.prezi.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Prezi](https://bugbounty.prezi.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@infogr.am`
+  - Kontak: [security@infogr.am](mailto:security@infogr.am)
   - Imbalan: Bounty berbayar
   - Domain: `bugbounty.prezi.com`
   - Kanal: email
@@ -4482,11 +4521,11 @@
 
   </details>
 
-- [Privacy.com](https://www.privacy.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Privacy.com](https://www.privacy.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vdp@privacy.com`
+  - Kontak: [vdp@privacy.com](mailto:vdp@privacy.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Extend Safe Harbor for your vulnerability research that is related to this policy."
   - Bahasa: EN
@@ -4496,12 +4535,12 @@
 
   </details>
 
-- [Procter & Gamble (P&G)](https://vdp.pg.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Procter & Gamble (P&G)](https://vdp.pg.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vdp@shared.pg.com`
-  - security.txt: https://pg.com/.well-known/security.txt
+  - Kontak: [vdp@shared.pg.com](mailto:vdp@shared.pg.com)
+  - [security.txt](https://pg.com/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Authorized concerning any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
   - Bahasa: EN
@@ -4511,11 +4550,11 @@
 
   </details>
 
-- [Productboard](https://www.productboard.com/product/security/#application-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Productboard](https://www.productboard.com/product/security/#application-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - security.txt: https://www.productboard.com/.well-known/security.txt
+  - [security.txt](https://www.productboard.com/.well-known/security.txt)
   - Imbalan: Bounty berbayar
   - Bahasa: EN
   - Domain: `productboard.com`
@@ -4528,18 +4567,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@proofpoint.com`
+  - Kontak: [security@proofpoint.com](mailto:security@proofpoint.com)
   - Domain: `proofpoint.com`
   - Kanal: email
   - Proofpoint adalah perusahaan keamanan email asal Amerika Serikat dengan halaman keamanan dan pengungkapan kerentanan.
 
   </details>
 
-- [Protectstar](https://www.protectstar.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Protectstar](https://www.protectstar.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@protectstar.com`
+  - Kontak: [security@protectstar.com](mailto:security@protectstar.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you conduct security research in good faith, within this policy, and exclusively on assets explicitly listed as in scope or confirmed by us in writing, we consider that research authorized. Protectstar will not initiate or support legal action for such research to the extent the claims are within our control."
   - Pengakuan: Kredit CVE, Hall of Fame
@@ -4550,7 +4589,7 @@
 
   </details>
 
-- [Proton VPN](https://protonvpn.com/blog/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Proton VPN](https://protonvpn.com/blog/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4562,11 +4601,11 @@
 
   </details>
 
-- [ProtonMail](https://protonmail.com/blog/responsible-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [ProtonMail](https://protonmail.com/blog/responsible-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@protonmail.com`
+  - Kontak: [security@protonmail.com](mailto:security@protonmail.com)
   - Imbalan: Bounty berbayar
   - Domain: `protonmail.com`
   - Kanal: email
@@ -4578,7 +4617,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cvd@ptc.com`
+  - Kontak: [cvd@ptc.com](mailto:cvd@ptc.com)
   - Domain: `ptc.com`
   - Kanal: email
   - PTC, perusahaan perangkat lunak industri AS yang berbasis di Boston, menerbitkan kebijakan pengungkapan kerentanan terkoordinasi ini.
@@ -4589,14 +4628,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@puppetlabs.com`
+  - Kontak: [security@puppetlabs.com](mailto:security@puppetlabs.com)
   - Domain: `puppet.com`
   - Kanal: email
   - Puppet adalah perusahaan perangkat lunak otomasi infrastruktur asal Amerika Serikat dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [PureVPN](https://www.purevpn.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PureVPN](https://www.purevpn.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4612,7 +4651,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@purple.ai`
+  - Kontak: [security@purple.ai](mailto:security@purple.ai)
   - Domain: `purple.ai`
   - Kanal: email
   - Purple adalah platform analitik dan pemasaran WiFi asal Inggris dengan kebijakan pengungkapan kerentanan.
@@ -4623,7 +4662,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@wingify.com`
+  - Kontak: [security@wingify.com](mailto:security@wingify.com)
   - Domain: `pushcrew.com`
   - Kanal: email
   - Produk SaaS pemasaran dari Wingify yang berbasis di India dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -4634,7 +4673,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://pushpushgo.com/en/pages/bug-bounty/
+  - [Pengajuan](https://pushpushgo.com/en/pages/bug-bounty/)
   - Domain: `pushpushgo.com`
   - Kanal: form
   - PushPushGo adalah platform notifikasi push web asal Polandia dengan halaman bug bounty.
@@ -4645,14 +4684,16 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@pyrus.com`
+  - Kontak: [security@pyrus.com](mailto:security@pyrus.com)
   - Domain: `pyrus.com`
   - Kanal: email
   - Pyrus adalah SaaS kolaborasi bisnis dan email asal Amerika Serikat dengan halaman pelaporan kerentanan.
 
   </details>
 
-- [Qantas Group VDP](https://www.qantas.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-q"></a>
+
+- [Qantas Group VDP](https://www.qantas.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4668,8 +4709,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@qoria.com`
-  - security.txt: https://www.qoria.com/hubfs/.well-known/security.txt
+  - Kontak: [security@qoria.com](mailto:security@qoria.com)
+  - [security.txt](https://www.qoria.com/hubfs/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `qoria.com`
   - Kanal: email, form, security_txt
@@ -4681,7 +4722,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `platform-security@qualtrics.com`
+  - Kontak: [platform-security@qualtrics.com](mailto:platform-security@qualtrics.com)
   - Domain: `qualtrics.com`
   - Kanal: email
   - HQ: Amerika Serikat. Platform manajemen pengalaman dengan halaman pengungkapan kerentanan khusus.
@@ -4692,18 +4733,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugreport@qualys.com`
+  - Kontak: [bugreport@qualys.com](mailto:bugreport@qualys.com)
   - Domain: `qualys.com`
   - Kanal: email
   - Vendor keamanan cloud asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [QuantStamp](https://quantstamp.com/legal/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [QuantStamp](https://quantstamp.com/legal/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@quantstamp.com`
+  - Kontak: [security@quantstamp.com](mailto:security@quantstamp.com)
   - Imbalan: Bounty berbayar
   - Domain: `quantstamp.com`
   - Kanal: email
@@ -4721,11 +4762,13 @@
 
   </details>
 
+<a id="letter-r"></a>
+
 - [Rackspace](http://www.rackspace.com/information/legal/rsdp)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@rackspace.com`
+  - Kontak: [security@rackspace.com](mailto:security@rackspace.com)
   - Domain: `rackspace.com`
   - Kanal: email
   - Penyedia cloud terkelola asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -4746,18 +4789,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@Rainfocus.com`
+  - Kontak: [security@Rainfocus.com](mailto:security@Rainfocus.com)
   - Domain: `rainfocus.com`
   - Kanal: email
   - Platform SaaS manajemen acara asal Amerika Serikat dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [Range](https://www.range.co/security/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Range](https://www.range.co/security/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@range.co`
+  - Kontak: [security@range.co](mailto:security@range.co)
   - Imbalan: Bounty berbayar
   - Domain: `range.co`
   - Kanal: email
@@ -4769,7 +4812,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@rangeme.com`
+  - Kontak: [security@rangeme.com](mailto:security@rangeme.com)
   - Bahasa: EN
   - Domain: `rangeme.com`
   - Kanal: email
@@ -4787,7 +4830,7 @@
 
   </details>
 
-- [Razer](https://www.razer.com/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Razer](https://www.razer.com/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4800,11 +4843,11 @@
 
   </details>
 
-- [Razorpay](https://razorpay.com/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Razorpay](https://razorpay.com/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@razorpay.com`
+  - Kontak: [security@razorpay.com](mailto:security@razorpay.com)
   - Pengakuan: Suvenir
   - Domain: `razorpay.com`
   - Kanal: email
@@ -4816,7 +4859,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info+security@realpython.com`
+  - Kontak: [info+security@realpython.com](mailto:info+security@realpython.com)
   - Domain: `realpython.com`
   - Kanal: email
   - Platform pendidikan Python daring yang berbasis di Kanada dengan halaman keamanan khusus.
@@ -4827,18 +4870,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `infosec@reclaim.ai`
+  - Kontak: [infosec@reclaim.ai](mailto:infosec@reclaim.ai)
   - Domain: `reclaim.ai`
   - Kanal: email, form
   - Reclaim.ai adalah asisten penjadwalan SaaS dengan halaman responsible disclosure.
 
   </details>
 
-- [Recorded Future](https://www.recordedfuture.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Recorded Future](https://www.recordedfuture.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@recordedfuture.com`
+  - Kontak: [security@recordedfuture.com](mailto:security@recordedfuture.com)
   - Pengakuan: Suvenir
   - Domain: `recordedfuture.com`
   - Kanal: email
@@ -4860,7 +4903,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerabilities@recruitee.com`
+  - Kontak: [vulnerabilities@recruitee.com](mailto:vulnerabilities@recruitee.com)
   - Domain: `recruitee.com`
   - Kanal: email
   - Recruitee adalah platform SaaS rekrutmen SDM asal Belanda dengan halaman pengungkapan kerentanan.
@@ -4881,7 +4924,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://help.redbubble.com/hc/en-us/requests/new?ticket_form_id=16465
+  - [Pengajuan](https://help.redbubble.com/hc/en-us/requests/new?ticket_form_id=16465)
   - Domain: `help.redbubble.com`
   - Kanal: form
   - Redbubble adalah marketplace online global untuk produk desain seniman asal Australia dengan artikel pelaporan kerentanan keamanan.
@@ -4892,7 +4935,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@reddit.com`
+  - Kontak: [security@reddit.com](mailto:security@reddit.com)
   - Domain: `code.reddit.com`
   - Kanal: email
   - Reddit adalah platform sosial global asal Amerika Serikat dengan halaman wiki pengungkapan whitehat.
@@ -4903,18 +4946,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@redstor.com`
+  - Kontak: [security@redstor.com](mailto:security@redstor.com)
   - Domain: `redstor.com`
   - Kanal: email
   - Redstor adalah penyedia SaaS pencadangan data cloud asal Inggris dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [Reedsy](https://reedsy.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Reedsy](https://reedsy.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@reedsy.com`
+  - Kontak: [security@reedsy.com](mailto:security@reedsy.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you follow this policy, we will treat your research as authorized and will not initiate legal action or revoke access solely because you made a good-faith report."
   - Imbalan: Bounty berbayar (Tingkatan imbalan yang dipublikasikan: $10 (rendah), $25 (menengah), $50 (tinggi), dan $100 (kritis); imbalan akhir bergantung pada tingkat keparahan, dampak, reproduktibilitas, kualitas laporan, dan apakah isu sudah diketahui.)
@@ -4929,18 +4972,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@relaso.com`
+  - Kontak: [security@relaso.com](mailto:security@relaso.com)
   - Domain: `relaso.com`
   - Kanal: email
   - Relaso adalah platform SaaS CRM berbasis cloud dengan halaman disclosure dan kontak security@; terdaftar di diodb sebagai safe harbor parsial (belum diverifikasi)
 
   </details>
 
-- [Remitano](https://security.remitano.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Remitano](https://security.remitano.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@remitano.com`
+  - Kontak: [support@remitano.com](mailto:support@remitano.com)
   - Imbalan: Bounty berbayar
   - Domain: `security.remitano.com`
   - Kanal: email
@@ -4952,7 +4995,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@repl.it`
+  - Kontak: [security@repl.it](mailto:security@repl.it)
   - Domain: `docs.repl.it`
   - Kanal: email
   - HQ: Amerika Serikat. Replit adalah platform pengembang global yang menerbitkan panduan keamanan untuk situs dokumentasinya. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
@@ -4963,18 +5006,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@replicated.com`
+  - Kontak: [security@replicated.com](mailto:security@replicated.com)
   - Domain: `replicated.com`
   - Kanal: email
   - Platform pengiriman perangkat lunak dengan halaman pengungkapan keamanan. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
 
   </details>
 
-- [reportgarden](https://reportgarden.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [reportgarden](https://reportgarden.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `devops@reportgarden.com`
+  - Kontak: [devops@reportgarden.com](mailto:devops@reportgarden.com)
   - Imbalan: Bounty berbayar
   - Domain: `reportgarden.com`
   - Kanal: email
@@ -4982,11 +5025,11 @@
 
   </details>
 
-- [Research Gate](https://www.researchgate.net/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Research Gate](https://www.researchgate.net/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.researchgate.net/contact
+  - [Pengajuan](https://www.researchgate.net/contact)
   - Imbalan: Bounty berbayar
   - Domain: `explore.researchgate.net`
   - Kanal: form
@@ -5014,11 +5057,11 @@
 
   </details>
 
-- [Ribose](https://www.ribose.com/cve-policy/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Ribose](https://www.ribose.com/cve-policy/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.ribose.com/feedback/security
+  - [Pengajuan](https://www.ribose.com/feedback/security)
   - Pengakuan: Suvenir
   - Domain: `ribose.com`
   - Kanal: form
@@ -5026,11 +5069,11 @@
 
   </details>
 
-- [Ricoh](https://www.ricoh.com/sustainability/governance/security/products) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ricoh](https://www.ricoh.com/sustainability/governance/security/products) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.ricoh.ca/en/support-and-download/contact-us
+  - [Pengajuan](https://www.ricoh.ca/en/support-and-download/contact-us)
   - Imbalan: Bounty berbayar
   - Domain: `ricoh.ca`
   - Kanal: form
@@ -5042,18 +5085,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ripe.net`
+  - Kontak: [security@ripe.net](mailto:security@ripe.net)
   - Domain: `ripe.net`
   - Kanal: email
   - Registri internet regional yang berbasis di Belanda dengan kebijakan pengungkapan bertanggung jawab.
 
   </details>
 
-- [Ripple](https://ripple.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ripple](https://ripple.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugs@ripple.com`
+  - Kontak: [bugs@ripple.com](mailto:bugs@ripple.com)
   - Imbalan: Bounty berbayar
   - Domain: `ripple.com`
   - Kanal: email
@@ -5065,18 +5108,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@riskalyze.com`
+  - Kontak: [security@riskalyze.com](mailto:security@riskalyze.com)
   - Domain: `riskalyze.com`
   - Kanal: email
   - Platform penilaian risiko fintech dengan halaman respons keamanan.
 
   </details>
 
-- [Roadie](https://roadie.io/security/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Roadie](https://roadie.io/security/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@roadie.io`
+  - Kontak: [security@roadie.io](mailto:security@roadie.io)
   - Pengakuan: Suvenir
   - Bahasa: EN
   - Domain: `roadie.io`
@@ -5085,7 +5128,7 @@
 
   </details>
 
-- [Rocket.Chat](https://developer.rocket.chat/docs/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (parsial)
+- [Rocket.Chat](https://developer.rocket.chat/docs/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5100,11 +5143,11 @@
 
   </details>
 
-- [rockset](https://rockset.com/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [rockset](https://rockset.com/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `whitehat@rockset.com`
+  - Kontak: [whitehat@rockset.com](mailto:whitehat@rockset.com)
   - Imbalan: Bounty berbayar
   - Domain: `rockset.com`
   - Kanal: email
@@ -5116,18 +5159,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@rollbar.com`
+  - Kontak: [security@rollbar.com](mailto:security@rollbar.com)
   - Domain: `docs.rollbar.com`
   - Kanal: email
   - Platform pemantauan kesalahan pengembang dengan kebijakan pengungkapan bertanggung jawab.
 
   </details>
 
-- [Rynoh](https://rynoh.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Rynoh](https://rynoh.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@rynoh.com`
+  - Kontak: [security@rynoh.com](mailto:security@rynoh.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Rynoh will not pursue civil or criminal action against researchers who make a good-faith effort to follow this policy."
   - Pengakuan: Hall of Fame
@@ -5138,18 +5181,20 @@
 
   </details>
 
+<a id="letter-s"></a>
+
 - [Salesflare](https://salesflare.com/vdp)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@salesflare.com`
+  - Kontak: [security@salesflare.com](mailto:security@salesflare.com)
   - Domain: `salesflare.com`
   - Kanal: email
   - SaaS CRM dengan halaman pengungkapan kerentanan khusus.
 
   </details>
 
-- [Salesforce](https://security.salesforce.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Salesforce](https://security.salesforce.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5167,7 +5212,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vdp@salesloft.com`
+  - Kontak: [vdp@salesloft.com](mailto:vdp@salesloft.com)
   - Domain: `salesloft.com`
   - Kanal: email
   - SaaS keterlibatan penjualan dengan halaman program pengungkapan kerentanan.
@@ -5178,7 +5223,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@liid.com`
+  - Kontak: [support@liid.com](mailto:support@liid.com)
   - Domain: `salestrail.io`
   - Kanal: email
   - SaaS pelacakan panggilan dengan halaman kerentanan khusus dan kontak dukungan.
@@ -5195,7 +5240,7 @@
 
   </details>
 
-- [Samsung Mobile Security Rewards Program](https://security.samsungmobile.com/rewardsProgram.smsb) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [Samsung Mobile Security Rewards Program](https://security.samsungmobile.com/rewardsProgram.smsb) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5213,14 +5258,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sanity.io`
+  - Kontak: [security@sanity.io](mailto:security@sanity.io)
   - Domain: `sanity.io`
   - Kanal: email
   - Platform CMS headless dengan halaman keamanan khusus dan kontak keamanan.
 
   </details>
 
-- [SAP (Security Issue Management)](https://www.sap.com/about/trust-center/security/incident-management.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [SAP (Security Issue Management)](https://www.sap.com/about/trust-center/security/incident-management.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5232,7 +5277,7 @@
 
   </details>
 
-- [SAS - Scandinavian Airlines](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [SAS - Scandinavian Airlines](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5250,7 +5295,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@scaleft.com`
+  - Kontak: [security@scaleft.com](mailto:security@scaleft.com)
   - Domain: `scaleft.com`
   - Kanal: email
   - SaaS akses zero trust dengan halaman keamanan perusahaan dan kontak keamanan.
@@ -5261,18 +5306,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.se.com/ww/en/work/support/cybersecurity/report-a-vulnerability.jsp
+  - [Pengajuan](https://www.se.com/ww/en/work/support/cybersecurity/report-a-vulnerability.jsp)
   - Domain: `se.com`
   - Kanal: form
   - Perusahaan otomasi industri dan energi Prancis dengan kebijakan pengungkapan kerentanan resmi.
 
   </details>
 
-- [Scraping Hub](https://scrapinghub.com/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Scraping Hub](https://scrapinghub.com/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bughunt@scrapinghub.com`
+  - Kontak: [bughunt@scrapinghub.com](mailto:bughunt@scrapinghub.com)
   - Imbalan: Bounty berbayar
   - Domain: `scrapinghub.com`
   - Kanal: email
@@ -5280,13 +5325,13 @@
 
   </details>
 
-- [Screenly](https://www.screenly.io/security/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Screenly](https://www.screenly.io/security/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-advisory@screenly.io`
-  - Pengajuan: https://www.screenly.io/security/report-a-vulnerability/
-  - security.txt: https://www.screenly.io/.well-known/security.txt
+  - Kontak: [security-advisory@screenly.io](mailto:security-advisory@screenly.io)
+  - [Pengajuan](https://www.screenly.io/security/report-a-vulnerability/)
+  - [security.txt](https://www.screenly.io/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Bahasa: EN
   - Kanal: email, security_txt
@@ -5298,7 +5343,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@scroll.com`
+  - Kontak: [security@scroll.com](mailto:security@scroll.com)
   - Domain: `scroll.help`
   - Kanal: email
   - Layanan langganan konsumen yang artikel bantunya menjelaskan program pengungkapan bertanggung jawab.
@@ -5309,7 +5354,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@secrethub.io`
+  - Kontak: [security@secrethub.io](mailto:security@secrethub.io)
   - Domain: `secrethub.io`
   - Kanal: email
   - Layanan manajemen rahasia untuk pengembang asal Belanda dengan halaman pengungkapan kerentanan.
@@ -5320,7 +5365,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible.disclosure@securitas.com`
+  - Kontak: [responsible.disclosure@securitas.com](mailto:responsible.disclosure@securitas.com)
   - Domain: `securitas.com`
   - Kanal: email
   - Perusahaan layanan keamanan global yang berkantor pusat di Stockholm, Swedia.
@@ -5331,7 +5376,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@securiti.ai`
+  - Kontak: [security@securiti.ai](mailto:security@securiti.ai)
   - Domain: `securiti.ai`
   - Kanal: email
   - HQ: Amerika Serikat. Platform keamanan data SaaS dengan halaman keamanan dan kontak pengungkapan.
@@ -5342,14 +5387,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://docs.sellfy.com/contact
+  - [Pengajuan](https://docs.sellfy.com/contact)
   - Domain: `sellfy.com`
   - Kanal: form
   - Platform SaaS e-commerce asal Latvia dengan halaman keamanan untuk laporan kerentanan.
 
   </details>
 
-- [Sendcloud](https://www.sendcloud.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Sendcloud](https://www.sendcloud.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5363,11 +5408,11 @@
 
   </details>
 
-- [SendSafely](https://www.sendsafely.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SendSafely](https://www.sendsafely.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.sendsafely.com/security/bug-report
+  - [Pengajuan](https://www.sendsafely.com/security/bug-report)
   - Imbalan: Bounty berbayar
   - Domain: `sendsafely.com`
   - Kanal: form
@@ -5375,11 +5420,11 @@
 
   </details>
 
-- [SendX](https://www.sendx.io/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [SendX](https://www.sendx.io/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sendx.io`
+  - Kontak: [security@sendx.io](mailto:security@sendx.io)
   - Safe harbor: Eksplisit
   - Pengakuan: Ucapan terima kasih
   - Imbalan: Imbalan opsional
@@ -5393,7 +5438,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sentry.io`
+  - Kontak: [security@sentry.io](mailto:security@sentry.io)
   - Domain: `sentry.io`
   - Kanal: email
   - Platform pemantauan error untuk pengembang asal Amerika Serikat dengan halaman keamanan untuk laporan kerentanan.
@@ -5404,7 +5449,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@service-now.com`
+  - Kontak: [disclosure@service-now.com](mailto:disclosure@service-now.com)
   - Domain: `servicenow.com`
   - Kanal: email
   - Platform SaaS alur kerja perusahaan asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -5415,7 +5460,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugreport@sharktech.net`
+  - Kontak: [bugreport@sharktech.net](mailto:bugreport@sharktech.net)
   - Domain: `sharktech.net`
   - Kanal: email
   - Penyedia hosting dan infrastruktur cloud asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -5426,14 +5471,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@shiftcrypto.ch`
+  - Kontak: [security@shiftcrypto.ch](mailto:security@shiftcrypto.ch)
   - Domain: `shiftcrypto.ch`
   - Kanal: email
   - Produsen dompet perangkat keras Bitcoin asal Swiss dengan kebijakan bug bounty yang dipublikasikan.
 
   </details>
 
-- [Shout Me Crunch (country to verify)](https://www.shoutmecrunch.com/security-hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Shout Me Crunch (country to verify)](https://www.shoutmecrunch.com/security-hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5449,7 +5494,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sidefx.com`
+  - Kontak: [security@sidefx.com](mailto:security@sidefx.com)
   - Domain: `sidefx.com`
   - Kanal: email
   - Pengembang perangkat lunak animasi 3D asal Kanada dengan program pengungkapan yang bertanggung jawab; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -5460,7 +5505,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@signal.org`
+  - Kontak: [security@signal.org](mailto:security@signal.org)
   - Domain: `support.signal.org`
   - Kanal: email
   - Layanan pesan terenkripsi asal Amerika Serikat dengan basis kode sumber terbuka dan artikel pelaporan kerentanan.
@@ -5471,7 +5516,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@Signup.com`
+  - Kontak: [security@Signup.com](mailto:security@Signup.com)
   - Domain: `signup.com`
   - Kanal: email
   - Platform pendaftaran dan penjadwalan online asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -5482,7 +5527,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@simplerisk.com`
+  - Kontak: [security@simplerisk.com](mailto:security@simplerisk.com)
   - Domain: `simplerisk.com`
   - Kanal: email
   - Penyedia perangkat lunak manajemen risiko asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -5493,14 +5538,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@siteground.com`
+  - Kontak: [responsible-disclosure@siteground.com](mailto:responsible-disclosure@siteground.com)
   - Domain: `siteground.com`
   - Kanal: email
   - Berkantor pusat di Bulgaria, penyedia hosting web ini memiliki kebijakan pengungkapan kerentanan yang bertanggung jawab.
 
   </details>
 
-- [Sketch](https://www.sketch.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Sketch](https://www.sketch.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5518,18 +5563,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `infosec@skuid.com`
+  - Kontak: [infosec@skuid.com](mailto:infosec@skuid.com)
   - Domain: `skuidify.com`
   - Kanal: email
   - Platform aplikasi low-code asal Amerika Serikat dengan halaman keamanan untuk pelaporan kerentanan.
 
   </details>
 
-- [Smartling](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Smartling](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `itsec@smartling.com`
+  - Kontak: [itsec@smartling.com](mailto:itsec@smartling.com)
   - Imbalan: Bounty berbayar
   - Domain: `help.smartling.com`
   - Kanal: email
@@ -5537,7 +5582,7 @@
 
   </details>
 
-- [Smokescreen](https://www.smokescreen.io/responsible-disclosure-policy/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Smokescreen](https://www.smokescreen.io/responsible-disclosure-policy/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5549,11 +5594,11 @@
 
   </details>
 
-- [Snyk](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Snyk](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `report@snyk.io`
+  - Kontak: [report@snyk.io](mailto:report@snyk.io)
   - Imbalan: Bounty berbayar
   - Domain: `snyk.io`
   - Kanal: email
@@ -5565,7 +5610,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sociality.io`
+  - Kontak: [security@sociality.io](mailto:security@sociality.io)
   - Domain: `sociality.io`
   - Kanal: email
   - HQ: Turki. Platform manajemen media sosial SaaS dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
@@ -5576,7 +5621,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@solarwinds.com`
+  - Kontak: [security@solarwinds.com](mailto:security@solarwinds.com)
   - Bahasa: EN
   - Domain: `solarwinds.com`
   - Kanal: email, form
@@ -5584,7 +5629,7 @@
 
   </details>
 
-- [Soldera](https://www.soldera.org/terms/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Soldera](https://www.soldera.org/terms/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5602,7 +5647,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sonarsource.com`
+  - Kontak: [security@sonarsource.com](mailto:security@sonarsource.com)
   - Domain: `community.sonarsource.com`
   - Kanal: email
   - Kantor pusat di Swiss; perusahaan alat pengembang SonarSource dengan kebijakan pengungkapan kerentanan komunitas.
@@ -5633,7 +5678,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@splitwise.com`
+  - Kontak: [security@splitwise.com](mailto:security@splitwise.com)
   - Domain: `blog.splitwise.com`
   - Kanal: email
   - HQ: Amerika Serikat. Aplikasi berbagi pengeluaran konsumen dengan halaman pengungkapan bertanggung jawab.
@@ -5644,7 +5689,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.splunk.com/en_us/product-security/report.html
+  - [Pengajuan](https://www.splunk.com/en_us/product-security/report.html)
   - Imbalan: Imbalan opsional
   - Domain: `splunk.com`
   - Kanal: form
@@ -5652,11 +5697,11 @@
 
   </details>
 
-- [Spreaker](https://www.spreaker.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Spreaker](https://www.spreaker.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@spreaker.com`
+  - Kontak: [security@spreaker.com](mailto:security@spreaker.com)
   - Imbalan: Bounty berbayar
   - Domain: `spreaker.com`
   - Kanal: email
@@ -5674,7 +5719,7 @@
 
   </details>
 
-- [Staked](https://staked.us/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Staked](https://staked.us/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5689,18 +5734,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - security.txt: https://standup-and-prosper.com/.well-known/security.txt
+  - [security.txt](https://standup-and-prosper.com/.well-known/security.txt)
   - Domain: `standup-and-prosper.com`
   - Kanal: form, security_txt
   - Aplikasi SaaS standup asinkron dengan halaman pengungkapan dan security.txt. Tercatat di diodb sebagai perlindungan safe harbor sebagian (belum diverifikasi)
 
   </details>
 
-- [StarLeaf](https://www.starleaf.com/c/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [StarLeaf](https://www.starleaf.com/c/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@starleaf.com`
+  - Kontak: [bugbounty@starleaf.com](mailto:bugbounty@starleaf.com)
   - Imbalan: Bounty berbayar
   - Domain: `starleaf.com`
   - Kanal: email
@@ -5712,19 +5757,19 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@stremio.com`
+  - Kontak: [security@stremio.com](mailto:security@stremio.com)
   - Domain: `stremio.com`
   - Kanal: email
   - Aplikasi streaming media dengan berkas kebijakan keamanan yang dipublikasikan.
 
   </details>
 
-- [Substack](https://substack.com/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Substack](https://substack.com/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@substackinc.com`
-  - Hall of Fame: https://substack.com/hall-of-fame
+  - Kontak: [security@substackinc.com](mailto:security@substackinc.com)
+  - [Hall of Fame](https://substack.com/hall-of-fame)
   - Pengakuan: Hall of Fame
   - Domain: `substack.com`
   - Kanal: email
@@ -5736,7 +5781,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `secure@sugarcrm.com`
+  - Kontak: [secure@sugarcrm.com](mailto:secure@sugarcrm.com)
   - Domain: `support.sugarcrm.com`
   - Kanal: email
   - Vendor perangkat lunak CRM yang berbasis di Amerika Serikat dengan halaman program bug bounty.
@@ -5747,20 +5792,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@code42.com`
+  - Kontak: [security@code42.com](mailto:security@code42.com)
   - Domain: `support.code42.com`
   - Kanal: email
   - Artikel dukungan yang menjelaskan cara melaporkan kerentanan keamanan.
 
   </details>
 
-- [SUSE](https://www.suse.com/support/security/cvd-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [SUSE](https://www.suse.com/support/security/cvd-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@suse.com`
-  - security.txt: https://www.suse.com/.well-known/security.txt
-  - PGP: https://www.suse.com/support/security/contact/
+  - Kontak: [psirt@suse.com](mailto:psirt@suse.com)
+  - [security.txt](https://www.suse.com/.well-known/security.txt)
+  - [PGP](https://www.suse.com/support/security/contact/)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue criminal charges against you where you have complied with this policy."
   - Pengakuan: Ucapan terima kasih
@@ -5775,7 +5820,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security.alert@swift.com`
+  - Kontak: [security.alert@swift.com](mailto:security.alert@swift.com)
   - Domain: `swift.com`
   - Kanal: email
   - Koperasi pesan keuangan global yang berbasis di Belgia dengan halaman pelaporan masalah keamanan.
@@ -5786,7 +5831,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@swiftype.com`
+  - Kontak: [security@swiftype.com](mailto:security@swiftype.com)
   - Domain: `swiftype.com`
   - Kanal: email
   - Produk pencarian sebagai layanan milik Elastic yang berbasis di Amerika Serikat dengan halaman keamanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
@@ -5803,11 +5848,11 @@
 
   </details>
 
-- [szns](https://docs.szns.io/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [szns](https://docs.szns.io/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@szns.io`
+  - Kontak: [security@szns.io](mailto:security@szns.io)
   - Imbalan: Bounty berbayar
   - Domain: `docs.szns.io`
   - Kanal: email
@@ -5815,7 +5860,9 @@
 
   </details>
 
-- [T-Mobile US Bug Bounty](https://www.t-mobile.com/privacy-center/education/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-t"></a>
+
+- [T-Mobile US Bug Bounty](https://www.t-mobile.com/privacy-center/education/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5833,18 +5880,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.tapatalk.com/security.php
+  - [Pengajuan](https://www.tapatalk.com/security.php)
   - Domain: `tapatalk.com`
   - Kanal: form
   - Platform aplikasi forum global dengan halaman pelaporan insiden keamanan.
 
   </details>
 
-- [Tarsnap](https://www.tarsnap.com/bugbounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Tarsnap](https://www.tarsnap.com/bugbounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cperciva@tarsnap.com`
+  - Kontak: [cperciva@tarsnap.com](mailto:cperciva@tarsnap.com)
   - Imbalan: Bounty berbayar
   - Domain: `tarsnap.com`
   - Kanal: email
@@ -5856,7 +5903,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@tcl.com`
+  - Kontak: [security@tcl.com](mailto:security@tcl.com)
   - Bahasa: EN
   - Domain: `src.tcl.com`
   - Kanal: email
@@ -5864,7 +5911,7 @@
 
   </details>
 
-- [TD Bank Group](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [TD Bank Group](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5881,7 +5928,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vdp@tealium.com`
+  - Kontak: [vdp@tealium.com](mailto:vdp@tealium.com)
   - Domain: `tealium.com`
   - Kanal: email
   - Platform data pelanggan dengan halaman pengungkapan kerentanan khusus, tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -5898,7 +5945,7 @@
 
   </details>
 
-- [TECNO](https://security.tecno.com/dashboard) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [TECNO](https://security.tecno.com/dashboard) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5911,7 +5958,7 @@
 
   </details>
 
-- [Telefónica](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Telefónica](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5927,14 +5974,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnreport@tenable.com`
+  - Kontak: [vulnreport@tenable.com](mailto:vulnreport@tenable.com)
   - Domain: `tenable.com`
   - Kanal: email
   - Perusahaan keamanan siber dengan halaman pelaporan kerentanan.
 
   </details>
 
-- [Tencent Security Response Center (TSRC)](https://security.tencent.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [Tencent Security Response Center (TSRC)](https://security.tencent.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5952,7 +5999,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@termius.com`
+  - Kontak: [security@termius.com](mailto:security@termius.com)
   - Domain: `termius.com`
   - Kanal: email
   - Pengembang klien SSH dengan halaman pengungkapan yang bertanggung jawab.
@@ -5963,7 +6010,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.thexyz.com/account/submitticket.php?step=2&deptid=3&subject=Security%20Bug%20Report
+  - [Pengajuan](https://www.thexyz.com/account/submitticket.php?step=2&deptid=3&subject=Security%20Bug%20Report)
   - Domain: `thexyz.com`
   - Kanal: form
   - Penyedia email hosting privat dengan kebijakan keamanan khusus.
@@ -5974,14 +6021,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@tibco.com`
+  - Kontak: [security@tibco.com](mailto:security@tibco.com)
   - Domain: `tibco.com`
   - Kanal: email
   - HQ: Amerika Serikat. Perusahaan perangkat lunak enterprise dengan kebijakan pengungkapan kerentanan khusus.
 
   </details>
 
-- [TicketDaddy](https://ticketdaddy.io/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [TicketDaddy](https://ticketdaddy.io/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5999,7 +6046,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@tidelift.com`
+  - Kontak: [security@tidelift.com](mailto:security@tidelift.com)
   - Domain: `tidelift.com`
   - Kanal: email
   - HQ: Amerika Serikat. Perusahaan alat pengembang yang mendukung maintainer open source, dengan dokumentasi keamanan yang mencakup pelaporan kerentanan.
@@ -6010,7 +6057,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@tidio.net`
+  - Kontak: [support@tidio.net](mailto:support@tidio.net)
   - Domain: `tidio.com`
   - Kanal: email
   - Platform SaaS obrolan langsung dengan kebijakan keamanan.
@@ -6021,18 +6068,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@gotinder.com`
+  - Kontak: [security@gotinder.com](mailto:security@gotinder.com)
   - Domain: `gotinder.com`
   - Kanal: email
   - HQ: Amerika Serikat. Platform kencan global dengan halaman keamanan untuk melaporkan kerentanan.
 
   </details>
 
-- [Tiqets](https://www.tiqets.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Tiqets](https://www.tiqets.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@tiqets.com`
+  - Kontak: [responsible-disclosure@tiqets.com](mailto:responsible-disclosure@tiqets.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you follow the instructions below, we will not take any legal action against you regarding your report."
   - Bahasa: EN
@@ -6046,7 +6093,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@tokens.net`
+  - Kontak: [security@tokens.net](mailto:security@tokens.net)
   - Domain: `tokens.net`
   - Kanal: email
   - Bursa kripto dengan kebijakan keamanan yang dipublikasikan.
@@ -6057,14 +6104,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@topdesk.com`
+  - Kontak: [security@topdesk.com](mailto:security@topdesk.com)
   - Domain: `topdesk.com`
   - Kanal: email
   - HQ: Belanda. Vendor perangkat lunak manajemen layanan TI multinasional dengan halaman responsible disclosure.
 
   </details>
 
-- [TopX](https://topx.one/security/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [TopX](https://topx.one/security/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6079,11 +6126,11 @@
 
   </details>
 
-- [TradingView](https://www.tradingview.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [TradingView](https://www.tradingview.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@tradingview.com`
+  - Kontak: [security@tradingview.com](mailto:security@tradingview.com)
   - Imbalan: Bounty berbayar
   - Domain: `tradingview.com`
   - Kanal: email
@@ -6095,14 +6142,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@transloadit.com`
+  - Kontak: [support@transloadit.com](mailto:support@transloadit.com)
   - Domain: `transloadit.com`
   - Kanal: email
   - HQ: Jerman. Penyedia API pemrosesan file yang berbasis di Berlin dengan halaman keamanan khusus.
 
   </details>
 
-- [Traveloka VDP](https://www.traveloka.com/en-en/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Traveloka VDP](https://www.traveloka.com/en-en/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6118,14 +6165,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@trendmicro.com`
+  - Kontak: [security@trendmicro.com](mailto:security@trendmicro.com)
   - Domain: `success.trendmicro.com`
   - Kanal: email
   - HQ: Jepang. Vendor keamanan siber multinasional dengan halaman respons kerentanan khusus.
 
   </details>
 
-- [Trezor](https://trezor.io/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Trezor](https://trezor.io/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6140,7 +6187,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vdp@tricentis.com`
+  - Kontak: [vdp@tricentis.com](mailto:vdp@tricentis.com)
   - Bahasa: EN
   - Domain: `tricentis.com`
   - Kanal: email
@@ -6152,8 +6199,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `hello@trueproxies.com`
-  - security.txt: https://trueproxies.com/.well-known/security.txt
+  - Kontak: [hello@trueproxies.com](mailto:hello@trueproxies.com)
+  - [security.txt](https://trueproxies.com/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `trueproxies.com`
   - Kanal: email, security_txt
@@ -6161,7 +6208,7 @@
 
   </details>
 
-- [TryHackMe](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [TryHackMe](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6174,11 +6221,11 @@
 
   </details>
 
-- [Tumblr](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Tumblr](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.tumblr.com/support
+  - [Pengajuan](https://www.tumblr.com/support)
   - Imbalan: Bounty berbayar
   - Domain: `tumblr.com`
   - Kanal: form
@@ -6197,7 +6244,7 @@
 
   </details>
 
-- [Twin Health](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Twin Health](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6226,7 +6273,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@twizo.com`
+  - Kontak: [security@twizo.com](mailto:security@twizo.com)
   - Domain: `twizo.com`
   - Kanal: email
   - HQ: Singapura. Penyedia komunikasi cloud dan 2FA; terdaftar di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -6237,14 +6284,16 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@typeform.com`
+  - Kontak: [security@typeform.com](mailto:security@typeform.com)
   - Domain: `help.typeform.com`
   - Kanal: email
   - HQ: Spanyol. SaaS formulir online dengan panduan pelaporan kerentanan; terdaftar di diodb sebagai safe harbor parsial (belum diverifikasi)
 
   </details>
 
-- [UNDP Myanmar MSME eLearning (NGO)](https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+<a id="letter-u"></a>
+
+- [UNDP Myanmar MSME eLearning (NGO)](https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6258,7 +6307,7 @@
 
   </details>
 
-- [UNICEF Information Security Hall of Fame (NGO)](https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [UNICEF Information Security Hall of Fame (NGO)](https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6272,7 +6321,7 @@
 
   </details>
 
-- [United Airlines VDP](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [United Airlines VDP](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6286,7 +6335,7 @@
 
   </details>
 
-- [United Nations OICT](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [United Nations OICT](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6303,7 +6352,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@unity3d.com`
+  - Kontak: [security@unity3d.com](mailto:security@unity3d.com)
   - Domain: `unity3d.com`
   - Kanal: email
   - HQ: Amerika Serikat. Vendor game engine dan alat pengembang dengan halaman keamanan.
@@ -6314,7 +6363,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://unloq.io/contact
+  - [Pengajuan](https://unloq.io/contact)
   - Domain: `unloq.io`
   - Kanal: form
   - SaaS autentikasi tanpa kata sandi dengan halaman keamanan.
@@ -6325,18 +6374,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `team@upscope.com`
+  - Kontak: [team@upscope.com](mailto:team@upscope.com)
   - Domain: `upscope.io`
   - Kanal: email
   - SaaS berbagi layar dengan halaman bug bounty.
 
   </details>
 
-- [UsabilityHub](https://app.lyssna.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [UsabilityHub](https://app.lyssna.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@usabilityhub.com`
+  - Kontak: [security@usabilityhub.com](mailto:security@usabilityhub.com)
   - Imbalan: Bounty berbayar
   - Domain: `app.usabilityhub.com`
   - Kanal: email
@@ -6344,7 +6393,7 @@
 
   </details>
 
-- [Ushahidi](https://www.ushahidi.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Jangan mencari kerentanan di ushahidi.com atau properti Ushahidi lainnya; uji salinan yang Anda instal sendiri atau atur akses server staging dengan Ushahidi terlebih dahulu
+- [Ushahidi](https://www.ushahidi.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Jangan mencari kerentanan di ushahidi.com atau properti Ushahidi lainnya; uji salinan yang Anda instal sendiri atau atur akses server staging dengan Ushahidi terlebih dahulu
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6357,7 +6406,7 @@
 
   </details>
 
-- [UXCam](https://uxcam.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [UXCam](https://uxcam.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6372,11 +6421,13 @@
 
   </details>
 
+<a id="letter-v"></a>
+
 - [Veracode](https://www.veracode.com/legal-privacy/responsible-disclosure-policy)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-alerts@veracode.com`
+  - Kontak: [security-alerts@veracode.com](mailto:security-alerts@veracode.com)
   - Domain: `veracode.com`
   - Kanal: email
   - HQ: Amerika Serikat. Perusahaan keamanan aplikasi dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -6387,7 +6438,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@veriff.net`
+  - Kontak: [security@veriff.net](mailto:security@veriff.net)
   - Domain: `veriff.com`
   - Kanal: email
   - HQ: Estonia. Platform verifikasi identitas dengan halaman responsible disclosure.
@@ -6404,7 +6455,7 @@
 
   </details>
 
-- [Visa Vulnerability Disclosure Program](https://www.visa.com/en-us/company/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Visa Vulnerability Disclosure Program](https://www.visa.com/en-us/company/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6421,18 +6472,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@visier.com`
+  - Kontak: [security@visier.com](mailto:security@visier.com)
   - Domain: `trust.visier.com`
   - Kanal: email
   - Visier yang berbasis di Kanada menerbitkan kebijakan pengungkapan bertanggung jawab untuk platform analitik SDM berbasis cloudnya.
 
   </details>
 
-- [Visma](https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Visma](https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@visma.com`
+  - Kontak: [responsible-disclosure@visma.com](mailto:responsible-disclosure@visma.com)
   - Imbalan: Bounty berbayar
   - Domain: `visma.com`
   - Kanal: email
@@ -6444,7 +6495,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `maitlto:security@vista.co`
+  - Kontak: [maitlto:security@vista.co](mailto:maitlto:security@vista.co)
   - Domain: `vista.co`
   - Kanal: email
   - Perusahaan perangkat lunak manajemen bioskop asal Selandia Baru dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -6466,7 +6517,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@vmware.com`
+  - Kontak: [security@vmware.com](mailto:security@vmware.com)
   - Domain: `vmware.com`
   - Kanal: email
   - HQ: Amerika Serikat. Vendor perangkat lunak virtualisasi enterprise dengan kebijakan respons keamanan.
@@ -6477,8 +6528,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@vobesoft.com`
-  - Pengajuan: https://www.vobesoft.com/contact
+  - Kontak: [support@vobesoft.com](mailto:support@vobesoft.com)
+  - [Pengajuan](https://www.vobesoft.com/contact)
   - Bahasa: EN
   - Domain: `vobesoft.com`
   - Kanal: email, form
@@ -6486,11 +6537,11 @@
 
   </details>
 
-- [VPNArea](https://vpnarea.com/front/home/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [VPNArea](https://vpnarea.com/front/home/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@vpnarea.com`
+  - Kontak: [support@vpnarea.com](mailto:support@vpnarea.com)
   - Imbalan: Bounty berbayar
   - Domain: `vpnarea.com`
   - Kanal: email
@@ -6498,12 +6549,12 @@
 
   </details>
 
-- [VulnCheck](https://www.vulncheck.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [VulnCheck](https://www.vulncheck.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosures@vulncheck.com`
-  - Pengajuan: https://www.vulncheck.com/advisories/report
+  - Kontak: [disclosures@vulncheck.com](mailto:disclosures@vulncheck.com)
+  - [Pengajuan](https://www.vulncheck.com/advisories/report)
   - Pengakuan: Suvenir
   - Bahasa: EN
   - Domain: `vulncheck.com`
@@ -6512,11 +6563,11 @@
 
   </details>
 
-- [Vultr](https://www.vultr.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Vultr](https://www.vultr.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.vultr.com/bug-bounty/#report-issue
+  - [Pengajuan](https://www.vultr.com/bug-bounty/#report-issue)
   - Imbalan: Bounty berbayar
   - Domain: `vultr.com`
   - Kanal: form
@@ -6528,18 +6579,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@vyond.com`
+  - Kontak: [security@vyond.com](mailto:security@vyond.com)
   - Domain: `help.vyond.com`
   - Kanal: email
   - Perusahaan SaaS animasi asal Amerika Serikat yang pusat bantuannya menjelaskan cara melaporkan kerentanan keamanan.
 
   </details>
 
-- [WalletConnect](https://walletconnect.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-w"></a>
+
+- [WalletConnect](https://walletconnect.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@walletconnect.com`
+  - Kontak: [security@walletconnect.com](mailto:security@walletconnect.com)
   - Imbalan: Bounty berbayar
   - Domain: `walletconnect.com`
   - Kanal: email, security_txt
@@ -6547,7 +6600,7 @@
 
   </details>
 
-- [Walmart](https://corporate.walmart.com/article/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Walmart](https://corporate.walmart.com/article/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6565,18 +6618,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@wandera.com`
+  - Kontak: [disclosure@wandera.com](mailto:disclosure@wandera.com)
   - Domain: `wandera.com`
   - Kanal: email
   - Perusahaan SaaS keamanan seluler asal Britania Raya dengan halaman pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [WeKan](https://github.com/wekan/wekan/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [WeKan](https://github.com/wekan/wekan/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@wekan.fi`
+  - Kontak: [security@wekan.fi](mailto:security@wekan.fi)
   - Pengakuan: Kredit CVE, Hall of Fame, Ucapan terima kasih
   - Bahasa: EN
   - Kanal: email, portal
@@ -6584,7 +6637,7 @@
 
   </details>
 
-- [WHO](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [WHO](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6596,11 +6649,11 @@
 
   </details>
 
-- [Wickr](https://wickr.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Wickr](https://wickr.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@wickr.com`
+  - Kontak: [bugbounty@wickr.com](mailto:bugbounty@wickr.com)
   - Imbalan: Bounty berbayar
   - Domain: `wickr.com`
   - Kanal: email
@@ -6608,7 +6661,7 @@
 
   </details>
 
-- [Wikimedia Foundation](https://security.wikimedia.org/hall-of-fame/) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Wikimedia Foundation](https://security.wikimedia.org/hall-of-fame/) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6624,7 +6677,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerabilities@wisekey.com`
+  - Kontak: [vulnerabilities@wisekey.com](mailto:vulnerabilities@wisekey.com)
   - Domain: `wisekey.com`
   - Kanal: email
   - Perusahaan keamanan IoT asal Swiss dengan halaman pelaporan kerentanan.
@@ -6635,7 +6688,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@woodpecker.co`
+  - Kontak: [support@woodpecker.co](mailto:support@woodpecker.co)
   - Domain: `woodpecker.co`
   - Kanal: email
   - Woodpecker adalah penyedia SaaS otomasi email yang memiliki program pengungkapan kerentanan khusus.
@@ -6646,14 +6699,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@wordfence.com`
+  - Kontak: [security@wordfence.com](mailto:security@wordfence.com)
   - Domain: `wordfence.com`
   - Kanal: email
   - Wordfence adalah perusahaan keamanan WordPress yang menerbitkan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [Wordfence Intelligence](https://www.wordfence.com/threat-intel/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Wordfence Intelligence](https://www.wordfence.com/threat-intel/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6668,19 +6721,19 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@workmarket.com`
+  - Kontak: [security@workmarket.com](mailto:security@workmarket.com)
   - Domain: `workmarket.com`
   - Kanal: email
   - Workmarket adalah platform SaaS manajemen tenaga kerja yang menyediakan halaman kontak keamanan.
 
   </details>
 
-- [Worldline](https://worldline.com/en/home/responsible-disclosure-program.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Worldline](https://worldline.com/en/home/responsible-disclosure-program.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@worldline.com`
-  - Hall of Fame: https://worldline.com/en/home/responsible-disclosure-program/hall-of-fame.html
+  - Kontak: [security@worldline.com](mailto:security@worldline.com)
+  - [Hall of Fame](https://worldline.com/en/home/responsible-disclosure-program/hall-of-fame.html)
   - Pengakuan: Hall of Fame
   - Domain: `worldline.com`
   - Kanal: email
@@ -6688,7 +6741,9 @@
 
   </details>
 
-- [Xoxoday](https://www.empuls.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-x"></a>
+
+- [Xoxoday](https://www.empuls.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6703,7 +6758,9 @@
 
   </details>
 
-- [Yandex](https://yandex.com/bugbounty/report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-y"></a>
+
+- [Yandex](https://yandex.com/bugbounty/report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6718,18 +6775,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@yesware.com`
+  - Kontak: [security@yesware.com](mailto:security@yesware.com)
   - Domain: `yesware.com`
   - Kanal: email
   - Yesware adalah penyedia SaaS keterlibatan penjualan dengan halaman pelaporan keamanan; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
 
   </details>
 
-- [Zaful](https://www.zaful.com/report-security-issues) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-z"></a>
+
+- [Zaful](https://www.zaful.com/report-security-issues) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.zaful.com/security/src/vul_report_add
+  - [Pengajuan](https://www.zaful.com/security/src/vul_report_add)
   - Imbalan: Bounty berbayar
   - Domain: `zaful.com`
   - Kanal: form
@@ -6737,11 +6796,11 @@
 
   </details>
 
-- [Zapier](https://zapier.com/engineering/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zapier](https://zapier.com/engineering/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@zapier.com`
+  - Kontak: [security@zapier.com](mailto:security@zapier.com)
   - Imbalan: Bounty berbayar
   - Domain: `zapier.com`
   - Kanal: email
@@ -6753,7 +6812,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@zeta.in`
+  - Kontak: [security@zeta.in](mailto:security@zeta.in)
   - Domain: `zeta.tech`
   - Kanal: email
   - Zeta adalah penyedia SaaS teknologi perbankan dan fintech dengan halaman pengungkapan keamanan.
@@ -6764,19 +6823,19 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@zetetic.net`
+  - Kontak: [support@zetetic.net](mailto:support@zetetic.net)
   - Domain: `zetetic.net`
   - Kanal: email
   - Zetetic adalah pengembang perangkat lunak keamanan yang dikenal dengan SQLCipher dan memiliki halaman kontak keamanan.
 
   </details>
 
-- [Zivver](https://security.zivver.com/p/Policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Zivver](https://security.zivver.com/p/Policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://security.zivver.com/p/Send-a-report
-  - security.txt: https://zivver.com/.well-known/security.txt
+  - [Pengajuan](https://security.zivver.com/p/Send-a-report)
+  - [security.txt](https://zivver.com/.well-known/security.txt)
   - Pengakuan: Suvenir
   - Bahasa: EN
   - Domain: `security.zivver.com`
@@ -6785,12 +6844,12 @@
 
   </details>
 
-- [zkSync](https://docs.zksync.io/zksync-protocol/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [zkSync](https://docs.zksync.io/zksync-protocol/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@zksync.io`
-  - PGP: https://zksync.io/dev/bug-bounty.html#pgp-key
+  - Kontak: [security@zksync.io](mailto:security@zksync.io)
+  - [PGP](https://zksync.io/dev/bug-bounty.html#pgp-key)
   - Imbalan: Bounty berbayar
   - Domain: `zksync.io`
   - Kanal: email
@@ -6798,11 +6857,11 @@
 
   </details>
 
-- [Zoho](https://bugbounty.zoho.com/bb/info#guide) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zoho](https://bugbounty.zoho.com/bb/info#guide) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://bugbounty.zoho.com/submit
+  - [Pengajuan](https://bugbounty.zoho.com/submit)
   - Imbalan: Bounty berbayar
   - Domain: `bugbounty.zoho.com`
   - Kanal: form
@@ -6810,11 +6869,11 @@
 
   </details>
 
-- [Zoom](https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zoom](https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@zoom.us`
+  - Kontak: [security@zoom.us](mailto:security@zoom.us)
   - Imbalan: Bounty berbayar
   - Domain: `zoom.us`
   - Kanal: email
@@ -6826,7 +6885,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://developers.paymentsos.com/docs/disclosure-policy.html
+  - [Pengajuan](https://developers.paymentsos.com/docs/disclosure-policy.html)
   - Domain: `developers.paymentsos.com`
   - Kanal: form
   - Zooz adalah penyedia teknologi pembayaran di bawah PayU dengan kebijakan pengungkapan yang dipublikasikan.
@@ -6837,14 +6896,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.zscaler.com/vulnerability-disclosure-form
+  - [Pengajuan](https://www.zscaler.com/vulnerability-disclosure-form)
   - Domain: `zscaler.com`
   - Kanal: form
   - Zscaler adalah perusahaan keamanan cloud dengan program pengungkapan kerentanan.
 
   </details>
 
-- [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6873,18 +6932,18 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Airtel Africa (pan-African)](https://www.airtel.co.tz/tz/personal/online-safety) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Airtel Africa (pan-African)](https://www.airtel.co.tz/tz/personal/online-safety) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@africa.airtel.com`
+  - Kontak: [security@africa.airtel.com](mailto:security@africa.airtel.com)
   - Bahasa: EN
   - Domain: `airtel.co.tz`
   - Kanal: email
   - Responsible disclosure ke security@africa.airtel.com.
 
   </details>
-- [Arrival](https://arrival.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Arrival](https://arrival.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6893,34 +6952,34 @@
   - Pasif: halaman keamanan lama (arrival.com/legal/security) tidak lagi mengarah ke kebijakan disclosure (error origin, lalu halaman utama generik, dicek 2026-12-10). Tidak ada kanal pelaporan aktif atau undangan pengujian yang dapat diverifikasi; jangan melakukan pengujian.
 
   </details>
-- [ASML](https://asml.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ASML](https://asml.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `information.security@asml.com`
+  - Kontak: [information.security@asml.com](mailto:information.security@asml.com)
   - Bahasa: EN
   - Domain: `asml.com`
   - Kanal: email, security_txt
   - security.txt mencantumkan kontak keamanan informasi ASML; tidak ada halaman kebijakan publik terpisah yang dipublikasikan di sana.
 
   </details>
-- [Barclays](https://www.barclays.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Barclays](https://www.barclays.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `internetsecurity@barclays.com`
+  - Kontak: [internetsecurity@barclays.com](mailto:internetsecurity@barclays.com)
   - Bahasa: EN
   - Domain: `barclays.com`
   - Kanal: email, portal, security_txt
   - security.txt mencantumkan portal pengungkapan bertanggung jawab Barclays dan alamat email keamanan internet.
 
   </details>
-- [BookStack](https://codeberg.org/bookstack/bookstack/releases) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [BookStack](https://codeberg.org/bookstack/bookstack/releases) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://codeberg.org/bookstack/bookstack/src/branch/development/.forgejo/SECURITY.md
-  - Pengajuan: https://www.bookstackapp.com/#contact
+  - [Kebijakan](https://codeberg.org/bookstack/bookstack/src/branch/development/.forgejo/SECURITY.md)
+  - [Pengajuan](https://www.bookstackapp.com/#contact)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `codeberg.org`
@@ -6928,19 +6987,19 @@
   - Kontak pelaporan pasif: SECURITY.md proyek hanya meminta penemu menghubungi pengembang utama lewat email dengan detail reproduksi. Tidak ada undangan pengujian, ruang lingkup, atau safe harbor yang diterbitkan; uji hanya instalasi Anda sendiri.
 
   </details>
-- [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@databricks.com`
-  - PGP: https://www.databricks.com/.well-known/pgp-key.txt
+  - Kontak: [security@databricks.com](mailto:security@databricks.com)
+  - [PGP](https://www.databricks.com/.well-known/pgp-key.txt)
   - Bahasa: EN
   - Domain: `databricks.com`
   - Kanal: email, security_txt
   - Kontak di security.txt adalah email keamanan Databricks; kebijakan yang tercantum adalah trust center umum.
 
   </details>
-- [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6951,13 +7010,13 @@
   - Peneliti keamanan/privacy mengirim email; konfirmasi otomatis; HQ UEA (Dubai)
 
   </details>
-- [Equinor CSIRT](https://www.equinor.com/about-us/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Equinor CSIRT](https://www.equinor.com/about-us/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@equinor.com`
-  - security.txt: https://www.equinor.com/.well-known/security.txt
-  - PGP: https://cdn.equinor.com/files/h61q9gi9/global/93bab8605ac16b2a19e25b2bb796c0c8afafcc67.asc?equinor-csirt.pub.asc
+  - Kontak: [csirt@equinor.com](mailto:csirt@equinor.com)
+  - [security.txt](https://www.equinor.com/.well-known/security.txt)
+  - [PGP](https://cdn.equinor.com/files/h61q9gi9/global/93bab8605ac16b2a19e25b2bb796c0c8afafcc67.asc?equinor-csirt.pub.asc)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not take legal action towards those who discover and report security vulnerabilities in accordance with this Responsible Disclosure Policy."
   - Bahasa: EN
@@ -6966,91 +7025,91 @@
   - Pelapor tidak boleh memanfaatkan kerentanan atau mengungkapkannya kepada pihak lain sebelum diperbaiki.
 
   </details>
-- [Expedia Group](https://www.expedia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Expedia Group](https://www.expedia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `RespDisc@expedia.com`
+  - Kontak: [RespDisc@expedia.com](mailto:RespDisc@expedia.com)
   - Bahasa: EN
   - Domain: `expedia.com`
   - Kanal: email, security_txt
   - security.txt memberikan email pengungkapan bertanggung jawab; baris Policy mengarah ke halaman privasi, bukan kebijakan keamanan.
 
   </details>
-- [Hetzner](https://www.hetzner.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Hetzner](https://www.hetzner.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@hetzner.com`
-  - PGP: https://hetzner.com/pgp-key.txt
+  - Kontak: [security@hetzner.com](mailto:security@hetzner.com)
+  - [PGP](https://hetzner.com/pgp-key.txt)
   - Bahasa: EN
   - Domain: `hetzner.com`
   - Kanal: email, security_txt
   - security.txt mencantumkan alamat email keamanan dan kunci PGP untuk laporan terenkripsi.
 
   </details>
-- [HSBC](https://www.hsbc.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [HSBC](https://www.hsbc.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@hsbc.com`
+  - Kontak: [responsible-disclosure@hsbc.com](mailto:responsible-disclosure@hsbc.com)
   - Bahasa: EN/PL/ZH/ES
   - Domain: `hsbc.com`
   - Kanal: email, security_txt
   - Hanya security.txt yang dipublikasikan di domain HSBC; isinya tautan engagement VDP Bugcrowd dan email responsible-disclosure. Kebijakan platform tidak dibaca.
 
   </details>
-- [Infineon PSIRT](https://infineon.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Infineon PSIRT](https://infineon.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `PSIRT@infineon.com`
+  - Kontak: [PSIRT@infineon.com](mailto:PSIRT@infineon.com)
   - Bahasa: EN
   - Domain: `infineon.com`
   - Kanal: email, security_txt
   - Menangani masalah produk; CERT@infineon.com menangani sistem yang terpapar internet, sistem TI, perangkat jaringan dan endpoint HTTP.
 
   </details>
-- [Kia](https://kia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kia](https://kia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `HAEE_Security@hyundai-autoever.eu`
+  - Kontak: [HAEE_Security@hyundai-autoever.eu](mailto:HAEE_Security@hyundai-autoever.eu)
   - Bahasa: EN/DE
   - Domain: `kia.com`
   - Kanal: email, security_txt
   - Kontak security.txt dioperasikan oleh Hyundai AutoEver Europe.
 
   </details>
-- [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@dlh.de`
-  - security.txt: https://www.lufthansa.com/.well-known/security.txt
+  - Kontak: [cert@dlh.de](mailto:cert@dlh.de)
+  - [security.txt](https://www.lufthansa.com/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `lufthansa.com`, `lufthansagroup.com`
   - Kanal: email, security_txt
   - Halaman keamanan siber Lufthansa Group adalah saluran kontak untuk kekhawatiran phishing dan integritas akun melalui cert@dlh.de; otorisasi pengujian tidak dinyatakan.
 
   </details>
-- [Maersk](https://www.maersk.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Maersk](https://www.maersk.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `soc@maersk.com`
+  - Kontak: [soc@maersk.com](mailto:soc@maersk.com)
   - Bahasa: EN
   - Domain: `maersk.com`
   - Kanal: email, security_txt
   - security.txt mengarahkan laporan keamanan ke pusat operasi keamanan Maersk melalui email.
 
   </details>
-- [Mitsubishi Electric PSIRT](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Mitsubishi Electric PSIRT](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - security.txt: https://www.mitsubishielectric.com/.well-known/security.txt
-  - PGP: https://www.mitsubishielectric.com/psirt/pgp/index.html
+  - [security.txt](https://www.mitsubishielectric.com/.well-known/security.txt)
+  - [PGP](https://www.mitsubishielectric.com/psirt/pgp/index.html)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN/JA
   - Domain: `mitsubishielectric.com`
@@ -7058,7 +7117,7 @@
   - Laporan diterima melalui formulir web dan dijawab dalam lima hari kerja. Mitsubishi Electric adalah CNA dan memberikan ID CVE; kontributor diakui dalam advisory setelah kesepakatan.
 
   </details>
-- [Morgan Stanley](https://www.morganstanley.com/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Morgan Stanley](https://www.morganstanley.com/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7068,29 +7127,29 @@
   - Program pengungkapan bertanggung jawab dikelola oleh vendor pihak ketiga. Morgan Stanley tidak melepaskan hak atau klaim apa pun atas aktivitas yang melanggar hukum atau dapat ditafsirkan demikian.
 
   </details>
-- [Orange CERT-CC (pan-African)](https://www.orange.com/en/cert-orange) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Orange CERT-CC (pan-African)](https://www.orange.com/en/cert-orange) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert.cc@orange.com`
+  - Kontak: [cert.cc@orange.com](mailto:cert.cc@orange.com)
   - Bahasa: EN
   - Domain: `orange.com`
   - Kanal: email
   - Umpan balik dalam waktu wajar; verifikasi detail kontak langsung di browser (proteksi bot menghalangi pemeriksaan otomatis)
 
   </details>
-- [SentinelOne](https://www.sentinelone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SentinelOne](https://www.sentinelone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sentinelone.com`
+  - Kontak: [security@sentinelone.com](mailto:security@sentinelone.com)
   - Bahasa: EN
   - Domain: `sentinelone.com`
   - Kanal: email, security_txt
   - security.txt memberikan email keamanan dan mengarah ke halaman bug bounty, yang tidak dapat dibaca saat diperiksa.
 
   </details>
-- [Singapore Airlines](https://www.singaporeair.com/feedback-form/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Singapore Airlines](https://www.singaporeair.com/feedback-form/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7101,25 +7160,25 @@
   - Halaman keamanan menunjuk formulir umpan balik untuk laporan kerentanan; HQ Singapura.
 
   </details>
-- [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@ti.com`
-  - security.txt: https://www.ti.com/.well-known/security.txt
-  - PGP: https://www.ti.com/lit/zip/sszo046
+  - Kontak: [psirt@ti.com](mailto:psirt@ti.com)
+  - [security.txt](https://www.ti.com/.well-known/security.txt)
+  - [PGP](https://www.ti.com/lit/zip/sszo046)
   - Bahasa: EN
   - Domain: `ti.com`
   - Kanal: email, portal, security_txt
   - Laporan melalui portal advisory keamanan produk yang memerlukan login, dengan psirt@ti.com sebagai cadangan. TI PSIRT mengikuti kebijakan penanganan bertanggung jawab berdasarkan panduan CVD CERT.
 
   </details>
-- [TotalEnergies CERT](https://vdp.totalenergies.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [TotalEnergies CERT](https://vdp.totalenergies.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://totalenergies.com/sites/g/files/nytnzq121/files/documents/2021-06/Responsible_Disclosure_Policy_EN.pdf
-  - security.txt: https://totalenergies.com/.well-known/security.txt
+  - [Kebijakan](https://totalenergies.com/sites/g/files/nytnzq121/files/documents/2021-06/Responsible_Disclosure_Policy_EN.pdf)
+  - [security.txt](https://totalenergies.com/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "TotalEnergies will not take any legal action against persons who act in good faith, in accordance with the instructions and guidelines outlined in this Responsible Disclosure Policy and the applicable laws."
   - Imbalan: Imbalan opsional (Tidak ada kompensasi yang wajib diberikan; TotalEnergies dapat memberikan gratifikasi yang wajar secara luar biasa.)
@@ -7129,7 +7188,7 @@
   - Ini bukan bug bounty dan publik tidak didorong atau diizinkan untuk secara aktif mencari kerentanan; laporan untuk temuan yang tidak sengaja dan harus dalam bahasa Inggris atau Prancis.
 
   </details>
-- [Verizon](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Verizon](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7139,18 +7198,18 @@
   - Kanal pasif: laporan diterima tetapi pengujian tidak diizinkan; ada halaman CVE; HQ AS (New York/Basking Ridge)
 
   </details>
-- [Volkswagen Group](https://www.volkswagen-group.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Volkswagen Group](https://www.volkswagen-group.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert-vw@volkswagen.de`
+  - Kontak: [cert-vw@volkswagen.de](mailto:cert-vw@volkswagen.de)
   - Bahasa: EN/DE
   - Domain: `volkswagen-group.com`, `volkswagen.de`
   - Kanal: email, security_txt
   - Laporan terkait mobil dikirim ke vulnerability@volkswagen.de; laporan lain ke cert-vw@volkswagen.de. Sidik jari PGP dipublikasikan di security.txt.
 
   </details>
-- [WACREN CSIRT (West Africa)](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [WACREN CSIRT (West Africa)](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7167,11 +7226,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [UWI Cave Hill (Caribbean)](https://www.cavehill.uwi.edu/cits/information-security/home/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UWI Cave Hill (Caribbean)](https://www.cavehill.uwi.edu/cits/information-security/home/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `webmaster@uwi.edu`
+  - Kontak: [webmaster@uwi.edu](mailto:webmaster@uwi.edu)
   - Bahasa: EN
   - Domain: `cavehill.uwi.edu`
   - Kanal: email
@@ -7185,7 +7244,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.3gpp.org/coordinated-vulnerability-disclosure-cvd-submission
+  - [Pengajuan](https://www.3gpp.org/coordinated-vulnerability-disclosure-cvd-submission)
   - Domain: `3gpp.org`
   - Kanal: form
   - Badan standar telekomunikasi internasional yang menerbitkan proses pengungkapan kerentanan terkoordinasi.
@@ -7196,7 +7255,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@aircrack-ng.org`
+  - Kontak: [security@aircrack-ng.org](mailto:security@aircrack-ng.org)
   - Domain: `aircrack-ng.org`
   - Kanal: email
   - Proyek keamanan Wi-Fi open-source dengan halaman keamanan.
@@ -7207,18 +7266,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@amara.org`
+  - Kontak: [security@amara.org](mailto:security@amara.org)
   - Domain: `amara.org`
   - Kanal: email
   - Platform subtitling sumber terbuka nirlaba dengan halaman keamanan.
 
   </details>
 
-- [Apache](https://www.apache.org/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Apache](https://www.apache.org/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@apache.org`
+  - Kontak: [security@apache.org](mailto:security@apache.org)
   - Imbalan: Bounty berbayar
   - Domain: `apache.org`
   - Kanal: email
@@ -7230,18 +7289,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@appsmith.com`
+  - Kontak: [security@appsmith.com](mailto:security@appsmith.com)
   - Domain: `docs.appsmith.com`
   - Kanal: email
   - Platform low-code open source yang berkantor pusat di San Francisco, California, dengan halaman keamanan produk.
 
   </details>
 
-- [Aragon](https://blog.aragon.org/aragon-network-bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Aragon](https://blog.aragon.org/aragon-network-bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@aragon.one`
+  - Kontak: [security@aragon.one](mailto:security@aragon.one)
   - Imbalan: Bounty berbayar
   - Domain: `blog.aragon.org`
   - Kanal: email
@@ -7249,11 +7308,11 @@
 
   </details>
 
-- [Asterisk](https://wiki.asterisk.org/wiki/display/AST/Asterisk+Bug+Bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Asterisk](https://wiki.asterisk.org/wiki/display/AST/Asterisk+Bug+Bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: http://lists.digium.com/mailman/listinfo/asterisk-dev
+  - [Pengajuan](http://lists.digium.com/mailman/listinfo/asterisk-dev)
   - Imbalan: Bounty berbayar
   - Domain: `wiki.asterisk.org`
   - Kanal: form
@@ -7261,11 +7320,11 @@
 
   </details>
 
-- [Augur](https://www.augur.net/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Augur](https://www.augur.net/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bounty@augur.net`
+  - Kontak: [bounty@augur.net](mailto:bounty@augur.net)
   - Imbalan: Bounty berbayar
   - Domain: `augur.net`
   - Kanal: email
@@ -7277,18 +7336,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@chocolatey.io`
+  - Kontak: [security@chocolatey.io](mailto:security@chocolatey.io)
   - Domain: `chocolatey.org`
   - Kanal: email
   - Chocolatey adalah manajer paket Windows sumber terbuka dengan halaman pengungkapan keamanan.
 
   </details>
 
-- [Commonsware](https://commonsware.com/bounty.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Commonsware](https://commonsware.com/bounty.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ummmmm-hi@commonsware.com`
+  - Kontak: [ummmmm-hi@commonsware.com](mailto:ummmmm-hi@commonsware.com)
   - Pengakuan: Suvenir
   - Domain: `commonsware.com`
   - Kanal: email
@@ -7300,7 +7359,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@concrete5.org`
+  - Kontak: [security@concrete5.org](mailto:security@concrete5.org)
   - Domain: `concrete5.org`
   - Kanal: email
   - Concrete5 adalah CMS sumber terbuka dengan halaman keamanan pengembang.
@@ -7311,7 +7370,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@coreos.com`
+  - Kontak: [security@coreos.com](mailto:security@coreos.com)
   - Domain: `coreos.com`
   - Kanal: email
   - CoreOS adalah proyek Linux kontainer sumber terbuka dengan halaman pengungkapan keamanan.
@@ -7322,8 +7381,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@count.ly`
-  - security.txt: https://count.ly/.well-known/security.txt
+  - Kontak: [security@count.ly](mailto:security@count.ly)
+  - [security.txt](https://count.ly/.well-known/security.txt)
   - Domain: `count.ly`
   - Kanal: email, security_txt
   - Countly adalah platform analitik sumber terbuka asal Inggris dengan saluran pengungkapan security.txt.
@@ -7334,7 +7393,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.debian.org/Bugs/
+  - [Pengajuan](https://www.debian.org/Bugs/)
   - Domain: `debian.org`
   - Kanal: form
   - Debian adalah proyek sumber terbuka yang tim keamanannya menangani laporan kerentanan melalui pelacak bug.
@@ -7345,7 +7404,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@drupal.org`
+  - Kontak: [security@drupal.org](mailto:security@drupal.org)
   - Domain: `drupal.org`
   - Kanal: email
   - Drupal adalah proyek manajemen konten sumber terbuka dengan proses pengungkapan dari tim keamanan.
@@ -7356,7 +7415,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@eclipse.org`
+  - Kontak: [security@eclipse.org](mailto:security@eclipse.org)
   - Domain: `eclipse.org`
   - Kanal: email
   - Eclipse adalah yayasan perangkat lunak sumber terbuka dengan halaman pengungkapan keamanan.
@@ -7367,19 +7426,19 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@emberjs.com`
-  - PGP: https://emberjs.com/security/public-key.txt
+  - Kontak: [security@emberjs.com](mailto:security@emberjs.com)
+  - [PGP](https://emberjs.com/security/public-key.txt)
   - Domain: `emberjs.com`
   - Kanal: email
   - Ember.js adalah framework JavaScript open source yang menerbitkan kebijakan keamanan dan kunci PGP publik.
 
   </details>
 
-- [ENS](https://docs.ens.domains/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [ENS](https://docs.ens.domains/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugs@ens.domains`
+  - Kontak: [bugs@ens.domains](mailto:bugs@ens.domains)
   - Imbalan: Bounty berbayar
   - Domain: `docs.ens.domains`
   - Kanal: email
@@ -7387,13 +7446,13 @@
 
   </details>
 
-- [Ethereum Foundation](https://bounty.ethereum.org/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Ethereum Foundation](https://bounty.ethereum.org/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ethereum.org`
-  - security.txt: https://ethereum.org/.well-known/security.txt
-  - PGP: https://ethereum.org/security_at_ethereum.org.asc
+  - Kontak: [security@ethereum.org](mailto:security@ethereum.org)
+  - [security.txt](https://ethereum.org/.well-known/security.txt)
+  - [PGP](https://ethereum.org/security_at_ethereum.org.asc)
   - Pengakuan: Hall of Fame
   - Imbalan: Bounty berbayar
   - Bahasa: EN
@@ -7407,18 +7466,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ffmpeg-security@ffmpeg.org`
+  - Kontak: [ffmpeg-security@ffmpeg.org](mailto:ffmpeg-security@ffmpeg.org)
   - Domain: `ffmpeg.org`
   - Kanal: email
   - FFmpeg, proyek multimedia sumber terbuka, menerbitkan kebijakan keamanan dan pengungkapan.
 
   </details>
 
-- [Filecoin](https://security.filecoin.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Filecoin](https://security.filecoin.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@filecoin.org`
+  - Kontak: [security@filecoin.org](mailto:security@filecoin.org)
   - Imbalan: Bounty berbayar
   - Domain: `security.filecoin.io`
   - Kanal: email
@@ -7430,7 +7489,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@flowcrypt.com`
+  - Kontak: [security@flowcrypt.com](mailto:security@flowcrypt.com)
   - Domain: `flowcrypt.com`
   - Kanal: email
   - Proyek enkripsi email sumber terbuka dengan kebijakan bug bounty yang terdokumentasi.
@@ -7441,18 +7500,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@free.law`
+  - Kontak: [security@free.law](mailto:security@free.law)
   - Domain: `free.law`
   - Kanal: email
   - HQ: United States. Free Law Project adalah inisiatif data hukum terbuka nirlaba; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
   </details>
 
-- [Ghostscript](https://artifex.com/developers-bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ghostscript](https://artifex.com/developers-bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://artifex.com/legal/security/
+  - [Pengajuan](https://artifex.com/legal/security/)
   - Imbalan: Bounty berbayar
   - Domain: `ghostscript.com`
   - Kanal: form
@@ -7460,11 +7519,11 @@
 
   </details>
 
-- [Gitcoin](https://support.gitcoin.co/gitcoin-knowledge-base/misc/gitcoin-security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Gitcoin](https://support.gitcoin.co/gitcoin-knowledge-base/misc/gitcoin-security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `engineering@gitcoin.co`
+  - Kontak: [engineering@gitcoin.co](mailto:engineering@gitcoin.co)
   - Imbalan: Bounty berbayar
   - Domain: `docs.gitcoin.co`
   - Kanal: email
@@ -7472,11 +7531,11 @@
 
   </details>
 
-- [Idena](https://www.idena.io/contribute#contribute-3-1) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Idena](https://www.idena.io/contribute#contribute-3-1) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@idena.io`
+  - Kontak: [info@idena.io](mailto:info@idena.io)
   - Imbalan: Bounty berbayar
   - Domain: `idena.io`
   - Kanal: email
@@ -7488,7 +7547,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://issues.jenkins.io/browse/SECURITY
+  - [Pengajuan](https://issues.jenkins.io/browse/SECURITY)
   - Domain: `jenkins.io`
   - Kanal: form
   - Jenkins adalah proyek otomasi sumber terbuka dengan panduan pelaporan keamanan yang terdokumentasi.
@@ -7499,7 +7558,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@joomla.org`
+  - Kontak: [security@joomla.org](mailto:security@joomla.org)
   - Domain: `developer.joomla.org`
   - Kanal: email
   - Proyek open-source Joomla dengan halaman kebijakan keamanan.
@@ -7510,7 +7569,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@jruby.org`
+  - Kontak: [security@jruby.org](mailto:security@jruby.org)
   - Domain: `jruby.org`
   - Kanal: email
   - JRuby adalah implementasi Ruby sumber terbuka dengan halaman pengungkapan keamanan.
@@ -7521,7 +7580,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-report@web3.foundation`
+  - Kontak: [security-report@web3.foundation](mailto:security-report@web3.foundation)
   - Domain: `guide.kusama.network`
   - Kanal: email
   - Kusama adalah proyek blockchain sumber terbuka dengan panduan bug bounty yang dipublikasikan.
@@ -7532,7 +7591,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@leantime.io`
+  - Kontak: [security@leantime.io](mailto:security@leantime.io)
   - Domain: `leantime.io`
   - Kanal: email
   - Alat manajemen proyek sumber terbuka; terdaftar di diodb sebagai partial safe harbor (belum diverifikasi)
@@ -7543,7 +7602,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@lichess.org`
+  - Kontak: [contact@lichess.org](mailto:contact@lichess.org)
   - Domain: `lichess.org`
   - Kanal: email
   - Platform catur sumber terbuka yang halaman kontaknya memuat panduan pelaporan keamanan.
@@ -7554,18 +7613,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@mariadb.com`
+  - Kontak: [security@mariadb.com](mailto:security@mariadb.com)
   - Domain: `mariadb.com`
   - Kanal: email
   - MariaDB adalah proyek basis data open source dengan halaman pelaporan keamanan. Terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)
 
   </details>
 
-- [MuJS](https://mujs.com/security.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [MuJS](https://mujs.com/security.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://bugs.ghostscript.com/enter_bug.cgi?product=Security%20-%20MuPDF%2FMuJS
+  - [Pengajuan](https://bugs.ghostscript.com/enter_bug.cgi?product=Security%20-%20MuPDF%2FMuJS)
   - Imbalan: Bounty berbayar
   - Domain: `mujs.com`
   - Kanal: form
@@ -7573,11 +7632,11 @@
 
   </details>
 
-- [Multichain](https://docs.multichain.org/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Multichain](https://docs.multichain.org/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@multichain.org`
+  - Kontak: [security@multichain.org](mailto:security@multichain.org)
   - Imbalan: Bounty berbayar
   - Domain: `docs.multichain.org`
   - Kanal: email
@@ -7589,7 +7648,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://community.mybb.com/forum-135.html
+  - [Pengajuan](https://community.mybb.com/forum-135.html)
   - Domain: `mybb.com`
   - Kanal: form
   - Proyek perangkat lunak forum sumber terbuka dengan halaman keamanan khusus untuk laporan kerentanan.
@@ -7600,7 +7659,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@namazu.org`
+  - Kontak: [security@namazu.org](mailto:security@namazu.org)
   - Domain: `namazu.org`
   - Kanal: email
   - Namazu adalah mesin pencari teks lengkap sumber terbuka yang menerbitkan halaman pelaporan keamanan.
@@ -7611,18 +7670,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@navcoin.org`
+  - Kontak: [disclosure@navcoin.org](mailto:disclosure@navcoin.org)
   - Domain: `navcoin.org`
   - Kanal: email
   - Navcoin adalah proyek mata uang kripto sumber terbuka dengan halaman pengungkapan kerentanan.
 
   </details>
 
-- [Nginx](https://nginx.org/en/security_advisories.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Nginx](https://nginx.org/en/security_advisories.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-alert@nginx.org`
+  - Kontak: [security-alert@nginx.org](mailto:security-alert@nginx.org)
   - Imbalan: Bounty berbayar
   - Domain: `nginx.org`
   - Kanal: email
@@ -7634,7 +7693,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@nodejs.org`
+  - Kontak: [security@nodejs.org](mailto:security@nodejs.org)
   - Domain: `nodejs.org`
   - Kanal: email
   - Proyek runtime Node.js sumber terbuka dengan halaman kebijakan keamanan untuk laporan kerentanan.
@@ -7645,7 +7704,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@npmjs.com`
+  - Kontak: [security@npmjs.com](mailto:security@npmjs.com)
   - Domain: `npmjs.com`
   - Kanal: email
   - Proyek registry paket npm global dengan kebijakan keamanan yang dipublikasikan.
@@ -7656,18 +7715,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `deraadt@openbsd.org`
+  - Kontak: [deraadt@openbsd.org](mailto:deraadt@openbsd.org)
   - Domain: `openbsd.org`
   - Kanal: email
   - Halaman pelaporan keamanan OpenBSD untuk sistem operasi open source.
 
   </details>
 
-- [OpenSSL](https://www.openssl.org/community/#securityreports) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [OpenSSL](https://www.openssl.org/community/#securityreports) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `openssl-security@openssl.org`
+  - Kontak: [openssl-security@openssl.org](mailto:openssl-security@openssl.org)
   - Imbalan: Bounty berbayar
   - Domain: `openssl.org`
   - Kanal: email
@@ -7685,11 +7744,11 @@
 
   </details>
 
-- [Perl](http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Perl](http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `perl5-security-report@perl.org`
+  - Kontak: [perl5-security-report@perl.org](mailto:perl5-security-report@perl.org)
   - Imbalan: Bounty berbayar
   - Domain: `perldoc.perl.org`
   - Kanal: email
@@ -7697,11 +7756,11 @@
 
   </details>
 
-- [PHP](https://bugs.php.net/report.php?bug_type=Security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PHP](https://bugs.php.net/report.php?bug_type=Security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@php.net`
+  - Kontak: [security@php.net](mailto:security@php.net)
   - Imbalan: Bounty berbayar
   - Domain: `bugs.php.net`
   - Kanal: email
@@ -7713,7 +7772,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@phpmyadmin.net`
+  - Kontak: [security@phpmyadmin.net](mailto:security@phpmyadmin.net)
   - Domain: `phpmyadmin.net`
   - Kanal: email
   - Proyek open source phpMyAdmin dengan halaman keamanan dan kontak pengungkapan kerentanan.
@@ -7724,7 +7783,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@matomo.org`
+  - Kontak: [security@matomo.org](mailto:security@matomo.org)
   - Domain: `piwik.org`
   - Kanal: email
   - Piwik adalah nama lama proyek analitik sumber terbuka Matomo, dan halaman keamanannya menjelaskan cara melaporkan masalah.
@@ -7735,18 +7794,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@playframework.com`
+  - Kontak: [security@playframework.com](mailto:security@playframework.com)
   - Domain: `playframework.com`
   - Kanal: email
   - Proyek open source Play Framework dengan halaman pelaporan kerentanan keamanan.
 
   </details>
 
-- [Python](https://www.python.org/dev/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Python](https://www.python.org/dev/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@python.org`
+  - Kontak: [security@python.org](mailto:security@python.org)
   - Imbalan: Bounty berbayar
   - Domain: `python.org`
   - Kanal: email
@@ -7754,7 +7813,7 @@
 
   </details>
 
-- [Qmail](https://cr.yp.to/qmail/guarantee.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Qmail](https://cr.yp.to/qmail/guarantee.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7765,7 +7824,7 @@
 
   </details>
 
-- [RSK](https://developers.rsk.co/contribute/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [RSK](https://developers.rsk.co/contribute/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7780,8 +7839,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@rust-lang.org`
-  - PGP: https://www.rust-lang.org/static/keys/rust-security-team-key.gpg.ascii
+  - Kontak: [security@rust-lang.org](mailto:security@rust-lang.org)
+  - [PGP](https://www.rust-lang.org/static/keys/rust-security-team-key.gpg.ascii)
   - Domain: `rust-lang.org`
   - Kanal: email
   - Proyek bahasa pemrograman open source dengan kebijakan keamanan yang dipublikasikan.
@@ -7792,18 +7851,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `critical@sailsjs.io`
+  - Kontak: [critical@sailsjs.io](mailto:critical@sailsjs.io)
   - Domain: `sailsjs.com`
   - Kanal: email
   - Kerangka kerja Node.js sumber terbuka dengan halaman keamanan khusus untuk melaporkan kerentanan.
 
   </details>
 
-- [SerenityOS](https://www.serenityos.org/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SerenityOS](https://www.serenityos.org/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `kling@serenityos.org`
+  - Kontak: [kling@serenityos.org](mailto:kling@serenityos.org)
   - Imbalan: Bounty berbayar
   - Domain: `serenityos.org`
   - Kanal: email
@@ -7815,18 +7874,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://docs.silverstripe.org/en/contributing/release_process/#security-releases
+  - [Pengajuan](https://docs.silverstripe.org/en/contributing/release_process/#security-releases)
   - Domain: `docs.silverstripe.org`
   - Kanal: form
   - HQ: Selandia Baru. Proyek CMS sumber terbuka dengan dokumentasi proses rilis keamanan.
 
   </details>
 
-- [Stellar](https://www.stellar.org/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Stellar](https://www.stellar.org/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@stellar.org`
+  - Kontak: [security@stellar.org](mailto:security@stellar.org)
   - Imbalan: Bounty berbayar
   - Domain: `stellar.org`
   - Kanal: email
@@ -7838,7 +7897,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@syncthing.net`
+  - Kontak: [security@syncthing.net](mailto:security@syncthing.net)
   - Domain: `syncthing.net`
   - Kanal: email
   - Proyek sinkronisasi berkas sumber terbuka dengan halaman keamanan khusus.
@@ -7849,7 +7908,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@tezos.com`
+  - Kontak: [security@tezos.com](mailto:security@tezos.com)
   - Domain: `tezos.foundation`
   - Kanal: email
   - Tezos adalah proyek blockchain sumber terbuka, sehingga programnya diklasifikasikan global.
@@ -7860,7 +7919,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `johan@thethingsnetwork.org`
+  - Kontak: [johan@thethingsnetwork.org](mailto:johan@thethingsnetwork.org)
   - Domain: `thethingsnetwork.org`
   - Kanal: email
   - Komunitas jaringan LoRaWAN terbuka dengan halaman pengungkapan yang bertanggung jawab.
@@ -7871,7 +7930,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@typo3.org`
+  - Kontak: [security@typo3.org](mailto:security@typo3.org)
   - Domain: `typo3.org`
   - Kanal: email
   - Proyek CMS open source dengan halaman tim keamanan.
@@ -7882,8 +7941,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ubuntu.com`
-  - PGP: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x407260f7616ece4d9d12462798e9740dc34539e0
+  - Kontak: [security@ubuntu.com](mailto:security@ubuntu.com)
+  - [PGP](https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x407260f7616ece4d9d12462798e9740dc34539e0)
   - Domain: `ubuntu.com`
   - Kanal: email
   - HQ: Inggris. Proyek OS open source dengan kebijakan pengungkapan; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -7894,18 +7953,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@umbraco.com`
+  - Kontak: [security@umbraco.com](mailto:security@umbraco.com)
   - Domain: `umbraco.com`
   - Kanal: email
   - HQ: Denmark. CMS open source dengan halaman keamanan produk.
 
   </details>
 
-- [web3 foundation](https://web3.foundation/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [web3 foundation](https://web3.foundation/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-report@web3.foundation`
+  - Kontak: [security-report@web3.foundation](mailto:security-report@web3.foundation)
   - Imbalan: Bounty berbayar
   - Domain: `web3.foundation`
   - Kanal: email
@@ -7927,18 +7986,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@xenproject`
+  - Kontak: [security@xenproject](mailto:security@xenproject)
   - Domain: `xenproject.org`
   - Kanal: email
   - Xen Project adalah proyek hypervisor sumber terbuka yang memiliki kebijakan keamanan publik untuk pelaporan kerentanan.
 
   </details>
 
-- [Zilliqa](https://www.zilliqa.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zilliqa](https://www.zilliqa.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://dev.zilliqa.com/docs/contributors/contribute-bug-bounty/
+  - [Pengajuan](https://dev.zilliqa.com/docs/contributors/contribute-bug-bounty/)
   - Imbalan: Bounty berbayar
   - Domain: `dev.zilliqa.com`
   - Kanal: form
@@ -7950,7 +8009,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://wiki.zimbra.com/wiki/Security_Center
+  - [Pengajuan](https://wiki.zimbra.com/wiki/Security_Center)
   - Domain: `wiki.zimbra.com`
   - Kanal: form
   - Zimbra adalah platform email dan kolaborasi sumber terbuka yang memiliki kebijakan pengungkapan bertanggung jawab.

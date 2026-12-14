@@ -1,29 +1,27 @@
 # Nepal
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Nepal.md)
 
-**9 active VDPs/bounties** · **5 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (8)](#companies--platforms-8)
+**9 active VDPs/bounties** · **5 passive reporting channels** · [National government (5)](#national-government-5) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (8)](#companies--platforms-8)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> Leaderboard
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (5)
 
-- [Devs Nepal / Gurkha SDOC Security Hall of Fame](https://gurkha.sdoc.online/security/hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="">
+- [Devs Nepal / Gurkha SDOC Security Hall of Fame](https://gurkha.sdoc.online/security/hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard">
   <details>
   <summary>Additional information</summary>
 
@@ -37,13 +35,13 @@
 
   </details>
 
-- [National Vigilance Centre (NVC) Asset Declaration Portal](https://bibaran.nvc.gov.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [National Vigilance Centre (NVC) Asset Declaration Portal](https://bibaran.nvc.gov.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@nvc.gov.np`
-  - Policy: https://bibaran.nvc.gov.np/security-disclosure
-  - security.txt: https://bibaran.nvc.gov.np/.well-known/security.txt
+  - Contact: [security@nvc.gov.np](mailto:security@nvc.gov.np)
+  - [Policy](https://bibaran.nvc.gov.np/security-disclosure)
+  - [security.txt](https://bibaran.nvc.gov.np/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "सद्भावनापूर्वक गरिएको अनुसन्धानविरुद्ध कानुनी कारबाही गरिने छैन।"
   - Languages: NE/EN
@@ -58,33 +56,33 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Nagarik App helpdesk](https://nagarikapp.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Nagarik App helpdesk](https://nagarikapp.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `helpdesk@nagarikapp.gov.np`
+  - Contact: [helpdesk@nagarikapp.gov.np](mailto:helpdesk@nagarikapp.gov.np)
   - Domains: `nagarikapp.gov.np`
   - Channels: email, security_txt
   - helpdesk@nagarikapp.gov.np via security.txt; helpdesk contact, not a VDP.
 
   </details>
-- [National Cyber Security Center (NCSC) contact channel](https://ncsc.gov.np/contact-us/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [National Cyber Security Center (NCSC) contact channel](https://ncsc.gov.np/contact-us/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@ncsc.gov.np`
+  - Contact: [info@ncsc.gov.np](mailto:info@ncsc.gov.np)
   - Languages: NE/EN
   - Domains: `ncsc.gov.np`
   - Channels: email
   - Government NCSC (Singha Durbar, Kathmandu) publishes info@ncsc.gov.np and +977-01-4211130. No public VDP, safe harbor, HoF or reward were found on the site; it is a general contact channel for cyber-security matters and advisories.
 
   </details>
-- [NPCERT (Information Security Response Team Nepal)](https://npcert.org/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NPCERT (Information Security Response Team Nepal)](https://npcert.org/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@npcert.org`
-  - Submission: https://npcert.org/report
+  - Contact: [info@npcert.org](mailto:info@npcert.org)
+  - [Submission](https://npcert.org/report)
   - Languages: EN
   - Domains: `npcert.org`
   - Channels: form, email
@@ -99,7 +97,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Madhesh Province](https://p2.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Madhesh Province](https://p2.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -112,12 +110,12 @@
 
 ## Companies & platforms (8)
 
-- [GANGA Offensive Ops](https://www.gangaoffensiveops.com.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [GANGA Offensive Ops](https://www.gangaoffensiveops.com.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://www.gangaoffensiveops.com.np/bug-report/
-  - Submission: https://www.gangaoffensiveops.com.np/bug-report/
+  - [Policy](https://www.gangaoffensiveops.com.np/bug-report/)
+  - [Submission](https://www.gangaoffensiveops.com.np/bug-report/)
   - Safe harbor: Explicit
   - Safe harbor quote: "Good-faith research within program scope is legally protected under ISO/IEC 29147 coordinated disclosure."
   - Recognition: Leaderboard
@@ -129,12 +127,12 @@
 
   </details>
 
-- [Khepee](https://khepee.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Khepee](https://khepee.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@khepee.com`
-  - Policy: https://khepee.com/legal/vulnerability-disclosure
+  - Contact: [security@khepee.com](mailto:security@khepee.com)
+  - [Policy](https://khepee.com/legal/vulnerability-disclosure)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue legal action against anyone who acts in good faith and follows this policy."
   - Recognition: Thank-you credit
@@ -145,11 +143,11 @@
 
   </details>
 
-- [StockYatra](https://www.stockyatra.com/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [StockYatra](https://www.stockyatra.com/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@stockyatra.com`
+  - Contact: [security@stockyatra.com](mailto:security@stockyatra.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue or support legal action against you for security research carried out in good faith that follows this policy. We consider such research to be authorised, and we will not treat it as a breach of our Acceptable Use Policy or Terms of Use."
   - Languages: EN
@@ -159,12 +157,12 @@
 
   </details>
 
-- [Tech Integrators](https://techintegrators.com.np/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Tech Integrators](https://techintegrators.com.np/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tech-integrators.com`
-  - Policy: https://techintegrators.com.np/report-a-vulnerability/
+  - Contact: [security@tech-integrators.com](mailto:security@tech-integrators.com)
+  - [Policy](https://techintegrators.com.np/report-a-vulnerability/)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `techintegrators.com.np`
@@ -173,11 +171,11 @@
 
   </details>
 
-- [TechPSC](https://techpsc.com/hall-of-fame/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [TechPSC](https://techpsc.com/hall-of-fame/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `official@techpsc.com`
+  - Contact: [official@techpsc.com](mailto:official@techpsc.com)
   - Safe harbor: Partial
   - Recognition: Hall of Fame
   - Languages: EN
@@ -187,13 +185,13 @@
 
   </details>
 
-- [Trinity Technology](https://trinitytech.com.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Trinity Technology](https://trinitytech.com.np/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@trinitytech.com.np`
-  - Policy: https://trinitytech.com.np/security
-  - security.txt: https://trinitytech.com.np/.well-known/security.txt
+  - Contact: [security@trinitytech.com.np](mailto:security@trinitytech.com.np)
+  - [Policy](https://trinitytech.com.np/security)
+  - [security.txt](https://trinitytech.com.np/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you follow this policy, we consider your research authorized and will not pursue legal action against you for it."
   - Recognition: Thank-you credit
@@ -204,11 +202,11 @@
 
   </details>
 
-- [Yatra For Fun](https://yatraforfun.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Yatra For Fun](https://yatraforfun.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@yatraforfun.com`
+  - Contact: [security@yatraforfun.com](mailto:security@yatraforfun.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "When your research is conducted in good faith and stays within the Scope and Rules of Engagement above, Yatra will: Not pursue legal action against you under the Electronic Transactions Act, 2063 (2006), the Banking Offences and Punishment Act, 2064 (2008), or under any civil cause of action, including contract, trespass, or intellectual property."
   - Languages: EN
@@ -223,11 +221,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [IP Sewa](https://ipsewa.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [IP Sewa](https://ipsewa.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@ipsewa.com`
+  - Contact: [info@ipsewa.com](mailto:info@ipsewa.com)
   - Languages: EN
   - Domains: `ipsewa.com`
   - Channels: email

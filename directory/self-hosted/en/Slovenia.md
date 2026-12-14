@@ -1,23 +1,18 @@
 # Slovenia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Slovenia.md)
 
-**1 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
+**1 active VDPs/bounties** · **1 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,14 +23,14 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [SI-CERT / Nacionalni odzivni center za kibernetsko varnost](https://cert.si/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SI-CERT / Nacionalni odzivni center za kibernetsko varnost](https://cert.si/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@cert.si`
-  - Policy: https://cert.si/koordinirano-razkrivanje-ranljivosti/
-  - security.txt: https://cert.si/.well-known/security.txt
-  - PGP: https://cert.si/fileadmin/dokumenti/si-cert/si-cert-pgp.asc
+  - Contact: [cert@cert.si](mailto:cert@cert.si)
+  - [Policy](https://cert.si/koordinirano-razkrivanje-ranljivosti/)
+  - [security.txt](https://cert.si/.well-known/security.txt)
+  - [PGP](https://cert.si/fileadmin/dokumenti/si-cert/si-cert-pgp.asc)
   - Languages: SL/EN
   - Domains: `cert.si`
   - Channels: email, security_txt, cert
@@ -45,7 +40,7 @@
 
 ## Companies & platforms (1)
 
-- [Bankart](https://www.bankart.si/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> All security testing must be communicated to the security team in advance and approved in writing (responsible-disclosure@bankart.si); only passive or accidental discoveries may be reported without prior notice
+- [Bankart](https://www.bankart.si/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> All security testing must be communicated to the security team in advance and approved in writing (responsible-disclosure@bankart.si); only passive or accidental discoveries may be reported without prior notice
   <details>
   <summary>Additional information</summary>
 

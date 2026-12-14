@@ -1,23 +1,17 @@
 # Estonia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Estonia.md)
 
-**2 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+**2 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (5)](#perusahaan--platform-5)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +22,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-EE / RIA](https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-EE / RIA](https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@cert.ee`
+  - Kontak: [cert@cert.ee](mailto:cert@cert.ee)
   - Bahasa: EN/ET
   - Domain: `ria.ee`
   - Kanal: email
@@ -42,7 +36,7 @@
 
 ## Perusahaan & platform (5)
 
-- [Bigbank](https://ca.bigbank.eu/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Bigbank](https://ca.bigbank.eu/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -54,13 +48,13 @@
 
   </details>
 
-- [LHV Bank AS](https://www.lhv.ee/en/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [LHV Bank AS](https://www.lhv.ee/en/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@lhv.ee`
-  - Pengajuan: https://www.lhv.ee/en/security
-  - security.txt: https://www.lhv.ee/.well-known/security.txt
+  - Kontak: [security@lhv.ee](mailto:security@lhv.ee)
+  - [Pengajuan](https://www.lhv.ee/en/security)
+  - [security.txt](https://www.lhv.ee/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "You are authorized to perform limited good-faith security testing of LHV Bank’s publicly accessible services only if you comply with the rules below and act in accordance with applicable law."
   - Pengakuan: Pengakuan opsional
@@ -77,39 +71,39 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Coop Pank](https://www.cooppank.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Coop Pank](https://www.cooppank.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bug@cooppank.ee`
-  - security.txt: https://www.cooppank.ee/.well-known/security.txt
-  - PGP: https://www.cooppank.ee/.well-known/pgp-key.txt
+  - Kontak: [bug@cooppank.ee](mailto:bug@cooppank.ee)
+  - [security.txt](https://www.cooppank.ee/.well-known/security.txt)
+  - [PGP](https://www.cooppank.ee/.well-known/pgp-key.txt)
   - Bahasa: EN
   - Domain: `cooppank.ee`
   - Kanal: security_txt, email
   - Coop Pank menerbitkan security.txt sesuai RFC 9116 dengan kotak surel khusus keamanan (bug@cooppank.ee) dan kunci PGP. Tidak ditemukan halaman kebijakan pengungkapan kerentanan publik, sehingga ketentuan safe harbor tidak diketahui.
 
   </details>
-- [SEB Pank](https://www.seb.ee/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SEB Pank](https://www.seb.ee/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability.reporting@seb.ee`
-  - PGP: https://www.seb.ee/sites/default/files/AS%20SEB%20Pank.asc
+  - Kontak: [vulnerability.reporting@seb.ee](mailto:vulnerability.reporting@seb.ee)
+  - [PGP](https://www.seb.ee/sites/default/files/AS%20SEB%20Pank.asc)
   - Bahasa: EN/ET
   - Domain: `seb.ee`
   - Kanal: email
   - Halaman pelaporan kerentanan SEB Pank menerima laporan melalui surel dengan kunci PGP opsional dan memungkinkan laporan anonim. Halaman tersebut menyatakan bahwa penemuan kerentanan tidak menjadi alasan untuk aktivitas melanggar hukum dan SEB tidak membayar imbalan finansial. Tidak ada pernyataan safe harbor.
 
   </details>
-- [Swedbank](https://www.swedbank.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Swedbank](https://www.swedbank.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@swedbank.com`
-  - Kebijakan: https://www.swedbank.se/om-oss/sakerhet/report-a-security-flaw.html
-  - security.txt: https://www.swedbank.ee/.well-known/security.txt
-  - PGP: https://online.swedbank.se/ConditionsEarchive/download?bankid=1111&id=WEBDOC-PRODE23972153
+  - Kontak: [responsible-disclosure@swedbank.com](mailto:responsible-disclosure@swedbank.com)
+  - [Kebijakan](https://www.swedbank.se/om-oss/sakerhet/report-a-security-flaw.html)
+  - [security.txt](https://www.swedbank.ee/.well-known/security.txt)
+  - [PGP](https://online.swedbank.se/ConditionsEarchive/download?bankid=1111&id=WEBDOC-PRODE23972153)
   - Bahasa: EN/SV
   - Domain: `swedbank.ee`, `swedbank.lv`, `swedbank.lt`
   - Kanal: email, security_txt

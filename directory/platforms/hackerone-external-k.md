@@ -1,32 +1,15 @@
 # HackerOne (External Directory): K (119)
 
-[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
+[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
 > **119 external directory references** collected automatically from HackerOne (last synced `2026-12-12`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
-
-<details>
-<summary><strong>Icon legend</strong></summary>
-
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
-
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
-
-</details>
 
 - [K Line](https://hackerone.com/kline)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kline.co.jp
+  - [Website](http://www.kline.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -34,21 +17,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.k12.com/
+  - [Website](http://www.k12.com/)
 
   </details>
 - [Kabam](https://hackerone.com/kabam)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kabam.com
+  - [Website](http://www.kabam.com)
 
   </details>
 - [KACST](https://hackerone.com/kacst)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kacst.edu.sa
+  - [Website](http://kacst.edu.sa)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -56,16 +39,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kadince.com
-  - Disclosure / contact: http://www.kadince.com/legal/security_policy
-  - Contact: `security@kadince.com`
+  - [Website](http://kadince.com)
+  - [Disclosure / contact](http://www.kadince.com/legal/security_policy)
+  - Contact: [security@kadince.com](mailto:security@kadince.com)
 
   </details>
 - [Kafeteria.pl](https://hackerone.com/kafeteria_pl)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kafeteria.pl
+  - [Website](http://kafeteria.pl)
   - Country: PL (inferred by scraper, unverified)
 
   </details>
@@ -73,7 +56,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kagin.co.jp
+  - [Website](http://kagin.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -81,21 +64,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kaisagroup.com
+  - [Website](http://kaisagroup.com)
 
   </details>
 - [Kaiser Permanente](https://hackerone.com/kaiser_permanente)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kp.org
+  - [Website](http://kp.org)
 
   </details>
 - [Kajaani University of Applied Sciences](https://hackerone.com/kajaani_university_of_app)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kamk.fi
+  - [Website](http://www.kamk.fi)
   - Country: FI (inferred by scraper, unverified)
 
   </details>
@@ -103,7 +86,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kajima.co.jp
+  - [Website](http://kajima.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -112,31 +95,31 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kalb.com/
+  - [Website](http://www.kalb.com/)
 
   </details>
 - [Kaneva](https://hackerone.com/kaneva)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kaneva.com
-  - Policy: http://docs.kaneva.com/mediawiki/index.php/Bug_Bounty
-  - Disclosure / contact: http://docs.kaneva.com/mediawiki/index.php/Bug_Bounty
-  - Contact: `security@kaneva.com`
+  - [Website](http://kaneva.com)
+  - [Policy](http://docs.kaneva.com/mediawiki/index.php/Bug_Bounty)
+  - [Disclosure / contact](http://docs.kaneva.com/mediawiki/index.php/Bug_Bounty)
+  - Contact: [security@kaneva.com](mailto:security@kaneva.com)
 
   </details>
 - [Kansas City Southern](https://hackerone.com/kansascitysouthernrail)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kcsouthern.com
+  - [Website](http://www.kcsouthern.com)
 
   </details>
 - [KAO](https://hackerone.com/kaocorp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kao.co.jp
+  - [Website](http://kao.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -144,7 +127,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kapaza.be
+  - [Website](http://kapaza.be)
   - Country: BE (inferred by scraper, unverified)
 
   </details>
@@ -152,21 +135,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kapook.com
+  - [Website](http://kapook.com)
 
   </details>
 - [Karar Haber](https://hackerone.com/karar_haber)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://karar.com
+  - [Website](http://karar.com)
 
   </details>
 - [Kaspi Bank](https://hackerone.com/kaspi_bank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kaspi.kz
+  - [Website](http://kaspi.kz)
   - Country: KZ (inferred by scraper, unverified)
 
   </details>
@@ -175,14 +158,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kaufmich.com
+  - [Website](http://kaufmich.com)
 
   </details>
 - [Kawasaki Heavy Industries](https://hackerone.com/kawasakiheavyindustries)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.khi.co.jp/english/index.html
+  - [Website](http://www.khi.co.jp/english/index.html)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -190,14 +173,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kbfng.com
+  - [Website](http://www.kbfng.com)
 
   </details>
 - [KBC Bank&Verzekering](https://hackerone.com/kbc_bank_verzekering)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kbc.be
+  - [Website](http://kbc.be)
   - Country: BE (inferred by scraper, unverified)
 
   </details>
@@ -205,14 +188,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kcjplating.com
+  - [Website](http://kcjplating.com)
 
   </details>
 - [Kcell & Activ](https://hackerone.com/kcell_activ)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://activ.kz
+  - [Website](http://activ.kz)
   - Country: KZ (inferred by scraper, unverified)
 
   </details>
@@ -220,37 +203,37 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kddi.com
+  - [Website](http://www.kddi.com)
 
   </details>
 - [KDS](https://hackerone.com/kds)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kds.com/
+  - [Website](http://www.kds.com/)
 
   </details>
 - [Keeper](https://hackerone.com/keeper-security)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://keepersecurity.com
-  - Policy: https://keepersecurity.com/security.html#reporting
-  - Contact: `security@keepersecurity.com`
+  - [Website](https://keepersecurity.com)
+  - [Policy](https://keepersecurity.com/security.html#reporting)
+  - Contact: [security@keepersecurity.com](mailto:security@keepersecurity.com)
 
   </details>
 - [Keil](https://hackerone.com/keil)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.keil.com
+  - [Website](http://www.keil.com)
 
   </details>
 - [Keiyo Bank](https://hackerone.com/keiyobank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://keiyobank.co.jp
+  - [Website](http://keiyobank.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -258,42 +241,42 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kelloggcompany.com
+  - [Website](http://kelloggcompany.com)
 
   </details>
 - [Kensington](https://hackerone.com/kensington)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kensington.com
+  - [Website](http://kensington.com)
 
   </details>
 - [Keppel](https://hackerone.com/kepcorp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kepcorp.com
+  - [Website](http://www.kepcorp.com)
 
   </details>
 - [Kering](https://hackerone.com/keringgroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kering.com
+  - [Website](http://kering.com)
 
   </details>
 - [Kerry Group plc](https://hackerone.com/kerrygroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kerrygroup.com
+  - [Website](http://www.kerrygroup.com)
 
   </details>
 - [Kesko](https://hackerone.com/keskooyj)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kesko.fi
+  - [Website](http://www.kesko.fi)
   - Country: FI (inferred by scraper, unverified)
 
   </details>
@@ -301,21 +284,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kettlebelltrainingusa.com
+  - [Website](http://kettlebelltrainingusa.com)
 
   </details>
 - [Keycorp](https://hackerone.com/keybank_ep)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://key.com
+  - [Website](http://key.com)
 
   </details>
 - [Keyence](https://hackerone.com/keyence)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://keyence.co.jp
+  - [Website](http://keyence.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -323,52 +306,52 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://keywordrevealer.com
+  - [Website](http://keywordrevealer.com)
 
   </details>
 - [KFIT](https://hackerone.com/kfit)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kfit.com
+  - [Website](http://kfit.com)
 
   </details>
 - [KGHM International](https://hackerone.com/kghminternational)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kghm.com
+  - [Website](http://kghm.com)
 
   </details>
 - [Khoros](https://hackerone.com/khoros)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.khoros.com
-  - Policy: http://www.khoros.com/khoros-security
-  - Contact: `security@khoros.com`
+  - [Website](https://www.khoros.com)
+  - [Policy](http://www.khoros.com/khoros-security)
+  - Contact: [security@khoros.com](mailto:security@khoros.com)
 
   </details>
 - [Kia Motors America](https://hackerone.com/kia_motors_america)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kia.com
+  - [Website](http://www.kia.com)
 
   </details>
 - [Kiavi](https://hackerone.com/kiavi)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.kiavi.com
-  - Disclosure / contact: https://www.kiavi.com/legal/security
+  - [Website](https://www.kiavi.com)
+  - [Disclosure / contact](https://www.kiavi.com/legal/security)
 
   </details>
 - [KickassTorrents](https://hackerone.com/kickasstorrents)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kat.cr
+  - [Website](http://kat.cr)
   - Country: CR (inferred by scraper, unverified)
 
   </details>
@@ -376,21 +359,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kickresume.comsssasnajnsa
+  - [Website](http://kickresume.comsssasnajnsa)
 
   </details>
 - [KidsHealth](https://hackerone.com/kidshealth)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kidshealth.org
+  - [Website](http://kidshealth.org)
 
   </details>
 - [Kijiji](https://hackerone.com/kijiji)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.Kijiji.ca
+  - [Website](http://www.Kijiji.ca)
   - Country: CA (inferred by scraper, unverified)
 
   </details>
@@ -398,14 +381,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kik.com
+  - [Website](http://kik.com)
 
   </details>
 - [Kimberly Clark De Mexico Sab De Cv](https://hackerone.com/kcmconsultoressc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kcm.com.mx
+  - [Website](http://kcm.com.mx)
   - Country: MX (inferred by scraper, unverified)
 
   </details>
@@ -413,21 +396,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kimberly-clark.com
+  - [Website](http://www.kimberly-clark.com)
 
   </details>
 - [Kinder Morgan](https://hackerone.com/kindermorgan)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kindermorgan.com
+  - [Website](http://www.kindermorgan.com)
 
   </details>
 - [Kindergarden](https://hackerone.com/kindergarden)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kindergarden.nl
+  - [Website](http://kindergarden.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -435,14 +418,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.king.com
+  - [Website](http://www.king.com)
 
   </details>
 - [Kingdom Holding Company](https://hackerone.com/kingdomkhc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kingdom.com.sa
+  - [Website](http://www.kingdom.com.sa)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -450,14 +433,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kinja.com
+  - [Website](http://kinja.com)
 
   </details>
 - [KinoPoisk](https://hackerone.com/kinopoisk)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kinopoisk.ru
+  - [Website](http://www.kinopoisk.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -465,7 +448,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kintetsu.jp
+  - [Website](http://kintetsu.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -473,7 +456,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kirinholdings.co.jp
+  - [Website](http://kirinholdings.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -481,37 +464,37 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://kissflow.com
-  - Policy: https://kissflow.com/responsible-disclosure/
-  - Contact: `security@kissflow.com`
+  - [Website](https://kissflow.com)
+  - [Policy](https://kissflow.com/responsible-disclosure/)
+  - Contact: [security@kissflow.com](mailto:security@kissflow.com)
 
   </details>
 - [KIXEYE](https://hackerone.com/kixeye)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.kixeye.com
+  - [Website](https://www.kixeye.com)
 
   </details>
 - [KLA Tencor](https://hackerone.com/klatencorinfo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kla-tencor.com
+  - [Website](http://www.kla-tencor.com)
 
   </details>
 - [Klarna VDP](https://hackerone.com/klarna_vdp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.klarna.com/
+  - [Website](https://www.klarna.com/)
 
   </details>
 - [KM online](https://hackerone.com/km_online)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://km.ru
+  - [Website](http://km.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -519,14 +502,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kmart.com/
+  - [Website](http://www.kmart.com/)
 
   </details>
 - [Knab](https://hackerone.com/knab)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://knab.nl
+  - [Website](http://knab.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -534,7 +517,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://knob.nl
+  - [Website](http://knob.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -542,22 +525,22 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://knovel.com
+  - [Website](http://knovel.com)
 
   </details>
 - [KnowBe4](https://hackerone.com/knowbe4)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.knowbe4.com
-  - Contact: `prodsec@knowbe4.com`
+  - [Website](https://www.knowbe4.com)
+  - Contact: [prodsec@knowbe4.com](mailto:prodsec@knowbe4.com)
 
   </details>
 - [Kobe Steel](https://hackerone.com/kobelcomachineryasiapt)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kobelco.co.jp
+  - [Website](http://kobelco.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -565,36 +548,36 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kodak.com
-  - Contact: `ww-ciso-mail@kodak.com`
+  - [Website](http://kodak.com)
+  - Contact: [ww-ciso-mail@kodak.com](mailto:ww-ciso-mail@kodak.com)
 
   </details>
 - [Koding](https://hackerone.com/koding)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://koding.com
+  - [Website](https://koding.com)
 
   </details>
 - [KoGaMa](https://hackerone.com/kogama)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kogama.com
+  - [Website](http://kogama.com)
 
   </details>
 - [Kohl's](https://hackerone.com/kohls)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kohls.com
+  - [Website](http://www.kohls.com)
 
   </details>
 - [Kolesa.kz Old](https://hackerone.com/kolesa_kz_old)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kolesa.kz
+  - [Website](http://kolesa.kz)
   - Country: KZ (inferred by scraper, unverified)
 
   </details>
@@ -602,15 +585,15 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://komatsu.com
+  - [Website](http://komatsu.com)
 
   </details>
 - [KombijdePolitie](https://hackerone.com/kombijdepolitie)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.kombijdepolitie.nl/
-  - Policy: https://www.kombijdepolitie.nl/over-ons/Paginas/responsible-disclosure.aspx
+  - [Website](https://www.kombijdepolitie.nl/)
+  - [Policy](https://www.kombijdepolitie.nl/over-ons/Paginas/responsible-disclosure.aspx)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -618,14 +601,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kompas.com
+  - [Website](http://kompas.com)
 
   </details>
 - [Komputronik](https://hackerone.com/komputronik)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://komputronik.pl
+  - [Website](http://komputronik.pl)
   - Country: PL (inferred by scraper, unverified)
 
   </details>
@@ -633,7 +616,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kp.ru/
+  - [Website](http://kp.ru/)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -641,14 +624,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kone.com
+  - [Website](http://www.kone.com)
 
   </details>
 - [Konica Minolta Business Technologies](https://hackerone.com/konicaminoltabusinesst)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://konicaminolta.jp
+  - [Website](http://konicaminolta.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -656,28 +639,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ahold.com
+  - [Website](http://www.ahold.com)
 
   </details>
 - [Koninklijke Visio](https://hackerone.com/koninklijke_visio)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://visio.org
+  - [Website](http://visio.org)
 
   </details>
 - [KontrolFreek](https://hackerone.com/kontrolfreek)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kontrolfreek.com
+  - [Website](http://kontrolfreek.com)
 
   </details>
 - [Korea Electric Power Corp](https://hackerone.com/koreaelectricpowercorp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kepco.co.kr/eng
+  - [Website](http://www.kepco.co.kr/eng)
   - Country: KR (inferred by scraper, unverified)
 
   </details>
@@ -685,7 +668,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kogas.or.kr
+  - [Website](http://www.kogas.or.kr)
   - Country: KR (inferred by scraper, unverified)
 
   </details>
@@ -693,28 +676,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://korealife.com
+  - [Website](http://korealife.com)
 
   </details>
 - [Korean Air](https://hackerone.com/koreanairke)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://koreanair.com
+  - [Website](http://koreanair.com)
 
   </details>
 - [Kotak Mahindra Bank](https://hackerone.com/kotakbankltd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kotak.com
+  - [Website](http://www.kotak.com)
 
   </details>
 - [Koç Holding A.Ş.](https://hackerone.com/kocholding)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.koc.com.tr
+  - [Website](http://www.koc.com.tr)
   - Country: TR (inferred by scraper, unverified)
 
   </details>
@@ -722,29 +705,29 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kpn.com
-  - Policy: https://www.kpn.com/algemeen/missie-en-privacy-statement/security-vulnerability/report-security-vulnerability.htm
+  - [Website](http://kpn.com)
+  - [Policy](https://www.kpn.com/algemeen/missie-en-privacy-statement/security-vulnerability/report-security-vulnerability.htm)
 
   </details>
 - [Kraft Foods](https://hackerone.com/kraftfoods)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kraftfoodsgroup.com
+  - [Website](http://www.kraftfoodsgroup.com)
 
   </details>
 - [krcoupons](https://hackerone.com/krcoupons)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://krcoupons.com
+  - [Website](http://krcoupons.com)
 
   </details>
 - [Krisha.kz](https://hackerone.com/krisha_kz)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://krisha.kz
+  - [Website](http://krisha.kz)
   - Country: KZ (inferred by scraper, unverified)
 
   </details>
@@ -752,7 +735,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ktb.co.th
+  - [Website](http://www.ktb.co.th)
   - Country: TH (inferred by scraper, unverified)
 
   </details>
@@ -760,14 +743,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.krungsri.com
+  - [Website](http://www.krungsri.com)
 
   </details>
 - [KSRTC](https://hackerone.com/ksrtc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ksrtc.in/
+  - [Website](http://www.ksrtc.in/)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -775,35 +758,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kt.com/eng/
+  - [Website](http://www.kt.com/eng/)
 
   </details>
 - [KT&G](https://hackerone.com/ktngcorp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ktng.com
+  - [Website](http://ktng.com)
 
   </details>
 - [KTT](https://hackerone.com/ktt)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kanyetothe.com
+  - [Website](http://kanyetothe.com)
 
   </details>
 - [Ku6 Media Co](https://hackerone.com/ku6_media_co)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ku6.com/
+  - [Website](http://www.ku6.com/)
 
   </details>
 - [kubota](https://hackerone.com/kubotacorporation)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kubota.co.jp
+  - [Website](http://kubota.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -811,21 +794,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kuku.io
+  - [Website](http://kuku.io)
 
   </details>
 - [Kulzy](https://hackerone.com/kulzy-media)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kulzy.com
+  - [Website](http://kulzy.com)
 
   </details>
 - [Kurier](https://hackerone.com/kurier)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kurier.at/
+  - [Website](http://kurier.at/)
   - Country: AT (inferred by scraper, unverified)
 
   </details>
@@ -833,56 +816,56 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kfh.com
+  - [Website](http://www.kfh.com)
 
   </details>
 - [Kuwait Projects Company](https://hackerone.com/kuwaitprojectscompanyh)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kipco.com
+  - [Website](http://www.kipco.com)
 
   </details>
 - [Kweichow Moutai Co](https://hackerone.com/kweichowmoutaicoltd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://moutaichina.com
+  - [Website](http://moutaichina.com)
 
   </details>
 - [Kwik Trip](https://hackerone.com/kwik_trip)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.kwiktrip.com/
+  - [Website](http://www.kwiktrip.com/)
 
   </details>
 - [KWMU-FM](https://hackerone.com/kwmu-fm)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://stlpublicradio.org
+  - [Website](http://stlpublicradio.org)
 
   </details>
 - [KXTU-LD](https://hackerone.com/kxtu-ld)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sococw.com
+  - [Website](http://www.sococw.com)
 
   </details>
 - [KY State Archives](https://hackerone.com/ky_state_archives)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ky.gov
+  - [Website](http://ky.gov)
 
   </details>
 - [Kyocera](https://hackerone.com/kyocera)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kyocera.co.jp
+  - [Website](http://kyocera.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -890,17 +873,17 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kyup.com
-  - Policy: https://kyup.com/bounty
-  - Disclosure / contact: https://kyup.com/bounty
-  - Contact: `security@kyup.com`
+  - [Website](http://kyup.com)
+  - [Policy](https://kyup.com/bounty)
+  - [Disclosure / contact](https://kyup.com/bounty)
+  - Contact: [security@kyup.com](mailto:security@kyup.com)
 
   </details>
 - [Kyushu Electric Power](https://hackerone.com/kyuden)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kyuden.co.jp
+  - [Website](http://kyuden.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>

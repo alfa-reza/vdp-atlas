@@ -1,23 +1,22 @@
 # Arab Saudi
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Saudi-Arabia.md)
 
-**10 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (7)](#universitas--institusi-7)
+**10 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (7)](#universitas--institusi-7)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> Suvenir / imbalan token
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,29 +27,29 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [amanahs via NCA Haseen](https://nca.gov.sa/en/services/report-a-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [amanahs via NCA Haseen](https://nca.gov.sa/en/services/report-a-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `Support@haseen.gov.sa`
+  - Kontak: [Support@haseen.gov.sa](mailto:Support@haseen.gov.sa)
   - Bahasa: AR/EN
   - Domain: `nca.gov.sa`
   - Kanal: email, form
   - E-form 24/7; temuan pasif saja.
 
   </details>
-- [General Authority for Media Regulation (GAMR)](https://gmedia.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [General Authority for Media Regulation (GAMR)](https://gmedia.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `sec.dp@gmedia.gov.sa`
+  - Kontak: [sec.dp@gmedia.gov.sa](mailto:sec.dp@gmedia.gov.sa)
   - Bahasa: AR/EN
   - Domain: `gmedia.gov.sa`
   - Kanal: security_txt, email
   - Otoritas Umum Regulasi Media Arab Saudi menerbitkan security.txt di gmedia.gov.sa yang mengarahkan laporan kerentanan ke sec.dp@gmedia.gov.sa, dengan preferensi bahasa Arab dan Inggris serta masa berlaku hingga Oktober 2027. Berkas itu tidak menyebut halaman kebijakan, safe harbor, pengakuan, atau hadiah.
 
   </details>
-- [Ministry of Tourism](https://mt.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ministry of Tourism](https://mt.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -60,11 +59,11 @@
   - security.txt polos (kedaluwarsa 2027-11-05). Tanpa kolom Policy, cakupan, atau SLA. Situs pemerintah Saudi juga tercakup BugBounty.sa dan NCA Haseen (Haseen sudah terkatalog). Kontak security.txt serupa ada di nelc.gov.sa, vision2030.gov.sa dan gmedia.gov.sa tetapi belum diverifikasi tersendiri. Pasif saja.
 
   </details>
-- [Vision 2030 (Saudi Arabia)](https://www.vision2030.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Vision 2030 (Saudi Arabia)](https://www.vision2030.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `c.h.muhammad@ceda.cm.gov.sa`
+  - Kontak: [c.h.muhammad@ceda.cm.gov.sa](mailto:c.h.muhammad@ceda.cm.gov.sa)
   - Bahasa: EN/AR
   - Domain: `vision2030.gov.sa`
   - Kanal: security_txt, email
@@ -74,7 +73,7 @@
 
 ## Perusahaan & platform (9)
 
-- [BugBounty.sa](https://bugbounty.sa/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [BugBounty.sa](https://bugbounty.sa/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -87,13 +86,13 @@
 
   </details>
 
-- [Five Digital Solutions](https://five.sa/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Karyawan, kontraktor, dan keluarga mereka tidak dapat menerima hadiah.
+- [Five Digital Solutions](https://five.sa/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Karyawan, kontraktor, dan keluarga mereka tidak dapat menerima hadiah.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@five.sa`
-  - security.txt: https://five.sa/.well-known/security.txt
-  - Hall of Fame: https://five.sa/bug-bounty#hall
+  - Kontak: [security@five.sa](mailto:security@five.sa)
+  - [security.txt](https://five.sa/.well-known/security.txt)
+  - [Hall of Fame](https://five.sa/bug-bounty#hall)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you follow this policy and act in good faith, we consider your research authorized. We won't take legal action against you for it or report you to anyone. If a third party takes action against you for research that followed this policy, we'll make it clear you were working under our program."
   - Pengakuan: Hall of Fame
@@ -109,7 +108,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `is@jahez.net`
+  - Kontak: [is@jahez.net](mailto:is@jahez.net)
   - Bahasa: EN
   - Domain: `jahez.net`, `jahezgroup.com`
   - Kanal: email
@@ -117,11 +116,11 @@
 
   </details>
 
-- [PayTabs](https://ai.paytabs.com/en/paytabs-bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Hanya pengungkapan terkoordinasi: temuan tidak boleh dipublikasikan tanpa persetujuan tertulis sebelumnya dari PayTabs, dan peserta harus menyetujui syarat dan ketentuan PayTabs.
+- [PayTabs](https://ai.paytabs.com/en/paytabs-bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Hanya pengungkapan terkoordinasi: temuan tidak boleh dipublikasikan tanpa persetujuan tertulis sebelumnya dari PayTabs, dan peserta harus menyetujui syarat dan ketentuan PayTabs.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://sales.paytabs.com/t/icQVjQac2zus
+  - [Pengajuan](https://sales.paytabs.com/t/icQVjQac2zus)
   - Imbalan: Bounty berbayar (USD 100 hingga USD 2.000 tergantung tingkat keparahan, situs web yang terdampak, dan kualitas laporan; laporan luar biasa dapat menerima lebih. Hadiah sepenuhnya menjadi kebijakan PayTabs.)
   - Bahasa: EN/AR
   - Domain: `paytabs.com`
@@ -130,7 +129,7 @@
 
   </details>
 
-- [RatePro](https://www.ratepro-sa.com/marketing/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [RatePro](https://www.ratepro-sa.com/marketing/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -144,7 +143,7 @@
 
   </details>
 
-- [ReWhats](https://rewhats.reit.sa/responsible-disclosure?lang=en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [ReWhats](https://rewhats.reit.sa/responsible-disclosure?lang=en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -158,12 +157,12 @@
 
   </details>
 
-- [SAHM](https://sahm.sa/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [SAHM](https://sahm.sa/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sahm.sa`
-  - security.txt: https://sahm.sa/.well-known/security.txt
+  - Kontak: [security@sahm.sa](mailto:security@sahm.sa)
+  - [security.txt](https://sahm.sa/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "نلتزم بعدم اتخاذ أي إجراء قانوني ضد من يلتزم بهذه السياسة بحسن نية ولا يتجاوز الحد اللازم لإثبات الثغرة"
   - Pengakuan: Ucapan terima kasih
@@ -174,11 +173,11 @@
 
   </details>
 
-- [Tarabut](https://tarabut.com/sa/resources/vulnerability-disclosure-programme) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengungkapan publik memerlukan persetujuan eksplisit dari Tarabut, bahkan setelah kerentanan diperbaiki.
+- [Tarabut](https://tarabut.com/sa/resources/vulnerability-disclosure-programme) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Pengungkapan publik memerlukan persetujuan eksplisit dari Tarabut, bahkan setelah kerentanan diperbaiki.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability-disclosure@tarabut.com`
+  - Kontak: [vulnerability-disclosure@tarabut.com](mailto:vulnerability-disclosure@tarabut.com)
   - Bahasa: EN
   - Domain: `tarabut.com`, `tarabutgateway.io`
   - Kanal: email
@@ -186,7 +185,7 @@
 
   </details>
 
-- [Zid](https://bounty.zid.sa/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zid](https://bounty.zid.sa/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -200,11 +199,11 @@
 
 ## Universitas & institusi (7)
 
-- [Taibah University](https://www.taibahu.edu.sa/information-security-alert) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Taibah University](https://www.taibahu.edu.sa/information-security-alert) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ISMS@taibahu.edu.sa`
+  - Kontak: [ISMS@taibahu.edu.sa](mailto:ISMS@taibahu.edu.sa)
   - Safe harbor: Parsial
   - Kutipan safe harbor: "تقديم البلاغ عبر القنوات الرسمية المعتمدة لا يترتب عليه أي مسؤولية على مقدم البلاغ"
   - Bahasa: AR
@@ -219,18 +218,18 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [King Abdulaziz University](https://kau.edu.sa/ar/page/cybersecurity-center) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [King Abdulaziz University](https://kau.edu.sa/ar/page/cybersecurity-center) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@kau.edu.sa`
+  - Kontak: [cybersecurity@kau.edu.sa](mailto:cybersecurity@kau.edu.sa)
   - Bahasa: AR
   - Domain: `kau.edu.sa`
   - Kanal: email
   - Pusat Keamanan Siber Universitas King Abdulaziz menjelaskan perannya dalam kebijakan, respons insiden, dan kesadaran, serta mencantumkan cybersecurity@kau.edu.sa (telepon 0126400000) sebagai kontak. Halaman ini merupakan kontak departemen, bukan program pengungkapan formal, dan tidak menerbitkan hadiah, pengakuan, atau safe harbor.
 
   </details>
-- [King Saud University](https://cyber.ksu.edu.sa/en/Reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [King Saud University](https://cyber.ksu.edu.sa/en/Reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -240,29 +239,29 @@
   - Departemen Umum Keamanan Siber Universitas King Saud menjalankan formulir publik untuk melaporkan insiden siber yang juga mencakup kerentanan pada situs dan aplikasi universitas, dengan pilihan jenis seperti SQL injection, XSS, CSRF, RCE, LFI/RFI, command injection, directory traversal, broken authentication, insecure deserialization, dan salah konfigurasi. Formulir meminta detail insiden, prioritas, dan deskripsi. Tidak ada kebijakan, safe harbor, hadiah, atau pengakuan yang diterbitkan.
 
   </details>
-- [Najran University Cybersecurity Administration](https://portal.nu.edu.sa/en/w/report-a-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Najran University Cybersecurity Administration](https://portal.nu.edu.sa/en/w/report-a-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `care@nu.edu.sa`
+  - Kontak: [care@nu.edu.sa](mailto:care@nu.edu.sa)
   - Bahasa: AR/EN
   - Domain: `nu.edu.sa`
   - Kanal: email, portal
   - Halaman layanan Universitas Najran untuk melaporkan kerentanan keamanan atau insiden siber kepada Administrasi Keamanan Siber. Audiens sasaran tercantum sebagai "Citizen" (warga); layanan gratis melalui aplikasi web universitas, dan halaman juga mencantumkan care@nu.edu.sa sebagai email kontak. Tidak ada kebijakan, safe harbor, atau hadiah yang dinyatakan.
 
   </details>
-- [Qassim University](https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Qassim University](https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `IR@qu.edu.sa`
+  - Kontak: [IR@qu.edu.sa](mailto:IR@qu.edu.sa)
   - Bahasa: AR/EN
   - Domain: `qu.edu.sa`
   - Kanal: email
   - Manajemen Keamanan Siber Universitas Qassim menjalankan layanan pelaporan kerentanan dan insiden melalui alamat surel (IR@qu.edu.sa), hotline (0163022444), dan formulir pelaporan elektronik. Laporan sebaiknya menyertakan lokasi kerentanan, tingkat risiko, dan deskripsi. Halaman ini tidak menerbitkan kebijakan pengungkapan, safe harbor, pengakuan, atau hadiah.
 
   </details>
-- [Shaqra University Cybersecurity Incident Response](https://www.su.edu.sa/en/services/cybersecurity-incident-response) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Layanan ini terbatas untuk "Faculty Staff and Members" (dosen, staf, dan anggota) dan diakses melalui login ke sistem Maak.
+- [Shaqra University Cybersecurity Incident Response](https://www.su.edu.sa/en/services/cybersecurity-incident-response) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Layanan ini terbatas untuk "Faculty Staff and Members" (dosen, staf, dan anggota) dan diakses melalui login ke sistem Maak.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -272,11 +271,11 @@
   - Layanan universitas untuk melaporkan insiden keamanan siber atau meminta penutupan kerentanan keamanan yang ditemukan. Halaman menyebut audiens sasaran "Faculty Staff and Members" dan satu-satunya kanal adalah sistem Maak, sehingga pelaporan memerlukan login universitas. Tidak ada kebijakan, safe harbor, atau hadiah yang dinyatakan.
 
   </details>
-- [Taif University Cybersecurity Administration](https://www.tu.edu.sa/Ar/%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-/334/Pages/23313/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%D9%84%D9%84%D8%A5%D8%A8%D9%84%D8%A7%D8%BA-%D8%B9%D9%86-%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D9%88-%D8%AB%D8%BA%D8%B1%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pemberitahuan ini hanya ditujukan kepada anggota Universitas Taif ("para anggota Universitas Taif").
+- [Taif University Cybersecurity Administration](https://www.tu.edu.sa/Ar/%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-/334/Pages/23313/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%D9%84%D9%84%D8%A5%D8%A8%D9%84%D8%A7%D8%BA-%D8%B9%D9%86-%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D9%88-%D8%AB%D8%BA%D8%B1%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Pemberitahuan ini hanya ditujukan kepada anggota Universitas Taif ("para anggota Universitas Taif").
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ir@tu.edu.sa`
+  - Kontak: [ir@tu.edu.sa](mailto:ir@tu.edu.sa)
   - Bahasa: AR/EN
   - Domain: `tu.edu.sa`
   - Kanal: email, form

@@ -1,23 +1,18 @@
 # Kenya
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Kenya.md)
 
-**5 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (2)](#universitas--institusi-2)
+**5 VDP & bounty aktif** · **8 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -34,11 +29,11 @@
 
   </details>
 
-- [NC4 Kenya Responsible Vulnerability Disclosure](https://nc4.go.ke/get-involved/cvd) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [NC4 Kenya Responsible Vulnerability Disclosure](https://nc4.go.ke/get-involved/cvd) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@nc4.go.ke`
+  - Kontak: [info@nc4.go.ke](mailto:info@nc4.go.ke)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `nc4.go.ke`
@@ -52,7 +47,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [KE-CIRT Report a Vulnerability](https://ke-cirt.go.ke/report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KE-CIRT Report a Vulnerability](https://ke-cirt.go.ke/report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -70,7 +65,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Kwale County](https://kwale.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kwale County](https://kwale.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -80,11 +75,11 @@
   - Kontak county.
 
   </details>
-- [NG-CDF Likoni](https://likoni.cdf.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NG-CDF Likoni](https://likoni.cdf.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `admin@likoni.cdf.go.ke`
+  - Kontak: [admin@likoni.cdf.go.ke](mailto:admin@likoni.cdf.go.ke)
   - Bahasa: EN
   - Domain: `likoni.cdf.go.ke`
   - Kanal: email, security_txt
@@ -94,7 +89,7 @@
 
 ## Perusahaan & platform (6)
 
-- [KVUC](https://kvuc.ac.ke/security/report) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [KVUC](https://kvuc.ac.ke/security/report) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -112,7 +107,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@safaricom.co.ke`
+  - Kontak: [bugbounty@safaricom.co.ke](mailto:bugbounty@safaricom.co.ke)
   - Bahasa: EN
   - Domain: `safaricom.co.ke`
   - Kanal: email
@@ -120,7 +115,7 @@
 
   </details>
 
-- [Workpay](https://www.myworkpay.com/workpay-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Workpay](https://www.myworkpay.com/workpay-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -139,14 +134,14 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Diamond Trust Bank Responsible Disclosure](https://dtbafrica.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Diamond Trust Bank Responsible Disclosure](https://dtbafrica.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `InternalSOC@dtbafrica.com`
-  - Kebijakan: https://security.diamondtrustbank.co.ke/disclosure-policy/
-  - PGP: https://security.diamondtrustbank.co.ke/.well-known/pgp-key.txt
-  - Hall of Fame: https://security.diamondtrustbank.co.ke/hall-of-fame/
+  - Kontak: [InternalSOC@dtbafrica.com](mailto:InternalSOC@dtbafrica.com)
+  - [Kebijakan](https://security.diamondtrustbank.co.ke/disclosure-policy/)
+  - [PGP](https://security.diamondtrustbank.co.ke/.well-known/pgp-key.txt)
+  - [Hall of Fame](https://security.diamondtrustbank.co.ke/hall-of-fame/)
   - Pengakuan: Hall of Fame
   - Bahasa: EN/SW
   - Domain: `dtbafrica.com`, `diamondtrustbank.co.ke`
@@ -154,22 +149,22 @@
   - security.txt RFC 9116 di situs grup DTB Africa (kantor pusat Kenya) mencantumkan kontak keamanan InternalSOC@dtbafrica.com, kunci PGP, halaman hall of fame, dan kebijakan pengungkapan, dengan bahasa Inggris dan Swahili. Portal kebijakan security.diamondtrustbank.co.ke dilindungi login Cloudflare Access, sehingga teks kebijakan tidak dapat dibaca: status safe harbor, hadiah, dan cakupan belum diketahui.
 
   </details>
-- [KENET-CERT (Kenya)](https://www.kenet.or.ke/node/106) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KENET-CERT (Kenya)](https://www.kenet.or.ke/node/106) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@kenet.or.ke`
+  - Kontak: [info@kenet.or.ke](mailto:info@kenet.or.ke)
   - Bahasa: EN
   - Domain: `kenet.or.ke`
   - Kanal: email
   - Kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); portal https://cert.kenet.or.ke/; insiden dilaporkan via email/portal dukungan/helpdesk.
 
   </details>
-- [TESPOK iCSIRT - Reporting a Security Breach/Incident](https://www.tespok.co.ke/?page_id=6575) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TESPOK iCSIRT - Reporting a Security Breach/Incident](https://www.tespok.co.ke/?page_id=6575) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `icsirt@tespok.co.ke`
+  - Kontak: [icsirt@tespok.co.ke](mailto:icsirt@tespok.co.ke)
   - Bahasa: EN
   - Domain: `tespok.co.ke`
   - Kanal: email, cert
@@ -184,7 +179,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Kenyatta University](https://ku.ac.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kenyatta University](https://ku.ac.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -194,7 +189,7 @@
   - Izin dulu.
 
   </details>
-- [Open University of Kenya](https://ouk.ac.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Open University of Kenya](https://ouk.ac.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 

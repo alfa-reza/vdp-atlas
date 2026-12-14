@@ -1,23 +1,15 @@
 # Mongolia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Mongolia.md)
 
-**0 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**0 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,32 +20,32 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [MNCERT/CC (Mongolia)](https://www.mncert.org) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [MNCERT/CC (Mongolia)](https://www.mncert.org) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@mncert.org`
+  - Kontak: [info@mncert.org](mailto:info@mncert.org)
   - Domain: `mncert.org`
   - Kanal: cert, email
   - CERT komunitas non-pemerintah (anggota operasional APCERT/FIRST), pemantauan phishing dan statistik ancaman; kanal koordinasi, bukan VDP;. Mongolia punya tiga CERT: National CSIRT (ncsirt.gov.mn), MNCERT/CC NGO ini, dan Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, berdiri 2023 di bawah Kementerian Pengembangan Digital) yang tercantum terpisah di halaman Mongolia.
 
   </details>
-- [National CSIRT of Mongolia (Mongolia)](https://ncsirt.gov.mn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [National CSIRT of Mongolia (Mongolia)](https://ncsirt.gov.mn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@ncsirt.gov.mn`
+  - Kontak: [contact@ncsirt.gov.mn](mailto:contact@ncsirt.gov.mn)
   - Bahasa: MN/EN
   - Domain: `ncsirt.gov.mn`
   - Kanal: email
   - Mencakup situs pemerintah termasuk Kota Ulaanbaatar.
 
   </details>
-- [Public CSIRT of Mongolia (Pubcert) incident & vulnerability reporting](https://pubcert.mn/en/rfc2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Public CSIRT of Mongolia (Pubcert) incident & vulnerability reporting](https://pubcert.mn/en/rfc2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@pubcert.mn`
+  - Kontak: [contact@pubcert.mn](mailto:contact@pubcert.mn)
   - Bahasa: MN/EN
   - Domain: `pubcert.mn`
   - Kanal: email
@@ -68,12 +60,12 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [DreamOn](https://dreamon.mn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [DreamOn](https://dreamon.mn/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@dreamon.mn`
-  - Kebijakan: https://dream.mn/compliance
+  - Kontak: [security@dreamon.mn](mailto:security@dreamon.mn)
+  - [Kebijakan](https://dream.mn/compliance)
   - Bahasa: EN
   - Domain: `dream.mn`, `dreamon.mn`
   - Kanal: email

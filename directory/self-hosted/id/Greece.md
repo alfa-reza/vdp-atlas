@@ -1,23 +1,16 @@
 # Yunani
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Greece.md)
 
-**1 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**1 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,22 +21,22 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [GRNET CERT (CERT-GR)](https://cert.grnet.gr/en/report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [GRNET CERT (CERT-GR)](https://cert.grnet.gr/en/report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@grnet.gr`
+  - Kontak: [cert@grnet.gr](mailto:cert@grnet.gr)
   - Bahasa: EN/EL
   - Domain: `grnet.gr`
   - Kanal: email, cert
   - CERT nasional untuk jaringan riset dan pendidikan Yunani (GRNET). Halaman pelaporan insiden publik dengan kontak email cert@grnet.gr dan sidik jari kunci PGP AB282D0F01688D2938E5470AEF9BCF8F79CD0710. Tidak ada pernyataan safe harbor di halaman tersebut.
 
   </details>
-- [NCSA](https://cyber.gov.gr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NCSA](https://cyber.gov.gr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@cyber.gov.gr`
+  - Kontak: [csirt@cyber.gov.gr](mailto:csirt@cyber.gov.gr)
   - Bahasa: EL
   - Domain: `cyber.gov.gr`
   - Kanal: cert, email
@@ -58,12 +51,12 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [City of Athens (Municipality of Athens)](https://cityofathens.gr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [City of Athens (Municipality of Athens)](https://cityofathens.gr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `noc@noc.cityofathens.gr`
-  - security.txt: https://cityofathens.gr/.well-known/security.txt
+  - Kontak: [noc@noc.cityofathens.gr](mailto:noc@noc.cityofathens.gr)
+  - [security.txt](https://cityofathens.gr/.well-known/security.txt)
   - Bahasa: EL/EN
   - Domain: `cityofathens.gr`
   - Kanal: security_txt, email
@@ -73,7 +66,7 @@
 
 ## Perusahaan & platform (1)
 
-- [Viva.com](https://www.viva.com/en-gr/responsible-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Viva.com](https://www.viva.com/en-gr/responsible-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -93,11 +86,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [AUTH-CERT (Aristotle University of Thessaloniki)](https://it.auth.gr/en/service/cert-en/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [AUTH-CERT (Aristotle University of Thessaloniki)](https://it.auth.gr/en/service/cert-en/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@auth.gr`
+  - Kontak: [cert@auth.gr](mailto:cert@auth.gr)
   - Bahasa: EL/EN
   - Domain: `auth.gr`
   - Kanal: cert, email

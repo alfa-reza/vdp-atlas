@@ -1,23 +1,18 @@
 # Ekuador
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Ecuador.md)
 
-**3 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (1)](#universitas--institusi-1)
+**3 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +23,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [EcuCERT](http://www.ecucert.gob.ec/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [EcuCERT](http://www.ecucert.gob.ec/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `incidente@ecucert.gob.ec`
+  - Kontak: [incidente@ecucert.gob.ec](mailto:incidente@ecucert.gob.ec)
   - Bahasa: ES/EN
   - Domain: `ecucert.gob.ec`
   - Kanal: email
@@ -42,7 +37,7 @@
 
 ## Pemerintah daerah (1)
 
-- [UTPL](https://csirt.utpl.edu.ec/vulnerabilidades) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [UTPL](https://csirt.utpl.edu.ec/vulnerabilidades) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -56,7 +51,7 @@
 
 ## Perusahaan & platform (4)
 
-- [MiBoleto.ec](https://www.miboleto.ec/uso-aceptable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [MiBoleto.ec](https://www.miboleto.ec/uso-aceptable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -68,12 +63,12 @@
 
   </details>
 
-- [Prendy (VENDLY S.A.S.)](https://prendy.ec/es/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Prendy (VENDLY S.A.S.)](https://prendy.ec/es/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@prendy.ec`
-  - security.txt: https://prendy.ec/.well-known/security.txt
+  - Kontak: [security@prendy.ec](mailto:security@prendy.ec)
+  - [security.txt](https://prendy.ec/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Prendy se compromete a no tomar acciones legales contra investigadores que cumplan estas reglas de divulgación responsable."
   - Bahasa: ES/EN
@@ -88,7 +83,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CEDIA CSIRT](https://www.investigacionsalud.gob.ec/socializacion-de-servicios/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CEDIA CSIRT](https://www.investigacionsalud.gob.ec/socializacion-de-servicios/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -97,14 +92,14 @@
   - Tanpa pengakuan dijanjikan; CSIRT jaringan universitas untuk institusi anggota; hanya rujukan koordinasi, dengan izin pemilik aset.
 
   </details>
-- [CERT Radical (Grupo Radical)](https://www.gruporadical.com/servicios/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT Radical (Grupo Radical)](https://www.gruporadical.com/servicios/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@gruporadical.com`
-  - Kebijakan: https://www.gruporadical.com/RFC-2350-espanol.pdf
-  - Pengajuan: https://www.gruporadical.com/reporte-incidentes
-  - PGP: https://www.gruporadical.com/publickey_CERT.txt
+  - Kontak: [info@gruporadical.com](mailto:info@gruporadical.com)
+  - [Kebijakan](https://www.gruporadical.com/RFC-2350-espanol.pdf)
+  - [Pengajuan](https://www.gruporadical.com/reporte-incidentes)
+  - [PGP](https://www.gruporadical.com/publickey_CERT.txt)
   - Bahasa: ES/EN
   - Domain: `gruporadical.com`
   - Kanal: form, email, cert
@@ -119,7 +114,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [UTA](https://uta.edu.ec/seguridad-de-la-informacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UTA](https://uta.edu.ec/seguridad-de-la-informacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 

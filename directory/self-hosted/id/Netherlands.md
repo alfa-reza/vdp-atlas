@@ -1,29 +1,33 @@
 # Belanda
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Netherlands.md)
 
-**163 VDP & bounty aktif** · **13 kontak pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (67)](#pemerintah-daerah-67) · [Perusahaan & platform (75)](#perusahaan--platform-75) · [Universitas & institusi (24)](#universitas--institusi-24) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
+**163 VDP & bounty aktif** · **13 kontak pelaporan pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (67)](#pemerintah-daerah-67) · [Perusahaan & platform (75)](#perusahaan--platform-75) · [Universitas & institusi (24)](#universitas--institusi-24) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> Suvenir / imbalan token
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> Kredit CVE
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
+**Loncat ke huruf:** [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Z](#letter-z)
+
 ## Pemerintah pusat (8)
 
-- [De Rechtspraak](https://www.rechtspraak.nl/English/Contact/Pages/Contact-point-vulnerabilities-responsible-disclosure.aspx) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+<a id="letter-d"></a>
+
+- [De Rechtspraak](https://www.rechtspraak.nl/English/Contact/Pages/Contact-point-vulnerabilities-responsible-disclosure.aspx) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -37,11 +41,11 @@
 
   </details>
 
-- [DeNederlandscheBank](https://www.dnb.nl/en/privacy-and-security/report-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [DeNederlandscheBank](https://www.dnb.nl/en/privacy-and-security/report-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cvd@dnb.nl`
+  - Kontak: [cvd@dnb.nl](mailto:cvd@dnb.nl)
   - Imbalan: Bounty berbayar
   - Domain: `dnb.nl`
   - Kanal: email
@@ -49,11 +53,11 @@
 
   </details>
 
-- [Dutch Tax / FIOD / Toeslagen CVD](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Dutch Tax / FIOD / Toeslagen CVD](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cvd@belastingdienst.nl`
+  - Kontak: [cvd@belastingdienst.nl](mailto:cvd@belastingdienst.nl)
   - Pengakuan: Hall of Fame, Surat apresiasi
   - Bahasa: EN/NL
   - Domain: `belastingdienst.nl`
@@ -62,7 +66,9 @@
 
   </details>
 
-- [Eerste Kamer der Staten-Generaal](https://www.eerstekamer.nl/begrip/responsible_disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-e"></a>
+
+- [Eerste Kamer der Staten-Generaal](https://www.eerstekamer.nl/begrip/responsible_disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -76,18 +82,22 @@
 
   </details>
 
+<a id="letter-g"></a>
+
 - [Government of Netherlands](https://www.government.nl/topics/cybercrime/fighting-cybercrime-in-the-netherlands/responsible-disclosure)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@ncsc.nl`
+  - Kontak: [cert@ncsc.nl](mailto:cert@ncsc.nl)
   - Domain: `government.nl`
   - Kanal: email
   - Halaman pengungkapan yang bertanggung jawab pemerintah Belanda di government.nl. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
   </details>
 
-- [NCSC-NL CVD](https://www.ncsc.nl/en/services/report-a-vulnerability) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+<a id="letter-n"></a>
+
+- [NCSC-NL CVD](https://www.ncsc.nl/en/services/report-a-vulnerability) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -100,11 +110,11 @@
 
   </details>
 
-- [Nederlandse Omroep Stichting (NOS)](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Nederlandse Omroep Stichting (NOS)](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://over.nos.nl/wp-content/uploads/2026/06/260615_NOS-Responsible-disclosure-beleid_NE_EN.pdf
+  - [Kebijakan](https://over.nos.nl/wp-content/uploads/2026/06/260615_NOS-Responsible-disclosure-beleid_NE_EN.pdf)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "De NOS onderneemt geen civiele of strafrechtelijke stappen tegen jou"
   - Pengakuan: Suvenir
@@ -115,7 +125,9 @@
 
   </details>
 
-- [Statistics Netherlands (CBS)](https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-s"></a>
+
+- [Statistics Netherlands (CBS)](https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -131,11 +143,13 @@
 
 ## Pemerintah daerah (67)
 
-- [Alkmaar](https://www.alkmaar.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-a"></a>
+
+- [Alkmaar](https://www.alkmaar.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@alkmaar.nl`
+  - Kontak: [security@alkmaar.nl](mailto:security@alkmaar.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Wij zullen geen juridische stappen ondernemen tegen melders die zich aan deze regels houden."
   - Bahasa: NL
@@ -145,7 +159,7 @@
 
   </details>
 
-- [Amsterdam](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Amsterdam](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -157,7 +171,7 @@
 
   </details>
 
-- [Apeldoorn](https://www.apeldoorn.nl/en/coordinated-vulnerability-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Apeldoorn](https://www.apeldoorn.nl/en/coordinated-vulnerability-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -171,11 +185,13 @@
 
   </details>
 
-- [Beverwijk](https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+<a id="letter-b"></a>
+
+- [Beverwijk](https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@beverwijk.nl`
+  - Kontak: [security@beverwijk.nl](mailto:security@beverwijk.nl)
   - Pengakuan: Hall of Fame
   - Bahasa: NL/EN
   - Domain: `beverwijk.nl`
@@ -184,7 +200,7 @@
 
   </details>
 
-- [Breda](https://www.breda.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Breda](https://www.breda.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -197,7 +213,9 @@
 
   </details>
 
-- [CERT-WM](https://www.cert-wm.nl/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+<a id="letter-c"></a>
+
+- [CERT-WM](https://www.cert-wm.nl/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -212,11 +230,11 @@
 
   </details>
 
-- [De Fryske Marren](https://www.defryskemarren.nl/privacy/datalek-melden-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [De Fryske Marren](https://www.defryskemarren.nl/privacy/datalek-melden-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@defryskemarren.nl`
+  - Kontak: [info@defryskemarren.nl](mailto:info@defryskemarren.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Wanneer u aan alle bovenstaande voorwaarden voldoet, doen wij geen strafrechtelijke aangifte tegen u en spannen we ook geen civielrechtelijke zaak tegen u aan."
   - Pengakuan: Ucapan terima kasih
@@ -227,11 +245,11 @@
 
   </details>
 
-- [Emmen](https://gemeente.emmen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Emmen](https://gemeente.emmen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `gemeente@emmen.nl`
+  - Kontak: [gemeente@emmen.nl](mailto:gemeente@emmen.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Als u aan alle bovenstaande voorwaarden voldoet, doen wij geen strafrechtelijke aangifte tegen u en spannen ook geen civielrechtelijke zaak tegen u aan."
   - Pengakuan: Ucapan terima kasih
@@ -242,11 +260,11 @@
 
   </details>
 
-- [Enschede](https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Enschede](https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `resdis@enschede.nl`
+  - Kontak: [resdis@enschede.nl](mailto:resdis@enschede.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen."
   - Pengakuan: Ucapan terima kasih
@@ -257,11 +275,11 @@
 
   </details>
 
-- [Epe](https://www.epe.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Epe](https://www.epe.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `gemeente@epe.nl`
+  - Kontak: [gemeente@epe.nl](mailto:gemeente@epe.nl)
   - Pengakuan: Hall of Fame
   - Bahasa: NL
   - Domain: `epe.nl`
@@ -270,7 +288,9 @@
 
   </details>
 
-- [Flevoland Province](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-f"></a>
+
+- [Flevoland Province](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -284,11 +304,11 @@
 
   </details>
 
-- [Fryslân Province](https://www.fryslan.frl/over-deze-site) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Fryslân Province](https://www.fryslan.frl/over-deze-site) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@fryslan.frl`
+  - Kontak: [abuse@fryslan.frl](mailto:abuse@fryslan.frl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "indien u bij de melding van een door u geconstateerde zwakke plek in een informatiesysteem van de provincie Fryslân aan alle bovenstaande voorwaarden voldoet, zullen we geen juridische consequenties verbinden aan deze melding"
   - Pengakuan: Ucapan terima kasih
@@ -299,11 +319,11 @@
 
   </details>
 
-- [Gelderland Province](https://www.gelderland.nl/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Gelderland Province](https://www.gelderland.nl/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@gelderland.nl`
+  - Kontak: [security@gelderland.nl](mailto:security@gelderland.nl)
   - Pengakuan: Hall of Fame
   - Bahasa: NL/EN
   - Domain: `gelderland.nl`
@@ -312,7 +332,7 @@
 
   </details>
 
-- [Gemeente Alphen aan den Rijn](https://www.alphenaandenrijn.nl/Over_deze_website/Kwetsbaarheid_computersysteem_melden) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gemeente Alphen aan den Rijn](https://www.alphenaandenrijn.nl/Over_deze_website/Kwetsbaarheid_computersysteem_melden) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -325,11 +345,11 @@
 
   </details>
 
-- [Gemeente Amersfoort](https://www.amersfoort.nl/over-deze-website) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gemeente Amersfoort](https://www.amersfoort.nl/over-deze-website) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `servicedesk@amersfoort.nl`
+  - Kontak: [servicedesk@amersfoort.nl](mailto:servicedesk@amersfoort.nl)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NL
   - Domain: `amersfoort.nl`
@@ -338,7 +358,7 @@
 
   </details>
 
-- [Gemeente Amstelveen](https://www.amstelveen.nl/beveiligingslek-andere-kwetsbaarheid-melden-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gemeente Amstelveen](https://www.amstelveen.nl/beveiligingslek-andere-kwetsbaarheid-melden-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -353,14 +373,14 @@
 
   </details>
 
-- [Gemeente Arnhem](https://www.arnhem.nl) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Gemeente Arnhem](https://www.arnhem.nl) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@connectie.nl`
-  - Kebijakan: https://connectie.nl/proclaimer/reporting-vulnerabilities-responsible-disclosure-coordinated-vulnerability-disclosure-cvd/
-  - security.txt: https://www.arnhem.nl/.well-known/security.txt
-  - PGP: https://www.connectie.nl/pgp-key.txt
+  - Kontak: [cert@connectie.nl](mailto:cert@connectie.nl)
+  - [Kebijakan](https://connectie.nl/proclaimer/reporting-vulnerabilities-responsible-disclosure-coordinated-vulnerability-disclosure-cvd/)
+  - [security.txt](https://www.arnhem.nl/.well-known/security.txt)
+  - [PGP](https://www.connectie.nl/pgp-key.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Als u bij melding aan bovenstaande voorwaarden voldoet, zal De Connectie geen juridische consequenties verbinden aan deze melding."
   - Bahasa: NL/EN
@@ -370,7 +390,7 @@
 
   </details>
 
-- [Gemeente Den Haag](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Gemeente Den Haag](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -384,11 +404,11 @@
 
   </details>
 
-- [Gemeente Deventer](https://www.deventer.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gemeente Deventer](https://www.deventer.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ciso@dowr.nl`
+  - Kontak: [ciso@dowr.nl](mailto:ciso@dowr.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Als je aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen je doen en ook geen civielrechtelijke zaak tegen je aanspannen."
   - Pengakuan: Ucapan terima kasih
@@ -400,11 +420,11 @@
 
   </details>
 
-- [Gemeente Dordrecht](https://cms.dordrecht.nl/Configuratie/Footer/Over_de_website/Over_de_website/Zwakke_plek_in_onze_systemen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gemeente Dordrecht](https://cms.dordrecht.nl/Configuratie/Footer/Over_de_website/Over_de_website/Zwakke_plek_in_onze_systemen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `coordinatedvulnerabilitydisclosure@drechtsteden.nl`
+  - Kontak: [coordinatedvulnerabilitydisclosure@drechtsteden.nl](mailto:coordinatedvulnerabilitydisclosure@drechtsteden.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "als u zich houdt aan de genoemde voorwaarden, doen wij geen aangifte."
   - Pengakuan: Ucapan terima kasih
@@ -416,11 +436,11 @@
 
   </details>
 
-- [Gemeente Gouda](https://www.gouda.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gemeente Gouda](https://www.gouda.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `gemeente@gouda.nl`
+  - Kontak: [gemeente@gouda.nl](mailto:gemeente@gouda.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Wij ondernemen geen juridische stappen tegen u als melder als u zich aan bovenstaande voorwaarden houdt."
   - Pengakuan: Ucapan terima kasih
@@ -431,11 +451,11 @@
 
   </details>
 
-- [Gemeente Heerlen](https://www.heerlen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gemeente Heerlen](https://www.heerlen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `informatiebeveiliging@heerlen.nl`
+  - Kontak: [informatiebeveiliging@heerlen.nl](mailto:informatiebeveiliging@heerlen.nl)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NL
   - Domain: `heerlen.nl`
@@ -444,11 +464,11 @@
 
   </details>
 
-- [Gemeente Leeuwarden](https://www.leeuwarden.nl/privacy-en-avg/datalek-of-ander-incident-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Gemeente Leeuwarden](https://www.leeuwarden.nl/privacy-en-avg/datalek-of-ander-incident-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `wittehoed@leeuwarden.nl`
+  - Kontak: [wittehoed@leeuwarden.nl](mailto:wittehoed@leeuwarden.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Wij doen geen strafrechtelijke aangifte tegen u en spannen ook geen civielrechtelijke zaak tegen u aan wanneer u aan alle bovenstaande voorwaarden voldoet."
   - Bahasa: NL
@@ -458,14 +478,14 @@
 
   </details>
 
-- [Gemeente Maastricht](https://www.maastricht.nl) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gemeente Maastricht](https://www.maastricht.nl) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cvd@cert-gm.net`
-  - Kebijakan: https://cert-gm.net/policy.md
-  - security.txt: https://www.maastricht.nl/.well-known/security.txt
-  - PGP: https://cert-gm.net/.well-known/pgp-key.txt
+  - Kontak: [cvd@cert-gm.net](mailto:cvd@cert-gm.net)
+  - [Kebijakan](https://cert-gm.net/policy.md)
+  - [security.txt](https://www.maastricht.nl/.well-known/security.txt)
+  - [PGP](https://cert-gm.net/.well-known/pgp-key.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you follow this policy in good faith, we will not pursue legal action against you."
   - Pengakuan: Ucapan terima kasih
@@ -476,12 +496,12 @@
 
   </details>
 
-- [Gemeente Nijmegen](https://www.nijmegen.nl/diensten/privacy/beveiligings-of-datalek-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Gemeente Nijmegen](https://www.nijmegen.nl/diensten/privacy/beveiligings-of-datalek-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - security.txt: https://www.nijmegen.nl/.well-known/security.txt
-  - PGP: https://app4.nijmegen.nl/pgp-key.txt
+  - [security.txt](https://www.nijmegen.nl/.well-known/security.txt)
+  - [PGP](https://app4.nijmegen.nl/pgp-key.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Wij nemen geen juridische stappen als u zich houdt aan bovenstaande verzoeken"
   - Pengakuan: Hall of Fame
@@ -492,7 +512,7 @@
 
   </details>
 
-- [Gemeente Raalte](https://www.raalte.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Gemeente Raalte](https://www.raalte.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -505,7 +525,7 @@
 
   </details>
 
-- [Gemeente Sittard-Geleen](https://sittard-geleen.nl/onderwerpen/regelen/melding-of-klacht/kwetsbaarheidsmelding/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Gemeente Sittard-Geleen](https://sittard-geleen.nl/onderwerpen/regelen/melding-of-klacht/kwetsbaarheidsmelding/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -519,7 +539,7 @@
 
   </details>
 
-- [Gemeente Sluis](https://www.gemeentesluis.nl/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (parsial)
+- [Gemeente Sluis](https://www.gemeentesluis.nl/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -532,7 +552,7 @@
 
   </details>
 
-- [Gemeente Waalwijk](https://www.waalwijk.nl/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (parsial)
+- [Gemeente Waalwijk](https://www.waalwijk.nl/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -545,7 +565,7 @@
 
   </details>
 
-- [Gemeente Wageningen](https://www.wageningen.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Gemeente Wageningen](https://www.wageningen.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -559,11 +579,11 @@
 
   </details>
 
-- [Groningen city](https://gemeente.groningen.nl/file/beleid-responsible-disclosure-gemeente-groningen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Groningen city](https://gemeente.groningen.nl/file/beleid-responsible-disclosure-gemeente-groningen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@groningen.nl`
+  - Kontak: [cert@groningen.nl](mailto:cert@groningen.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Indien u bij de melding van een door u geconstateerde kwetsbaarheid in een ict-systeem van de gemeente Groningen aan alle bovenstaande voorwaarden voldoet, zullen we geen juridische consequenties verbinden aan deze melding."
   - Pengakuan: Hall of Fame
@@ -574,11 +594,11 @@
 
   </details>
 
-- [Groningen Province](https://www.provinciegroningen.nl/service/kwetsbaarheid-melden-/-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Groningen Province](https://www.provinciegroningen.nl/service/kwetsbaarheid-melden-/-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@provinciegroningen.nl`
+  - Kontak: [cert@provinciegroningen.nl](mailto:cert@provinciegroningen.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Als u bij de melding van een door u geconstateerde kwetsbaarheid in een ict-systeem van de provincie Groningen aan alle bovenstaande voorwaarden voldoet, zullen we geen juridische consequenties verbinden aan deze melding."
   - Bahasa: NL/EN
@@ -588,7 +608,9 @@
 
   </details>
 
-- [Het Waterschapshuis](https://www.hetwaterschapshuis.nl/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-h"></a>
+
+- [Het Waterschapshuis](https://www.hetwaterschapshuis.nl/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -601,11 +623,11 @@
 
   </details>
 
-- [Hoorn](https://www.hoorn.nl/responsibledisclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Hoorn](https://www.hoorn.nl/responsibledisclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@hoorn.nl`
+  - Kontak: [cert@hoorn.nl](mailto:cert@hoorn.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Wij nemen geen juridische stappen als u zich houdt aan bovenstaande verzoeken."
   - Pengakuan: Hall of Fame
@@ -616,11 +638,13 @@
 
   </details>
 
-- [Leiden](https://gemeente.leiden.nl/responsible-disclosure-meld-een-zwakke-plek-in-onze-systemen/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+<a id="letter-l"></a>
+
+- [Leiden](https://gemeente.leiden.nl/responsible-disclosure-meld-een-zwakke-plek-in-onze-systemen/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://gemeente.leiden.nl/formulieren/melding-van-een-beveiligingslek-of-ict-probleem/
+  - [Pengajuan](https://gemeente.leiden.nl/formulieren/melding-van-een-beveiligingslek-of-ict-probleem/)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Als u aan alle voorwaarden voldoet, doet de gemeente geen strafrechtelijke aangifte en start geen civielrechtelijke zaak tegen u."
   - Pengakuan: Hall of Fame
@@ -632,11 +656,11 @@
 
   </details>
 
-- [Limburg Province](https://www.limburg.nl/publish/pages/133/beleid_responsible_disclosure_provincie_limburg_1.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Limburg Province](https://www.limburg.nl/publish/pages/133/beleid_responsible_disclosure_provincie_limburg_1.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@prvlimburg.nl`
+  - Kontak: [cert@prvlimburg.nl](mailto:cert@prvlimburg.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Indien u bij de melding van een door u geconstateerde kwetsbaarheid in een ict-systeem van Provincie Limburg aan alle bovenstaande voorwaarden voldoet, zullen we geen juridische consequenties verbinden aan deze melding."
   - Pengakuan: Ucapan terima kasih
@@ -647,11 +671,13 @@
 
   </details>
 
-- [Maasdriel](https://www.maasdriel.nl/inwoner-en-ondernemer/privacy/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+<a id="letter-m"></a>
+
+- [Maasdriel](https://www.maasdriel.nl/inwoner-en-ondernemer/privacy/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@maasdriel.nl`
+  - Kontak: [info@maasdriel.nl](mailto:info@maasdriel.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Wanneer u een kwetsbaarheid vindt en zich daarbij gehouden heeft aan de procedure, hebben wij geen reden om juridische consequenties te verbinden aan uw melding."
   - Pengakuan: Hall of Fame
@@ -663,7 +689,7 @@
 
   </details>
 
-- [Moerdijk](https://werkenbij.moerdijk.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Moerdijk](https://werkenbij.moerdijk.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -678,11 +704,11 @@
 
   </details>
 
-- [Noord-Brabant Province](https://www.brabant.nl/loket/klachten-bezwaar/@5679/responsible-disclosure-provincie/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Noord-Brabant Province](https://www.brabant.nl/loket/klachten-bezwaar/@5679/responsible-disclosure-provincie/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `informatiebeveiliging@brabant.nl`
+  - Kontak: [informatiebeveiliging@brabant.nl](mailto:informatiebeveiliging@brabant.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Voldoe je bij je melding aan deze voorwaarden? Dan verbindt de provincie Noord-Brabant geen juridische consequenties aan de melding;"
   - Pengakuan: Ucapan terima kasih
@@ -693,11 +719,11 @@
 
   </details>
 
-- [Noord-Holland Province](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Noord-Holland Province](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `informatiebeveiliging@noord-holland.nl`
+  - Kontak: [informatiebeveiliging@noord-holland.nl](mailto:informatiebeveiliging@noord-holland.nl)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NL
   - Domain: `noord-holland.nl`
@@ -706,11 +732,13 @@
 
   </details>
 
-- [Omgevingsdienst Zuidoost-Brabant](https://odzob.nl/file-download/download/public/2962) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-o"></a>
+
+- [Omgevingsdienst Zuidoost-Brabant](https://odzob.nl/file-download/download/public/2962) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `digitaleveiligheid@odzob.nl`
+  - Kontak: [digitaleveiligheid@odzob.nl](mailto:digitaleveiligheid@odzob.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen."
   - Pengakuan: Ucapan terima kasih
@@ -721,7 +749,7 @@
 
   </details>
 
-- [Overbetuwe](https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Overbetuwe](https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -735,11 +763,11 @@
 
   </details>
 
-- [Overijssel Province](https://www.overijssel.nl/over-overijssel/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Overijssel Province](https://www.overijssel.nl/over-overijssel/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `informatiebeveiliging@overijssel.nl`
+  - Kontak: [informatiebeveiliging@overijssel.nl](mailto:informatiebeveiliging@overijssel.nl)
   - Pengakuan: Hall of Fame
   - Bahasa: NL
   - Domain: `overijssel.nl`
@@ -748,11 +776,13 @@
 
   </details>
 
-- [RID Utrecht](https://www.rid-utrecht.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+<a id="letter-r"></a>
+
+- [RID Utrecht](https://www.rid-utrecht.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `servicedesk@rid-utrecht.nl`
+  - Kontak: [servicedesk@rid-utrecht.nl](mailto:servicedesk@rid-utrecht.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen."
   - Pengakuan: Ucapan terima kasih
@@ -764,7 +794,7 @@
 
   </details>
 
-- [Rotterdam](https://www.rotterdam.nl/responsible-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Rotterdam](https://www.rotterdam.nl/responsible-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -776,11 +806,11 @@
 
   </details>
 
-- [Súdwest-Fryslân](https://sudwestfryslan.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Súdwest-Fryslân](https://sudwestfryslan.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `informatiebeveiliging@sudwestfryslan.nl`
+  - Kontak: [informatiebeveiliging@sudwestfryslan.nl](mailto:informatiebeveiliging@sudwestfryslan.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Wanneer je aan alle bovenstaande voorwaarden voldoet, doen wij geen strafrechtelijke aangifte tegen jou en spannen we ook geen civielrechtelijke zaak tegen je aan."
   - Pengakuan: Hall of Fame
@@ -791,7 +821,9 @@
 
   </details>
 
-- [Tilburg](https://www.tilburg.nl/proclaimer/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+<a id="letter-t"></a>
+
+- [Tilburg](https://www.tilburg.nl/proclaimer/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -803,11 +835,13 @@
 
   </details>
 
-- [Utrecht Province](https://www.provincie-utrecht.nl/responsible-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-u"></a>
+
+- [Utrecht Province](https://www.provincie-utrecht.nl/responsible-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cvd@provincie-utrecht.nl`
+  - Kontak: [cvd@provincie-utrecht.nl](mailto:cvd@provincie-utrecht.nl)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NL
   - Domain: `provincie-utrecht.nl`
@@ -816,11 +850,13 @@
 
   </details>
 
-- [Veenendaal](https://www.veenendaal.nl/algemeen/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+<a id="letter-v"></a>
+
+- [Veenendaal](https://www.veenendaal.nl/algemeen/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cvd@veenendaal.nl`
+  - Kontak: [cvd@veenendaal.nl](mailto:cvd@veenendaal.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Voldoe je aan alle voorwaarden? Dan ondernemen we geen juridische stappen tegen je."
   - Pengakuan: Hall of Fame
@@ -831,11 +867,11 @@
 
   </details>
 
-- [Veere](https://www.veere.nl/coordinated-vulnerability-disclosure-veere) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Veere](https://www.veere.nl/coordinated-vulnerability-disclosure-veere) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `CSIR@veere.nl`
+  - Kontak: [CSIR@veere.nl](mailto:CSIR@veere.nl)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NL/EN
   - Domain: `veere.nl`
@@ -844,11 +880,11 @@
 
   </details>
 
-- [Veiligheidsregio IJsselland](https://www.vrijsselland.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Veiligheidsregio IJsselland](https://www.vrijsselland.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@vrijsselland.nl`
+  - Kontak: [info@vrijsselland.nl](mailto:info@vrijsselland.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "indien aan alle bovenstaande voorwaarden wordt voldaan, zal er geen strafrechtelijke aangifte worden gedaan, en ook geen civielrechtelijke zaak worden aangespannen;"
   - Pengakuan: Hall of Fame
@@ -859,11 +895,11 @@
 
   </details>
 
-- [Velsen](https://www.velsen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Velsen](https://www.velsen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `kwetsbaarheden@velsen.nl`
+  - Kontak: [kwetsbaarheden@velsen.nl](mailto:kwetsbaarheden@velsen.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Als u aan alle bovenstaande voorwaarden voldoet, doet de gemeente geen strafrechtelijke aangifte tegen u en spant de gemeente ook geen civielrechtelijke zaak tegen u aan."
   - Pengakuan: Hall of Fame
@@ -875,7 +911,7 @@
 
   </details>
 
-- [VNG](https://vng.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [VNG](https://vng.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -889,7 +925,9 @@
 
   </details>
 
-- [Zaanstad](https://www.zaanstad.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-z"></a>
+
+- [Zaanstad](https://www.zaanstad.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -902,11 +940,11 @@
 
   </details>
 
-- [Zaltbommel](https://www.zaltbommel.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Zaltbommel](https://www.zaltbommel.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@zaltbommel.nl`
+  - Kontak: [info@zaltbommel.nl](mailto:info@zaltbommel.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Wanneer u een kwetsbaarheid vindt en zich daarbij gehouden heeft aan de procedure, hebben wij geen reden om juridische consequenties te verbinden aan uw melding."
   - Pengakuan: Hall of Fame
@@ -918,11 +956,11 @@
 
   </details>
 
-- [Zeeland Province](https://www.zeeland.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Zeeland Province](https://www.zeeland.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `servicedesk@zeeland.nl`
+  - Kontak: [servicedesk@zeeland.nl](mailto:servicedesk@zeeland.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Indien u zich heeft gehouden aan alle bovenstaande voorwaarden, zullen wij geen juridische consequenties verbinden aan de melding en de hack(poging)."
   - Imbalan: Suvenir / poin
@@ -937,7 +975,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `informatieveiligheid@pzh.nl`
+  - Kontak: [informatieveiligheid@pzh.nl](mailto:informatieveiligheid@pzh.nl)
   - Bahasa: EN
   - Domain: `zuid-holland.nl`
   - Kanal: email
@@ -945,7 +983,7 @@
 
   </details>
 
-- [Zutphen](https://zutphen.nl/privacy/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Zutphen](https://zutphen.nl/privacy/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -959,11 +997,11 @@
 
   </details>
 
-- [Zwolle](https://www.zwolle.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Zwolle](https://www.zwolle.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@zwolle.nl`
+  - Kontak: [security@zwolle.nl](mailto:security@zwolle.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Als u aan al de voorwaarden voldoet, doen wij geen strafrechtelijke aangifte. We spannen dan ook geen civielrechtelijke zaak tegen u aan."
   - Pengakuan: Ucapan terima kasih
@@ -980,7 +1018,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Drenthe Province](https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Drenthe Province](https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -992,25 +1030,25 @@
   - Kanal pelaporan pasif: provinsi meminta pelapor tidak mencari lebih jauh pada kecurigaan sekecil apa pun ("bij het geringste vermoeden niet verder te zoeken") dan melaporkan temuan insidental lewat formulir kontak umum atau secara anonim via NCSC. Kalimat hukumnya cacat sebagaimana diterbitkan (menyatakan konsekuensi hukum pada prinsipnya akan melekat pada laporan), sehingga tidak ada safe harbor yang dicatat; jangan melakukan pengujian. Tanda terima kasih yang layak dapat diberikan.
 
   </details>
-- [Gemeente Almere](https://www.almere.nl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Gemeente Almere](https://www.almere.nl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `securitymanagement@almere.nl`
+  - Kontak: [securitymanagement@almere.nl](mailto:securitymanagement@almere.nl)
   - Bahasa: NL/EN
   - Domain: `almere.nl`
   - Kanal: email, security_txt
   - security.txt dibaca langsung di domain resmi; file menyebut almere.nl sebagai titik pelaporan pusat untuk kerentanan dan insiden pada situs web yang dikelola gemeente; hanya kontak, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file.
 
   </details>
-- [Gemeente Hilversum](https://hilversum.nl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Gemeente Hilversum](https://hilversum.nl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `privacy@hilversum.nl`
-  - Kebijakan: https://www.informatiebeveiligingsdienst.nl/responsible-disclosure/
-  - PGP: https://hilversum.nl/.well-known/pgp-publickey.txt
-  - Hall of Fame: https://www.informatiebeveiligingsdienst.nl/responsible-disclosure/2023-coordinated-vulnerability-disclosure-hall-of-fame/
+  - Kontak: [privacy@hilversum.nl](mailto:privacy@hilversum.nl)
+  - [Kebijakan](https://www.informatiebeveiligingsdienst.nl/responsible-disclosure/)
+  - [PGP](https://hilversum.nl/.well-known/pgp-publickey.txt)
+  - [Hall of Fame](https://www.informatiebeveiligingsdienst.nl/responsible-disclosure/2023-coordinated-vulnerability-disclosure-hall-of-fame/)
   - Pengakuan: Hall of Fame
   - Bahasa: NL/EN
   - Domain: `hilversum.nl`, `werkenbij.hilversum.nl`, `woo.hilversum.nl`, `energieloket.hilversum.nl`
@@ -1018,7 +1056,7 @@
   - security.txt bertanda tangan PGP. Laporan juga dapat dikirim ke incident@IBDgemeenten.nl, layanan insiden bersama pemerintah kota.
 
   </details>
-- [Hoogheemraadschap van Rijnland](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Hoogheemraadschap van Rijnland](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1029,29 +1067,31 @@
   - Titik pelaporan kerentanan: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." Tidak ada aturan pengujian atau janji tanpa tindakan hukum yang diambil; anggap sebagai saluran pelaporan.
 
   </details>
-- [Veiligheidsregio Rotterdam-Rijnmond](https://vr-rr.nl/contact/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Veiligheidsregio Rotterdam-Rijnmond](https://vr-rr.nl/contact/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@vr-rr.nl`
+  - Kontak: [info@vr-rr.nl](mailto:info@vr-rr.nl)
   - Bahasa: NL
   - Domain: `vr-rr.nl`
   - Kanal: email
   - Regio keamanan; pengakuan tidak dijanjikan; temuan pasif paling cocok.
 
   </details>
-- [Veiligheidsregio Zeeland](https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Veiligheidsregio Zeeland](https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@vrzeeland.nl`
+  - Kontak: [security@vrzeeland.nl](mailto:security@vrzeeland.nl)
   - Bahasa: NL
   - Domain: `veiligheidsregiozeeland.nl`
   - Kanal: email
   - Halaman resmi "Melden kwetsbaarheden"; tanpa safe harbor eksplisit (penyalahgunaan dapat berujung laporan polisi; eksplisit bukan undangan scan aktif); tanpa janji pengakuan; kontak balik ≤2 hari kerja.
 
   </details>
-- [Waterschap Hollandse Delta](https://www.wshd.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-w"></a>
+
+- [Waterschap Hollandse Delta](https://www.wshd.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1061,7 +1101,7 @@
   - Kerentanan dilaporkan melalui CERT-WM (Computer Emergency Response Team - Watermanagement), CERT sektoral; halaman ini adalah rujukan, bukan program pengujian mandiri.
 
   </details>
-- [Waterschap Rijn en IJssel](https://www.wrij.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Waterschap Rijn en IJssel](https://www.wrij.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1075,11 +1115,11 @@
 
 ## Perusahaan & platform (75)
 
-- [Abn Amro](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Abn Amro](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible.disclosure@nl.abnamro.com`
+  - Kontak: [responsible.disclosure@nl.abnamro.com](mailto:responsible.disclosure@nl.abnamro.com)
   - Imbalan: Bounty berbayar
   - Domain: `abnamro.nl`
   - Kanal: email
@@ -1087,7 +1127,7 @@
 
   </details>
 
-- [Achmea](https://www.achmea.nl/en/responsibledisclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Achmea](https://www.achmea.nl/en/responsibledisclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1098,11 +1138,11 @@
 
   </details>
 
-- [Ahold Delhaize](https://aholddelhaize.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Ahold Delhaize](https://aholddelhaize.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ad.itsecurity.group@aholddelhaize.com`
+  - Kontak: [ad.itsecurity.group@aholddelhaize.com](mailto:ad.itsecurity.group@aholddelhaize.com)
   - Pengakuan: Suvenir
   - Imbalan: Bounty berbayar
   - Domain: `aholddelhaize.com`
@@ -1111,11 +1151,11 @@
 
   </details>
 
-- [Air Miles](https://product.airmiles.nl/nl/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Air Miles](https://product.airmiles.nl/nl/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security.privacy@airmiles.nl`
+  - Kontak: [security.privacy@airmiles.nl](mailto:security.privacy@airmiles.nl)
   - Imbalan: Bounty berbayar
   - Domain: `airmiles.nl`
   - Kanal: email
@@ -1123,11 +1163,11 @@
 
   </details>
 
-- [Apptimate Academy](https://apptimate.academy/en/legal/security/download) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Apptimate Academy](https://apptimate.academy/en/legal/security/download) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@apptimate.nl`
+  - Kontak: [security@apptimate.nl](mailto:security@apptimate.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Apptimate B.V. will not pursue legal action against researchers who act in good faith and comply with this policy."
   - Pengakuan: Hall of Fame
@@ -1142,14 +1182,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@devolksbank.nl`
+  - Kontak: [responsible-disclosure@devolksbank.nl](mailto:responsible-disclosure@devolksbank.nl)
   - Domain: `devolksbank.nl`
   - Kanal: email
   - Bank ritel Belanda (bagian dari de Volksbank) dengan halaman pengungkapan kerentanan.
 
   </details>
 
-- [AVROTROS](https://www.avrotros.nl/privacy/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [AVROTROS](https://www.avrotros.nl/privacy/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1164,11 +1204,11 @@
 
   </details>
 
-- [Bitsoffreedom](https://www.bitsoffreedom.nl/en/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Bitsoffreedom](https://www.bitsoffreedom.nl/en/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@bof.nl`
+  - Kontak: [security@bof.nl](mailto:security@bof.nl)
   - Imbalan: Bounty berbayar
   - Domain: `bitsoffreedom.nl`
   - Kanal: email
@@ -1180,18 +1220,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `rd@bol.com`
+  - Kontak: [rd@bol.com](mailto:rd@bol.com)
   - Domain: `bol.com`
   - Kanal: email
   - bol.com adalah pengecer e-commerce terkemuka Belanda dengan halaman pelaporan kerentanan.
 
   </details>
 
-- [Bunq](https://www.bunq.com/documents/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Bunq](https://www.bunq.com/documents/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@bunq.com`
+  - Kontak: [responsible-disclosure@bunq.com](mailto:responsible-disclosure@bunq.com)
   - Pengakuan: Suvenir
   - Imbalan: Bounty berbayar
   - Domain: `bunq.com`
@@ -1204,7 +1244,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `Product-Security@canon-europe.com`
+  - Kontak: [Product-Security@canon-europe.com](mailto:Product-Security@canon-europe.com)
   - Domain: `canon.a.bigcontent.io`
   - Kanal: email
   - Canon Europe adalah cabang Canon untuk EMEA yang beroperasi dari Amstelveen, Belanda, tempat kebijakan VDP ini diterbitkan.
@@ -1215,18 +1255,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `rd@clubcollect.com`
+  - Kontak: [rd@clubcollect.com](mailto:rd@clubcollect.com)
   - Domain: `clubcollect.com`
   - Kanal: email
   - ClubCollect adalah platform manajemen klub dan pembayaran yang berbasis di Amsterdam, Belanda.
 
   </details>
 
-- [Conclusion](https://www.conclusion.com/nl-nl/privacy-security/coordinated-vulnerability-disclosure-report) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Conclusion](https://www.conclusion.com/nl-nl/privacy-security/coordinated-vulnerability-disclosure-report) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cvd@conclusion.nl`
+  - Kontak: [cvd@conclusion.nl](mailto:cvd@conclusion.nl)
   - Pengakuan: Suvenir
   - Domain: `conclusion.nl`
   - Kanal: email
@@ -1238,14 +1278,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@cybermarqt.com`
+  - Kontak: [info@cybermarqt.com](mailto:info@cybermarqt.com)
   - Domain: `cybermarqt.com`
   - Kanal: email
   - Marketplace keamanan siber asal Belanda dengan halaman pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [D66](https://d66.nl/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [D66](https://d66.nl/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1264,7 +1304,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@decos.com`
+  - Kontak: [security@decos.com](mailto:security@decos.com)
   - Domain: `decos.com`
   - Kanal: email
   - Decos adalah perusahaan perangkat lunak Belanda yang halaman keamanannya menjelaskan cara melaporkan kerentanan.
@@ -1275,7 +1315,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@eneco.com`
+  - Kontak: [responsibledisclosure@eneco.com](mailto:responsibledisclosure@eneco.com)
   - Domain: `eneco.com`
   - Kanal: email
   - Eneco, perusahaan energi asal Belanda, menerbitkan kebijakan pengungkapan kerentanan di domainnya sendiri. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -1286,7 +1326,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@forcyd.com`
+  - Kontak: [responsibledisclosure@forcyd.com](mailto:responsibledisclosure@forcyd.com)
   - Domain: `forcyd.com`
   - Kanal: email
   - Forcyd adalah konsultan teknologi hukum dan forensik siber yang berbasis di Amsterdam dengan halaman pengungkapan kerentanan.
@@ -1297,18 +1337,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-alert@fox-it.com`
+  - Kontak: [security-alert@fox-it.com](mailto:security-alert@fox-it.com)
   - Domain: `fox-it.com`
   - Kanal: email
   - Fox-IT adalah perusahaan keamanan siber Belanda dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [Gamma](https://www.gamma.nl/klantenservice/veiligheid-privacy/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Gamma](https://www.gamma.nl/klantenservice/veiligheid-privacy/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-alert@intergamma.nl`
+  - Kontak: [security-alert@intergamma.nl](mailto:security-alert@intergamma.nl)
   - Imbalan: Bounty berbayar
   - Domain: `gamma.nl`
   - Kanal: email
@@ -1320,7 +1360,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `reponsibledisclosure@garantibank.eu`
+  - Kontak: [reponsibledisclosure@garantibank.eu](mailto:reponsibledisclosure@garantibank.eu)
   - Domain: `garantibank.eu`
   - Kanal: email
   - GarantiBank International N.V. Yang beroperasi sebagai Garanti BBVA International, adalah bank yang berkantor pusat di Amsterdam, Belanda.
@@ -1331,7 +1371,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@guardian360.nl`
+  - Kontak: [security@guardian360.nl](mailto:security@guardian360.nl)
   - Domain: `guardian360.net`
   - Kanal: email
   - Perusahaan keamanan siber asal Belanda dengan halaman pengungkapan kerentanan terkoordinasi.
@@ -1342,7 +1382,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@xpos.nl`
+  - Kontak: [security@xpos.nl](mailto:security@xpos.nl)
   - Domain: `xpos.nl`
   - Kanal: email
   - Perusahaan leasing Belanda Hiltermann Lease (xpos.nl). Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
@@ -1353,7 +1393,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@hostingsecure.com`
+  - Kontak: [security@hostingsecure.com](mailto:security@hostingsecure.com)
   - Domain: `hoasted.com`
   - Kanal: email
   - Hoasted adalah penyedia hosting web Belanda di Amsterdam dengan kebijakan pengungkapan kerentanan khusus. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
@@ -1364,7 +1404,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@holland-controls.com`
+  - Kontak: [security@holland-controls.com](mailto:security@holland-controls.com)
   - Domain: `holland-controls.com`
   - Kanal: email
   - Holland-Controls adalah spesialis sistem kontrol turbin gas yang berbasis di Hengelo, Belanda, dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -1375,14 +1415,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@hostfact.nl`
+  - Kontak: [info@hostfact.nl](mailto:info@hostfact.nl)
   - Domain: `hostfact.nl`
   - Kanal: email
   - Halaman pengungkapan yang bertanggung jawab vendor perangkat lunak hosting Belanda HostFact. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
   </details>
 
-- [HTM](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [HTM](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1394,22 +1434,24 @@
 
   </details>
 
+<a id="letter-i"></a>
+
 - [IHC](https://www.royalihc.com/en/responsible-disclosure-policy)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ITSecurity@royalihc.com`
+  - Kontak: [ITSecurity@royalihc.com](mailto:ITSecurity@royalihc.com)
   - Domain: `royalihc.com`
   - Kanal: email
   - IHC adalah perusahaan induk investasi di Abu Dhabi dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
 
   </details>
 
-- [Independer](https://www.independer.nl/algemeen/info/responsible-disclosure.aspx) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Independer](https://www.independer.nl/algemeen/info/responsible-disclosure.aspx) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `beveiliging@independer.nl`
+  - Kontak: [beveiliging@independer.nl](mailto:beveiliging@independer.nl)
   - Imbalan: Bounty berbayar
   - Domain: `independer.nl`
   - Kanal: email
@@ -1417,11 +1459,11 @@
 
   </details>
 
-- [Ing](https://ing.com/pages/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ing](https://ing.com/pages/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@ing.com`
+  - Kontak: [responsible-disclosure@ing.com](mailto:responsible-disclosure@ing.com)
   - Imbalan: Bounty berbayar
   - Domain: `ing.com`
   - Kanal: email
@@ -1429,11 +1471,13 @@
 
   </details>
 
+<a id="letter-k"></a>
+
 - [keeping.nl](https://keeping.nl/en/security)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@305.nl`
+  - Kontak: [security@305.nl](mailto:security@305.nl)
   - Domain: `305.nl`
   - Kanal: email
   - Perusahaan Belanda Keeping (305.nl) dengan bagian keamanan dalam ketentuannya.
@@ -1444,7 +1488,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@kiwa.nl`
+  - Kontak: [responsibledisclosure@kiwa.nl](mailto:responsibledisclosure@kiwa.nl)
   - Domain: `kiwa.com`
   - Kanal: email
   - Kiwa adalah perusahaan pengujian dan sertifikasi asal Belanda yang menerbitkan kebijakan pengungkapan kerentanan.
@@ -1455,7 +1499,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@knb.nl`
+  - Kontak: [responsible-disclosure@knb.nl](mailto:responsible-disclosure@knb.nl)
   - Domain: `knb.nl`
   - Kanal: email
   - Halaman pengungkapan yang bertanggung jawab organisasi Belanda KNB.
@@ -1472,7 +1516,7 @@
 
   </details>
 
-- [MMC](https://www.mmc.nl/disclaimer/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [MMC](https://www.mmc.nl/disclaimer/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1496,11 +1540,11 @@
 
   </details>
 
-- [NWB Bank](https://www.nwbbank.com/en/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [NWB Bank](https://www.nwbbank.com/en/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@nwbbank.com`
+  - Kontak: [info@nwbbank.com](mailto:info@nwbbank.com)
   - Imbalan: Bounty berbayar
   - Domain: `nwbbank.com`
   - Kanal: email
@@ -1512,7 +1556,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@nxp.com`
+  - Kontak: [psirt@nxp.com](mailto:psirt@nxp.com)
   - Domain: `nxp.com`
   - Kanal: email
   - NXP adalah perusahaan semikonduktor yang berbasis di Belanda dengan halaman pelaporan kerentanan PSIRT.
@@ -1523,18 +1567,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@on2it.net`
+  - Kontak: [responsibledisclosure@on2it.net](mailto:responsibledisclosure@on2it.net)
   - Domain: `on2it.net`
   - Kanal: email
   - Perusahaan keamanan siber Belanda ON2IT menerbitkan kebijakan pengungkapan bertanggung jawab ini tanpa hadiah.
 
   </details>
 
-- [OV-chipkaart / Translink](https://www.ov-chipkaart.nl/en/responsible-disclocure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [OV-chipkaart / Translink](https://www.ov-chipkaart.nl/en/responsible-disclocure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@translink.nl`
+  - Kontak: [responsibledisclosure@translink.nl](mailto:responsibledisclosure@translink.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you act with integrity, keep to the rules and report the vulnerability to us, you will not be prosecuted."
   - Pengakuan: Hall of Fame
@@ -1546,7 +1590,9 @@
 
   </details>
 
-- [PGGM](https://www.pggm.nl/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-p"></a>
+
+- [PGGM](https://www.pggm.nl/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1563,18 +1609,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `productsecurity@philips.com`
+  - Kontak: [productsecurity@philips.com](mailto:productsecurity@philips.com)
   - Domain: `philips.com`
   - Kanal: email
   - Philips adalah perusahaan teknologi kesehatan multinasional Belanda dengan halaman pengungkapan terkoordinasi; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
   </details>
 
-- [Pon Cat](https://www.pon-cat.com/en-nl/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Pon Cat](https://www.pon-cat.com/en-nl/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `rd@pon.com`
+  - Kontak: [rd@pon.com](mailto:rd@pon.com)
   - Imbalan: Bounty berbayar
   - Domain: `pon-cat.com`
   - Kanal: email
@@ -1586,18 +1632,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `rd@pon.com`
+  - Kontak: [rd@pon.com](mailto:rd@pon.com)
   - Domain: `a-tcontrols.com`
   - Kanal: email
   - Pon Holdings adalah perusahaan multinasional Belanda yang anak perusahaannya, A-T Controls, mengelola halaman pengungkapan bertanggung jawab ini.
 
   </details>
 
-- [Port of Amsterdam](https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Port of Amsterdam](https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `infosec@portofamsterdam.com`
+  - Kontak: [infosec@portofamsterdam.com](mailto:infosec@portofamsterdam.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you have followed the instructions above, we will not take any legal action against you concerning the report."
   - Pengakuan: Ucapan terima kasih
@@ -1608,11 +1654,11 @@
 
   </details>
 
-- [Port of Rotterdam Authority](https://www.portofrotterdam.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Port of Rotterdam Authority](https://www.portofrotterdam.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.portofrotterdam.com/en/form/standard-contact?nid=1446&type=responsible_disclosure
+  - [Pengajuan](https://www.portofrotterdam.com/en/form/standard-contact?nid=1446&type=responsible_disclosure)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you have followed the instructions above, we will not take any legal action against you concerning the report."
   - Pengakuan: Hall of Fame
@@ -1623,11 +1669,11 @@
 
   </details>
 
-- [Portbase](https://www.portbase.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Portbase](https://www.portbase.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@portbase.com`
+  - Kontak: [security@portbase.com](mailto:security@portbase.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Not take any legal action against you as a result of your report if you have complied with the aforementioned conditions."
   - Pengakuan: Ucapan terima kasih
@@ -1638,7 +1684,7 @@
 
   </details>
 
-- [PostNL](https://www.postnl.nl/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [PostNL](https://www.postnl.nl/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1656,7 +1702,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.robeco.com/en/responsible-disclosure.html
+  - [Pengajuan](https://www.robeco.com/en/responsible-disclosure.html)
   - Domain: `robeco.com`
   - Kanal: form
   - Manajer aset yang berbasis di Belanda dengan halaman pengungkapan bertanggung jawab. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -1667,14 +1713,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `rd@secura.com`
+  - Kontak: [rd@secura.com](mailto:rd@secura.com)
   - Domain: `secura.com`
   - Kanal: email
   - Perusahaan keamanan siber Belanda yang berkantor pusat di Eindhoven dengan kebijakan pengungkapan kerentanan.
 
   </details>
 
-- [SIDN](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [SIDN](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1690,7 +1736,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `lightingproductsecurity@signify.com`
+  - Kontak: [lightingproductsecurity@signify.com](mailto:lightingproductsecurity@signify.com)
   - Domain: `signify.com`
   - Kanal: email
   - Perusahaan pencahayaan Belanda yang berkantor pusat di Belanda dengan halaman keamanan produk.
@@ -1701,14 +1747,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@sqills.com`
+  - Kontak: [responsibledisclosure@sqills.com](mailto:responsibledisclosure@sqills.com)
   - Domain: `sqills.com`
   - Kanal: email
   - Vendor perangkat lunak perkeretaapian asal Belanda dengan kebijakan pengungkapan bertanggung jawab.
 
   </details>
 
-- [Stedin](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Stedin](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1722,7 +1768,7 @@
 
   </details>
 
-- [SURF](https://www.surf.nl/en/hall-of-fame-0) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [SURF](https://www.surf.nl/en/hall-of-fame-0) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1734,11 +1780,11 @@
 
   </details>
 
-- [Taxi2Airport / Transferz](https://www.taxi2airport.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Taxi2Airport / Transferz](https://www.taxi2airport.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@transferz.com`
+  - Kontak: [security@transferz.com](mailto:security@transferz.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you have followed the instructions above, we will not take any legal action against you in regard to the report."
   - Pengakuan: Ucapan terima kasih
@@ -1753,7 +1799,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `joris.denbruinen@thehaguesecuritydelta.com`
+  - Kontak: [joris.denbruinen@thehaguesecuritydelta.com](mailto:joris.denbruinen@thehaguesecuritydelta.com)
   - Domain: `thehaguesecuritydelta.com`
   - Kanal: email
   - Organisasi klaster keamanan Belanda di Den Haag dengan halaman pengungkapan yang bertanggung jawab.
@@ -1764,14 +1810,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ticketswap.com`
+  - Kontak: [security@ticketswap.com](mailto:security@ticketswap.com)
   - Domain: `ticketswap.com`
   - Kanal: email
   - Marketplace tiket yang berbasis di Amsterdam dengan halaman pengungkapan yang bertanggung jawab. Terdaftar di diodb sebagai partial safe harbor (belum terverifikasi)
 
   </details>
 
-- [Touch Incentive](https://touchincentive.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Touch Incentive](https://touchincentive.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1790,7 +1836,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@transip.nl`
+  - Kontak: [security@transip.nl](mailto:security@transip.nl)
   - Domain: `transip.eu`
   - Kanal: email
   - Penyedia hosting dan cloud Belanda yang berkantor pusat di Leiden dengan halaman pengungkapan keamanan.
@@ -1801,18 +1847,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@vanmoof.com`
+  - Kontak: [security@vanmoof.com](mailto:security@vanmoof.com)
   - Domain: `vanmoof.com`
   - Kanal: email
   - Produsen sepeda listrik Belanda dengan kebijakan pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [VI Company](https://www.vicompany.nl/legal/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [VI Company](https://www.vicompany.nl/legal/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@vicompany.nl`
+  - Kontak: [support@vicompany.nl](mailto:support@vicompany.nl)
   - Imbalan: Bounty berbayar
   - Domain: `vicompany.nl`
   - Kanal: email
@@ -1824,7 +1870,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ciso.office@vopak.com`
+  - Kontak: [ciso.office@vopak.com](mailto:ciso.office@vopak.com)
   - Domain: `vopak.com`
   - Kanal: email
   - Perusahaan penyimpanan tangki dan logistik asal Belanda dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -1835,14 +1881,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@wearespindle.com`
+  - Kontak: [security@wearespindle.com](mailto:security@wearespindle.com)
   - Domain: `voys.nl`
   - Kanal: email
   - Voys adalah perusahaan telekomunikasi Belanda dengan kebijakan responsible disclosure.
 
   </details>
 
-- [Waterschap Limburg](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Waterschap Limburg](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1856,11 +1902,11 @@
 
   </details>
 
-- [Waterschap Noorderzijlvest](https://www.noorderzijlvest.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Waterschap Noorderzijlvest](https://www.noorderzijlvest.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `servicedesk@noorderzijlvest.nl`
+  - Kontak: [servicedesk@noorderzijlvest.nl](mailto:servicedesk@noorderzijlvest.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Voldoe je aan alle bovenstaande voorwaarden, dan doet het waterschap geen strafrechtelijke aangifte. Ook spant het waterschap geen civielrechtelijke zaak aan."
   - Pengakuan: Ucapan terima kasih
@@ -1876,14 +1922,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-external@webmethod.nl`
+  - Kontak: [security-external@webmethod.nl](mailto:security-external@webmethod.nl)
   - Domain: `webmethod.nl`
   - Kanal: email
   - Perusahaan Belanda Webmethod dengan halaman pengungkapan bertanggung jawab.
 
   </details>
 
-- [WebOké](https://www.weboke.mt/report-a-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [WebOké](https://www.weboke.mt/report-a-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1897,11 +1943,11 @@
 
   </details>
 
-- [Wefact](https://www.wefact.nl/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Wefact](https://www.wefact.nl/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `helpdesk@wefact.nl`
+  - Kontak: [helpdesk@wefact.nl](mailto:helpdesk@wefact.nl)
   - Imbalan: Bounty berbayar
   - Domain: `wefact.nl`
   - Kanal: email
@@ -1913,7 +1959,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@z-cert.nl`
+  - Kontak: [responsibledisclosure@z-cert.nl](mailto:responsibledisclosure@z-cert.nl)
   - Domain: `z-cert.nl`
   - Kanal: email
   - Z-Cert adalah yayasan CERT layanan kesehatan Belanda yang menerbitkan kebijakan responsible disclosure.
@@ -1925,7 +1971,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Brabant Water](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Brabant Water](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1935,7 +1981,7 @@
   - Tanpa pengakuan publik terjanji; ⚠️ penyalahgunaan dapat berujung laporan polisi; temuan pasif saja; pelaporan hanya via formulir; kontak ≤5 hari kerja.
 
   </details>
-- [Groningen Seaports](https://www.groningen-seaports.com/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Groningen Seaports](https://www.groningen-seaports.com/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1945,22 +1991,22 @@
   - Hanya paragraf singkat responsible disclosure; tanpa detail kebijakan, SLA, atau teks safe harbor. Kanal pasif.
 
   </details>
-- [Mediawijzer.net](https://www.mediawijzer.net/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Mediawijzer.net](https://www.mediawijzer.net/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@mediawijzer.net`
-  - security.txt: https://www.mediawijzer.net/.well-known/security.txt
+  - Kontak: [info@mediawijzer.net](mailto:info@mediawijzer.net)
+  - [security.txt](https://www.mediawijzer.net/.well-known/security.txt)
   - Domain: `mediaukkiedagen.nl`
   - Kanal: email
   - Mediawijzer.net adalah organisasi literasi media Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk situs Media Ukkie Dagen.
 
   </details>
-- [Omroep Gelderland](https://www.gld.nl) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Omroep Gelderland](https://www.gld.nl) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `privacy@gld.nl`
+  - Kontak: [privacy@gld.nl](mailto:privacy@gld.nl)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NL
   - Domain: `gld.nl`
@@ -1968,12 +2014,12 @@
   - Menunggu verifikasi URL kebijakan pengungkapan bertanggung jawab resmi.
 
   </details>
-- [Royal Schiphol Group](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Royal Schiphol Group](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible.disclosure@schiphol.nl`
-  - Kebijakan: https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-notification/
+  - Kontak: [responsible.disclosure@schiphol.nl](mailto:responsible.disclosure@schiphol.nl)
+  - [Kebijakan](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-notification/)
   - Pengakuan: Hall of Fame
   - Bahasa: EN/NL
   - Domain: `schiphol.nl`
@@ -1984,7 +2030,7 @@
 
 ## Universitas & institusi (24)
 
-- [Amsterdam University of Applied Sciences (AUAS)](https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Amsterdam University of Applied Sciences (AUAS)](https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1997,11 +2043,11 @@
 
   </details>
 
-- [Avans UAS](https://www.avans.nl/en/int/about-avans/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Avans UAS](https://www.avans.nl/en/int/about-avans/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@avans.nl`
+  - Kontak: [security@avans.nl](mailto:security@avans.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "refraining from taking legal action against you regarding the reporting of improper access to a system or data"
   - Pengakuan: Ucapan terima kasih
@@ -2012,11 +2058,11 @@
 
   </details>
 
-- [Erasmus University Rotterdam](https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Erasmus University Rotterdam](https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@eur.nl`
+  - Kontak: [cert@eur.nl](mailto:cert@eur.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "if you comply with the above requests we will not take legal action against you regarding the reported vulnerability."
   - Pengakuan: Ucapan terima kasih
@@ -2028,11 +2074,11 @@
 
   </details>
 
-- [Fontys](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Fontys](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ISP-office@fontys.nl`
+  - Kontak: [ISP-office@fontys.nl](mailto:ISP-office@fontys.nl)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `fontys.nl`
@@ -2041,11 +2087,11 @@
 
   </details>
 
-- [HAN UAS](https://www.han.nl/contact/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [HAN UAS](https://www.han.nl/contact/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@han.nl`
+  - Kontak: [cert@han.nl](mailto:cert@han.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Houd je je aan onderstaande voorwaarden, dan ondernemen we geen juridische stappen tegen je."
   - Pengakuan: Ucapan terima kasih
@@ -2057,13 +2103,13 @@
 
   </details>
 
-- [Hanze University of Applied Sciences Groningen (Hanze CSIRT)](https://www.hanze.nl/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Hanze University of Applied Sciences Groningen (Hanze CSIRT)](https://www.hanze.nl/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@org.hanze.nl`
-  - Kebijakan: https://www.hanze.nl/en/about-hanze/organization/coordinated-vulnerability-disclosure-cvd
-  - security.txt: https://hanze.nl/.well-known/security.txt
+  - Kontak: [csirt@org.hanze.nl](mailto:csirt@org.hanze.nl)
+  - [Kebijakan](https://www.hanze.nl/en/about-hanze/organization/coordinated-vulnerability-disclosure-cvd)
+  - [security.txt](https://hanze.nl/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you have complied with the conditions below, we will not take any legal action against you. However, the Public Prosecutor still has the right to decide whether to prosecute you."
   - Bahasa: NL/EN
@@ -2073,11 +2119,11 @@
 
   </details>
 
-- [Hogeschool Rotterdam](https://www.hogeschoolrotterdam.nl/footer-pages/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Hogeschool Rotterdam](https://www.hogeschoolrotterdam.nl/footer-pages/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@hr.nl`
+  - Kontak: [cert@hr.nl](mailto:cert@hr.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Het is mogelijk dat je tijdens je onderzoek handelingen uitvoert die strafbaar zijn. Heb je je aan onderstaande voorwaarden gehouden, dan ondernemen wij, als Hogeschool Rotterdam, geen juridische stappen tegen je."
   - Pengakuan: Ucapan terima kasih
@@ -2089,11 +2135,11 @@
 
   </details>
 
-- [Inholland UAS](https://www.inholland.nl/inhollandcom/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Inholland UAS](https://www.inholland.nl/inhollandcom/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.inholland.nl/responsible-disclosure/melden-kwetsbaarheid/
+  - [Pengajuan](https://www.inholland.nl/responsible-disclosure/melden-kwetsbaarheid/)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you have followed the instructions above, we will not take any legal action against you in regard to the report,"
   - Pengakuan: Hall of Fame
@@ -2105,12 +2151,12 @@
 
   </details>
 
-- [Leiden University](https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Leiden University](https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@leidenuniv.nl`
-  - Kebijakan: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf
+  - Kontak: [abuse@leidenuniv.nl](mailto:abuse@leidenuniv.nl)
+  - [Kebijakan](https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you adhere to the following conditions, we will not take legal action against you unless we are obliged to do so by law."
   - Pengakuan: Ucapan terima kasih
@@ -2121,11 +2167,11 @@
 
   </details>
 
-- [Radboud University](https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Radboud University](https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@ru.nl`
+  - Kontak: [cert@ru.nl](mailto:cert@ru.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "if you have followed the instructions above, we will not take any legal action against you in regard to the report"
   - Pengakuan: Ucapan terima kasih
@@ -2136,11 +2182,11 @@
 
   </details>
 
-- [ROC Midden Nederland](https://www.rocmn.nl/responsible-disclosure-en) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [ROC Midden Nederland](https://www.rocmn.nl/responsible-disclosure-en) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `safe@rocmn.nl`
+  - Kontak: [safe@rocmn.nl](mailto:safe@rocmn.nl)
   - Pengakuan: Hall of Fame
   - Imbalan: Imbalan opsional
   - Bahasa: EN
@@ -2150,7 +2196,7 @@
 
   </details>
 
-- [Saxion](https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Saxion](https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2162,12 +2208,12 @@
 
   </details>
 
-- [Tilburg University](https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Tilburg University](https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@tilburguniversity.edu`
-  - Kebijakan: https://www.Tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf
+  - Kontak: [cert@tilburguniversity.edu](mailto:cert@tilburguniversity.edu)
+  - [Kebijakan](https://www.Tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `tilburguniversity.edu`
@@ -2176,11 +2222,11 @@
 
   </details>
 
-- [TU Delft](https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [TU Delft](https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@tudelft.nl`
+  - Kontak: [abuse@tudelft.nl](mailto:abuse@tudelft.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you follow the conditions outlined below, we will not take legal action against you in relation to your report."
   - Pengakuan: Hall of Fame
@@ -2191,11 +2237,11 @@
 
   </details>
 
-- [TU/e Eindhoven](https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [TU/e Eindhoven](https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@tue.nl`
+  - Kontak: [cert@tue.nl](mailto:cert@tue.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you follow the conditions given in this policy, we will not take legal action against you."
   - Pengakuan: Hall of Fame
@@ -2206,7 +2252,7 @@
 
   </details>
 
-- [University of Amsterdam](https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [University of Amsterdam](https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2219,11 +2265,11 @@
 
   </details>
 
-- [University of Groningen](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of Groningen](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@rug.nl`
+  - Kontak: [cert@rug.nl](mailto:cert@rug.nl)
   - Pengakuan: Hall of Fame
   - Bahasa: NL
   - Domain: `rug.nl`
@@ -2232,7 +2278,7 @@
 
   </details>
 
-- [University of Twente](https://www.utwente.nl/en/cyber-safety/responsible/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of Twente](https://www.utwente.nl/en/cyber-safety/responsible/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2244,11 +2290,11 @@
 
   </details>
 
-- [Utrecht University](https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Utrecht University](https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible.disclosure@uu.nl`
+  - Kontak: [responsible.disclosure@uu.nl](mailto:responsible.disclosure@uu.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not consider any legal steps against those who notified us and who gained unauthorised access to sensitive information if they have complied with the above points."
   - Pengakuan: Hall of Fame, Surat apresiasi
@@ -2259,7 +2305,7 @@
 
   </details>
 
-- [Van Gogh Museum](https://www.vangoghmuseum.nl/en/about/organisation/terms-and-conditions/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Van Gogh Museum](https://www.vangoghmuseum.nl/en/about/organisation/terms-and-conditions/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2271,11 +2317,11 @@
 
   </details>
 
-- [VU Amsterdam](https://vu.nl/nl/over-de-vu/meer-over/security-and-operations-control-center) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [VU Amsterdam](https://vu.nl/nl/over-de-vu/meer-over/security-and-operations-control-center) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `socc@vu.nl`
+  - Kontak: [socc@vu.nl](mailto:socc@vu.nl)
   - Safe harbor: Parsial
   - Kutipan safe harbor: "Heb je je aan onderstaande voorwaarden gehouden, dan ondernemen wij geen juridische stappen tegen je. Het Openbaar Ministerie heeft echter altijd het recht om zelf te beslissen of het je strafrechtelijk vervolgt."
   - Pengakuan: Hall of Fame
@@ -2286,7 +2332,7 @@
 
   </details>
 
-- [Wageningen WUR](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Wageningen WUR](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2297,11 +2343,11 @@
 
   </details>
 
-- [Windesheim UAS](https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Windesheim UAS](https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `CSIRT@windesheim.nl`
+  - Kontak: [CSIRT@windesheim.nl](mailto:CSIRT@windesheim.nl)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Geen juridische stappen tegen jou te ondernemen betreffende de melding."
   - Pengakuan: Ucapan terima kasih
@@ -2312,11 +2358,11 @@
 
   </details>
 
-- [Zuyd](https://www.zuyd.nl/en/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Zuyd](https://www.zuyd.nl/en/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@zuyd.nl`
+  - Kontak: [info@zuyd.nl](mailto:info@zuyd.nl)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `zuyd.nl`
@@ -2327,7 +2373,7 @@
 
 ## Open-source & infrastruktur (2)
 
-- [Internet Standards Platform (Internet.nl)](https://internet.nl/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Internet Standards Platform (Internet.nl)](https://internet.nl/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2345,7 +2391,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@pixelbar.nl`
+  - Kontak: [cert@pixelbar.nl](mailto:cert@pixelbar.nl)
   - Domain: `pixelbar.nl`
   - Kanal: email
   - Pixelbar adalah komunitas hackerspace Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)

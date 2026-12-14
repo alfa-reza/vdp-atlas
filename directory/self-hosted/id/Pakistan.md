@@ -1,29 +1,28 @@
 # Pakistan
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Pakistan.md)
 
-**8 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (7)](#perusahaan--platform-7)
+**8 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (7)](#perusahaan--platform-7)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (3)
 
-- [PKCERT Cyber Patriot VDP](https://pkcert.gov.pk/cyber-patriot-program) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [PKCERT Cyber Patriot VDP](https://pkcert.gov.pk/cyber-patriot-program) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -40,22 +39,22 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NCCIA](https://nccia.gov.pk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NCCIA](https://nccia.gov.pk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `admin@nccia.gov.pk`
+  - Kontak: [admin@nccia.gov.pk](mailto:admin@nccia.gov.pk)
   - Domain: `nccia.gov.pk`
   - Kanal: email, security_txt
   - Kontak security.txt admin@nccia.gov.pk; lembaga siber pemerintah; temuan pasif saja, jangan pernah menguji aktif.
 
   </details>
-- [Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)](https://ntcert.pta.gov.pk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)](https://ntcert.pta.gov.pk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@pta.gov.pk`
-  - Pengajuan: https://ntcert.pta.gov.pk/contact.html
+  - Kontak: [cert@pta.gov.pk](mailto:cert@pta.gov.pk)
+  - [Pengajuan](https://ntcert.pta.gov.pk/contact.html)
   - Bahasa: EN
   - Domain: `pta.gov.pk`
   - Kanal: email, cert
@@ -65,7 +64,7 @@
 
 ## Perusahaan & platform (7)
 
-- [Malkiyat Responsible Disclosure Policy](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Malkiyat Responsible Disclosure Policy](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -79,12 +78,12 @@
 
   </details>
 
-- [Meri Pharmacy](https://meripharmacy.pk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Meri Pharmacy](https://meripharmacy.pk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@meripharmacy.pk`
-  - Kebijakan: https://meripharmacy.pk/pages/vulnerability-disclosure-policy
+  - Kontak: [contact@meripharmacy.pk](mailto:contact@meripharmacy.pk)
+  - [Kebijakan](https://meripharmacy.pk/pages/vulnerability-disclosure-policy)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Meri Pharmacy will not initiate or recommend legal action related to your research."
   - Bahasa: EN
@@ -94,14 +93,14 @@
 
   </details>
 
-- [NayaPay Responsible Disclosure Program](https://www.nayapay.com/responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [NayaPay Responsible Disclosure Program](https://www.nayapay.com/responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@nayapay.com`
-  - security.txt: https://www.nayapay.com/.well-known/security.txt
-  - PGP: https://www.nayapay.com/security/pgp.txt
-  - Hall of Fame: https://www.nayapay.com/hall-of-fame
+  - Kontak: [security@nayapay.com](mailto:security@nayapay.com)
+  - [security.txt](https://www.nayapay.com/.well-known/security.txt)
+  - [PGP](https://www.nayapay.com/security/pgp.txt)
+  - [Hall of Fame](https://www.nayapay.com/hall-of-fame)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `nayapay.com`
@@ -110,11 +109,11 @@
 
   </details>
 
-- [OTS Pakistan](https://otspk.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [OTS Pakistan](https://otspk.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@otspk.com`
+  - Kontak: [info@otspk.com](mailto:info@otspk.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue legal action for responsible disclosure. We consider such research as authorized access under the law."
   - Pengakuan: Hall of Fame, Surat apresiasi, Ucapan terima kasih
@@ -125,11 +124,11 @@
 
   </details>
 
-- [Pak-LLM Coder](https://coder.pak-llm.com/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Pak-LLM Coder](https://coder.pak-llm.com/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@pak-llm.com`
+  - Kontak: [security@pak-llm.com](mailto:security@pak-llm.com)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `coder.pak-llm.com`
@@ -138,12 +137,12 @@
 
   </details>
 
-- [ROZEE.PK](https://www.rozee.pk/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [ROZEE.PK](https://www.rozee.pk/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible.disclosure@rozee.pk`
-  - Kebijakan: https://www.rozee.pk/bug-bounty
+  - Kontak: [responsible.disclosure@rozee.pk](mailto:responsible.disclosure@rozee.pk)
+  - [Kebijakan](https://www.rozee.pk/bug-bounty)
   - Safe harbor: Parsial
   - Kutipan safe harbor: "However, if you observe the rules while reporting vulnerabilities, we'll not report your offence to the authorities or submit a claim."
   - Imbalan: Bounty berbayar (Rs. 1.000 hingga Rs. 30.000 per bug keamanan; jumlahnya tidak ditetapkan di muka.)
@@ -154,11 +153,11 @@
 
   </details>
 
-- [Scatter Instruments](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Scatter Instruments](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@scatterinstruments.com`
+  - Kontak: [contact@scatterinstruments.com](mailto:contact@scatterinstruments.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Scatter Instruments will not initiate legal action against individuals who discover and report security vulnerabilities in accordance with this policy."
   - Pengakuan: Hall of Fame

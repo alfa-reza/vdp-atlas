@@ -1,23 +1,20 @@
 # Ukraine
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Ukraine.md)
 
-**4 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (1)](#universities--institutions-1)
+**4 active VDPs/bounties** · **1 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -27,7 +24,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `webmaster@vkksu.gov.ua`
+  - Contact: [webmaster@vkksu.gov.ua](mailto:webmaster@vkksu.gov.ua)
   - Domains: `vkksu.gov.ua`
   - Channels: email
   - Ukrainian judicial qualification commission publishes an official security policy for vulnerability reports.
@@ -39,14 +36,14 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-UA (Computer Emergency Response Team of Ukraine)](https://cert.gov.ua/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-UA (Computer Emergency Response Team of Ukraine)](https://cert.gov.ua/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@cert.gov.ua`
-  - Submission: https://cert.gov.ua/contact-us
-  - security.txt: https://cert.gov.ua/.well-known/security.txt
-  - PGP: https://cert.gov.ua/files/cert-ua-pub.asc
+  - Contact: [cert@cert.gov.ua](mailto:cert@cert.gov.ua)
+  - [Submission](https://cert.gov.ua/contact-us)
+  - [security.txt](https://cert.gov.ua/.well-known/security.txt)
+  - [PGP](https://cert.gov.ua/files/cert-ua-pub.asc)
   - Languages: UK/EN
   - Domains: `cert.gov.ua`
   - Channels: email, security_txt
@@ -56,13 +53,13 @@
 
 ## Companies & platforms (2)
 
-- [MacPaw](https://macpaw.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Testing must use test accounts only; the bug bounty program itself is hosted on HackerOne.
+- [MacPaw](https://macpaw.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Testing must use test accounts only; the bug bounty program itself is hosted on HackerOne.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@macpaw.com`
-  - Policy: https://macpaw.com/vulnerability-disclosure-policy
-  - security.txt: https://macpaw.com/.well-known/security.txt
+  - Contact: [security@macpaw.com](mailto:security@macpaw.com)
+  - [Policy](https://macpaw.com/vulnerability-disclosure-policy)
+  - [security.txt](https://macpaw.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "MacPaw pledges not to initiate any legal actions against researchers for penetrating or attempting to penetrate our systems as long as they adhere to this policy."
   - Recognition: Thank-you credit
@@ -74,11 +71,11 @@
 
   </details>
 
-- [PrivatBank BugBounty](https://privatbank.ua/informational-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Researchers must test only with their own (or authorized) accounts and notify the bank at least 3 days before testing.
+- [PrivatBank BugBounty](https://privatbank.ua/informational-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Researchers must test only with their own (or authorized) accounts and notify the bank at least 3 days before testing.
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://bugbounty.privatbank.ua/login
+  - [Submission](https://bugbounty.privatbank.ua/login)
   - Safe harbor: Partial
   - Safe harbor quote: "Проведення будь-якого роду тестування вразливості (яка може вплинути на роботу комплексів банку , фін. операції і тд. ) повинно проходити виключно з попередженням банку через відповідний канал (канал пошуку ІТ вразливостей «Слабке місце» ) не менше ніж за 3 дні до проведення тесту."
   - Reward: Paid bounty (Rewards of up to USD 1,000 (paid in hryvnia equivalent) for confirmed and remediated vulnerabilities. The USD 1,000 limit is indicative; for systemic high-risk vulnerabilities the reward may exceed USD 1,000.)
@@ -91,13 +88,13 @@
 
 ## Universities & institutions (1)
 
-- [Kherson State University](https://kspu.edu/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Kherson State University](https://kspu.edu/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `webmaster@ksu.ks.ua`
-  - Policy: https://kspu.edu/security
-  - security.txt: https://kspu.edu/.well-known/security.txt
+  - Contact: [webmaster@ksu.ks.ua](mailto:webmaster@ksu.ks.ua)
+  - [Policy](https://kspu.edu/security)
+  - [security.txt](https://kspu.edu/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Якщо ви дієте в межах цієї політики, повідомляєте про знахідку нам і не завдаєте шкоди даним чи роботі сервісів, Університет не ініціюватиме проти вас дій через таке дослідження."
   - Recognition: Thank-you credit

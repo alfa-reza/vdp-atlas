@@ -1,23 +1,19 @@
 # Chili
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Chile.md)
 
-**3 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (4)](#universitas--institusi-4)
+**3 VDP & bounty aktif** · **6 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +24,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ANCI](https://anci.gob.cl/noticias/obligacion-de-reportar/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> pembatasan kelayakan lokal (lihat catatan)
+- [ANCI](https://anci.gob.cl/noticias/obligacion-de-reportar/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> pembatasan kelayakan lokal (lihat catatan)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -46,11 +42,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Ilustre Municipalidad de Rancagua: Ciberseguridad](https://munirancagua.gob.cl/ciberseguridad) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ilustre Municipalidad de Rancagua: Ciberseguridad](https://munirancagua.gob.cl/ciberseguridad) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ciberseguridad@rancagua.cl`
+  - Kontak: [ciberseguridad@rancagua.cl](mailto:ciberseguridad@rancagua.cl)
   - Bahasa: ES
   - Domain: `munirancagua.gob.cl`
   - Kanal: email
@@ -60,11 +56,11 @@
 
 ## Perusahaan & platform (3)
 
-- [Astrum Company](https://www.astrum.company/legal/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Astrum Company](https://www.astrum.company/legal/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `hola@astrum.company`
+  - Kontak: [hola@astrum.company](mailto:hola@astrum.company)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Si investigas y reportas de buena fe respetando esta política, consideraremos tu actividad como autorizada y no iniciaremos acciones legales en tu contra por ella."
   - Pengakuan: Ucapan terima kasih
@@ -75,11 +71,11 @@
 
   </details>
 
-- [Fintual](https://fintual.com/security-policy.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Fintual](https://fintual.com/security-policy.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@fintual.com`
+  - Kontak: [security@fintual.com](mailto:security@fintual.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "To encourage responsible reporting, we will not take legal actions against you nor ask law enforcement to investigate you as long as you abide by these general rules: do not leak our information, do neither modify nor delete our data, and do not degrade our service."
   - Imbalan: Bounty berbayar (Rentang imbalan USD menurut kebijakan: rendah 100-249, sedang 250-999, tinggi 1.000-4.999, kritis 5.000-9.999, sangat kritis 10.000 ke atas.)
@@ -90,7 +86,7 @@
 
   </details>
 
-- [KeepTap / Sintelio](https://keeptap.cl/legal/seguridad) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [KeepTap / Sintelio](https://keeptap.cl/legal/seguridad) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -109,19 +105,19 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Pontificia Universidad Católica de Chile (UC)](https://ciberseguridad.informatica.uc.cl/reportar-y-recuperar/reportar-incidente-seguridad/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Laporan diajukan melalui meja layanan UC dengan akun UC dan kanal ini ditujukan untuk komunitas universitas (mahasiswa, akademisi, staf, dan pihak ketiga).
+- [Pontificia Universidad Católica de Chile (UC)](https://ciberseguridad.informatica.uc.cl/reportar-y-recuperar/reportar-incidente-seguridad/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Laporan diajukan melalui meja layanan UC dengan akun UC dan kanal ini ditujukan untuk komunitas universitas (mahasiswa, akademisi, staf, dan pihak ketiga).
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://ciberseguridad.informatica.uc.cl/
-  - Pengajuan: https://mesadeservicios.uc.cl
+  - [Kebijakan](https://ciberseguridad.informatica.uc.cl/)
+  - [Pengajuan](https://mesadeservicios.uc.cl)
   - Bahasa: ES
   - Domain: `uc.cl`
   - Kanal: portal
   - Pontificia Universidad Católica de Chile mendokumentasikan cara melaporkan insiden dan kerentanan keamanan yang memengaruhi sistem dan informasinya. Kanalnya adalah portal Mesa de Servicios yang dapat diakses lewat web atau telepon dan memerlukan akun UC. Tidak ada pernyataan otorisasi pengujian atau imbalan.
 
   </details>
-- [Universidad Adolfo Ibáñez (IDE CIT): security.txt](https://ide.cit.uai.cl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universidad Adolfo Ibáñez (IDE CIT): security.txt](https://ide.cit.uai.cl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -131,7 +127,7 @@
   - Official security.txt of the university's geospatial data infrastructure (IDE CIT), valid until 2027-11-01. Policy and Acknowledgments point to https://ide.cit.uai.cl/guia-tecnica, which is a technical interoperability guide rather than a disclosure policy. Contact-only channel.
 
   </details>
-- [Universidad de Chile](https://vti.uchile.cl/incidentes/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universidad de Chile](https://vti.uchile.cl/incidentes/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -141,12 +137,12 @@
   - Terbuka untuk peneliti internasional. Formulir laporan terbuka siapa pun; izin dulu.
 
   </details>
-- [Universidad San Sebastián](https://www.uss.cl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universidad San Sebastián](https://www.uss.cl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ciber.incidente@uss.cl`
-  - security.txt: https://www.uss.cl/.well-known/security.txt
+  - Kontak: [ciber.incidente@uss.cl](mailto:ciber.incidente@uss.cl)
+  - [security.txt](https://www.uss.cl/.well-known/security.txt)
   - Bahasa: ES
   - Domain: `uss.cl`
   - Kanal: email, security_txt

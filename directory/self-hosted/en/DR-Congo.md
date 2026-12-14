@@ -1,23 +1,15 @@
 # DR Congo
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/DR-Congo.md)
 
-**0 active VDPs/bounties** · **4 passive channels** · [National government (3)](#national-government-3) · [Companies & platforms (1)](#companies--platforms-1)
+**0 active VDPs/bounties** · **4 passive reporting channels** · [National government (3)](#national-government-3) · [Companies & platforms (1)](#companies--platforms-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CD-CERT](https://cert.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CD-CERT](https://cert.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -37,22 +29,22 @@
   - No report contact or alerts visible on homepage.
 
   </details>
-- [Conseil National de Cyberdéfense (CNC) - Cyber Alertes](https://cyberalerte.cnc.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Conseil National de Cyberdéfense (CNC) - Cyber Alertes](https://cyberalerte.cnc.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://cyberalerte.cnc.cd/signaler
+  - [Submission](https://cyberalerte.cnc.cd/signaler)
   - Languages: FR
   - Domains: `cnc.cd`
   - Channels: form, portal
   - Official cybercrime reporting platform of the Conseil National de Cyberdéfense, a specialised service of the DRC Presidency created by Ordonnance-Loi n°23/170 of 2023. Reports can be made anonymously or with identity and receive a tracking number. A companion Alerte VIP portal targets public figures. No vulnerability disclosure terms, safe harbor or rewards are published.
 
   </details>
-- [Ministère de l'Intérieur security.txt](https://interieur.gouv.cd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ministère de l'Intérieur security.txt](https://interieur.gouv.cd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@interieur.gouv.cd`
+  - Contact: [info@interieur.gouv.cd](mailto:info@interieur.gouv.cd)
   - Languages: FR
   - Domains: `interieur.gouv.cd`
   - Channels: email, security_txt
@@ -67,13 +59,13 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [YABOO.CD (SENTECH RDC)](https://www.yaboo.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [YABOO.CD (SENTECH RDC)](https://www.yaboo.cd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `securite@yaboo.cd`
-  - Policy: https://www.yaboo.cd/securite
-  - security.txt: https://www.yaboo.cd/.well-known/security.txt
+  - Contact: [securite@yaboo.cd](mailto:securite@yaboo.cd)
+  - [Policy](https://www.yaboo.cd/securite)
+  - [security.txt](https://www.yaboo.cd/.well-known/security.txt)
   - Languages: FR/EN
   - Domains: `yaboo.cd`
   - Channels: security_txt, email

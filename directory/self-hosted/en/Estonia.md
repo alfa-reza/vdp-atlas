@@ -1,23 +1,17 @@
 # Estonia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Estonia.md)
 
-**2 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (5)](#companies--platforms-5)
+**2 active VDPs/bounties** · **4 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (5)](#companies--platforms-5)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +22,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-EE / RIA](https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-EE / RIA](https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@cert.ee`
+  - Contact: [cert@cert.ee](mailto:cert@cert.ee)
   - Languages: EN/ET
   - Domains: `ria.ee`
   - Channels: email
@@ -42,7 +36,7 @@
 
 ## Companies & platforms (5)
 
-- [Bigbank](https://ca.bigbank.eu/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Bigbank](https://ca.bigbank.eu/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -54,13 +48,13 @@
 
   </details>
 
-- [LHV Bank AS](https://www.lhv.ee/en/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [LHV Bank AS](https://www.lhv.ee/en/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@lhv.ee`
-  - Submission: https://www.lhv.ee/en/security
-  - security.txt: https://www.lhv.ee/.well-known/security.txt
+  - Contact: [security@lhv.ee](mailto:security@lhv.ee)
+  - [Submission](https://www.lhv.ee/en/security)
+  - [security.txt](https://www.lhv.ee/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "You are authorized to perform limited good-faith security testing of LHV Bank’s publicly accessible services only if you comply with the rules below and act in accordance with applicable law."
   - Recognition: Discretionary recognition
@@ -77,39 +71,39 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Coop Pank](https://www.cooppank.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Coop Pank](https://www.cooppank.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bug@cooppank.ee`
-  - security.txt: https://www.cooppank.ee/.well-known/security.txt
-  - PGP: https://www.cooppank.ee/.well-known/pgp-key.txt
+  - Contact: [bug@cooppank.ee](mailto:bug@cooppank.ee)
+  - [security.txt](https://www.cooppank.ee/.well-known/security.txt)
+  - [PGP](https://www.cooppank.ee/.well-known/pgp-key.txt)
   - Languages: EN
   - Domains: `cooppank.ee`
   - Channels: security_txt, email
   - Coop Pank publishes an RFC 9116 security.txt with a dedicated security mailbox (bug@cooppank.ee) and a PGP key. No public vulnerability disclosure policy page was found, so safe-harbor terms are unknown.
 
   </details>
-- [SEB Pank](https://www.seb.ee/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SEB Pank](https://www.seb.ee/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability.reporting@seb.ee`
-  - PGP: https://www.seb.ee/sites/default/files/AS%20SEB%20Pank.asc
+  - Contact: [vulnerability.reporting@seb.ee](mailto:vulnerability.reporting@seb.ee)
+  - [PGP](https://www.seb.ee/sites/default/files/AS%20SEB%20Pank.asc)
   - Languages: EN/ET
   - Domains: `seb.ee`
   - Channels: email
   - SEB Pank's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given.
 
   </details>
-- [Swedbank](https://www.swedbank.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Swedbank](https://www.swedbank.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@swedbank.com`
-  - Policy: https://www.swedbank.se/om-oss/sakerhet/report-a-security-flaw.html
-  - security.txt: https://www.swedbank.ee/.well-known/security.txt
-  - PGP: https://online.swedbank.se/ConditionsEarchive/download?bankid=1111&id=WEBDOC-PRODE23972153
+  - Contact: [responsible-disclosure@swedbank.com](mailto:responsible-disclosure@swedbank.com)
+  - [Policy](https://www.swedbank.se/om-oss/sakerhet/report-a-security-flaw.html)
+  - [security.txt](https://www.swedbank.ee/.well-known/security.txt)
+  - [PGP](https://online.swedbank.se/ConditionsEarchive/download?bankid=1111&id=WEBDOC-PRODE23972153)
   - Languages: EN/SV
   - Domains: `swedbank.ee`, `swedbank.lv`, `swedbank.lt`
   - Channels: email, security_txt

@@ -1,23 +1,18 @@
 # Mexico
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Mexico.md)
 
-**2 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (4)](#universities--institutions-4)
+**2 active VDPs/bounties** · **6 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (4)](#universities--institutions-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +23,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-MX](https://www.gob.mx/gncertmx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-MX](https://www.gob.mx/gncertmx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert-mx@gn.gob.mx`
+  - Contact: [cert-mx@gn.gob.mx](mailto:cert-mx@gn.gob.mx)
   - Languages: ES
   - Domains: `gob.mx`
   - Channels: email
@@ -53,7 +48,7 @@
 
   </details>
 
-- [Primero Seguros](https://portal.primeroseguros.com/politicas_vdp.php) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Primero Seguros](https://portal.primeroseguros.com/politicas_vdp.php) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -72,7 +67,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Kueski](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kueski](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -90,31 +85,31 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)](https://csirt.cudi.edu.mx/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)](https://csirt.cudi.edu.mx/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@cudi.edu.mx`
-  - Policy: https://csirt.cudi.edu.mx/page6.html
-  - Submission: https://csirt.cudi.edu.mx/page3.html
+  - Contact: [csirt@cudi.edu.mx](mailto:csirt@cudi.edu.mx)
+  - [Policy](https://csirt.cudi.edu.mx/page6.html)
+  - [Submission](https://csirt.cudi.edu.mx/page3.html)
   - Languages: ES/EN
   - Domains: `cudi.edu.mx`
   - Channels: email, cert
   - Sectoral CSIRT of Mexico's national research and education network (RNIE), serving CUDI member higher-education and research institutions. The RFC 2350 profile and contact page give csirt@cudi.edu.mx for vulnerability and incident reports. No safe harbor, reward or recognition is stated.
 
   </details>
-- [CSIRT-UADY (Universidad Autónoma de Yucatán)](https://cgtic.uady.mx/csirt-uady/RFC2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT-UADY (Universidad Autónoma de Yucatán)](https://cgtic.uady.mx/csirt-uady/RFC2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@correo.uady.mx`
+  - Contact: [csirt@correo.uady.mx](mailto:csirt@correo.uady.mx)
   - Languages: ES/EN
   - Domains: `uady.mx`
   - Channels: email, cert
   - CSIRT-UADY is the cybersecurity incident response team of the Universidad Autónoma de Yucatán. Its RFC 2350 profile gives csirt@correo.uady.mx for incident reports and seguridad@correo.uady.mx for general information, with a PGP key published. No safe harbor, reward or recognition is stated.
 
   </details>
-- [UNAM-CERT](https://www.cert.unam.mx/incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UNAM-CERT](https://www.cert.unam.mx/incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -124,13 +119,13 @@
   - "all reports handled"; permission first.
 
   </details>
-- [UV-CSIRT (Universidad Veracruzana)](https://www.uv.mx/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> The incident reporting service is described as available to users of the Universidad Veracruzana community, and the CSIRT serves Universidad Veracruzana academic entities.
+- [UV-CSIRT (Universidad Veracruzana)](https://www.uv.mx/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> The incident reporting service is described as available to users of the Universidad Veracruzana community, and the CSIRT serves Universidad Veracruzana academic entities.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `contactocsirt@uv.mx`
-  - Policy: https://www.uv.mx/csirt/rfc-2350/
-  - Submission: https://www.uv.mx/csirt/reporta-un-incidente-de-ciberseguridad/
+  - Contact: [contactocsirt@uv.mx](mailto:contactocsirt@uv.mx)
+  - [Policy](https://www.uv.mx/csirt/rfc-2350/)
+  - [Submission](https://www.uv.mx/csirt/reporta-un-incidente-de-ciberseguridad/)
   - Languages: ES/EN
   - Domains: `uv.mx`
   - Channels: email, form, cert

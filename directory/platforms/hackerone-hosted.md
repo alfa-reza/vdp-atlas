@@ -8,21 +8,17 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
-- [1win](https://hackerone.com/1win_com) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+**Jump to letter:** [#](#letter-other) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [X](#letter-x) · [Y](#letter-y) · [Z](#letter-z)
+
+<a id="letter-other"></a>
+
+- [1win](https://hackerone.com/1win_com) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -30,10 +26,10 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 0
-  - Website: https://1win.com
+  - [Website](https://1win.com)
 
   </details>
-- [23andMe Bug Bounty](https://hackerone.com/23andme_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [23andMe Bug Bounty](https://hackerone.com/23andme_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -41,11 +37,11 @@
   - Submission state: open
   - In-scope assets: 18
   - Out-of-scope assets: 0
-  - Website: http://23andme.org
+  - [Website](http://23andme.org)
   - Platform-managed program
 
   </details>
-- [3CX](https://hackerone.com/3cx) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [3CX](https://hackerone.com/3cx) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -53,7 +49,7 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 2
-  - Website: https://www.3cx.com
+  - [Website](https://www.3cx.com)
   - Platform-managed program
 
   </details>
@@ -65,11 +61,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: http://6sense.com
+  - [Website](http://6sense.com)
   - Platform-managed program
 
   </details>
-- [8x8](https://hackerone.com/8x8-bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [8x8](https://hackerone.com/8x8-bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -77,9 +73,11 @@
   - Submission state: open
   - In-scope assets: 117
   - Out-of-scope assets: 23
-  - Website: https://www.8x8.com
+  - [Website](https://www.8x8.com)
 
   </details>
+<a id="letter-a"></a>
+
 - [ABB Information Systems Ltd](https://hackerone.com/abb)
   <details>
   <summary>Additional information</summary>
@@ -88,11 +86,11 @@
   - Submission state: open
   - In-scope assets: 1063
   - Out-of-scope assets: 3
-  - Website: http://abb.com
+  - [Website](http://abb.com)
   - Platform-managed program
 
   </details>
-- [Abercrombie & Fitch Bug Bounty](https://hackerone.com/abercrombie_fitch_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Abercrombie & Fitch Bug Bounty](https://hackerone.com/abercrombie_fitch_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -100,7 +98,7 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 2
-  - Website: http://abercrombie.com
+  - [Website](http://abercrombie.com)
   - Platform-managed program
 
   </details>
@@ -112,7 +110,7 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 0
-  - Website: http://abercrombie.com
+  - [Website](http://abercrombie.com)
   - Platform-managed program
 
   </details>
@@ -124,11 +122,11 @@
   - Submission state: open
   - In-scope assets: 20
   - Out-of-scope assets: 0
-  - Website: http://abnamro.com
+  - [Website](http://abnamro.com)
   - Platform-managed program
 
   </details>
-- [Acronis](https://hackerone.com/acronis) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Acronis](https://hackerone.com/acronis) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -136,7 +134,7 @@
   - Submission state: open
   - In-scope assets: 21
   - Out-of-scope assets: 2
-  - Website: https://www.acronis.com
+  - [Website](https://www.acronis.com)
 
   </details>
 - [Adevinta](https://hackerone.com/adevinta_vdp)
@@ -147,7 +145,7 @@
   - Submission state: open
   - In-scope assets: 19
   - Out-of-scope assets: 0
-  - Website: http://adevinta.com
+  - [Website](http://adevinta.com)
   - Platform-managed program
 
   </details>
@@ -159,7 +157,7 @@
   - Submission state: open
   - In-scope assets: 292
   - Out-of-scope assets: 1
-  - Website: http://aegeanair.com
+  - [Website](http://aegeanair.com)
   - Platform-managed program
 
   </details>
@@ -171,11 +169,11 @@
   - Submission state: open
   - In-scope assets: 13
   - Out-of-scope assets: 2
-  - Website: http://www.aeromexico.com/
+  - [Website](http://www.aeromexico.com/)
   - Platform-managed program
 
   </details>
-- [Affirm](https://hackerone.com/affirm) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Affirm](https://hackerone.com/affirm) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -183,11 +181,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 1
-  - Website: http://www.affirm.com
+  - [Website](http://www.affirm.com)
   - Platform-managed program
 
   </details>
-- [Agoda Public](https://hackerone.com/agoda-public) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Agoda Public](https://hackerone.com/agoda-public) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -195,11 +193,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://www.agoda.com/
+  - [Website](https://www.agoda.com/)
   - Platform-managed program
 
   </details>
-- [Agoric](https://hackerone.com/agoric) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Agoric](https://hackerone.com/agoric) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -207,7 +205,7 @@
   - Submission state: paused
   - In-scope assets: 4
   - Out-of-scope assets: 4
-  - Website: https://agoric.com
+  - [Website](https://agoric.com)
 
   </details>
 - [AIG](https://hackerone.com/aig)
@@ -218,11 +216,11 @@
   - Submission state: open
   - In-scope assets: 18
   - Out-of-scope assets: 9
-  - Website: https://www.aig.com
+  - [Website](https://www.aig.com)
   - Platform-managed program
 
   </details>
-- [Airbnb](https://hackerone.com/airbnb) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Airbnb](https://hackerone.com/airbnb) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -230,10 +228,10 @@
   - Submission state: open
   - In-scope assets: 26
   - Out-of-scope assets: 9
-  - Website: https://www.airbnb.com
+  - [Website](https://www.airbnb.com)
 
   </details>
-- [Airtable](https://hackerone.com/airtable) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Airtable](https://hackerone.com/airtable) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -241,11 +239,11 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 11
-  - Website: https://staging.airtable.com/
+  - [Website](https://staging.airtable.com/)
   - Platform-managed program
 
   </details>
-- [Aiven Ltd](https://hackerone.com/aiven_ltd) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Aiven Ltd](https://hackerone.com/aiven_ltd) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -253,10 +251,10 @@
   - Submission state: paused
   - In-scope assets: 18
   - Out-of-scope assets: 5
-  - Website: https://aiven.io
+  - [Website](https://aiven.io)
 
   </details>
-- [Algolia](https://hackerone.com/algolia) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Algolia](https://hackerone.com/algolia) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -264,10 +262,10 @@
   - Submission state: paused
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://algolia.com
+  - [Website](https://algolia.com)
 
   </details>
-- [Alibaba BBP](https://hackerone.com/alibaba) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Alibaba BBP](https://hackerone.com/alibaba) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -275,7 +273,7 @@
   - Submission state: paused
   - In-scope assets: 13
   - Out-of-scope assets: 0
-  - Website: https://security.alibaba.com
+  - [Website](https://security.alibaba.com)
 
   </details>
 - [Alibaba VDP](https://hackerone.com/alibaba_vdp)
@@ -286,7 +284,7 @@
   - Submission state: open
   - In-scope assets: 28
   - Out-of-scope assets: 0
-  - Website: https://xianzhi-next.aliyun.com/
+  - [Website](https://xianzhi-next.aliyun.com/)
   - Platform-managed program
 
   </details>
@@ -298,7 +296,7 @@
   - Submission state: open
   - In-scope assets: 240
   - Out-of-scope assets: 3
-  - Website: http://allegion.com
+  - [Website](http://allegion.com)
   - Platform-managed program
 
   </details>
@@ -310,10 +308,10 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 0
-  - Website: https://www.alohi.com
+  - [Website](https://www.alohi.com)
 
   </details>
-- [ALSCO](https://hackerone.com/alsco) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [ALSCO](https://hackerone.com/alsco) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -321,7 +319,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: http://alscotoday.com
+  - [Website](http://alscotoday.com)
 
   </details>
 - [Alshaya](https://hackerone.com/alshaya)
@@ -332,11 +330,11 @@
   - Submission state: open
   - In-scope assets: 184
   - Out-of-scope assets: 7
-  - Website: https://alshaya.com
+  - [Website](https://alshaya.com)
   - Platform-managed program
 
   </details>
-- [Alvosec](https://hackerone.com/alvosec) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Alvosec](https://hackerone.com/alvosec) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -344,10 +342,10 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 0
-  - Website: https://alvosec.com
+  - [Website](https://alvosec.com)
 
   </details>
-- [Amazon Vulnerability Research Program](https://hackerone.com/amazonvrp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Amazon Vulnerability Research Program](https://hackerone.com/amazonvrp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -355,7 +353,7 @@
   - Submission state: open
   - In-scope assets: 120
   - Out-of-scope assets: 10
-  - Website: https://www.amazon.com
+  - [Website](https://www.amazon.com)
 
   </details>
 - [Amitree Inc](https://hackerone.com/amitree_inc) (paused)
@@ -366,10 +364,10 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 3
-  - Website: http://www.amitree.com
+  - [Website](http://www.amitree.com)
 
   </details>
-- [Anduril Industries](https://hackerone.com/anduril_industries) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Anduril Industries](https://hackerone.com/anduril_industries) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -377,11 +375,11 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 2
-  - Website: https://www.anduril.com
+  - [Website](https://www.anduril.com)
   - Platform-managed program
 
   </details>
-- [Anker](https://hackerone.com/anker) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Anker](https://hackerone.com/anker) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -389,11 +387,11 @@
   - Submission state: open
   - In-scope assets: 19
   - Out-of-scope assets: 0
-  - Website: https://www.anker-in.com/
+  - [Website](https://www.anker-in.com/)
   - Platform-managed program
 
   </details>
-- [Anthropic](https://hackerone.com/anthropic) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Anthropic](https://hackerone.com/anthropic) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -401,7 +399,7 @@
   - Submission state: open
   - In-scope assets: 15
   - Out-of-scope assets: 1
-  - Website: http://www.anthropic.com
+  - [Website](http://www.anthropic.com)
 
   </details>
 - [Anthropic Model Safety](https://hackerone.com/anthropic-model-safety)
@@ -412,7 +410,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 0
-  - Website: http://www.anthropic.com
+  - [Website](http://www.anthropic.com)
   - Platform-managed program
 
   </details>
@@ -424,7 +422,7 @@
   - Submission state: open
   - In-scope assets: 16
   - Out-of-scope assets: 2
-  - Website: http://anywhere.re
+  - [Website](http://anywhere.re)
   - Platform-managed program
 
   </details>
@@ -436,7 +434,7 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://www.aodocs.com
+  - [Website](https://www.aodocs.com)
 
   </details>
 - [Aon](https://hackerone.com/aon)
@@ -447,11 +445,11 @@
   - Submission state: open
   - In-scope assets: 257
   - Out-of-scope assets: 1
-  - Website: http://aon.com
+  - [Website](http://aon.com)
   - Platform-managed program
 
   </details>
-- [Apache Kafka (European Commission - DIGIT)](https://hackerone.com/apache_kafka_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Apache Kafka (European Commission - DIGIT)](https://hackerone.com/apache_kafka_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -459,7 +457,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://ec.europa.eu
+  - [Website](http://ec.europa.eu)
 
   </details>
 - [APNIC](https://hackerone.com/apnic)
@@ -470,11 +468,11 @@
   - Submission state: open
   - In-scope assets: 18
   - Out-of-scope assets: 9
-  - Website: http://apnic.net
+  - [Website](http://apnic.net)
   - Platform-managed program
 
   </details>
-- [Arc](https://hackerone.com/arc-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Arc](https://hackerone.com/arc-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -482,7 +480,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 3
-  - Website: https://www.arc.io
+  - [Website](https://www.arc.io)
   - Platform-managed program
 
   </details>
@@ -494,10 +492,10 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 0
-  - Website: https://arkadiyt.com
+  - [Website](https://arkadiyt.com)
 
   </details>
-- [Arkose Labs](https://hackerone.com/arkose_labs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Arkose Labs](https://hackerone.com/arkose_labs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -505,7 +503,7 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 2
-  - Website: https://www.arkoselabs.com/
+  - [Website](https://www.arkoselabs.com/)
   - Platform-managed program
 
   </details>
@@ -517,7 +515,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 1
-  - Website: http://aspen.io/
+  - [Website](http://aspen.io/)
 
   </details>
 - [Assa Abloy Americas](https://hackerone.com/assa_abloy_americas)
@@ -528,11 +526,11 @@
   - Submission state: open
   - In-scope assets: 36
   - Out-of-scope assets: 0
-  - Website: http://www.assaabloy.com
+  - [Website](http://www.assaabloy.com)
   - Platform-managed program
 
   </details>
-- [AT&T](https://hackerone.com/att) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [AT&T](https://hackerone.com/att) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -540,11 +538,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 77
-  - Website: https://www.att.com
+  - [Website](https://www.att.com)
   - Platform-managed program
 
   </details>
-- [Audible](https://hackerone.com/audible) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Audible](https://hackerone.com/audible) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -552,7 +550,7 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 12
-  - Website: http://audible.com
+  - [Website](http://audible.com)
 
   </details>
 - [Autodesk](https://hackerone.com/autodesk)
@@ -563,11 +561,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.autodesk.com/trust/overview
+  - [Website](https://www.autodesk.com/trust/overview)
   - Platform-managed program
 
   </details>
-- [Automattic](https://hackerone.com/automattic) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Automattic](https://hackerone.com/automattic) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -575,7 +573,7 @@
   - Submission state: open
   - In-scope assets: 30
   - Out-of-scope assets: 12
-  - Website: https://automattic.com
+  - [Website](https://automattic.com)
 
   </details>
 - [Avalara](https://hackerone.com/avalara)
@@ -586,7 +584,7 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 0
-  - Website: http://avalara.com
+  - [Website](http://avalara.com)
   - Platform-managed program
 
   </details>
@@ -598,7 +596,7 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://www.aven.com/
+  - [Website](https://www.aven.com/)
   - Platform-managed program
 
   </details>
@@ -610,11 +608,13 @@
   - Submission state: open
   - In-scope assets: 555
   - Out-of-scope assets: 1
-  - Website: https://aws.amazon.com/
+  - [Website](https://aws.amazon.com/)
   - Platform-managed program
 
   </details>
-- [Badoo](https://hackerone.com/badoo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+<a id="letter-b"></a>
+
+- [Badoo](https://hackerone.com/badoo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -622,7 +622,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://badoo.com
+  - [Website](https://badoo.com)
 
   </details>
 - [Baird](https://hackerone.com/baird_vdp)
@@ -633,7 +633,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 7
-  - Website: http://www.rwbaird.com/
+  - [Website](http://www.rwbaird.com/)
   - Platform-managed program
 
   </details>
@@ -646,10 +646,10 @@
   - In-scope assets: 26
   - Out-of-scope assets: 0
   - Country: BR (inferred by scraper, unverified)
-  - Website: https://bancobmg.com.br
+  - [Website](https://bancobmg.com.br)
 
   </details>
-- [Banco Plata](https://hackerone.com/banco_plata) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Banco Plata](https://hackerone.com/banco_plata) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -658,7 +658,7 @@
   - In-scope assets: 7
   - Out-of-scope assets: 4
   - Country: MX (inferred by scraper, unverified)
-  - Website: http://bancoplata.mx
+  - [Website](http://bancoplata.mx)
   - Platform-managed program
 
   </details>
@@ -670,11 +670,11 @@
   - Submission state: open
   - In-scope assets: 20
   - Out-of-scope assets: 0
-  - Website: http://bankunited.com
+  - [Website](http://bankunited.com)
   - Platform-managed program
 
   </details>
-- [Basecamp](https://hackerone.com/basecamp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Basecamp](https://hackerone.com/basecamp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -682,7 +682,7 @@
   - Submission state: open
   - In-scope assets: 17
   - Out-of-scope assets: 3
-  - Website: https://37signals.com/policies/security/response
+  - [Website](https://37signals.com/policies/security/response)
 
   </details>
 - [Beiersdorf](https://hackerone.com/beiersdorf)
@@ -693,7 +693,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.beiersdorf.com
+  - [Website](https://www.beiersdorf.com)
   - Platform-managed program
 
   </details>
@@ -705,7 +705,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 3
-  - Website: https://www.bestbuy.com
+  - [Website](https://www.bestbuy.com)
   - Platform-managed program
 
   </details>
@@ -717,11 +717,11 @@
   - Submission state: open
   - In-scope assets: 10
   - Out-of-scope assets: 2
-  - Website: https://www.bill.com
+  - [Website](https://www.bill.com)
   - Platform-managed program
 
   </details>
-- [Bime](https://hackerone.com/bime) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Bime](https://hackerone.com/bime) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -729,10 +729,10 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.bimeanalytics.com
+  - [Website](https://www.bimeanalytics.com)
 
   </details>
-- [bitaccess](https://hackerone.com/bitaccess) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [bitaccess](https://hackerone.com/bitaccess) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -741,10 +741,10 @@
   - In-scope assets: 0
   - Out-of-scope assets: 1
   - Country: CA (inferred by scraper, unverified)
-  - Website: http://bitaccess.ca
+  - [Website](http://bitaccess.ca)
 
   </details>
-- [BitMEX](https://hackerone.com/bitmex) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [BitMEX](https://hackerone.com/bitmex) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -752,7 +752,7 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 10
-  - Website: https://www.bitmex.com
+  - [Website](https://www.bitmex.com)
   - Platform-managed program
 
   </details>
@@ -764,7 +764,7 @@
   - Submission state: open
   - In-scope assets: 29
   - Out-of-scope assets: 24
-  - Website: https://bitwarden.com/
+  - [Website](https://bitwarden.com/)
 
   </details>
 - [BlackRock](https://hackerone.com/blackrock)
@@ -775,11 +775,11 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: http://blackrock.com
+  - [Website](http://blackrock.com)
   - Platform-managed program
 
   </details>
-- [Blend Labs](https://hackerone.com/blend-labs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Blend Labs](https://hackerone.com/blend-labs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -787,11 +787,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://blend.com
+  - [Website](https://blend.com)
   - Platform-managed program
 
   </details>
-- [Booking.com](https://hackerone.com/bookingcom) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Booking.com](https://hackerone.com/bookingcom) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -799,11 +799,11 @@
   - Submission state: open
   - In-scope assets: 49
   - Out-of-scope assets: 29
-  - Website: http://www.booking.com
+  - [Website](http://www.booking.com)
   - Platform-managed program
 
   </details>
-- [Boozt Fashion AB](https://hackerone.com/boozt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Boozt Fashion AB](https://hackerone.com/boozt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -811,7 +811,7 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 3
-  - Website: https://www.boozt.com
+  - [Website](https://www.boozt.com)
   - Platform-managed program
 
   </details>
@@ -823,11 +823,11 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 0
-  - Website: http://bose.com
+  - [Website](http://bose.com)
   - Platform-managed program
 
   </details>
-- [Box BB](https://hackerone.com/box_private) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Box BB](https://hackerone.com/box_private) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -835,11 +835,11 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 2
-  - Website: http://box.com
+  - [Website](http://box.com)
   - Platform-managed program
 
   </details>
-- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -847,10 +847,10 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 0
-  - Website: https://brave.com
+  - [Website](https://brave.com)
 
   </details>
-- [Braze, Inc.](https://hackerone.com/braze_inc) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Braze, Inc.](https://hackerone.com/braze_inc) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -858,7 +858,7 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: http://braze.com
+  - [Website](http://braze.com)
   - Platform-managed program
 
   </details>
@@ -870,7 +870,7 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 2
-  - Website: http://brightspeed.com
+  - [Website](http://brightspeed.com)
   - Platform-managed program
 
   </details>
@@ -882,11 +882,11 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 3
-  - Website: http://britishairways.com
+  - [Website](http://britishairways.com)
   - Platform-managed program
 
   </details>
-- [BTFS](https://hackerone.com/btfs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [BTFS](https://hackerone.com/btfs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -894,10 +894,10 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 2
-  - Website: https://www.bittorrent.com/btfs/
+  - [Website](https://www.bittorrent.com/btfs/)
 
   </details>
-- [Bumba](https://hackerone.com/bumba_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Bumba](https://hackerone.com/bumba_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -905,11 +905,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://bumba.global
+  - [Website](http://bumba.global)
   - Platform-managed program
 
   </details>
-- [Bumble](https://hackerone.com/bumble) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Bumble](https://hackerone.com/bumble) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -917,11 +917,11 @@
   - Submission state: open
   - In-scope assets: 50
   - Out-of-scope assets: 5
-  - Website: https://bumble.com/
+  - [Website](https://bumble.com/)
   - Platform-managed program
 
   </details>
-- [Bybit Fintech Ltd](https://hackerone.com/bybit_fintech) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Bybit Fintech Ltd](https://hackerone.com/bybit_fintech) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -929,11 +929,11 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 0
-  - Website: https://www.bybit.com
+  - [Website](https://www.bybit.com)
   - Platform-managed program
 
   </details>
-- [Bykea](https://hackerone.com/bykea) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Bykea](https://hackerone.com/bykea) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -941,9 +941,11 @@
   - Submission state: open
   - In-scope assets: 16
   - Out-of-scope assets: 2
-  - Website: https://bykea.com
+  - [Website](https://bykea.com)
 
   </details>
+<a id="letter-c"></a>
+
 - [Callsign](https://hackerone.com/callsign)
   <details>
   <summary>Additional information</summary>
@@ -952,7 +954,7 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 7
-  - Website: https://www.callsign_com
+  - [Website](https://www.callsign_com)
   - Platform-managed program
 
   </details>
@@ -964,7 +966,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://canadagoose.com
+  - [Website](https://canadagoose.com)
   - Platform-managed program
 
   </details>
@@ -976,11 +978,11 @@
   - Submission state: open
   - In-scope assets: 27
   - Out-of-scope assets: 18
-  - Website: https://capitalone.com
+  - [Website](https://capitalone.com)
   - Platform-managed program
 
   </details>
-- [Capital One Bug Bounty](https://hackerone.com/capital-one-bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Capital One Bug Bounty](https://hackerone.com/capital-one-bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -988,7 +990,7 @@
   - Submission state: open
   - In-scope assets: 10
   - Out-of-scope assets: 2
-  - Website: http://capitalone.com
+  - [Website](http://capitalone.com)
   - Platform-managed program
 
   </details>
@@ -1000,7 +1002,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://cat.com
+  - [Website](http://cat.com)
   - Platform-managed program
 
   </details>
@@ -1012,7 +1014,7 @@
   - Submission state: open
   - In-scope assets: 8688
   - Out-of-scope assets: 0
-  - Website: http://www.cbre.com
+  - [Website](http://www.cbre.com)
   - Platform-managed program
 
   </details>
@@ -1025,7 +1027,7 @@
   - In-scope assets: 39
   - Out-of-scope assets: 0
   - Organisation type: education
-  - Website: http://cedars-sinai.edu
+  - [Website](http://cedars-sinai.edu)
   - Platform-managed program
 
   </details>
@@ -1037,7 +1039,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://www.sonatype.com/central-security-project
+  - [Website](https://www.sonatype.com/central-security-project)
 
   </details>
 - [CERT/CC](https://hackerone.com/cert)
@@ -1048,7 +1050,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.kb.cert.org/vuls
+  - [Website](https://www.kb.cert.org/vuls)
 
   </details>
 - [CFP Time](https://hackerone.com/cfptime) (paused)
@@ -1059,10 +1061,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.cfptime.org
+  - [Website](https://www.cfptime.org)
 
   </details>
-- [Chainlink](https://hackerone.com/chainlink) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Chainlink](https://hackerone.com/chainlink) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1070,10 +1072,10 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 15
-  - Website: https://chain.link/
+  - [Website](https://chain.link/)
 
   </details>
-- [Chaturbate](https://hackerone.com/chaturbate) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Chaturbate](https://hackerone.com/chaturbate) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1081,11 +1083,11 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 3
-  - Website: https://chaturbate.com
+  - [Website](https://chaturbate.com)
   - Platform-managed program
 
   </details>
-- [Chia Network](https://hackerone.com/chia_network) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Chia Network](https://hackerone.com/chia_network) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1093,7 +1095,7 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 0
-  - Website: http://chia.net
+  - [Website](http://chia.net)
 
   </details>
 - [Chorus](https://hackerone.com/chorus_jg4l2) (paused)
@@ -1104,10 +1106,10 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 1
-  - Website: http://www.chorus.ai
+  - [Website](http://www.chorus.ai)
 
   </details>
-- [Circle](https://hackerone.com/circle-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Circle](https://hackerone.com/circle-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1115,7 +1117,7 @@
   - Submission state: open
   - In-scope assets: 27
   - Out-of-scope assets: 0
-  - Website: https://www.circle.com/
+  - [Website](https://www.circle.com/)
   - Platform-managed program
 
   </details>
@@ -1127,7 +1129,7 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: http://www.cirrusinsight.com
+  - [Website](http://www.cirrusinsight.com)
 
   </details>
 - [Citi Group](https://hackerone.com/citi_group)
@@ -1138,7 +1140,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://citigroup.com
+  - [Website](http://citigroup.com)
   - Platform-managed program
 
   </details>
@@ -1150,7 +1152,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: http://lacity.org
+  - [Website](http://lacity.org)
   - Platform-managed program
 
   </details>
@@ -1162,11 +1164,11 @@
   - Submission state: open
   - In-scope assets: 5026
   - Out-of-scope assets: 3
-  - Website: http://clarivate.com
+  - [Website](http://clarivate.com)
   - Platform-managed program
 
   </details>
-- [CLEAR](https://hackerone.com/clear) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CLEAR](https://hackerone.com/clear) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1174,7 +1176,7 @@
   - Submission state: open
   - In-scope assets: 17
   - Out-of-scope assets: 4
-  - Website: https://www.clearme.com/
+  - [Website](https://www.clearme.com/)
   - Platform-managed program
 
   </details>
@@ -1186,11 +1188,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.clearstreet.io/
+  - [Website](https://www.clearstreet.io/)
   - Platform-managed program
 
   </details>
-- [Cloud Software Group](https://hackerone.com/csg-public) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Cloud Software Group](https://hackerone.com/csg-public) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1198,10 +1200,10 @@
   - Submission state: open
   - In-scope assets: 17
   - Out-of-scope assets: 16
-  - Website: http://citrix.com
+  - [Website](http://citrix.com)
 
   </details>
-- [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1209,7 +1211,7 @@
   - Submission state: open
   - In-scope assets: 51
   - Out-of-scope assets: 33
-  - Website: https://www.cloudflare.com/disclosure
+  - [Website](https://www.cloudflare.com/disclosure)
 
   </details>
 - [Coalition, Inc.](https://hackerone.com/coalition)
@@ -1220,7 +1222,7 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 3
-  - Website: https://www.coalitioninc.com/
+  - [Website](https://www.coalitioninc.com/)
 
   </details>
 - [CodeIgniter](https://hackerone.com/codeigniter) (paused)
@@ -1231,7 +1233,7 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 1
-  - Website: https://www.codeigniter.com/
+  - [Website](https://www.codeigniter.com/)
 
   </details>
 - [Cognition](https://hackerone.com/cognition)
@@ -1242,7 +1244,7 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 0
-  - Website: https://cognition.ai
+  - [Website](https://cognition.ai)
   - Platform-managed program
 
   </details>
@@ -1254,11 +1256,11 @@
   - Submission state: open
   - In-scope assets: 26
   - Out-of-scope assets: 0
-  - Website: http://www.cognizant.com
+  - [Website](http://www.cognizant.com)
   - Platform-managed program
 
   </details>
-- [Coinbase](https://hackerone.com/coinbase) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Coinbase](https://hackerone.com/coinbase) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1266,7 +1268,7 @@
   - Submission state: open
   - In-scope assets: 16
   - Out-of-scope assets: 5
-  - Website: https://coinbase.com/security
+  - [Website](https://coinbase.com/security)
   - Platform-managed program
 
   </details>
@@ -1278,10 +1280,10 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 0
-  - Website: http://coindcx.com
+  - [Website](http://coindcx.com)
 
   </details>
-- [CoinMate.io](https://hackerone.com/coinmate) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CoinMate.io](https://hackerone.com/coinmate) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1289,10 +1291,10 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://coinmate.io
+  - [Website](https://coinmate.io)
 
   </details>
-- [CoinSpot](https://hackerone.com/coinspot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CoinSpot](https://hackerone.com/coinspot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1301,7 +1303,7 @@
   - In-scope assets: 4
   - Out-of-scope assets: 0
   - Country: AU (inferred by scraper, unverified)
-  - Website: http://coinspot.com.au
+  - [Website](http://coinspot.com.au)
   - Platform-managed program
 
   </details>
@@ -1313,10 +1315,10 @@
   - Submission state: paused
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: http://companyhub.com
+  - [Website](http://companyhub.com)
 
   </details>
-- [Compass](https://hackerone.com/compass-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Compass](https://hackerone.com/compass-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1324,7 +1326,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 37
-  - Website: https://www.compass.com/
+  - [Website](https://www.compass.com/)
   - Platform-managed program
 
   </details>
@@ -1336,7 +1338,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 3
-  - Website: https://www.concretecms.org
+  - [Website](https://www.concretecms.org)
 
   </details>
 - [Copper](https://hackerone.com/copper) (paused)
@@ -1347,7 +1349,7 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://copper.com/security
+  - [Website](https://copper.com/security)
 
   </details>
 - [Corebridge Financial](https://hackerone.com/corebridge_financial)
@@ -1358,11 +1360,11 @@
   - Submission state: open
   - In-scope assets: 21
   - Out-of-scope assets: 0
-  - Website: https://www.corebridgefinancial.com/
+  - [Website](https://www.corebridgefinancial.com/)
   - Platform-managed program
 
   </details>
-- [Cornershop](https://hackerone.com/cornershop) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Cornershop](https://hackerone.com/cornershop) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1370,10 +1372,10 @@
   - Submission state: paused
   - In-scope assets: 7
   - Out-of-scope assets: 7
-  - Website: http://cornershopapp.com
+  - [Website](http://cornershopapp.com)
 
   </details>
-- [Corporate Tools](https://hackerone.com/corporatetools) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Corporate Tools](https://hackerone.com/corporatetools) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1381,10 +1383,10 @@
   - Submission state: open
   - In-scope assets: 100
   - Out-of-scope assets: 15
-  - Website: http://corporatetools.com
+  - [Website](http://corporatetools.com)
 
   </details>
-- [Cosmos](https://hackerone.com/cosmos) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Cosmos](https://hackerone.com/cosmos) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1392,7 +1394,7 @@
   - Submission state: paused
   - In-scope assets: 11
   - Out-of-scope assets: 1
-  - Website: https://cosmoslabs.io
+  - [Website](https://cosmoslabs.io)
 
   </details>
 - [Costco](https://hackerone.com/costco)
@@ -1403,11 +1405,11 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 1
-  - Website: http://www.costco.com
+  - [Website](http://www.costco.com)
   - Platform-managed program
 
   </details>
-- [Coupang](https://hackerone.com/coupang) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Coupang](https://hackerone.com/coupang) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1418,7 +1420,7 @@
   - Platform-managed program
 
   </details>
-- [Coupang Taiwan](https://hackerone.com/coupang_tw) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Coupang Taiwan](https://hackerone.com/coupang_tw) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1426,7 +1428,7 @@
   - Submission state: open
   - In-scope assets: 47
   - Out-of-scope assets: 0
-  - Website: https://www.tw.coupang.com
+  - [Website](https://www.tw.coupang.com)
   - Platform-managed program
 
   </details>
@@ -1438,7 +1440,7 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 4
-  - Website: https://www.courier.com
+  - [Website](https://www.courier.com)
 
   </details>
 - [Coursera](https://hackerone.com/coursera)
@@ -1449,10 +1451,10 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.coursera.org
+  - [Website](https://www.coursera.org)
 
   </details>
-- [Credit Karma](https://hackerone.com/creditkarma) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Credit Karma](https://hackerone.com/creditkarma) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1460,11 +1462,11 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 10
-  - Website: https://creditkarma.com
+  - [Website](https://creditkarma.com)
   - Platform-managed program
 
   </details>
-- [Crowdstrike](https://hackerone.com/crowdstrike) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Crowdstrike](https://hackerone.com/crowdstrike) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1472,10 +1474,10 @@
   - Submission state: open
   - In-scope assets: 20
   - Out-of-scope assets: 3
-  - Website: https://www.crowdstrike.com/
+  - [Website](https://www.crowdstrike.com/)
 
   </details>
-- [Crypto.com](https://hackerone.com/crypto) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Crypto.com](https://hackerone.com/crypto) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1483,10 +1485,10 @@
   - Submission state: open
   - In-scope assets: 24
   - Out-of-scope assets: 7
-  - Website: https://crypto.com
+  - [Website](https://crypto.com)
 
   </details>
-- [CS Money](https://hackerone.com/cs_money) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [CS Money](https://hackerone.com/cs_money) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1494,7 +1496,7 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 3
-  - Website: https://cs.money
+  - [Website](https://cs.money)
 
   </details>
 - [curl](https://hackerone.com/curl)
@@ -1506,10 +1508,12 @@
   - In-scope assets: 1
   - Out-of-scope assets: 0
   - Country: SE (inferred by scraper, unverified)
-  - Website: https://curl.se
+  - [Website](https://curl.se)
 
   </details>
-- [d-you App & German EUDI Wallet Ecosystem](https://hackerone.com/common_codes) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-d"></a>
+
+- [d-you App & German EUDI Wallet Ecosystem](https://hackerone.com/common_codes) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1519,7 +1523,7 @@
   - Out-of-scope assets: 3
   - Country: DE (inferred by scraper, unverified)
   - Organisation type: government
-  - Website: https://eudi-wallet.gov.de/
+  - [Website](https://eudi-wallet.gov.de/)
   - Platform-managed program
 
   </details>
@@ -1531,7 +1535,7 @@
   - Submission state: open
   - In-scope assets: 10
   - Out-of-scope assets: 3
-  - Website: http://dailypay.com
+  - [Website](http://dailypay.com)
 
   </details>
 - [Daimler Truck](https://hackerone.com/daimler_truck)
@@ -1542,11 +1546,11 @@
   - Submission state: open
   - In-scope assets: 272
   - Out-of-scope assets: 5
-  - Website: https://www.daimlertruck.com/
+  - [Website](https://www.daimlertruck.com/)
   - Platform-managed program
 
   </details>
-- [Databricks](https://hackerone.com/databricks) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Databricks](https://hackerone.com/databricks) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1554,7 +1558,7 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 4
-  - Website: https://databricks.com/
+  - [Website](https://databricks.com/)
   - Platform-managed program
 
   </details>
@@ -1566,7 +1570,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.exactmetrics.com
+  - [Website](https://www.exactmetrics.com)
 
   </details>
 - [DefectDojo](https://hackerone.com/defectdojo)
@@ -1577,7 +1581,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.defectdojo.com
+  - [Website](https://www.defectdojo.com)
 
   </details>
 - [delight.im](https://hackerone.com/delight_im) (paused)
@@ -1588,10 +1592,10 @@
   - Submission state: paused
   - In-scope assets: 8
   - Out-of-scope assets: 2
-  - Website: https://www.delight.im/
+  - [Website](https://www.delight.im/)
 
   </details>
-- [Deribit](https://hackerone.com/deribit) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Deribit](https://hackerone.com/deribit) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1599,11 +1603,11 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 5
-  - Website: http://test.deribit.com
+  - [Website](http://test.deribit.com)
   - Platform-managed program
 
   </details>
-- [Deriv.com](https://hackerone.com/deriv) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Deriv.com](https://hackerone.com/deriv) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1611,7 +1615,7 @@
   - Submission state: open
   - In-scope assets: 18
   - Out-of-scope assets: 7
-  - Website: https://www.deriv.com
+  - [Website](https://www.deriv.com)
 
   </details>
 - [DIB-VDP](https://hackerone.com/dib-vdp)
@@ -1622,7 +1626,7 @@
   - Submission state: open
   - In-scope assets: 1106
   - Out-of-scope assets: 55
-  - Website: http://bit.ly/4bhRa8B
+  - [Website](http://bit.ly/4bhRa8B)
 
   </details>
 - [DigitalSellz](https://hackerone.com/digitalsellz) (paused)
@@ -1633,7 +1637,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.digitalsellz.com/
+  - [Website](https://www.digitalsellz.com/)
 
   </details>
 - [Disclosure Assistance](https://hackerone.com/disclosure-assistance)
@@ -1644,10 +1648,10 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://hackerone.com/disclosure-assistance
+  - [Website](https://hackerone.com/disclosure-assistance)
 
   </details>
-- [Discourse](https://hackerone.com/discourse) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Discourse](https://hackerone.com/discourse) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1655,7 +1659,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://discourse.org
+  - [Website](https://discourse.org)
 
   </details>
 - [Discover VDP](https://hackerone.com/discover-vdp)
@@ -1666,7 +1670,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: http://www.discover.com
+  - [Website](http://www.discover.com)
   - Platform-managed program
 
   </details>
@@ -1678,10 +1682,10 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: http://divvyhomes.com
+  - [Website](http://divvyhomes.com)
 
   </details>
-- [Django](https://hackerone.com/django) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Django](https://hackerone.com/django) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1699,11 +1703,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 8
-  - Website: http://docusign.com
+  - [Website](http://docusign.com)
   - Platform-managed program
 
   </details>
-- [DoorDash](https://hackerone.com/doordash) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [DoorDash](https://hackerone.com/doordash) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1711,11 +1715,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 16
-  - Website: http://doordash.com
+  - [Website](http://doordash.com)
   - Platform-managed program
 
   </details>
-- [Doppler](https://hackerone.com/doppler) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Doppler](https://hackerone.com/doppler) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1723,7 +1727,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 6
-  - Website: https://www.doppler.com
+  - [Website](https://www.doppler.com)
   - Platform-managed program
 
   </details>
@@ -1735,7 +1739,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://www.dropcontact.com
+  - [Website](http://www.dropcontact.com)
 
   </details>
 - [Drugs.com](https://hackerone.com/drugs_com) (paused)
@@ -1746,7 +1750,7 @@
   - Submission state: paused
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://www.drugs.com/
+  - [Website](https://www.drugs.com/)
 
   </details>
 - [DuckDuckGo](https://hackerone.com/duckduckgo)
@@ -1757,7 +1761,7 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://duckduckgo.com
+  - [Website](https://duckduckgo.com)
   - Platform-managed program
 
   </details>
@@ -1770,10 +1774,10 @@
   - In-scope assets: 2
   - Out-of-scope assets: 0
   - Country: TT (inferred by scraper, unverified)
-  - Website: http://dust.tt
+  - [Website](http://dust.tt)
 
   </details>
-- [Dynatrace](https://hackerone.com/dynatrace) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Dynatrace](https://hackerone.com/dynatrace) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1781,11 +1785,11 @@
   - Submission state: paused
   - In-scope assets: 10
   - Out-of-scope assets: 7
-  - Website: https://dynatrace.com
+  - [Website](https://dynatrace.com)
   - Platform-managed program
 
   </details>
-- [Dyson](https://hackerone.com/dyson) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Dyson](https://hackerone.com/dyson) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1793,11 +1797,13 @@
   - Submission state: open
   - In-scope assets: 66
   - Out-of-scope assets: 32
-  - Website: http://dyson.com
+  - [Website](http://dyson.com)
   - Platform-managed program
 
   </details>
-- [Early Warning](https://hackerone.com/early_warning) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-e"></a>
+
+- [Early Warning](https://hackerone.com/early_warning) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1805,7 +1811,7 @@
   - Submission state: open
   - In-scope assets: 17
   - Out-of-scope assets: 16
-  - Website: https://earlywarning.com
+  - [Website](https://earlywarning.com)
   - Platform-managed program
 
   </details>
@@ -1817,7 +1823,7 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 0
-  - Website: http://www.earny.co
+  - [Website](http://www.earny.co)
 
   </details>
 - [Ed](https://hackerone.com/ed) (paused)
@@ -1828,10 +1834,10 @@
   - Submission state: paused
   - In-scope assets: 6
   - Out-of-scope assets: 6
-  - Website: https://edoverflow.com
+  - [Website](https://edoverflow.com)
 
   </details>
-- [eero](https://hackerone.com/eero) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [eero](https://hackerone.com/eero) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1839,10 +1845,10 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 3
-  - Website: https://eero.com/
+  - [Website](https://eero.com/)
 
   </details>
-- [Elastic](https://hackerone.com/elastic) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Elastic](https://hackerone.com/elastic) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1850,7 +1856,7 @@
   - Submission state: open
   - In-scope assets: 34
   - Out-of-scope assets: 39
-  - Website: https://www.elastic.co/
+  - [Website](https://www.elastic.co/)
   - Platform-managed program
 
   </details>
@@ -1862,7 +1868,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://www.emoneyadvisor.com/
+  - [Website](https://www.emoneyadvisor.com/)
   - Platform-managed program
 
   </details>
@@ -1874,10 +1880,10 @@
   - Submission state: paused
   - In-scope assets: 7
   - Out-of-scope assets: 4
-  - Website: https://endlessgroup.org
+  - [Website](https://endlessgroup.org)
 
   </details>
-- [Enjin](https://hackerone.com/enjin) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Enjin](https://hackerone.com/enjin) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1885,10 +1891,10 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 7
-  - Website: https://enjin.io
+  - [Website](https://enjin.io)
 
   </details>
-- [Epic Games](https://hackerone.com/epicgames) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Epic Games](https://hackerone.com/epicgames) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1896,7 +1902,7 @@
   - Submission state: open
   - In-scope assets: 86
   - Out-of-scope assets: 103
-  - Website: https://epicgames.com
+  - [Website](https://epicgames.com)
   - Platform-managed program
 
   </details>
@@ -1908,7 +1914,7 @@
   - Submission state: open
   - In-scope assets: 91
   - Out-of-scope assets: 9
-  - Website: http://epicgames.com
+  - [Website](http://epicgames.com)
   - Platform-managed program
 
   </details>
@@ -1920,7 +1926,7 @@
   - Submission state: open
   - In-scope assets: 288
   - Out-of-scope assets: 5
-  - Website: http://www.equifax.com
+  - [Website](http://www.equifax.com)
   - Platform-managed program
 
   </details>
@@ -1932,7 +1938,7 @@
   - Submission state: paused
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://eslint.org
+  - [Website](https://eslint.org)
 
   </details>
 - [Essity](https://hackerone.com/essity)
@@ -1943,7 +1949,7 @@
   - Submission state: open
   - In-scope assets: 482
   - Out-of-scope assets: 8
-  - Website: http://essity.com
+  - [Website](http://essity.com)
 
   </details>
 - [Esteé  Lauder](https://hackerone.com/estee-lauder) (paused)
@@ -1954,10 +1960,10 @@
   - Submission state: paused
   - In-scope assets: 471
   - Out-of-scope assets: 0
-  - Website: http://elcompanies.com
+  - [Website](http://elcompanies.com)
 
   </details>
-- [Eternal](https://hackerone.com/eternal) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Eternal](https://hackerone.com/eternal) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1965,10 +1971,10 @@
   - Submission state: open
   - In-scope assets: 34
   - Out-of-scope assets: 15
-  - Website: https://www.eternal.com
+  - [Website](https://www.eternal.com)
 
   </details>
-- [Evernote](https://hackerone.com/evernote) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Evernote](https://hackerone.com/evernote) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1976,11 +1982,11 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 2
-  - Website: http://evernote.com
+  - [Website](http://evernote.com)
   - Platform-managed program
 
   </details>
-- [EXNESS](https://hackerone.com/exness) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [EXNESS](https://hackerone.com/exness) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1988,10 +1994,10 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 1
-  - Website: https://www.exness.com
+  - [Website](https://www.exness.com)
 
   </details>
-- [Exodus](https://hackerone.com/exodus) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Exodus](https://hackerone.com/exodus) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1999,10 +2005,10 @@
   - Submission state: open
   - In-scope assets: 28
   - Out-of-scope assets: 34
-  - Website: https://www.exodus.com
+  - [Website](https://www.exodus.com)
 
   </details>
-- [Expedia Group Bug Bounty](https://hackerone.com/expediagroup_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Expedia Group Bug Bounty](https://hackerone.com/expediagroup_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2010,7 +2016,7 @@
   - Submission state: paused
   - In-scope assets: 77
   - Out-of-scope assets: 3
-  - Website: https://www.expediagroup.com/
+  - [Website](https://www.expediagroup.com/)
   - Platform-managed program
 
   </details>
@@ -2022,7 +2028,7 @@
   - Submission state: open
   - In-scope assets: 33
   - Out-of-scope assets: 5
-  - Website: https://www.expediagroup.com/
+  - [Website](https://www.expediagroup.com/)
   - Platform-managed program
 
   </details>
@@ -2034,7 +2040,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 7
-  - Website: http://experian.com
+  - [Website](http://experian.com)
   - Platform-managed program
 
   </details>
@@ -2046,10 +2052,12 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://expressionengine.com/
+  - [Website](https://expressionengine.com/)
 
   </details>
-- [FanDuel](https://hackerone.com/fanduel) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-f"></a>
+
+- [FanDuel](https://hackerone.com/fanduel) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2057,7 +2065,7 @@
   - Submission state: open
   - In-scope assets: 20
   - Out-of-scope assets: 3
-  - Website: https://fanduel.com
+  - [Website](https://fanduel.com)
 
   </details>
 - [FanDuel Response](https://hackerone.com/fanduel-vdp)
@@ -2068,7 +2076,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 1
-  - Website: http://fanduel.com
+  - [Website](http://fanduel.com)
   - Platform-managed program
 
   </details>
@@ -2080,10 +2088,10 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.fantasytote.com/
+  - [Website](https://www.fantasytote.com/)
 
   </details>
-- [Faraday, Inc.](https://hackerone.com/faraday_inc) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Faraday, Inc.](https://hackerone.com/faraday_inc) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2091,7 +2099,7 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 4
-  - Website: https://faraday.ai
+  - [Website](https://faraday.ai)
   - Platform-managed program
 
   </details>
@@ -2103,7 +2111,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.fastify.io/
+  - [Website](https://www.fastify.io/)
 
   </details>
 - [Fastly VDP](https://hackerone.com/fastly-vdp)
@@ -2114,7 +2122,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 3
-  - Website: http://fastly.com
+  - [Website](http://fastly.com)
   - Platform-managed program
 
   </details>
@@ -2126,7 +2134,7 @@
   - Submission state: open
   - In-scope assets: 416
   - Out-of-scope assets: 1
-  - Website: https://www.ferrero.com
+  - [Website](https://www.ferrero.com)
   - Platform-managed program
 
   </details>
@@ -2138,11 +2146,11 @@
   - Submission state: open
   - In-scope assets: 21
   - Out-of-scope assets: 2
-  - Website: https://www.fertittaentertainmentinc.com/
+  - [Website](https://www.fertittaentertainmentinc.com/)
   - Platform-managed program
 
   </details>
-- [FetLife](https://hackerone.com/fetlife) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [FetLife](https://hackerone.com/fetlife) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2150,7 +2158,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 9
-  - Website: https://fetlife.com
+  - [Website](https://fetlife.com)
 
   </details>
 - [Fidelity](https://hackerone.com/fidelity)
@@ -2161,7 +2169,7 @@
   - Submission state: open
   - In-scope assets: 19
   - Out-of-scope assets: 50
-  - Website: https://www.fidelity.com
+  - [Website](https://www.fidelity.com)
   - Platform-managed program
 
   </details>
@@ -2173,7 +2181,7 @@
   - Submission state: open
   - In-scope assets: 73
   - Out-of-scope assets: 3
-  - Website: http://53.com
+  - [Website](http://53.com)
   - Platform-managed program
 
   </details>
@@ -2185,10 +2193,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 2
-  - Website: https://www.fig.co/
+  - [Website](https://www.fig.co/)
 
   </details>
-- [Figma](https://hackerone.com/figma) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Figma](https://hackerone.com/figma) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2196,11 +2204,11 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 1
-  - Website: https://figma.com
+  - [Website](https://figma.com)
   - Platform-managed program
 
   </details>
-- [Files.com](https://hackerone.com/files) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Files.com](https://hackerone.com/files) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2208,10 +2216,10 @@
   - Submission state: open
   - In-scope assets: 10
   - Out-of-scope assets: 7
-  - Website: https://www.files.com/
+  - [Website](https://www.files.com/)
 
   </details>
-- [FileZilla](https://hackerone.com/filezilla) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [FileZilla](https://hackerone.com/filezilla) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2219,10 +2227,10 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 1
-  - Website: https://filezilla-project.org/
+  - [Website](https://filezilla-project.org/)
 
   </details>
-- [FileZilla (European Commission - DIGIT)](https://hackerone.com/filezilla_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [FileZilla (European Commission - DIGIT)](https://hackerone.com/filezilla_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2230,7 +2238,7 @@
   - Submission state: paused
   - In-scope assets: 3
   - Out-of-scope assets: 1
-  - Website: http://ec.europa.eu
+  - [Website](http://ec.europa.eu)
 
   </details>
 - [Finnair Vulnerability Disclosure](https://hackerone.com/finnair_vdp)
@@ -2241,7 +2249,7 @@
   - Submission state: open
   - In-scope assets: 41
   - Out-of-scope assets: 2
-  - Website: https://www.finnair.com
+  - [Website](https://www.finnair.com)
   - Platform-managed program
 
   </details>
@@ -2253,7 +2261,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 2
-  - Website: http://finra.org
+  - [Website](http://finra.org)
   - Platform-managed program
 
   </details>
@@ -2265,7 +2273,7 @@
   - Submission state: open
   - In-scope assets: 10922
   - Out-of-scope assets: 19
-  - Website: https://www.fiserv.com
+  - [Website](https://www.fiserv.com)
   - Platform-managed program
 
   </details>
@@ -2277,11 +2285,11 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://flexport.com
+  - [Website](https://flexport.com)
   - Platform-managed program
 
   </details>
-- [Flickr](https://hackerone.com/flickr) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Flickr](https://hackerone.com/flickr) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2289,11 +2297,11 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 17
-  - Website: https://www.flickr.com/
+  - [Website](https://www.flickr.com/)
   - Platform-managed program
 
   </details>
-- [Flipkart](https://hackerone.com/flipkart) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Flipkart](https://hackerone.com/flipkart) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2301,11 +2309,11 @@
   - Submission state: open
   - In-scope assets: 10
   - Out-of-scope assets: 0
-  - Website: https://flipkart.com
+  - [Website](https://flipkart.com)
   - Platform-managed program
 
   </details>
-- [FloQast](https://hackerone.com/floqast) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [FloQast](https://hackerone.com/floqast) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2313,10 +2321,10 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 4
-  - Website: https://floqast.com
+  - [Website](https://floqast.com)
 
   </details>
-- [Flutter UK&I](https://hackerone.com/flutteruki) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Flutter UK&I](https://hackerone.com/flutteruki) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2324,7 +2332,7 @@
   - Submission state: open
   - In-scope assets: 44
   - Out-of-scope assets: 36
-  - Website: https://www.flutter.com/our-business/our-divisions
+  - [Website](https://www.flutter.com/our-business/our-divisions)
   - Platform-managed program
 
   </details>
@@ -2336,11 +2344,11 @@
   - Submission state: open
   - In-scope assets: 27
   - Out-of-scope assets: 0
-  - Website: http://ford.com
+  - [Website](http://ford.com)
   - Platform-managed program
 
   </details>
-- [ForeScout Technologies](https://hackerone.com/forescout_technologies) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [ForeScout Technologies](https://hackerone.com/forescout_technologies) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2348,7 +2356,7 @@
   - Submission state: open
   - In-scope assets: 63
   - Out-of-scope assets: 8
-  - Website: https://forescout.com
+  - [Website](https://forescout.com)
   - Platform-managed program
 
   </details>
@@ -2360,7 +2368,7 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 4
-  - Website: https://www.formassembly.com
+  - [Website](https://www.formassembly.com)
 
   </details>
 - [Fresenius](https://hackerone.com/fresenius)
@@ -2371,11 +2379,11 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://www.fresenius.com
+  - [Website](http://www.fresenius.com)
   - Platform-managed program
 
   </details>
-- [Freshworks](https://hackerone.com/freshworks) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Freshworks](https://hackerone.com/freshworks) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2383,10 +2391,10 @@
   - Submission state: open
   - In-scope assets: 16
   - Out-of-scope assets: 10
-  - Website: https://www.freshworks.com/
+  - [Website](https://www.freshworks.com/)
 
   </details>
-- [Front](https://hackerone.com/fronthq) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Front](https://hackerone.com/fronthq) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2394,10 +2402,12 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 0
-  - Website: https://frontapp.com
+  - [Website](https://frontapp.com)
   - Platform-managed program
 
   </details>
+<a id="letter-g"></a>
+
 - [GCash Vulnerability Disclosure](https://hackerone.com/gcash_vdp)
   <details>
   <summary>Additional information</summary>
@@ -2406,7 +2416,7 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 0
-  - Website: https://gcash.com/
+  - [Website](https://gcash.com/)
 
   </details>
 - [Gener8](https://hackerone.com/gener8) (paused)
@@ -2417,7 +2427,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 4
-  - Website: https://gener8ads.com
+  - [Website](https://gener8ads.com)
 
   </details>
 - [General Motors](https://hackerone.com/gm)
@@ -2428,7 +2438,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://www.gm.com
+  - [Website](http://www.gm.com)
 
   </details>
 - [GetYourGuide VDP](https://hackerone.com/getyourguide_vdp)
@@ -2439,10 +2449,10 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 0
-  - Website: https://www.getyourguide.com
+  - [Website](https://www.getyourguide.com)
 
   </details>
-- [GitHub](https://hackerone.com/github) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [GitHub](https://hackerone.com/github) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2450,10 +2460,10 @@
   - Submission state: open
   - In-scope assets: 27
   - Out-of-scope assets: 12
-  - Website: https://bounty.github.com
+  - [Website](https://bounty.github.com)
 
   </details>
-- [GitLab](https://hackerone.com/gitlab) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [GitLab](https://hackerone.com/gitlab) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2461,11 +2471,11 @@
   - Submission state: open
   - In-scope assets: 19
   - Out-of-scope assets: 25
-  - Website: https://about.gitlab.com
+  - [Website](https://about.gitlab.com)
   - Platform-managed program
 
   </details>
-- [GlassWire](https://hackerone.com/glasswire) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [GlassWire](https://hackerone.com/glasswire) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2473,7 +2483,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://www.glasswire.com
+  - [Website](http://www.glasswire.com)
 
   </details>
 - [Global Payments](https://hackerone.com/global-payments) (paused)
@@ -2484,7 +2494,7 @@
   - Submission state: paused
   - In-scope assets: 43
   - Out-of-scope assets: 5
-  - Website: http://globalpayments.com
+  - [Website](http://globalpayments.com)
   - Platform-managed program
 
   </details>
@@ -2496,7 +2506,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://glovoapp.com
+  - [Website](https://glovoapp.com)
 
   </details>
 - [Gmelius](https://hackerone.com/gmelius)
@@ -2507,10 +2517,10 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 1
-  - Website: https://gmelius.com
+  - [Website](https://gmelius.com)
 
   </details>
-- [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2518,7 +2528,7 @@
   - Submission state: open
   - In-scope assets: 20
   - Out-of-scope assets: 23
-  - Website: https://gocardless.com
+  - [Website](https://gocardless.com)
   - Platform-managed program
 
   </details>
@@ -2530,7 +2540,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 1
-  - Website: https://github.com/gocd/gocd
+  - [Website](https://github.com/gocd/gocd)
 
   </details>
 - [GoDaddy VDP](https://hackerone.com/godaddy-vdp)
@@ -2541,7 +2551,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://godaddy.com
+  - [Website](http://godaddy.com)
   - Platform-managed program
 
   </details>
@@ -2553,10 +2563,10 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 29
-  - Website: http://gogoair.com
+  - [Website](http://gogoair.com)
 
   </details>
-- [Goldman Sachs](https://hackerone.com/goldmansachs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Goldman Sachs](https://hackerone.com/goldmansachs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2564,11 +2574,11 @@
   - Submission state: open
   - In-scope assets: 39
   - Out-of-scope assets: 20
-  - Website: https://www.goldmansachs.com/
+  - [Website](https://www.goldmansachs.com/)
   - Platform-managed program
 
   </details>
-- [GoodRx](https://hackerone.com/goodrx) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [GoodRx](https://hackerone.com/goodrx) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2576,11 +2586,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 7
-  - Website: https://www.goodrx.com
+  - [Website](https://www.goodrx.com)
   - Platform-managed program
 
   </details>
-- [Grab](https://hackerone.com/grab) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Grab](https://hackerone.com/grab) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2588,7 +2598,7 @@
   - Submission state: open
   - In-scope assets: 32
   - Out-of-scope assets: 1
-  - Website: https://grab.com
+  - [Website](https://grab.com)
   - Platform-managed program
 
   </details>
@@ -2600,10 +2610,10 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 1
-  - Website: https://www.greenfly.com/
+  - [Website](https://www.greenfly.com/)
 
   </details>
-- [Greenhouse.io](https://hackerone.com/greenhouse) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Greenhouse.io](https://hackerone.com/greenhouse) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2611,11 +2621,11 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 3
-  - Website: https://app.greenhouse.io
+  - [Website](https://app.greenhouse.io)
   - Platform-managed program
 
   </details>
-- [Grindr](https://hackerone.com/grindr) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Grindr](https://hackerone.com/grindr) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2623,10 +2633,10 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 16
-  - Website: https://www.grindr.com
+  - [Website](https://www.grindr.com)
 
   </details>
-- [GSA Bounty](https://hackerone.com/gsa_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [GSA Bounty](https://hackerone.com/gsa_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2635,7 +2645,7 @@
   - In-scope assets: 46
   - Out-of-scope assets: 11
   - Organisation type: government
-  - Website: http://gsa.gov
+  - [Website](http://gsa.gov)
 
   </details>
 - [Gymshark](https://hackerone.com/gymshark)
@@ -2646,10 +2656,12 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 3
-  - Website: https://gymshark.com
+  - [Website](https://gymshark.com)
   - Platform-managed program
 
   </details>
+<a id="letter-h"></a>
+
 - [h1-ctf](https://hackerone.com/h1-ctf) (paused)
   <details>
   <summary>Additional information</summary>
@@ -2668,11 +2680,11 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 0
-  - Website: https://www.hackthebox.com/
+  - [Website](https://www.hackthebox.com/)
   - Platform-managed program
 
   </details>
-- [HackerOne](https://hackerone.com/security) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [HackerOne](https://hackerone.com/security) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2680,7 +2692,7 @@
   - Submission state: open
   - In-scope assets: 26
   - Out-of-scope assets: 8
-  - Website: https://hackerone.com
+  - [Website](https://hackerone.com)
   - Platform-managed program
 
   </details>
@@ -2693,7 +2705,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 0
   - Country: DE (inferred by scraper, unverified)
-  - Website: https://hboeck.de/
+  - [Website](https://hboeck.de/)
 
   </details>
 - [HCL Software Inc.](https://hackerone.com/hcl_software)
@@ -2704,11 +2716,11 @@
   - Submission state: open
   - In-scope assets: 48
   - Out-of-scope assets: 1
-  - Website: http://hcl-software.com
+  - [Website](http://hcl-software.com)
   - Platform-managed program
 
   </details>
-- [Helium](https://hackerone.com/helium) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Helium](https://hackerone.com/helium) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2716,7 +2728,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 27
-  - Website: http://www.helium.com
+  - [Website](http://www.helium.com)
 
   </details>
 - [Hemi VDP](https://hackerone.com/hemi_labs_vdp) (paused)
@@ -2727,7 +2739,7 @@
   - Submission state: paused
   - In-scope assets: 6
   - Out-of-scope assets: 3
-  - Website: http://hemi.xyz
+  - [Website](http://hemi.xyz)
 
   </details>
 - [Henkel](https://hackerone.com/henkel_vdp)
@@ -2738,7 +2750,7 @@
   - Submission state: open
   - In-scope assets: 275
   - Out-of-scope assets: 8
-  - Website: https://henkel.com
+  - [Website](https://henkel.com)
   - Platform-managed program
 
   </details>
@@ -2750,7 +2762,7 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 0
-  - Website: http://hertz.com
+  - [Website](http://hertz.com)
   - Platform-managed program
 
   </details>
@@ -2762,7 +2774,7 @@
   - Submission state: paused
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://hex.tech
+  - [Website](https://hex.tech)
 
   </details>
 - [Hexagon-VDP](https://hackerone.com/hexagon_vdp)
@@ -2773,11 +2785,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://hexagon.com
+  - [Website](http://hexagon.com)
   - Platform-managed program
 
   </details>
-- [Hilton](https://hackerone.com/hilton) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hilton](https://hackerone.com/hilton) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2785,11 +2797,11 @@
   - Submission state: open
   - In-scope assets: 24
   - Out-of-scope assets: 14
-  - Website: http://hilton.com
+  - [Website](http://hilton.com)
   - Platform-managed program
 
   </details>
-- [Hiro](https://hackerone.com/hiro) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Hiro](https://hackerone.com/hiro) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2797,10 +2809,10 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://hiro.so
+  - [Website](https://hiro.so)
 
   </details>
-- [Home Bargains](https://hackerone.com/homebargains) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Home Bargains](https://hackerone.com/homebargains) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2808,7 +2820,7 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 3
-  - Website: https://home.bargains
+  - [Website](https://home.bargains)
 
   </details>
 - [Homebrew](https://hackerone.com/homebrew) (paused)
@@ -2819,10 +2831,10 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://brew.sh
+  - [Website](https://brew.sh)
 
   </details>
-- [hostinger](https://hackerone.com/hostinger) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [hostinger](https://hackerone.com/hostinger) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2830,7 +2842,7 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 0
-  - Website: https://www.hostinger.com
+  - [Website](https://www.hostinger.com)
 
   </details>
 - [Hotmart (VDP)](https://hackerone.com/hotmartvdp)
@@ -2841,7 +2853,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 3
-  - Website: http://hotmart.com
+  - [Website](http://hotmart.com)
   - Platform-managed program
 
   </details>
@@ -2853,11 +2865,11 @@
   - Submission state: open
   - In-scope assets: 207
   - Out-of-scope assets: 0
-  - Website: http://hpe.com
+  - [Website](http://hpe.com)
   - Platform-managed program
 
   </details>
-- [HubSpot](https://hackerone.com/hubspot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [HubSpot](https://hackerone.com/hubspot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2865,7 +2877,7 @@
   - Submission state: open
   - In-scope assets: 15
   - Out-of-scope assets: 6
-  - Website: http://hubspot.com
+  - [Website](http://hubspot.com)
   - Platform-managed program
 
   </details>
@@ -2877,7 +2889,7 @@
   - Submission state: paused
   - In-scope assets: 8
   - Out-of-scope assets: 1
-  - Website: https://www.hudapp.com
+  - [Website](https://www.hudapp.com)
 
   </details>
 - [Hy-Vee](https://hackerone.com/hy-vee)
@@ -2888,11 +2900,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: http://hy-vee.com
+  - [Website](http://hy-vee.com)
   - Platform-managed program
 
   </details>
-- [Hyatt Hotels](https://hackerone.com/hyatt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Hyatt Hotels](https://hackerone.com/hyatt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2900,7 +2912,7 @@
   - Submission state: open
   - In-scope assets: 58
   - Out-of-scope assets: 0
-  - Website: http://www.hyatt.com
+  - [Website](http://www.hyatt.com)
   - Platform-managed program
 
   </details>
@@ -2912,11 +2924,11 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 0
-  - Website: http://hyland.com
+  - [Website](http://hyland.com)
   - Platform-managed program
 
   </details>
-- [HYPR](https://hackerone.com/hypr-corp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [HYPR](https://hackerone.com/hypr-corp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2924,10 +2936,12 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 4
-  - Website: https://www.hypr.com
+  - [Website](https://www.hypr.com)
 
   </details>
-- [Ian Dunn](https://hackerone.com/iandunn-projects) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+<a id="letter-i"></a>
+
+- [Ian Dunn](https://hackerone.com/iandunn-projects) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2945,10 +2959,10 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://www.ibm.com
+  - [Website](https://www.ibm.com)
 
   </details>
-- [Imgur](https://hackerone.com/imgur) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Imgur](https://hackerone.com/imgur) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2956,7 +2970,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://imgur.com
+  - [Website](http://imgur.com)
 
   </details>
 - [ImpressCMS](https://hackerone.com/impresscms) (paused)
@@ -2967,10 +2981,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.impresscms.org
+  - [Website](https://www.impresscms.org)
 
   </details>
-- [Inditex](https://hackerone.com/inditex) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Inditex](https://hackerone.com/inditex) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2978,11 +2992,11 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://www.inditex.com/
+  - [Website](https://www.inditex.com/)
   - Platform-managed program
 
   </details>
-- [inDrive](https://hackerone.com/indrive) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [inDrive](https://hackerone.com/indrive) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2990,7 +3004,7 @@
   - Submission state: open
   - In-scope assets: 174
   - Out-of-scope assets: 5
-  - Website: https://indrive.com/
+  - [Website](https://indrive.com/)
 
   </details>
 - [Infogram](https://hackerone.com/infogram) (paused)
@@ -3001,7 +3015,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 2
-  - Website: http://infogram.com
+  - [Website](http://infogram.com)
 
   </details>
 - [Informatica](https://hackerone.com/informatica)
@@ -3012,10 +3026,10 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 0
-  - Website: https://www.informatica.com/
+  - [Website](https://www.informatica.com/)
 
   </details>
-- [Insightly](https://hackerone.com/insightly) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Insightly](https://hackerone.com/insightly) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3023,11 +3037,11 @@
   - Submission state: paused
   - In-scope assets: 9
   - Out-of-scope assets: 17
-  - Website: http://insightly.com
+  - [Website](http://insightly.com)
   - Platform-managed program
 
   </details>
-- [Inspectorio](https://hackerone.com/inspectorio) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Inspectorio](https://hackerone.com/inspectorio) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3035,11 +3049,11 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 0
-  - Website: http://inspectorio.com
+  - [Website](http://inspectorio.com)
   - Platform-managed program
 
   </details>
-- [Instacart](https://hackerone.com/instacart) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Instacart](https://hackerone.com/instacart) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3047,7 +3061,7 @@
   - Submission state: open
   - In-scope assets: 10
   - Out-of-scope assets: 11
-  - Website: https://instacart.com
+  - [Website](https://instacart.com)
   - Platform-managed program
 
   </details>
@@ -3059,7 +3073,7 @@
   - Submission state: open
   - In-scope assets: 19
   - Out-of-scope assets: 0
-  - Website: http://www.insulet.com
+  - [Website](http://www.insulet.com)
   - Platform-managed program
 
   </details>
@@ -3071,11 +3085,11 @@
   - Submission state: open
   - In-scope assets: 27
   - Out-of-scope assets: 0
-  - Website: https://inter.co
+  - [Website](https://inter.co)
   - Platform-managed program
 
   </details>
-- [Internet Bug Bounty](https://hackerone.com/ibb) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Internet Bug Bounty](https://hackerone.com/ibb) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3083,7 +3097,7 @@
   - Submission state: paused
   - In-scope assets: 20
   - Out-of-scope assets: 0
-  - Website: https://www.hackerone.com/internet-bug-bounty
+  - [Website](https://www.hackerone.com/internet-bug-bounty)
 
   </details>
 - [Intuit](https://hackerone.com/intuit_rdp)
@@ -3094,7 +3108,7 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 0
-  - Website: https://intuit.com
+  - [Website](https://intuit.com)
   - Platform-managed program
 
   </details>
@@ -3106,7 +3120,7 @@
   - Submission state: paused
   - In-scope assets: 4
   - Out-of-scope assets: 1
-  - Website: https://www.investnext.com
+  - [Website](https://www.investnext.com)
 
   </details>
 - [Invision Power Services, Inc.](https://hackerone.com/ips)
@@ -3117,7 +3131,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://www.invisioncommunity.com
+  - [Website](http://www.invisioncommunity.com)
 
   </details>
 - [ION Group](https://hackerone.com/ion)
@@ -3128,11 +3142,11 @@
   - Submission state: open
   - In-scope assets: 1444
   - Out-of-scope assets: 1
-  - Website: https://iongroup.com/
+  - [Website](https://iongroup.com/)
   - Platform-managed program
 
   </details>
-- [IRCCloud](https://hackerone.com/irccloud) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [IRCCloud](https://hackerone.com/irccloud) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3140,7 +3154,7 @@
   - Submission state: paused
   - In-scope assets: 12
   - Out-of-scope assets: 0
-  - Website: https://www.irccloud.com
+  - [Website](https://www.irccloud.com)
 
   </details>
 - [Itaú Unibanco](https://hackerone.com/itau_unibanco) (paused)
@@ -3152,10 +3166,12 @@
   - In-scope assets: 137
   - Out-of-scope assets: 0
   - Country: BR (inferred by scraper, unverified)
-  - Website: http://itau.com.br
+  - [Website](http://itau.com.br)
   - Platform-managed program
 
   </details>
+<a id="letter-j"></a>
+
 - [JamieWeb](https://hackerone.com/jamieweb) (paused)
   <details>
   <summary>Additional information</summary>
@@ -3164,7 +3180,7 @@
   - Submission state: paused
   - In-scope assets: 6
   - Out-of-scope assets: 2
-  - Website: https://www.jamieweb.net
+  - [Website](https://www.jamieweb.net)
 
   </details>
 - [JetBlue](https://hackerone.com/jetblue)
@@ -3175,7 +3191,7 @@
   - Submission state: open
   - In-scope assets: 16
   - Out-of-scope assets: 9
-  - Website: https://www.jetblue.com
+  - [Website](https://www.jetblue.com)
   - Platform-managed program
 
   </details>
@@ -3187,7 +3203,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://www.jnjmobile.com
+  - [Website](http://www.jnjmobile.com)
 
   </details>
 - [John Deere](https://hackerone.com/john-deere)
@@ -3198,11 +3214,11 @@
   - Submission state: open
   - In-scope assets: 2097
   - Out-of-scope assets: 81
-  - Website: http://deere.com
+  - [Website](http://deere.com)
   - Platform-managed program
 
   </details>
-- [Judge.me](https://hackerone.com/judgeme) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Judge.me](https://hackerone.com/judgeme) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3210,10 +3226,12 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 0
-  - Website: https://judge.me
+  - [Website](https://judge.me)
   - Platform-managed program
 
   </details>
+<a id="letter-k"></a>
+
 - [Kartpay](https://hackerone.com/kartpay) (paused)
   <details>
   <summary>Additional information</summary>
@@ -3222,7 +3240,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 3
-  - Website: http://Kartpay.com
+  - [Website](http://Kartpay.com)
 
   </details>
 - [Kaseya](https://hackerone.com/kaseya)
@@ -3233,11 +3251,11 @@
   - Submission state: open
   - In-scope assets: 36
   - Out-of-scope assets: 2
-  - Website: http://kaseya.com
+  - [Website](http://kaseya.com)
   - Platform-managed program
 
   </details>
-- [KAYAK](https://hackerone.com/kayak) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [KAYAK](https://hackerone.com/kayak) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3245,7 +3263,7 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 7
-  - Website: https://www.kayak.com
+  - [Website](https://www.kayak.com)
   - Platform-managed program
 
   </details>
@@ -3257,7 +3275,7 @@
   - Submission state: open
   - In-scope assets: 19
   - Out-of-scope assets: 0
-  - Website: https://www.key.com
+  - [Website](https://www.key.com)
   - Platform-managed program
 
   </details>
@@ -3269,10 +3287,10 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.khanacademy.org/
+  - [Website](https://www.khanacademy.org/)
 
   </details>
-- [KHealth](https://hackerone.com/khealth) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [KHealth](https://hackerone.com/khealth) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3280,11 +3298,11 @@
   - Submission state: open
   - In-scope assets: 17
   - Out-of-scope assets: 5
-  - Website: https://www.khealth.com
+  - [Website](https://www.khealth.com)
   - Platform-managed program
 
   </details>
-- [Kiwi.com](https://hackerone.com/kiwicom) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Kiwi.com](https://hackerone.com/kiwicom) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3292,11 +3310,11 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 23
-  - Website: https://www.kiwi.com
+  - [Website](https://www.kiwi.com)
   - Platform-managed program
 
   </details>
-- [KIWI.KI GmbH](https://hackerone.com/kiwi-ki) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [KIWI.KI GmbH](https://hackerone.com/kiwi-ki) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3304,7 +3322,7 @@
   - Submission state: paused
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: http://kiwi.ki
+  - [Website](http://kiwi.ki)
 
   </details>
 - [KKR-VDP](https://hackerone.com/kkr_vdp)
@@ -3315,11 +3333,11 @@
   - Submission state: open
   - In-scope assets: 60
   - Out-of-scope assets: 0
-  - Website: http://kkr.com
+  - [Website](http://kkr.com)
   - Platform-managed program
 
   </details>
-- [Klarna](https://hackerone.com/klarna) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Klarna](https://hackerone.com/klarna) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3327,11 +3345,11 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 8
-  - Website: https://klarna.com
+  - [Website](https://klarna.com)
   - Platform-managed program
 
   </details>
-- [KOHO](https://hackerone.com/koho) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [KOHO](https://hackerone.com/koho) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3340,7 +3358,7 @@
   - In-scope assets: 11
   - Out-of-scope assets: 2
   - Country: CA (inferred by scraper, unverified)
-  - Website: https://koho.ca
+  - [Website](https://koho.ca)
 
   </details>
 - [Kraken Tech (VDP)](https://hackerone.com/kraken-tech)
@@ -3351,11 +3369,11 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://kraken.tech/
+  - [Website](https://kraken.tech/)
   - Platform-managed program
 
   </details>
-- [Krisp](https://hackerone.com/krisp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Krisp](https://hackerone.com/krisp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3363,10 +3381,10 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 7
-  - Website: https://krisp.ai
+  - [Website](https://krisp.ai)
 
   </details>
-- [Kubernetes](https://hackerone.com/kubernetes) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Kubernetes](https://hackerone.com/kubernetes) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3374,11 +3392,13 @@
   - Submission state: open
   - In-scope assets: 82
   - Out-of-scope assets: 2
-  - Website: https://kubernetes.io/
+  - [Website](https://kubernetes.io/)
   - Platform-managed program
 
   </details>
-- [Lark Technologies](https://hackerone.com/lark_technologies) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-l"></a>
+
+- [Lark Technologies](https://hackerone.com/lark_technologies) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3386,7 +3406,7 @@
   - Submission state: open
   - In-scope assets: 17
   - Out-of-scope assets: 0
-  - Website: https://www.larksuite.com
+  - [Website](https://www.larksuite.com)
   - Platform-managed program
 
   </details>
@@ -3398,11 +3418,11 @@
   - Submission state: open
   - In-scope assets: 75
   - Out-of-scope assets: 9
-  - Website: https://latam.com
+  - [Website](https://latam.com)
   - Platform-managed program
 
   </details>
-- [LaunchDarkly](https://hackerone.com/launchdarkly) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [LaunchDarkly](https://hackerone.com/launchdarkly) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3410,10 +3430,10 @@
   - Submission state: paused
   - In-scope assets: 6
   - Out-of-scope assets: 5
-  - Website: https://launchdarkly.com
+  - [Website](https://launchdarkly.com)
 
   </details>
-- [Legal Robot](https://hackerone.com/legalrobot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Legal Robot](https://hackerone.com/legalrobot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3421,7 +3441,7 @@
   - Submission state: paused
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://www.legalrobot.com
+  - [Website](https://www.legalrobot.com)
 
   </details>
 - [lemlist](https://hackerone.com/lemlist)
@@ -3432,10 +3452,10 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 8
-  - Website: https://lemlist.com
+  - [Website](https://lemlist.com)
 
   </details>
-- [Liberapay](https://hackerone.com/liberapay) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Liberapay](https://hackerone.com/liberapay) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3443,7 +3463,7 @@
   - Submission state: paused
   - In-scope assets: 3
   - Out-of-scope assets: 2
-  - Website: https://liberapay.com
+  - [Website](https://liberapay.com)
 
   </details>
 - [LibSass](https://hackerone.com/libsass) (paused)
@@ -3454,7 +3474,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://github.com/sass/libsass
+  - [Website](https://github.com/sass/libsass)
 
   </details>
 - [Lichess](https://hackerone.com/lichess) (paused)
@@ -3465,10 +3485,10 @@
   - Submission state: paused
   - In-scope assets: 48
   - Out-of-scope assets: 0
-  - Website: https://lichess.org
+  - [Website](https://lichess.org)
 
   </details>
-- [LinkedIn](https://hackerone.com/linkedin) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [LinkedIn](https://hackerone.com/linkedin) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3476,11 +3496,11 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 0
-  - Website: https://www.linkedin.com
+  - [Website](https://www.linkedin.com)
   - Platform-managed program
 
   </details>
-- [Linux Foundation Decentralized Trust](https://hackerone.com/hyperledger) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Linux Foundation Decentralized Trust](https://hackerone.com/hyperledger) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3488,10 +3508,10 @@
   - Submission state: paused
   - In-scope assets: 26
   - Out-of-scope assets: 41
-  - Website: https://www.lfdecentralizedtrust.org/
+  - [Website](https://www.lfdecentralizedtrust.org/)
 
   </details>
-- [Live Nation](https://hackerone.com/live_nation) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Live Nation](https://hackerone.com/live_nation) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3499,7 +3519,7 @@
   - Submission state: open
   - In-scope assets: 25
   - Out-of-scope assets: 0
-  - Website: http://livenation.com
+  - [Website](http://livenation.com)
   - Platform-managed program
 
   </details>
@@ -3511,11 +3531,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://lv.com
+  - [Website](http://lv.com)
   - Platform-managed program
 
   </details>
-- [Localize](https://hackerone.com/localizejs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Localize](https://hackerone.com/localizejs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3523,10 +3543,10 @@
   - Submission state: paused
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://localizestaging.com
+  - [Website](https://localizestaging.com)
 
   </details>
-- [Logitech](https://hackerone.com/logitech) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Logitech](https://hackerone.com/logitech) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3534,7 +3554,7 @@
   - Submission state: open
   - In-scope assets: 86
   - Out-of-scope assets: 7
-  - Website: https://www.logitech.com
+  - [Website](https://www.logitech.com)
   - Platform-managed program
 
   </details>
@@ -3546,7 +3566,7 @@
   - Submission state: paused
   - In-scope assets: 8
   - Out-of-scope assets: 0
-  - Website: https://logsnitch.com
+  - [Website](https://logsnitch.com)
 
   </details>
 - [Lovable VDP](https://hackerone.com/lovable-vdp)
@@ -3557,7 +3577,7 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 1
-  - Website: http://lovable.dev
+  - [Website](http://lovable.dev)
   - Platform-managed program
 
   </details>
@@ -3569,7 +3589,7 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 2
-  - Website: http://lowes.com
+  - [Website](http://lowes.com)
   - Platform-managed program
 
   </details>
@@ -3581,7 +3601,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 1
-  - Website: http://lplfinancial.lpl.com
+  - [Website](http://lplfinancial.lpl.com)
   - Platform-managed program
 
   </details>
@@ -3594,10 +3614,10 @@
   - In-scope assets: 5
   - Out-of-scope assets: 2
   - Country: LV (inferred by scraper, unverified)
-  - Website: http://www.luminor.lv
+  - [Website](http://www.luminor.lv)
 
   </details>
-- [LY Corporation](https://hackerone.com/line) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [LY Corporation](https://hackerone.com/line) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3605,10 +3625,10 @@
   - Submission state: paused
   - In-scope assets: 20
   - Out-of-scope assets: 11
-  - Website: https://line.me
+  - [Website](https://line.me)
 
   </details>
-- [Lyst](https://hackerone.com/lyst) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Lyst](https://hackerone.com/lyst) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3616,10 +3636,12 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 1
-  - Website: https://www.lyst.com
+  - [Website](https://www.lyst.com)
   - Platform-managed program
 
   </details>
+<a id="letter-m"></a>
+
 - [M&T Bank Vulnerability Disclosure](https://hackerone.com/mtb)
   <details>
   <summary>Additional information</summary>
@@ -3628,11 +3650,11 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 2
-  - Website: http://mtb.com
+  - [Website](http://mtb.com)
   - Platform-managed program
 
   </details>
-- [Magic Eden](https://hackerone.com/magic-eden) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Magic Eden](https://hackerone.com/magic-eden) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3640,7 +3662,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 15
-  - Website: http://magiceden.io
+  - [Website](http://magiceden.io)
   - Platform-managed program
 
   </details>
@@ -3652,10 +3674,10 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://mailtime.com
+  - [Website](https://mailtime.com)
 
   </details>
-- [MainWP](https://hackerone.com/mainwp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [MainWP](https://hackerone.com/mainwp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3663,10 +3685,10 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://mainwp.com
+  - [Website](https://mainwp.com)
 
   </details>
-- [Malwarebytes](https://hackerone.com/malwarebytes) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Malwarebytes](https://hackerone.com/malwarebytes) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3674,11 +3696,11 @@
   - Submission state: paused
   - In-scope assets: 25
   - Out-of-scope assets: 6
-  - Website: https://www.malwarebytes.com
+  - [Website](https://www.malwarebytes.com)
   - Platform-managed program
 
   </details>
-- [Mapbox](https://hackerone.com/mapbox) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Mapbox](https://hackerone.com/mapbox) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3686,7 +3708,7 @@
   - Submission state: paused
   - In-scope assets: 15
   - Out-of-scope assets: 2
-  - Website: https://www.mapbox.com/security
+  - [Website](https://www.mapbox.com/security)
   - Platform-managed program
 
   </details>
@@ -3698,7 +3720,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 2
-  - Website: https://www.mapsmarker.com
+  - [Website](https://www.mapsmarker.com)
 
   </details>
 - [MariaDB](https://hackerone.com/mariadb) (paused)
@@ -3709,10 +3731,10 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 0
-  - Website: https://mariadb.org
+  - [Website](https://mariadb.org)
 
   </details>
-- [Marriott Bug Bounty Program](https://hackerone.com/marriott) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Marriott Bug Bounty Program](https://hackerone.com/marriott) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3720,7 +3742,7 @@
   - Submission state: open
   - In-scope assets: 59
   - Out-of-scope assets: 41
-  - Website: http://www.marriott.com
+  - [Website](http://www.marriott.com)
   - Platform-managed program
 
   </details>
@@ -3732,11 +3754,11 @@
   - Submission state: open
   - In-scope assets: 113
   - Out-of-scope assets: 0
-  - Website: http://mars.com
+  - [Website](http://mars.com)
   - Platform-managed program
 
   </details>
-- [Matomo](https://hackerone.com/matomo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Matomo](https://hackerone.com/matomo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3744,10 +3766,10 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 5
-  - Website: https://matomo.org
+  - [Website](https://matomo.org)
 
   </details>
-- [Mavenlink](https://hackerone.com/mavenlink) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Mavenlink](https://hackerone.com/mavenlink) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3755,7 +3777,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.mavenlink.com
+  - [Website](https://www.mavenlink.com)
 
   </details>
 - [McGraw Hill](https://hackerone.com/mcgrawhill)
@@ -3766,7 +3788,7 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 0
-  - Website: http://mheducation.com
+  - [Website](http://mheducation.com)
   - Platform-managed program
 
   </details>
@@ -3778,10 +3800,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://mcuboot.com
+  - [Website](https://mcuboot.com)
 
   </details>
-- [Meesho](https://hackerone.com/meesho_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Meesho](https://hackerone.com/meesho_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3789,7 +3811,7 @@
   - Submission state: open
   - In-scope assets: 16
   - Out-of-scope assets: 15
-  - Website: https://meesho.com
+  - [Website](https://meesho.com)
 
   </details>
 - [Mendix](https://hackerone.com/mendix)
@@ -3800,11 +3822,11 @@
   - Submission state: open
   - In-scope assets: 23
   - Out-of-scope assets: 4
-  - Website: https://mendix.com
+  - [Website](https://mendix.com)
   - Platform-managed program
 
   </details>
-- [MercadoLibre](https://hackerone.com/mercadolibre) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [MercadoLibre](https://hackerone.com/mercadolibre) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3812,7 +3834,7 @@
   - Submission state: open
   - In-scope assets: 78
   - Out-of-scope assets: 9
-  - Website: https://www.mercadolibre.com
+  - [Website](https://www.mercadolibre.com)
   - Platform-managed program
 
   </details>
@@ -3827,7 +3849,7 @@
   - Platform-managed program
 
   </details>
-- [Mergify](https://hackerone.com/mergify) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Mergify](https://hackerone.com/mergify) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3835,10 +3857,10 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 3
-  - Website: http://mergify.com
+  - [Website](http://mergify.com)
 
   </details>
-- [MetaMask](https://hackerone.com/metamask) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [MetaMask](https://hackerone.com/metamask) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3846,11 +3868,11 @@
   - Submission state: paused
   - In-scope assets: 13
   - Out-of-scope assets: 22
-  - Website: https://metamask.io/
+  - [Website](https://metamask.io/)
   - Platform-managed program
 
   </details>
-- [Midpoint (European Commission - DIGIT)](https://hackerone.com/midpoint_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Midpoint (European Commission - DIGIT)](https://hackerone.com/midpoint_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3858,7 +3880,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://ec.europa.eu
+  - [Website](http://ec.europa.eu)
 
   </details>
 - [Mintel](https://hackerone.com/mintel)
@@ -3869,7 +3891,7 @@
   - Submission state: open
   - In-scope assets: 23
   - Out-of-scope assets: 0
-  - Website: https://mintel.com
+  - [Website](https://mintel.com)
   - Platform-managed program
 
   </details>
@@ -3882,7 +3904,7 @@
   - In-scope assets: 0
   - Out-of-scope assets: 0
   - Country: BE (inferred by scraper, unverified)
-  - Website: https://mobilevikings.be/
+  - [Website](https://mobilevikings.be/)
 
   </details>
 - [MobiSystems Ltd.](https://hackerone.com/mobisystems_ltd) (paused)
@@ -3893,7 +3915,7 @@
   - Submission state: paused
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://www.mobisystems.com
+  - [Website](https://www.mobisystems.com)
 
   </details>
 - [MOD Supply Chain VDP](https://hackerone.com/mod_supply_chain_vdp)
@@ -3906,7 +3928,7 @@
   - Out-of-scope assets: 19
 
   </details>
-- [Modern Treasury](https://hackerone.com/modern_treasury) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Modern Treasury](https://hackerone.com/modern_treasury) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3914,7 +3936,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 6
-  - Website: https://moderntreasury.com
+  - [Website](https://moderntreasury.com)
   - Platform-managed program
 
   </details>
@@ -3926,7 +3948,7 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: http://www.monarchmoney.com
+  - [Website](http://www.monarchmoney.com)
   - Platform-managed program
 
   </details>
@@ -3938,7 +3960,7 @@
   - Submission state: paused
   - In-scope assets: 368
   - Out-of-scope assets: 9
-  - Website: https://www.mondelezinternational.com/
+  - [Website](https://www.mondelezinternational.com/)
 
   </details>
 - [Monero](https://hackerone.com/monero)
@@ -3949,10 +3971,10 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://getmonero.org
+  - [Website](https://getmonero.org)
 
   </details>
-- [Moneybird](https://hackerone.com/moneybird) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Moneybird](https://hackerone.com/moneybird) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3960,10 +3982,10 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://www.moneybird.com
+  - [Website](https://www.moneybird.com)
 
   </details>
-- [MongoDB](https://hackerone.com/mongodb) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [MongoDB](https://hackerone.com/mongodb) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3971,11 +3993,11 @@
   - Submission state: open
   - In-scope assets: 29
   - Out-of-scope assets: 1
-  - Website: https://mongodb.com
+  - [Website](https://mongodb.com)
   - Platform-managed program
 
   </details>
-- [MoonPay](https://hackerone.com/moonpay) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [MoonPay](https://hackerone.com/moonpay) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3983,7 +4005,7 @@
   - Submission state: open
   - In-scope assets: 21
   - Out-of-scope assets: 19
-  - Website: https://moonpay.com
+  - [Website](https://moonpay.com)
 
   </details>
 - [Moov](https://hackerone.com/moov)
@@ -3994,11 +4016,11 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 5
-  - Website: http://moov.io
+  - [Website](http://moov.io)
   - Platform-managed program
 
   </details>
-- [Mozilla](https://hackerone.com/mozilla) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Mozilla](https://hackerone.com/mozilla) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4006,7 +4028,7 @@
   - Submission state: paused
   - In-scope assets: 24
   - Out-of-scope assets: 0
-  - Website: https://www.mozilla.org
+  - [Website](https://www.mozilla.org)
   - Platform-managed program
 
   </details>
@@ -4018,7 +4040,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 2
-  - Website: https://msci.com
+  - [Website](https://msci.com)
   - Platform-managed program
 
   </details>
@@ -4030,7 +4052,7 @@
   - Submission state: open
   - In-scope assets: 498
   - Out-of-scope assets: 150
-  - Website: https://www.mtn.com/
+  - [Website](https://www.mtn.com/)
   - Platform-managed program
 
   </details>
@@ -4042,7 +4064,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://muellerwaterproducts.com
+  - [Website](http://muellerwaterproducts.com)
   - Platform-managed program
 
   </details>
@@ -4054,7 +4076,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 58
-  - Website: http://mufgamericas.com
+  - [Website](http://mufgamericas.com)
   - Platform-managed program
 
   </details>
@@ -4067,9 +4089,11 @@
   - In-scope assets: 3
   - Out-of-scope assets: 3
   - Country: NL (inferred by scraper, unverified)
-  - Website: https://www.myndr.nl/
+  - [Website](https://www.myndr.nl/)
 
   </details>
+<a id="letter-n"></a>
+
 - [N45HT](https://hackerone.com/n45ht) (paused)
   <details>
   <summary>Additional information</summary>
@@ -4079,7 +4103,7 @@
   - In-scope assets: 1
   - Out-of-scope assets: 1
   - Country: ID (inferred by scraper, unverified)
-  - Website: https://n45ht.or.id
+  - [Website](https://n45ht.or.id)
 
   </details>
 - [Navient Solutions LLC](https://hackerone.com/navient_solutions)
@@ -4090,10 +4114,10 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 12
-  - Website: https://navient.com
+  - [Website](https://navient.com)
 
   </details>
-- [NBA Public Bug Bounty](https://hackerone.com/nba-public) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [NBA Public Bug Bounty](https://hackerone.com/nba-public) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4101,7 +4125,7 @@
   - Submission state: open
   - In-scope assets: 453
   - Out-of-scope assets: 36
-  - Website: https://www.nba.com
+  - [Website](https://www.nba.com)
   - Platform-managed program
 
   </details>
@@ -4113,11 +4137,11 @@
   - Submission state: open
   - In-scope assets: 21
   - Out-of-scope assets: 0
-  - Website: https://nebius.com
+  - [Website](https://nebius.com)
   - Platform-managed program
 
   </details>
-- [Neon](https://hackerone.com/neon_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Neon](https://hackerone.com/neon_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4125,11 +4149,11 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: http://neon.tech
+  - [Website](http://neon.tech)
   - Platform-managed program
 
   </details>
-- [Netflix](https://hackerone.com/netflix) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Netflix](https://hackerone.com/netflix) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4137,11 +4161,11 @@
   - Submission state: open
   - In-scope assets: 30
   - Out-of-scope assets: 9
-  - Website: http://netflix.com
+  - [Website](http://netflix.com)
   - Platform-managed program
 
   </details>
-- [NetScaler Public Program](https://hackerone.com/netscaler_public_program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [NetScaler Public Program](https://hackerone.com/netscaler_public_program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4151,7 +4175,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Newegg](https://hackerone.com/newegg) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Newegg](https://hackerone.com/newegg) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4159,11 +4183,11 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 2
-  - Website: https://newegg.com
+  - [Website](https://newegg.com)
   - Platform-managed program
 
   </details>
-- [Nextcloud](https://hackerone.com/nextcloud) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Nextcloud](https://hackerone.com/nextcloud) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4171,10 +4195,10 @@
   - Submission state: open
   - In-scope assets: 94
   - Out-of-scope assets: 8
-  - Website: https://nextcloud.com
+  - [Website](https://nextcloud.com)
 
   </details>
-- [Nimiq](https://hackerone.com/nimiq) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Nimiq](https://hackerone.com/nimiq) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4182,10 +4206,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 7
-  - Website: http://nimiq.com
+  - [Website](http://nimiq.com)
 
   </details>
-- [Nintendo](https://hackerone.com/nintendo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Nintendo](https://hackerone.com/nintendo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4193,7 +4217,7 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 2
-  - Website: http://www.nintendo.com
+  - [Website](http://www.nintendo.com)
 
   </details>
 - [NISC-VDP](https://hackerone.com/nisc)
@@ -4204,11 +4228,11 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 4
-  - Website: http://nisc.coop
+  - [Website](http://nisc.coop)
   - Platform-managed program
 
   </details>
-- [Node.js](https://hackerone.com/nodejs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Node.js](https://hackerone.com/nodejs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4216,7 +4240,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://nodejs.org
+  - [Website](https://nodejs.org)
 
   </details>
 - [Nokogiri](https://hackerone.com/nokogiri) (paused)
@@ -4227,7 +4251,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://nokogiri.org
+  - [Website](http://nokogiri.org)
 
   </details>
 - [Nominet](https://hackerone.com/nominet)
@@ -4239,11 +4263,11 @@
   - In-scope assets: 3
   - Out-of-scope assets: 0
   - Country: GB (inferred by scraper, unverified)
-  - Website: http://nominet.uk
+  - [Website](http://nominet.uk)
   - Platform-managed program
 
   </details>
-- [Northern.tech](https://hackerone.com/northerntechhq) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Northern.tech](https://hackerone.com/northerntechhq) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4251,10 +4275,10 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 1
-  - Website: https://northern.tech
+  - [Website](https://northern.tech)
 
   </details>
-- [Notion Labs, Inc.](https://hackerone.com/notion) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Notion Labs, Inc.](https://hackerone.com/notion) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4262,7 +4286,7 @@
   - Submission state: open
   - In-scope assets: 13
   - Out-of-scope assets: 0
-  - Website: https://www.notion.com
+  - [Website](https://www.notion.com)
   - Platform-managed program
 
   </details>
@@ -4274,7 +4298,7 @@
   - Submission state: paused
   - In-scope assets: 8
   - Out-of-scope assets: 0
-  - Website: https://www.nuri.com
+  - [Website](https://www.nuri.com)
 
   </details>
 - [Nutanix](https://hackerone.com/nutanix)
@@ -4285,10 +4309,12 @@
   - Submission state: open
   - In-scope assets: 17
   - Out-of-scope assets: 6
-  - Website: https://www.nutanix.com
+  - [Website](https://www.nutanix.com)
   - Platform-managed program
 
   </details>
+<a id="letter-o"></a>
+
 - [OakNorth Bank](https://hackerone.com/oaknorth_bank)
   <details>
   <summary>Additional information</summary>
@@ -4298,7 +4324,7 @@
   - In-scope assets: 11
   - Out-of-scope assets: 0
   - Country: GB (inferred by scraper, unverified)
-  - Website: https://oaknorth.co.uk/
+  - [Website](https://oaknorth.co.uk/)
   - Platform-managed program
 
   </details>
@@ -4310,11 +4336,11 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 0
-  - Website: https://oanda.com
+  - [Website](https://oanda.com)
   - Platform-managed program
 
   </details>
-- [Oasis Protocol Foundation](https://hackerone.com/oasisprotocol) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Oasis Protocol Foundation](https://hackerone.com/oasisprotocol) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4322,7 +4348,7 @@
   - Submission state: paused
   - In-scope assets: 13
   - Out-of-scope assets: 1
-  - Website: https://oasisprotocol.org
+  - [Website](https://oasisprotocol.org)
 
   </details>
 - [Octopus Energy Group](https://hackerone.com/octopus-energy)
@@ -4333,7 +4359,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://octopusenergy.group/
+  - [Website](https://octopusenergy.group/)
   - Platform-managed program
 
   </details>
@@ -4346,11 +4372,11 @@
   - In-scope assets: 10
   - Out-of-scope assets: 0
   - Organisation type: government
-  - Website: https://ohiosos.gov
+  - [Website](https://ohiosos.gov)
   - Platform-managed program
 
   </details>
-- [OKG](https://hackerone.com/okg) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [OKG](https://hackerone.com/okg) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4360,7 +4386,7 @@
   - Out-of-scope assets: 7
 
   </details>
-- [Omarchy](https://hackerone.com/omarchy) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Omarchy](https://hackerone.com/omarchy) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4368,10 +4394,10 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://omarchy.org
+  - [Website](http://omarchy.org)
 
   </details>
-- [Omise](https://hackerone.com/omise) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Omise](https://hackerone.com/omise) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4379,7 +4405,7 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 0
-  - Website: https://www.omise.co
+  - [Website](https://www.omise.co)
 
   </details>
 - [Omnicell](https://hackerone.com/omnicell)
@@ -4390,7 +4416,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: http://omnicell.com
+  - [Website](http://omnicell.com)
   - Platform-managed program
 
   </details>
@@ -4402,7 +4428,7 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 8
-  - Website: https://on-running.com
+  - [Website](https://on-running.com)
 
   </details>
 - [OpenMage](https://hackerone.com/openmage)
@@ -4413,7 +4439,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 1
-  - Website: https://www.openmage.org/
+  - [Website](https://www.openmage.org/)
 
   </details>
 - [Oportun](https://hackerone.com/oportun_vdp)
@@ -4424,11 +4450,11 @@
   - Submission state: open
   - In-scope assets: 44
   - Out-of-scope assets: 72
-  - Website: https://www.oportun.com
+  - [Website](https://www.oportun.com)
   - Platform-managed program
 
   </details>
-- [OPPO](https://hackerone.com/oppo_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [OPPO](https://hackerone.com/oppo_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4436,7 +4462,7 @@
   - Submission state: open
   - In-scope assets: 133
   - Out-of-scope assets: 1
-  - Website: https://security.oppo.com/en/
+  - [Website](https://security.oppo.com/en/)
   - Platform-managed program
 
   </details>
@@ -4448,10 +4474,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://overloop.com
+  - [Website](https://overloop.com)
 
   </details>
-- [ownCloud](https://hackerone.com/owncloud) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [ownCloud](https://hackerone.com/owncloud) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4459,7 +4485,7 @@
   - Submission state: paused
   - In-scope assets: 15
   - Out-of-scope assets: 2
-  - Website: https://www.owncloud.com
+  - [Website](https://www.owncloud.com)
 
   </details>
 - [OWOX, Inc.](https://hackerone.com/owox)
@@ -4470,9 +4496,11 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://bi.owox.com
+  - [Website](https://bi.owox.com)
 
   </details>
+<a id="letter-p"></a>
+
 - [PagerDuty](https://hackerone.com/pagerduty)
   <details>
   <summary>Additional information</summary>
@@ -4481,11 +4509,11 @@
   - Submission state: open
   - In-scope assets: 18
   - Out-of-scope assets: 4
-  - Website: https://pagerduty.com
+  - [Website](https://pagerduty.com)
   - Platform-managed program
 
   </details>
-- [Palantir Public](https://hackerone.com/palantir_public) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Palantir Public](https://hackerone.com/palantir_public) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4493,7 +4521,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 16
-  - Website: https://palantir.com
+  - [Website](https://palantir.com)
 
   </details>
 - [Palo Alto Software](https://hackerone.com/palo_alto_software)
@@ -4504,10 +4532,10 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 5
-  - Website: https://paloalto.com
+  - [Website](https://paloalto.com)
 
   </details>
-- [Panther Labs](https://hackerone.com/panther_labs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Panther Labs](https://hackerone.com/panther_labs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4515,10 +4543,10 @@
   - Submission state: paused
   - In-scope assets: 3
   - Out-of-scope assets: 14
-  - Website: https://www.panther.com
+  - [Website](https://www.panther.com)
 
   </details>
-- [Paragon Initiative Enterprises](https://hackerone.com/paragonie) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Paragon Initiative Enterprises](https://hackerone.com/paragonie) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4526,7 +4554,7 @@
   - Submission state: paused
   - In-scope assets: 12
   - Out-of-scope assets: 0
-  - Website: https://github.com/paragonie
+  - [Website](https://github.com/paragonie)
 
   </details>
 - [Parrot Sec](https://hackerone.com/parrot_sec) (paused)
@@ -4537,7 +4565,7 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://www.parrotsec.org/
+  - [Website](https://www.parrotsec.org/)
 
   </details>
 - [passhash](https://hackerone.com/passhash) (paused)
@@ -4548,10 +4576,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://github.com/dhui/passhash
+  - [Website](https://github.com/dhui/passhash)
 
   </details>
-- [Payoneer](https://hackerone.com/payoneer) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Payoneer](https://hackerone.com/payoneer) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4559,11 +4587,11 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 10
-  - Website: http://payoneer.com
+  - [Website](http://payoneer.com)
   - Platform-managed program
 
   </details>
-- [PayPal](https://hackerone.com/paypal) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PayPal](https://hackerone.com/paypal) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4571,7 +4599,7 @@
   - Submission state: open
   - In-scope assets: 42
   - Out-of-scope assets: 8
-  - Website: http://paypal.com/
+  - [Website](http://paypal.com/)
   - Platform-managed program
 
   </details>
@@ -4583,7 +4611,7 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 0
-  - Website: https://paystack.com/
+  - [Website](https://paystack.com/)
 
   </details>
 - [Peloton](https://hackerone.com/peloton)
@@ -4594,7 +4622,7 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 1
-  - Website: http://onepeloton.com
+  - [Website](http://onepeloton.com)
   - Platform-managed program
 
   </details>
@@ -4606,7 +4634,7 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 5
-  - Website: https://www.pennentertainment.com/
+  - [Website](https://www.pennentertainment.com/)
   - Platform-managed program
 
   </details>
@@ -4618,7 +4646,7 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: http://people-group.com
+  - [Website](http://people-group.com)
 
   </details>
 - [PepsiCo VDP](https://hackerone.com/pepsico_vdp)
@@ -4629,7 +4657,7 @@
   - Submission state: open
   - In-scope assets: 227
   - Out-of-scope assets: 0
-  - Website: http://pepsico.com
+  - [Website](http://pepsico.com)
   - Platform-managed program
 
   </details>
@@ -4641,11 +4669,11 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.pfizer.com
+  - [Website](https://www.pfizer.com)
   - Platform-managed program
 
   </details>
-- [Phabricator](https://hackerone.com/phabricator) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Phabricator](https://hackerone.com/phabricator) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4653,7 +4681,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://phacility.com/phabricator/
+  - [Website](http://phacility.com/phabricator/)
 
   </details>
 - [PhonePe](https://hackerone.com/phonepe_vdp)
@@ -4664,7 +4692,7 @@
   - Submission state: open
   - In-scope assets: 13
   - Out-of-scope assets: 0
-  - Website: https://www.phonepe.com/
+  - [Website](https://www.phonepe.com/)
 
   </details>
 - [phpBB](https://hackerone.com/phpbb)
@@ -4675,7 +4703,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 1
-  - Website: https://www.phpbb.com
+  - [Website](https://www.phpbb.com)
 
   </details>
 - [Picsart](https://hackerone.com/picsart)
@@ -4686,11 +4714,11 @@
   - Submission state: open
   - In-scope assets: 18
   - Out-of-scope assets: 0
-  - Website: http://picsart.com
+  - [Website](http://picsart.com)
   - Platform-managed program
 
   </details>
-- [Ping Identity](https://hackerone.com/pingidentity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ping Identity](https://hackerone.com/pingidentity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4698,11 +4726,11 @@
   - Submission state: open
   - In-scope assets: 10
   - Out-of-scope assets: 16
-  - Website: https://www.pingidentity.com/
+  - [Website](https://www.pingidentity.com/)
   - Platform-managed program
 
   </details>
-- [pixiv](https://hackerone.com/pixiv) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [pixiv](https://hackerone.com/pixiv) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4710,11 +4738,11 @@
   - Submission state: open
   - In-scope assets: 18
   - Out-of-scope assets: 3
-  - Website: https://www.pixiv.net
+  - [Website](https://www.pixiv.net)
   - Platform-managed program
 
   </details>
-- [Plaid](https://hackerone.com/plaid) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Plaid](https://hackerone.com/plaid) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4722,7 +4750,7 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 1
-  - Website: https://plaid.com
+  - [Website](https://plaid.com)
   - Platform-managed program
 
   </details>
@@ -4734,11 +4762,11 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: http://planet.com
+  - [Website](http://planet.com)
   - Platform-managed program
 
   </details>
-- [PlayStation](https://hackerone.com/playstation) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PlayStation](https://hackerone.com/playstation) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4746,11 +4774,11 @@
   - Submission state: open
   - In-scope assets: 24
   - Out-of-scope assets: 0
-  - Website: https://www.playstation.com
+  - [Website](https://www.playstation.com)
   - Platform-managed program
 
   </details>
-- [Playtika](https://hackerone.com/playtika) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Playtika](https://hackerone.com/playtika) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4758,11 +4786,11 @@
   - Submission state: open
   - In-scope assets: 65
   - Out-of-scope assets: 0
-  - Website: https://www.playtika.com
+  - [Website](https://www.playtika.com)
   - Platform-managed program
 
   </details>
-- [Polygon Technology](https://hackerone.com/polygon-technology) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Polygon Technology](https://hackerone.com/polygon-technology) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4770,11 +4798,11 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 6
-  - Website: https://polygon.technology
+  - [Website](https://polygon.technology)
   - Platform-managed program
 
   </details>
-- [PornBox](https://hackerone.com/pornbox) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PornBox](https://hackerone.com/pornbox) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4782,11 +4810,11 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://pornbox.com
+  - [Website](https://pornbox.com)
   - Platform-managed program
 
   </details>
-- [PortSwigger Web Security](https://hackerone.com/portswigger) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [PortSwigger Web Security](https://hackerone.com/portswigger) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4794,10 +4822,10 @@
   - Submission state: open
   - In-scope assets: 10
   - Out-of-scope assets: 3
-  - Website: https://portswigger.net
+  - [Website](https://portswigger.net)
 
   </details>
-- [Priceline](https://hackerone.com/priceline) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Priceline](https://hackerone.com/priceline) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4805,7 +4833,7 @@
   - Submission state: open
   - In-scope assets: 13
   - Out-of-scope assets: 45
-  - Website: http://www.priceline.com/
+  - [Website](http://www.priceline.com/)
   - Platform-managed program
 
   </details>
@@ -4817,11 +4845,11 @@
   - Submission state: open
   - In-scope assets: 27
   - Out-of-scope assets: 0
-  - Website: https://www.prismlife.com/
+  - [Website](https://www.prismlife.com/)
   - Platform-managed program
 
   </details>
-- [Privy (Bounty)](https://hackerone.com/privy-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Privy (Bounty)](https://hackerone.com/privy-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4829,7 +4857,7 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 4
-  - Website: http://privy.io
+  - [Website](http://privy.io)
   - Platform-managed program
 
   </details>
@@ -4841,7 +4869,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: http://productboard.com
+  - [Website](http://productboard.com)
   - Platform-managed program
 
   </details>
@@ -4853,7 +4881,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 10
-  - Website: https://www.prudential.com/
+  - [Website](https://www.prudential.com/)
   - Platform-managed program
 
   </details>
@@ -4865,7 +4893,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://pubg.com/en/main
+  - [Website](https://pubg.com/en/main)
   - Platform-managed program
 
   </details>
@@ -4877,7 +4905,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.publitas.com
+  - [Website](https://www.publitas.com)
 
   </details>
 - [Pushwoosh](https://hackerone.com/pushwoosh) (paused)
@@ -4888,10 +4916,10 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.pushwoosh.com
+  - [Website](https://www.pushwoosh.com)
 
   </details>
-- [PuTTY (European Commission - DIGIT)](https://hackerone.com/putty_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [PuTTY (European Commission - DIGIT)](https://hackerone.com/putty_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4899,7 +4927,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://ec.europa.eu
+  - [Website](http://ec.europa.eu)
 
   </details>
 - [Python Cryptographic Authority](https://hackerone.com/pyca) (paused)
@@ -4910,9 +4938,11 @@
   - Submission state: paused
   - In-scope assets: 7
   - Out-of-scope assets: 0
-  - Website: https://cryptography.io
+  - [Website](https://cryptography.io)
 
   </details>
+<a id="letter-q"></a>
+
 - [QinetiQ Response](https://hackerone.com/qinetiq)
   <details>
   <summary>Additional information</summary>
@@ -4921,11 +4951,11 @@
   - Submission state: open
   - In-scope assets: 30
   - Out-of-scope assets: 1
-  - Website: https://www.qinetiq.com
+  - [Website](https://www.qinetiq.com)
   - Platform-managed program
 
   </details>
-- [Quora](https://hackerone.com/quora) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Quora](https://hackerone.com/quora) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4933,9 +4963,11 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: http://www.quora.com
+  - [Website](http://www.quora.com)
 
   </details>
+<a id="letter-r"></a>
+
 - [R3](https://hackerone.com/r3)
   <details>
   <summary>Additional information</summary>
@@ -4944,7 +4976,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 2
-  - Website: http://r3.com
+  - [Website](http://r3.com)
 
   </details>
 - [Raivo](https://hackerone.com/raivo) (paused)
@@ -4955,7 +4987,7 @@
   - Submission state: paused
   - In-scope assets: 7
   - Out-of-scope assets: 0
-  - Website: https://raivo-otp.com/
+  - [Website](https://raivo-otp.com/)
 
   </details>
 - [RATELIMITED](https://hackerone.com/ratelimited) (paused)
@@ -4966,10 +4998,10 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://ratelimited.me
+  - [Website](https://ratelimited.me)
 
   </details>
-- [Razorpay](https://hackerone.com/razorpay) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Razorpay](https://hackerone.com/razorpay) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4977,7 +5009,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 0
-  - Website: https://razorpay.com
+  - [Website](https://razorpay.com)
 
   </details>
 - [RBKmoney](https://hackerone.com/rbkmoney) (paused)
@@ -4988,7 +5020,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://rbk.money
+  - [Website](https://rbk.money)
 
   </details>
 - [Rebellion Defense](https://hackerone.com/rebellion-defense) (paused)
@@ -4999,7 +5031,7 @@
   - Submission state: paused
   - In-scope assets: 6
   - Out-of-scope assets: 0
-  - Website: https://www.rebelliondefense.com
+  - [Website](https://www.rebelliondefense.com)
 
   </details>
 - [Recreation.gov](https://hackerone.com/recreation_gov_vdp)
@@ -5011,11 +5043,11 @@
   - In-scope assets: 7
   - Out-of-scope assets: 0
   - Organisation type: government
-  - Website: https://www.recreation.gov/
+  - [Website](https://www.recreation.gov/)
   - Platform-managed program
 
   </details>
-- [Reddit](https://hackerone.com/reddit) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Reddit](https://hackerone.com/reddit) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5023,7 +5055,7 @@
   - Submission state: open
   - In-scope assets: 27
   - Out-of-scope assets: 2
-  - Website: https://www.reddit.com
+  - [Website](https://www.reddit.com)
   - Platform-managed program
 
   </details>
@@ -5035,11 +5067,11 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 0
-  - Website: http://redis.io
+  - [Website](http://redis.io)
   - Platform-managed program
 
   </details>
-- [Redox](https://hackerone.com/redox_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Redox](https://hackerone.com/redox_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5047,7 +5079,7 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 6
-  - Website: https://www.redoxengine.com
+  - [Website](https://www.redoxengine.com)
   - Platform-managed program
 
   </details>
@@ -5059,11 +5091,11 @@
   - Submission state: open
   - In-scope assets: 20
   - Out-of-scope assets: 2
-  - Website: http://regions.com
+  - [Website](http://regions.com)
   - Platform-managed program
 
   </details>
-- [REI BBP](https://hackerone.com/rei_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [REI BBP](https://hackerone.com/rei_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5071,7 +5103,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 20
-  - Website: http://rei.com
+  - [Website](http://rei.com)
   - Platform-managed program
 
   </details>
@@ -5083,11 +5115,11 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 16
-  - Website: http://rei.com
+  - [Website](http://rei.com)
   - Platform-managed program
 
   </details>
-- [Remitano](https://hackerone.com/remitano) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Remitano](https://hackerone.com/remitano) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5095,10 +5127,10 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 8
-  - Website: http://remitano.com
+  - [Website](http://remitano.com)
 
   </details>
-- [Remitly](https://hackerone.com/remitly) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Remitly](https://hackerone.com/remitly) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5106,7 +5138,7 @@
   - Submission state: open
   - In-scope assets: 73
   - Out-of-scope assets: 1
-  - Website: https://www.remitly.com
+  - [Website](https://www.remitly.com)
 
   </details>
 - [Render](https://hackerone.com/render)
@@ -5117,7 +5149,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 2
-  - Website: http://render.com
+  - [Website](http://render.com)
 
   </details>
 - [Replyify](https://hackerone.com/replyify) (paused)
@@ -5128,7 +5160,7 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 5
-  - Website: https://replyify.com
+  - [Website](https://replyify.com)
 
   </details>
 - [ResMed](https://hackerone.com/resmed)
@@ -5139,7 +5171,7 @@
   - Submission state: open
   - In-scope assets: 63
   - Out-of-scope assets: 0
-  - Website: https://www.resmed.com/en-us/
+  - [Website](https://www.resmed.com/en-us/)
   - Platform-managed program
 
   </details>
@@ -5151,7 +5183,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 1
-  - Website: https://www.revive-adserver.com
+  - [Website](https://www.revive-adserver.com)
 
   </details>
 - [RGhost](https://hackerone.com/rghost) (paused)
@@ -5162,10 +5194,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://rghost.net
+  - [Website](https://rghost.net)
 
   </details>
-- [Ring](https://hackerone.com/ring) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ring](https://hackerone.com/ring) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5173,10 +5205,10 @@
   - Submission state: open
   - In-scope assets: 30
   - Out-of-scope assets: 3
-  - Website: http://ring.com
+  - [Website](http://ring.com)
 
   </details>
-- [Ripio](https://hackerone.com/ripio) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ripio](https://hackerone.com/ripio) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5184,7 +5216,7 @@
   - Submission state: open
   - In-scope assets: 25
   - Out-of-scope assets: 0
-  - Website: http://ripio.com
+  - [Website](http://ripio.com)
 
   </details>
 - [Ro](https://hackerone.com/ro)
@@ -5195,7 +5227,7 @@
   - Submission state: open
   - In-scope assets: 17
   - Out-of-scope assets: 10
-  - Website: https://ro.co
+  - [Website](https://ro.co)
   - Platform-managed program
 
   </details>
@@ -5207,11 +5239,11 @@
   - Submission state: open
   - In-scope assets: 31
   - Out-of-scope assets: 42
-  - Website: http://robinhood.com
+  - [Website](http://robinhood.com)
   - Platform-managed program
 
   </details>
-- [Robinhood Markets Bounty](https://hackerone.com/robinhood) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Robinhood Markets Bounty](https://hackerone.com/robinhood) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5219,11 +5251,11 @@
   - Submission state: open
   - In-scope assets: 25
   - Out-of-scope assets: 43
-  - Website: http://robinhood.com
+  - [Website](http://robinhood.com)
   - Platform-managed program
 
   </details>
-- [Roblox](https://hackerone.com/roblox) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Roblox](https://hackerone.com/roblox) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5231,7 +5263,7 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 1
-  - Website: https://www.roblox.com
+  - [Website](https://www.roblox.com)
   - Platform-managed program
 
   </details>
@@ -5243,10 +5275,10 @@
   - Submission state: paused
   - In-scope assets: 5
   - Out-of-scope assets: 0
-  - Website: https://rocket.chat
+  - [Website](https://rocket.chat)
 
   </details>
-- [Rockstar Games](https://hackerone.com/rockstargames) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Rockstar Games](https://hackerone.com/rockstargames) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5254,11 +5286,11 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 6
-  - Website: http://www.rockstargames.com/
+  - [Website](http://www.rockstargames.com/)
   - Platform-managed program
 
   </details>
-- [Ruby](https://hackerone.com/ruby) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ruby](https://hackerone.com/ruby) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5266,7 +5298,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 1
-  - Website: https://www.ruby-lang.org
+  - [Website](https://www.ruby-lang.org)
 
   </details>
 - [Ruby on Rails](https://hackerone.com/rails)
@@ -5277,7 +5309,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 1
-  - Website: http://rubyonrails.org/security
+  - [Website](http://rubyonrails.org/security)
 
   </details>
 - [RubyGems](https://hackerone.com/rubygems)
@@ -5288,10 +5320,12 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 9
-  - Website: https://rubygems.org
+  - [Website](https://rubygems.org)
 
   </details>
-- [S-Pankki](https://hackerone.com/s-pankki) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-s"></a>
+
+- [S-Pankki](https://hackerone.com/s-pankki) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5300,11 +5334,11 @@
   - In-scope assets: 8
   - Out-of-scope assets: 0
   - Country: FI (inferred by scraper, unverified)
-  - Website: https://www.s-pankki.fi
+  - [Website](https://www.s-pankki.fi)
   - Platform-managed program
 
   </details>
-- [Scopely](https://hackerone.com/scopely) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Scopely](https://hackerone.com/scopely) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5312,11 +5346,11 @@
   - Submission state: open
   - In-scope assets: 24
   - Out-of-scope assets: 4
-  - Website: https://scopely.com
+  - [Website](https://scopely.com)
   - Platform-managed program
 
   </details>
-- [SecNews](https://hackerone.com/secnews) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [SecNews](https://hackerone.com/secnews) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5325,10 +5359,10 @@
   - In-scope assets: 1
   - Out-of-scope assets: 0
   - Country: GR (inferred by scraper, unverified)
-  - Website: https://www.secnews.gr
+  - [Website](https://www.secnews.gr)
 
   </details>
-- [Semrush](https://hackerone.com/semrush) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Semrush](https://hackerone.com/semrush) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5336,7 +5370,7 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 2
-  - Website: https://www.semrush.com/
+  - [Website](https://www.semrush.com/)
 
   </details>
 - [Semtech](https://hackerone.com/semtech)
@@ -5347,7 +5381,7 @@
   - Submission state: open
   - In-scope assets: 42
   - Out-of-scope assets: 0
-  - Website: https://www.semtech.com
+  - [Website](https://www.semtech.com)
   - Platform-managed program
 
   </details>
@@ -5359,11 +5393,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://www.servicenow.com/
+  - [Website](https://www.servicenow.com/)
   - Platform-managed program
 
   </details>
-- [Sheer](https://hackerone.com/sheer_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Sheer](https://hackerone.com/sheer_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5371,10 +5405,10 @@
   - Submission state: paused
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://www.sheer.com/
+  - [Website](https://www.sheer.com/)
 
   </details>
-- [SHEIN](https://hackerone.com/shein) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SHEIN](https://hackerone.com/shein) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5382,11 +5416,11 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 0
-  - Website: http://shein.com
+  - [Website](http://shein.com)
   - Platform-managed program
 
   </details>
-- [Shopify](https://hackerone.com/shopify) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Shopify](https://hackerone.com/shopify) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5394,10 +5428,10 @@
   - Submission state: open
   - In-scope assets: 24
   - Out-of-scope assets: 10
-  - Website: https://www.shopify.com
+  - [Website](https://www.shopify.com)
 
   </details>
-- [shopify-scripts](https://hackerone.com/shopify-scripts) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [shopify-scripts](https://hackerone.com/shopify-scripts) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5415,11 +5449,11 @@
   - Submission state: open
   - In-scope assets: 35
   - Out-of-scope assets: 4
-  - Website: https://www.shutterfly.com
+  - [Website](https://www.shutterfly.com)
   - Platform-managed program
 
   </details>
-- [SideFX](https://hackerone.com/sidefx) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [SideFX](https://hackerone.com/sidefx) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5427,7 +5461,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://www.sidefx.com
+  - [Website](http://www.sidefx.com)
   - Platform-managed program
 
   </details>
@@ -5439,7 +5473,7 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://simplepoll.rocks
+  - [Website](https://simplepoll.rocks)
 
   </details>
 - [SingleStore](https://hackerone.com/singlestore)
@@ -5450,11 +5484,11 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 9
-  - Website: http://singlestore.com
+  - [Website](http://singlestore.com)
   - Platform-managed program
 
   </details>
-- [SIX Group](https://hackerone.com/six-group) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SIX Group](https://hackerone.com/six-group) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5462,11 +5496,11 @@
   - Submission state: open
   - In-scope assets: 57
   - Out-of-scope assets: 13
-  - Website: https://six-group.com
+  - [Website](https://six-group.com)
   - Platform-managed program
 
   </details>
-- [SKALE Network](https://hackerone.com/skale_network) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [SKALE Network](https://hackerone.com/skale_network) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5474,10 +5508,10 @@
   - Submission state: paused
   - In-scope assets: 4
   - Out-of-scope assets: 3
-  - Website: https://skale.network
+  - [Website](https://skale.network)
 
   </details>
-- [Slack](https://hackerone.com/slack) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Slack](https://hackerone.com/slack) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5485,7 +5519,7 @@
   - Submission state: open
   - In-scope assets: 19
   - Out-of-scope assets: 6
-  - Website: https://slack.com
+  - [Website](https://slack.com)
 
   </details>
 - [Smartsheet (VDP)](https://hackerone.com/smartsheet_vdp)
@@ -5496,11 +5530,11 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 6
-  - Website: http://www.smartsheet.com
+  - [Website](http://www.smartsheet.com)
   - Platform-managed program
 
   </details>
-- [SMTP2GO BBP](https://hackerone.com/smtp2go) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SMTP2GO BBP](https://hackerone.com/smtp2go) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5508,7 +5542,7 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 1
-  - Website: http://smtp2go.com
+  - [Website](http://smtp2go.com)
   - Platform-managed program
 
   </details>
@@ -5520,10 +5554,10 @@
   - Submission state: paused
   - In-scope assets: 7
   - Out-of-scope assets: 0
-  - Website: https://www.smule.com
+  - [Website](https://www.smule.com)
 
   </details>
-- [Snapchat](https://hackerone.com/snapchat) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Snapchat](https://hackerone.com/snapchat) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5531,7 +5565,7 @@
   - Submission state: open
   - In-scope assets: 40
   - Out-of-scope assets: 6
-  - Website: https://www.snapchat.com/
+  - [Website](https://www.snapchat.com/)
 
   </details>
 - [Solidus](https://hackerone.com/solidus)
@@ -5542,7 +5576,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 1
-  - Website: http://solidus.io
+  - [Website](http://solidus.io)
 
   </details>
 - [Sony](https://hackerone.com/sony)
@@ -5553,11 +5587,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 1
-  - Website: http://www.sony.com
+  - [Website](http://www.sony.com)
   - Platform-managed program
 
   </details>
-- [Sorare](https://hackerone.com/sorare) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Sorare](https://hackerone.com/sorare) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5565,11 +5599,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://sorare.com
+  - [Website](https://sorare.com)
   - Platform-managed program
 
   </details>
-- [SpaceXSI](https://hackerone.com/spacexsi) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [SpaceXSI](https://hackerone.com/spacexsi) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5577,7 +5611,7 @@
   - Submission state: open
   - In-scope assets: 32
   - Out-of-scope assets: 1
-  - Website: https://spacexsi.com
+  - [Website](https://spacexsi.com)
 
   </details>
 - [Spell](https://hackerone.com/spell) (paused)
@@ -5588,10 +5622,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://spell.run
+  - [Website](https://spell.run)
 
   </details>
-- [Spotify](https://hackerone.com/spotify) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Spotify](https://hackerone.com/spotify) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5599,7 +5633,7 @@
   - Submission state: open
   - In-scope assets: 45
   - Out-of-scope assets: 9
-  - Website: https://spotify.com
+  - [Website](https://spotify.com)
   - Platform-managed program
 
   </details>
@@ -5611,7 +5645,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://staging.every.org
+  - [Website](https://staging.every.org)
 
   </details>
 - [Standard Notes](https://hackerone.com/standard_notes) (paused)
@@ -5622,10 +5656,10 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://standardnotes.com
+  - [Website](https://standardnotes.com)
 
   </details>
-- [Starbucks](https://hackerone.com/starbucks) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Starbucks](https://hackerone.com/starbucks) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5633,11 +5667,11 @@
   - Submission state: open
   - In-scope assets: 10
   - Out-of-scope assets: 6
-  - Website: http://www.starbucks.com
+  - [Website](http://www.starbucks.com)
   - Platform-managed program
 
   </details>
-- [Starbucks China](https://hackerone.com/starbucks_china) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Starbucks China](https://hackerone.com/starbucks_china) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5645,11 +5679,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 1
-  - Website: http://starbucks.com
+  - [Website](http://starbucks.com)
   - Platform-managed program
 
   </details>
-- [Starbucks Japan](https://hackerone.com/starbucks_japan) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Starbucks Japan](https://hackerone.com/starbucks_japan) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5657,7 +5691,7 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 0
-  - Website: http://starbucks.com
+  - [Website](http://starbucks.com)
   - Platform-managed program
 
   </details>
@@ -5669,7 +5703,7 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 0
-  - Website: https://starlingbank.com
+  - [Website](https://starlingbank.com)
 
   </details>
 - [Stellar.org](https://hackerone.com/stellar)
@@ -5680,7 +5714,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.stellar.org
+  - [Website](https://www.stellar.org)
 
   </details>
 - [StopTheHacker](https://hackerone.com/stopthehacker) (paused)
@@ -5691,7 +5725,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://www.stopthehacker.com
+  - [Website](http://www.stopthehacker.com)
 
   </details>
 - [Streak](https://hackerone.com/streak_com)
@@ -5702,10 +5736,10 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://www.streak.com/
+  - [Website](https://www.streak.com/)
 
   </details>
-- [Stripchat](https://hackerone.com/stripchat) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Stripchat](https://hackerone.com/stripchat) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5713,10 +5747,10 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 9
-  - Website: https://stripchat.com
+  - [Website](https://stripchat.com)
 
   </details>
-- [Stripe](https://hackerone.com/stripe) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Stripe](https://hackerone.com/stripe) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5724,7 +5758,7 @@
   - Submission state: open
   - In-scope assets: 55
   - Out-of-scope assets: 3
-  - Website: https://stripe.com
+  - [Website](https://stripe.com)
   - Platform-managed program
 
   </details>
@@ -5736,7 +5770,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://stripo.email
+  - [Website](https://stripo.email)
 
   </details>
 - [Supabase](https://hackerone.com/supabase)
@@ -5747,10 +5781,10 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 9
-  - Website: https://supabase.com
+  - [Website](https://supabase.com)
 
   </details>
-- [Superbet](https://hackerone.com/superbet) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Superbet](https://hackerone.com/superbet) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5759,11 +5793,11 @@
   - In-scope assets: 27
   - Out-of-scope assets: 17
   - Country: RO (inferred by scraper, unverified)
-  - Website: https://superbet.ro
+  - [Website](https://superbet.ro)
   - Platform-managed program
 
   </details>
-- [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5771,7 +5805,7 @@
   - Submission state: open
   - In-scope assets: 29
   - Out-of-scope assets: 2
-  - Website: https://superhuman.com/
+  - [Website](https://superhuman.com/)
   - Platform-managed program
 
   </details>
@@ -5784,10 +5818,10 @@
   - In-scope assets: 1
   - Out-of-scope assets: 0
   - Country: IN (inferred by scraper, unverified)
-  - Website: http://sweatco.in
+  - [Website](http://sweatco.in)
 
   </details>
-- [Syfe](https://hackerone.com/syfe_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Syfe](https://hackerone.com/syfe_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5795,10 +5829,12 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 0
-  - Website: https://syfe.com
+  - [Website](https://syfe.com)
   - Platform-managed program
 
   </details>
+<a id="letter-t"></a>
+
 - [Taxwell VDP](https://hackerone.com/taxwell-vdp)
   <details>
   <summary>Additional information</summary>
@@ -5807,7 +5843,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 1
-  - Website: https://taxwell.com
+  - [Website](https://taxwell.com)
   - Platform-managed program
 
   </details>
@@ -5819,11 +5855,11 @@
   - Submission state: open
   - In-scope assets: 19
   - Out-of-scope assets: 0
-  - Website: https://www.td.com/
+  - [Website](https://www.td.com/)
   - Platform-managed program
 
   </details>
-- [Temu](https://hackerone.com/temu) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Temu](https://hackerone.com/temu) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5831,7 +5867,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 0
-  - Website: https://temu.com
+  - [Website](https://temu.com)
   - Platform-managed program
 
   </details>
@@ -5843,11 +5879,11 @@
   - Submission state: open
   - In-scope assets: 15
   - Out-of-scope assets: 16
-  - Website: http://www.tenable.com
+  - [Website](http://www.tenable.com)
   - Platform-managed program
 
   </details>
-- [Teradici](https://hackerone.com/teradici) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Teradici](https://hackerone.com/teradici) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5855,7 +5891,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://hp.com/
+  - [Website](https://hp.com/)
 
   </details>
 - [Tesco](https://hackerone.com/tesco)
@@ -5866,11 +5902,11 @@
   - Submission state: open
   - In-scope assets: 24
   - Out-of-scope assets: 7
-  - Website: http://tesco.com
+  - [Website](http://tesco.com)
   - Platform-managed program
 
   </details>
-- [The Browser Company of NYC](https://hackerone.com/bcny) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [The Browser Company of NYC](https://hackerone.com/bcny) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5878,7 +5914,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 5
-  - Website: http://thebrowser.company
+  - [Website](http://thebrowser.company)
   - Platform-managed program
 
   </details>
@@ -5890,7 +5926,7 @@
   - Submission state: open
   - In-scope assets: 18
   - Out-of-scope assets: 14
-  - Website: https://thewaltdisneycompany.com/
+  - [Website](https://thewaltdisneycompany.com/)
   - Platform-managed program
 
   </details>
@@ -5902,7 +5938,7 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: http://www.thnks.com
+  - [Website](http://www.thnks.com)
 
   </details>
 - [Thomson Reuters](https://hackerone.com/thomsonreuters-public)
@@ -5913,11 +5949,11 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: https://thomsonreuters.com
+  - [Website](https://thomsonreuters.com)
   - Platform-managed program
 
   </details>
-- [TikTok](https://hackerone.com/tiktok) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [TikTok](https://hackerone.com/tiktok) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5925,11 +5961,11 @@
   - Submission state: open
   - In-scope assets: 34
   - Out-of-scope assets: 15
-  - Website: http://tiktok.com
+  - [Website](http://tiktok.com)
   - Platform-managed program
 
   </details>
-- [Tinder](https://hackerone.com/tinder) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Tinder](https://hackerone.com/tinder) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5937,7 +5973,7 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 5
-  - Website: https://tinder.com
+  - [Website](https://tinder.com)
   - Platform-managed program
 
   </details>
@@ -5949,7 +5985,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: http://www.tines.com
+  - [Website](http://www.tines.com)
   - Platform-managed program
 
   </details>
@@ -5961,11 +5997,11 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 0
-  - Website: https://www.tomtom.com/
+  - [Website](https://www.tomtom.com/)
   - Platform-managed program
 
   </details>
-- [Tools for Humanity](https://hackerone.com/toolsforhumanity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Tools for Humanity](https://hackerone.com/toolsforhumanity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5973,7 +6009,7 @@
   - Submission state: open
   - In-scope assets: 22
   - Out-of-scope assets: 3
-  - Website: https://toolsforhumanity.com
+  - [Website](https://toolsforhumanity.com)
   - Platform-managed program
 
   </details>
@@ -5985,10 +6021,10 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://www.topechelon.com
+  - [Website](https://www.topechelon.com)
 
   </details>
-- [Tor](https://hackerone.com/torproject) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Tor](https://hackerone.com/torproject) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5996,7 +6032,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.torproject.org/
+  - [Website](https://www.torproject.org/)
 
   </details>
 - [Toyota](https://hackerone.com/toyota)
@@ -6007,10 +6043,10 @@
   - Submission state: open
   - In-scope assets: 28
   - Out-of-scope assets: 0
-  - Website: http://www.toyota.com
+  - [Website](http://www.toyota.com)
 
   </details>
-- [Traffic Factory](https://hackerone.com/trafficfactory) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Traffic Factory](https://hackerone.com/trafficfactory) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6018,7 +6054,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://www.trafficfactory.com/
+  - [Website](https://www.trafficfactory.com/)
 
   </details>
 - [TransUnion LLC](https://hackerone.com/transunion)
@@ -6029,7 +6065,7 @@
   - Submission state: open
   - In-scope assets: 156
   - Out-of-scope assets: 5
-  - Website: http://transunion.com
+  - [Website](http://transunion.com)
   - Platform-managed program
 
   </details>
@@ -6042,7 +6078,7 @@
   - In-scope assets: 20
   - Out-of-scope assets: 13
   - Country: CA (inferred by scraper, unverified)
-  - Website: https://www.tbs-sct.canada.ca/
+  - [Website](https://www.tbs-sct.canada.ca/)
   - Platform-managed program
 
   </details>
@@ -6054,11 +6090,11 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 0
-  - Website: https://www.trellix.com
+  - [Website](https://www.trellix.com)
   - Platform-managed program
 
   </details>
-- [Trendyol](https://hackerone.com/trendyol) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Trendyol](https://hackerone.com/trendyol) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6068,7 +6104,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Trip.com](https://hackerone.com/trip_com) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Trip.com](https://hackerone.com/trip_com) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6076,11 +6112,11 @@
   - Submission state: open
   - In-scope assets: 16
   - Out-of-scope assets: 4
-  - Website: http://trip.com
+  - [Website](http://trip.com)
   - Platform-managed program
 
   </details>
-- [TRON DAO](https://hackerone.com/tron_dao) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [TRON DAO](https://hackerone.com/tron_dao) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6088,7 +6124,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://tron.network
+  - [Website](http://tron.network)
 
   </details>
 - [Truist Financial](https://hackerone.com/truist_financial)
@@ -6099,7 +6135,7 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 2
-  - Website: https://www.truist.com
+  - [Website](https://www.truist.com)
   - Platform-managed program
 
   </details>
@@ -6111,11 +6147,11 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 6
-  - Website: http://tucows.com
+  - [Website](http://tucows.com)
   - Platform-managed program
 
   </details>
-- [Twilio](https://hackerone.com/twilio) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Twilio](https://hackerone.com/twilio) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6123,10 +6159,12 @@
   - Submission state: open
   - In-scope assets: 63
   - Out-of-scope assets: 50
-  - Website: https://www.twilio.com/
+  - [Website](https://www.twilio.com/)
   - Platform-managed program
 
   </details>
+<a id="letter-u"></a>
+
 - [U.S. Department of State](https://hackerone.com/us-department-of-state)
   <details>
   <summary>Additional information</summary>
@@ -6136,7 +6174,7 @@
   - In-scope assets: 24
   - Out-of-scope assets: 0
   - Organisation type: government
-  - Website: https://www.state.gov
+  - [Website](https://www.state.gov)
   - Platform-managed program
 
   </details>
@@ -6148,7 +6186,7 @@
   - Submission state: open
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://bit.ly/3ntULtN
+  - [Website](https://bit.ly/3ntULtN)
 
   </details>
 - [U.S. General Services Administration](https://hackerone.com/gsa_vdp) (paused)
@@ -6160,10 +6198,10 @@
   - In-scope assets: 426
   - Out-of-scope assets: 80
   - Organisation type: government
-  - Website: http://gsa.gov
+  - [Website](http://gsa.gov)
 
   </details>
-- [Uber](https://hackerone.com/uber) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Uber](https://hackerone.com/uber) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6171,11 +6209,11 @@
   - Submission state: open
   - In-scope assets: 4
   - Out-of-scope assets: 20
-  - Website: https://www.uber.com
+  - [Website](https://www.uber.com)
   - Platform-managed program
 
   </details>
-- [Ubiquiti Inc.](https://hackerone.com/ui) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Ubiquiti Inc.](https://hackerone.com/ui) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6183,11 +6221,11 @@
   - Submission state: open
   - In-scope assets: 53
   - Out-of-scope assets: 14
-  - Website: https://ui.com
+  - [Website](https://ui.com)
   - Platform-managed program
 
   </details>
-- [Udemy](https://hackerone.com/udemy) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Udemy](https://hackerone.com/udemy) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6195,11 +6233,11 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 20
-  - Website: http://udemy.com
+  - [Website](http://udemy.com)
   - Platform-managed program
 
   </details>
-- [Unico IDtech](https://hackerone.com/unico_idtech) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Unico IDtech](https://hackerone.com/unico_idtech) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6207,11 +6245,11 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 0
-  - Website: http://unico.io
+  - [Website](http://unico.io)
   - Platform-managed program
 
   </details>
-- [Unikrn](https://hackerone.com/unikrn) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Unikrn](https://hackerone.com/unikrn) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6219,7 +6257,7 @@
   - Submission state: paused
   - In-scope assets: 25
   - Out-of-scope assets: 0
-  - Website: https://unikrn.com
+  - [Website](https://unikrn.com)
 
   </details>
 - [Uniti](https://hackerone.com/unitigroup)
@@ -6230,7 +6268,7 @@
   - Submission state: open
   - In-scope assets: 29
   - Out-of-scope assets: 7
-  - Website: https://uniti.com
+  - [Website](https://uniti.com)
   - Platform-managed program
 
   </details>
@@ -6242,7 +6280,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: https://upchieve.org
+  - [Website](https://upchieve.org)
 
   </details>
 - [UpHabit](https://hackerone.com/uphabit) (paused)
@@ -6253,7 +6291,7 @@
   - Submission state: paused
   - In-scope assets: 4
   - Out-of-scope assets: 1
-  - Website: https://uphabit.com
+  - [Website](https://uphabit.com)
 
   </details>
 - [UPS VDP](https://hackerone.com/ups)
@@ -6264,11 +6302,11 @@
   - Submission state: open
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: https://www.ups.com
+  - [Website](https://www.ups.com)
   - Platform-managed program
 
   </details>
-- [Upserve](https://hackerone.com/upserve) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Upserve](https://hackerone.com/upserve) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6276,10 +6314,10 @@
   - Submission state: paused
   - In-scope assets: 18
   - Out-of-scope assets: 24
-  - Website: http://upserve.com
+  - [Website](http://upserve.com)
 
   </details>
-- [Urban Company](https://hackerone.com/urbancompany) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Urban Company](https://hackerone.com/urbancompany) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6287,10 +6325,10 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 1
-  - Website: https://www.urbancompany.com
+  - [Website](https://www.urbancompany.com)
 
   </details>
-- [Urban Dictionary](https://hackerone.com/urbandictionary) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Urban Dictionary](https://hackerone.com/urbandictionary) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6298,7 +6336,7 @@
   - Submission state: paused
   - In-scope assets: 16
   - Out-of-scope assets: 0
-  - Website: https://www.urbandictionary.com
+  - [Website](https://www.urbandictionary.com)
 
   </details>
 - [USPS - United States Postal Service](https://hackerone.com/usps)
@@ -6309,11 +6347,13 @@
   - Submission state: open
   - In-scope assets: 17
   - Out-of-scope assets: 0
-  - Website: https://www.usps.com
+  - [Website](https://www.usps.com)
   - Platform-managed program
 
   </details>
-- [Valve](https://hackerone.com/valve) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-v"></a>
+
+- [Valve](https://hackerone.com/valve) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6321,7 +6361,7 @@
   - Submission state: open
   - In-scope assets: 21
   - Out-of-scope assets: 5
-  - Website: https://www.valvesoftware.com
+  - [Website](https://www.valvesoftware.com)
   - Platform-managed program
 
   </details>
@@ -6333,11 +6373,11 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://vanguard.com
+  - [Website](http://vanguard.com)
   - Platform-managed program
 
   </details>
-- [Varonis](https://hackerone.com/varonis) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Varonis](https://hackerone.com/varonis) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6345,7 +6385,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 3
-  - Website: https://www.varonis.com/
+  - [Website](https://www.varonis.com/)
   - Platform-managed program
 
   </details>
@@ -6357,7 +6397,7 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 1
-  - Website: https://www.vectra.ai
+  - [Website](https://www.vectra.ai)
   - Platform-managed program
 
   </details>
@@ -6369,7 +6409,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 2
-  - Website: http://www.veeam.com
+  - [Website](http://www.veeam.com)
   - Platform-managed program
 
   </details>
@@ -6381,11 +6421,11 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 6
-  - Website: http://vendasta.com
+  - [Website](http://vendasta.com)
   - Platform-managed program
 
   </details>
-- [Vercel](https://hackerone.com/vercel) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Vercel](https://hackerone.com/vercel) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6393,11 +6433,11 @@
   - Submission state: open
   - In-scope assets: 27
   - Out-of-scope assets: 1
-  - Website: https://vercel.com/
+  - [Website](https://vercel.com/)
   - Platform-managed program
 
   </details>
-- [Vercel Open Source](https://hackerone.com/vercel-open-source) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Vercel Open Source](https://hackerone.com/vercel-open-source) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6405,11 +6445,11 @@
   - Submission state: paused
   - In-scope assets: 19
   - Out-of-scope assets: 0
-  - Website: https://vercel.com/
+  - [Website](https://vercel.com/)
   - Platform-managed program
 
   </details>
-- [Vercel Sandbox](https://hackerone.com/vercel_sandbox) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [Vercel Sandbox](https://hackerone.com/vercel_sandbox) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6417,10 +6457,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://vercel.com/
+  - [Website](https://vercel.com/)
 
   </details>
-- [Verily Life Sciences](https://hackerone.com/verily_life_sciences) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Verily Life Sciences](https://hackerone.com/verily_life_sciences) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6428,7 +6468,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 0
-  - Website: http://verily.com
+  - [Website](http://verily.com)
   - Platform-managed program
 
   </details>
@@ -6440,7 +6480,7 @@
   - Submission state: open
   - In-scope assets: 2
   - Out-of-scope assets: 0
-  - Website: http://verisk.com
+  - [Website](http://verisk.com)
   - Platform-managed program
 
   </details>
@@ -6452,7 +6492,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://github.com/bwillis/versioncake
+  - [Website](https://github.com/bwillis/versioncake)
 
   </details>
 - [VF Corporation - VDP](https://hackerone.com/vf-corporation-vdp)
@@ -6463,11 +6503,11 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 79
-  - Website: http://vfc.com
+  - [Website](http://vfc.com)
   - Platform-managed program
 
   </details>
-- [Via](https://hackerone.com/ridewithvia) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Via](https://hackerone.com/ridewithvia) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6475,10 +6515,10 @@
   - Submission state: open
   - In-scope assets: 13
   - Out-of-scope assets: 6
-  - Website: https://ridewithvia.com
+  - [Website](https://ridewithvia.com)
 
   </details>
-- [Vimeo](https://hackerone.com/vimeo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Vimeo](https://hackerone.com/vimeo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6486,11 +6526,11 @@
   - Submission state: open
   - In-scope assets: 30
   - Out-of-scope assets: 39
-  - Website: https://vimeo.com
+  - [Website](https://vimeo.com)
   - Platform-managed program
 
   </details>
-- [Visa](https://hackerone.com/visa) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Visa](https://hackerone.com/visa) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6498,11 +6538,11 @@
   - Submission state: open
   - In-scope assets: 177
   - Out-of-scope assets: 3
-  - Website: http://www.visa.com
+  - [Website](http://www.visa.com)
   - Platform-managed program
 
   </details>
-- [VLC (European Commission - DIGIT)](https://hackerone.com/vlc_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [VLC (European Commission - DIGIT)](https://hackerone.com/vlc_h1c) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6510,7 +6550,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://ec.europa.eu
+  - [Website](http://ec.europa.eu)
 
   </details>
 - [Vodafone](https://hackerone.com/vodafone)
@@ -6521,11 +6561,11 @@
   - Submission state: open
   - In-scope assets: 67
   - Out-of-scope assets: 14
-  - Website: http://vodafone.com
+  - [Website](http://vodafone.com)
   - Platform-managed program
 
   </details>
-- [Vodafone Oman](https://hackerone.com/vodafone_oman) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Vodafone Oman](https://hackerone.com/vodafone_oman) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6534,7 +6574,7 @@
   - In-scope assets: 7
   - Out-of-scope assets: 0
   - Country: OM (inferred by scraper, unverified)
-  - Website: http://www.vodafone.om
+  - [Website](http://www.vodafone.om)
 
   </details>
 - [Vueling](https://hackerone.com/vueling_vdp) (paused)
@@ -6545,9 +6585,11 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.vueling.com/en
+  - [Website](https://www.vueling.com/en)
 
   </details>
+<a id="letter-w"></a>
+
 - [WakaTime](https://hackerone.com/wakatime)
   <details>
   <summary>Additional information</summary>
@@ -6556,10 +6598,10 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://wakatime.com
+  - [Website](https://wakatime.com)
 
   </details>
-- [Walt.io](https://hackerone.com/walt_io) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Walt.io](https://hackerone.com/walt_io) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6567,11 +6609,11 @@
   - Submission state: open
   - In-scope assets: 11
   - Out-of-scope assets: 3
-  - Website: https://walt.io/
+  - [Website](https://walt.io/)
   - Platform-managed program
 
   </details>
-- [Wealthsimple](https://hackerone.com/wealthsimple) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Wealthsimple](https://hackerone.com/wealthsimple) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6579,7 +6621,7 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 13
-  - Website: https://www.wealthsimple.com
+  - [Website](https://www.wealthsimple.com)
   - Platform-managed program
 
   </details>
@@ -6591,10 +6633,10 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 1
-  - Website: https://weblate.org/
+  - [Website](https://weblate.org/)
 
   </details>
-- [WebSummit](https://hackerone.com/websummit) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [WebSummit](https://hackerone.com/websummit) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6602,7 +6644,7 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://videos.websummit.net
+  - [Website](http://videos.websummit.net)
 
   </details>
 - [WellHive](https://hackerone.com/wellhive)
@@ -6616,7 +6658,7 @@
   - Platform-managed program
 
   </details>
-- [Wells Fargo Bounty](https://hackerone.com/wellsfargo-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Wells Fargo Bounty](https://hackerone.com/wellsfargo-bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6624,11 +6666,11 @@
   - Submission state: open
   - In-scope assets: 14
   - Out-of-scope assets: 2
-  - Website: https://www.wellsfargo.com
+  - [Website](https://www.wellsfargo.com)
   - Platform-managed program
 
   </details>
-- [Whatnot](https://hackerone.com/whatnot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Whatnot](https://hackerone.com/whatnot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6636,7 +6678,7 @@
   - Submission state: open
   - In-scope assets: 7
   - Out-of-scope assets: 0
-  - Website: https://www.whatnot.com
+  - [Website](https://www.whatnot.com)
   - Platform-managed program
 
   </details>
@@ -6650,7 +6692,7 @@
   - Out-of-scope assets: 2
 
   </details>
-- [Whoop Bug Bounty](https://hackerone.com/whoop_bug_bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Whoop Bug Bounty](https://hackerone.com/whoop_bug_bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6658,11 +6700,11 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 4
-  - Website: https://www.whoop.com
+  - [Website](https://www.whoop.com)
   - Platform-managed program
 
   </details>
-- [Wickr](https://hackerone.com/wickr) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Wickr](https://hackerone.com/wickr) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6670,11 +6712,11 @@
   - Submission state: open
   - In-scope assets: 13
   - Out-of-scope assets: 1
-  - Website: http://www.wickr.com
+  - [Website](http://www.wickr.com)
   - Platform-managed program
 
   </details>
-- [WINK](https://hackerone.com/wink_jq3al) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [WINK](https://hackerone.com/wink_jq3al) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6682,10 +6724,10 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: https://www.wink.com/
+  - [Website](https://www.wink.com/)
 
   </details>
-- [WisdomTree, Inc.](https://hackerone.com/wisdomtree) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [WisdomTree, Inc.](https://hackerone.com/wisdomtree) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6693,11 +6735,11 @@
   - Submission state: open
   - In-scope assets: 6
   - Out-of-scope assets: 3
-  - Website: https://www.wisdomtree.com
+  - [Website](https://www.wisdomtree.com)
   - Platform-managed program
 
   </details>
-- [Wolt](https://hackerone.com/wolt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Wolt](https://hackerone.com/wolt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6705,11 +6747,11 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 12
-  - Website: https://wolt.com
+  - [Website](https://wolt.com)
   - Platform-managed program
 
   </details>
-- [WordPoints](https://hackerone.com/wordpoints) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [WordPoints](https://hackerone.com/wordpoints) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6719,7 +6761,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [WordPress](https://hackerone.com/wordpress) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [WordPress](https://hackerone.com/wordpress) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6727,7 +6769,7 @@
   - Submission state: open
   - In-scope assets: 23
   - Out-of-scope assets: 10
-  - Website: https://wordpress.org/
+  - [Website](https://wordpress.org/)
 
   </details>
 - [Worklytics](https://hackerone.com/worklytics)
@@ -6738,7 +6780,7 @@
   - Submission state: open
   - In-scope assets: 1
   - Out-of-scope assets: 0
-  - Website: http://www.worklytics.co
+  - [Website](http://www.worklytics.co)
 
   </details>
 - [Worldpay](https://hackerone.com/worldpay) (paused)
@@ -6749,11 +6791,11 @@
   - Submission state: paused
   - In-scope assets: 3
   - Out-of-scope assets: 0
-  - Website: http://worldpay.com
+  - [Website](http://worldpay.com)
   - Platform-managed program
 
   </details>
-- [WP API](https://hackerone.com/wp-api) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+- [WP API](https://hackerone.com/wp-api) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6761,10 +6803,12 @@
   - Submission state: paused
   - In-scope assets: 0
   - Out-of-scope assets: 0
-  - Website: http://wp-api.org/
+  - [Website](http://wp-api.org/)
 
   </details>
-- [Xiaomi](https://hackerone.com/xiaomi) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+<a id="letter-x"></a>
+
+- [Xiaomi](https://hackerone.com/xiaomi) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6772,7 +6816,7 @@
   - Submission state: open
   - In-scope assets: 66
   - Out-of-scope assets: 0
-  - Website: http://www.mi.com
+  - [Website](http://www.mi.com)
 
   </details>
 - [XP Inc Vulnerability Disclosure](https://hackerone.com/xp_inc_vdp)
@@ -6784,11 +6828,11 @@
   - In-scope assets: 14
   - Out-of-scope assets: 0
   - Country: BR (inferred by scraper, unverified)
-  - Website: https://www.xpi.com.br/
+  - [Website](https://www.xpi.com.br/)
   - Platform-managed program
 
   </details>
-- [XVIDEOS](https://hackerone.com/xvideos) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [XVIDEOS](https://hackerone.com/xvideos) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6796,10 +6840,12 @@
   - Submission state: open
   - In-scope assets: 5
   - Out-of-scope assets: 2
-  - Website: https://www.xvideos.com
+  - [Website](https://www.xvideos.com)
   - Platform-managed program
 
   </details>
+<a id="letter-y"></a>
+
 - [Y Combinator](https://hackerone.com/ycombinator) (paused)
   <details>
   <summary>Additional information</summary>
@@ -6808,10 +6854,10 @@
   - Submission state: paused
   - In-scope assets: 6
   - Out-of-scope assets: 1
-  - Website: http://www.ycombinator.com
+  - [Website](http://www.ycombinator.com)
 
   </details>
-- [Yelp](https://hackerone.com/yelp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Yelp](https://hackerone.com/yelp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6819,10 +6865,10 @@
   - Submission state: open
   - In-scope assets: 8
   - Out-of-scope assets: 7
-  - Website: https://www.yelp.com
+  - [Website](https://www.yelp.com)
 
   </details>
-- [Yoti](https://hackerone.com/yoti) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Yoti](https://hackerone.com/yoti) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6830,10 +6876,10 @@
   - Submission state: open
   - In-scope assets: 9
   - Out-of-scope assets: 4
-  - Website: http://www.yoti.com
+  - [Website](http://www.yoti.com)
 
   </details>
-- [Yuga Labs](https://hackerone.com/yuga_labs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Yuga Labs](https://hackerone.com/yuga_labs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6841,11 +6887,13 @@
   - Submission state: open
   - In-scope assets: 12
   - Out-of-scope assets: 0
-  - Website: http://www.yuga.com
+  - [Website](http://www.yuga.com)
   - Platform-managed program
 
   </details>
-- [Zabbix](https://hackerone.com/zabbix) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
+<a id="letter-z"></a>
+
+- [Zabbix](https://hackerone.com/zabbix) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6853,7 +6901,7 @@
   - Submission state: paused
   - In-scope assets: 1
   - Out-of-scope assets: 10
-  - Website: https://zabbix.com
+  - [Website](https://zabbix.com)
   - Platform-managed program
 
   </details>
@@ -6865,11 +6913,11 @@
   - Submission state: open
   - In-scope assets: 55
   - Out-of-scope assets: 29
-  - Website: http://zebra.com
+  - [Website](http://zebra.com)
   - Platform-managed program
 
   </details>
-- [Zooplus](https://hackerone.com/zooplus) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Zooplus](https://hackerone.com/zooplus) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6878,7 +6926,7 @@
   - In-scope assets: 4
   - Out-of-scope assets: 34
   - Country: DE (inferred by scraper, unverified)
-  - Website: http://zooplus.de
+  - [Website](http://zooplus.de)
   - Platform-managed program
 
   </details>
@@ -6890,7 +6938,7 @@
   - Submission state: open
   - In-scope assets: 43
   - Out-of-scope assets: 0
-  - Website: http://zurich.com
+  - [Website](http://zurich.com)
   - Platform-managed program
 
   </details>

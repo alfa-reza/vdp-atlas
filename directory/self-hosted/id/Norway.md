@@ -1,23 +1,22 @@
 # Norwegia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Norway.md)
 
-**10 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (3)](#universitas--institusi-3)
+**10 VDP & bounty aktif** · **11 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (3)](#universitas--institusi-3)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> Suvenir / imbalan token
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> Kredit CVE
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,12 +27,12 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NSM / NorCERT (Norwegian National Security Authority)](https://nsm.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NSM / NorCERT (Norwegian National Security Authority)](https://nsm.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@ncsc.no`
-  - security.txt: https://nsm.no/.well-known/security.txt
+  - Kontak: [cert@ncsc.no](mailto:cert@ncsc.no)
+  - [security.txt](https://nsm.no/.well-known/security.txt)
   - Bahasa: NB
   - Domain: `nsm.no`
   - Kanal: email, security_txt, cert
@@ -42,11 +41,11 @@
 
 ## Pemerintah daerah (10)
 
-- [Oslo](https://www.oslo.kommune.no/security-policy/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Oslo](https://www.oslo.kommune.no/security-policy/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@oslo.kommune.no`
+  - Kontak: [abuse@oslo.kommune.no](mailto:abuse@oslo.kommune.no)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NO/EN
   - Domain: `oslo.kommune.no`
@@ -55,11 +54,11 @@
 
   </details>
 
-- [University of Oslo](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [University of Oslo](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@uio.no`
+  - Kontak: [cert@uio.no](mailto:cert@uio.no)
   - Pengakuan: Hall of Fame, Surat apresiasi
   - Bahasa: EN/NO
   - Domain: `uio.no`
@@ -73,23 +72,23 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Askøy kommune](https://askoy.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Askøy kommune](https://askoy.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `postmottak@askoy.kommune.no`
-  - Pengajuan: https://askoy.kommune.no/kontakt-oss
-  - security.txt: https://askoy.kommune.no/.well-known/security.txt
+  - Kontak: [postmottak@askoy.kommune.no](mailto:postmottak@askoy.kommune.no)
+  - [Pengajuan](https://askoy.kommune.no/kontakt-oss)
+  - [security.txt](https://askoy.kommune.no/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `askoy.kommune.no`
   - Kanal: email, security_txt
 
   </details>
-- [Bergen kommune](https://www.bergen.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Bergen kommune](https://www.bergen.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `itsikkerhet@bergen.kommune.no`
+  - Kontak: [itsikkerhet@bergen.kommune.no](mailto:itsikkerhet@bergen.kommune.no)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NO/EN
   - Domain: `bergen.kommune.no`
@@ -97,13 +96,13 @@
   - Terbuka untuk peneliti internasional. Security.txt resmi menyambut "friendly bug report" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui.
 
   </details>
-- [Bærum kommune](https://www.baerum.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Bærum kommune](https://www.baerum.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it-brukerstotte@baerum.kommune.no`
-  - Pengajuan: https://www.baerum.kommune.no/kontakt-oss/
-  - security.txt: https://baerum.kommune.no/.well-known/security.txt
+  - Kontak: [it-brukerstotte@baerum.kommune.no](mailto:it-brukerstotte@baerum.kommune.no)
+  - [Pengajuan](https://www.baerum.kommune.no/kontakt-oss/)
+  - [security.txt](https://baerum.kommune.no/.well-known/security.txt)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NB/EN
   - Domain: `baerum.kommune.no`
@@ -111,12 +110,12 @@
   - security.txt menyambut laporan bug yang baik dan meminta peneliti menghubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau denial of service. Tidak ada pernyataan safe harbor yang dipublikasikan.
 
   </details>
-- [Innlandet fylkeskommune](https://www.innlandetfylke.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Innlandet fylkeskommune](https://www.innlandetfylke.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `sikkerhet@innlandetfylke.no`
-  - security.txt: https://innlandetfylke.no/.well-known/security.txt
+  - Kontak: [sikkerhet@innlandetfylke.no](mailto:sikkerhet@innlandetfylke.no)
+  - [security.txt](https://innlandetfylke.no/.well-known/security.txt)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NB/EN
   - Domain: `innlandetfylke.no`
@@ -124,12 +123,12 @@
   - security.txt sudah melewati tanggal Expires (2025-01-06). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service.
 
   </details>
-- [Porsgrunn kommune](https://www.porsgrunn.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Porsgrunn kommune](https://www.porsgrunn.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it@porsgrunn.kommune.no`
-  - security.txt: https://www.porsgrunn.kommune.no/.well-known/security.txt
+  - Kontak: [it@porsgrunn.kommune.no](mailto:it@porsgrunn.kommune.no)
+  - [security.txt](https://www.porsgrunn.kommune.no/.well-known/security.txt)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NB/EN
   - Domain: `porsgrunn.kommune.no`
@@ -137,11 +136,11 @@
   - security.txt sudah melewati tanggal Expires (2025-12-31). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service.
 
   </details>
-- [Stavanger kommune](https://www.stavanger.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Stavanger kommune](https://www.stavanger.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.stavanger.kommune.no/kontakt-oss/
+  - [Pengajuan](https://www.stavanger.kommune.no/kontakt-oss/)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: NO
   - Domain: `stavanger.kommune.no`
@@ -149,27 +148,27 @@
   - Isi security.txt (dikoleksi 2026-10-23) menyambut "friendly bug report" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui.
 
   </details>
-- [Vestland fylkeskommune](https://www.vestlandfylke.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Vestland fylkeskommune](https://www.vestlandfylke.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `hjelp@vlfk.no`
-  - Kebijakan: https://www.vestlandfylke.no/security-policy
-  - security.txt: https://www.vestlandfylke.no/.well-known/security.txt
+  - Kontak: [hjelp@vlfk.no](mailto:hjelp@vlfk.no)
+  - [Kebijakan](https://www.vestlandfylke.no/security-policy)
+  - [security.txt](https://www.vestlandfylke.no/.well-known/security.txt)
   - Bahasa: NB/EN
   - Domain: `vestlandfylke.no`
   - Kanal: email, security_txt
   - security.txt sudah melewati tanggal Expires (2025-12-13). Halaman kebijakan yang tertaut hanya merupakan saluran kontak dan meminta kontak lebih dahulu sebelum metode yang dapat menyebabkan denial of service; tidak ada pernyataan safe harbor yang dipublikasikan.
 
   </details>
-- [Voss herad](https://voss.herad.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Voss herad](https://voss.herad.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@voss.herad.no`
-  - Kebijakan: https://voss.herad.no/security/policy
-  - security.txt: https://voss.herad.no/.well-known/security.txt
-  - Hall of Fame: https://voss.herad.no/security/acknowledgments/
+  - Kontak: [abuse@voss.herad.no](mailto:abuse@voss.herad.no)
+  - [Kebijakan](https://voss.herad.no/security/policy)
+  - [security.txt](https://voss.herad.no/.well-known/security.txt)
+  - [Hall of Fame](https://voss.herad.no/security/acknowledgments/)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `voss.herad.no`
@@ -180,7 +179,7 @@
 
 ## Perusahaan & platform (7)
 
-- [itslearning](https://itslearning.com/privacy-commitment/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [itslearning](https://itslearning.com/privacy-commitment/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -194,7 +193,7 @@
 
   </details>
 
-- [Kahoot!](https://kahoot.com/disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Kahoot!](https://kahoot.com/disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -211,7 +210,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `IT-Sikkerhetsgruppe@nrk.no`
+  - Kontak: [IT-Sikkerhetsgruppe@nrk.no](mailto:IT-Sikkerhetsgruppe@nrk.no)
   - Domain: `info.nrk.no`
   - Kanal: email
   - Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
@@ -222,14 +221,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@oslobors.no`
+  - Kontak: [security@oslobors.no](mailto:security@oslobors.no)
   - Domain: `oslobors.no`
   - Kanal: email
   - Oslo Børs, bursa saham Norwegia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
   </details>
 
-- [Qbee](https://docs.qbee.io/security/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Qbee](https://docs.qbee.io/security/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -244,14 +243,14 @@
 
   </details>
 
-- [Vipps AS](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Vipps AS](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@vipps.no`
-  - security.txt: https://vipps.no/.well-known/security.txt
-  - PGP: https://www.vipps.no/sikkerhet/pgp/
-  - Hall of Fame: https://www.vipps.no/sikkerhet/security-hall-of-fame/
+  - Kontak: [responsible-disclosure@vipps.no](mailto:responsible-disclosure@vipps.no)
+  - [security.txt](https://vipps.no/.well-known/security.txt)
+  - [PGP](https://www.vipps.no/sikkerhet/pgp/)
+  - [Hall of Fame](https://www.vipps.no/sikkerhet/security-hall-of-fame/)
   - Pengakuan: Hall of Fame, Suvenir
   - Bahasa: EN
   - Domain: `vipps.no`
@@ -260,12 +259,12 @@
 
   </details>
 
-- [Vy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Vy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `digitalekanaler-plattform@vy.no`
-  - security.txt: https://www.vy.no/.well-known/security.txt
+  - Kontak: [digitalekanaler-plattform@vy.no](mailto:digitalekanaler-plattform@vy.no)
+  - [security.txt](https://www.vy.no/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "autorisert i henhold til gjeldende anti-hacking-lover, og vi vil ikke iverksette eller støtte rettslige skritt mot deg for utilsiktede, godtroende brudd på denne policyen."
   - Bahasa: NO/EN
@@ -277,14 +276,14 @@
 
 ## Universitas & institusi (3)
 
-- [Kristiania University College](https://www.kristiania.no/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Kristiania University College](https://www.kristiania.no/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cyber@kristiania.no`
-  - Kebijakan: https://www.kristiania.no/responsible-disclosure-policy/
-  - security.txt: https://www.kristiania.no/.well-known/security.txt
-  - Hall of Fame: https://www.kristiania.no/responsible-disclosure-policy/
+  - Kontak: [cyber@kristiania.no](mailto:cyber@kristiania.no)
+  - [Kebijakan](https://www.kristiania.no/responsible-disclosure-policy/)
+  - [security.txt](https://www.kristiania.no/.well-known/security.txt)
+  - [Hall of Fame](https://www.kristiania.no/responsible-disclosure-policy/)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy."
   - Pengakuan: Hall of Fame
@@ -300,22 +299,22 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NTNU (Norwegian University of Science and Technology)](https://www.ntnu.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NTNU (Norwegian University of Science and Technology)](https://www.ntnu.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `soc@ntnu.no`
+  - Kontak: [soc@ntnu.no](mailto:soc@ntnu.no)
   - Bahasa: EN
   - Domain: `ntnu.no`
   - Kanal: email, security_txt
   - File ditandatangani; Kontak soc@ntnu.no; berlaku hingga 2026-12-31. Halaman NTNU SOC menjelaskan pemantauan dan respons insiden, bukan VDP eksternal. Hanya saluran kontak.
 
   </details>
-- [University of Bergen](https://www.uib.no/en/about-uib/organization/it-division) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [University of Bergen](https://www.uib.no/en/about-uib/organization/it-division) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it@uib.no`
+  - Kontak: [it@uib.no](mailto:it@uib.no)
   - Bahasa: EN/NO
   - Domain: `uib.no`
   - Kanal: email

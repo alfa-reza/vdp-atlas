@@ -1,23 +1,20 @@
 # Malaysia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Malaysia.md)
 
-**8 active VDPs/bounties** · **12 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (2)](#universities--institutions-2)
+**8 active VDPs/bounties** · **12 passive reporting channels** · [National government (6)](#national-government-6) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -27,7 +24,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cvd@cybersecurity.my`
+  - Contact: [cvd@cybersecurity.my](mailto:cvd@cybersecurity.my)
   - Languages: EN
   - Domains: `mycert.org.my`
   - Channels: email
@@ -40,48 +37,48 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Bank Negara Malaysia security.txt cluster](https://aces.bnm.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bank Negara Malaysia security.txt cluster](https://aces.bnm.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csdstu@bnm.gov.my`
+  - Contact: [csdstu@bnm.gov.my](mailto:csdstu@bnm.gov.my)
   - Domains: `aces.bnm.gov.my`
   - Channels: email, security_txt
   - Dozens of bnm.gov.my subdomains, csdstu@bnm.gov.my (representative URL, aggregator-sourced; verify live); central bank = critical financial infrastructure, passive findings only.
 
   </details>
-- [Department of Fisheries](https://dof.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Department of Fisheries](https://dof.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `webmaster@dof.gov.my`
+  - Contact: [webmaster@dof.gov.my](mailto:webmaster@dof.gov.my)
   - Domains: `dof.gov.my`
   - Channels: email, security_txt
   - security.txt contact webmaster@dof.gov.my.
 
   </details>
-- [JAKOA](https://jakoa.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JAKOA](https://jakoa.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `webmaster@jakoa.gov.my`
+  - Contact: [webmaster@jakoa.gov.my](mailto:webmaster@jakoa.gov.my)
   - Domains: `jakoa.gov.my`
   - Channels: email, security_txt
   - security.txt contact webmaster@jakoa.gov.my.
 
   </details>
-- [JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting](https://www.jmg.gov.my/en/csirt.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting](https://www.jmg.gov.my/en/csirt.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `helpdesk@jmg.gov.my`
+  - Contact: [helpdesk@jmg.gov.my](mailto:helpdesk@jmg.gov.my)
   - Languages: EN/MS
   - Domains: `jmg.gov.my`
   - Channels: email
   - Incidents involving JMG systems, accounts, websites and apps are reported to helpdesk@jmg.gov.my. No vulnerability disclosure terms, safe harbor, HoF or reward are stated; this is an incident-response contact.
 
   </details>
-- [NACSA (National Cyber Security Agency) cyber security incident reporting](https://www.nacsa.gov.my/incident_report_csirt.php) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NACSA (National Cyber Security Agency) cyber security incident reporting](https://www.nacsa.gov.my/incident_report_csirt.php) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -99,44 +96,44 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CSIRT Pahang (Pejabat Setiausaha Kerajaan Negeri Pahang)](https://www.pahang.gov.my/sukpahang.php/pages/view/398) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT Pahang (Pejabat Setiausaha Kerajaan Negeri Pahang)](https://www.pahang.gov.my/sukpahang.php/pages/view/398) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@pahang.gov.my`
+  - Contact: [csirt@pahang.gov.my](mailto:csirt@pahang.gov.my)
   - Languages: MS
   - Domains: `pahang.gov.my`
   - Channels: email
   - Cyber Security Incident Response Team of the Pahang state government. Incident reports are emailed to csirt@pahang.gov.my and recorded in the state ICT security system at cert.pahang.gov.my. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [CyberSarawak Helpdesk incident reporting](https://www.cybersarawak.gov.my/web/subpage/online_form/1) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CyberSarawak Helpdesk incident reporting](https://www.cybersarawak.gov.my/web/subpage/online_form/1) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@sma.gov.my`
+  - Contact: [cybersecurity@sma.gov.my](mailto:cybersecurity@sma.gov.my)
   - Languages: EN
   - Domains: `cybersarawak.gov.my`
   - Channels: form
   - CyberSarawak Helpdesk incident report form run by the Sarawak Multimedia Authority (SMA) Cyber Security Unit under the Sarawak state government; the form includes 'Vulnerabilities Report' among the incident types. No safe-harbour or testing authorisation is stated.
 
   </details>
-- [Sabah DAVETSA](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sabah DAVETSA](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `dvsskie@sabah.gov.my`
+  - Contact: [dvsskie@sabah.gov.my](mailto:dvsskie@sabah.gov.my)
   - Languages: EN/MS
   - Domains: `exim.davetsa.sabah.gov.my`
   - Channels: email, security_txt
   - Passive findings only.
 
   </details>
-- [sgCSIRT (Sabah Government Cyber Security Incident Response Team)](https://sgcsirt.org/?view=about) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [sgCSIRT (Sabah Government Cyber Security Incident Response Team)](https://sgcsirt.org/?view=about) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `Keselamatan.JTDI@sabah.gov.my`
+  - Contact: [Keselamatan.JTDI@sabah.gov.my](mailto:Keselamatan.JTDI@sabah.gov.my)
   - Languages: EN/MS
   - Domains: `sgcsirt.org`
   - Channels: email
@@ -146,7 +143,7 @@
 
 ## Companies & platforms (8)
 
-- [Funding Societies Malaysia](https://fundingsocieties.com.my/vdp) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Funding Societies Malaysia](https://fundingsocieties.com.my/vdp) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -158,7 +155,7 @@
 
   </details>
 
-- [idataraya](https://idataraya.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [idataraya](https://idataraya.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -172,11 +169,11 @@
 
   </details>
 
-- [IntegraXor (SCADA)](https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [IntegraXor (SCADA)](https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: http://integraxor.com/support.htm
+  - [Submission](http://integraxor.com/support.htm)
   - Recognition: Swag
   - Reward: Paid bounty
   - Domains: `integraxor.com`
@@ -185,11 +182,11 @@
 
   </details>
 
-- [Lumos / SRKK](https://www.prismlumos.com/responsible-disclosure.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Lumos / SRKK](https://www.prismlumos.com/responsible-disclosure.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@srkk.com`
+  - Contact: [security@srkk.com](mailto:security@srkk.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "Not pursue civil action against you for activities that are within scope and consistent with this policy"
   - Recognition: Thank-you credit
@@ -211,7 +208,7 @@
 
   </details>
 
-- [Peripamo](https://www.peripamo.com/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Peripamo](https://www.peripamo.com/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -225,7 +222,7 @@
 
   </details>
 
-- [TVH Malaysia Responsible Disclosure](https://www.tvh.com/en-my/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [TVH Malaysia Responsible Disclosure](https://www.tvh.com/en-my/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -243,11 +240,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [U Mobile](https://www.u.com.my/en/about-us/our-company/corporate-governance/policy-statement-on-anti-corruption-policy1) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [U Mobile](https://www.u.com.my/en/about-us/our-company/corporate-governance/policy-statement-on-anti-corruption-policy1) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `Bugreport@u.com.my`
+  - Contact: [Bugreport@u.com.my](mailto:Bugreport@u.com.my)
   - Languages: EN
   - Domains: `u.com.my`
   - Channels: email
@@ -262,24 +259,24 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [UMCert (University of Malaya) ICT security incident reporting](https://it.um.edu.my/how-to-report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UMCert (University of Malaya) ICT security incident reporting](https://it.um.edu.my/how-to-report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ictsecurity@um.edu.my`
+  - Contact: [ictsecurity@um.edu.my](mailto:ictsecurity@um.edu.my)
   - Languages: EN
   - Domains: `um.edu.my`
   - Channels: email
   - UMCert reporting channel from University of Malaya's Department of Digital Technology: ICT security incidents must be reported by email to ictsecurity@um.edu.my with details of the incident. No VDP, reward or safe-harbour statement.
 
   </details>
-- [Universiti Teknologi Malaysia security.txt](https://www.utm.my) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universiti Teknologi Malaysia security.txt](https://www.utm.my) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `webmaster@utm.my`
-  - Submission: https://www.utm.my/.well-known/security.txt
-  - security.txt: https://www.utm.my/.well-known/security.txt
+  - Contact: [webmaster@utm.my](mailto:webmaster@utm.my)
+  - [Submission](https://www.utm.my/.well-known/security.txt)
+  - [security.txt](https://www.utm.my/.well-known/security.txt)
   - Languages: EN
   - Domains: `utm.my`
   - Channels: security_txt

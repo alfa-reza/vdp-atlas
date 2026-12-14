@@ -1,33 +1,31 @@
 # Dominican Republic
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Dominican-Republic.md)
 
-**5 active VDPs/bounties** · **0 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4)
+**5 active VDPs/bounties** · **0 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> Leaderboard
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (1)
 
-- [CNCS/CSIRT-RD VDP](https://divulgacionresponsable.cncs.gob.do/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [CNCS/CSIRT-RD VDP](https://divulgacionresponsable.cncs.gob.do/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `seguridad@csirt.gob.do`
+  - Contact: [seguridad@csirt.gob.do](mailto:seguridad@csirt.gob.do)
   - Safe harbor: Partial
   - Languages: ES
   - Domains: `divulgacionresponsable.cncs.gob.do`
@@ -38,12 +36,12 @@
 
 ## Companies & platforms (4)
 
-- [BCTech SRL](https://bctech.com.do/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [BCTech SRL](https://bctech.com.do/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `informacion@bctech.com.do`
-  - security.txt: https://bctech.com.do/.well-known/security.txt
+  - Contact: [informacion@bctech.com.do](mailto:informacion@bctech.com.do)
+  - [security.txt](https://bctech.com.do/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "No emprender acciones legales contra investigadores que actúen de buena fe y conforme a esta política."
   - Recognition: Thank-you credit
@@ -54,12 +52,12 @@
 
   </details>
 
-- [Cybersecurity Blue & Red Team (CBRT)](https://cbrt.com.do/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Cybersecurity Blue & Red Team (CBRT)](https://cbrt.com.do/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cve@cbrt.com.do`
-  - PGP: https://cbrt.com.do/.well-known/cbrt-cve-pgp.txt
+  - Contact: [cve@cbrt.com.do](mailto:cve@cbrt.com.do)
+  - [PGP](https://cbrt.com.do/.well-known/cbrt-cve-pgp.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Si usted actúa de buena fe y cumple con esta Política, CBRT considerará su investigación como autorizada y no iniciará acciones legales en su contra por sus actividades de prueba en activos propiedad de CBRT."
   - Recognition: Discretionary recognition
@@ -70,11 +68,11 @@
 
   </details>
 
-- [Neural Technology Solutions, SRL](https://www.neural.com.do/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Neural Technology Solutions, SRL](https://www.neural.com.do/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `contact@neural.com.do`
+  - Contact: [contact@neural.com.do](mailto:contact@neural.com.do)
   - Safe harbor: Explicit
   - Safe harbor quote: "consider your research to be authorised, and not initiate or support legal action against you in relation to it"
   - Recognition: Thank-you credit
@@ -85,7 +83,7 @@
 
   </details>
 
-- [VDP.DO](https://docs.vdp.do/platform/concepts/what-is-vdp-do) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [VDP.DO](https://docs.vdp.do/platform/concepts/what-is-vdp-do) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 

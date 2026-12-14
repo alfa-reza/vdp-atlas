@@ -1,23 +1,19 @@
 # Kolombia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Colombia.md)
 
-**2 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (2)](#universitas--institusi-2)
+**2 VDP & bounty aktif** · **6 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +24,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ColCERT](https://www.colcert.gov.co/800/articles-282135_Infografia_Procedimiento_Gestion_de_Incidentes_de_Seguridad_Digital_COLCERT_V2.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ColCERT](https://www.colcert.gov.co/800/articles-282135_Infografia_Procedimiento_Gestion_de_Incidentes_de_Seguridad_Digital_COLCERT_V2.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contacto@colcert.gov.co`
+  - Kontak: [contacto@colcert.gov.co](mailto:contacto@colcert.gov.co)
   - Bahasa: ES
   - Domain: `colcert.gov.co`
   - Kanal: email
@@ -47,7 +43,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Bogotá CSIRT Distrital](https://tic.bogota.gov.co/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bogotá CSIRT Distrital](https://tic.bogota.gov.co/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -60,13 +56,13 @@
 
 ## Perusahaan & platform (4)
 
-- [Starkapital](https://starkapital.com) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Starkapital](https://starkapital.com) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@starkapital.com`
-  - Kebijakan: https://starkapital.com/legal/divulgacion-de-vulnerabilidades/
-  - security.txt: https://starkapital.com/.well-known/security.txt
+  - Kontak: [security@starkapital.com](mailto:security@starkapital.com)
+  - [Kebijakan](https://starkapital.com/legal/divulgacion-de-vulnerabilidades/)
+  - [security.txt](https://starkapital.com/.well-known/security.txt)
   - Safe harbor: Parsial
   - Kutipan safe harbor: "Starkapital no iniciará acciones legales contra quien reporte una vulnerabilidad de buena fe y dentro de estas reglas"
   - Pengakuan: Ucapan terima kasih
@@ -77,7 +73,7 @@
 
   </details>
 
-- [ZATO I.A SAS](https://zatoautopilotbot.com/security.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [ZATO I.A SAS](https://zatoautopilotbot.com/security.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -96,20 +92,20 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSIRT LumaCloud (Grupo Luma)](https://lumacloud.co/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CSIRT LumaCloud (Grupo Luma)](https://lumacloud.co/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@lumacloud.co`
-  - Kebijakan: https://lumacloud.co/csirt/rfc-2350
-  - Pengajuan: https://forms.zohopublic.com/lumasas/form/ReportarIncidente/formperma/nc_7REjF1UvcGo_QcqOH9F7lkXiFMCh0vkoxn1BRN6k
+  - Kontak: [csirt@lumacloud.co](mailto:csirt@lumacloud.co)
+  - [Kebijakan](https://lumacloud.co/csirt/rfc-2350)
+  - [Pengajuan](https://forms.zohopublic.com/lumasas/form/ReportarIncidente/formperma/nc_7REjF1UvcGo_QcqOH9F7lkXiFMCh0vkoxn1BRN6k)
   - Bahasa: ES/EN
   - Domain: `lumacloud.co`
   - Kanal: form, email, cert
   - Penyedia keamanan siber dan cloud Kolombia di Bogota yang mengoperasikan CSIRT dengan kebijakan RFC 2350. Insiden atau kerentanan dapat dilaporkan melalui formulir Zoho publik atau csirt@lumacloud.co, 24/7; halaman menyebutkan tidak perlu menjadi pelanggan bila urgensinya menuntut. Tidak ada pernyataan safe harbor atau hadiah.
 
   </details>
-- [SkyFall IT Security](https://www.skyfallitsecurity.com.co/reporte-vulnerabilidades) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SkyFall IT Security](https://www.skyfallitsecurity.com.co/reporte-vulnerabilidades) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -127,7 +123,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [UNAD CSIRT Académico (Universidad Nacional Abierta y a Distancia)](https://selloeditorial.unad.edu.co/images/Documentos/ciberseguridad/Vulnerabilidades-Ciberseguridad.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UNAD CSIRT Académico (Universidad Nacional Abierta y a Distancia)](https://selloeditorial.unad.edu.co/images/Documentos/ciberseguridad/Vulnerabilidades-Ciberseguridad.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -137,12 +133,12 @@
   - Panduan "Gestión de Vulnerabilidades de Ciberseguridad" v1.0 (17/06/2024). Menjelaskan deteksi/pelaporan oleh pengguna, pembuatan tiket, komunikasi ke pemilik aset, dan validasi perbaikan. Web: https://csirt.unad.edu.co. Tidak ada safe harbor, hadiah, atau pengakuan publik.
 
   </details>
-- [Universidad Mariana](https://www.umariana.edu.co/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universidad Mariana](https://www.umariana.edu.co/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `seguridad@umariana.edu.co`
-  - security.txt: https://www.umariana.edu.co/.well-known/security.txt
+  - Kontak: [seguridad@umariana.edu.co](mailto:seguridad@umariana.edu.co)
+  - [security.txt](https://www.umariana.edu.co/.well-known/security.txt)
   - Bahasa: ES
   - Domain: `umariana.edu.co`
   - Kanal: email, security_txt

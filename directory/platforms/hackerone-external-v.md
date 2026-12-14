@@ -1,32 +1,15 @@
 # HackerOne (External Directory): V (122)
 
-[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
+[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
 > **122 external directory references** collected automatically from HackerOne (last synced `2026-12-12`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
-
-<details>
-<summary><strong>Icon legend</strong></summary>
-
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
-
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
-
-</details>
 
 - [V&D](https://hackerone.com/v_d)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vd.nl
+  - [Website](http://www.vd.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -34,14 +17,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vacatia.com
+  - [Website](http://vacatia.com)
 
   </details>
 - [Vagalume](https://hackerone.com/vagalume)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vagalume.com.br
+  - [Website](http://vagalume.com.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -49,7 +32,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vaimo.dk
+  - [Website](http://vaimo.dk)
   - Country: DK (inferred by scraper, unverified)
 
   </details>
@@ -57,7 +40,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vakantieveilingen.nl
+  - [Website](http://vakantieveilingen.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -65,7 +48,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vakifbank.com.tr
+  - [Website](http://vakifbank.com.tr)
   - Country: TR (inferred by scraper, unverified)
 
   </details>
@@ -73,35 +56,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vale.com
+  - [Website](http://www.vale.com)
 
   </details>
 - [Valeant Pharmaceuticals International](https://hackerone.com/valeantpharmaceuticals)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://valeant.com
+  - [Website](http://valeant.com)
 
   </details>
 - [Valeo](https://hackerone.com/valeogroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.valeo.com
+  - [Website](http://www.valeo.com)
 
   </details>
 - [Valero Energy Corporation](https://hackerone.com/valeroenergy)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://Valero.com
+  - [Website](http://Valero.com)
 
   </details>
 - [Valiant Bank AG](https://hackerone.com/valiantbankag)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://valiant.ch
+  - [Website](http://valiant.ch)
   - Country: CH (inferred by scraper, unverified)
 
   </details>
@@ -109,14 +92,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://thebridgeatvalley.com
+  - [Website](http://thebridgeatvalley.com)
 
   </details>
 - [Vallourec](https://hackerone.com/vallourec)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vallourec.fr
+  - [Website](http://vallourec.fr)
   - Country: FR (inferred by scraper, unverified)
 
   </details>
@@ -124,7 +107,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.valor.com.br
+  - [Website](http://www.valor.com.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -132,101 +115,101 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vanke.com
+  - [Website](http://vanke.com)
 
   </details>
 - [Vans](https://hackerone.com/vans)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.vans.com/
+  - [Website](https://www.vans.com/)
 
   </details>
 - [Varian Medical Systems](https://hackerone.com/varianmedsys)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.varian.com
+  - [Website](http://www.varian.com)
 
   </details>
 - [Vatan Computer](https://hackerone.com/vatan_computer)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vatanbilgisayar.com
+  - [Website](http://vatanbilgisayar.com)
 
   </details>
 - [VCE](https://hackerone.com/vce)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vce.com
-  - Policy: http://www.vce.com/products/foundations/security/response-center
-  - Disclosure / contact: http://www.vce.com/products/foundations/security/response-center
-  - Contact: `security-alerts@vce.com`
+  - [Website](http://vce.com)
+  - [Policy](http://www.vce.com/products/foundations/security/response-center)
+  - [Disclosure / contact](http://www.vce.com/products/foundations/security/response-center)
+  - Contact: [security-alerts@vce.com](mailto:security-alerts@vce.com)
 
   </details>
 - [VDP Hyundai Motor America and Genesis Motor America](https://hackerone.com/hyundai-genesis)
   <details>
   <summary>Additional information</summary>
 
-  - Disclosure / contact: https://hackerone.com/f078122d-21c7-4cbd-897d-eb3afe993c63/embedded_submissions/new
+  - [Disclosure / contact](https://hackerone.com/f078122d-21c7-4cbd-897d-eb3afe993c63/embedded_submissions/new)
 
   </details>
 - [Vedanta Resources Plc](https://hackerone.com/anilagarwalved)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vedantaresources.com
+  - [Website](http://www.vedantaresources.com)
 
   </details>
 - [Veeam Software](https://hackerone.com/veeam-software)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.veeam.com/
+  - [Website](https://www.veeam.com/)
 
   </details>
 - [vemale.com](https://hackerone.com/vemale_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vemale.com
+  - [Website](http://vemale.com)
 
   </details>
 - [Vend_legacy](https://hackerone.com/vend_legacy)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vendhq.com
+  - [Website](http://www.vendhq.com)
 
   </details>
 - [VendorRisk](https://hackerone.com/vendorrisk)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vendorrisk.com
+  - [Website](http://vendorrisk.com)
 
   </details>
 - [Venetian Las Vegas](https://hackerone.com/venetian_las_vegas)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://venetian.com
+  - [Website](http://venetian.com)
 
   </details>
 - [Ventas](https://hackerone.com/ventasreit)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ventasreit.com
+  - [Website](http://ventasreit.com)
 
   </details>
 - [Ventiro AB](https://hackerone.com/ventiro_ab)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ventiro.se
+  - [Website](http://ventiro.se)
   - Country: SE (inferred by scraper, unverified)
 
   </details>
@@ -234,7 +217,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://veolia.com
+  - [Website](http://veolia.com)
 
   </details>
 - [Veracode](https://hackerone.com/veracode_da)
@@ -242,7 +225,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://verbund.at
+  - [Website](http://verbund.at)
   - Country: AT (inferred by scraper, unverified)
 
   </details>
@@ -250,38 +233,38 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://veridu.com
-  - Policy: https://veridu.com/wiki/Security_Procedures
-  - Disclosure / contact: https://veridu.com/wiki/Security_Procedures
-  - Contact: `security@veridu.com`
+  - [Website](http://veridu.com)
+  - [Policy](https://veridu.com/wiki/Security_Procedures)
+  - [Disclosure / contact](https://veridu.com/wiki/Security_Procedures)
+  - Contact: [security@veridu.com](mailto:security@veridu.com)
 
   </details>
 - [Veris Industries](https://hackerone.com/veris_industries)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://veris.com
+  - [Website](http://veris.com)
 
   </details>
 - [VeriSign](https://hackerone.com/guardent)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://verisign.com
+  - [Website](http://verisign.com)
 
   </details>
 - [Verisk Analytics](https://hackerone.com/verisk)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://verisk.com
+  - [Website](http://verisk.com)
 
   </details>
 - [Veritrans](https://hackerone.com/veritrans-1)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://veritrans.co.id
+  - [Website](http://veritrans.co.id)
   - Country: ID (inferred by scraper, unverified)
 
   </details>
@@ -289,138 +272,138 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.verizonwireless.com
+  - [Website](http://www.verizonwireless.com)
 
   </details>
 - [Vermont Electric Power Company](https://hackerone.com/vermont_electric_power_co)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://velco.com
+  - [Website](http://velco.com)
 
   </details>
 - [Vernier](https://hackerone.com/vernier)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vernier.com
+  - [Website](http://vernier.com)
 
   </details>
 - [Verside](https://hackerone.com/verside)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://verside.com
+  - [Website](http://verside.com)
 
   </details>
 - [Vertex Pharmaceuticals](https://hackerone.com/vertexpharma)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vrtx.com
+  - [Website](http://www.vrtx.com)
 
   </details>
 - [Vertiv](https://hackerone.com/vertiv)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.vertiv.com/en-us/
-  - Policy: https://www.vertiv.com/en-us/support/security-support-center/#/tab-report-a-security-concern
-  - Contact: `product.vulnerability@vertiv.com`
+  - [Website](https://www.vertiv.com/en-us/)
+  - [Policy](https://www.vertiv.com/en-us/support/security-support-center/#/tab-report-a-security-concern)
+  - Contact: [product.vulnerability@vertiv.com](mailto:product.vulnerability@vertiv.com)
 
   </details>
 - [Vessel](https://hackerone.com/vessel-4)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://Vessel.com
+  - [Website](http://Vessel.com)
 
   </details>
 - [Vestas](https://hackerone.com/vestas)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vestas.com
+  - [Website](http://www.vestas.com)
 
   </details>
 - [Veterans Affairs](https://hackerone.com/veterans_affairs)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.va.gov
+  - [Website](http://www.va.gov)
 
   </details>
 - [VH1](https://hackerone.com/vh1)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vh1.com
+  - [Website](http://vh1.com)
 
   </details>
 - [Via.com](https://hackerone.com/via_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.via.com/
+  - [Website](http://www.via.com/)
 
   </details>
 - [Viacom](https://hackerone.com/viacom)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.viacom.com
+  - [Website](http://www.viacom.com)
 
   </details>
 - [Viadeo  / APVO](https://hackerone.com/viadeo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.viadeo.com
-  - Policy: http://www.viadeo.com/aide/security/
-  - Disclosure / contact: http://www.viadeo.com/aide/security/
-  - Contact: `security@viadeo.com`
+  - [Website](http://www.viadeo.com)
+  - [Policy](http://www.viadeo.com/aide/security/)
+  - [Disclosure / contact](http://www.viadeo.com/aide/security/)
+  - Contact: [security@viadeo.com](mailto:security@viadeo.com)
 
   </details>
 - [Viator](https://hackerone.com/viator)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://viator.com
+  - [Website](http://viator.com)
 
   </details>
 - [Vibe](https://hackerone.com/vibe)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vibe.com
+  - [Website](http://www.vibe.com)
 
   </details>
 - [VictorOps](https://hackerone.com/victorops)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://victorops.com
+  - [Website](http://victorops.com)
 
   </details>
 - [VidAngel](https://hackerone.com/vidangel-2)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vidangel.com
+  - [Website](http://vidangel.com)
 
   </details>
 - [video2brain](https://hackerone.com/video2brain)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://video2brain.com
+  - [Website](http://video2brain.com)
 
   </details>
 - [VideoLAN](https://hackerone.com/videolan)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://videolan.org/vlc/
+  - [Website](http://videolan.org/vlc/)
 
   </details>
 - [VideoShow](https://hackerone.com/videoshow)
@@ -428,21 +411,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vidspoke.com
+  - [Website](http://vidspoke.com)
 
   </details>
 - [Vienna Insurance Group](https://hackerone.com/viennainsurancegroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vig.com
+  - [Website](http://www.vig.com)
 
   </details>
 - [VietinBank](https://hackerone.com/vietinbank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vietinbank.vn
+  - [Website](http://vietinbank.vn)
   - Country: VN (inferred by scraper, unverified)
 
   </details>
@@ -450,7 +433,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vietteltelecom.vn/
+  - [Website](http://vietteltelecom.vn/)
   - Country: VN (inferred by scraper, unverified)
 
   </details>
@@ -458,7 +441,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://viettelidc.com.vn
+  - [Website](http://viettelidc.com.vn)
   - Country: VN (inferred by scraper, unverified)
 
   </details>
@@ -466,49 +449,49 @@
   <details>
   <summary>Additional information</summary>
 
-  - Disclosure / contact: https://www1.villanova.edu/university/unit/security-txt-form.html
+  - [Disclosure / contact](https://www1.villanova.edu/university/unit/security-txt-form.html)
 
   </details>
 - [Villascom](https://hackerone.com/villascom)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://villas.com
+  - [Website](http://villas.com)
 
   </details>
 - [VimpelCom](https://hackerone.com/129897907125406)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vimpelcom.com
+  - [Website](http://vimpelcom.com)
 
   </details>
 - [vinays dairy](https://hackerone.com/vinays-dairy)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://lol.com
+  - [Website](http://lol.com)
 
   </details>
 - [VINCI](https://hackerone.com/vinci)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vinci.com
+  - [Website](http://www.vinci.com)
 
   </details>
 - [VineMarket.com](https://hackerone.com/vinemarket_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vinemarket.com
+  - [Website](http://vinemarket.com)
 
   </details>
 - [VIP Internet](https://hackerone.com/vip_internet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vip.nl
+  - [Website](http://vip.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -516,7 +499,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.virgilio.it/
+  - [Website](http://www.virgilio.it/)
   - Country: IT (inferred by scraper, unverified)
 
   </details>
@@ -524,21 +507,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.virgin.com
+  - [Website](http://www.virgin.com)
 
   </details>
 - [Virgin America](https://hackerone.com/virgin-america)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://virginamerica.com
+  - [Website](http://virginamerica.com)
 
   </details>
 - [Virgin Australia](https://hackerone.com/virgin_australia)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.virginaustralia.com
+  - [Website](http://www.virginaustralia.com)
 
   </details>
 - [Virgin Mobile](https://hackerone.com/virgin-mobile)
@@ -546,7 +529,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ilmessaggero.it
+  - [Website](http://ilmessaggero.it)
   - Country: IT (inferred by scraper, unverified)
 
   </details>
@@ -554,42 +537,42 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.virtualtourist.com
+  - [Website](https://www.virtualtourist.com)
 
   </details>
 - [Visicom Media](https://hackerone.com/visicom_media)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vmn.net
+  - [Website](http://vmn.net)
 
   </details>
 - [visp.net](https://hackerone.com/visp_net)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://visp.net
+  - [Website](http://visp.net)
 
   </details>
 - [Visteon Corporation](https://hackerone.com/visteon)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://visteon.com
+  - [Website](http://visteon.com)
 
   </details>
 - [Vita-ly](https://hackerone.com/vita-ly)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ly.com
+  - [Website](http://ly.com)
 
   </details>
 - [Vitens](https://hackerone.com/vitens)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vitens.nl
+  - [Website](http://vitens.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -597,7 +580,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vivaeventos.com.br
+  - [Website](http://vivaeventos.com.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -605,35 +588,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vivaldi.com
+  - [Website](http://www.vivaldi.com)
 
   </details>
 - [Vivendi](https://hackerone.com/webradiovivoice)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vivendi.com
+  - [Website](http://www.vivendi.com)
 
   </details>
 - [Vivino](https://hackerone.com/vivino)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vivino.com/
+  - [Website](http://www.vivino.com/)
 
   </details>
 - [VIYET](https://hackerone.com/viyet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://viyet.com
+  - [Website](https://viyet.com)
 
   </details>
 - [VK Confectionary](https://hackerone.com/vk_confectionary)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vk.ru
+  - [Website](http://vk.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -642,37 +625,37 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vmturbo.com/
+  - [Website](http://vmturbo.com/)
 
   </details>
 - [VMWare](https://hackerone.com/vmware)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vmware.com
-  - Policy: https://www.vmware.com/support/policies/security_response
-  - Contact: `security@vmware.com`
+  - [Website](http://www.vmware.com)
+  - [Policy](https://www.vmware.com/support/policies/security_response)
+  - Contact: [security@vmware.com](mailto:security@vmware.com)
 
   </details>
 - [VnExpress](https://hackerone.com/vnexpress)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vnexpress.net
+  - [Website](http://vnexpress.net)
 
   </details>
 - [VocaLink](https://hackerone.com/vocalink)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vocalink.com/
+  - [Website](http://www.vocalink.com/)
 
   </details>
 - [Vodacom](https://hackerone.com/vodacom-old)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vodacom.co.za/
+  - [Website](http://www.vodacom.co.za/)
   - Country: ZA (inferred by scraper, unverified)
 
   </details>
@@ -680,9 +663,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vodafone.nl
-  - Policy: https://www.vodafone.nl/over-deze-website/privacy-en-disclaimer/beveiligingslek-melden.shtml
-  - Disclosure / contact: https://www.vodafone.nl/over-deze-website/privacy-en-disclaimer/beveiligingslek-melden.shtml
+  - [Website](http://vodafone.nl)
+  - [Policy](https://www.vodafone.nl/over-deze-website/privacy-en-disclaimer/beveiligingslek-melden.shtml)
+  - [Disclosure / contact](https://www.vodafone.nl/over-deze-website/privacy-en-disclaimer/beveiligingslek-melden.shtml)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -690,7 +673,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vodafone.com.eg
+  - [Website](http://www.vodafone.com.eg)
   - Country: EG (inferred by scraper, unverified)
 
   </details>
@@ -698,28 +681,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://google.com
+  - [Website](https://google.com)
 
   </details>
 - [voestalpine AG](https://hackerone.com/voestalpineeng)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.voestalpine.com
+  - [Website](http://www.voestalpine.com)
 
   </details>
 - [Vogue](https://hackerone.com/vogue)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vogue.com
+  - [Website](http://www.vogue.com)
 
   </details>
 - [Volkswagen Golf GTi](https://hackerone.com/volkswagen_golf_gti)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://volkswagen.de
+  - [Website](http://volkswagen.de)
   - Country: DE (inferred by scraper, unverified)
 
   </details>
@@ -727,7 +710,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://Audi.in
+  - [Website](http://Audi.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -735,21 +718,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://voltdb.com
+  - [Website](http://voltdb.com)
 
   </details>
 - [Volunteers for Outdoor Arizona](https://hackerone.com/volunteers_for_outdoor_ar)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://voaz.org
+  - [Website](http://voaz.org)
 
   </details>
 - [VolunteerSpot](https://hackerone.com/volunteerspot)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://volunteerspot.com
+  - [Website](http://volunteerspot.com)
 
   </details>
 - [volvo](https://hackerone.com/volvo)
@@ -757,14 +740,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://volvogroup.com
+  - [Website](http://volvogroup.com)
 
   </details>
 - [Voodoo.com](https://hackerone.com/voodoo_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://voodoo.com
+  - [Website](http://voodoo.com)
 
   </details>
 - [Voodoo.io](https://hackerone.com/voodoo_io)
@@ -772,61 +755,61 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vopak.com
+  - [Website](http://www.vopak.com)
 
   </details>
 - [Vornado Realty Trust](https://hackerone.com/vornadorealtylp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vno.com
+  - [Website](http://www.vno.com)
 
   </details>
 - [Vox Media](https://hackerone.com/voxmedia)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://voxmedia.com
-  - Policy: http://www.voxmedia.com/security
-  - Contact: `security@voxmedia.com`
+  - [Website](http://voxmedia.com)
+  - [Policy](http://www.voxmedia.com/security)
+  - Contact: [security@voxmedia.com](mailto:security@voxmedia.com)
 
   </details>
 - [Vox Teneo](https://hackerone.com/vox_teneo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://voxteneo.com
+  - [Website](http://voxteneo.com)
 
   </details>
 - [VoxPop](https://hackerone.com/voxpop-1)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://voxpop.com
+  - [Website](http://voxpop.com)
 
   </details>
 - [Voya Financial](https://hackerone.com/voya_financial)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.voya.com
+  - [Website](http://www.voya.com)
 
   </details>
 - [Voyager Digital Holdings Inc.](https://hackerone.com/voyager_digital)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://investvoyager.com
-  - Disclosure / contact: https://forms.gle/CJhFAXxEsqNaPK7j6
+  - [Website](http://investvoyager.com)
+  - [Disclosure / contact](https://forms.gle/CJhFAXxEsqNaPK7j6)
 
   </details>
 - [Voys](https://hackerone.com/voys)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://voys.nl
-  - Policy: https://www.voys.nl/security-responsible-disclosure/
-  - Disclosure / contact: https://www.voys.nl/security-responsible-disclosure/#rd
+  - [Website](http://voys.nl)
+  - [Policy](https://www.voys.nl/security-responsible-disclosure/)
+  - [Disclosure / contact](https://www.voys.nl/security-responsible-disclosure/#rd)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -834,7 +817,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vtc.vn
+  - [Website](http://www.vtc.vn)
   - Country: VN (inferred by scraper, unverified)
 
   </details>
@@ -842,21 +825,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vtechphones.com
+  - [Website](http://www.vtechphones.com)
 
   </details>
 - [VTech Toys](https://hackerone.com/vtechtoys)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vtechkids.com
+  - [Website](http://www.vtechkids.com)
 
   </details>
 - [VTX](https://hackerone.com/vtx)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vtx.ch
+  - [Website](http://vtx.ch)
   - Country: CH (inferred by scraper, unverified)
 
   </details>
@@ -864,28 +847,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.vudu.com
+  - [Website](http://www.vudu.com)
 
   </details>
 - [Vuln Hub](https://hackerone.com/vuln_hub)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vulnhub.com
+  - [Website](http://vulnhub.com)
 
   </details>
 - [Vultr](https://hackerone.com/vultr)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://vultr.com
+  - [Website](http://vultr.com)
 
   </details>
 - [Vzryvprom Iuga Kuzbassa Ojsc](https://hackerone.com/mechelru)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://mechel.ru
+  - [Website](http://mechel.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>

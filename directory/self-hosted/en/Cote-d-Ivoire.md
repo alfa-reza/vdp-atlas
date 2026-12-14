@@ -1,23 +1,17 @@
 # Côte d'Ivoire
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Cote-d-Ivoire.md)
 
-**2 active VDPs/bounties** · **3 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4)
+**2 active VDPs/bounties** · **3 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +22,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CI-CERT / ANSSI](https://signalement.anssi.gouv.ci/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CI-CERT / ANSSI](https://signalement.anssi.gouv.ci/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert.incidents@anssi.gouv.ci`
+  - Contact: [cert.incidents@anssi.gouv.ci](mailto:cert.incidents@anssi.gouv.ci)
   - Languages: FR
   - Domains: `signalement.anssi.gouv.ci`
   - Channels: email
@@ -42,7 +36,7 @@
 
 ## Companies & platforms (4)
 
-- [CLINIK Africa Responsible Disclosure](https://clinik.africa/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [CLINIK Africa Responsible Disclosure](https://clinik.africa/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -56,7 +50,7 @@
 
   </details>
 
-- [Inopay Responsible Disclosure](https://getinopay.com/fr/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Inopay Responsible Disclosure](https://getinopay.com/fr/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -76,7 +70,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [JELOGO](https://www.jelogo.net/securite.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JELOGO](https://www.jelogo.net/securite.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -86,13 +80,13 @@
   - Ack + updates; no testing authorization stated.
 
   </details>
-- [Tabora](https://tabora.ci/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Tabora](https://tabora.ci/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@tabora.ci`
-  - Policy: https://tabora.ci/security
-  - security.txt: https://tabora.ci/.well-known/security.txt
+  - Contact: [security@tabora.ci](mailto:security@tabora.ci)
+  - [Policy](https://tabora.ci/security)
+  - [security.txt](https://tabora.ci/.well-known/security.txt)
   - Languages: FR/EN
   - Domains: `tabora.ci`
   - Channels: security_txt, email

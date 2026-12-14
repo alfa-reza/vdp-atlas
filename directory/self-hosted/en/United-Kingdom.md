@@ -1,29 +1,32 @@
 # United Kingdom
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-Kingdom.md)
 
-**91 active VDPs/bounties** · **36 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (55)](#subnational-governments-55) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**91 active VDPs/bounties** · **36 passive reporting channels** · [National government (7)](#national-government-7) · [Subnational governments (55)](#subnational-governments-55) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> Swag / token reward
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
+**Jump to letter:** [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w)
+
 ## National government (7)
 
-- [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+<a id="letter-g"></a>
+
+- [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -36,7 +39,7 @@
 
   </details>
 
-- [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -49,16 +52,20 @@
 
   </details>
 
+<a id="letter-m"></a>
+
 - [Ministry of Justice](https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity+vulnerabilitydisclosure@digital.justice.gov.uk`
+  - Contact: [cybersecurity+vulnerabilitydisclosure@digital.justice.gov.uk](mailto:cybersecurity+vulnerabilitydisclosure@digital.justice.gov.uk)
   - Domains: `mojdigital.blog.gov.uk`
   - Channels: email
   - The UK Ministry of Justice publishes a vulnerability disclosure policy through its MoJ Digital blog. Listed in diodb as partial safe harbor (unverified)
 
   </details>
+
+<a id="letter-n"></a>
 
 - [NCSC](https://www.ncsc.gov.uk/vulnerability-reporting)
   <details>
@@ -70,18 +77,22 @@
 
   </details>
 
+<a id="letter-o"></a>
+
 - [Ofwat](https://www.ofwat.gov.uk/vulnerability-disclosure-policy)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `OfwatSecurity@ofwat.gov.uk`
+  - Contact: [OfwatSecurity@ofwat.gov.uk](mailto:OfwatSecurity@ofwat.gov.uk)
   - Domains: `ofwat.gov.uk`
   - Channels: email
   - UK water regulator Ofwat. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-u"></a>
+
+- [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -99,7 +110,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NHS England VDP](https://www.england.nhs.uk/security-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [NHS England VDP](https://www.england.nhs.uk/security-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -113,11 +124,13 @@
 
 ## Subnational governments (55)
 
-- [ACE Learning - multi-academy trust](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities
+<a id="letter-a"></a>
+
+- [ACE Learning - multi-academy trust](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@ace-learning.org.uk`
+  - Contact: [security@ace-learning.org.uk](mailto:security@ace-learning.org.uk)
   - Safe harbor: Partial
   - Recognition: Thank-you credit
   - Languages: EN
@@ -127,11 +140,13 @@
 
   </details>
 
-- [Brunel University London](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+<a id="letter-b"></a>
+
+- [Brunel University London](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@brunel.ac.uk`
+  - Contact: [vulnerability@brunel.ac.uk](mailto:vulnerability@brunel.ac.uk)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `brunel.ac.uk`
@@ -140,11 +155,13 @@
 
   </details>
 
+<a id="letter-c"></a>
+
 - [Calderdale Council](https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ithelpdesk@calderdale.gov.uk`
+  - Contact: [ithelpdesk@calderdale.gov.uk](mailto:ithelpdesk@calderdale.gov.uk)
   - Languages: EN
   - Domains: `new.calderdale.gov.uk`
   - Channels: email
@@ -156,7 +173,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `clerk@christleton-pc.gov.uk`
+  - Contact: [clerk@christleton-pc.gov.uk](mailto:clerk@christleton-pc.gov.uk)
   - Languages: EN
   - Domains: `christleton-pc.gov.uk`
   - Channels: email
@@ -168,7 +185,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@coventry.gov.uk`
+  - Contact: [vulnerability@coventry.gov.uk](mailto:vulnerability@coventry.gov.uk)
   - Languages: EN
   - Domains: `coventry.gov.uk`
   - Channels: email
@@ -176,11 +193,13 @@
 
   </details>
 
+<a id="letter-d"></a>
+
 - [Dartmoor National Park Authority](https://www.dartmoor.gov.uk/about-us/terms-and-conditions/vulnerability-disclosure-policy)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `dataprotectionofficer@dartmoor.gov.uk`
+  - Contact: [dataprotectionofficer@dartmoor.gov.uk](mailto:dataprotectionofficer@dartmoor.gov.uk)
   - Languages: EN
   - Domains: `dartmoor.gov.uk`
   - Channels: email
@@ -188,7 +207,7 @@
 
   </details>
 
-- [Department of Finance Northern Ireland](https://www.finance-ni.gov.uk/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Department of Finance Northern Ireland](https://www.finance-ni.gov.uk/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -204,7 +223,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `gstt.informationsecurityteam@nhs.net`
+  - Contact: [gstt.informationsecurityteam@nhs.net](mailto:gstt.informationsecurityteam@nhs.net)
   - Languages: EN
   - Domains: `guysandstthomas.nhs.uk`
   - Channels: email
@@ -212,11 +231,13 @@
 
   </details>
 
+<a id="letter-h"></a>
+
 - [Hampshire Police & Crime Commissioner](https://www.hampshire-pcc.gov.uk/transparency/policy-and-governance/report-a-vulnerability-on-a-hampshire-pcc-domain-or-subdomain)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `opcc.comms@hampshire.police.uk`
+  - Contact: [opcc.comms@hampshire.police.uk](mailto:opcc.comms@hampshire.police.uk)
   - Languages: EN
   - Domains: `hampshire-pcc.gov.uk`
   - Channels: email
@@ -224,7 +245,7 @@
 
   </details>
 
-- [Midlothian Council](https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Midlothian Council](https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -236,7 +257,7 @@
 
   </details>
 
-- [New Forest National Park Authority](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [New Forest National Park Authority](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -252,7 +273,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@newark-sherwooddc.gov.uk`
+  - Contact: [security@newark-sherwooddc.gov.uk](mailto:security@newark-sherwooddc.gov.uk)
   - Languages: EN
   - Domains: `newark-sherwooddc.gov.uk`
   - Channels: email
@@ -260,7 +281,7 @@
 
   </details>
 
-- [NHS National Services Scotland](https://www.scot.nhs.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [NHS National Services Scotland](https://www.scot.nhs.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -274,7 +295,7 @@
 
   </details>
 
-- [North Lincolnshire Council](https://www.northlincs.gov.uk/site/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [North Lincolnshire Council](https://www.northlincs.gov.uk/site/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -297,11 +318,13 @@
 
   </details>
 
+<a id="letter-p"></a>
+
 - [Peak District National Park Authority](https://www.peakdistrict.gov.uk/vulnerability-disclosure-policy)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `reporting@peakdistrict.gov.uk`
+  - Contact: [reporting@peakdistrict.gov.uk](mailto:reporting@peakdistrict.gov.uk)
   - Languages: EN
   - Domains: `peakdistrict.gov.uk`
   - Channels: email
@@ -309,7 +332,9 @@
 
   </details>
 
-- [Scottish Government](https://www.gov.scot/publications/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+<a id="letter-s"></a>
+
+- [Scottish Government](https://www.gov.scot/publications/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -332,7 +357,7 @@
 
   </details>
 
-- [Scottish Public Pensions Agency](https://pensions.gov.scot/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Scottish Public Pensions Agency](https://pensions.gov.scot/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -345,7 +370,7 @@
 
   </details>
 
-- [Senedd / Welsh Parliament](https://senedd.wales/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Senedd / Welsh Parliament](https://senedd.wales/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -372,7 +397,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `SecOps@chi.ac.uk`
+  - Contact: [SecOps@chi.ac.uk](mailto:SecOps@chi.ac.uk)
   - Languages: EN
   - Domains: `help.chi.ac.uk`
   - Channels: email
@@ -380,11 +405,11 @@
 
   </details>
 
-- [University of Sheffield](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of Sheffield](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info-security@sheffield.ac.uk`
+  - Contact: [info-security@sheffield.ac.uk](mailto:info-security@sheffield.ac.uk)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `sheffield.ac.uk`
@@ -393,11 +418,11 @@
 
   </details>
 
-- [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@york.ac.uk`
+  - Contact: [cert@york.ac.uk](mailto:cert@york.ac.uk)
   - Safe harbor: Explicit
   - Safe harbor quote: "Promise not to take legal action against you for accessing (or attempting to access) our systems, as long as this policy is followed and you do not cause foreseeable harm."
   - Recognition: Hall of Fame
@@ -408,7 +433,9 @@
 
   </details>
 
-- [Welsh Government](https://www.gov.wales/report-vulnerability-welsh-government-system) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+<a id="letter-w"></a>
+
+- [Welsh Government](https://www.gov.wales/report-vulnerability-welsh-government-system) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -421,11 +448,11 @@
 
   </details>
 
-- [West Suffolk Council](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [West Suffolk Council](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cyber.security@westsuffolk.gov.uk`
+  - Contact: [cyber.security@westsuffolk.gov.uk](mailto:cyber.security@westsuffolk.gov.uk)
   - Safe harbor: Partial
   - Languages: EN
   - Domains: `westsuffolk.gov.uk`
@@ -439,7 +466,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Argyll and Bute Council](https://argyll-bute.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Argyll and Bute Council](https://argyll-bute.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -449,7 +476,7 @@
   - Open to international researchers. None stated (NCSC baseline); (updated 2026-12-04, expires 2027-03-04) via BigBlueDoor; Scottish island/west-coast council.
 
   </details>
-- [Barnsley Hospital NHS Foundation Trust](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Barnsley Hospital NHS Foundation Trust](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -459,19 +486,19 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline; ⚠️ health data.
 
   </details>
-- [Camden Council](https://www.camden.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Camden Council](https://www.camden.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://vulnerability-reporting.service.security.gov.uk/submit
-  - security.txt: https://www.camden.gov.uk/.well-known/security.txt
+  - [Submission](https://vulnerability-reporting.service.security.gov.uk/submit)
+  - [security.txt](https://www.camden.gov.uk/.well-known/security.txt)
   - Languages: EN
   - Domains: `camden.gov.uk`
   - Channels: security_txt
   - Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 
   </details>
-- [Causeway Coast and Glens Borough Council](https://causewaycoastandglens.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Causeway Coast and Glens Borough Council](https://causewaycoastandglens.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -481,7 +508,7 @@
   - Security.txt contact for incidental findings only.
 
   </details>
-- [City of Wolverhampton Council](https://www.wolverhampton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [City of Wolverhampton Council](https://www.wolverhampton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -491,7 +518,7 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline.
 
   </details>
-- [City of York Council](https://www.york.gov.uk/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [City of York Council](https://www.york.gov.uk/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -501,18 +528,20 @@
   - Passive reporting channel without active testing permission.
 
   </details>
-- [Derby City Council](https://www.derby.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Derby City Council](https://www.derby.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@derby.gov.uk`
+  - Contact: [security@derby.gov.uk](mailto:security@derby.gov.uk)
   - Languages: EN
   - Domains: `derby.gov.uk`
   - Channels: email, security_txt
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [Epping Forest District Council](https://www.eppingforestdc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-e"></a>
+
+- [Epping Forest District Council](https://www.eppingforestdc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -522,18 +551,18 @@
   - Open to international researchers. Via CivicUK; no written SLA.
 
   </details>
-- [Erewash Borough Council](https://www.erewash.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Erewash Borough Council](https://www.erewash.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@erewash.gov.uk`
+  - Contact: [cybersecurity@erewash.gov.uk](mailto:cybersecurity@erewash.gov.uk)
   - Languages: EN
   - Domains: `erewash.gov.uk`
   - Channels: email, security_txt
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [Essex County Council](https://www.essex.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Essex County Council](https://www.essex.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -543,60 +572,64 @@
   - Open to international researchers. None stated (NCSC baseline); security.txt via BigBlueDoor, valid to 2027-02-21; large county; relatively higher attention, still unpaid.
 
   </details>
-- [Harlow District Council](https://www.harlow.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Harlow District Council](https://www.harlow.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it.security@harlow.gov.uk`
+  - Contact: [it.security@harlow.gov.uk](mailto:it.security@harlow.gov.uk)
   - Languages: EN
   - Domains: `harlow.gov.uk`
   - Channels: email, security_txt
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [Islington Council](https://www.islington.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-i"></a>
+
+- [Islington Council](https://www.islington.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@islington.gov.uk`
+  - Contact: [cybersecurity@islington.gov.uk](mailto:cybersecurity@islington.gov.uk)
   - Languages: EN
   - Domains: `islington.gov.uk`
   - Channels: email, security_txt
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [Lancashire County Council](https://www.lancashire.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-l"></a>
+
+- [Lancashire County Council](https://www.lancashire.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://clickweb.lancashire.gov.uk/?pageid=30225&siteid=5495
-  - Submission: https://vulnerability-reporting.service.security.gov.uk/submit
-  - security.txt: https://www.lancashire.gov.uk/.well-known/security.txt
+  - [Policy](https://clickweb.lancashire.gov.uk/?pageid=30225&siteid=5495)
+  - [Submission](https://vulnerability-reporting.service.security.gov.uk/submit)
+  - [security.txt](https://www.lancashire.gov.uk/.well-known/security.txt)
   - Languages: EN
   - Domains: `lancashire.gov.uk`, `clickweb.lancashire.gov.uk`
   - Channels: security_txt
   - Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none.
 
   </details>
-- [Leicester City Council](https://www.leicester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Leicester City Council](https://www.leicester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@bigbluedoor.net`
-  - Submission: https://bigbluedoor.net/contact
-  - security.txt: https://www.leicester.gov.uk/.well-known/security.txt
+  - Contact: [security@bigbluedoor.net](mailto:security@bigbluedoor.net)
+  - [Submission](https://bigbluedoor.net/contact)
+  - [security.txt](https://www.leicester.gov.uk/.well-known/security.txt)
   - Languages: EN
   - Domains: `leicester.gov.uk`
   - Channels: email, security_txt
   - Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.
 
   </details>
-- [Manchester City Council](https://www.manchester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Manchester City Council](https://www.manchester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://www.manchester.gov.uk/.well-known/security.txt
-  - security.txt: https://www.manchester.gov.uk/.well-known/security.txt
+  - [Policy](https://www.manchester.gov.uk/.well-known/security.txt)
+  - [security.txt](https://www.manchester.gov.uk/.well-known/security.txt)
   - Safe harbor: Partial
   - Safe harbor quote: "However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy."
   - Languages: EN
@@ -605,7 +638,7 @@
   - Official vulnerability disclosure policy read directly at the security.txt path; reports ask for the affected website, IP or page, a description and benign non-destructive reproduction steps; response within 5 working days, triage aim 10 working days; monetary rewards not offered; submission uses a HackerOne embedded form linked from the self-published policy, so contact_url is null; no defined testing scope or explicit testing invitation, passive-findings channel.
 
   </details>
-- [Merton Council](https://www.merton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Merton Council](https://www.merton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -615,7 +648,7 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline.
 
   </details>
-- [National Records of Scotland](https://nrscotland.gov.uk/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [National Records of Scotland](https://nrscotland.gov.uk/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -625,7 +658,9 @@
   - Open to international researchers. None stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive.
 
   </details>
-- [Reading Borough Council](https://www.reading.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-r"></a>
+
+- [Reading Borough Council](https://www.reading.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -635,29 +670,29 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline.
 
   </details>
-- [Sheffield City Council](https://www.sheffield.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sheffield City Council](https://www.sheffield.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@sheffield.gov.uk`
+  - Contact: [security@sheffield.gov.uk](mailto:security@sheffield.gov.uk)
   - Languages: EN
   - Domains: `sheffield.gov.uk`
   - Channels: email, security_txt
   - Open to international researchers. Website via Big Blue Door; other systems security@sheffield.gov.uk; NCSC baseline.
 
   </details>
-- [Somerset Council](https://www.somerset.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Somerset Council](https://www.somerset.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@somerset.gov.uk`
+  - Contact: [cybersecurity@somerset.gov.uk](mailto:cybersecurity@somerset.gov.uk)
   - Languages: EN
   - Domains: `somerset.gov.uk`
   - Channels: email, security_txt
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [South Kesteven District Council](https://www.southkesteven.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [South Kesteven District Council](https://www.southkesteven.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -667,7 +702,7 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline.
 
   </details>
-- [South Staffordshire Council](https://www.sstaffs.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [South Staffordshire Council](https://www.sstaffs.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -677,19 +712,19 @@
   - Open to international researchers. None stated (NCSC baseline); small district council via BigBlueDoor, valid to 2027-02-18; low-competition profile.
 
   </details>
-- [Southwark Council](https://www.southwark.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Southwark Council](https://www.southwark.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://vulnerability-reporting.service.security.gov.uk/submit
-  - security.txt: https://www.southwark.gov.uk/.well-known/security.txt
+  - [Submission](https://vulnerability-reporting.service.security.gov.uk/submit)
+  - [security.txt](https://www.southwark.gov.uk/.well-known/security.txt)
   - Languages: EN
   - Domains: `southwark.gov.uk`
   - Channels: security_txt
   - Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 
   </details>
-- [UK Parliament](https://www.parliament.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UK Parliament](https://www.parliament.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -699,7 +734,9 @@
   - Open to international researchers. HackerOne form across *.parliament.uk; terms on the form; read before testing.
 
   </details>
-- [Vale of White Horse District Council](https://www.whitehorsedc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-v"></a>
+
+- [Vale of White Horse District Council](https://www.whitehorsedc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -709,18 +746,18 @@
   - Open to international researchers. Via CivicUK; no written SLA.
 
   </details>
-- [Wealden District Council](https://wealden.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Wealden District Council](https://wealden.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@wealden.gov.uk`
+  - Contact: [security@wealden.gov.uk](mailto:security@wealden.gov.uk)
   - Languages: EN
   - Domains: `wealden.gov.uk`
   - Channels: email, security_txt
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -730,7 +767,7 @@
   - Open to international researchers. None stated (NCSC baseline); verified fire service (via BigBlueDoor); security.txt lacks Expires/Last-Updated fields.
 
   </details>
-- [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -740,11 +777,11 @@
   - Open to international researchers. Via web agency Big Blue Door; NCSC baseline.
 
   </details>
-- [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cybersecurity@worcestershire.gov.uk`
+  - Contact: [cybersecurity@worcestershire.gov.uk](mailto:cybersecurity@worcestershire.gov.uk)
   - Languages: EN
   - Domains: `worcestershire.gov.uk`
   - Channels: email, security_txt
@@ -754,7 +791,7 @@
 
 ## Companies & platforms (58)
 
-- [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -770,7 +807,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `arm-security@arm.com`
+  - Contact: [arm-security@arm.com](mailto:arm-security@arm.com)
   - Domains: `developer.arm.com`
   - Channels: email
   - UK semiconductor IP company headquartered in Cambridge with a vulnerability reporting page.
@@ -781,7 +818,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `mailo:security@bbc.co.uk`
+  - Contact: [mailo:security@bbc.co.uk](mailto:mailo:security@bbc.co.uk)
   - Domains: `bbc.com`
   - Channels: email
   - UK public broadcaster headquartered in London; listed in diodb as partial safe harbor (unverified)
@@ -798,7 +835,7 @@
 
   </details>
 
-- [British Library](https://www.bl.uk/.well-known/VDP-Policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [British Library](https://www.bl.uk/.well-known/VDP-Policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -811,14 +848,14 @@
 
   </details>
 
-- [BT Group (incl. EE)](https://www.bt.com/about/contact-bt/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [BT Group (incl. EE)](https://www.bt.com/about/contact-bt/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `btcertcc@bt.com`
-  - security.txt: https://www.bt.com/.well-known/security.txt
-  - PGP: https://www.bt.com/.well-known/btcertcc_public.asc
-  - Hall of Fame: https://www.bt.com/about/contact-bt/responsible-disclosure/hall-of-fame
+  - Contact: [btcertcc@bt.com](mailto:btcertcc@bt.com)
+  - [security.txt](https://www.bt.com/.well-known/security.txt)
+  - [PGP](https://www.bt.com/.well-known/btcertcc_public.asc)
+  - [Hall of Fame](https://www.bt.com/about/contact-bt/responsible-disclosure/hall-of-fame)
   - Safe harbor: Explicit
   - Safe harbor quote: "To the extent compatible with its legal obligations, BT will not take civil action against or seek prosecution of security researchers who report any security vulnerability on a BT service or system, where the researcher has acted in good faith and in accordance with this disclosure policy."
   - Recognition: Hall of Fame
@@ -829,7 +866,7 @@
 
   </details>
 
-- [CCW - Consumer Council for Water](https://www.ccw.org.uk/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [CCW - Consumer Council for Water](https://www.ccw.org.uk/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -855,7 +892,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@childcare.co.uk`
+  - Contact: [security@childcare.co.uk](mailto:security@childcare.co.uk)
   - Domains: `childcare.co.uk`
   - Channels: email
   - UK childcare marketplace with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified)
@@ -866,7 +903,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@clamxav.com`
+  - Contact: [security@clamxav.com](mailto:security@clamxav.com)
   - Domains: `clamxav.com`
   - Channels: email
   - ClamXav is a UK macOS antivirus vendor publishing a vulnerability disclosure policy.
@@ -877,7 +914,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@claromentis.com`
+  - Contact: [security@claromentis.com](mailto:security@claromentis.com)
   - Domains: `claromentis.com`
   - Channels: email
   - Claromentis is a UK-based intranet and workplace software vendor that publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
@@ -888,7 +925,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `securitydisclosures@co-operativebank.co.uk`
+  - Contact: [securitydisclosures@co-operativebank.co.uk](mailto:securitydisclosures@co-operativebank.co.uk)
   - Domains: `co-operativebank.co.uk`
   - Channels: email
   - UK cooperative bank with a responsible security disclosure page.
@@ -899,7 +936,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@contensis.com`
+  - Contact: [security@contensis.com](mailto:security@contensis.com)
   - Languages: EN
   - Domains: `contensis.com`
   - Channels: email
@@ -907,12 +944,12 @@
 
   </details>
 
-- [Darktrace](https://www.darktrace.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Darktrace](https://www.darktrace.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability-disclosure@darktrace.com`
-  - security.txt: https://www.darktrace.com/.well-known/security.txt
+  - Contact: [vulnerability-disclosure@darktrace.com](mailto:vulnerability-disclosure@darktrace.com)
+  - [security.txt](https://www.darktrace.com/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Darktrace Limited will not engage in legal action against individuals who submit vulnerability reports through our Vulnerability Reporting Disclosure Program."
   - Recognition: Thank-you credit
@@ -927,7 +964,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@datocapital.com`
+  - Contact: [security@datocapital.com](mailto:security@datocapital.com)
   - Domains: `en.datocapital.com`
   - Channels: email
   - Dato Capital is a UK-headquartered business information provider with a security issue reporting page.
@@ -938,7 +975,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@deltatre.com`
+  - Contact: [security@deltatre.com](mailto:security@deltatre.com)
   - Domains: `deltatre.com`
   - Channels: email
   - Deltatre is a sports media technology company headquartered in London with a coordinated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -949,7 +986,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `support@dssw.co.uk`
+  - Contact: [support@dssw.co.uk](mailto:support@dssw.co.uk)
   - Domains: `dssw.co.uk`
   - Channels: email
   - Security disclosure page for the UK software developer DssW.
@@ -960,8 +997,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@easyhotel.com`
-  - security.txt: https://easyhotel.com/.well-known/security.txt
+  - Contact: [security@easyhotel.com](mailto:security@easyhotel.com)
+  - [security.txt](https://easyhotel.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `easyhotel.com`
   - Channels: email, security_txt
@@ -973,18 +1010,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@elvie.com`
+  - Contact: [security@elvie.com](mailto:security@elvie.com)
   - Domains: `elvie.com`
   - Channels: email
   - London femtech company Elvie publishes a dedicated security research and responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [EMBL-EBI](https://www.ebi.ac.uk/security/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
+- [EMBL-EBI](https://www.ebi.ac.uk/security/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@ebi.ac.uk`
+  - Contact: [csirt@ebi.ac.uk](mailto:csirt@ebi.ac.uk)
   - Safe harbor: Partial
   - Recognition: Hall of Fame
   - Languages: EN
@@ -994,11 +1031,11 @@
 
   </details>
 
-- [GameChanger360](https://gamechanger360.co.uk/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [GameChanger360](https://gamechanger360.co.uk/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@gamechanger360.co.uk`
+  - Contact: [security@gamechanger360.co.uk](mailto:security@gamechanger360.co.uk)
   - Safe harbor: Explicit
   - Safe harbor quote: "Where you act in good faith and within this policy, we will treat your research as authorised"
   - Languages: EN
@@ -1008,11 +1045,11 @@
 
   </details>
 
-- [Global](https://global.com/bug-bounty-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Global](https://global.com/bug-bounty-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@global.com`
+  - Contact: [bugbounty@global.com](mailto:bugbounty@global.com)
   - Reward: Paid bounty
   - Domains: `global.com`
   - Channels: email
@@ -1024,7 +1061,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `infosec@hermes-europe.co.uk`
+  - Contact: [infosec@hermes-europe.co.uk](mailto:infosec@hermes-europe.co.uk)
   - Domains: `myhermes.co.uk`
   - Channels: email
   - UK parcel delivery company Hermes responsible disclosure policy.
@@ -1035,14 +1072,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `technology@hindawi.com`
+  - Contact: [technology@hindawi.com](mailto:technology@hindawi.com)
   - Domains: `hindawi.com`
   - Channels: email
   - UK-based open access publisher with a responsible disclosure policy.
 
   </details>
 
-- [Historic Environment Scotland](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Historic Environment Scotland](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -1069,14 +1106,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsibledisclosure@ihg.com`
+  - Contact: [responsibledisclosure@ihg.com](mailto:responsibledisclosure@ihg.com)
   - Domains: `ihg.com`
   - Channels: email
   - IHG Hotels & Resorts is a global hotel company headquartered in the United Kingdom with a responsible disclosure page.
 
   </details>
 
-- [Imperial War Museums / IWM](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [Imperial War Museums / IWM](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1093,18 +1130,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@imperosoftware.com`
+  - Contact: [security@imperosoftware.com](mailto:security@imperosoftware.com)
   - Domains: `imperosoftware.com`
   - Channels: email
   - UK-based education software vendor with a dedicated vulnerability reporting page.
 
   </details>
 
-- [IoT Technologies](https://iottechnologies.co.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [IoT Technologies](https://iottechnologies.co.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@iottechnologies.co.uk`
+  - Contact: [security@iottechnologies.co.uk](mailto:security@iottechnologies.co.uk)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not take legal action against researchers acting in good faith under this policy."
   - Languages: EN
@@ -1114,11 +1151,13 @@
 
   </details>
 
+<a id="letter-j"></a>
+
 - [Jisc](https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@jisc.ac.uk`
+  - Contact: [vulnerability@jisc.ac.uk](mailto:vulnerability@jisc.ac.uk)
   - Domains: `jisc.ac.uk`
   - Channels: email
   - UK education and research network Jisc vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -1129,19 +1168,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@jtglobal.com`
+  - Contact: [disclosure@jtglobal.com](mailto:disclosure@jtglobal.com)
   - Domains: `business.jtglobal.com`
   - Channels: email
   - JT Group is a telecom and IoT provider with a dedicated responsible disclosure policy.
 
   </details>
 
+<a id="letter-k"></a>
+
 - [Kynekt](https://kynekt.id/legal-page/vulnerability-disclosure-policy)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@kynekt.id`
-  - Submission: https://kynekt.id/contact
+  - Contact: [security@kynekt.id](mailto:security@kynekt.id)
+  - [Submission](https://kynekt.id/contact)
   - Languages: EN/ID
   - Domains: `kynekt.id`
   - Channels: email, form
@@ -1153,7 +1194,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `itsupport@nfu.org.uk`
+  - Contact: [itsupport@nfu.org.uk](mailto:itsupport@nfu.org.uk)
   - Languages: EN
   - Domains: `nfuonline.com`
   - Channels: email
@@ -1165,7 +1206,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@news.co.uk`
+  - Contact: [responsible-disclosure@news.co.uk](mailto:responsible-disclosure@news.co.uk)
   - Domains: `news.co.uk`
   - Channels: email
   - News UK, a British media company, publishes a responsible disclosure policy for news.co.uk.
@@ -1176,8 +1217,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@noctula.org`
-  - security.txt: https://www.noctula.org/.well-known/security.txt
+  - Contact: [security@noctula.org](mailto:security@noctula.org)
+  - [security.txt](https://www.noctula.org/.well-known/security.txt)
   - Languages: EN
   - Domains: `noctula.org`
   - Channels: email, security_txt
@@ -1185,12 +1226,12 @@
 
   </details>
 
-- [Nothing](https://intl.nothing.tech/pages/vulnerability-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Nothing](https://intl.nothing.tech/pages/vulnerability-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `g_feedback@nothing.tech`
-  - Submission: https://nothing.tech/pages/contact-support
+  - Contact: [g_feedback@nothing.tech](mailto:g_feedback@nothing.tech)
+  - [Submission](https://nothing.tech/pages/contact-support)
   - Recognition: Swag
   - Reward: Paid bounty
   - Languages: EN
@@ -1204,7 +1245,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@oviva.com`
+  - Contact: [security@oviva.com](mailto:security@oviva.com)
   - Domains: `oviva.com`
   - Channels: email
   - UK digital health company with a dedicated security page on its UK site.
@@ -1215,7 +1256,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ResponsibleDisclosure@Pentair.com`
+  - Contact: [ResponsibleDisclosure@Pentair.com](mailto:ResponsibleDisclosure@Pentair.com)
   - Domains: `pentair.com`
   - Channels: email
   - Pentair is a UK-headquartered water treatment company with a responsible disclosure page. Listed in diodb as full safe harbor (unverified)
@@ -1226,19 +1267,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pitchero.com`
+  - Contact: [security@pitchero.com](mailto:security@pitchero.com)
   - Domains: `pitchero.com`
   - Channels: email
   - UK sports club management platform with a public security policy. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Quarterwise](https://quarterwise.co.uk/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-q"></a>
+
+- [Quarterwise](https://quarterwise.co.uk/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@quarterwise.co.uk`
-  - Submission: https://quarterwise.co.uk/security/report
+  - Contact: [security@quarterwise.co.uk](mailto:security@quarterwise.co.uk)
+  - [Submission](https://quarterwise.co.uk/security/report)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you make a good-faith effort to follow these rules, we will treat your research as authorised. We will not pursue or support legal action against you for it"
   - Recognition: Thank-you credit
@@ -1265,7 +1308,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security.disclosures@rbs.co.uk`
+  - Contact: [security.disclosures@rbs.co.uk](mailto:security.disclosures@rbs.co.uk)
   - Domains: `personal.rbs.co.uk`
   - Channels: email
   - Royal Bank of Scotland, a UK bank, publishes a responsible disclosure policy through its security centre.
@@ -1276,7 +1319,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@shell.com`
+  - Contact: [cert@shell.com](mailto:cert@shell.com)
   - Domains: `shell.com`
   - Channels: email
   - Multinational energy company headquartered in the United Kingdom with a responsible disclosure policy.
@@ -1287,20 +1330,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugreports@simplybusiness.co.uk`
+  - Contact: [bugreports@simplybusiness.co.uk](mailto:bugreports@simplybusiness.co.uk)
   - Domains: `simplybusiness.com`
   - Channels: email
   - UK-based small business insurance provider with a responsible disclosure page.
 
   </details>
 
-- [Smart Communications (SmartComms SC Limited)](https://www.smartcommunications.com/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Smart Communications (SmartComms SC Limited)](https://www.smartcommunications.com/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security_disclosures@smartcommunications.com`
-  - Policy: https://www.smartcommunications.com/smart-communications-security-vulnerability-disclosure-policy/
-  - security.txt: https://www.smartcommunications.com/.well-known/security.txt
+  - Contact: [security_disclosures@smartcommunications.com](mailto:security_disclosures@smartcommunications.com)
+  - [Policy](https://www.smartcommunications.com/smart-communications-security-vulnerability-disclosure-policy/)
+  - [security.txt](https://www.smartcommunications.com/.well-known/security.txt)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `smartcommunications.com`
@@ -1323,7 +1366,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@starlingbank.com`
+  - Contact: [disclosure@starlingbank.com](mailto:disclosure@starlingbank.com)
   - Domains: `starlingbank.com`
   - Channels: email
   - UK digital bank publishing a dedicated vulnerability disclosure page.
@@ -1334,18 +1377,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@surevine.com`
+  - Contact: [security@surevine.com](mailto:security@surevine.com)
   - Domains: `surevine.com`
   - Channels: email
   - UK secure collaboration software company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [swiftRMS](https://swiftrms.co.uk/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [swiftRMS](https://swiftrms.co.uk/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@swiftrms.co.uk`
+  - Contact: [security@swiftrms.co.uk](mailto:security@swiftrms.co.uk)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not pursue or support legal action against you for good-faith research that follows this policy."
   - Recognition: Thank-you credit
@@ -1356,11 +1399,13 @@
 
   </details>
 
-- [Tesco Insurance](https://www.tescoinsurance.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-t"></a>
+
+- [Tesco Insurance](https://www.tescoinsurance.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `SecurityDisclosure@tescoims.com`
+  - Contact: [SecurityDisclosure@tescoims.com](mailto:SecurityDisclosure@tescoims.com)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not initiate or support legal action against you for accidental, good-faith violations of this policy, applicable anti-hacking, or anti-technology control circumvention laws if you have not caused harm to Tesco Insurance or its customers."
   - Languages: EN
@@ -1374,15 +1419,15 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `securitybugs@thehutgroup.com`
-  - PGP: https://www.thg.com/pgp-key.asc
+  - Contact: [securitybugs@thehutgroup.com](mailto:securitybugs@thehutgroup.com)
+  - [PGP](https://www.thg.com/pgp-key.asc)
   - Domains: `thg.com`
   - Channels: email
   - British e-commerce group headquartered in Manchester with a bounty page and PGP key.
 
   </details>
 
-- [The National Archives](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [The National Archives](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1399,14 +1444,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@national-lottery.co.uk`
+  - Contact: [security@national-lottery.co.uk](mailto:security@national-lottery.co.uk)
   - Domains: `national-lottery.co.uk`
   - Channels: email
   - UK National Lottery operator with a security page.
 
   </details>
 
-- [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
+- [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1424,32 +1469,32 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability.disclosure@coop.co.uk`
-  - security.txt: https://www.coop.co.uk/.well-known/security.txt
+  - Contact: [vulnerability.disclosure@coop.co.uk](mailto:vulnerability.disclosure@coop.co.uk)
+  - [security.txt](https://www.coop.co.uk/.well-known/security.txt)
   - Languages: EN
   - Domains: `coop.co.uk`
   - Channels: email, security_txt
   - Policy states the Co-op does not operate a bug bounty or reward programme and is unable to offer recognition or rewards; reports go to vulnerability.disclosure@coop.co.uk (also in security.txt)
 
   </details>
-- [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `reports.vulnerability@deliveroo.com`
-  - Submission: https://security-report.deliveroo.net/vulnerability-report
-  - PGP: https://security-report.deliveroo.net/.well-known/public-key.asc
+  - Contact: [reports.vulnerability@deliveroo.com](mailto:reports.vulnerability@deliveroo.com)
+  - [Submission](https://security-report.deliveroo.net/vulnerability-report)
+  - [PGP](https://security-report.deliveroo.net/.well-known/public-key.asc)
   - Languages: EN
   - Domains: `deliveroo.co.uk`, `deliveroo.com`
   - Channels: email, form, security_txt
   - Deliveroo publishes a live security.txt (read 2026-12-09) listing reports.vulnerability@deliveroo.com and a PGP key on security-report.deliveroo.net; no public policy page was reachable, so safe harbor and rewards are unknown.
 
   </details>
-- [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1463,11 +1508,11 @@
 
 ## Universities & institutions (6)
 
-- [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@bournemouth.ac.uk`
+  - Contact: [cert@bournemouth.ac.uk](mailto:cert@bournemouth.ac.uk)
   - Recognition: Hall of Fame
   - Languages: EN
   - Domains: `cert.bournemouth.ac.uk`
@@ -1480,9 +1525,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `ISHelp@hw.ac.uk`
-  - Policy: https://www.hw.ac.uk/vulnerability-reporting
-  - security.txt: https://hw.ac.uk/.well-known/security.txt
+  - Contact: [ISHelp@hw.ac.uk](mailto:ISHelp@hw.ac.uk)
+  - [Policy](https://www.hw.ac.uk/vulnerability-reporting)
+  - [security.txt](https://hw.ac.uk/.well-known/security.txt)
   - Languages: EN
   - Domains: `hw.ac.uk`
   - Channels: email, security_txt
@@ -1490,14 +1535,14 @@
 
   </details>
 
-- [London Metropolitan University](https://www.londonmet.ac.uk/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [London Metropolitan University](https://www.londonmet.ac.uk/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@londonmet.ac.uk`
-  - Policy: https://www.londonmet.ac.uk/.well-known/svr.html
-  - security.txt: https://www.londonmet.ac.uk/.well-known/security.txt
-  - Hall of Fame: https://www.londonmet.ac.uk/.well-known/credits.txt
+  - Contact: [security@londonmet.ac.uk](mailto:security@londonmet.ac.uk)
+  - [Policy](https://www.londonmet.ac.uk/.well-known/svr.html)
+  - [security.txt](https://www.londonmet.ac.uk/.well-known/security.txt)
+  - [Hall of Fame](https://www.londonmet.ac.uk/.well-known/credits.txt)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `londonmet.ac.uk`, `lmu.ac.uk`
@@ -1506,7 +1551,7 @@
 
   </details>
 
-- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -1525,23 +1570,23 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [University of Edinburgh](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [University of Edinburgh](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `Vulnerability.Reporting@ed.ac.uk`
+  - Contact: [Vulnerability.Reporting@ed.ac.uk](mailto:Vulnerability.Reporting@ed.ac.uk)
   - Languages: EN
   - Domains: `ed.ac.uk`
   - Channels: email
   - Short responsible-disclosure page with an email intake; it does not state safe harbor or testing authorization.
 
   </details>
-- [University of Warwick](https://warwick.ac.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [University of Warwick](https://warwick.ac.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `CSIIRT@warwick.ac.uk`
-  - PGP: https://warwick.ac.uk/itss/war-csiirt.asc
+  - Contact: [CSIIRT@warwick.ac.uk](mailto:CSIIRT@warwick.ac.uk)
+  - [PGP](https://warwick.ac.uk/itss/war-csiirt.asc)
   - Languages: EN
   - Domains: `warwick.ac.uk`
   - Channels: email, security_txt
@@ -1556,11 +1601,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Jamieweb](https://www.jamieweb.net/contact/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Jamieweb](https://www.jamieweb.net/contact/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@jamieweb.net`
+  - Contact: [security@jamieweb.net](mailto:security@jamieweb.net)
   - Domains: `jamieweb.net`
   - Channels: email
   - Jamieweb is a personal security-focused site that offers only a contact page and security email as its disclosure channel.

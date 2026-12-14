@@ -1,39 +1,22 @@
 # HackerOne (External Directory): S (529)
 
-[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
+[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
 > **529 external directory references** collected automatically from HackerOne (last synced `2026-12-12`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
-
-<details>
-<summary><strong>Icon legend</strong></summary>
-
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
-
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
-
-</details>
 
 - [S Oil Corp](https://hackerone.com/soilcorporation)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://s-oil.com
+  - [Website](http://s-oil.com)
 
   </details>
 - [S Selim Motorcycles](https://hackerone.com/s_selim_motorcycles)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://biz.nf
+  - [Website](http://biz.nf)
 
   </details>
 - [saa](https://hackerone.com/secureerer)
@@ -41,7 +24,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://saavn.com
+  - [Website](http://saavn.com)
 
   </details>
 - [Saavn Media Pvt. Ltd.](https://hackerone.com/saavn_media)
@@ -49,7 +32,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sabanci.com.tr
+  - [Website](http://www.sabanci.com.tr)
   - Country: TR (inferred by scraper, unverified)
 
   </details>
@@ -57,22 +40,22 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sabmiller.com
+  - [Website](http://www.sabmiller.com)
 
   </details>
 - [Sada El-Balad](https://hackerone.com/sada_el-balad)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://elbaladtv.net
+  - [Website](http://elbaladtv.net)
 
   </details>
 - [Safaricom](https://hackerone.com/safaricom)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.safaricom.co.ke
-  - Contact: `bugbounty@safaricom.co.ke`
+  - [Website](http://www.safaricom.co.ke)
+  - Contact: [bugbounty@safaricom.co.ke](mailto:bugbounty@safaricom.co.ke)
   - Country: KE (inferred by scraper, unverified)
 
   </details>
@@ -80,67 +63,67 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://safecode.org
+  - [Website](http://safecode.org)
 
   </details>
 - [Safeway](https://hackerone.com/safeway)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.safeway.com
+  - [Website](http://www.safeway.com)
 
   </details>
 - [Safran](https://hackerone.com/safran)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://Safran-group.com
+  - [Website](http://Safran-group.com)
 
   </details>
 - [Sage](https://hackerone.com/sage)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://sage.com
-  - Policy: https://www.sage.com/en-gb/trust-security/
-  - Contact: `soc@sage.com`
+  - [Website](https://sage.com)
+  - [Policy](https://www.sage.com/en-gb/trust-security/)
+  - Contact: [soc@sage.com](mailto:soc@sage.com)
 
   </details>
 - [Sahab Network](https://hackerone.com/sahab_network)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sahab.net
+  - [Website](http://sahab.net)
 
   </details>
 - [sahibinden.com](https://hackerone.com/sahibinden-com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sahibinden.com/
+  - [Website](http://www.sahibinden.com/)
 
   </details>
 - [SAIC Motor](https://hackerone.com/saicmotor)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://saicmotor.com
+  - [Website](http://saicmotor.com)
 
   </details>
 - [Sails.js](https://hackerone.com/sails_js)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sailsjs.org
-  - Policy: https://github.com/balderdashy/sails-docs/blob/master/security/SAILS-SECURITY-POLICY.md
-  - Contact: `critical@treeline.io`
+  - [Website](http://sailsjs.org)
+  - [Policy](https://github.com/balderdashy/sails-docs/blob/master/security/SAILS-SECURITY-POLICY.md)
+  - Contact: [critical@treeline.io](mailto:critical@treeline.io)
 
   </details>
 - [Sainsbury's](https://hackerone.com/sainsburys)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://j-sainsbury.co.uk
+  - [Website](http://j-sainsbury.co.uk)
   - Country: GB (inferred by scraper, unverified)
 
   </details>
@@ -148,7 +131,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sainsburys.co.uk/
+  - [Website](http://www.sainsburys.co.uk/)
   - Country: GB (inferred by scraper, unverified)
 
   </details>
@@ -156,51 +139,51 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.slu.edu
+  - [Website](http://www.slu.edu)
 
   </details>
 - [Saint-Gobain](https://hackerone.com/saintgobain)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.saint-gobain.com
+  - [Website](http://www.saint-gobain.com)
 
   </details>
 - [Sakshi News](https://hackerone.com/sakshi_news)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sakshi.com
+  - [Website](http://www.sakshi.com)
 
   </details>
 - [Salesforce](https://hackerone.com/salesforce)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.salesforce.com
-  - Policy: https://www.salesforce.com/company/disclosure/
-  - Contact: `security@salesforce.com`
+  - [Website](https://www.salesforce.com)
+  - [Policy](https://www.salesforce.com/company/disclosure/)
+  - Contact: [security@salesforce.com](mailto:security@salesforce.com)
 
   </details>
 - [Salesforce VIP](https://hackerone.com/salesforce_vip)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://salesforce.com
+  - [Website](http://salesforce.com)
 
   </details>
 - [Salim Khan](https://hackerone.com/salim_khan)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://imexshipping.com
+  - [Website](http://imexshipping.com)
 
   </details>
 - [Salt Mobile](https://hackerone.com/salt_mobile)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://salt.ch
+  - [Website](http://salt.ch)
   - Country: CH (inferred by scraper, unverified)
 
   </details>
@@ -208,7 +191,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.salzgitter-ag.de
+  - [Website](http://www.salzgitter-ag.de)
   - Country: DE (inferred by scraper, unverified)
 
   </details>
@@ -216,38 +199,38 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sam.gov
+  - [Website](http://sam.gov)
 
   </details>
 - [Samantha Scott](https://hackerone.com/samantha_scott)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://newamericanagent.com
+  - [Website](http://newamericanagent.com)
 
   </details>
 - [Samba](https://hackerone.com/sambaapp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://samba.org
-  - Policy: http://www.samba.org/samba/history/security.html
-  - Disclosure / contact: http://www.samba.org/samba/history/security.html
-  - Contact: `security@samba.org`
+  - [Website](http://samba.org)
+  - [Policy](http://www.samba.org/samba/history/security.html)
+  - [Disclosure / contact](http://www.samba.org/samba/history/security.html)
+  - Contact: [security@samba.org](mailto:security@samba.org)
 
   </details>
 - [Samba Financial Group](https://hackerone.com/sambafinancialgroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.samba.com
+  - [Website](http://www.samba.com)
 
   </details>
 - [Sampo_plc](https://hackerone.com/sampoplc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sampo.com
+  - [Website](http://www.sampo.com)
 
   </details>
 - [Samsung DA](https://hackerone.com/samsung)
@@ -255,24 +238,24 @@
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://security.samsungmobile.com/rewardsProgram.smsb
-  - Contact: `mobile.security@samsung.com`
+  - [Policy](https://security.samsungmobile.com/rewardsProgram.smsb)
+  - Contact: [mobile.security@samsung.com](mailto:mobile.security@samsung.com)
 
   </details>
 - [Samsung SmartTV](https://hackerone.com/samsungsmarttv)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://samsungtvbounty.com
-  - Policy: https://samsungtvbounty.com/
-  - Disclosure / contact: https://samsungtvbounty.com/ReportBug.aspx
+  - [Website](http://samsungtvbounty.com)
+  - [Policy](https://samsungtvbounty.com/)
+  - [Disclosure / contact](https://samsungtvbounty.com/ReportBug.aspx)
 
   </details>
 - [San In Godo Bank](https://hackerone.com/gogin)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://gogin.co.jp
+  - [Website](http://gogin.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -280,14 +263,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sjsu.edu
+  - [Website](http://www.sjsu.edu)
 
   </details>
 - [San Miguel Corporation](https://hackerone.com/sanmiguelcorporation)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sanmiguel.com.ph
+  - [Website](http://www.sanmiguel.com.ph)
   - Country: PH (inferred by scraper, unverified)
 
   </details>
@@ -295,21 +278,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sandvik.com
+  - [Website](http://www.sandvik.com)
 
   </details>
 - [Sang Bui](https://hackerone.com/sang_bui)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sangbui.com
+  - [Website](http://sangbui.com)
 
   </details>
 - [Sanlam](https://hackerone.com/sanlam)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sanlam.co.za
+  - [Website](http://sanlam.co.za)
   - Country: ZA (inferred by scraper, unverified)
 
   </details>
@@ -317,51 +300,51 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sanofi.com
+  - [Website](http://www.sanofi.com)
 
   </details>
 - [Sanook.com](https://hackerone.com/sanook_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sanook.com
+  - [Website](http://sanook.com)
 
   </details>
 - [Santa Clara University](https://hackerone.com/santa_clara_university)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.scu.edu
+  - [Website](http://www.scu.edu)
 
   </details>
 - [Santos](https://hackerone.com/santosltd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.santos.com
+  - [Website](http://www.santos.com)
 
   </details>
 - [Sany Heavy Industry Co.](https://hackerone.com/sanyheavyindustrycolt)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sanyhi.com
+  - [Website](http://sanyhi.com)
 
   </details>
 - [SAP](https://hackerone.com/sap)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sap.com/
-  - Policy: https://wiki.scn.sap.com/wiki/display/PSR/Disclosure+Guidelines+for+SAP+Security+Advisories
-  - Disclosure / contact: https://www.sap.com/about/trust-center/security/incident-management.html
+  - [Website](http://www.sap.com/)
+  - [Policy](https://wiki.scn.sap.com/wiki/display/PSR/Disclosure+Guidelines+for+SAP+Security+Advisories)
+  - [Disclosure / contact](https://www.sap.com/about/trust-center/security/incident-management.html)
 
   </details>
 - [SAPO](https://hackerone.com/sapo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sapo.pt/
+  - [Website](http://www.sapo.pt/)
   - Country: PT (inferred by scraper, unverified)
 
   </details>
@@ -369,14 +352,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.saputo.com
+  - [Website](http://www.saputo.com)
 
   </details>
 - [Saraiva](https://hackerone.com/saraiva)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://saraiva.com.br
+  - [Website](http://saraiva.com.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -384,7 +367,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://saras.it
+  - [Website](http://saras.it)
   - Country: IT (inferred by scraper, unverified)
 
   </details>
@@ -392,21 +375,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sas.com
+  - [Website](http://sas.com)
 
   </details>
 - [Sasol](https://hackerone.com/sasolsa)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sasol.com
+  - [Website](http://www.sasol.com)
 
   </details>
 - [SATMX](https://hackerone.com/satmx)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sat.gob.mx
+  - [Website](http://sat.gob.mx)
   - Country: MX (inferred by scraper, unverified)
 
   </details>
@@ -414,7 +397,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://saturn.de
+  - [Website](http://saturn.de)
   - Country: DE (inferred by scraper, unverified)
 
   </details>
@@ -422,7 +405,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://safco.com.sa
+  - [Website](http://safco.com.sa)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -430,7 +413,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.maaden.com.sa
+  - [Website](http://www.maaden.com.sa)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -438,7 +421,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sabb.com.sa
+  - [Website](http://sabb.com.sa)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -446,7 +429,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shb.com.sa/en
+  - [Website](http://shb.com.sa/en)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -454,7 +437,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://saib.com.sa
+  - [Website](http://saib.com.sa)
   - Country: SA (inferred by scraper, unverified)
 
   </details>
@@ -462,7 +445,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.unipune.ac.in
+  - [Website](http://www.unipune.ac.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -470,14 +453,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://savola.com
+  - [Website](http://savola.com)
 
   </details>
 - [SAWA ISP](https://hackerone.com/sawa_isp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sawaisp.sy
+  - [Website](http://sawaisp.sy)
   - Country: SY (inferred by scraper, unverified)
 
   </details>
@@ -486,7 +469,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sberbank.ru
+  - [Website](http://sberbank.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -494,7 +477,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sbigroup.co.jp
+  - [Website](http://www.sbigroup.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -502,7 +485,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sbpa.com.au
+  - [Website](http://sbpa.com.au)
   - Country: AU (inferred by scraper, unverified)
 
   </details>
@@ -510,40 +493,40 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://example.com
-  - Policy: https://example.com/p
-  - Contact: `a@b.co`
+  - [Website](https://example.com)
+  - [Policy](https://example.com/p)
+  - Contact: [a@b.co](mailto:a@b.co)
 
   </details>
 - [SCA](https://hackerone.com/scaeveryday)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sca.com
+  - [Website](http://www.sca.com)
 
   </details>
 - [ScaleFT](https://hackerone.com/scaleft)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.scaleft.com/
-  - Policy: https://www.scaleft.com/company/security/
-  - Disclosure / contact: https://www.scaleft.com/company/security/
-  - Contact: `security@scaleft.com`
+  - [Website](https://www.scaleft.com/)
+  - [Policy](https://www.scaleft.com/company/security/)
+  - [Disclosure / contact](https://www.scaleft.com/company/security/)
+  - Contact: [security@scaleft.com](mailto:security@scaleft.com)
 
   </details>
 - [SCANA Corporation](https://hackerone.com/scana)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://scana.com
+  - [Website](http://scana.com)
 
   </details>
 - [SCB Thailand](https://hackerone.com/scbthailand)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.scb.co.th
+  - [Website](http://www.scb.co.th)
   - Country: TH (inferred by scraper, unverified)
 
   </details>
@@ -551,32 +534,32 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://scentregroup.com
+  - [Website](http://scentregroup.com)
 
   </details>
 - [ScF5157](https://hackerone.com/scfrm5157)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://example.com
-  - Policy: https://example.com/p
-  - Contact: `a@b.co`
+  - [Website](https://example.com)
+  - [Policy](https://example.com/p)
+  - Contact: [a@b.co](mailto:a@b.co)
 
   </details>
 - [Schibsted Media Group](https://hackerone.com/schibsted_media_group)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.schibsted.com/
-  - Contact: `data-security@schibsted.com`
+  - [Website](http://www.schibsted.com/)
+  - Contact: [data-security@schibsted.com](mailto:data-security@schibsted.com)
 
   </details>
 - [Schiphol](https://hackerone.com/schiphol)
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://www.schiphol.nl/nl/pagina/responsible-disclosure-melding/
-  - Contact: `responsible.disclosure@schiphol.nl`
+  - [Policy](https://www.schiphol.nl/nl/pagina/responsible-disclosure-melding/)
+  - Contact: [responsible.disclosure@schiphol.nl](mailto:responsible.disclosure@schiphol.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -584,92 +567,92 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://slb.com
+  - [Website](http://slb.com)
 
   </details>
 - [Schmidt Associates](https://hackerone.com/schmidt_associates)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://schmidt-arch.com
+  - [Website](http://schmidt-arch.com)
 
   </details>
 - [Schneider Electric](https://hackerone.com/schneiderelec)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://schneider-electric.com
+  - [Website](http://schneider-electric.com)
 
   </details>
 - [Scholastic](https://hackerone.com/scholastic)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://scholastic.com
+  - [Website](http://scholastic.com)
 
   </details>
 - [Schroders](https://hackerone.com/schroders)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.schroders.com
-  - Contact: `security@schroders.com`
+  - [Website](https://www.schroders.com)
+  - Contact: [security@schroders.com](mailto:security@schroders.com)
 
   </details>
 - [Schuberg Philis](https://hackerone.com/schubergphilis)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://schubergphilis.com
-  - Policy: https://www.schubergphilis.com/2012/12/11/responsible-disclosure/
-  - Disclosure / contact: https://www.schubergphilis.com/2012/12/11/responsible-disclosure/
-  - Contact: `abuse@schubergphilis.com`
+  - [Website](http://schubergphilis.com)
+  - [Policy](https://www.schubergphilis.com/2012/12/11/responsible-disclosure/)
+  - [Disclosure / contact](https://www.schubergphilis.com/2012/12/11/responsible-disclosure/)
+  - Contact: [abuse@schubergphilis.com](mailto:abuse@schubergphilis.com)
 
   </details>
 - [Science Magazine](https://hackerone.com/science_magazine)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sciencemag.org
+  - [Website](http://sciencemag.org)
 
   </details>
 - [Scor SE](https://hackerone.com/scorse)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.scor.com
+  - [Website](http://www.scor.com)
 
   </details>
 - [SCORE Mentors](https://hackerone.com/score_mentors)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://score.org
+  - [Website](http://score.org)
 
   </details>
 - [Scorpion Software](https://hackerone.com/authanvil)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://scorpionsoft.com
-  - Policy: http://www.scorpionsoft.com/company/disclosurepolicy/
-  - Disclosure / contact: http://www.scorpionsoft.com/company/disclosurepolicy/
-  - Contact: `security@scorpionsoft.com`
+  - [Website](http://scorpionsoft.com)
+  - [Policy](http://www.scorpionsoft.com/company/disclosurepolicy/)
+  - [Disclosure / contact](http://www.scorpionsoft.com/company/disclosurepolicy/)
+  - Contact: [security@scorpionsoft.com](mailto:security@scorpionsoft.com)
 
   </details>
 - [Scotiabank](https://hackerone.com/scotiabankhelps)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://scotiabank.com
-  - Policy: https://www.scotiabank.com/ca/en/about/contact-us/security/your-security-responsibility/scotiabank-responsible-disclosure-program.html
+  - [Website](http://scotiabank.com)
+  - [Policy](https://www.scotiabank.com/ca/en/about/contact-us/security/your-security-responsibility/scotiabank-responsible-disclosure-program.html)
 
   </details>
 - [Scouting Nederland](https://hackerone.com/scouting_nederland)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://scouting.nl
+  - [Website](http://scouting.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -677,35 +660,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://screenrant.com
+  - [Website](http://screenrant.com)
 
   </details>
 - [Scribd](https://hackerone.com/scribd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.scribd.com/
+  - [Website](http://www.scribd.com/)
 
   </details>
 - [Scripps Networks Interactive](https://hackerone.com/scrippscomm)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.scrippsnetworksinteractive.com
+  - [Website](http://www.scrippsnetworksinteractive.com)
 
   </details>
 - [SCRUFF](https://hackerone.com/scruff)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.scruff.com/
+  - [Website](http://www.scruff.com/)
 
   </details>
 - [sctv.com.vn](https://hackerone.com/sctv_com_vn)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sctv.com.vn
+  - [Website](http://sctv.com.vn)
   - Country: VN (inferred by scraper, unverified)
 
   </details>
@@ -713,14 +696,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sdicpower.com
+  - [Website](http://sdicpower.com)
 
   </details>
 - [Sdzucker AG](https://hackerone.com/sdzucker)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.suedzucker.de
+  - [Website](http://www.suedzucker.de)
   - Country: DE (inferred by scraper, unverified)
 
   </details>
@@ -728,45 +711,45 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://security.sea.com
-  - Contact: `ssrc@sea.com`
+  - [Website](https://security.sea.com)
+  - Contact: [ssrc@sea.com](mailto:ssrc@sea.com)
 
   </details>
 - [Seadrill](https://hackerone.com/seadrillltd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.seadrill.com
+  - [Website](http://www.seadrill.com)
 
   </details>
 - [Seagate](https://hackerone.com/seagate)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.seagate.com
-  - Policy: https://www.seagate.com/legal-privacy/responsible-vulnerability-disclosure-policy/
+  - [Website](http://www.seagate.com)
+  - [Policy](https://www.seagate.com/legal-privacy/responsible-vulnerability-disclosure-policy/)
 
   </details>
 - [Sealed Air](https://hackerone.com/sealedair)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sealedair.com
+  - [Website](http://sealedair.com)
 
   </details>
 - [seamless](https://hackerone.com/seamless)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.seamless.com
-  - Contact: `security@grubhub.com`
+  - [Website](http://www.seamless.com)
+  - Contact: [security@grubhub.com](mailto:security@grubhub.com)
 
   </details>
 - [Search Candy](https://hackerone.com/searchcandy)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://searchcandy.uk
+  - [Website](http://searchcandy.uk)
   - Country: GB (inferred by scraper, unverified)
 
   </details>
@@ -774,35 +757,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://search.com
+  - [Website](http://search.com)
 
   </details>
 - [SearchEngineRockstar](https://hackerone.com/searchenginerockstar)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://searchenginerockstar.com
+  - [Website](http://searchenginerockstar.com)
 
   </details>
 - [Sears Holdings Corporation](https://hackerone.com/searsholdingscorporatio)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://searsholdings.com
+  - [Website](http://searsholdings.com)
 
   </details>
 - [SEB](https://hackerone.com/seb)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sebgroup.com
+  - [Website](http://www.sebgroup.com)
 
   </details>
 - [SEB Kort](https://hackerone.com/seb_kort)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://seb.se
+  - [Website](http://seb.se)
   - Country: SE (inferred by scraper, unverified)
 
   </details>
@@ -810,7 +793,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.secom.co.jp/index.html
+  - [Website](http://www.secom.co.jp/index.html)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -818,14 +801,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.secretescapes.com
+  - [Website](http://www.secretescapes.com)
 
   </details>
 - [Securitas](https://hackerone.com/securitasgroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.securitas.com/?a='
+  - [Website](http://www.securitas.com/?a=')
 
   </details>
 - [security](https://hackerone.com/securitys)
@@ -833,70 +816,70 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.securityinnovation.com
-  - Contact: `security@securityinnovation.com`
+  - [Website](https://www.securityinnovation.com)
+  - Contact: [security@securityinnovation.com](mailto:security@securityinnovation.com)
 
   </details>
 - [Security Test External Program](https://hackerone.com/security-test-ep)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://hackerone.com
-  - Policy: https://hackerone.com/security
-  - Disclosure / contact: https://hackerone.com/security
+  - [Website](https://hackerone.com)
+  - [Policy](https://hackerone.com/security)
+  - [Disclosure / contact](https://hackerone.com/security)
 
   </details>
 - [Security Test External Program + Invite-only](https://hackerone.com/security-test-ep-invite-only)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://hackerone.com
-  - Policy: https://hackerone.com/security
-  - Disclosure / contact: https://hackerone.com/security
+  - [Website](https://hackerone.com)
+  - [Policy](https://hackerone.com/security)
+  - [Disclosure / contact](https://hackerone.com/security)
 
   </details>
 - [Security Test External Program + Sandbox](https://hackerone.com/security-test-ep-sandbox)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://hackerone.com
-  - Policy: https://hackerone.com/security
-  - Disclosure / contact: https://hackerone.com/security
+  - [Website](https://hackerone.com)
+  - [Policy](https://hackerone.com/security)
+  - [Disclosure / contact](https://hackerone.com/security)
 
   </details>
 - [Security Tube](https://hackerone.com/security_tube)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://securitytube.net
+  - [Website](http://securitytube.net)
 
   </details>
 - [security2](https://hackerone.com/security247)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.sasasa.com
+  - [Website](https://www.sasasa.com)
 
   </details>
 - [See2B](https://hackerone.com/see2b)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://see2b.com
+  - [Website](http://see2b.com)
 
   </details>
 - [Seeking Alpha](https://hackerone.com/seeking-alpha)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://seekingalpha.com
+  - [Website](http://seekingalpha.com)
 
   </details>
 - [Sega Sammy Media](https://hackerone.com/segasammymediainc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://segasammy.co.jp
+  - [Website](http://segasammy.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -904,7 +887,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sp.gov.br
+  - [Website](http://sp.gov.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -912,7 +895,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.mapfre.es
+  - [Website](http://www.mapfre.es)
   - Country: ES (inferred by scraper, unverified)
 
   </details>
@@ -920,7 +903,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sekisui.co.jp
+  - [Website](http://sekisui.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -928,7 +911,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sekisuihouse.co.jp/english
+  - [Website](http://www.sekisuihouse.co.jp/english)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -936,74 +919,74 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.selinc.com/
+  - [Website](http://www.selinc.com/)
 
   </details>
 - [Sellfy](https://hackerone.com/sellfy)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sellfy.com
-  - Policy: https://sellfy.com/security/
-  - Disclosure / contact: https://sellfy.com/security/
+  - [Website](http://sellfy.com)
+  - [Policy](https://sellfy.com/security/)
+  - [Disclosure / contact](https://sellfy.com/security/)
 
   </details>
 - [SeLoger](https://hackerone.com/seloger)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://seloger.com
+  - [Website](http://seloger.com)
 
   </details>
 - [Sembcorp Industries](https://hackerone.com/greeninfraltd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sembcorp.com
+  - [Website](http://sembcorp.com)
 
   </details>
 - [Senanga](https://hackerone.com/senanga)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://senanga.net
+  - [Website](http://senanga.net)
 
   </details>
 - [Send My Gift](https://hackerone.com/send_my_gift)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sendmygift.com
+  - [Website](http://sendmygift.com)
 
   </details>
 - [SendSafely](https://hackerone.com/sendsafely)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sendsafely.com
-  - Policy: https://bugcrowd.com/sendsafely/report
-  - Disclosure / contact: https://bugcrowd.com/sendsafely/report
+  - [Website](http://sendsafely.com)
+  - [Policy](https://bugcrowd.com/sendsafely/report)
+  - [Disclosure / contact](https://bugcrowd.com/sendsafely/report)
 
   </details>
 - [Sennheiser](https://hackerone.com/sennheiser)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sennheiser.com
+  - [Website](http://sennheiser.com)
 
   </details>
 - [SensePost](https://hackerone.com/sensepost)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sensepost.com
+  - [Website](http://sensepost.com)
 
   </details>
 - [Senshu Ikeda Holdings](https://hackerone.com/senshuikeda)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://senshuikeda-hd.co.jp
+  - [Website](http://senshuikeda-hd.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -1011,30 +994,30 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://sentry.io
-  - Policy: https://sentry.io/security/
-  - Contact: `security@sentry.io`
+  - [Website](https://sentry.io)
+  - [Policy](https://sentry.io/security/)
+  - Contact: [security@sentry.io](mailto:security@sentry.io)
 
   </details>
 - [SEO sprint](https://hackerone.com/seo_sprint)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://seosprint.net
+  - [Website](http://seosprint.net)
 
   </details>
 - [Serato](https://hackerone.com/serato)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.scratchlive.net/
+  - [Website](http://www.scratchlive.net/)
 
   </details>
 - [Sergei Morozov](https://hackerone.com/sergei_morozov)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ulgov.ru
+  - [Website](http://ulgov.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1043,65 +1026,65 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://serviceminder.io
+  - [Website](https://serviceminder.io)
 
   </details>
 - [ServiceRocket](https://hackerone.com/servicerocket)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://servicerocket.com
-  - Policy: https://bugcrowd.com/servicerocket/report
-  - Disclosure / contact: https://bugcrowd.com/servicerocket/report
+  - [Website](http://servicerocket.com)
+  - [Policy](https://bugcrowd.com/servicerocket/report)
+  - [Disclosure / contact](https://bugcrowd.com/servicerocket/report)
 
   </details>
 - [SES](https://hackerone.com/sessatellites)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ses.com
+  - [Website](http://www.ses.com)
 
   </details>
 - [Seven & I Holdings Co](https://hackerone.com/seveniholding)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.7andi.com
+  - [Website](http://www.7andi.com)
 
   </details>
 - [Seventeen Magazine](https://hackerone.com/seventeen_magazine)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.seventeen.com
+  - [Website](http://www.seventeen.com)
 
   </details>
 - [Severn Trent](https://hackerone.com/severntrent)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.severntrent.com
+  - [Website](http://www.severntrent.com)
 
   </details>
 - [Severstal](https://hackerone.com/paoseverstal)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://severstal.com
+  - [Website](http://severstal.com)
 
   </details>
 - [Sex.com](https://hackerone.com/sex_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sex.com/
+  - [Website](http://sex.com/)
 
   </details>
 - [Seznam.cz](https://hackerone.com/seznam_cz)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.seznam.cz
+  - [Website](http://www.seznam.cz)
   - Country: CZ (inferred by scraper, unverified)
 
   </details>
@@ -1109,7 +1092,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sfora.pl
+  - [Website](http://sfora.pl)
   - Country: PL (inferred by scraper, unverified)
 
   </details>
@@ -1117,7 +1100,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sfr.fr
+  - [Website](http://sfr.fr)
   - Country: FR (inferred by scraper, unverified)
 
   </details>
@@ -1125,7 +1108,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sgkb.ch
+  - [Website](http://sgkb.ch)
   - Country: CH (inferred by scraper, unverified)
 
   </details>
@@ -1133,35 +1116,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sgs.com
+  - [Website](http://www.sgs.com)
 
   </details>
 - [SGX](https://hackerone.com/sgx)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sgx.com
+  - [Website](http://sgx.com)
 
   </details>
 - [Shaadi.com](https://hackerone.com/shaadi-com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shaadi.com
+  - [Website](http://shaadi.com)
 
   </details>
 - [ShaanXi Coal Industry Company Limited](https://hackerone.com/shaanxicoalindustrycom)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shxcoal.com
+  - [Website](http://shxcoal.com)
 
   </details>
 - [Shandong Iron And Steel Co](https://hackerone.com/jinansteelinternational)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jigang.com.cn
+  - [Website](http://jigang.com.cn)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -1169,14 +1152,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.baosteel.com
+  - [Website](http://www.baosteel.com)
 
   </details>
 - [Shanghai Construction Group](https://hackerone.com/shanghaiconstruct)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.scg.com.cn/en/
+  - [Website](http://www.scg.com.cn/en/)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -1184,14 +1167,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shanghai-electric.com
+  - [Website](http://shanghai-electric.com)
 
   </details>
 - [Shanghai International Port Group Co](https://hackerone.com/shanghaiinternationalpo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://portshanghai.com.cn
+  - [Website](http://portshanghai.com.cn)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -1199,7 +1182,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.spdb.com.cn/
+  - [Website](http://www.spdb.com.cn/)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -1207,29 +1190,29 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.shangri-la.com
+  - [Website](http://www.shangri-la.com)
 
   </details>
 - [ShapeShift.io](https://hackerone.com/shapeshift-io)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shapeshift.com
-  - Policy: https://shapeshift.com/responsible-disclosure-program
+  - [Website](http://shapeshift.com)
+  - [Policy](https://shapeshift.com/responsible-disclosure-program)
 
   </details>
 - [Sharp Corp/Japan](https://hackerone.com/sharpusa)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sharp-world.com
+  - [Website](http://sharp-world.com)
 
   </details>
 - [Shaw Communications](https://hackerone.com/shawinfo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.shaw.ca
+  - [Website](http://www.shaw.ca)
   - Country: CA (inferred by scraper, unverified)
 
   </details>
@@ -1237,21 +1220,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://Shell.com
+  - [Website](http://Shell.com)
 
   </details>
 - [Shenzhen Daily](https://hackerone.com/shenzhen_daily)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sznews.com/english/
+  - [Website](http://www.sznews.com/english/)
 
   </details>
 - [Shenzhen Development Bank](https://hackerone.com/shenzhendevelopmentbank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sdb.com.cn
+  - [Website](http://sdb.com.cn)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -1259,14 +1242,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://octholding.com
+  - [Website](http://octholding.com)
 
   </details>
 - [Sherpaan BV](https://hackerone.com/sherpaan_bv)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sherpaan.nl
+  - [Website](http://sherpaan.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -1274,21 +1257,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sherwin-williams.com
+  - [Website](http://sherwin-williams.com)
 
   </details>
 - [Shiga Bank](https://hackerone.com/shigabank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shigagin.com
+  - [Website](http://shigagin.com)
 
   </details>
 - [Shikoku Bank](https://hackerone.com/shikokubank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shikokubank.co.jp
+  - [Website](http://shikokubank.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -1296,28 +1279,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.shiksha.com
+  - [Website](http://www.shiksha.com)
 
   </details>
 - [Shimano Canada](https://hackerone.com/shimanoeuropebv)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shimano.com
+  - [Website](http://shimano.com)
 
   </details>
 - [Shimao Property Holdings](https://hackerone.com/shimaoproperty)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shimaoproperty.com
+  - [Website](http://shimaoproperty.com)
 
   </details>
 - [Shimizu Corp](https://hackerone.com/shimizucorporation)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shimz.co.jp
+  - [Website](http://shimz.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -1325,7 +1308,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://skfhc.com.tw
+  - [Website](http://skfhc.com.tw)
   - Country: TW (inferred by scraper, unverified)
 
   </details>
@@ -1333,7 +1316,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shinetsu.co.jp
+  - [Website](http://shinetsu.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -1341,28 +1324,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shinhangroup.com
+  - [Website](http://shinhangroup.com)
 
   </details>
 - [Shinola](https://hackerone.com/shinola)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shinola.com
+  - [Website](http://shinola.com)
 
   </details>
 - [Shinsei Bank](https://hackerone.com/shinseibank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shinseibank.com/english/index.html
+  - [Website](http://shinseibank.com/english/index.html)
 
   </details>
 - [Shionogi & Co](https://hackerone.com/shionogicoltd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shionogi.co.jp
+  - [Website](http://shionogi.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -1370,7 +1353,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://cn.ca
+  - [Website](http://cn.ca)
   - Country: CA (inferred by scraper, unverified)
 
   </details>
@@ -1379,21 +1362,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shipwallet.com
+  - [Website](http://shipwallet.com)
 
   </details>
 - [Shire Plc](https://hackerone.com/shirepharmaceuticals)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.shire.com
+  - [Website](http://www.shire.com)
 
   </details>
 - [Shiseido](https://hackerone.com/shiseido)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shiseido.co.jp
+  - [Website](http://shiseido.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -1401,7 +1384,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shizuokabank.co.jp
+  - [Website](http://shizuokabank.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -1409,56 +1392,56 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.shodan.io
+  - [Website](https://www.shodan.io)
 
   </details>
 - [shomi](https://hackerone.com/shomi)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.shomi.com/
+  - [Website](http://www.shomi.com/)
 
   </details>
 - [Shop CJ](https://hackerone.com/shop_cj)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shopcj.com
+  - [Website](http://shopcj.com)
 
   </details>
 - [SHOP.COM](https://hackerone.com/shop-com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shop.com
+  - [Website](http://shop.com)
 
   </details>
 - [ShopClues.com](https://hackerone.com/shopclues_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.shopclues.com
+  - [Website](http://www.shopclues.com)
 
   </details>
 - [Shopinas](https://hackerone.com/shopinas)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shopinas.com
+  - [Website](http://shopinas.com)
 
   </details>
 - [Shopping.com](https://hackerone.com/shopping-com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.shopping.com
+  - [Website](http://www.shopping.com)
 
   </details>
 - [Shoprite Holdings](https://hackerone.com/shoprite)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.shopriteholdings.co.za
+  - [Website](http://www.shopriteholdings.co.za)
   - Country: ZA (inferred by scraper, unverified)
 
   </details>
@@ -1466,28 +1449,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shopusa.com
+  - [Website](http://shopusa.com)
 
   </details>
 - [Shorte.st](https://hackerone.com/shorte-st)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shorte.st
+  - [Website](http://shorte.st)
 
   </details>
 - [ShoutMeLoud](https://hackerone.com/shoutmeloud)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shoutmeloud.com
+  - [Website](http://shoutmeloud.com)
 
   </details>
 - [Showa Shell](https://hackerone.com/showashell)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://showa-shell.co.jp
+  - [Website](http://showa-shell.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -1495,28 +1478,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://showslinger.com
+  - [Website](http://showslinger.com)
 
   </details>
 - [Showtime Networks](https://hackerone.com/showtime_networks)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sho.com
+  - [Website](http://sho.com)
 
   </details>
 - [Shui On Land](https://hackerone.com/shuionland)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://shuionland.com
+  - [Website](http://shuionland.com)
 
   </details>
 - [Siam Cement Pcl/The](https://hackerone.com/scg2)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.scg.co.th
+  - [Website](http://www.scg.co.th)
   - Country: TH (inferred by scraper, unverified)
 
   </details>
@@ -1524,7 +1507,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://siamsport.co.th
+  - [Website](http://siamsport.co.th)
   - Country: TH (inferred by scraper, unverified)
 
   </details>
@@ -1532,14 +1515,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://siberianhealth.com
+  - [Website](http://siberianhealth.com)
 
   </details>
 - [Sidi Mohamed Ben Abdellah University](https://hackerone.com/sidi_mohamed_ben_abdellah)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.usmba.ac.ma
+  - [Website](http://www.usmba.ac.ma)
   - Country: MA (inferred by scraper, unverified)
 
   </details>
@@ -1547,7 +1530,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sidn.nl/
+  - [Website](http://www.sidn.nl/)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -1555,109 +1538,109 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.siemens.com
+  - [Website](https://www.siemens.com)
 
   </details>
 - [Siemens OLD](https://hackerone.com/siemens-old)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.siemens.com
-  - Policy: https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html
-  - Contact: `cert@siemens.com`
+  - [Website](http://www.siemens.com)
+  - [Policy](https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html)
+  - Contact: [cert@siemens.com](mailto:cert@siemens.com)
 
   </details>
 - [SIFMA](https://hackerone.com/sifma)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sifma.org
+  - [Website](http://sifma.org)
 
   </details>
 - [Sigma-Aldrich](https://hackerone.com/sigmaaldrich)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sigmaaldrich.com
+  - [Website](http://sigmaaldrich.com)
 
   </details>
 - [Sigma-Aldrich](https://hackerone.com/sigma-aldrich)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sigmaaldrich.com
+  - [Website](http://sigmaaldrich.com)
 
   </details>
 - [Signature Bank](https://hackerone.com/signaturebank3)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://signatureny.com
+  - [Website](http://signatureny.com)
 
   </details>
 - [Signet Jewelers](https://hackerone.com/signet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://SignetJewelers.com
+  - [Website](http://SignetJewelers.com)
 
   </details>
 - [Signhost](https://hackerone.com/signhost)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.signhost.com
-  - Policy: https://www.signhost.com/responsibility-disclosure/
-  - Disclosure / contact: https://app.zerocopter.com/rd/6a1b4322-d483-4509-a8e5-e03f9633cdef
+  - [Website](https://www.signhost.com)
+  - [Policy](https://www.signhost.com/responsibility-disclosure/)
+  - [Disclosure / contact](https://app.zerocopter.com/rd/6a1b4322-d483-4509-a8e5-e03f9633cdef)
 
   </details>
 - [Sika](https://hackerone.com/sika)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sika.com
+  - [Website](http://www.sika.com)
 
   </details>
 - [Silicon Valley Bank](https://hackerone.com/svbfinancial)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://svb.com
+  - [Website](http://svb.com)
 
   </details>
 - [Silver Wheaton Corp.](https://hackerone.com/silverwheaton)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://silverwheaton.com
+  - [Website](http://silverwheaton.com)
 
   </details>
 - [Silverline](https://hackerone.com/silverline)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://silverlinecrm.com
+  - [Website](http://silverlinecrm.com)
 
   </details>
 - [Silversheet](https://hackerone.com/silversheet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://silversheet.com
+  - [Website](http://silversheet.com)
 
   </details>
 - [Sime Darby Berhad](https://hackerone.com/simedarbyberhad)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.simedarby.com
+  - [Website](http://www.simedarby.com)
 
   </details>
 - [Simon Fraser University](https://hackerone.com/sfu)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.sfu.ca
+  - [Website](https://www.sfu.ca)
   - Country: CA (inferred by scraper, unverified)
 
   </details>
@@ -1665,14 +1648,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.simon.com
+  - [Website](http://www.simon.com)
 
   </details>
 - [Simpel.nl](https://hackerone.com/simpel_nl)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://simpel.nl
+  - [Website](http://simpel.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -1680,30 +1663,30 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://simpilotgroup.com
+  - [Website](http://simpilotgroup.com)
 
   </details>
 - [Simple](https://hackerone.com/simple)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://simple.com
-  - Policy: https://bugcrowd.com/simple/report
-  - Disclosure / contact: https://bugcrowd.com/simple/report
+  - [Website](http://simple.com)
+  - [Policy](https://bugcrowd.com/simple/report)
+  - [Disclosure / contact](https://bugcrowd.com/simple/report)
 
   </details>
 - [SimpleNETWORKS](https://hackerone.com/simplenetworks)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://simplenetworks.io
+  - [Website](http://simplenetworks.io)
 
   </details>
 - [Simpli.fi](https://hackerone.com/simpli-fi)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://simpli.fi
+  - [Website](http://simpli.fi)
   - Country: FI (inferred by scraper, unverified)
 
   </details>
@@ -1711,31 +1694,31 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://simplisafe.com
+  - [Website](http://simplisafe.com)
 
   </details>
 - [SimplyBuilt](https://hackerone.com/simplybuilt)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://simplybuilt.com
-  - Policy: https://www.simplybuilt.com/security
-  - Disclosure / contact: https://www.simplybuilt.com/security
-  - Contact: `security@SimplyBuilt.com`
+  - [Website](http://simplybuilt.com)
+  - [Policy](https://www.simplybuilt.com/security)
+  - [Disclosure / contact](https://www.simplybuilt.com/security)
+  - Contact: [security@SimplyBuilt.com](mailto:security@SimplyBuilt.com)
 
   </details>
 - [Sina Corp](https://hackerone.com/sina_corp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://Sina.com
+  - [Website](http://Sina.com)
 
   </details>
 - [Sinaloa México](https://hackerone.com/sinaloa_mexico)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://debate.com.mx
+  - [Website](http://debate.com.mx)
   - Country: MX (inferred by scraper, unverified)
 
   </details>
@@ -1743,56 +1726,56 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.stengg.com
+  - [Website](http://www.stengg.com)
 
   </details>
 - [Singtel](https://hackerone.com/singtel)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://singtel.com
+  - [Website](http://singtel.com)
 
   </details>
 - [Sino Group](https://hackerone.com/sinogroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sino.com
+  - [Website](http://www.sino.com)
 
   </details>
 - [Sino Ocean Land](https://hackerone.com/sinooceanland)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sinooceanland.com
+  - [Website](http://sinooceanland.com)
 
   </details>
 - [Sinomach Automobile Co.](https://hackerone.com/sinomachautomobilecolt)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sinomach-auto.com
+  - [Website](http://sinomach-auto.com)
 
   </details>
 - [Sinopac Financial Holdings Co](https://hackerone.com/sinopacsecuritiescorpor)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sinopac.com
+  - [Website](http://sinopac.com)
 
   </details>
 - [SINOPEC](https://hackerone.com/sinopec)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sinopec.com
+  - [Website](http://sinopec.com)
 
   </details>
 - [SINOPEC Engineering](https://hackerone.com/segroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://segroup.cn
+  - [Website](http://segroup.cn)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -1800,53 +1783,53 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sinopharmholding.com
+  - [Website](http://sinopharmholding.com)
 
   </details>
 - [SirsiDynix](https://hackerone.com/sirsidynix)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sirsidynix.com/
+  - [Website](http://www.sirsidynix.com/)
 
   </details>
 - [SiteGround](https://hackerone.com/siteground)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://siteground.com
-  - Policy: https://www.siteground.com/term/92.htm
-  - Disclosure / contact: https://www.siteground.com/term/92.htm
-  - Contact: `responsible-disclosure@siteground.com`
+  - [Website](http://siteground.com)
+  - [Policy](https://www.siteground.com/term/92.htm)
+  - [Disclosure / contact](https://www.siteground.com/term/92.htm)
+  - Contact: [responsible-disclosure@siteground.com](mailto:responsible-disclosure@siteground.com)
 
   </details>
 - [Siwiec Chiropractic](https://hackerone.com/siwiec_chiropractic)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jackson-chiropractor.com
+  - [Website](http://jackson-chiropractor.com)
 
   </details>
 - [SIX Group Private](https://hackerone.com/six-group-private)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://six-group.com
-  - Policy: https://www.six-group.com/en/company/governance/security.html
+  - [Website](https://six-group.com)
+  - [Policy](https://www.six-group.com/en/company/governance/security.html)
 
   </details>
 - [SJM Holdings](https://hackerone.com/sjmholdings)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sjmholdings.com
+  - [Website](http://sjmholdings.com)
 
   </details>
 - [SK](https://hackerone.com/skstory)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sk.co.kr
+  - [Website](http://sk.co.kr)
   - Country: KR (inferred by scraper, unverified)
 
   </details>
@@ -1855,21 +1838,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.skhynix.com
+  - [Website](http://www.skhynix.com)
 
   </details>
 - [SK innovation](https://hackerone.com/skinnovation)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://skinnovation.com
+  - [Website](http://skinnovation.com)
 
   </details>
 - [SK Networks](https://hackerone.com/sknetworks)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sknetworks.co.kr
+  - [Website](http://sknetworks.co.kr)
   - Country: KR (inferred by scraper, unverified)
 
   </details>
@@ -1877,14 +1860,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sktelecom.com
+  - [Website](http://www.sktelecom.com)
 
   </details>
 - [SKAI TV](https://hackerone.com/skai_tv)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.skai.gr
+  - [Website](http://www.skai.gr)
   - Country: GR (inferred by scraper, unverified)
 
   </details>
@@ -1892,8 +1875,8 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://kontur.ru
-  - Contact: `websec@skbkontur.ru`
+  - [Website](http://kontur.ru)
+  - Contact: [websec@skbkontur.ru](mailto:websec@skbkontur.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1901,33 +1884,33 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.skf.com
+  - [Website](http://www.skf.com)
 
   </details>
 - [Skrill](https://hackerone.com/skrill)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.skrill.com/en/
+  - [Website](https://www.skrill.com/en/)
 
   </details>
 - [Skuid](https://hackerone.com/skuidify)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://skuidify.com
-  - Policy: https://www.skuid.com/security/
-  - Disclosure / contact: http://www.skuidify.com/security
-  - Contact: `infosec@skuid.com`
+  - [Website](http://skuidify.com)
+  - [Policy](https://www.skuid.com/security/)
+  - [Disclosure / contact](http://www.skuidify.com/security)
+  - Contact: [infosec@skuid.com](mailto:infosec@skuid.com)
 
   </details>
 - [SKY TV](https://hackerone.com/skytv)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://skytv.co.nz
-  - Policy: https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines
-  - Disclosure / contact: https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines
+  - [Website](http://skytv.co.nz)
+  - [Policy](https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines)
+  - [Disclosure / contact](https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines)
   - Country: NZ (inferred by scraper, unverified)
 
   </details>
@@ -1935,78 +1918,78 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://skyrock.com
+  - [Website](http://skyrock.com)
 
   </details>
 - [Skyscanner](https://hackerone.com/skyscanner-2)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.skyscanner.net
+  - [Website](http://www.skyscanner.net)
 
   </details>
 - [Sl Green Realty Corp](https://hackerone.com/slgreen)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://slgreen.com
+  - [Website](http://slgreen.com)
 
   </details>
 - [slack](https://hackerone.com/slack-bbp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://slack.com
-  - Policy: https://slack.com
+  - [Website](https://slack.com)
+  - [Policy](https://slack.com)
 
   </details>
 - [Slalom Consulting](https://hackerone.com/slalom)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.slalom.com
+  - [Website](http://www.slalom.com)
 
   </details>
 - [Slashdot](https://hackerone.com/slashdot)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://slashdot.org/?nobeta=1
+  - [Website](http://slashdot.org/?nobeta=1)
 
   </details>
 - [Slaughter & Paine](https://hackerone.com/slaughter_paine)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://slaughterandpaine.com
+  - [Website](http://slaughterandpaine.com)
 
   </details>
 - [Slavs and Tatars](https://hackerone.com/slavs_and_tatars)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://slavsandtatars.com
+  - [Website](http://slavsandtatars.com)
 
   </details>
 - [Slemma](https://hackerone.com/capsidea)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://slemma.com
+  - [Website](http://slemma.com)
 
   </details>
 - [Slice](https://hackerone.com/slice-1)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://slice.com
+  - [Website](http://slice.com)
 
   </details>
 - [Slice Labs](https://hackerone.com/slicelabs)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.slice.is
+  - [Website](http://www.slice.is)
   - Country: IS (inferred by scraper, unverified)
 
   </details>
@@ -2014,84 +1997,84 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://salliemae.com
+  - [Website](http://salliemae.com)
 
   </details>
 - [Sm Investments Corp](https://hackerone.com/sminvestment)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sminvestments.com
+  - [Website](http://www.sminvestments.com)
 
   </details>
 - [Smart Adserver](https://hackerone.com/smart_adserver)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://smartadserver.com
+  - [Website](http://smartadserver.com)
 
   </details>
 - [SmartNews](https://hackerone.com/smartnews)
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `fake@gmail.com`
+  - Contact: [fake@gmail.com](mailto:fake@gmail.com)
 
   </details>
 - [SmartStream](https://hackerone.com/smartstream)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://smartstream-stp.com
+  - [Website](http://smartstream-stp.com)
 
   </details>
 - [Smartsupp](https://hackerone.com/smartsupp-1)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://smartsupp.com
+  - [Website](http://smartsupp.com)
 
   </details>
 - [Smc Corp/Japan](https://hackerone.com/smcproducts)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.smcworld.com/en/
+  - [Website](http://www.smcworld.com/en/)
 
   </details>
 - [Smite: The Game](https://hackerone.com/smite_the_game)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://smitegame.com
+  - [Website](http://smitegame.com)
 
   </details>
 - [Smith & Nephew plc](https://hackerone.com/smithnephewplc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.smith-nephew.com
+  - [Website](http://www.smith-nephew.com)
 
   </details>
 - [Smiths Group plc](https://hackerone.com/smithsgroupplc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://smiths-group.com
+  - [Website](http://smiths-group.com)
 
   </details>
 - [Smithsonian](https://hackerone.com/smithsonian)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.si.edu
+  - [Website](http://www.si.edu)
 
   </details>
 - [SMM Solomon Limited](https://hackerone.com/smmsolomonlimited)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://smm.co.jp
+  - [Website](http://smm.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -2099,49 +2082,49 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.smugmugw.com
+  - [Website](http://www.smugmugw.com)
 
   </details>
 - [Smurfit Kappa](https://hackerone.com/smurfitkappa)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.smurfitkappa.com
+  - [Website](http://www.smurfitkappa.com)
 
   </details>
 - [Snapdeal](https://hackerone.com/snapdeal)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.snapdeal.com
+  - [Website](http://www.snapdeal.com)
 
   </details>
 - [SNC-Lavalin](https://hackerone.com/snclavalin)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.snclavalin.com
+  - [Website](http://www.snclavalin.com)
 
   </details>
 - [SNCF Newsroom](https://hackerone.com/sncf_newsroom)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sncf.com
+  - [Website](http://www.sncf.com)
 
   </details>
 - [SNL Financial](https://hackerone.com/snl_financial)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://snl.com
+  - [Website](http://snl.com)
 
   </details>
 - [snopes](https://hackerone.com/snopes)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.snopes.com/
+  - [Website](http://www.snopes.com/)
 
   </details>
 - [Snow Inc](https://hackerone.com/snowinc)
@@ -2149,17 +2132,17 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://snowflake.com
-  - Disclosure / contact: https://hackerone.com/139c0e4f-5b34-470a-b81e-aa8740c3e66e/embedded_submissions/new
+  - [Website](http://snowflake.com)
+  - [Disclosure / contact](https://hackerone.com/139c0e4f-5b34-470a-b81e-aa8740c3e66e/embedded_submissions/new)
 
   </details>
 - [SNS Bank](https://hackerone.com/snsbank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.snsbank.nl/
-  - Policy: https://hackerone.com/devolksbank
-  - Disclosure / contact: https://hackerone.com/devolksbank
+  - [Website](https://www.snsbank.nl/)
+  - [Policy](https://hackerone.com/devolksbank)
+  - [Disclosure / contact](https://hackerone.com/devolksbank)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -2167,14 +2150,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://snyk.io
+  - [Website](https://snyk.io)
 
   </details>
 - [So-net / ソネット](https://hackerone.com/so-net)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.so-net.ne.jp
+  - [Website](http://www.so-net.ne.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -2182,123 +2165,123 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://socialbicycles.com
+  - [Website](http://socialbicycles.com)
 
   </details>
 - [Social Champ](https://hackerone.com/social_champ)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://socialchamp.io
+  - [Website](http://socialchamp.io)
 
   </details>
 - [Social News Desk](https://hackerone.com/social_news_desk)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://socialnewsdesk.com
+  - [Website](http://socialnewsdesk.com)
 
   </details>
 - [Social Security](https://hackerone.com/social_security)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ssa.gov/
+  - [Website](http://www.ssa.gov/)
 
   </details>
 - [Social Tables](https://hackerone.com/social-tables)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://socialtables.com
+  - [Website](http://socialtables.com)
 
   </details>
 - [SocialPointcom](https://hackerone.com/socialpointcom)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://socialpoint.com
+  - [Website](http://socialpoint.com)
 
   </details>
 - [Society Wizard](https://hackerone.com/society_wizard)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://societywizard.com
+  - [Website](http://societywizard.com)
 
   </details>
 - [Société Générale](https://hackerone.com/societegenerale)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://societegenerale.com
+  - [Website](http://societegenerale.com)
 
   </details>
 - [Socket](https://hackerone.com/socket_dev)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://socket.dev/
-  - Policy: https://socket.dev/security/disclosure
-  - Contact: `security@socket.dev`
+  - [Website](https://socket.dev/)
+  - [Policy](https://socket.dev/security/disclosure)
+  - Contact: [security@socket.dev](mailto:security@socket.dev)
 
   </details>
 - [Socket.IO](https://hackerone.com/socket_io)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://socket.io/
+  - [Website](http://socket.io/)
 
   </details>
 - [Socusoft](https://hackerone.com/socusoft)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.socusoft.com/
-  - Contact: `support@socusoft.com`
+  - [Website](http://www.socusoft.com/)
+  - Contact: [support@socusoft.com](mailto:support@socusoft.com)
 
   </details>
 - [Sodexo](https://hackerone.com/sodexo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sodexo.com
+  - [Website](http://www.sodexo.com)
 
   </details>
 - [Sofi](https://hackerone.com/sofi-1)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.sofi.com/
-  - Contact: `bugbounty@sofi.org`
+  - [Website](https://www.sofi.com/)
+  - Contact: [bugbounty@sofi.org](mailto:bugbounty@sofi.org)
 
   </details>
 - [SoftLayer](https://hackerone.com/softlayer-catalyst-progra)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://softlayer.com
+  - [Website](http://softlayer.com)
 
   </details>
 - [Softpedia](https://hackerone.com/softpedia)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://softpedia.com
+  - [Website](http://softpedia.com)
 
   </details>
 - [softScheck GmbH](https://hackerone.com/softscheck_gmbh)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://softscheck.com
+  - [Website](http://softscheck.com)
 
   </details>
 - [SoftServeCareer](https://hackerone.com/softservecareer)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://softserve.ua
+  - [Website](http://softserve.ua)
   - Country: UA (inferred by scraper, unverified)
 
   </details>
@@ -2306,116 +2289,116 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.softwareag.com
+  - [Website](http://www.softwareag.com)
 
   </details>
 - [Sogeti](https://hackerone.com/sogeti)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sogeti.com/
+  - [Website](http://www.sogeti.com/)
 
   </details>
 - [Sogou](https://hackerone.com/sogou)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sogou.com
+  - [Website](http://www.sogou.com)
 
   </details>
 - [Soho China](https://hackerone.com/108279825859954)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sohochina.com/
+  - [Website](http://www.sohochina.com/)
 
   </details>
 - [Sohonet](https://hackerone.com/sohonet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sohonet.com
+  - [Website](http://sohonet.com)
 
   </details>
 - [Sohu.com](https://hackerone.com/sohu-com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sohu.com/
+  - [Website](http://www.sohu.com/)
 
   </details>
 - [Sojitz Corporation](https://hackerone.com/sojitzcorporation)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sojitz.com
+  - [Website](http://sojitz.com)
 
   </details>
 - [SolarCity](https://hackerone.com/solarcity)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.solarcity.com
+  - [Website](http://www.solarcity.com)
 
   </details>
 - [SolarWinds](https://hackerone.com/solarwindsinactive)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.solarwinds.com
-  - Contact: `psirt@solarwinds.com`
+  - [Website](http://www.solarwinds.com)
+  - Contact: [psirt@solarwinds.com](mailto:psirt@solarwinds.com)
 
   </details>
 - [Soleo](https://hackerone.com/soleo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.soleo.com/
+  - [Website](https://www.soleo.com/)
 
   </details>
 - [Soluto](https://hackerone.com/soluto)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.soluto.com
+  - [Website](http://www.soluto.com)
 
   </details>
 - [Solvay](https://hackerone.com/solvaygroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.solvay.com
+  - [Website](http://www.solvay.com)
 
   </details>
 - [Solve360](https://hackerone.com/solve360)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://solve360.com
-  - Policy: https://solve360.com/security-response/
-  - Disclosure / contact: https://solve360.com/security-response/
-  - Contact: `security@norada.com`
+  - [Website](http://solve360.com)
+  - [Policy](https://solve360.com/security-response/)
+  - [Disclosure / contact](https://solve360.com/security-response/)
+  - Contact: [security@norada.com](mailto:security@norada.com)
 
   </details>
 - [Something Awful](https://hackerone.com/something_awful)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.somethingawful.com/
+  - [Website](http://www.somethingawful.com/)
 
   </details>
 - [Somitcom](https://hackerone.com/somitcom)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://somitcom.com
+  - [Website](http://somitcom.com)
 
   </details>
 - [Sonae](https://hackerone.com/sonae)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sonae.pt
+  - [Website](http://www.sonae.pt)
   - Country: PT (inferred by scraper, unverified)
 
   </details>
@@ -2423,127 +2406,127 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sonatype.com
-  - Policy: http://www.sonatype.com/contact/report-a-security-issue
-  - Disclosure / contact: http://www.sonatype.com/contact/report-a-security-issue
-  - Contact: `security@sonatype.com`
+  - [Website](http://www.sonatype.com)
+  - [Policy](http://www.sonatype.com/contact/report-a-security-issue)
+  - [Disclosure / contact](http://www.sonatype.com/contact/report-a-security-issue)
+  - Contact: [security@sonatype.com](mailto:security@sonatype.com)
 
   </details>
 - [Songbird Estates Plc](https://hackerone.com/songbirdestatesplc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://songbirdestates.com
+  - [Website](http://songbirdestates.com)
 
   </details>
 - [Songkick](https://hackerone.com/songkick)
   <details>
   <summary>Additional information</summary>
 
-  - Policy: https://www.songkick.com/info/security
-  - Contact: `security@songkick.com`
+  - [Policy](https://www.songkick.com/info/security)
+  - Contact: [security@songkick.com](mailto:security@songkick.com)
 
   </details>
 - [Sonic](https://hackerone.com/sonic-solutions)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sonic.com
+  - [Website](http://www.sonic.com)
 
   </details>
 - [Soquimich Comercial Sa](https://hackerone.com/sqm)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sqm.com
+  - [Website](http://www.sqm.com)
 
   </details>
 - [Sotheby's](https://hackerone.com/sotheby_s)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sothebys.com
+  - [Website](http://www.sothebys.com)
 
   </details>
 - [Soundbite Communication](https://hackerone.com/soundbite-communication)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://soundbite.com
+  - [Website](http://soundbite.com)
 
   </details>
 - [Soundcloud](https://hackerone.com/soundcloud)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://soundcloud.com
-  - Policy: https://help.soundcloud.com/hc/en-us/articles/115003561228-Reporting-a-security-vulnerability
-  - Disclosure / contact: https://help.soundcloud.com/hc/en-us/articles/115003561228-Reporting-a-security-vulnerability
+  - [Website](http://soundcloud.com)
+  - [Policy](https://help.soundcloud.com/hc/en-us/articles/115003561228-Reporting-a-security-vulnerability)
+  - [Disclosure / contact](https://help.soundcloud.com/hc/en-us/articles/115003561228-Reporting-a-security-vulnerability)
 
   </details>
 - [SourceClear](https://hackerone.com/sourceclear)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.srcclr.com/
+  - [Website](https://www.srcclr.com/)
 
   </details>
 - [SourceForge.net](https://hackerone.com/libvmr)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sourceforge.net
+  - [Website](http://sourceforge.net)
 
   </details>
 - [Sourcegraph OLD](https://hackerone.com/sourcegraph_old)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://sourcegraph.com
-  - Policy: https://about.sourcegraph.com/security
-  - Contact: `security@sourcegraph.com`
+  - [Website](https://sourcegraph.com)
+  - [Policy](https://about.sourcegraph.com/security)
+  - Contact: [security@sourcegraph.com](mailto:security@sourcegraph.com)
 
   </details>
 - [Sourcepoint](https://hackerone.com/sourcepoint)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sourcepoint.com
+  - [Website](http://sourcepoint.com)
 
   </details>
 - [Southern Company](https://hackerone.com/southerncompany)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.SouthernCompany.com
+  - [Website](http://www.SouthernCompany.com)
 
   </details>
 - [Southwest Airlines](https://hackerone.com/southwestair)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.southwest.com
+  - [Website](http://www.southwest.com)
 
   </details>
 - [Southwestern College](https://hackerone.com/southwestern_college)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.swccd.edu
+  - [Website](http://www.swccd.edu)
 
   </details>
 - [Southwestern Energy](https://hackerone.com/southwesternenergy)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.swn.com
+  - [Website](http://www.swn.com)
 
   </details>
 - [Sovereign Group](https://hackerone.com/sovereign_group)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sov-group.co.uk
+  - [Website](http://sov-group.co.uk)
   - Country: GB (inferred by scraper, unverified)
 
   </details>
@@ -2551,7 +2534,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://spa.gov.my
+  - [Website](http://spa.gov.my)
   - Country: MY (inferred by scraper, unverified)
 
   </details>
@@ -2559,14 +2542,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.space.com
+  - [Website](http://www.space.com)
 
   </details>
 - [SpareBank 1 SR-Bank](https://hackerone.com/srbank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sr-bank.no
+  - [Website](http://www.sr-bank.no)
   - Country: NO (inferred by scraper, unverified)
 
   </details>
@@ -2574,14 +2557,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sparity.com
+  - [Website](http://sparity.com)
 
   </details>
 - [Sparkasse](https://hackerone.com/sparkasse)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sparkasse.de
+  - [Website](http://sparkasse.de)
   - Country: DE (inferred by scraper, unverified)
 
   </details>
@@ -2589,51 +2572,51 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sparkcognition.com
+  - [Website](http://sparkcognition.com)
 
   </details>
 - [Sparkle](https://hackerone.com/sparkle)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sparkle-project.org
-  - Policy: http://sparkle-project.org/documentation/security/#bug-bounty-program
-  - Contact: `pornel@pornel.net`
+  - [Website](http://sparkle-project.org)
+  - [Policy](http://sparkle-project.org/documentation/security/#bug-bounty-program)
+  - Contact: [pornel@pornel.net](mailto:pornel@pornel.net)
 
   </details>
 - [Sparkling Society](https://hackerone.com/sparkling_society)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sparklingsociety.net
+  - [Website](http://www.sparklingsociety.net)
 
   </details>
 - [Speaky](https://hackerone.com/speaky)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://gospeaky.com
+  - [Website](http://gospeaky.com)
 
   </details>
 - [Speciality Clinic](https://hackerone.com/speciality_clinic)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://specialityclinic.com
+  - [Website](http://specialityclinic.com)
 
   </details>
 - [Spectra Energy](https://hackerone.com/spectraenergy)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.spectraenergy.com
+  - [Website](http://www.spectraenergy.com)
 
   </details>
 - [Spele.nl](https://hackerone.com/spele_nl)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://spele.nl
+  - [Website](http://spele.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -2641,7 +2624,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.spiegel.de
+  - [Website](http://www.spiegel.de)
   - Country: DE (inferred by scraper, unverified)
 
   </details>
@@ -2649,47 +2632,47 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://spigotmc.org
+  - [Website](http://spigotmc.org)
 
   </details>
 - [SplashID](https://hackerone.com/splashid)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://splashid.com
-  - Policy: https://bugcrowd.com/splashid
-  - Disclosure / contact: https://bugcrowd.com/splashid
+  - [Website](http://splashid.com)
+  - [Policy](https://bugcrowd.com/splashid)
+  - [Disclosure / contact](https://bugcrowd.com/splashid)
 
   </details>
 - [Splice Machine](https://hackerone.com/splice-machine)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://splicemachine.com
+  - [Website](http://splicemachine.com)
 
   </details>
 - [Splitwise OLD](https://hackerone.com/splitwise-old)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.splitwise.com/
-  - Policy: http://blog.splitwise.com/about/responsible-disclosure-special-thanks/
-  - Disclosure / contact: http://blog.splitwise.com/about/responsible-disclosure-special-thanks/
-  - Contact: `security@splitwise.com`
+  - [Website](https://www.splitwise.com/)
+  - [Policy](http://blog.splitwise.com/about/responsible-disclosure-special-thanks/)
+  - [Disclosure / contact](http://blog.splitwise.com/about/responsible-disclosure-special-thanks/)
+  - Contact: [security@splitwise.com](mailto:security@splitwise.com)
 
   </details>
 - [Spokeo](https://hackerone.com/spokeo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.spokeo.com/
+  - [Website](http://www.spokeo.com/)
 
   </details>
 - [Sportbox.ru](https://hackerone.com/sportbox_ru)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sportbox.ru
+  - [Website](http://sportbox.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -2697,7 +2680,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sporting.pt/
+  - [Website](http://www.sporting.pt/)
   - Country: PT (inferred by scraper, unverified)
 
   </details>
@@ -2705,124 +2688,124 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sportsauthority.com
+  - [Website](http://sportsauthority.com)
 
   </details>
 - [Sports Illustrated](https://hackerone.com/sports_illustrated)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.SI.com
+  - [Website](http://www.SI.com)
 
   </details>
 - [Sports Star](https://hackerone.com/sports_star)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://starsports.com
+  - [Website](http://starsports.com)
 
   </details>
 - [SportsDirect.com](https://hackerone.com/sportsdirect_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sportsdirect.com/
+  - [Website](http://www.sportsdirect.com/)
 
   </details>
 - [SPOX Redaktion](https://hackerone.com/spox_redaktion)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://spox.com
+  - [Website](http://spox.com)
 
   </details>
 - [SPRIM](https://hackerone.com/sprim)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sprim.com
+  - [Website](http://sprim.com)
 
   </details>
 - [SpringCentral](https://hackerone.com/springcentral)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://spring.io
-  - Policy: http://pivotal.io/security
-  - Contact: `security@pivotal.io`
+  - [Website](https://spring.io)
+  - [Policy](http://pivotal.io/security)
+  - Contact: [security@pivotal.io](mailto:security@pivotal.io)
 
   </details>
 - [Sprint](https://hackerone.com/sprint_external)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sprint.com
+  - [Website](http://sprint.com)
 
   </details>
 - [Sprout Social](https://hackerone.com/sproutsocial)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sproutsocial.com
-  - Policy: https://bugcrowd.com/sproutsocial
-  - Disclosure / contact: https://bugcrowd.com/sproutsocial
+  - [Website](http://sproutsocial.com)
+  - [Policy](https://bugcrowd.com/sproutsocial)
+  - [Disclosure / contact](https://bugcrowd.com/sproutsocial)
 
   </details>
 - [Sprout Social](https://hackerone.com/sprout-social)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sproutsocial.com
+  - [Website](http://sproutsocial.com)
 
   </details>
 - [sproutssolutions](https://hackerone.com/sproutssolutions)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sproutssolutions.com
+  - [Website](http://sproutssolutions.com)
 
   </details>
 - [SPS Commerce](https://hackerone.com/sps-commerce)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.spscommerce.com/
+  - [Website](http://www.spscommerce.com/)
 
   </details>
 - [Sqreen Inc](https://hackerone.com/sqreen)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.sqreen.com
-  - Contact: `security@sqreen.com`
+  - [Website](https://www.sqreen.com)
+  - Contact: [security@sqreen.com](mailto:security@sqreen.com)
 
   </details>
 - [Square Enix](https://hackerone.com/square_enix)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.square-enix.com/
+  - [Website](http://www.square-enix.com/)
 
   </details>
 - [Squarespace](https://hackerone.com/squarespace_old)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.squarespace.com
+  - [Website](http://www.squarespace.com)
 
   </details>
 - [Squeak](https://hackerone.com/squeak)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.squeak.org
+  - [Website](http://www.squeak.org)
 
   </details>
 - [Sri Manakula Vinayagar Engineering College](https://hackerone.com/sri_manakula_vinayagar_en)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://smvec.ac.in
+  - [Website](http://smvec.ac.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -2830,21 +2813,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://srprs.me
+  - [Website](http://srprs.me)
 
   </details>
 - [SSE Plc](https://hackerone.com/sse)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sse.com
+  - [Website](http://sse.com)
 
   </details>
 - [SSLDigitalSystems](https://hackerone.com/ssldigitalsystems)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.unipi.gr/
+  - [Website](http://www.unipi.gr/)
   - Country: GR (inferred by scraper, unverified)
 
   </details>
@@ -2852,22 +2835,22 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ssp-europe.eu
+  - [Website](http://ssp-europe.eu)
 
   </details>
 - [St. Jude Medical](https://hackerone.com/stjudemedical)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sjm.com
-  - Contact: `vulnerabilityreporting@sjm.com`
+  - [Website](http://www.sjm.com)
+  - Contact: [vulnerabilityreporting@sjm.com](mailto:vulnerabilityreporting@sjm.com)
 
   </details>
 - [St1](https://hackerone.com/st1)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://st1.se
+  - [Website](http://st1.se)
   - Country: SE (inferred by scraper, unverified)
 
   </details>
@@ -2875,7 +2858,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://st1.fi
+  - [Website](http://st1.fi)
   - Country: FI (inferred by scraper, unverified)
 
   </details>
@@ -2883,9 +2866,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.staatsloterij.nl/
-  - Policy: https://www.staatsloterij.nl/service/responsible-disclosure
-  - Contact: `digital@staatsloterij.com`
+  - [Website](https://www.staatsloterij.nl/)
+  - [Policy](https://www.staatsloterij.nl/service/responsible-disclosure)
+  - Contact: [digital@staatsloterij.com](mailto:digital@staatsloterij.com)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -2893,23 +2876,23 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://stackexchange.com
-  - Policy: https://stackexchange.com/about/security
-  - Disclosure / contact: https://stackoverflow.com/contact
+  - [Website](https://stackexchange.com)
+  - [Policy](https://stackexchange.com/about/security)
+  - [Disclosure / contact](https://stackoverflow.com/contact)
 
   </details>
 - [Stack Overflow](https://hackerone.com/stack_overflow)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://stackoverflow.com
+  - [Website](https://stackoverflow.com)
 
   </details>
 - [Stad Leuven](https://hackerone.com/stad_leuven)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://leuven.be
+  - [Website](http://leuven.be)
   - Country: BE (inferred by scraper, unverified)
 
   </details>
@@ -2917,15 +2900,15 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://standaloneinstaller.com
+  - [Website](http://standaloneinstaller.com)
 
   </details>
 - [Standard Bank](https://hackerone.com/standardbank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.standardbank.co.za
-  - Contact: `fulldisclosure@standardbank.co.za`
+  - [Website](http://www.standardbank.co.za)
+  - Contact: [fulldisclosure@standardbank.co.za](mailto:fulldisclosure@standardbank.co.za)
   - Country: ZA (inferred by scraper, unverified)
 
   </details>
@@ -2933,45 +2916,45 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.standardlife.com
+  - [Website](http://www.standardlife.com)
 
   </details>
 - [Stanford University](https://hackerone.com/stanford)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.stanford.edu
-  - Disclosure / contact: https://uit.stanford.edu/security/report-incident
+  - [Website](http://www.stanford.edu)
+  - [Disclosure / contact](https://uit.stanford.edu/security/report-incident)
 
   </details>
 - [Stanley Black & Decker](https://hackerone.com/stanleyblackanddecker)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://stanleyblackanddecker.com
+  - [Website](http://stanleyblackanddecker.com)
 
   </details>
 - [Staples](https://hackerone.com/staples)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://staples.com
-  - Policy: https://www.staples.com/hc?id=e1a99736-d8a6-4e75-8f1f-01658337ec4a
-  - Contact: `vulnerabilityreport@staples.com`
+  - [Website](http://staples.com)
+  - [Policy](https://www.staples.com/hc?id=e1a99736-d8a6-4e75-8f1f-01658337ec4a)
+  - Contact: [vulnerabilityreport@staples.com](mailto:vulnerabilityreport@staples.com)
 
   </details>
 - [StarTimes Nigeria](https://hackerone.com/startimes_nigeria)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://startimes.com
+  - [Website](http://startimes.com)
 
   </details>
 - [Startpagina](https://hackerone.com/startpagina)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://startpagina.nl
+  - [Website](http://startpagina.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -2979,117 +2962,117 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://starwoodpropertytrust.com
+  - [Website](http://starwoodpropertytrust.com)
 
   </details>
 - [State Farm](https://hackerone.com/state-farm-insurance-agen)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.statefarm.com/
+  - [Website](http://www.statefarm.com/)
 
   </details>
 - [State of Alaska](https://hackerone.com/state_of_alaska)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://alaska.gov
+  - [Website](http://alaska.gov)
 
   </details>
 - [State of Delware](https://hackerone.com/delaware)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://delaware.gov
-  - Policy: https://delaware.gov/help/responsible-disclosure.shtml
-  - Disclosure / contact: https://delaware.gov/help/responsible-disclosure.shtml
+  - [Website](https://delaware.gov)
+  - [Policy](https://delaware.gov/help/responsible-disclosure.shtml)
+  - [Disclosure / contact](https://delaware.gov/help/responsible-disclosure.shtml)
 
   </details>
 - [State of Ohio](https://hackerone.com/state_of_ohio)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ohio.gov
+  - [Website](http://ohio.gov)
 
   </details>
 - [State Street](https://hackerone.com/statestreet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://StateStreet.com
+  - [Website](http://StateStreet.com)
 
   </details>
 - [State University of New York](https://hackerone.com/state_university_of_new_y)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.suny.edu/
+  - [Website](http://www.suny.edu/)
 
   </details>
 - [States of Jersey](https://hackerone.com/states_of_jersey)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://gov.je
+  - [Website](http://gov.je)
 
   </details>
 - [Statista](https://hackerone.com/statista-1)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://statista.com
+  - [Website](http://statista.com)
 
   </details>
 - [Statoil ASA](https://hackerone.com/statoilasa)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.statoil.com
+  - [Website](http://www.statoil.com)
 
   </details>
 - [Statton Furniture Mfg. Company](https://hackerone.com/statton_furniture_mfg_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://statton.com
+  - [Website](http://statton.com)
 
   </details>
 - [StatusPage.io](https://hackerone.com/statuspageio)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://statuspage.io
-  - Policy: https://bugcrowd.com/statuspage
-  - Disclosure / contact: https://bugcrowd.com/statuspage
-  - Contact: `security@statuspage.io`
+  - [Website](http://statuspage.io)
+  - [Policy](https://bugcrowd.com/statuspage)
+  - [Disclosure / contact](https://bugcrowd.com/statuspage)
+  - Contact: [security@statuspage.io](mailto:security@statuspage.io)
 
   </details>
 - [Stealth](https://hackerone.com/stealth-45)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.example.com
+  - [Website](http://www.example.com)
 
   </details>
 - [Steam](https://hackerone.com/steam)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://steampowered.com
+  - [Website](http://steampowered.com)
 
   </details>
 - [STEAM Digital](https://hackerone.com/steam_digital)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://steam.com
+  - [Website](http://steam.com)
 
   </details>
 - [Steel Authority of India Limited](https://hackerone.com/sailsteel)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sail.co.in
+  - [Website](http://www.sail.co.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -3097,49 +3080,49 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.steinberg.net/en/products/cubase
+  - [Website](http://www.steinberg.net/en/products/cubase)
 
   </details>
 - [Steinhoff International](https://hackerone.com/steinhoffinternational)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://steinhoffinternational.com
+  - [Website](http://steinhoffinternational.com)
 
   </details>
 - [stensul](https://hackerone.com/stensul)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://stensul.com
+  - [Website](http://stensul.com)
 
   </details>
 - [Stericycle](https://hackerone.com/stericycleinc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.stericycle.com
+  - [Website](http://www.stericycle.com)
 
   </details>
 - [Stetson University](https://hackerone.com/stetson_university)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.stetson.edu
+  - [Website](http://www.stetson.edu)
 
   </details>
 - [Steve Jenkins](https://hackerone.com/steve_jenkins)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://jenkins.org
+  - [Website](http://jenkins.org)
 
   </details>
 - [Stichting AAP](https://hackerone.com/stichting_aap)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://aap.nl
+  - [Website](http://aap.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -3147,21 +3130,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://stitcher.com
+  - [Website](http://stitcher.com)
 
   </details>
 - [STMicroelectronics](https://hackerone.com/stworld)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://st.com
+  - [Website](http://st.com)
 
   </details>
 - [Stockland](https://hackerone.com/stockland)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.stockland.com.au
+  - [Website](http://www.stockland.com.au)
   - Country: AU (inferred by scraper, unverified)
 
   </details>
@@ -3169,14 +3152,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://stocktwits.com
+  - [Website](http://stocktwits.com)
 
   </details>
 - [Stoiximan](https://hackerone.com/stoiximan)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://stoiximan.gr
+  - [Website](http://stoiximan.gr)
   - Country: GR (inferred by scraper, unverified)
 
   </details>
@@ -3184,7 +3167,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://stopgame.ru
+  - [Website](http://stopgame.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -3192,14 +3175,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.storaenso.com
+  - [Website](http://www.storaenso.com)
 
   </details>
 - [Storebrand](https://hackerone.com/storebrandno)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://storebrand.no
+  - [Website](http://storebrand.no)
   - Country: NO (inferred by scraper, unverified)
 
   </details>
@@ -3207,72 +3190,72 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://storia.me
+  - [Website](http://storia.me)
 
   </details>
 - [Storied](https://hackerone.com/storied-2)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://storied.co
+  - [Website](http://storied.co)
 
   </details>
 - [STRABAG SE](https://hackerone.com/strabag)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.strabag.com
+  - [Website](http://www.strabag.com)
 
   </details>
 - [Stratasys](https://hackerone.com/stratasys)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.stratasys.com
+  - [Website](https://www.stratasys.com)
 
   </details>
 - [Streamup](https://hackerone.com/streamup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://streamup.com
+  - [Website](https://streamup.com)
 
   </details>
 - [Streets of New York](https://hackerone.com/streets_of_new_york)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://streetsofnewyork.com
+  - [Website](http://streetsofnewyork.com)
 
   </details>
 - [Stripe External](https://hackerone.com/stripe-external)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://stripe.com
-  - Policy: https://stripe.com/docs/security/stripe#disclosure-and-reward-program
+  - [Website](https://stripe.com)
+  - [Policy](https://stripe.com/docs/security/stripe#disclosure-and-reward-program)
 
   </details>
 - [Strive Capital](https://hackerone.com/strive-capital)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://strivecap.com
+  - [Website](http://strivecap.com)
 
   </details>
 - [Stryker](https://hackerone.com/stryker)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://strykercorp.com
-  - Policy: https://www.stryker.com/us/en/about/governance/cyber-security.html
+  - [Website](http://strykercorp.com)
+  - [Policy](https://www.stryker.com/us/en/about/governance/cyber-security.html)
 
   </details>
 - [Studentenwerk OstNiedersachsen](https://hackerone.com/stw_on)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://stw-on.de
+  - [Website](http://stw-on.de)
   - Country: DE (inferred by scraper, unverified)
 
   </details>
@@ -3280,7 +3263,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://srlfloan.edu.bb
+  - [Website](http://srlfloan.edu.bb)
   - Country: BB (inferred by scraper, unverified)
 
   </details>
@@ -3288,14 +3271,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.subaru.com
+  - [Website](http://www.subaru.com)
 
   </details>
 - [Subito.it](https://hackerone.com/subito_it)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://subito.it
+  - [Website](http://subito.it)
   - Country: IT (inferred by scraper, unverified)
 
   </details>
@@ -3303,14 +3286,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sublimetext.com
+  - [Website](http://www.sublimetext.com)
 
   </details>
 - [Submarino](https://hackerone.com/submarino)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://submarino.com.br
+  - [Website](http://submarino.com.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -3318,35 +3301,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.subsea7.com
+  - [Website](http://www.subsea7.com)
 
   </details>
 - [Subway](https://hackerone.com/subway)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://subway.com
+  - [Website](http://subway.com)
 
   </details>
 - [SuccessFactors](https://hackerone.com/successfactors)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.successfactors.com
+  - [Website](http://www.successfactors.com)
 
   </details>
 - [Successful Kim MyWay](https://hackerone.com/successful_kim_myway)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://myway.com
+  - [Website](http://myway.com)
 
   </details>
 - [Sud Ouest](https://hackerone.com/sud_ouest)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sudouest.fr
+  - [Website](http://sudouest.fr)
   - Country: FR (inferred by scraper, unverified)
 
   </details>
@@ -3354,21 +3337,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sustech.edu/
+  - [Website](http://www.sustech.edu/)
 
   </details>
 - [Suddenlink Communications](https://hackerone.com/suddenlink_communications)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.suddenlink.com/
+  - [Website](http://www.suddenlink.com/)
 
   </details>
 - [sudinfo](https://hackerone.com/sudinfo)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sudinfo.be
+  - [Website](http://sudinfo.be)
   - Country: BE (inferred by scraper, unverified)
 
   </details>
@@ -3376,28 +3359,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sugarcrm.com
+  - [Website](http://www.sugarcrm.com)
 
   </details>
 - [Sulake](https://hackerone.com/sulake)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sulake.com
+  - [Website](http://www.sulake.com)
 
   </details>
 - [Sulekha.com](https://hackerone.com/sulekha_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sulekha.com
+  - [Website](http://www.sulekha.com)
 
   </details>
 - [Suman Ramesh Tulsiani Technical Campus-Faculty of Engineering](https://hackerone.com/suman_ramesh_tulsiani_tec)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.srttc.ac.in
+  - [Website](http://www.srttc.ac.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -3405,7 +3388,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sumitomo-chem.co.jp
+  - [Website](http://sumitomo-chem.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -3413,7 +3396,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sumitomocorp.co.jp
+  - [Website](http://sumitomocorp.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -3421,7 +3404,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://smfg.co.jp
+  - [Website](http://smfg.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -3429,7 +3412,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://smth.jp
+  - [Website](http://smth.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -3437,7 +3420,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sumitomo-rd.co.jp
+  - [Website](http://sumitomo-rd.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -3445,7 +3428,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://srigroup.co.jp
+  - [Website](http://srigroup.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -3453,7 +3436,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.summitbank.com.pk//
+  - [Website](http://www.summitbank.com.pk//)
   - Country: PK (inferred by scraper, unverified)
 
   </details>
@@ -3461,51 +3444,51 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.sumologic.com
-  - Policy: https://www.sumologic.com/compliance
-  - Contact: `security-support@sumologic.com`
+  - [Website](https://www.sumologic.com)
+  - [Policy](https://www.sumologic.com/compliance)
+  - Contact: [security-support@sumologic.com](mailto:security-support@sumologic.com)
 
   </details>
 - [Sun Art Retail Group](https://hackerone.com/sunartretailgroupltd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sunartretail.com
+  - [Website](http://sunartretail.com)
 
   </details>
 - [Sun Hung Kai Properties Limited](https://hackerone.com/shkpreadingclub)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.shkp.com
+  - [Website](http://www.shkp.com)
 
   </details>
 - [Sun Life Financial](https://hackerone.com/sunlife)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://SunLife.com
+  - [Website](http://SunLife.com)
 
   </details>
 - [Sun Pharma](https://hackerone.com/sunpharmair)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sunpharma.com
+  - [Website](http://www.sunpharma.com)
 
   </details>
 - [Sun Sentinel](https://hackerone.com/sun_sentinel)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sun-sentinel.com/
+  - [Website](http://www.sun-sentinel.com/)
 
   </details>
 - [Sunac China Holdings](https://hackerone.com/sunacchinaholdingslimi)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sunac.com.cn
+  - [Website](http://sunac.com.cn)
   - Country: CN (inferred by scraper, unverified)
 
   </details>
@@ -3513,21 +3496,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sunbirdfx.com
+  - [Website](http://sunbirdfx.com)
 
   </details>
 - [Suncor Energy](https://hackerone.com/suncorenergy)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.suncor.com
+  - [Website](http://www.suncor.com)
 
   </details>
 - [Suncorp Group](https://hackerone.com/suncorpgroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.suncorpgroup.com.au
+  - [Website](http://www.suncorpgroup.com.au)
   - Country: AU (inferred by scraper, unverified)
 
   </details>
@@ -3535,44 +3518,44 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://cnsuning.com
+  - [Website](http://cnsuning.com)
 
   </details>
 - [sunny leone](https://hackerone.com/sunny_leone)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sunnyleone.com
+  - [Website](http://sunnyleone.com)
 
   </details>
 - [Sunrise](https://hackerone.com/sunrise)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sunrise.am
-  - Policy: https://bugcrowd.com/sunrise
-  - Disclosure / contact: https://bugcrowd.com/sunrise
+  - [Website](http://sunrise.am)
+  - [Policy](https://bugcrowd.com/sunrise)
+  - [Disclosure / contact](https://bugcrowd.com/sunrise)
 
   </details>
 - [SunTrust](https://hackerone.com/suntrust)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://SunTrust.com
+  - [Website](http://SunTrust.com)
 
   </details>
 - [SUNY Poly](https://hackerone.com/suny_poly)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sunypoly.edu
+  - [Website](http://sunypoly.edu)
 
   </details>
 - [Superior University](https://hackerone.com/superior_university)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://superior.edu.pk
+  - [Website](http://superior.edu.pk)
   - Country: PK (inferred by scraper, unverified)
 
   </details>
@@ -3580,7 +3563,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://superjob.ru
+  - [Website](http://superjob.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -3588,21 +3571,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://supervalu.com
+  - [Website](http://supervalu.com)
 
   </details>
 - [Sure International](https://hackerone.com/sure_international)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sure.com
+  - [Website](http://www.sure.com)
 
   </details>
 - [SURFnet](https://hackerone.com/surfnet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.surfnet.nl
+  - [Website](http://www.surfnet.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -3610,7 +3593,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.surgutneftegas.ru/en/
+  - [Website](http://www.surgutneftegas.ru/en/)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -3618,7 +3601,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://surugabank.co.jp
+  - [Website](http://surugabank.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -3626,21 +3609,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.surveygizmo.com/
+  - [Website](http://www.surveygizmo.com/)
 
   </details>
 - [SUSE](https://hackerone.com/suse)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.suse.com
+  - [Website](http://www.suse.com)
 
   </details>
 - [Suzuken](https://hackerone.com/suzuken)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://suzuken.co.jp
+  - [Website](http://suzuken.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -3648,7 +3631,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://suzuki.co.jp
+  - [Website](http://suzuki.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -3656,7 +3639,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://svtplay.se
+  - [Website](http://svtplay.se)
   - Country: SE (inferred by scraper, unverified)
 
   </details>
@@ -3664,35 +3647,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.swagbucks.com/
+  - [Website](http://www.swagbucks.com/)
 
   </details>
 - [Swarovski](https://hackerone.com/swarovski)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://swarovski.com
+  - [Website](http://swarovski.com)
 
   </details>
 - [Swatch](https://hackerone.com/swatch)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://swatch.com
+  - [Website](http://swatch.com)
 
   </details>
 - [Swatch Group](https://hackerone.com/swatchgroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://swatchgroup.com
+  - [Website](http://swatchgroup.com)
 
   </details>
 - [Swedbank](https://hackerone.com/swedbank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://swedbank.se
+  - [Website](http://swedbank.se)
   - Country: SE (inferred by scraper, unverified)
 
   </details>
@@ -3700,14 +3683,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sobi.com/
+  - [Website](http://www.sobi.com/)
 
   </details>
 - [Swedish Websecurity](https://hackerone.com/swedish_websecurity)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://websecurity.se
+  - [Website](http://websecurity.se)
   - Country: SE (inferred by scraper, unverified)
 
   </details>
@@ -3715,46 +3698,46 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sweet.tv
-  - Contact: `sweettv_bbp@ukr.net`
+  - [Website](http://sweet.tv)
+  - Contact: [sweettv_bbp@ukr.net](mailto:sweettv_bbp@ukr.net)
 
   </details>
 - [Swiggy](https://hackerone.com/swiggy)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.swiggy.com
-  - Disclosure / contact: https://www.swiggy.com/bug-bounty
+  - [Website](http://www.swiggy.com)
+  - [Disclosure / contact](https://www.swiggy.com/bug-bounty)
 
   </details>
 - [Swire Pacific](https://hackerone.com/swirepacific)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://swirepacific.com
+  - [Website](http://swirepacific.com)
 
   </details>
 - [Swiss Life](https://hackerone.com/swisslife)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.swisslife.com
+  - [Website](http://www.swisslife.com)
 
   </details>
 - [Swiss Re International Se/Japan](https://hackerone.com/swissre)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.swissre.com
+  - [Website](http://www.swissre.com)
 
   </details>
 - [Swisscom](https://hackerone.com/swisscom)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://bugbounty.swisscom.ch
-  - Policy: https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html
-  - Disclosure / contact: http://bugbounty.swisscom.ch
+  - [Website](http://bugbounty.swisscom.ch)
+  - [Policy](https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html)
+  - [Disclosure / contact](http://bugbounty.swisscom.ch)
   - Country: CH (inferred by scraper, unverified)
 
   </details>
@@ -3762,7 +3745,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://swissfriends.ch
+  - [Website](http://swissfriends.ch)
   - Country: CH (inferred by scraper, unverified)
 
   </details>
@@ -3770,14 +3753,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://swit.io
+  - [Website](http://swit.io)
 
   </details>
 - [SWITCH](https://hackerone.com/switch)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://switch.ch
+  - [Website](http://switch.ch)
   - Country: CH (inferred by scraper, unverified)
 
   </details>
@@ -3785,35 +3768,35 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.switch.co
+  - [Website](http://www.switch.co)
 
   </details>
 - [Sword & Shield Enterprise Security](https://hackerone.com/sword_shield_enterprise_s)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://swordshield.com
+  - [Website](http://swordshield.com)
 
   </details>
 - [SwPt.org](https://hackerone.com/swpt_org)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://swpt.org
+  - [Website](http://swpt.org)
 
   </details>
 - [SXSW](https://hackerone.com/sxsw-interactive)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sxsw.com
+  - [Website](http://sxsw.com)
 
   </details>
 - [Sydbank](https://hackerone.com/sydbank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sydbank.dk
+  - [Website](http://sydbank.dk)
   - Country: DK (inferred by scraper, unverified)
 
   </details>
@@ -3821,7 +3804,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sse.se
+  - [Website](http://sse.se)
   - Country: SE (inferred by scraper, unverified)
 
   </details>
@@ -3829,10 +3812,10 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://symantec.com
-  - Policy: http://www.symantec.com/security/
-  - Disclosure / contact: http://www.symantec.com/security/
-  - Contact: `secure@symantec.com`
+  - [Website](http://symantec.com)
+  - [Policy](http://www.symantec.com/security/)
+  - [Disclosure / contact](http://www.symantec.com/security/)
+  - Contact: [secure@symantec.com](mailto:secure@symantec.com)
 
   </details>
 - [Symbaloo](https://hackerone.com/symbaloo)
@@ -3840,7 +3823,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://symbios.pk
+  - [Website](http://symbios.pk)
   - Country: PK (inferred by scraper, unverified)
 
   </details>
@@ -3848,88 +3831,88 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.symetra.com
+  - [Website](http://www.symetra.com)
 
   </details>
 - [Symfony](https://hackerone.com/symfony)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://symfony.com
+  - [Website](https://symfony.com)
 
   </details>
 - [Symphony](https://hackerone.com/symphony-3)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://symphony.com
-  - Policy: https://hackerone.com/symphony
-  - Disclosure / contact: https://hackerone.com/users/sign_up
+  - [Website](http://symphony.com)
+  - [Policy](https://hackerone.com/symphony)
+  - [Disclosure / contact](https://hackerone.com/users/sign_up)
 
   </details>
 - [Synaptics](https://hackerone.com/synaptics)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.synaptics.com
+  - [Website](http://www.synaptics.com)
 
   </details>
 - [Sync.com](https://hackerone.com/sync_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://sync.com
+  - [Website](http://sync.com)
 
   </details>
 - [Syndicate Bank](https://hackerone.com/syndicatebank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://syndicatebank.com
+  - [Website](http://syndicatebank.com)
 
   </details>
 - [Syngenta](https://hackerone.com/syngenta)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://syngenta.com
+  - [Website](http://syngenta.com)
 
   </details>
 - [Synnex](https://hackerone.com/synnex)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.synnex.com/
+  - [Website](http://www.synnex.com/)
 
   </details>
 - [Synology](https://hackerone.com/synology)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.synology.com
-  - Policy: https://www.synology.com/en-global/security/bounty_program
-  - Contact: `bounty@synology.com`
+  - [Website](http://www.synology.com)
+  - [Policy](https://www.synology.com/en-global/security/bounty_program)
+  - Contact: [bounty@synology.com](mailto:bounty@synology.com)
 
   </details>
 - [SYNONYM Escola de Idiomas & SYNONYM Franquias em Idiomas](https://hackerone.com/synonym_escola_de_idiomas)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://synonym.com
+  - [Website](http://synonym.com)
 
   </details>
 - [Synovus Financial Corp](https://hackerone.com/synovus)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.synovus.com
+  - [Website](http://www.synovus.com)
 
   </details>
 - [Sysco](https://hackerone.com/sysco)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.sysco.com
+  - [Website](http://www.sysco.com)
 
   </details>
 

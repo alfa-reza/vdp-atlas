@@ -1,29 +1,30 @@
 # Jerman
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Germany.md)
 
-**44 VDP & bounty aktif** · **28 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (30)](#pemerintah-daerah-30) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Universitas & institusi (10)](#universitas--institusi-10)
+**44 VDP & bounty aktif** · **28 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (30)](#pemerintah-daerah-30) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Universitas & institusi (10)](#universitas--institusi-10)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> Suvenir / imbalan token
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> Kredit CVE
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (2)
 
-- [BAMF - Federal Office for Migration and Refugees](https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [BAMF - Federal Office for Migration and Refugees](https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -35,11 +36,11 @@
 
   </details>
 
-- [BSI/CERT-Bund CVD](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [BSI/CERT-Bund CVD](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@bsi.bund.de`
+  - Kontak: [vulnerability@bsi.bund.de](mailto:vulnerability@bsi.bund.de)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "not to pursue criminal charges against you as long as you have complied with the Policy and Principles. This does not apply if recognizable criminal intentions have been or are being pursued."
   - Pengakuan: Hall of Fame
@@ -52,11 +53,11 @@
 
 ## Pemerintah daerah (30)
 
-- [Berlin](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Berlin](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@berlinonline.net`
+  - Kontak: [security@berlinonline.net](mailto:security@berlinonline.net)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: DE
   - Domain: `berlin.de`
@@ -65,11 +66,11 @@
 
   </details>
 
-- [FH Münster](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [FH Münster](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it-security@fh-muenster.de`
+  - Kontak: [it-security@fh-muenster.de](mailto:it-security@fh-muenster.de)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Not to take legal action against individuals who act in accordance with these rules and in good faith."
   - Pengakuan: Hall of Fame, Surat apresiasi
@@ -80,11 +81,11 @@
 
   </details>
 
-- [Fulda UAS](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Fulda UAS](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it-sicherheit@hs-fulda.de`
+  - Kontak: [it-sicherheit@hs-fulda.de](mailto:it-sicherheit@hs-fulda.de)
   - Pengakuan: Surat apresiasi
   - Bahasa: EN
   - Domain: `it-sicherheit.hs-fulda.de`
@@ -93,7 +94,7 @@
 
   </details>
 
-- [Landkreis Miltenberg](https://www.landkreis-miltenberg.de/vdp.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Landkreis Miltenberg](https://www.landkreis-miltenberg.de/vdp.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -107,11 +108,11 @@
 
   </details>
 
-- [Main-Kinzig-Kreis](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [Main-Kinzig-Kreis](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it-sicherheit@mkk.de`
+  - Kontak: [it-sicherheit@mkk.de](mailto:it-sicherheit@mkk.de)
   - Safe harbor: Parsial
   - Pengakuan: Ucapan terima kasih
   - Bahasa: DE
@@ -121,7 +122,7 @@
 
   </details>
 
-- [Mainz](https://mainz.de/cvd-meldung-von-schwachstellen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Mainz](https://mainz.de/cvd-meldung-von-schwachstellen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -139,7 +140,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://service.muenchen.de/intelliform/forms/01/01/01/meldungschwachstellen/index
+  - [Pengajuan](https://service.muenchen.de/intelliform/forms/01/01/01/meldungschwachstellen/index)
   - Bahasa: EN/DE
   - Domain: `lhm.muenchen.swm.de`
   - Kanal: form
@@ -147,7 +148,7 @@
 
   </details>
 
-- [Oberhausen](https://www.oberhausen.de/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Oberhausen](https://www.oberhausen.de/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -161,7 +162,7 @@
 
   </details>
 
-- [Ravensburg](https://www.ravensburg.de/rv/security-policy.php) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Ravensburg](https://www.ravensburg.de/rv/security-policy.php) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -173,7 +174,7 @@
 
   </details>
 
-- [Sächsische Staatskanzlei](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Sächsische Staatskanzlei](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -186,11 +187,11 @@
 
   </details>
 
-- [THWS](https://itsc.thws.de/en/itsc/white-hat-heroes/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [THWS](https://itsc.thws.de/en/itsc/white-hat-heroes/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@thws.de`
+  - Kontak: [security@thws.de](mailto:security@thws.de)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not take legal action against you, nor will we ask the investigating authorities to take action against you."
   - Pengakuan: Hall of Fame
@@ -201,7 +202,7 @@
 
   </details>
 
-- [TU Braunschweig](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [TU Braunschweig](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -213,7 +214,7 @@
 
   </details>
 
-- [Wuppertal](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Wuppertal](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -232,66 +233,66 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Bayern-CERT / LSI Bayern](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bayern-CERT / LSI Bayern](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@bayern.de`
+  - Kontak: [cert@bayern.de](mailto:cert@bayern.de)
   - Bahasa: DE/EN
   - Domain: `cert.bayern.de`
   - Kanal: email
   - Konstituensi otoritas Bayern; temuan pasif/koordinasi saja.
 
   </details>
-- [CERT Mecklenburg-Vorpommern](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT Mecklenburg-Vorpommern](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@mv-regierung.de`
+  - Kontak: [cert@mv-regierung.de](mailto:cert@mv-regierung.de)
   - Bahasa: DE
   - Domain: `mv-regierung.de`, `regierung-mv.de`
   - Kanal: email
   - Tim tanggap darurat komputer untuk badan kota dan negara bagian di Mecklenburg-Vorpommern. Kunci PGP dan deskripsi RFC2350 diterbitkan.
 
   </details>
-- [CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)](https://www.certnord.de) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)](https://www.certnord.de) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@certnord.de`
+  - Kontak: [cert@certnord.de](mailto:cert@certnord.de)
   - Bahasa: DE
   - Domain: `certnord.de`
   - Kanal: email
   - CERT untuk administrasi negara bagian Schleswig-Holstein, Hamburg, Bremen dan Sachsen-Anhalt, dioperasikan di Dataport. Laporan insiden via email atau telepon; formulir pelaporan tersedia dalam PDF.
 
   </details>
-- [CERT NRW](https://cert.nrw.de/disclosure.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT NRW](https://cert.nrw.de/disclosure.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@it.nrw.de`
-  - Pengajuan: https://cert.nrw.de/kontakt.html
+  - Kontak: [cert@it.nrw.de](mailto:cert@it.nrw.de)
+  - [Pengajuan](https://cert.nrw.de/kontakt.html)
   - Bahasa: DE
   - Domain: `cert.nrw.de`, `it.nrw.de`
   - Kanal: email
   - CERT administrasi negara bagian Nordrhein-Westfalen. Menerbitkan kebijakan pengungkapan terkoordinasi dan dapat dihubungi di cert@it.nrw.de.
 
   </details>
-- [CERT Rheinland-Pfalz (CERT-rlp)](https://cert.rlp.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT Rheinland-Pfalz (CERT-rlp)](https://cert.rlp.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `soc@cert.rlp.de`
-  - Kebijakan: https://cert.rlp.de/fileadmin/cert/Teaminfo_RFC2350_v3.1.pdf
-  - security.txt: https://www.rlp.de/.well-known/security.txt
-  - PGP: https://cert.rlp.de/fileadmin/cert/soc%40cert.rlp.de.pub.sig.asc
+  - Kontak: [soc@cert.rlp.de](mailto:soc@cert.rlp.de)
+  - [Kebijakan](https://cert.rlp.de/fileadmin/cert/Teaminfo_RFC2350_v3.1.pdf)
+  - [security.txt](https://www.rlp.de/.well-known/security.txt)
+  - [PGP](https://cert.rlp.de/fileadmin/cert/soc%40cert.rlp.de.pub.sig.asc)
   - Bahasa: DE/EN
   - Domain: `cert.rlp.de`, `rlp.de`
   - Kanal: email, security_txt
   - CERT administrasi negara bagian Rheinland-Pfalz. RFC2350 mencantumkan soc@cert.rlp.de; security.txt rlp.de mencantumkan security@cert.rlp.de sebagai kontak.
 
   </details>
-- [CERT-Brandenburg / ZIT-BB](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [CERT-Brandenburg / ZIT-BB](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -301,86 +302,86 @@
   - Halaman layanan CERT-Brandenburg yang menerima laporan kerentanan pasif tanpa safe harbor.
 
   </details>
-- [Landeshauptstadt Wiesbaden](https://www.wiesbaden.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Landeshauptstadt Wiesbaden](https://www.wiesbaden.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it-sicherheit@wiesbaden.de`
-  - Kebijakan: https://www.wiesbaden.de/nutzungsbedingungen
+  - Kontak: [it-sicherheit@wiesbaden.de](mailto:it-sicherheit@wiesbaden.de)
+  - [Kebijakan](https://www.wiesbaden.de/nutzungsbedingungen)
   - Bahasa: DE/EN
   - Domain: `wiesbaden.de`
   - Kanal: security_txt, email
   - security.txt ibu kota negara bagian Hessen, Wiesbaden, dengan kontak keamanan TI kota.
 
   </details>
-- [SachsenCERT / Freistaat Sachsen](https://www.sachsen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SachsenCERT / Freistaat Sachsen](https://www.sachsen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `sax.cert@cert.sachsen.de`
+  - Kontak: [sax.cert@cert.sachsen.de](mailto:sax.cert@cert.sachsen.de)
   - Bahasa: DE/EN
   - Domain: `sachsen.de`
   - Kanal: security_txt, email
   - security.txt Negara Bagian Sachsen untuk kontak respons insiden, termasuk nomor telepon.
 
   </details>
-- [Stadt Aachen](https://www.aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Aachen](https://www.aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `komcert@regioit.de`
-  - PGP: https://komcert.regioit.de/documents/asc/KomCERT_at_regioit_de_asc.txt
+  - Kontak: [komcert@regioit.de](mailto:komcert@regioit.de)
+  - [PGP](https://komcert.regioit.de/documents/asc/KomCERT_at_regioit_de_asc.txt)
   - Bahasa: DE/EN
   - Domain: `aachen.de`
   - Kanal: security_txt, email
   - security.txt Kota Aachen. Penerimaan laporan ditangani KomCERT dari regio iT, penyedia TI pemerintah daerah, dengan kunci PGP yang diterbitkan.
 
   </details>
-- [Stadt Augsburg](https://www.augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Augsburg](https://www.augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `sicherheit.it@augsburg.de`
+  - Kontak: [sicherheit.it@augsburg.de](mailto:sicherheit.it@augsburg.de)
   - Bahasa: DE/EN
   - Domain: `augsburg.de`
   - Kanal: security_txt, email
   - security.txt Kota Augsburg dengan alamat kontak keamanan TI sendiri.
 
   </details>
-- [Stadt Freiburg im Breisgau](https://www.freiburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Freiburg im Breisgau](https://www.freiburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `irt-ext@komm.one`
+  - Kontak: [irt-ext@komm.one](mailto:irt-ext@komm.one)
   - Bahasa: DE/EN
   - Domain: `freiburg.de`
   - Kanal: security_txt, email
   - security.txt Kota Freiburg. Penerimaan laporan ditangani tim respons insiden komm.one, penyedia TI pemerintah kota Baden-Wuerttemberg.
 
   </details>
-- [Stadt Köln](https://www.koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Köln](https://www.koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `technik@koeln.de`
+  - Kontak: [technik@koeln.de](mailto:technik@koeln.de)
   - Bahasa: DE
   - Domain: `koeln.de`
   - Kanal: security_txt, email
   - security.txt Kota Köln dengan kontak teknis untuk laporan keamanan.
 
   </details>
-- [Stadt Leipzig](https://www.leipzig.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadt Leipzig](https://www.leipzig.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `informationssicherheit@leipzig.de`
+  - Kontak: [informationssicherheit@leipzig.de](mailto:informationssicherheit@leipzig.de)
   - Bahasa: DE
   - Domain: `leipzig.de`
   - Kanal: security_txt, email
   - security.txt Kota Leipzig yang menunjuk ke kontak keamanan informasinya.
 
   </details>
-- [Stuttgart](https://stuttgart.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stuttgart](https://stuttgart.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -390,22 +391,22 @@
   - Terbuka untuk peneliti internasional. Kontak security.txt saja; temuan pasif.
 
   </details>
-- [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@tlrz.thueringen.de`
+  - Kontak: [cert@tlrz.thueringen.de](mailto:cert@tlrz.thueringen.de)
   - Bahasa: DE
   - Domain: `tlrz.thueringen.de`
   - Kanal: email
   - CERT administrasi negara bagian Thüringen di Thüringer Landesrechenzentrum. Laporan eksternal dapat dikirim ke cert@tlrz.thueringen.de.
 
   </details>
-- [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@uni-muenster.de`
+  - Kontak: [cert@uni-muenster.de](mailto:cert@uni-muenster.de)
   - Pengakuan: Hall of Fame
   - Bahasa: DE/EN
   - Domain: `uni-muenster.de`
@@ -413,11 +414,11 @@
   - Daftar acknowledgments bertanggal; entri terbaru 23 Nov 2026.
 
   </details>
-- [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@darmstadt.de`
+  - Kontak: [abuse@darmstadt.de](mailto:abuse@darmstadt.de)
   - Bahasa: DE/EN
   - Domain: `darmstadt.de`
   - Kanal: security_txt, email
@@ -431,18 +432,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@audi.de`
+  - Kontak: [vulnerability@audi.de](mailto:vulnerability@audi.de)
   - Domain: `audi.de`
   - Kanal: email
   - Produsen mobil Jerman dengan saluran pelaporan kerentanan keamanan siber.
 
   </details>
 
-- [Avira](https://www.avira.com/en/support-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Avira](https://www.avira.com/en/support-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerabilities@avira.com`
+  - Kontak: [vulnerabilities@avira.com](mailto:vulnerabilities@avira.com)
   - Imbalan: Bounty berbayar
   - Domain: `avira.com`
   - Kanal: email
@@ -450,12 +451,12 @@
 
   </details>
 
-- [AVM](https://avm.de/service/sicherheitsinfos-zu-updates/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [AVM](https://avm.de/service/sicherheitsinfos-zu-updates/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@avm.de`
-  - PGP: https://avm.de/fileadmin/user_upload/Global/Service/Sicherheit/avm_security.asc
+  - Kontak: [security@avm.de](mailto:security@avm.de)
+  - [PGP](https://avm.de/fileadmin/user_upload/Global/Service/Sicherheit/avm_security.asc)
   - Pengakuan: Hall of Fame
   - Domain: `avm.de`
   - Kanal: email
@@ -463,11 +464,11 @@
 
   </details>
 
-- [BASF](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [BASF](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `securemail@basf.com`
+  - Kontak: [securemail@basf.com](mailto:securemail@basf.com)
   - Pengakuan: Suvenir
   - Domain: `basf.com`
   - Kanal: email
@@ -479,7 +480,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://infosys.beckhoff.com/content/1033/ipc_security/4253485067.html
+  - [Pengajuan](https://infosys.beckhoff.com/content/1033/ipc_security/4253485067.html)
   - Domain: `infosys.beckhoff.com`
   - Kanal: form
   - Perusahaan otomasi industri Jerman yang berkantor pusat di Verl.
@@ -490,7 +491,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugs2019@bitcoin.de`
+  - Kontak: [bugs2019@bitcoin.de](mailto:bugs2019@bitcoin.de)
   - Domain: `bitcoin.de`
   - Kanal: email
   - Bursa kripto Jerman dengan program bug bounty.
@@ -501,7 +502,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `report-vulnerabilities@bmwgroup.com`
+  - Kontak: [report-vulnerabilities@bmwgroup.com](mailto:report-vulnerabilities@bmwgroup.com)
   - Domain: `bmwgroup.com`
   - Kanal: email
   - Produsen mobil Jerman yang berkantor pusat di Munich dengan halaman pelaporan keamanan.
@@ -512,7 +513,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://psirt.bosch.com/report-a-vulnerability/
+  - [Pengajuan](https://psirt.bosch.com/report-a-vulnerability/)
   - Domain: `psirt.bosch.com`
   - Kanal: form
   - Perusahaan teknik dan teknologi Jerman yang berkantor pusat di Gerlingen; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -523,7 +524,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@caspar-health.com`
+  - Kontak: [security@caspar-health.com](mailto:security@caspar-health.com)
   - Domain: `caspar-health.com`
   - Kanal: email
   - Caspar Health adalah platform rehabilitasi digital yang berbasis di Berlin dengan halaman pengungkapan kerentanan.
@@ -534,7 +535,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@burda-forward.de`
+  - Kontak: [security@burda-forward.de](mailto:security@burda-forward.de)
   - Domain: `burda-forward.de`
   - Kanal: email
   - Grup media Jerman BurdaForward, operator chip.de, dengan halaman keamanan untuk laporan kerentanan.
@@ -555,14 +556,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@df.eu`
+  - Kontak: [security@df.eu](mailto:security@df.eu)
   - Domain: `df.eu`
   - Kanal: email
   - DomainFactory adalah perusahaan hosting asal Jerman yang berkantor pusat di Munich dengan halaman kebijakan whitehat.
 
   </details>
 
-- [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -576,7 +577,7 @@
 
   </details>
 
-- [Forgejo](https://forgejo.org/faq/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (parsial)
+- [Forgejo](https://forgejo.org/faq/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -594,7 +595,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.gdatasoftware.com/faq/consumer/submit-a-suspicious-file-app-or-url
+  - [Pengajuan](https://www.gdatasoftware.com/faq/consumer/submit-a-suspicious-file-app-or-url)
   - Domain: `gdata-software.com`
   - Kanal: form
   - G DATA adalah vendor keamanan siber asal Jerman dengan halaman pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -605,7 +606,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.greenbone.net/en/contact/
+  - [Pengajuan](https://www.greenbone.net/en/contact/)
   - Domain: `greenbone.net`
   - Kanal: form
   - Perusahaan perangkat lunak keamanan asal Jerman dengan halaman pengungkapan kerentanan yang bertanggung jawab.
@@ -616,7 +617,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@helios-gesundheit.de`
+  - Kontak: [security@helios-gesundheit.de](mailto:security@helios-gesundheit.de)
   - Domain: `helios-gesundheit.de`
   - Kanal: email
   - Grup rumah sakit Jerman Helios Gesundheit dengan halaman bug bounty khusus.
@@ -627,7 +628,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@internetwache.org`
+  - Kontak: [security@internetwache.org](mailto:security@internetwache.org)
   - Domain: `en.internetwache.org`
   - Kanal: email
   - Internetwache adalah perusahaan riset keamanan asal Berlin dengan halaman pengungkapan keamanan khusus. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
@@ -648,7 +649,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@daimler.com`
+  - Kontak: [security@daimler.com](mailto:security@daimler.com)
   - Domain: `mercedes-benz.com`
   - Kanal: email
   - Mercedes-Benz menerbitkan pedoman pengungkapan terkoordinasi bagi peneliti keamanan.
@@ -659,7 +660,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `psirt@nospamproxy.com`
+  - Kontak: [psirt@nospamproxy.com](mailto:psirt@nospamproxy.com)
   - Domain: `nospamproxy.de`
   - Kanal: email
   - Vendor keamanan email Jerman NoSpamProxy. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
@@ -670,7 +671,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@paymill.com`
+  - Kontak: [security@paymill.com](mailto:security@paymill.com)
   - Domain: `developers.paymill.com`
   - Kanal: email
   - Paymill adalah penyedia pembayaran asal Jerman yang menerbitkan standar keamanan developer dan kontak keamanan.
@@ -681,8 +682,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@raidboxes.io`
-  - security.txt: https://raidboxes.io/security.txt
+  - Kontak: [security@raidboxes.io](mailto:security@raidboxes.io)
+  - [security.txt](https://raidboxes.io/security.txt)
   - Bahasa: EN
   - Domain: `raidboxes.io`
   - Kanal: email, security_txt
@@ -694,14 +695,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html#ContactInformation
+  - [Pengajuan](https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html#ContactInformation)
   - Domain: `new.siemens.com`
   - Kanal: form
   - Konglomerat industri dan teknologi Jerman dengan proses kerentanan CERT khusus; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
 
   </details>
 
-- [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -714,7 +715,7 @@
 
   </details>
 
-- [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -730,7 +731,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security-reports@new-work.se`
+  - Kontak: [security-reports@new-work.se](mailto:security-reports@new-work.se)
   - Domain: `xing.com`
   - Kanal: email
   - Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350.
@@ -742,7 +743,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [AKDB](https://www.akdb.de/service/schwachstelle-melden/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [AKDB](https://www.akdb.de/service/schwachstelle-melden/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -752,7 +753,7 @@
   - Portal pelaporan kerentanan AKDB untuk temuan pasif tanpa safe harbor atau pengakuan.
 
   </details>
-- [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -762,11 +763,11 @@
   - Security.txt Dataport yang menyediakan kontak pelaporan pasif tanpa ketentuan safe harbor.
 
   </details>
-- [Stadtwerke München (SWM)](https://www.swm.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Stadtwerke München (SWM)](https://www.swm.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@swm.de`
+  - Kontak: [security@swm.de](mailto:security@swm.de)
   - Bahasa: EN/DE
   - Domain: `swm.de`
   - Kanal: email, security_txt
@@ -776,15 +777,15 @@
 
 ## Universitas & institusi (10)
 
-- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@hs-bremen.de`
-  - Kebijakan: https://www.hs-bremen.de/en/security/disclosure-policy
-  - Pengajuan: https://www.hs-bremen.de/en/security
-  - security.txt: https://www.hs-bremen.de/.well-known/security.txt
-  - Hall of Fame: https://www.hs-bremen.de/en/security/hall-of-fame
+  - Kontak: [security@hs-bremen.de](mailto:security@hs-bremen.de)
+  - [Kebijakan](https://www.hs-bremen.de/en/security/disclosure-policy)
+  - [Pengajuan](https://www.hs-bremen.de/en/security)
+  - [security.txt](https://www.hs-bremen.de/.well-known/security.txt)
+  - [Hall of Fame](https://www.hs-bremen.de/en/security/hall-of-fame)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "not to initiate criminal proceedings against you as long as you have complied with the principles. This does not apply if recognisable criminal intentions have been or are being pursued."
   - Pengakuan: Hall of Fame
@@ -795,11 +796,11 @@
 
   </details>
 
-- [Universität Stuttgart (RUS-CERT)](https://cert.uni-stuttgart.de/responsible-disclosure) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Universität Stuttgart (RUS-CERT)](https://cert.uni-stuttgart.de/responsible-disclosure) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `mail@cert.uni-stuttgart.de`
+  - Kontak: [mail@cert.uni-stuttgart.de](mailto:mail@cert.uni-stuttgart.de)
   - Pengakuan: Surat apresiasi
   - Bahasa: EN
   - Domain: `cert.uni-stuttgart.de`
@@ -813,47 +814,47 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [FH Aachen](https://www.fh-aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [FH Aachen](https://www.fh-aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `soc@fh-aachen.de`
+  - Kontak: [soc@fh-aachen.de](mailto:soc@fh-aachen.de)
   - Bahasa: EN/DE
   - Domain: `fh-aachen.de`
   - Kanal: email, security_txt
   - Izin dulu.
 
   </details>
-- [Goethe-Universität Frankfurt](https://assets.uni-frankfurt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Goethe-Universität Frankfurt](https://assets.uni-frankfurt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it-sicherheit@uni-frankfurt.de`
+  - Kontak: [it-sicherheit@uni-frankfurt.de](mailto:it-sicherheit@uni-frankfurt.de)
   - Bahasa: EN/DE
   - Domain: `assets.uni-frankfurt.de`
   - Kanal: email, security_txt
   - Kontak it-sicherheit@uni-frankfurt.de; file ditandatangani. Tidak ada kebijakan atau izin pengujian di file itu sendiri.
 
   </details>
-- [Humboldt-Universität zu Berlin](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Humboldt-Universität zu Berlin](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@hu-berlin.de`
-  - security.txt: https://www.hu-berlin.de/.well-known/security.txt
+  - Kontak: [vulnerability@hu-berlin.de](mailto:vulnerability@hu-berlin.de)
+  - [security.txt](https://www.hu-berlin.de/.well-known/security.txt)
   - Bahasa: DE
   - Domain: `hu-berlin.de`
   - Kanal: email, security_txt
   - Kebijakan keamanan informasi HU dibaca lengkap: menerima laporan kerentanan di vulnerability@hu-berlin.de (dukungan S/MIME), meminta URL, dampak, dan langkah reproduksi yang konkret, menerima laporan anonim, serta melarang penyalahgunaan, DoS, social engineering, spam, dan kiriman hasil pemindaian otomatis tanpa dokumentasi. Tidak ada pernyataan perlindungan hukum (safe harbor)
 
   </details>
-- [KIT-CERT (Karlsruhe Institute of Technology)](https://cert.kit.edu/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Sasaran layanan adalah komunitas KIT (mahasiswa, pegawai, profesor) ditambah tamu dan mitra.
+- [KIT-CERT (Karlsruhe Institute of Technology)](https://cert.kit.edu/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Sasaran layanan adalah komunitas KIT (mahasiswa, pegawai, profesor) ditambah tamu dan mitra.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@kit.edu`
-  - Kebijakan: https://cert.kit.edu/p/vulnerability_disclosure_policy
-  - Pengajuan: https://www.cert.kit.edu/p/organisational_framework
+  - Kontak: [cert@kit.edu](mailto:cert@kit.edu)
+  - [Kebijakan](https://cert.kit.edu/p/vulnerability_disclosure_policy)
+  - [Pengajuan](https://www.cert.kit.edu/p/organisational_framework)
   - Pengakuan: Surat apresiasi
   - Bahasa: DE/EN
   - Domain: `kit.edu`
@@ -861,46 +862,46 @@
   - KIT-CERT menerima laporan kerentanan lewat email dan menyediakan security.txt; PDF kebijakannya hanya kerangka singkat, rincian penerimaan ada di dokumen organisasi.
 
   </details>
-- [Ludwig Maximilian University of Munich (LMU)](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ludwig Maximilian University of Munich (LMU)](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it.security@verwaltung.uni-muenchen.de`
-  - security.txt: https://lmu.de/.well-known/security.txt
+  - Kontak: [it.security@verwaltung.uni-muenchen.de](mailto:it.security@verwaltung.uni-muenchen.de)
+  - [security.txt](https://lmu.de/.well-known/security.txt)
   - Bahasa: DE/EN
   - Domain: `lmu.de`, `uni-muenchen.de`
   - Kanal: security_txt, email
   - security.txt di lmu.de (kedaluwarsa 2026-12-16, Preferred-Languages de,en,be,uk) mencantumkan it.security@verwaltung.uni-muenchen.de dan abuse@lrz.de. Halaman IT-Sicherheit LMU telah dibaca; isinya panduan kata sandi, phishing, dan perlindungan data bagi pengguna, tanpa VDP atau izin pengujian.
 
   </details>
-- [Technical University of Munich (TUM)](https://www.it.tum.de/en/it/it-security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Technical University of Munich (TUM)](https://www.it.tum.de/en/it/it-security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it-sicherheit@tum.de`
-  - security.txt: https://tum.de/.well-known/security.txt
+  - Kontak: [it-sicherheit@tum.de](mailto:it-sicherheit@tum.de)
+  - [security.txt](https://tum.de/.well-known/security.txt)
   - Bahasa: DE/EN
   - Domain: `tum.de`
   - Kanal: security_txt, email
   - security.txt di tum.de (kedaluwarsa 2026-12-31) mencantumkan it-sicherheit@tum.de sebagai kontak. Halaman keamanan IT TUM (it.tum.de) telah dibaca dan berisi panduan keamanan umum; tidak ditemukan kebijakan pengungkapan kerentanan publik atau aturan pengujian.
 
   </details>
-- [Universität Augsburg](https://www.uni-augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universität Augsburg](https://www.uni-augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `abuse@uni-augsburg.de`
+  - Kontak: [abuse@uni-augsburg.de](mailto:abuse@uni-augsburg.de)
   - Bahasa: EN
   - Domain: `uni-augsburg.de`
   - Kanal: email, security_txt
   - Kontak abuse@uni-augsburg.de; merujuk halaman keamanan universitas (https://www.uni-augsburg.de/sicherheit) dan kebijakan privasi. Tidak ada izin pengujian di file tersebut.
 
   </details>
-- [Universität zu Köln](https://uni-koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universität zu Köln](https://uni-koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it-sicherheit@uni-koeln.de`
+  - Kontak: [it-sicherheit@uni-koeln.de](mailto:it-sicherheit@uni-koeln.de)
   - Bahasa: EN/DE
   - Domain: `uni-koeln.de`
   - Kanal: email, security_txt

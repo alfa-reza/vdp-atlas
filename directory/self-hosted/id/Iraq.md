@@ -1,23 +1,20 @@
 # Irak
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Iraq.md)
 
-**3 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (4)](#perusahaan--platform-4)
+**3 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (4)](#perusahaan--platform-4)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,22 +25,22 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [DarCulture book portal](https://book.darculture.gov.iq/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [DarCulture book portal](https://book.darculture.gov.iq/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `tech@darculture.gov.iq`
+  - Kontak: [tech@darculture.gov.iq](mailto:tech@darculture.gov.iq)
   - Bahasa: AR
   - Domain: `book.darculture.gov.iq`
   - Kanal: email, security_txt
   - security.txt book.darculture.gov.iq, kontak tech@darculture.gov.iq; permukaan portal budaya kecil; isi file belum terverifikasi; pasif dulu.
 
   </details>
-- [Ministry of Communications - MOC](https://moc.gov.iq/security-policy.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Ministry of Communications - MOC](https://moc.gov.iq/security-policy.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@moc.gov.iq`
+  - Kontak: [cybersecurity@moc.gov.iq](mailto:cybersecurity@moc.gov.iq)
   - Safe harbor: Parsial
   - Bahasa: EN/AR
   - Domain: `moc.gov.iq`
@@ -51,11 +48,11 @@
   - Kanal komunikasi kementerian; kontak keamanan portal resmi; mekanisme pelaporan operasional.
 
   </details>
-- [National CyberSecurity Center (Iraq)](https://www.ncc.gov.iq/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [National CyberSecurity Center (Iraq)](https://www.ncc.gov.iq/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@ncc.gov.iq`
+  - Kontak: [info@ncc.gov.iq](mailto:info@ncc.gov.iq)
   - Bahasa: AR
   - Domain: `ncc.gov.iq`
   - Kanal: email, cert
@@ -65,12 +62,12 @@
 
 ## Perusahaan & platform (4)
 
-- [DigiFort](https://digifort.iq/en/legal/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [DigiFort](https://digifort.iq/en/legal/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `sales@digifort.iq`
-  - security.txt: https://digifort.iq/.well-known/security.txt
+  - Kontak: [sales@digifort.iq](mailto:sales@digifort.iq)
+  - [security.txt](https://digifort.iq/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you act in good faith and follow this policy, we will treat your research as authorised, we will not take legal action against you for it, and we will not report it to the authorities."
   - Bahasa: EN/AR
@@ -80,7 +77,7 @@
 
   </details>
 
-- [Earthlink Iraq](https://earthlink.iq/en/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Earthlink Iraq](https://earthlink.iq/en/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -92,12 +89,12 @@
 
   </details>
 
-- [Miswag](https://miswag.com/.well-known/security.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pelapor harus berusia 18+, berpartisipasi sebagai individu, menambahkan header X-VDP, menghindari pemindaian otomatis, dan tidak mengungkapkan ke publik sebelum perbaikan.
+- [Miswag](https://miswag.com/.well-known/security.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Pelapor harus berusia 18+, berpartisipasi sebagai individu, menambahkan header X-VDP, menghindari pemindaian otomatis, dan tidak mengungkapkan ke publik sebelum perbaikan.
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@miswag.com`
-  - Pengajuan: https://misw.ag/srt
+  - Kontak: [security@miswag.com](mailto:security@miswag.com)
+  - [Pengajuan](https://misw.ag/srt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "It is clarified that, any vulnerability security testing done in compliance with this Policy will be deemed to be authorized by Miswag"
   - Pengakuan: Hall of Fame
@@ -114,11 +111,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Industrial Bank of Iraq](https://indbk.gov.iq/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Industrial Bank of Iraq](https://indbk.gov.iq/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `is@indbk.gov.iq`
+  - Kontak: [is@indbk.gov.iq](mailto:is@indbk.gov.iq)
   - Bahasa: AR/EN
   - Domain: `indbk.gov.iq`
   - Kanal: email, security_txt

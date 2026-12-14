@@ -1,23 +1,17 @@
 # Algeria
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Algeria.md)
 
-**1 active VDPs/bounties** · **5 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (2)](#universities--institutions-2)
+**1 active VDPs/bounties** · **5 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,7 +22,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [DZ-CERT / CERIST](https://www.cerist.dz/index.php/en/site-map.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [DZ-CERT / CERIST](https://www.cerist.dz/index.php/en/site-map.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -40,7 +34,7 @@
 
 ## Companies & platforms (3)
 
-- [Alcess](https://www.alcess.com/fr/divulgation-responsable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
+- [Alcess](https://www.alcess.com/fr/divulgation-responsable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -58,18 +52,18 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Algeria Certify / TKAWEN](https://apis.io/security/algeriacertify-com/algeriacertify-com-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Algeria Certify / TKAWEN](https://apis.io/security/algeriacertify-com/algeriacertify-com-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `DIRECTION@takawen.dz`
+  - Contact: [DIRECTION@takawen.dz](mailto:DIRECTION@takawen.dz)
   - Languages: EN/AR/FR
   - Domains: `apis.io`
   - Channels: email
   - Recognition unknown; first-mover Algerian certificate-verification platform (QR/UUID logic); security.txt contents unverified; check live before any testing; contact DIRECTION@takawen.dz.
 
   </details>
-- [AéroNéo Algérie](https://aeroneo.dz/confidentialite/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [AéroNéo Algérie](https://aeroneo.dz/confidentialite/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -87,7 +81,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Université d'El Oued Research Portal Vulnerability Reporting](https://research.univ-eloued.dz/ar/about/report-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Université d'El Oued Research Portal Vulnerability Reporting](https://research.univ-eloued.dz/ar/about/report-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -97,13 +91,13 @@
   - University research portal. Minimal policy: report to the university systems cell via the email published in security.txt; do not exploit or disclose before remediation. No scope list, SLA or safe harbor. Counted as passive. Additional official link: (security.txt: https://research.univ-eloued.dz/.well-known/security.txt)
 
   </details>
-- [Université Ferhat Abbas Sétif 1](https://www.univ-setif.dz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Université Ferhat Abbas Sétif 1](https://www.univ-setif.dz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `djellal@univ-setif.dz`
-  - security.txt: https://www.univ-setif.dz/.well-known/security.txt
-  - PGP: https://www.univ-setif.dz/pgp-key.txt
+  - Contact: [djellal@univ-setif.dz](mailto:djellal@univ-setif.dz)
+  - [security.txt](https://www.univ-setif.dz/.well-known/security.txt)
+  - [PGP](https://www.univ-setif.dz/pgp-key.txt)
   - Languages: EN/FR
   - Domains: `univ-setif.dz`
   - Channels: security_txt, email

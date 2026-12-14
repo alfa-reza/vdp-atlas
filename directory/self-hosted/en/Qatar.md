@@ -1,23 +1,18 @@
 # Qatar
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Qatar.md)
 
-**2 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2)
+**2 active VDPs/bounties** · **1 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,11 +23,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Qatar](https://ncsa.gov.qa/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Qatar](https://ncsa.gov.qa/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@ncsa.gov.qa`
+  - Contact: [cert@ncsa.gov.qa](mailto:cert@ncsa.gov.qa)
   - Languages: AR/EN
   - Domains: `ncsa.gov.qa`
   - Channels: email
@@ -42,7 +37,7 @@
 
 ## Companies & platforms (2)
 
-- [Noqoody Payment Services](https://www.noqoody.com/noqoody-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Noqoody Payment Services](https://www.noqoody.com/noqoody-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -56,11 +51,11 @@
 
   </details>
 
-- [QatarEnergy](https://www.qatarenergy.qa/en/whoweare/Documents/Responsible%20Disclosure%20-%20English.pdf) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> The policy asks researchers not to disclose a reported vulnerability to others without consulting QatarEnergy analysts, and prohibits automated scanning, denial-of-service testing and social engineering.
+- [QatarEnergy](https://www.qatarenergy.qa/en/whoweare/Documents/Responsible%20Disclosure%20-%20English.pdf) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> The policy asks researchers not to disclose a reported vulnerability to others without consulting QatarEnergy analysts, and prohibits automated scanning, denial-of-service testing and social engineering.
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `CyberIncidentReport@qatarenergy.qa`
+  - Contact: [CyberIncidentReport@qatarenergy.qa](mailto:CyberIncidentReport@qatarenergy.qa)
   - Languages: EN/AR
   - Domains: `qatarenergy.qa`
   - Channels: email

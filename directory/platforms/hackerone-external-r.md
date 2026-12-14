@@ -1,42 +1,25 @@
 # HackerOne (External Directory): R (179)
 
-[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
+[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
 > **179 external directory references** collected automatically from HackerOne (last synced `2026-12-12`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
-
-<details>
-<summary><strong>Icon legend</strong></summary>
-
-- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
-
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
-
-</details>
 
 - [r-tec IT Systeme GmbH](https://hackerone.com/r-tec_it_systeme_gmbh)
 - [R7.com](https://hackerone.com/r7_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://r7.com
+  - [Website](http://r7.com)
 
   </details>
 - [Rabobank](https://hackerone.com/rabobank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.rabobank.nl
-  - Policy: https://www.rabobank.nl/particulieren/veiligbankieren/kwetsbaarheden-melden/
-  - Contact: `responsible-disclosure@rabobank.nl`
+  - [Website](https://www.rabobank.nl)
+  - [Policy](https://www.rabobank.nl/particulieren/veiligbankieren/kwetsbaarheden-melden/)
+  - Contact: [responsible-disclosure@rabobank.nl](mailto:responsible-disclosure@rabobank.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -44,31 +27,31 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://raceit.com
+  - [Website](http://raceit.com)
 
   </details>
 - [Rackspace](https://hackerone.com/rackspace)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rackspace.com
-  - Policy: http://www.rackspace.com/information/legal/rsdp
-  - Disclosure / contact: http://www.rackspace.com/information/legal/rsdp
-  - Contact: `security@rackspace.com`
+  - [Website](http://rackspace.com)
+  - [Policy](http://www.rackspace.com/information/legal/rsdp)
+  - [Disclosure / contact](http://www.rackspace.com/information/legal/rsdp)
+  - Contact: [security@rackspace.com](mailto:security@rackspace.com)
 
   </details>
 - [Radar Online](https://hackerone.com/radar_online)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.radaronline.com
+  - [Website](http://www.radaronline.com)
 
   </details>
 - [Radikal](https://hackerone.com/radikal)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.radikal.com.tr
+  - [Website](http://www.radikal.com.tr)
   - Country: TR (inferred by scraper, unverified)
 
   </details>
@@ -76,14 +59,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.radware.com
+  - [Website](http://www.radware.com)
 
   </details>
 - [Raet](https://hackerone.com/raet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://raet.nl
+  - [Website](http://raet.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -91,14 +74,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.smokinacez.com
+  - [Website](https://www.smokinacez.com)
 
   </details>
 - [Rai - Radiotelevisione Italiana S.p.A.](https://hackerone.com/rai)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rai.it
+  - [Website](http://www.rai.it)
   - Country: IT (inferred by scraper, unverified)
 
   </details>
@@ -106,21 +89,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rbinternational.com
+  - [Website](http://rbinternational.com)
 
   </details>
 - [Raindrop.io](https://hackerone.com/raindrop-io)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://raindrop.io
+  - [Website](http://raindrop.io)
 
   </details>
 - [RaiTv](https://hackerone.com/raitv)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rai.it
+  - [Website](http://www.rai.it)
   - Country: IT (inferred by scraper, unverified)
 
   </details>
@@ -128,7 +111,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rajeshd.in
+  - [Website](http://rajeshd.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -136,7 +119,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rak.ae
+  - [Website](http://rak.ae)
   - Country: AE (inferred by scraper, unverified)
 
   </details>
@@ -144,65 +127,65 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://bugcrowd.com/engagements/rakuten-vdp-pro
-  - Policy: https://bugcrowd.com/engagements/rakuten-vdp-pro
-  - Contact: `rakuten-cert@mail.rakuten.com`
+  - [Website](https://bugcrowd.com/engagements/rakuten-vdp-pro)
+  - [Policy](https://bugcrowd.com/engagements/rakuten-vdp-pro)
+  - Contact: [rakuten-cert@mail.rakuten.com](mailto:rakuten-cert@mail.rakuten.com)
 
   </details>
 - [Ralph Lauren Corporation](https://hackerone.com/ralphlauren)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ralphlauren.com
+  - [Website](http://ralphlauren.com)
 
   </details>
 - [Randstad USA](https://hackerone.com/randstadusa)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://randstadusa.com
+  - [Website](http://randstadusa.com)
 
   </details>
 - [Range Resources](https://hackerone.com/rangeresources)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rangeresources.com
+  - [Website](http://www.rangeresources.com)
 
   </details>
 - [Ranker](https://hackerone.com/ranker)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ranker.com
+  - [Website](http://www.ranker.com)
 
   </details>
 - [Rashed Hasan](https://hackerone.com/rashed_hasan)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://cybertrendzinc.com
+  - [Website](http://cybertrendzinc.com)
 
   </details>
 - [Rasikh Morani](https://hackerone.com/rasikh_morani)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rasikhmorani.com
+  - [Website](http://rasikhmorani.com)
 
   </details>
 - [Rational Recovery](https://hackerone.com/rational_recovery)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rational.org
+  - [Website](http://rational.org)
 
   </details>
 - [Ratz - Fatz EDV-Service](https://hackerone.com/ratz_-_fatz_edv-service)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ratz-fatz.de
+  - [Website](http://ratz-fatz.de)
   - Country: DE (inferred by scraper, unverified)
 
   </details>
@@ -210,36 +193,36 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rayacom.com
+  - [Website](http://rayacom.com)
 
   </details>
 - [Raymond James](https://hackerone.com/raymondjames)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.raymondjames.com
+  - [Website](http://www.raymondjames.com)
 
   </details>
 - [Raymour & Flanigan Furniture](https://hackerone.com/raymour_flanigan_furnitur)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.raymourflanigan.com/
+  - [Website](http://www.raymourflanigan.com/)
 
   </details>
 - [Razer](https://hackerone.com/razer_ep)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.razerzone.com/
+  - [Website](http://www.razerzone.com/)
 
   </details>
 - [RBS Help](https://hackerone.com/rbs_help)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rbs.co.uk
-  - Disclosure / contact: http://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html
+  - [Website](http://www.rbs.co.uk)
+  - [Disclosure / contact](http://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html)
   - Country: GB (inferred by scraper, unverified)
 
   </details>
@@ -247,7 +230,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://clicrbs.com.br
+  - [Website](http://clicrbs.com.br)
   - Country: BR (inferred by scraper, unverified)
 
   </details>
@@ -255,14 +238,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rdecagroup.com
+  - [Website](http://rdecagroup.com)
 
   </details>
 - [ReadSpeaker](https://hackerone.com/readspeaker)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://readspeaker.com
+  - [Website](http://readspeaker.com)
 
   </details>
 - [Real Check Stubs](https://hackerone.com/real_check_stubs)
@@ -270,21 +253,21 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.realsimple.com
+  - [Website](http://www.realsimple.com)
 
   </details>
 - [RealClearPolitics](https://hackerone.com/realclearpolitics)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://realclearpolitics.com/
+  - [Website](http://realclearpolitics.com/)
 
   </details>
 - [realestate.com.au](https://hackerone.com/realestate_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rea-group.com
+  - [Website](http://www.rea-group.com)
 
   </details>
 - [Realtor.com](https://hackerone.com/realtor_com)
@@ -292,42 +275,42 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.realvnc.com/
+  - [Website](http://www.realvnc.com/)
 
   </details>
 - [REBNY](https://hackerone.com/rebny)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rebny.com
+  - [Website](http://rebny.com)
 
   </details>
 - [Rebtel](https://hackerone.com/rebtel)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rebtel.com
+  - [Website](http://www.rebtel.com)
 
   </details>
 - [Reckitt Benckiser](https://hackerone.com/discoverrb)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rb.com
+  - [Website](http://www.rb.com)
 
   </details>
 - [Recon.com](https://hackerone.com/recon_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.recon.com
+  - [Website](https://www.recon.com)
 
   </details>
 - [Recras B.V.](https://hackerone.com/recras_b_v)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://recras.nl
+  - [Website](http://recras.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -335,7 +318,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://recruiterbox.com
+  - [Website](http://recruiterbox.com)
 
   </details>
 - [Red Bull](https://hackerone.com/red-bull)
@@ -343,7 +326,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ree.es
+  - [Website](http://www.ree.es)
   - Country: ES (inferred by scraper, unverified)
 
   </details>
@@ -351,17 +334,17 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.redhat.com
-  - Policy: https://access.redhat.com/articles/66234
-  - Disclosure / contact: https://access.redhat.com/articles/66234
-  - Contact: `site-security@redhat.com`
+  - [Website](https://www.redhat.com)
+  - [Policy](https://access.redhat.com/articles/66234)
+  - [Disclosure / contact](https://access.redhat.com/articles/66234)
+  - Contact: [site-security@redhat.com](mailto:site-security@redhat.com)
 
   </details>
 - [redBus](https://hackerone.com/redbus-in)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://redbus.in
+  - [Website](http://redbus.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -369,63 +352,63 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.redfin.com
+  - [Website](http://www.redfin.com)
 
   </details>
 - [Rediff.com](https://hackerone.com/rediff_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rediff.com
+  - [Website](http://rediff.com)
 
   </details>
 - [Redis Labs OLD](https://hackerone.com/redis-labs-old)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.redislabs.com
+  - [Website](http://www.redislabs.com)
 
   </details>
 - [Redmond Pie](https://hackerone.com/redmond_pie)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://redmondpie.com
+  - [Website](http://redmondpie.com)
 
   </details>
 - [Reed Elsevier Nv](https://hackerone.com/reedelsevierhq)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.reedelsevier.com
+  - [Website](http://www.reedelsevier.com)
 
   </details>
 - [Reference.com](https://hackerone.com/reference_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.reference.com
+  - [Website](http://www.reference.com)
 
   </details>
 - [Refinery29](https://hackerone.com/refinery29)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://Refinery29.com
+  - [Website](http://Refinery29.com)
 
   </details>
 - [Reflective Apparel Factory](https://hackerone.com/reflective_apparel_factor)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://reflectiveapparel.com
+  - [Website](http://reflectiveapparel.com)
 
   </details>
 - [REG.RU](https://hackerone.com/reg_ru)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://reg.ru
+  - [Website](http://reg.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -433,17 +416,17 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.regeneron.com
+  - [Website](http://www.regeneron.com)
 
   </details>
 - [Regiobank NL](https://hackerone.com/regiobank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.regiobank.nl
-  - Policy: https://hackerone.com/devolksbank
-  - Disclosure / contact: https://www.regiobank.nl/particulier/home/klantenservice/internet-bankieren/veilig-internetbankieren/kwetsbaarheid-melden.html
-  - Contact: `responsible-disclosure@regiobank.nl`
+  - [Website](https://www.regiobank.nl)
+  - [Policy](https://hackerone.com/devolksbank)
+  - [Disclosure / contact](https://www.regiobank.nl/particulier/home/klantenservice/internet-bankieren/veilig-internetbankieren/kwetsbaarheid-melden.html)
+  - Contact: [responsible-disclosure@regiobank.nl](mailto:responsible-disclosure@regiobank.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -451,47 +434,47 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://Regions.com
+  - [Website](http://Regions.com)
 
   </details>
 - [Reinsurance Group Of America](https://hackerone.com/rgareinsurancegroupof)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rgare.com
+  - [Website](http://www.rgare.com)
 
   </details>
 - [Relaso](https://hackerone.com/relaso)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://relaso.com
-  - Policy: http://relaso.com/disclosure
-  - Disclosure / contact: http://relaso.com/disclosure
-  - Contact: `security@relaso.com`
+  - [Website](http://relaso.com)
+  - [Policy](http://relaso.com/disclosure)
+  - [Disclosure / contact](http://relaso.com/disclosure)
+  - Contact: [security@relaso.com](mailto:security@relaso.com)
 
   </details>
 - [RelayFoods](https://hackerone.com/relayfoods)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://relayfoods.com
+  - [Website](http://relayfoods.com)
 
   </details>
 - [ReleaseWire](https://hackerone.com/releasewire)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://releasewire.com
-  - Policy: http://www.releasewire.com/about/contact/
-  - Disclosure / contact: http://www.releasewire.com/about/contact/
+  - [Website](http://releasewire.com)
+  - [Policy](http://www.releasewire.com/about/contact/)
+  - [Disclosure / contact](http://www.releasewire.com/about/contact/)
 
   </details>
 - [Reliance Communications](https://hackerone.com/reliance-communications)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rcom.co.in
+  - [Website](http://www.rcom.co.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -499,42 +482,42 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://reliance.com
+  - [Website](http://reliance.com)
 
   </details>
 - [Reliance Industries](https://hackerone.com/relianceindltd)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ril.com/OurBusinesses/Retail.aspx
+  - [Website](http://www.ril.com/OurBusinesses/Retail.aspx)
 
   </details>
 - [Reliance Steel & Aluminum Co](https://hackerone.com/reliancesteelaluminum)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://RSAC.com
+  - [Website](http://RSAC.com)
 
   </details>
 - [Remember The Milk](https://hackerone.com/remember-the-milk)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rememberthemilk.com
+  - [Website](http://www.rememberthemilk.com)
 
   </details>
 - [Remgro](https://hackerone.com/remgrolimited)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://remgro.com
+  - [Website](http://remgro.com)
 
   </details>
 - [Renault](https://hackerone.com/renault)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://renault.fr
+  - [Website](http://renault.fr)
   - Country: FR (inferred by scraper, unverified)
 
   </details>
@@ -542,14 +525,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://renault.com
+  - [Website](http://renault.com)
 
   </details>
 - [RenaultUK](https://hackerone.com/renaultuk)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://renault.co.uk
+  - [Website](http://renault.co.uk)
   - Country: GB (inferred by scraper, unverified)
 
   </details>
@@ -557,37 +540,37 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.renesas.com
-  - Policy: https://www.renesas.com/us/en/support/renesas-psirt.html
-  - Contact: `renesas_psirt@lm.renesas.com`
+  - [Website](http://www.renesas.com)
+  - [Policy](https://www.renesas.com/us/en/support/renesas-psirt.html)
+  - Contact: [renesas_psirt@lm.renesas.com](mailto:renesas_psirt@lm.renesas.com)
 
   </details>
 - [Renfe](https://hackerone.com/renfe)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.renfe.com
+  - [Website](http://www.renfe.com)
 
   </details>
 - [Rensselaer Polytechnic Institute](https://hackerone.com/rensselaer_polytechnic_in)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rpi.edu
+  - [Website](http://www.rpi.edu)
 
   </details>
 - [Replicon](https://hackerone.com/replicon)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://replicon.com
+  - [Website](http://replicon.com)
 
   </details>
 - [Reply](https://hackerone.com/reply)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://reply.it
+  - [Website](http://reply.it)
   - Country: IT (inferred by scraper, unverified)
 
   </details>
@@ -595,42 +578,42 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.repsol.com
+  - [Website](http://www.repsol.com)
 
   </details>
 - [Republic Services](https://hackerone.com/republicservice)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://RepublicServices.com
+  - [Website](http://RepublicServices.com)
 
   </details>
 - [Research Beam](https://hackerone.com/research_beam)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://researchbeam.com
+  - [Website](http://researchbeam.com)
 
   </details>
 - [ResellerClub](https://hackerone.com/resellerclub)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.resellerclub.com
+  - [Website](http://www.resellerclub.com)
 
   </details>
 - [Resin.io](https://hackerone.com/resin-io)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://resin.io
+  - [Website](http://resin.io)
 
   </details>
 - [Resona Capital](https://hackerone.com/resonacapital)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://resona-gr.co.jp
+  - [Website](http://resona-gr.co.jp)
   - Country: JP (inferred by scraper, unverified)
 
   </details>
@@ -638,16 +621,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.resourcespace.com
-  - Policy: https://www.resourcespace.com/bug_report
-  - Disclosure / contact: https://www.resourcespace.com/bug_report
+  - [Website](http://www.resourcespace.com)
+  - [Policy](https://www.resourcespace.com/bug_report)
+  - [Disclosure / contact](https://www.resourcespace.com/bug_report)
 
   </details>
 - [Restaurant India](https://hackerone.com/restaurant_india)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://restaurantindia.in
+  - [Website](http://restaurantindia.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -655,93 +638,93 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://skoda-auto.com
+  - [Website](http://skoda-auto.com)
 
   </details>
 - [Restaurant.com](https://hackerone.com/restaurant-com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://restaurant.com
+  - [Website](http://restaurant.com)
 
   </details>
 - [RetailCISC](https://hackerone.com/retailcisc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://r-cisc.org
-  - Contact: `info@r-cisc.org`
+  - [Website](http://r-cisc.org)
+  - Contact: [info@r-cisc.org](mailto:info@r-cisc.org)
 
   </details>
 - [Return Path](https://hackerone.com/return-path)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://returnpath.com
+  - [Website](http://returnpath.com)
 
   </details>
 - [Reuters](https://hackerone.com/reuters)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://reuters.com
+  - [Website](http://reuters.com)
 
   </details>
 - [Reverb.com](https://hackerone.com/reverb-com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://reverb.com
+  - [Website](http://reverb.com)
 
   </details>
 - [Revive Our Hearts](https://hackerone.com/revive_our_hearts)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://reviveourhearts.com
+  - [Website](http://reviveourhearts.com)
 
   </details>
 - [Revolut OLD](https://hackerone.com/revolut-old)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://revolut.com
-  - Contact: `security@revolut.com`
+  - [Website](http://revolut.com)
+  - Contact: [security@revolut.com](mailto:security@revolut.com)
 
   </details>
 - [Rexel](https://hackerone.com/rexelgroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rexel.com
+  - [Website](http://www.rexel.com)
 
   </details>
 - [Reynolds American](https://hackerone.com/rjreynolds)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.reynoldsamerican.com
+  - [Website](http://www.reynoldsamerican.com)
 
   </details>
 - [Reynolds Catering Supplies](https://hackerone.com/reynolds_catering_supplie)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://reynolds-cs.com
+  - [Website](http://reynolds-cs.com)
 
   </details>
 - [Rhapsody](https://hackerone.com/rhapsody)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rhapsody.com
+  - [Website](http://www.rhapsody.com)
 
   </details>
 - [RHB Bank Berhad](https://hackerone.com/rhbbankberhad)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rhb.com.my
+  - [Website](http://rhb.com.my)
   - Country: MY (inferred by scraper, unverified)
 
   </details>
@@ -749,7 +732,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://siopria.co.uk
+  - [Website](http://siopria.co.uk)
   - Country: GB (inferred by scraper, unverified)
 
   </details>
@@ -757,16 +740,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ribose.com
-  - Policy: https://www.ribose.com/feedback/security
-  - Disclosure / contact: https://www.ribose.com/feedback/security
+  - [Website](http://ribose.com)
+  - [Policy](https://www.ribose.com/feedback/security)
+  - [Disclosure / contact](https://www.ribose.com/feedback/security)
 
   </details>
 - [ricardo.ch](https://hackerone.com/ricardo_ch)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ricardo.ch
+  - [Website](http://ricardo.ch)
   - Country: CH (inferred by scraper, unverified)
 
   </details>
@@ -774,7 +757,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rickshawtravel.co.uk
+  - [Website](http://rickshawtravel.co.uk)
   - Country: GB (inferred by scraper, unverified)
 
   </details>
@@ -782,9 +765,9 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rijksoverheid.nl
-  - Policy: http://www.rijksoverheid.nl/onderwerpen/cybercrime/vraag-en-antwoord/responsible-disclosure.html
-  - Contact: `cert@ncsc.nl`
+  - [Website](http://www.rijksoverheid.nl)
+  - [Policy](http://www.rijksoverheid.nl/onderwerpen/cybercrime/vraag-en-antwoord/responsible-disclosure.html)
+  - Contact: [cert@ncsc.nl](mailto:cert@ncsc.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -792,7 +775,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://riksjatravel.nl
+  - [Website](http://riksjatravel.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -800,16 +783,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.riotinto.com
+  - [Website](http://www.riotinto.com)
 
   </details>
 - [Riot Games](https://hackerone.com/riot)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.riotgames.com
-  - Policy: http://www.riotgames.com/security-vulnerability-reporting
-  - Contact: `bugbounty@riotgames.com`
+  - [Website](http://www.riotgames.com)
+  - [Policy](http://www.riotgames.com/security-vulnerability-reporting)
+  - Contact: [bugbounty@riotgames.com](mailto:bugbounty@riotgames.com)
 
   </details>
 - [riot0](https://hackerone.com/riot0)
@@ -817,64 +800,64 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ripple.com
-  - Policy: https://ripple.com/bug-bounty/
-  - Disclosure / contact: https://ripple.com/bug-bounty/
-  - Contact: `bugs@ripple.com`
+  - [Website](http://ripple.com)
+  - [Policy](https://ripple.com/bug-bounty/)
+  - [Disclosure / contact](https://ripple.com/bug-bounty/)
+  - Contact: [bugs@ripple.com](mailto:bugs@ripple.com)
 
   </details>
 - [Risk.io](https://hackerone.com/riskio)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://risk.io
-  - Policy: https://bugcrowd.com/riskio/report
-  - Disclosure / contact: https://bugcrowd.com/riskio/report
+  - [Website](http://risk.io)
+  - [Policy](https://bugcrowd.com/riskio/report)
+  - [Disclosure / contact](https://bugcrowd.com/riskio/report)
 
   </details>
 - [Riskalyze](https://hackerone.com/riskalyze)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://riskalyze.com
-  - Policy: https://www.riskalyze.com/security-response
-  - Disclosure / contact: https://www.riskalyze.com/security-response
-  - Contact: `security@riskalyze.com`
+  - [Website](http://riskalyze.com)
+  - [Policy](https://www.riskalyze.com/security-response)
+  - [Disclosure / contact](https://www.riskalyze.com/security-response)
+  - Contact: [security@riskalyze.com](mailto:security@riskalyze.com)
 
   </details>
 - [Rite Aid](https://hackerone.com/riteaid)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.riteaid.com
+  - [Website](http://www.riteaid.com)
 
   </details>
 - [Rivals.com](https://hackerone.com/rivals-com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rivals.com/
+  - [Website](http://www.rivals.com/)
 
   </details>
 - [Riverbed Technology](https://hackerone.com/riverbed-technology)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.riverbed.com/
+  - [Website](http://www.riverbed.com/)
 
   </details>
 - [Riyad Bank](https://hackerone.com/riyadbank)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.riyadbank.com
+  - [Website](http://www.riyadbank.com)
 
   </details>
 - [Rizal Technological University](https://hackerone.com/rizal_technological_unive)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rtu.edu.ph
+  - [Website](http://www.rtu.edu.ph)
   - Country: PH (inferred by scraper, unverified)
 
   </details>
@@ -882,7 +865,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rmbh.co.za
+  - [Website](http://rmbh.co.za)
   - Country: ZA (inferred by scraper, unverified)
 
   </details>
@@ -890,7 +873,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rmit.edu.vn
+  - [Website](http://www.rmit.edu.vn)
   - Country: VN (inferred by scraper, unverified)
 
   </details>
@@ -898,28 +881,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rmp.com
+  - [Website](http://rmp.com)
 
   </details>
 - [Robert Hurlbut](https://hackerone.com/robert_hurlbut)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://roberthurlbut.com
+  - [Website](http://roberthurlbut.com)
 
   </details>
 - [RobertM@Dydacomp](https://hackerone.com/dydacomp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://dydacomp.com
+  - [Website](http://dydacomp.com)
 
   </details>
 - [Robi Axiata Limited](https://hackerone.com/robi_axiata_limited)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.robi.com.bd
+  - [Website](http://www.robi.com.bd)
   - Country: BD (inferred by scraper, unverified)
 
   </details>
@@ -927,84 +910,84 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://robly.com
+  - [Website](http://robly.com)
 
   </details>
 - [RoboForm](https://hackerone.com/roboform)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://roboform.com
+  - [Website](http://roboform.com)
 
   </details>
 - [Rocket Internet SE](https://hackerone.com/rocket-internet)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rocket-internet.com
+  - [Website](http://www.rocket-internet.com)
 
   </details>
 - [RockTenn](https://hackerone.com/rocktenncompany)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rocktenn.com
+  - [Website](http://www.rocktenn.com)
 
   </details>
 - [Rockwell Automation](https://hackerone.com/rokautomation)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rockwellautomation.com
+  - [Website](http://www.rockwellautomation.com)
 
   </details>
 - [Roda Deaco Valve](https://hackerone.com/roperindustries)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ropertech.com
+  - [Website](http://ropertech.com)
 
   </details>
 - [Roland and Associates](https://hackerone.com/roland-and-associates-3)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://roljobs.com
+  - [Website](http://roljobs.com)
 
   </details>
 - [Rolls-Royce](https://hackerone.com/rollsroyce)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rolls-royce.com
+  - [Website](http://rolls-royce.com)
 
   </details>
 - [RoomLinx](https://hackerone.com/roomlinx)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.roomlinx.com/
+  - [Website](http://www.roomlinx.com/)
 
   </details>
 - [ROOMLR](https://hackerone.com/roomlr)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://roomlr.com
+  - [Website](http://roomlr.com)
 
   </details>
 - [Root-Me](https://hackerone.com/root-me)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://root-me.org
+  - [Website](http://root-me.org)
 
   </details>
 - [Rosgosstrakh](https://hackerone.com/rosgosstrakh)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rgs.ru
+  - [Website](http://rgs.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1012,7 +995,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rosneft.ru
+  - [Website](http://rosneft.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1020,14 +1003,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rossstores.com
+  - [Website](http://www.rossstores.com)
 
   </details>
 - [Rostelecom](https://hackerone.com/rostelecomnews)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rostelecom.ru
+  - [Website](http://www.rostelecom.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1035,7 +1018,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rt.ru
+  - [Website](http://rt.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1044,7 +1027,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rotterdam.nl
+  - [Website](http://rotterdam.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -1052,7 +1035,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://rouiba.com.dz
+  - [Website](https://rouiba.com.dz)
   - Country: DZ (inferred by scraper, unverified)
 
   </details>
@@ -1060,38 +1043,38 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://irt.rowan.edu
-  - Policy: https://irt.rowan.edu/security/index.html
-  - Contact: `iso@rowan.edu`
+  - [Website](https://irt.rowan.edu)
+  - [Policy](https://irt.rowan.edu/security/index.html)
+  - Contact: [iso@rowan.edu](mailto:iso@rowan.edu)
 
   </details>
 - [Royal Applications](https://hackerone.com/royal_applications)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://royalapplications.com
+  - [Website](http://royalapplications.com)
 
   </details>
 - [Royal Bank of Canada](https://hackerone.com/rbc)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rbc.com
+  - [Website](http://rbc.com)
 
   </details>
 - [Royal Caribbean Cruises](https://hackerone.com/royalcaribbean)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rclinvestor.com
+  - [Website](http://www.rclinvestor.com)
 
   </details>
 - [RoyalBankofScotland](https://hackerone.com/rbsgroup)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rbs.com
-  - Disclosure / contact: http://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html
+  - [Website](http://rbs.com)
+  - [Disclosure / contact](http://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html)
 
   </details>
 - [rrr](https://hackerone.com/teramind2)
@@ -1099,14 +1082,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rsagroup.com
+  - [Website](http://www.rsagroup.com)
 
   </details>
 - [RSVP](https://hackerone.com/rsvp)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rsvp.com.au
+  - [Website](http://rsvp.com.au)
   - Country: AU (inferred by scraper, unverified)
 
   </details>
@@ -1114,14 +1097,14 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rt.com
+  - [Website](http://rt.com)
 
   </details>
 - [RTL](https://hackerone.com/rtl)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rtl.fr
+  - [Website](http://rtl.fr)
   - Country: FR (inferred by scraper, unverified)
 
   </details>
@@ -1129,7 +1112,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rtp.pt
+  - [Website](http://www.rtp.pt)
   - Country: PT (inferred by scraper, unverified)
 
   </details>
@@ -1137,7 +1120,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rtvnoord.nl
+  - [Website](http://www.rtvnoord.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -1145,16 +1128,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.rtx.com/
-  - Policy: https://www.rtx.com/contacts/vulnerability-reporting
-  - Disclosure / contact: https://www.rtx.com/contacts/vulnerability-reporting
+  - [Website](https://www.rtx.com/)
+  - [Policy](https://www.rtx.com/contacts/vulnerability-reporting)
+  - [Disclosure / contact](https://www.rtx.com/contacts/vulnerability-reporting)
 
   </details>
 - [RTÉ](https://hackerone.com/rte)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rte.ie
+  - [Website](http://www.rte.ie)
   - Country: IE (inferred by scraper, unverified)
 
   </details>
@@ -1162,7 +1145,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://nic.ru
+  - [Website](http://nic.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1170,44 +1153,44 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ru.tv
+  - [Website](http://ru.tv)
 
   </details>
 - [Rubicon Project](https://hackerone.com/the-rubicon-project)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rubiconproject.com
+  - [Website](http://www.rubiconproject.com)
 
   </details>
 - [Rubinius](https://hackerone.com/rubinius)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rubinius.com
-  - Policy: http://rubinius.com/security/
-  - Contact: `security@rubinius.com`
+  - [Website](http://rubinius.com)
+  - [Policy](http://rubinius.com/security/)
+  - Contact: [security@rubinius.com](mailto:security@rubinius.com)
 
   </details>
 - [Ruckus Wireless](https://hackerone.com/ruckus-wireless)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ruckuswireless.com/
+  - [Website](http://www.ruckuswireless.com/)
 
   </details>
 - [Rudaw Media Network](https://hackerone.com/rudaw_media_network)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rudaw.net/english
+  - [Website](http://rudaw.net/english)
 
   </details>
 - [Rue du Commerce](https://hackerone.com/rue_du_commerce)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rueducommerce.fr
+  - [Website](http://rueducommerce.fr)
   - Country: FR (inferred by scraper, unverified)
 
   </details>
@@ -1215,7 +1198,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ruentex.com.tw
+  - [Website](http://ruentex.com.tw)
   - Country: TW (inferred by scraper, unverified)
 
   </details>
@@ -1223,36 +1206,36 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://rumble.run/security/
-  - Contact: `security@rumble.run`
+  - [Website](https://rumble.run/security/)
+  - Contact: [security@rumble.run](mailto:security@rumble.run)
 
   </details>
 - [Run the Day](https://hackerone.com/run_the_day)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://runtheday.com
+  - [Website](http://runtheday.com)
 
   </details>
 - [RuneScape](https://hackerone.com/runescape)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://runescape.com
+  - [Website](http://runescape.com)
 
   </details>
 - [Ruplee I Pay Solutions Pvt. Ltd.](https://hackerone.com/ruplee-i-pay-solutions)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://ruplee.com
+  - [Website](http://ruplee.com)
 
   </details>
 - [Rural Electrification Corp](https://hackerone.com/ruralelectrificationcor)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://recindia.nic.in
+  - [Website](http://recindia.nic.in)
   - Country: IN (inferred by scraper, unverified)
 
   </details>
@@ -1260,7 +1243,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.rushydro.ru
+  - [Website](http://www.rushydro.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1268,7 +1251,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://russchenmedia.nl
+  - [Website](http://russchenmedia.nl)
   - Country: NL (inferred by scraper, unverified)
 
   </details>
@@ -1276,7 +1259,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rzd.ru
+  - [Website](http://rzd.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1284,7 +1267,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.aif.ru/
+  - [Website](http://www.aif.ru/)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1292,16 +1275,16 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: https://www.rust-lang.org
-  - Policy: https://www.rust-lang.org/policies/security
-  - Contact: `security@rust-lang.org`
+  - [Website](https://www.rust-lang.org)
+  - [Policy](https://www.rust-lang.org/policies/security)
+  - Contact: [security@rust-lang.org](mailto:security@rust-lang.org)
 
   </details>
 - [Rutube](https://hackerone.com/rutube)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rutube.ru
+  - [Website](http://rutube.ru)
   - Country: RU (inferred by scraper, unverified)
 
   </details>
@@ -1309,28 +1292,28 @@
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rvision.pro
+  - [Website](http://rvision.pro)
 
   </details>
 - [RWE AG](https://hackerone.com/rweag)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rwe.com
+  - [Website](http://rwe.com)
 
   </details>
 - [RxList.com](https://hackerone.com/rxlist_com)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://rxlist.com
+  - [Website](http://rxlist.com)
 
   </details>
 - [Ryanair](https://hackerone.com/ryanair)
   <details>
   <summary>Additional information</summary>
 
-  - Website: http://www.ryanair.com
+  - [Website](http://www.ryanair.com)
 
   </details>
 

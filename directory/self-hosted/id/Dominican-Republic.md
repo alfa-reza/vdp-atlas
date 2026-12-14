@@ -1,33 +1,31 @@
 # Republik Dominika
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Dominican-Republic.md)
 
-**5 VDP & bounty aktif** · **0 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (4)](#perusahaan--platform-4)
+**5 VDP & bounty aktif** · **0 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (4)](#perusahaan--platform-4)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> Papan peringkat
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (1)
 
-- [CNCS/CSIRT-RD VDP](https://divulgacionresponsable.cncs.gob.do/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [CNCS/CSIRT-RD VDP](https://divulgacionresponsable.cncs.gob.do/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `seguridad@csirt.gob.do`
+  - Kontak: [seguridad@csirt.gob.do](mailto:seguridad@csirt.gob.do)
   - Safe harbor: Parsial
   - Bahasa: ES
   - Domain: `divulgacionresponsable.cncs.gob.do`
@@ -38,12 +36,12 @@
 
 ## Perusahaan & platform (4)
 
-- [BCTech SRL](https://bctech.com.do/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [BCTech SRL](https://bctech.com.do/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `informacion@bctech.com.do`
-  - security.txt: https://bctech.com.do/.well-known/security.txt
+  - Kontak: [informacion@bctech.com.do](mailto:informacion@bctech.com.do)
+  - [security.txt](https://bctech.com.do/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "No emprender acciones legales contra investigadores que actúen de buena fe y conforme a esta política."
   - Pengakuan: Ucapan terima kasih
@@ -54,12 +52,12 @@
 
   </details>
 
-- [Cybersecurity Blue & Red Team (CBRT)](https://cbrt.com.do/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Cybersecurity Blue & Red Team (CBRT)](https://cbrt.com.do/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cve@cbrt.com.do`
-  - PGP: https://cbrt.com.do/.well-known/cbrt-cve-pgp.txt
+  - Kontak: [cve@cbrt.com.do](mailto:cve@cbrt.com.do)
+  - [PGP](https://cbrt.com.do/.well-known/cbrt-cve-pgp.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Si usted actúa de buena fe y cumple con esta Política, CBRT considerará su investigación como autorizada y no iniciará acciones legales en su contra por sus actividades de prueba en activos propiedad de CBRT."
   - Pengakuan: Pengakuan opsional
@@ -70,11 +68,11 @@
 
   </details>
 
-- [Neural Technology Solutions, SRL](https://www.neural.com.do/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Neural Technology Solutions, SRL](https://www.neural.com.do/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `contact@neural.com.do`
+  - Kontak: [contact@neural.com.do](mailto:contact@neural.com.do)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "consider your research to be authorised, and not initiate or support legal action against you in relation to it"
   - Pengakuan: Ucapan terima kasih
@@ -85,7 +83,7 @@
 
   </details>
 
-- [VDP.DO](https://docs.vdp.do/platform/concepts/what-is-vdp-do) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [VDP.DO](https://docs.vdp.do/platform/concepts/what-is-vdp-do) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 

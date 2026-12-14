@@ -1,23 +1,16 @@
 # Greece
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Greece.md)
 
-**1 active VDPs/bounties** · **4 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
+**1 active VDPs/bounties** · **4 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -28,22 +21,22 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [GRNET CERT (CERT-GR)](https://cert.grnet.gr/en/report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [GRNET CERT (CERT-GR)](https://cert.grnet.gr/en/report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@grnet.gr`
+  - Contact: [cert@grnet.gr](mailto:cert@grnet.gr)
   - Languages: EN/EL
   - Domains: `grnet.gr`
   - Channels: email, cert
   - National research and education CERT of Greece (GRNET). Public incident reporting page with email contact cert@grnet.gr and PGP key fingerprint AB282D0F01688D2938E5470AEF9BCF8F79CD0710. No safe harbor statement on the page.
 
   </details>
-- [NCSA](https://cyber.gov.gr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NCSA](https://cyber.gov.gr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `csirt@cyber.gov.gr`
+  - Contact: [csirt@cyber.gov.gr](mailto:csirt@cyber.gov.gr)
   - Languages: EL
   - Domains: `cyber.gov.gr`
   - Channels: cert, email
@@ -58,12 +51,12 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [City of Athens (Municipality of Athens)](https://cityofathens.gr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [City of Athens (Municipality of Athens)](https://cityofathens.gr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `noc@noc.cityofathens.gr`
-  - security.txt: https://cityofathens.gr/.well-known/security.txt
+  - Contact: [noc@noc.cityofathens.gr](mailto:noc@noc.cityofathens.gr)
+  - [security.txt](https://cityofathens.gr/.well-known/security.txt)
   - Languages: EL/EN
   - Domains: `cityofathens.gr`
   - Channels: security_txt, email
@@ -73,7 +66,7 @@
 
 ## Companies & platforms (1)
 
-- [Viva.com](https://www.viva.com/en-gr/responsible-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Viva.com](https://www.viva.com/en-gr/responsible-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -93,11 +86,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [AUTH-CERT (Aristotle University of Thessaloniki)](https://it.auth.gr/en/service/cert-en/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [AUTH-CERT (Aristotle University of Thessaloniki)](https://it.auth.gr/en/service/cert-en/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `cert@auth.gr`
+  - Contact: [cert@auth.gr](mailto:cert@auth.gr)
   - Languages: EL/EN
   - Domains: `auth.gr`
   - Channels: cert, email

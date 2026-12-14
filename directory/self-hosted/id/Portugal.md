@@ -1,23 +1,19 @@
 # Portugal
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Portugal.md)
 
-**5 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (5)](#universitas--institusi-5)
+**5 VDP & bounty aktif** · **9 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (5)](#universitas--institusi-5)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -27,8 +23,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@cert.pt`
-  - Kebijakan: https://www.cncs.gov.pt/docs/1782487642.pdf
+  - Kontak: [cert@cert.pt](mailto:cert@cert.pt)
+  - [Kebijakan](https://www.cncs.gov.pt/docs/1782487642.pdf)
   - Bahasa: PT
   - Domain: `cncs.gov.pt`
   - Kanal: email
@@ -38,7 +34,7 @@
 
 ## Pemerintah daerah (4)
 
-- [Universidade Politécnica da Guarda](https://csirt.ipg.pt/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Universidade Politécnica da Guarda](https://csirt.ipg.pt/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -57,33 +53,33 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Açores SOC - Governo Regional dos Açores](https://autarquias.azores.gov.pt/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Açores SOC - Governo Regional dos Açores](https://autarquias.azores.gov.pt/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `soc@azores.gov.pt`
+  - Kontak: [soc@azores.gov.pt](mailto:soc@azores.gov.pt)
   - Bahasa: PT/EN
   - Domain: `autarquias.azores.gov.pt`
   - Kanal: email, security_txt
   - Terbuka untuk peneliti internasional. security.txt regional yang mencakup autarquias + portal regional; ⚠️ security.txt kedaluwarsa 2025-11-27; konfirmasi kotak surat masih dipantau sebelum mengirim detail.
 
   </details>
-- [Madeira GCPD / Direção Regional de Informática](https://www.madeira.gov.pt/gcpd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Madeira GCPD / Direção Regional de Informática](https://www.madeira.gov.pt/gcpd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `gcpd@madeira.gov.pt`
+  - Kontak: [gcpd@madeira.gov.pt](mailto:gcpd@madeira.gov.pt)
   - Bahasa: PT
   - Domain: `madeira.gov.pt`
   - Kanal: email
   - Kantor kepatuhan digital/keamanan siber regional; kanal lemah; CERT.PT tetap jalur utama.
 
   </details>
-- [Município de Braga - CISIC](https://form.jotform.com/231852291963361) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Município de Braga - CISIC](https://form.jotform.com/231852291963361) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `tic.incidentes@cm-braga.pt`
+  - Kontak: [tic.incidentes@cm-braga.pt](mailto:tic.incidentes@cm-braga.pt)
   - Bahasa: PT
   - Domain: `form.jotform.com`
   - Kanal: email, form
@@ -97,7 +93,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://www.alticelabs.com/vdp-submit
+  - [Pengajuan](https://www.alticelabs.com/vdp-submit)
   - Bahasa: EN
   - Domain: `alticelabs.com`
   - Kanal: form
@@ -105,11 +101,11 @@
 
   </details>
 
-- [MC (MCretail, SGPS, S.A. / Sonae MC)](https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [MC (MCretail, SGPS, S.A. / Sonae MC)](https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `rvd@mc.pt`
+  - Kontak: [rvd@mc.pt](mailto:rvd@mc.pt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Caso as atividades de descoberta de vulnerabilidades sejam realizadas de boa-fé e de acordo com as disposições e espírito do presente documento, a MC considerará as atividades como autorizadas e não recomendará ou perseguirá qualquer ação judicial contra os responsáveis, promovendo sim a colaboração por forma a perceber e remediar as vulnerabilidades reportadas."
   - Bahasa: PT/EN
@@ -119,15 +115,15 @@
 
   </details>
 
-- [NOS Comunicações S.A.](https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [NOS Comunicações S.A.](https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `sec.rvd@nos.pt`
-  - Pengajuan: https://www.nos.pt/.well-known/security.txt
-  - security.txt: https://www.nos.pt/.well-known/security.txt
-  - PGP: https://www.nos.pt/content/dam/nos/institucional/sustentabilidade/pt/gest%C3%A3o-%C3%A9tica-e-responsavel/sec.rvd_nos-pgp.txt
-  - Hall of Fame: https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities/cybersecurity-and-recognition
+  - Kontak: [sec.rvd@nos.pt](mailto:sec.rvd@nos.pt)
+  - [Pengajuan](https://www.nos.pt/.well-known/security.txt)
+  - [security.txt](https://www.nos.pt/.well-known/security.txt)
+  - [PGP](https://www.nos.pt/content/dam/nos/institucional/sustentabilidade/pt/gest%C3%A3o-%C3%A9tica-e-responsavel/sec.rvd_nos-pgp.txt)
+  - [Hall of Fame](https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities/cybersecurity-and-recognition)
   - Pengakuan: Hall of Fame
   - Bahasa: EN/PT
   - Domain: `nos.pt`
@@ -141,12 +137,12 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [TAP Air Portugal](https://www.flytap.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [TAP Air Portugal](https://www.flytap.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vdr@tap.pt`
-  - Kebijakan: https://www.flytap.com/en-gb/vulnerability-disclosure-policy
+  - Kontak: [vdr@tap.pt](mailto:vdr@tap.pt)
+  - [Kebijakan](https://www.flytap.com/en-gb/vulnerability-disclosure-policy)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN/PT
   - Domain: `flytap.com`, `tapairportugal.com`, `tap.pt`
@@ -162,60 +158,60 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Instituto Politécnico de Bragança (IPB)](https://ipb.pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Instituto Politécnico de Bragança (IPB)](https://ipb.pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `report.csirt@ipb.pt`
-  - security.txt: https://ipb.pt/.well-known/security.txt
-  - PGP: https://keys.openpgp.org/vks/v1/by-fingerprint/EBBA3870C79F83BD94EAF33CE3869A790D367A3B
+  - Kontak: [report.csirt@ipb.pt](mailto:report.csirt@ipb.pt)
+  - [security.txt](https://ipb.pt/.well-known/security.txt)
+  - [PGP](https://keys.openpgp.org/vks/v1/by-fingerprint/EBBA3870C79F83BD94EAF33CE3869A790D367A3B)
   - Bahasa: PT/EN
   - Domain: `ipb.pt`
   - Kanal: security_txt, email
   - Instituto Politeknik Bragança menerbitkan security.txt RFC 9116 bertanda tangan PGP: report.csirt@ipb.pt untuk respons insiden dan csirt@ipb.pt sebagai kontak umum, dengan kunci enkripsi yang dipublikasikan. Tidak ada halaman kebijakan atau teks safe harbor.
 
   </details>
-- [IPV Viseu](https://www.ipv.pt/csirtipv) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [IPV Viseu](https://www.ipv.pt/csirtipv) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@sc.ipv.pt`
+  - Kontak: [csirt@sc.ipv.pt](mailto:csirt@sc.ipv.pt)
   - Bahasa: PT
   - Domain: `ipv.pt`
   - Kanal: cert, email
   - Izin dulu.
 
   </details>
-- [Universidade da Beira Interior](https://ubi.pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universidade da Beira Interior](https://ubi.pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@ubi.pt`
-  - security.txt: https://ubi.pt/.well-known/security.txt
+  - Kontak: [csirt@ubi.pt](mailto:csirt@ubi.pt)
+  - [security.txt](https://ubi.pt/.well-known/security.txt)
   - Bahasa: PT
   - Domain: `ubi.pt`
   - Kanal: security_txt, email
   - Universitas Beira Interior menerbitkan security.txt minimal yang mengarahkan laporan ke CSIRT-nya di csirt@ubi.pt. Tidak ada teks kebijakan atau safe harbor.
 
   </details>
-- [Universidade de Aveiro](https://www.ua.pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universidade de Aveiro](https://www.ua.pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@ua.pt`
-  - security.txt: https://www.ua.pt/.well-known/security.txt
-  - PGP: https://www.ua.pt/file/87755
+  - Kontak: [csirt@ua.pt](mailto:csirt@ua.pt)
+  - [security.txt](https://www.ua.pt/.well-known/security.txt)
+  - [PGP](https://www.ua.pt/file/87755)
   - Bahasa: PT/EN
   - Domain: `ua.pt`
   - Kanal: security_txt, email
   - security.txt yang diterbitkan Universitas Aveiro mengarahkan laporan ke CSIRT-nya di csirt@ua.pt, dengan kunci enkripsi PGP dan bahasa Portugis/Inggris sebagai bahasa pilihan. Tidak ada halaman kebijakan atau teks safe harbor.
 
   </details>
-- [Universidade de Évora](https://uevora.pt/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Universidade de Évora](https://uevora.pt/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@uevora.pt`
+  - Kontak: [csirt@uevora.pt](mailto:csirt@uevora.pt)
   - Bahasa: EN/PT
   - Domain: `uevora.pt`
   - Kanal: email, security_txt

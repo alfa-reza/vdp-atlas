@@ -1,29 +1,32 @@
 # Inggris
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/United-Kingdom.md)
 
-**91 VDP & bounty aktif** · **36 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (55)](#pemerintah-daerah-55) · [Perusahaan & platform (58)](#perusahaan--platform-58) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**91 VDP & bounty aktif** · **36 kontak pelaporan pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (55)](#pemerintah-daerah-55) · [Perusahaan & platform (58)](#perusahaan--platform-58) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> Suvenir / imbalan token
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
+**Loncat ke huruf:** [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w)
+
 ## Pemerintah pusat (7)
 
-- [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-g"></a>
+
+- [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -36,7 +39,7 @@
 
   </details>
 
-- [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+- [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -49,16 +52,20 @@
 
   </details>
 
+<a id="letter-m"></a>
+
 - [Ministry of Justice](https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity+vulnerabilitydisclosure@digital.justice.gov.uk`
+  - Kontak: [cybersecurity+vulnerabilitydisclosure@digital.justice.gov.uk](mailto:cybersecurity+vulnerabilitydisclosure@digital.justice.gov.uk)
   - Domain: `mojdigital.blog.gov.uk`
   - Kanal: email
   - Kementerian Kehakiman Inggris menerbitkan kebijakan pengungkapan kerentanan melalui blog MoJ Digital. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
   </details>
+
+<a id="letter-n"></a>
 
 - [NCSC](https://www.ncsc.gov.uk/vulnerability-reporting)
   <details>
@@ -70,18 +77,22 @@
 
   </details>
 
+<a id="letter-o"></a>
+
 - [Ofwat](https://www.ofwat.gov.uk/vulnerability-disclosure-policy)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `OfwatSecurity@ofwat.gov.uk`
+  - Kontak: [OfwatSecurity@ofwat.gov.uk](mailto:OfwatSecurity@ofwat.gov.uk)
   - Domain: `ofwat.gov.uk`
   - Kanal: email
   - Regulator air Inggris Ofwat. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)
 
   </details>
 
-- [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-u"></a>
+
+- [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -99,7 +110,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NHS England VDP](https://www.england.nhs.uk/security-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [NHS England VDP](https://www.england.nhs.uk/security-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -113,11 +124,13 @@
 
 ## Pemerintah daerah (55)
 
-- [ACE Learning - multi-academy trust](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengujian keamanan atau penetrasi aktif memerlukan izin tertulis terlebih dahulu; kebijakan ini mencakup pelaporan kerentanan yang ditemukan dengan itikad baik
+<a id="letter-a"></a>
+
+- [ACE Learning - multi-academy trust](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Pengujian keamanan atau penetrasi aktif memerlukan izin tertulis terlebih dahulu; kebijakan ini mencakup pelaporan kerentanan yang ditemukan dengan itikad baik
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@ace-learning.org.uk`
+  - Kontak: [security@ace-learning.org.uk](mailto:security@ace-learning.org.uk)
   - Safe harbor: Parsial
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
@@ -127,11 +140,13 @@
 
   </details>
 
-- [Brunel University London](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+<a id="letter-b"></a>
+
+- [Brunel University London](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@brunel.ac.uk`
+  - Kontak: [vulnerability@brunel.ac.uk](mailto:vulnerability@brunel.ac.uk)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `brunel.ac.uk`
@@ -140,11 +155,13 @@
 
   </details>
 
+<a id="letter-c"></a>
+
 - [Calderdale Council](https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ithelpdesk@calderdale.gov.uk`
+  - Kontak: [ithelpdesk@calderdale.gov.uk](mailto:ithelpdesk@calderdale.gov.uk)
   - Bahasa: EN
   - Domain: `new.calderdale.gov.uk`
   - Kanal: email
@@ -156,7 +173,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `clerk@christleton-pc.gov.uk`
+  - Kontak: [clerk@christleton-pc.gov.uk](mailto:clerk@christleton-pc.gov.uk)
   - Bahasa: EN
   - Domain: `christleton-pc.gov.uk`
   - Kanal: email
@@ -168,7 +185,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@coventry.gov.uk`
+  - Kontak: [vulnerability@coventry.gov.uk](mailto:vulnerability@coventry.gov.uk)
   - Bahasa: EN
   - Domain: `coventry.gov.uk`
   - Kanal: email
@@ -176,11 +193,13 @@
 
   </details>
 
+<a id="letter-d"></a>
+
 - [Dartmoor National Park Authority](https://www.dartmoor.gov.uk/about-us/terms-and-conditions/vulnerability-disclosure-policy)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `dataprotectionofficer@dartmoor.gov.uk`
+  - Kontak: [dataprotectionofficer@dartmoor.gov.uk](mailto:dataprotectionofficer@dartmoor.gov.uk)
   - Bahasa: EN
   - Domain: `dartmoor.gov.uk`
   - Kanal: email
@@ -188,7 +207,7 @@
 
   </details>
 
-- [Department of Finance Northern Ireland](https://www.finance-ni.gov.uk/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Department of Finance Northern Ireland](https://www.finance-ni.gov.uk/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -204,7 +223,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `gstt.informationsecurityteam@nhs.net`
+  - Kontak: [gstt.informationsecurityteam@nhs.net](mailto:gstt.informationsecurityteam@nhs.net)
   - Bahasa: EN
   - Domain: `guysandstthomas.nhs.uk`
   - Kanal: email
@@ -212,11 +231,13 @@
 
   </details>
 
+<a id="letter-h"></a>
+
 - [Hampshire Police & Crime Commissioner](https://www.hampshire-pcc.gov.uk/transparency/policy-and-governance/report-a-vulnerability-on-a-hampshire-pcc-domain-or-subdomain)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `opcc.comms@hampshire.police.uk`
+  - Kontak: [opcc.comms@hampshire.police.uk](mailto:opcc.comms@hampshire.police.uk)
   - Bahasa: EN
   - Domain: `hampshire-pcc.gov.uk`
   - Kanal: email
@@ -224,7 +245,7 @@
 
   </details>
 
-- [Midlothian Council](https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Midlothian Council](https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -236,7 +257,7 @@
 
   </details>
 
-- [New Forest National Park Authority](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [New Forest National Park Authority](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -252,7 +273,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@newark-sherwooddc.gov.uk`
+  - Kontak: [security@newark-sherwooddc.gov.uk](mailto:security@newark-sherwooddc.gov.uk)
   - Bahasa: EN
   - Domain: `newark-sherwooddc.gov.uk`
   - Kanal: email
@@ -260,7 +281,7 @@
 
   </details>
 
-- [NHS National Services Scotland](https://www.scot.nhs.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [NHS National Services Scotland](https://www.scot.nhs.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -274,7 +295,7 @@
 
   </details>
 
-- [North Lincolnshire Council](https://www.northlincs.gov.uk/site/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [North Lincolnshire Council](https://www.northlincs.gov.uk/site/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -297,11 +318,13 @@
 
   </details>
 
+<a id="letter-p"></a>
+
 - [Peak District National Park Authority](https://www.peakdistrict.gov.uk/vulnerability-disclosure-policy)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `reporting@peakdistrict.gov.uk`
+  - Kontak: [reporting@peakdistrict.gov.uk](mailto:reporting@peakdistrict.gov.uk)
   - Bahasa: EN
   - Domain: `peakdistrict.gov.uk`
   - Kanal: email
@@ -309,7 +332,9 @@
 
   </details>
 
-- [Scottish Government](https://www.gov.scot/publications/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-s"></a>
+
+- [Scottish Government](https://www.gov.scot/publications/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -332,7 +357,7 @@
 
   </details>
 
-- [Scottish Public Pensions Agency](https://pensions.gov.scot/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Scottish Public Pensions Agency](https://pensions.gov.scot/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -345,7 +370,7 @@
 
   </details>
 
-- [Senedd / Welsh Parliament](https://senedd.wales/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Senedd / Welsh Parliament](https://senedd.wales/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -372,7 +397,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `SecOps@chi.ac.uk`
+  - Kontak: [SecOps@chi.ac.uk](mailto:SecOps@chi.ac.uk)
   - Bahasa: EN
   - Domain: `help.chi.ac.uk`
   - Kanal: email
@@ -380,11 +405,11 @@
 
   </details>
 
-- [University of Sheffield](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of Sheffield](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info-security@sheffield.ac.uk`
+  - Kontak: [info-security@sheffield.ac.uk](mailto:info-security@sheffield.ac.uk)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `sheffield.ac.uk`
@@ -393,11 +418,11 @@
 
   </details>
 
-- [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@york.ac.uk`
+  - Kontak: [cert@york.ac.uk](mailto:cert@york.ac.uk)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Promise not to take legal action against you for accessing (or attempting to access) our systems, as long as this policy is followed and you do not cause foreseeable harm."
   - Pengakuan: Hall of Fame
@@ -408,7 +433,9 @@
 
   </details>
 
-- [Welsh Government](https://www.gov.wales/report-vulnerability-welsh-government-system) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
+<a id="letter-w"></a>
+
+- [Welsh Government](https://www.gov.wales/report-vulnerability-welsh-government-system) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -421,11 +448,11 @@
 
   </details>
 
-- [West Suffolk Council](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [West Suffolk Council](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cyber.security@westsuffolk.gov.uk`
+  - Kontak: [cyber.security@westsuffolk.gov.uk](mailto:cyber.security@westsuffolk.gov.uk)
   - Safe harbor: Parsial
   - Bahasa: EN
   - Domain: `westsuffolk.gov.uk`
@@ -439,7 +466,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Argyll and Bute Council](https://argyll-bute.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Argyll and Bute Council](https://argyll-bute.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -449,7 +476,7 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); security.txt tersegar saat pengecekan (diperbarui 2026-12-04, kedaluwarsa 2027-03-04) via BigBlueDoor; council Skotlandia kepulauan/pesisir barat.
 
   </details>
-- [Barnsley Hospital NHS Foundation Trust](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Barnsley Hospital NHS Foundation Trust](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -459,19 +486,19 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC; ⚠️ data kesehatan.
 
   </details>
-- [Camden Council](https://www.camden.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Camden Council](https://www.camden.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://vulnerability-reporting.service.security.gov.uk/submit
-  - security.txt: https://www.camden.gov.uk/.well-known/security.txt
+  - [Pengajuan](https://vulnerability-reporting.service.security.gov.uk/submit)
+  - [security.txt](https://www.camden.gov.uk/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `camden.gov.uk`
   - Kanal: security_txt
   - Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 
   </details>
-- [Causeway Coast and Glens Borough Council](https://causewaycoastandglens.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Causeway Coast and Glens Borough Council](https://causewaycoastandglens.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -481,7 +508,7 @@
   - Kontak security.txt hanya untuk temuan insidental.
 
   </details>
-- [City of Wolverhampton Council](https://www.wolverhampton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [City of Wolverhampton Council](https://www.wolverhampton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -491,7 +518,7 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 
   </details>
-- [City of York Council](https://www.york.gov.uk/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [City of York Council](https://www.york.gov.uk/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -501,18 +528,20 @@
   - Saluran pelaporan pasif tanpa izin pengujian aktif.
 
   </details>
-- [Derby City Council](https://www.derby.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Derby City Council](https://www.derby.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@derby.gov.uk`
+  - Kontak: [security@derby.gov.uk](mailto:security@derby.gov.uk)
   - Bahasa: EN
   - Domain: `derby.gov.uk`
   - Kanal: email, security_txt
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [Epping Forest District Council](https://www.eppingforestdc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-e"></a>
+
+- [Epping Forest District Council](https://www.eppingforestdc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -522,18 +551,18 @@
   - Terbuka untuk peneliti internasional. Via CivicUK; tanpa SLA tertulis.
 
   </details>
-- [Erewash Borough Council](https://www.erewash.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Erewash Borough Council](https://www.erewash.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@erewash.gov.uk`
+  - Kontak: [cybersecurity@erewash.gov.uk](mailto:cybersecurity@erewash.gov.uk)
   - Bahasa: EN
   - Domain: `erewash.gov.uk`
   - Kanal: email, security_txt
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [Essex County Council](https://www.essex.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Essex County Council](https://www.essex.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -543,60 +572,64 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); security.txt via BigBlueDoor, berlaku s.d. 2027-02-21; county besar; perhatian relatif lebih tinggi, tetap tanpa reward.
 
   </details>
-- [Harlow District Council](https://www.harlow.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Harlow District Council](https://www.harlow.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `it.security@harlow.gov.uk`
+  - Kontak: [it.security@harlow.gov.uk](mailto:it.security@harlow.gov.uk)
   - Bahasa: EN
   - Domain: `harlow.gov.uk`
   - Kanal: email, security_txt
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [Islington Council](https://www.islington.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-i"></a>
+
+- [Islington Council](https://www.islington.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@islington.gov.uk`
+  - Kontak: [cybersecurity@islington.gov.uk](mailto:cybersecurity@islington.gov.uk)
   - Bahasa: EN
   - Domain: `islington.gov.uk`
   - Kanal: email, security_txt
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [Lancashire County Council](https://www.lancashire.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-l"></a>
+
+- [Lancashire County Council](https://www.lancashire.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://clickweb.lancashire.gov.uk/?pageid=30225&siteid=5495
-  - Pengajuan: https://vulnerability-reporting.service.security.gov.uk/submit
-  - security.txt: https://www.lancashire.gov.uk/.well-known/security.txt
+  - [Kebijakan](https://clickweb.lancashire.gov.uk/?pageid=30225&siteid=5495)
+  - [Pengajuan](https://vulnerability-reporting.service.security.gov.uk/submit)
+  - [security.txt](https://www.lancashire.gov.uk/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `lancashire.gov.uk`, `clickweb.lancashire.gov.uk`
   - Kanal: security_txt
   - Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none.
 
   </details>
-- [Leicester City Council](https://www.leicester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Leicester City Council](https://www.leicester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@bigbluedoor.net`
-  - Pengajuan: https://bigbluedoor.net/contact
-  - security.txt: https://www.leicester.gov.uk/.well-known/security.txt
+  - Kontak: [security@bigbluedoor.net](mailto:security@bigbluedoor.net)
+  - [Pengajuan](https://bigbluedoor.net/contact)
+  - [security.txt](https://www.leicester.gov.uk/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `leicester.gov.uk`
   - Kanal: email, security_txt
   - Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.
 
   </details>
-- [Manchester City Council](https://www.manchester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Manchester City Council](https://www.manchester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kebijakan: https://www.manchester.gov.uk/.well-known/security.txt
-  - security.txt: https://www.manchester.gov.uk/.well-known/security.txt
+  - [Kebijakan](https://www.manchester.gov.uk/.well-known/security.txt)
+  - [security.txt](https://www.manchester.gov.uk/.well-known/security.txt)
   - Safe harbor: Parsial
   - Kutipan safe harbor: "However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy."
   - Bahasa: EN
@@ -605,7 +638,7 @@
   - Kebijakan pengungkapan kerentanan resmi dibaca langsung pada jalur security.txt; laporan meminta website, IP atau halaman terdampak, deskripsi dan langkah reproduksi yang jinak dan tidak destruktif; respons dalam 5 hari kerja, target triase 10 hari kerja; imbalan uang tidak ditawarkan; pengiriman menggunakan formulir tertanam HackerOne yang ditautkan dari kebijakan mandiri, sehingga contact_url diisi null; tanpa ruang lingkup pengujian yang ditentukan atau undangan pengujian eksplisit, kanal temuan pasif.
 
   </details>
-- [Merton Council](https://www.merton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Merton Council](https://www.merton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -615,7 +648,7 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 
   </details>
-- [National Records of Scotland](https://nrscotland.gov.uk/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [National Records of Scotland](https://nrscotland.gov.uk/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -625,7 +658,9 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); agensi arsip/registrasi devolusi, permukaan web publik kecil; security.txt di root /security.txt, kontak relay Teams; jaga pesan pertama non-sensitif.
 
   </details>
-- [Reading Borough Council](https://www.reading.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-r"></a>
+
+- [Reading Borough Council](https://www.reading.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -635,29 +670,29 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 
   </details>
-- [Sheffield City Council](https://www.sheffield.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Sheffield City Council](https://www.sheffield.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sheffield.gov.uk`
+  - Kontak: [security@sheffield.gov.uk](mailto:security@sheffield.gov.uk)
   - Bahasa: EN
   - Domain: `sheffield.gov.uk`
   - Kanal: email, security_txt
   - Terbuka untuk peneliti internasional. Website via Big Blue Door; sistem lain security@sheffield.gov.uk; baseline NCSC.
 
   </details>
-- [Somerset Council](https://www.somerset.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Somerset Council](https://www.somerset.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@somerset.gov.uk`
+  - Kontak: [cybersecurity@somerset.gov.uk](mailto:cybersecurity@somerset.gov.uk)
   - Bahasa: EN
   - Domain: `somerset.gov.uk`
   - Kanal: email, security_txt
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [South Kesteven District Council](https://www.southkesteven.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [South Kesteven District Council](https://www.southkesteven.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -667,7 +702,7 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 
   </details>
-- [South Staffordshire Council](https://www.sstaffs.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [South Staffordshire Council](https://www.sstaffs.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -677,19 +712,19 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); district council kecil via BigBlueDoor, berlaku s.d. 2027-02-18; profil kompetisi rendah.
 
   </details>
-- [Southwark Council](https://www.southwark.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Southwark Council](https://www.southwark.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Pengajuan: https://vulnerability-reporting.service.security.gov.uk/submit
-  - security.txt: https://www.southwark.gov.uk/.well-known/security.txt
+  - [Pengajuan](https://vulnerability-reporting.service.security.gov.uk/submit)
+  - [security.txt](https://www.southwark.gov.uk/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `southwark.gov.uk`
   - Kanal: security_txt
   - Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 
   </details>
-- [UK Parliament](https://www.parliament.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [UK Parliament](https://www.parliament.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -699,7 +734,9 @@
   - Terbuka untuk peneliti internasional. Formulir HackerOne di seluruh *.parliament.uk; syarat di formulir; baca sebelum menguji.
 
   </details>
-- [Vale of White Horse District Council](https://www.whitehorsedc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+<a id="letter-v"></a>
+
+- [Vale of White Horse District Council](https://www.whitehorsedc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -709,18 +746,18 @@
   - Terbuka untuk peneliti internasional. Via CivicUK; tanpa SLA tertulis.
 
   </details>
-- [Wealden District Council](https://wealden.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Wealden District Council](https://wealden.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@wealden.gov.uk`
+  - Kontak: [security@wealden.gov.uk](mailto:security@wealden.gov.uk)
   - Bahasa: EN
   - Domain: `wealden.gov.uk`
   - Kanal: email, security_txt
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -730,7 +767,7 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); layanan pemadam kebakaran terverifikasi (via BigBlueDoor); security.txt tanpa field Expires/Last-Updated.
 
   </details>
-- [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -740,11 +777,11 @@
   - Terbuka untuk peneliti internasional. Via agensi web Big Blue Door; baseline NCSC.
 
   </details>
-- [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cybersecurity@worcestershire.gov.uk`
+  - Kontak: [cybersecurity@worcestershire.gov.uk](mailto:cybersecurity@worcestershire.gov.uk)
   - Bahasa: EN
   - Domain: `worcestershire.gov.uk`
   - Kanal: email, security_txt
@@ -754,7 +791,7 @@
 
 ## Perusahaan & platform (58)
 
-- [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -770,7 +807,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `arm-security@arm.com`
+  - Kontak: [arm-security@arm.com](mailto:arm-security@arm.com)
   - Domain: `developer.arm.com`
   - Kanal: email
   - Perusahaan IP semikonduktor asal Inggris yang berkantor pusat di Cambridge dengan halaman pelaporan kerentanan.
@@ -781,7 +818,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `mailo:security@bbc.co.uk`
+  - Kontak: [mailo:security@bbc.co.uk](mailto:mailo:security@bbc.co.uk)
   - Domain: `bbc.com`
   - Kanal: email
   - Penyiar publik Inggris yang berkantor pusat di London; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -798,7 +835,7 @@
 
   </details>
 
-- [British Library](https://www.bl.uk/.well-known/VDP-Policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [British Library](https://www.bl.uk/.well-known/VDP-Policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -811,14 +848,14 @@
 
   </details>
 
-- [BT Group (incl. EE)](https://www.bt.com/about/contact-bt/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [BT Group (incl. EE)](https://www.bt.com/about/contact-bt/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `btcertcc@bt.com`
-  - security.txt: https://www.bt.com/.well-known/security.txt
-  - PGP: https://www.bt.com/.well-known/btcertcc_public.asc
-  - Hall of Fame: https://www.bt.com/about/contact-bt/responsible-disclosure/hall-of-fame
+  - Kontak: [btcertcc@bt.com](mailto:btcertcc@bt.com)
+  - [security.txt](https://www.bt.com/.well-known/security.txt)
+  - [PGP](https://www.bt.com/.well-known/btcertcc_public.asc)
+  - [Hall of Fame](https://www.bt.com/about/contact-bt/responsible-disclosure/hall-of-fame)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "To the extent compatible with its legal obligations, BT will not take civil action against or seek prosecution of security researchers who report any security vulnerability on a BT service or system, where the researcher has acted in good faith and in accordance with this disclosure policy."
   - Pengakuan: Hall of Fame
@@ -829,7 +866,7 @@
 
   </details>
 
-- [CCW - Consumer Council for Water](https://www.ccw.org.uk/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [CCW - Consumer Council for Water](https://www.ccw.org.uk/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -855,7 +892,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@childcare.co.uk`
+  - Kontak: [security@childcare.co.uk](mailto:security@childcare.co.uk)
   - Domain: `childcare.co.uk`
   - Kanal: email
   - Marketplace penitipan anak Inggris dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai partial safe harbor (belum terverifikasi)
@@ -866,7 +903,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@clamxav.com`
+  - Kontak: [security@clamxav.com](mailto:security@clamxav.com)
   - Domain: `clamxav.com`
   - Kanal: email
   - ClamXav adalah vendor antivirus macOS asal Inggris yang menerbitkan kebijakan pengungkapan kerentanan.
@@ -877,7 +914,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@claromentis.com`
+  - Kontak: [security@claromentis.com](mailto:security@claromentis.com)
   - Domain: `claromentis.com`
   - Kanal: email
   - Claromentis adalah vendor perangkat lunak intranet asal Inggris yang memiliki kebijakan pengungkapan bertanggung jawab.
@@ -888,7 +925,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `securitydisclosures@co-operativebank.co.uk`
+  - Kontak: [securitydisclosures@co-operativebank.co.uk](mailto:securitydisclosures@co-operativebank.co.uk)
   - Domain: `co-operativebank.co.uk`
   - Kanal: email
   - Bank koperasi Inggris dengan halaman pengungkapan keamanan yang bertanggung jawab.
@@ -899,7 +936,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@contensis.com`
+  - Kontak: [security@contensis.com](mailto:security@contensis.com)
   - Bahasa: EN
   - Domain: `contensis.com`
   - Kanal: email
@@ -907,12 +944,12 @@
 
   </details>
 
-- [Darktrace](https://www.darktrace.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Darktrace](https://www.darktrace.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability-disclosure@darktrace.com`
-  - security.txt: https://www.darktrace.com/.well-known/security.txt
+  - Kontak: [vulnerability-disclosure@darktrace.com](mailto:vulnerability-disclosure@darktrace.com)
+  - [security.txt](https://www.darktrace.com/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Darktrace Limited will not engage in legal action against individuals who submit vulnerability reports through our Vulnerability Reporting Disclosure Program."
   - Pengakuan: Ucapan terima kasih
@@ -927,7 +964,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@datocapital.com`
+  - Kontak: [security@datocapital.com](mailto:security@datocapital.com)
   - Domain: `en.datocapital.com`
   - Kanal: email
   - Dato Capital adalah penyedia informasi bisnis yang berkantor pusat di Inggris dengan halaman pelaporan masalah keamanan.
@@ -938,7 +975,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@deltatre.com`
+  - Kontak: [security@deltatre.com](mailto:security@deltatre.com)
   - Domain: `deltatre.com`
   - Kanal: email
   - Deltatre adalah perusahaan teknologi media olahraga yang berbasis di London dengan kebijakan pengungkapan kerentanan terkoordinasi.
@@ -949,7 +986,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `support@dssw.co.uk`
+  - Kontak: [support@dssw.co.uk](mailto:support@dssw.co.uk)
   - Domain: `dssw.co.uk`
   - Kanal: email
   - Halaman pengungkapan keamanan untuk pengembang perangkat lunak Inggris, DssW.
@@ -960,8 +997,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@easyhotel.com`
-  - security.txt: https://easyhotel.com/.well-known/security.txt
+  - Kontak: [security@easyhotel.com](mailto:security@easyhotel.com)
+  - [security.txt](https://easyhotel.com/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `easyhotel.com`
   - Kanal: email, security_txt
@@ -973,18 +1010,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@elvie.com`
+  - Kontak: [security@elvie.com](mailto:security@elvie.com)
   - Domain: `elvie.com`
   - Kanal: email
   - Elvie, perusahaan femtech asal London, menerbitkan kebijakan pengungkapan kerentanan yang sah. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
 
   </details>
 
-- [EMBL-EBI](https://www.ebi.ac.uk/security/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
+- [EMBL-EBI](https://www.ebi.ac.uk/security/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `csirt@ebi.ac.uk`
+  - Kontak: [csirt@ebi.ac.uk](mailto:csirt@ebi.ac.uk)
   - Safe harbor: Parsial
   - Pengakuan: Hall of Fame
   - Bahasa: EN
@@ -994,11 +1031,11 @@
 
   </details>
 
-- [GameChanger360](https://gamechanger360.co.uk/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [GameChanger360](https://gamechanger360.co.uk/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@gamechanger360.co.uk`
+  - Kontak: [security@gamechanger360.co.uk](mailto:security@gamechanger360.co.uk)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Where you act in good faith and within this policy, we will treat your research as authorised"
   - Bahasa: EN
@@ -1008,11 +1045,11 @@
 
   </details>
 
-- [Global](https://global.com/bug-bounty-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
+- [Global](https://global.com/bug-bounty-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugbounty@global.com`
+  - Kontak: [bugbounty@global.com](mailto:bugbounty@global.com)
   - Imbalan: Bounty berbayar
   - Domain: `global.com`
   - Kanal: email
@@ -1024,7 +1061,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `infosec@hermes-europe.co.uk`
+  - Kontak: [infosec@hermes-europe.co.uk](mailto:infosec@hermes-europe.co.uk)
   - Domain: `myhermes.co.uk`
   - Kanal: email
   - Kebijakan pengungkapan yang bertanggung jawab perusahaan pengiriman paket Inggris Hermes.
@@ -1035,14 +1072,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `technology@hindawi.com`
+  - Kontak: [technology@hindawi.com](mailto:technology@hindawi.com)
   - Domain: `hindawi.com`
   - Kanal: email
   - Penerbit akses terbuka yang berbasis di Inggris dengan kebijakan pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [Historic Environment Scotland](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Historic Environment Scotland](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1069,14 +1106,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsibledisclosure@ihg.com`
+  - Kontak: [responsibledisclosure@ihg.com](mailto:responsibledisclosure@ihg.com)
   - Domain: `ihg.com`
   - Kanal: email
   - IHG Hotels & Resorts adalah perusahaan hotel global yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [Imperial War Museums / IWM](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [Imperial War Museums / IWM](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1093,18 +1130,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@imperosoftware.com`
+  - Kontak: [security@imperosoftware.com](mailto:security@imperosoftware.com)
   - Domain: `imperosoftware.com`
   - Kanal: email
   - Vendor perangkat lunak pendidikan yang berbasis di Inggris dengan halaman pelaporan kerentanan.
 
   </details>
 
-- [IoT Technologies](https://iottechnologies.co.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [IoT Technologies](https://iottechnologies.co.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@iottechnologies.co.uk`
+  - Kontak: [security@iottechnologies.co.uk](mailto:security@iottechnologies.co.uk)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not take legal action against researchers acting in good faith under this policy."
   - Bahasa: EN
@@ -1114,11 +1151,13 @@
 
   </details>
 
+<a id="letter-j"></a>
+
 - [Jisc](https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability@jisc.ac.uk`
+  - Kontak: [vulnerability@jisc.ac.uk](mailto:vulnerability@jisc.ac.uk)
   - Domain: `jisc.ac.uk`
   - Kanal: email
   - Kebijakan pengungkapan kerentanan jaringan pendidikan dan riset Inggris Jisc. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -1129,19 +1168,21 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@jtglobal.com`
+  - Kontak: [disclosure@jtglobal.com](mailto:disclosure@jtglobal.com)
   - Domain: `business.jtglobal.com`
   - Kanal: email
   - JT Group adalah penyedia layanan telekomunikasi dan IoT dengan kebijakan pengungkapan yang bertanggung jawab.
 
   </details>
 
+<a id="letter-k"></a>
+
 - [Kynekt](https://kynekt.id/legal-page/vulnerability-disclosure-policy)
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@kynekt.id`
-  - Pengajuan: https://kynekt.id/contact
+  - Kontak: [security@kynekt.id](mailto:security@kynekt.id)
+  - [Pengajuan](https://kynekt.id/contact)
   - Bahasa: EN/ID
   - Domain: `kynekt.id`
   - Kanal: email, form
@@ -1153,7 +1194,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `itsupport@nfu.org.uk`
+  - Kontak: [itsupport@nfu.org.uk](mailto:itsupport@nfu.org.uk)
   - Bahasa: EN
   - Domain: `nfuonline.com`
   - Kanal: email
@@ -1165,7 +1206,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible-disclosure@news.co.uk`
+  - Kontak: [responsible-disclosure@news.co.uk](mailto:responsible-disclosure@news.co.uk)
   - Domain: `news.co.uk`
   - Kanal: email
   - News UK, perusahaan media Inggris, menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk news.co.uk.
@@ -1176,8 +1217,8 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@noctula.org`
-  - security.txt: https://www.noctula.org/.well-known/security.txt
+  - Kontak: [security@noctula.org](mailto:security@noctula.org)
+  - [security.txt](https://www.noctula.org/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `noctula.org`
   - Kanal: email, security_txt
@@ -1185,12 +1226,12 @@
 
   </details>
 
-- [Nothing](https://intl.nothing.tech/pages/vulnerability-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
+- [Nothing](https://intl.nothing.tech/pages/vulnerability-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `g_feedback@nothing.tech`
-  - Pengajuan: https://nothing.tech/pages/contact-support
+  - Kontak: [g_feedback@nothing.tech](mailto:g_feedback@nothing.tech)
+  - [Pengajuan](https://nothing.tech/pages/contact-support)
   - Pengakuan: Suvenir
   - Imbalan: Bounty berbayar
   - Bahasa: EN
@@ -1204,7 +1245,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@oviva.com`
+  - Kontak: [security@oviva.com](mailto:security@oviva.com)
   - Domain: `oviva.com`
   - Kanal: email
   - Perusahaan kesehatan digital Inggris dengan halaman keamanan khusus di situs UK-nya.
@@ -1215,7 +1256,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ResponsibleDisclosure@Pentair.com`
+  - Kontak: [ResponsibleDisclosure@Pentair.com](mailto:ResponsibleDisclosure@Pentair.com)
   - Domain: `pentair.com`
   - Kanal: email
   - Pentair adalah perusahaan pengolahan air yang berkantor pusat di Inggris dengan halaman pengungkapan yang bertanggung jawab; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -1226,19 +1267,21 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@pitchero.com`
+  - Kontak: [security@pitchero.com](mailto:security@pitchero.com)
   - Domain: `pitchero.com`
   - Kanal: email
   - Platform manajemen klub olahraga asal Inggris dengan kebijakan keamanan publik. Tercatat di diodb sebagai partial safe harbor (belum terverifikasi)
 
   </details>
 
-- [Quarterwise](https://quarterwise.co.uk/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+<a id="letter-q"></a>
+
+- [Quarterwise](https://quarterwise.co.uk/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@quarterwise.co.uk`
-  - Pengajuan: https://quarterwise.co.uk/security/report
+  - Kontak: [security@quarterwise.co.uk](mailto:security@quarterwise.co.uk)
+  - [Pengajuan](https://quarterwise.co.uk/security/report)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "If you make a good-faith effort to follow these rules, we will treat your research as authorised. We will not pursue or support legal action against you for it"
   - Pengakuan: Ucapan terima kasih
@@ -1265,7 +1308,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security.disclosures@rbs.co.uk`
+  - Kontak: [security.disclosures@rbs.co.uk](mailto:security.disclosures@rbs.co.uk)
   - Domain: `personal.rbs.co.uk`
   - Kanal: email
   - Royal Bank of Scotland, bank Inggris, menerbitkan kebijakan pengungkapan yang bertanggung jawab melalui pusat keamanannya.
@@ -1276,7 +1319,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@shell.com`
+  - Kontak: [cert@shell.com](mailto:cert@shell.com)
   - Domain: `shell.com`
   - Kanal: email
   - Perusahaan energi multinasional yang berkantor pusat di Inggris dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -1287,20 +1330,20 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugreports@simplybusiness.co.uk`
+  - Kontak: [bugreports@simplybusiness.co.uk](mailto:bugreports@simplybusiness.co.uk)
   - Domain: `simplybusiness.com`
   - Kanal: email
   - Penyedia asuransi usaha kecil yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab.
 
   </details>
 
-- [Smart Communications (SmartComms SC Limited)](https://www.smartcommunications.com/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Smart Communications (SmartComms SC Limited)](https://www.smartcommunications.com/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security_disclosures@smartcommunications.com`
-  - Kebijakan: https://www.smartcommunications.com/smart-communications-security-vulnerability-disclosure-policy/
-  - security.txt: https://www.smartcommunications.com/.well-known/security.txt
+  - Kontak: [security_disclosures@smartcommunications.com](mailto:security_disclosures@smartcommunications.com)
+  - [Kebijakan](https://www.smartcommunications.com/smart-communications-security-vulnerability-disclosure-policy/)
+  - [security.txt](https://www.smartcommunications.com/.well-known/security.txt)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `smartcommunications.com`
@@ -1323,7 +1366,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `disclosure@starlingbank.com`
+  - Kontak: [disclosure@starlingbank.com](mailto:disclosure@starlingbank.com)
   - Domain: `starlingbank.com`
   - Kanal: email
   - Bank digital Inggris yang menerbitkan halaman pengungkapan kerentanan khusus.
@@ -1334,18 +1377,18 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@surevine.com`
+  - Kontak: [security@surevine.com](mailto:security@surevine.com)
   - Domain: `surevine.com`
   - Kanal: email
   - Perusahaan perangkat lunak kolaborasi aman asal Inggris dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
 
   </details>
 
-- [swiftRMS](https://swiftrms.co.uk/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [swiftRMS](https://swiftrms.co.uk/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@swiftrms.co.uk`
+  - Kontak: [security@swiftrms.co.uk](mailto:security@swiftrms.co.uk)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue or support legal action against you for good-faith research that follows this policy."
   - Pengakuan: Ucapan terima kasih
@@ -1356,11 +1399,13 @@
 
   </details>
 
-- [Tesco Insurance](https://www.tescoinsurance.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+<a id="letter-t"></a>
+
+- [Tesco Insurance](https://www.tescoinsurance.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `SecurityDisclosure@tescoims.com`
+  - Kontak: [SecurityDisclosure@tescoims.com](mailto:SecurityDisclosure@tescoims.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not initiate or support legal action against you for accidental, good-faith violations of this policy, applicable anti-hacking, or anti-technology control circumvention laws if you have not caused harm to Tesco Insurance or its customers."
   - Bahasa: EN
@@ -1374,15 +1419,15 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `securitybugs@thehutgroup.com`
-  - PGP: https://www.thg.com/pgp-key.asc
+  - Kontak: [securitybugs@thehutgroup.com](mailto:securitybugs@thehutgroup.com)
+  - [PGP](https://www.thg.com/pgp-key.asc)
   - Domain: `thg.com`
   - Kanal: email
   - Grup e-commerce Inggris yang berbasis di Manchester dengan halaman bounty dan kunci PGP.
 
   </details>
 
-- [The National Archives](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [The National Archives](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1399,14 +1444,14 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@national-lottery.co.uk`
+  - Kontak: [security@national-lottery.co.uk](mailto:security@national-lottery.co.uk)
   - Domain: `national-lottery.co.uk`
   - Kanal: email
   - Operator Lotere Nasional Inggris dengan halaman keamanan.
 
   </details>
 
-- [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
+- [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1424,32 +1469,32 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `vulnerability.disclosure@coop.co.uk`
-  - security.txt: https://www.coop.co.uk/.well-known/security.txt
+  - Kontak: [vulnerability.disclosure@coop.co.uk](mailto:vulnerability.disclosure@coop.co.uk)
+  - [security.txt](https://www.coop.co.uk/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `coop.co.uk`
   - Kanal: email, security_txt
   - Kebijakan menyatakan Co-op tidak menjalankan bug bounty atau program reward dan tidak dapat memberi pengakuan atau hadiah; laporan dikirim ke vulnerability.disclosure@coop.co.uk (juga ada di security.txt)
 
   </details>
-- [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `reports.vulnerability@deliveroo.com`
-  - Pengajuan: https://security-report.deliveroo.net/vulnerability-report
-  - PGP: https://security-report.deliveroo.net/.well-known/public-key.asc
+  - Kontak: [reports.vulnerability@deliveroo.com](mailto:reports.vulnerability@deliveroo.com)
+  - [Pengajuan](https://security-report.deliveroo.net/vulnerability-report)
+  - [PGP](https://security-report.deliveroo.net/.well-known/public-key.asc)
   - Bahasa: EN
   - Domain: `deliveroo.co.uk`, `deliveroo.com`
   - Kanal: email, form, security_txt
   - Deliveroo menerbitkan security.txt yang live (dibaca 2026-12-09) dengan reports.vulnerability@deliveroo.com dan kunci PGP di security-report.deliveroo.net; tidak ada halaman kebijakan publik yang bisa diakses, jadi safe harbor dan reward tidak diketahui.
 
   </details>
-- [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1463,11 +1508,11 @@
 
 ## Universitas & institusi (6)
 
-- [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@bournemouth.ac.uk`
+  - Kontak: [cert@bournemouth.ac.uk](mailto:cert@bournemouth.ac.uk)
   - Pengakuan: Hall of Fame
   - Bahasa: EN
   - Domain: `cert.bournemouth.ac.uk`
@@ -1480,9 +1525,9 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `ISHelp@hw.ac.uk`
-  - Kebijakan: https://www.hw.ac.uk/vulnerability-reporting
-  - security.txt: https://hw.ac.uk/.well-known/security.txt
+  - Kontak: [ISHelp@hw.ac.uk](mailto:ISHelp@hw.ac.uk)
+  - [Kebijakan](https://www.hw.ac.uk/vulnerability-reporting)
+  - [security.txt](https://hw.ac.uk/.well-known/security.txt)
   - Bahasa: EN
   - Domain: `hw.ac.uk`
   - Kanal: email, security_txt
@@ -1490,14 +1535,14 @@
 
   </details>
 
-- [London Metropolitan University](https://www.londonmet.ac.uk/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [London Metropolitan University](https://www.londonmet.ac.uk/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@londonmet.ac.uk`
-  - Kebijakan: https://www.londonmet.ac.uk/.well-known/svr.html
-  - security.txt: https://www.londonmet.ac.uk/.well-known/security.txt
-  - Hall of Fame: https://www.londonmet.ac.uk/.well-known/credits.txt
+  - Kontak: [security@londonmet.ac.uk](mailto:security@londonmet.ac.uk)
+  - [Kebijakan](https://www.londonmet.ac.uk/.well-known/svr.html)
+  - [security.txt](https://www.londonmet.ac.uk/.well-known/security.txt)
+  - [Hall of Fame](https://www.londonmet.ac.uk/.well-known/credits.txt)
   - Pengakuan: Ucapan terima kasih
   - Bahasa: EN
   - Domain: `londonmet.ac.uk`, `lmu.ac.uk`
@@ -1506,7 +1551,7 @@
 
   </details>
 
-- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1525,23 +1570,23 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [University of Edinburgh](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [University of Edinburgh](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `Vulnerability.Reporting@ed.ac.uk`
+  - Kontak: [Vulnerability.Reporting@ed.ac.uk](mailto:Vulnerability.Reporting@ed.ac.uk)
   - Bahasa: EN
   - Domain: `ed.ac.uk`
   - Kanal: email
   - Halaman pengungkapan bertanggung jawab yang singkat dengan saluran email; tidak menyebut safe harbor atau izin pengujian.
 
   </details>
-- [University of Warwick](https://warwick.ac.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [University of Warwick](https://warwick.ac.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `CSIIRT@warwick.ac.uk`
-  - PGP: https://warwick.ac.uk/itss/war-csiirt.asc
+  - Kontak: [CSIIRT@warwick.ac.uk](mailto:CSIIRT@warwick.ac.uk)
+  - [PGP](https://warwick.ac.uk/itss/war-csiirt.asc)
   - Bahasa: EN
   - Domain: `warwick.ac.uk`
   - Kanal: email, security_txt
@@ -1556,11 +1601,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Jamieweb](https://www.jamieweb.net/contact/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Jamieweb](https://www.jamieweb.net/contact/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@jamieweb.net`
+  - Kontak: [security@jamieweb.net](mailto:security@jamieweb.net)
   - Domain: `jamieweb.net`
   - Kanal: email
   - Jamieweb adalah situs pribadi bertema keamanan yang hanya menyediakan halaman kontak dan email keamanan sebagai saluran pengungkapan.

@@ -1,23 +1,17 @@
 # Jamaica
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Jamaica.md)
 
-**2 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (1)](#universitas--institusi-1)
+**2 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,7 +22,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [JaCIRT](https://www.cirt.gov.jm/form/report-an-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [JaCIRT](https://www.cirt.gov.jm/form/report-an-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -38,11 +32,11 @@
   - Tanpa pengakuan dijanjikan; portal pengungkapan kerentanan nasional masih dalam pengembangan, tanpa safe harbor tertulis.
 
   </details>
-- [Ministry of Health and Wellness Jamaica](https://prep.moh.gov.jm/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ministry of Health and Wellness Jamaica](https://prep.moh.gov.jm/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `system-admin@moh.gov.jm`
+  - Kontak: [system-admin@moh.gov.jm](mailto:system-admin@moh.gov.jm)
   - Bahasa: EN
   - Domain: `moh.gov.jm`
   - Kanal: security_txt, email
@@ -52,11 +46,11 @@
 
 ## Perusahaan & platform (2)
 
-- [Next Step Digital Solutions (NSDS)](https://www.trynextstep.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Next Step Digital Solutions (NSDS)](https://www.trynextstep.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `service@trynextstep.com`
+  - Kontak: [service@trynextstep.com](mailto:service@trynextstep.com)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will acknowledge reports promptly and will not pursue action against researchers acting in good faith."
   - Bahasa: EN
@@ -66,11 +60,11 @@
 
   </details>
 
-- [Vortex Technologies Limited](https://vtechs.com.jm/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [Vortex Technologies Limited](https://vtechs.com.jm/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@vtechs.com.jm`
+  - Kontak: [info@vtechs.com.jm](mailto:info@vtechs.com.jm)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "We will not pursue legal action against researchers who follow this responsible disclosure process in good faith."
   - Pengakuan: Ucapan terima kasih
@@ -88,11 +82,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Northern Caribbean University (NCU)](https://ncu.edu.jm/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Northern Caribbean University (NCU)](https://ncu.edu.jm/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `techsupport@ncu.edu.jm`
+  - Kontak: [techsupport@ncu.edu.jm](mailto:techsupport@ncu.edu.jm)
   - Bahasa: EN
   - Domain: `ncu.edu.jm`
   - Kanal: security_txt, email

@@ -1,23 +1,18 @@
 # Kenya
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Kenya.md)
 
-**5 active VDPs/bounties** · **8 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (2)](#universities--institutions-2)
+**5 active VDPs/bounties** · **8 passive reporting channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
@@ -34,11 +29,11 @@
 
   </details>
 
-- [NC4 Kenya Responsible Vulnerability Disclosure](https://nc4.go.ke/get-involved/cvd) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [NC4 Kenya Responsible Vulnerability Disclosure](https://nc4.go.ke/get-involved/cvd) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@nc4.go.ke`
+  - Contact: [info@nc4.go.ke](mailto:info@nc4.go.ke)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `nc4.go.ke`
@@ -52,7 +47,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [KE-CIRT Report a Vulnerability](https://ke-cirt.go.ke/report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KE-CIRT Report a Vulnerability](https://ke-cirt.go.ke/report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -70,7 +65,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Kwale County](https://kwale.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kwale County](https://kwale.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -80,11 +75,11 @@
   - County contact.
 
   </details>
-- [NG-CDF Likoni](https://likoni.cdf.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NG-CDF Likoni](https://likoni.cdf.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `admin@likoni.cdf.go.ke`
+  - Contact: [admin@likoni.cdf.go.ke](mailto:admin@likoni.cdf.go.ke)
   - Languages: EN
   - Domains: `likoni.cdf.go.ke`
   - Channels: email, security_txt
@@ -94,7 +89,7 @@
 
 ## Companies & platforms (6)
 
-- [KVUC](https://kvuc.ac.ke/security/report) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [KVUC](https://kvuc.ac.ke/security/report) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -112,7 +107,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `bugbounty@safaricom.co.ke`
+  - Contact: [bugbounty@safaricom.co.ke](mailto:bugbounty@safaricom.co.ke)
   - Languages: EN
   - Domains: `safaricom.co.ke`
   - Channels: email
@@ -120,7 +115,7 @@
 
   </details>
 
-- [Workpay](https://www.myworkpay.com/workpay-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Workpay](https://www.myworkpay.com/workpay-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -139,14 +134,14 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Diamond Trust Bank Responsible Disclosure](https://dtbafrica.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Diamond Trust Bank Responsible Disclosure](https://dtbafrica.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `InternalSOC@dtbafrica.com`
-  - Policy: https://security.diamondtrustbank.co.ke/disclosure-policy/
-  - PGP: https://security.diamondtrustbank.co.ke/.well-known/pgp-key.txt
-  - Hall of Fame: https://security.diamondtrustbank.co.ke/hall-of-fame/
+  - Contact: [InternalSOC@dtbafrica.com](mailto:InternalSOC@dtbafrica.com)
+  - [Policy](https://security.diamondtrustbank.co.ke/disclosure-policy/)
+  - [PGP](https://security.diamondtrustbank.co.ke/.well-known/pgp-key.txt)
+  - [Hall of Fame](https://security.diamondtrustbank.co.ke/hall-of-fame/)
   - Recognition: Hall of Fame
   - Languages: EN/SW
   - Domains: `dtbafrica.com`, `diamondtrustbank.co.ke`
@@ -154,22 +149,22 @@
   - RFC 9116 security.txt on DTB Africa (group site, Kenya HQ) names the security contact InternalSOC@dtbafrica.com, a PGP key, a hall-of-fame page and a disclosure policy, with en and sw as preferred languages. The policy portal security.diamondtrustbank.co.ke is fronted by Cloudflare Access login, so the policy text could not be read: safe harbor, rewards and scope are unknown until DTB publishes an open policy page.
 
   </details>
-- [KENET-CERT (Kenya)](https://www.kenet.or.ke/node/106) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [KENET-CERT (Kenya)](https://www.kenet.or.ke/node/106) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@kenet.or.ke`
+  - Contact: [info@kenet.or.ke](mailto:info@kenet.or.ke)
   - Languages: EN
   - Domains: `kenet.or.ke`
   - Channels: email
   - Education-network coordination channel (not open testing); portal https://cert.kenet.or.ke/; incidents reported via email/support portal/helpdesk.
 
   </details>
-- [TESPOK iCSIRT - Reporting a Security Breach/Incident](https://www.tespok.co.ke/?page_id=6575) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [TESPOK iCSIRT - Reporting a Security Breach/Incident](https://www.tespok.co.ke/?page_id=6575) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `icsirt@tespok.co.ke`
+  - Contact: [icsirt@tespok.co.ke](mailto:icsirt@tespok.co.ke)
   - Languages: EN
   - Domains: `tespok.co.ke`
   - Channels: email, cert
@@ -184,7 +179,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Kenyatta University](https://ku.ac.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kenyatta University](https://ku.ac.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -194,7 +189,7 @@
   - Permission first.
 
   </details>
-- [Open University of Kenya](https://ouk.ac.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Open University of Kenya](https://ouk.ac.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 

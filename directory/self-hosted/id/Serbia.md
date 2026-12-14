@@ -1,36 +1,29 @@
 # Serbia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Serbia.md)
 
-**2 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**2 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
 ## Pemerintah pusat (2)
 
-- [RNIDS (Serbian National Internet Domain Registry)](https://www.rnids.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [RNIDS (Serbian National Internet Domain Registry)](https://www.rnids.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@rnids.rs`
-  - Kebijakan: https://www.rnids.rs/en/security-policy
-  - Pengajuan: https://www.rnids.rs/en/contact
-  - security.txt: https://www.rnids.rs/.well-known/security.txt
+  - Kontak: [security@rnids.rs](mailto:security@rnids.rs)
+  - [Kebijakan](https://www.rnids.rs/en/security-policy)
+  - [Pengajuan](https://www.rnids.rs/en/contact)
+  - [security.txt](https://www.rnids.rs/.well-known/security.txt)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "RNIDS considers vulnerability research conducted in accordance with this policy to be authorized. RNIDS will not initiate legal action against individuals who act in good faith, comply with this policy, and allow reasonable time for remediation prior to public disclosure."
   - Bahasa: EN/SR
@@ -45,11 +38,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [SRB-CERT + GOVCERT.RS](https://www.cert.rs/en/cesto-postavljana-pitanja.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [SRB-CERT + GOVCERT.RS](https://www.cert.rs/en/cesto-postavljana-pitanja.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `info@cert.rs`
+  - Kontak: [info@cert.rs](mailto:info@cert.rs)
   - Bahasa: SR/EN
   - Domain: `cert.rs`
   - Kanal: email, form
@@ -59,13 +52,13 @@
 
 ## Perusahaan & platform (1)
 
-- [A1 Srbija](https://a1.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [A1 Srbija](https://a1.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `responsible.disclosure@a1.group`
-  - Kebijakan: https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje
-  - PGP: https://keys.openpgp.org/search?q=C45195B3EB908ADBCDD2982C8F522AE81AE885B2
+  - Kontak: [responsible.disclosure@a1.group](mailto:responsible.disclosure@a1.group)
+  - [Kebijakan](https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje)
+  - [PGP](https://keys.openpgp.org/search?q=C45195B3EB908ADBCDD2982C8F522AE81AE885B2)
   - Safe harbor: Eksplisit
   - Kutipan safe harbor: "Nećemo podizati optužnicu kao rezultat demonstriranja ranjivosti. Preduslov je da poštuješ gore navedene uslove."
   - Bahasa: SR/EN

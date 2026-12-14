@@ -1,23 +1,15 @@
 # Bahrain
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Bahrain.md)
 
-**2 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+**2 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
 
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
 
 </details>
 
@@ -28,11 +20,11 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Capital & Muharraq via NCSC-BH](https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Capital & Muharraq via NCSC-BH](https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `cert@ncsc.gov.bh`
+  - Kontak: [cert@ncsc.gov.bh](mailto:cert@ncsc.gov.bh)
   - Bahasa: AR/EN
   - Domain: `ncsc.gov.bh`
   - Kanal: email
@@ -46,7 +38,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `bugs@rain.com`
+  - Kontak: [bugs@rain.com](mailto:bugs@rain.com)
   - Imbalan: Imbalan opsional (Kompensasi yang wajar dalam BTC untuk temuan yang memenuhi syarat; tidak ada jumlah yang dipublikasikan. Peneliti harus menyertakan alamat BTC dalam laporan.)
   - Bahasa: EN/AR
   - Domain: `rain.com`
@@ -59,7 +51,7 @@
   <details>
   <summary>Informasi tambahan</summary>
 
-  - Kontak: `security@sirati.bh`
+  - Kontak: [security@sirati.bh](mailto:security@sirati.bh)
   - Bahasa: EN
   - Domain: `sirati.bh`
   - Kanal: form, email

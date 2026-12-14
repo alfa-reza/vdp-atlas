@@ -1,34 +1,30 @@
 # New Zealand
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/New-Zealand.md)
 
-**13 active VDPs/bounties** · **10 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (14)](#companies--platforms-14)
+**13 active VDPs/bounties** · **10 passive reporting channels** · [National government (7)](#national-government-7) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (14)](#companies--platforms-14)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
-- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
-- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
-- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
-- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
-- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
-- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> Appreciation letter
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
-*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
 </details>
 
 ## National government (7)
 
-- [GCSB / New Zealand Intelligence Community](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [GCSB / New Zealand Intelligence Community](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `web@nzic.govt.nz`
-  - security.txt: https://www.gcsb.govt.nz/.well-known/security.txt
+  - Contact: [web@nzic.govt.nz](mailto:web@nzic.govt.nz)
+  - [security.txt](https://www.gcsb.govt.nz/.well-known/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not take legal action against you, suspend or terminate your access to our services as long as you follow these guidelines when reporting the issue to us."
   - Languages: EN
@@ -38,12 +34,12 @@
 
   </details>
 
-- [Ministry of Education (New Zealand)](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Ministry of Education (New Zealand)](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security.reports@education.govt.nz`
-  - security.txt: https://www.education.govt.nz/security.txt
+  - Contact: [security.reports@education.govt.nz](mailto:security.reports@education.govt.nz)
+  - [security.txt](https://www.education.govt.nz/security.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you act in accordance with these standards, we will not: initiate legal action by way of a complaint to the police or any other responsible enforcement agency"
   - Recognition: Hall of Fame, Appreciation letter
@@ -58,18 +54,18 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `it_security@msd.govt.nz`
+  - Contact: [it_security@msd.govt.nz](mailto:it_security@msd.govt.nz)
   - Domains: `msd.govt.nz`
   - Channels: email
   - New Zealand Ministry of Social Development. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
+- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `info@rbnz.govt.nz`
+  - Contact: [info@rbnz.govt.nz](mailto:info@rbnz.govt.nz)
   - Safe harbor: Explicit
   - Safe harbor quote: "We will not take legal action against you or suspend or terminate your access to RBNZ services when you follow these guidelines when reporting the issue to us."
   - Recognition: Appreciation letter
@@ -85,19 +81,19 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Ministry of Health (New Zealand), Manatu Hauora](https://health.govt.nz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Ministry of Health (New Zealand), Manatu Hauora](https://health.govt.nz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability-disclosures@health.govt.nz`
-  - Policy: https://www.health.govt.nz/about-this-site/responsible-disclosure-guidelines
+  - Contact: [vulnerability-disclosures@health.govt.nz](mailto:vulnerability-disclosures@health.govt.nz)
+  - [Policy](https://www.health.govt.nz/about-this-site/responsible-disclosure-guidelines)
   - Languages: EN
   - Domains: `health.govt.nz`
   - Channels: security_txt, email
   - Ministry of Health security.txt directs reports to vulnerability-disclosures@health.govt.nz and cites its responsible disclosure guidelines. The guidelines page.
 
   </details>
-- [NCSC NZ](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NCSC NZ](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
@@ -106,12 +102,12 @@
   - Intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details.
 
   </details>
-- [NZITF Coordinated Disclosure](https://nzitf.org.nz/coordinated-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [NZITF Coordinated Disclosure](https://nzitf.org.nz/coordinated-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `disclosure@nzitf.org.nz`
-  - PGP: https://pgp.key-server.io/0x64510C5E06A8A214
+  - Contact: [disclosure@nzitf.org.nz](mailto:disclosure@nzitf.org.nz)
+  - [PGP](https://pgp.key-server.io/0x64510C5E06A8A214)
   - Languages: EN
   - Domains: `nzitf.org.nz`
   - Channels: email
@@ -121,7 +117,7 @@
 
 ## Subnational governments (2)
 
-- [University of Canterbury](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [University of Canterbury](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -138,13 +134,13 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Bay of Plenty Regional Council](https://www.boprc.govt.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Bay of Plenty Regional Council](https://www.boprc.govt.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@boprc.govt.nz`
-  - Policy: https://www.boprc.govt.nz/.well-known/security.txt
-  - security.txt: https://www.boprc.govt.nz/.well-known/security.txt
+  - Contact: [security@boprc.govt.nz](mailto:security@boprc.govt.nz)
+  - [Policy](https://www.boprc.govt.nz/.well-known/security.txt)
+  - [security.txt](https://www.boprc.govt.nz/.well-known/security.txt)
   - Languages: EN
   - Domains: `boprc.govt.nz`
   - Channels: email, security_txt
@@ -158,20 +154,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@internetnz.net.nz`
+  - Contact: [security@internetnz.net.nz](mailto:security@internetnz.net.nz)
   - Domains: `registry.internetnz.nz`
   - Channels: email
   - Operator of the .nz country-code registry with a published vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
   </details>
 
-- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sec.notify@2degrees.nz`
-  - security.txt: https://www.2degrees.nz/.well-known/security.txt
-  - PGP: https://www.2degrees.nz/.well-known/pgp-key-E24A7B33.txt
+  - Contact: [sec.notify@2degrees.nz](mailto:sec.notify@2degrees.nz)
+  - [security.txt](https://www.2degrees.nz/.well-known/security.txt)
+  - [PGP](https://www.2degrees.nz/.well-known/pgp-key-E24A7B33.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "If you give us reasonable time to respond to your report before making any information public, and make a good faith effort to avoid privacy violations, destruction of data, and interruption or degradation of our service during your research, we will not bring any lawsuit against you, or ask law enforcement to investigate you."
   - Recognition: Thank-you credit
@@ -182,7 +178,7 @@
 
   </details>
 
-- [Air New Zealand](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
+- [Air New Zealand](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
   <details>
   <summary>Additional information</summary>
 
@@ -195,12 +191,12 @@
 
   </details>
 
-- [ASB Bank Responsible Disclosure Programme](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
+- [ASB Bank Responsible Disclosure Programme](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `vulnerability@asb.co.nz`
-  - PGP: https://www.asb.co.nz/content/dam/asb/documents/banking-with-asb/2023/pgp-key.asc
+  - Contact: [vulnerability@asb.co.nz](mailto:vulnerability@asb.co.nz)
+  - [PGP](https://www.asb.co.nz/content/dam/asb/documents/banking-with-asb/2023/pgp-key.asc)
   - Recognition: Thank-you credit
   - Languages: EN
   - Domains: `asb.co.nz`
@@ -213,7 +209,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `appdev@cashconverters.co.nz`
+  - Contact: [appdev@cashconverters.co.nz](mailto:appdev@cashconverters.co.nz)
   - Domains: `loans.cashconverters.co.nz`
   - Channels: email
   - New Zealand lending arm of Cash Converters with a security policy.
@@ -224,7 +220,7 @@
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@movieXchange.com`
+  - Contact: [security@movieXchange.com](mailto:security@movieXchange.com)
   - Domains: `moviexchange.com`
   - Channels: email
   - New Zealand cinema software company under Vista Group with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -235,20 +231,20 @@
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines
+  - [Submission](https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines)
   - Domains: `skytv.custhelp.com`
   - Channels: form
   - New Zealand pay television broadcaster with responsible disclosure guidelines hosted on its customer help site.
 
   </details>
 
-- [Vend](https://www.vend.com/responsible-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
+- [Vend](https://www.vend.com/responsible-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `responsible-disclosure@vend.com`
-  - security.txt: https://www.vend.com/.well-known/security.txt
-  - Hall of Fame: https://www.vend.com/security-hall-of-fame.txt
+  - Contact: [responsible-disclosure@vend.com](mailto:responsible-disclosure@vend.com)
+  - [security.txt](https://www.vend.com/.well-known/security.txt)
+  - [Hall of Fame](https://www.vend.com/security-hall-of-fame.txt)
   - Safe harbor: Explicit
   - Safe harbor quote: "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good faith violations of this policy;"
   - Recognition: Hall of Fame
@@ -264,74 +260,74 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Fisher & Paykel Appliances](https://www.fisherpaykel.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Fisher & Paykel Appliances](https://www.fisherpaykel.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `is@fisherpaykel.com`
-  - security.txt: https://www.fisherpaykel.com/.well-known/security.txt
-  - PGP: https://www.fisherpaykel.com/global/it_at_fisherpaykel_com_PGP.txt
+  - Contact: [is@fisherpaykel.com](mailto:is@fisherpaykel.com)
+  - [security.txt](https://www.fisherpaykel.com/.well-known/security.txt)
+  - [PGP](https://www.fisherpaykel.com/global/it_at_fisherpaykel_com_PGP.txt)
   - Languages: EN
   - Domains: `fisherpaykel.com`
   - Channels: email, security_txt
   - security.txt publishes an information-security email address and an OpenPGP key. No policy page, scope or safe-harbour statement is published.
 
   </details>
-- [Genesis Energy](https://www.genesisenergy.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Genesis Energy](https://www.genesisenergy.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@genesisenergy.co.nz`
-  - security.txt: https://www.genesisenergy.co.nz/.well-known/security.txt
+  - Contact: [security@genesisenergy.co.nz](mailto:security@genesisenergy.co.nz)
+  - [security.txt](https://www.genesisenergy.co.nz/.well-known/security.txt)
   - Languages: EN
   - Domains: `genesisenergy.co.nz`
   - Channels: email, security_txt
   - security.txt publishes a security contact email only; no policy, scope or reward information is published.
 
   </details>
-- [Heartland Bank](https://www.heartland.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Heartland Bank](https://www.heartland.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@heartland.co.nz`
-  - Policy: https://www.heartland.co.nz/fraud-scams-and-security/online-security
-  - security.txt: https://www.heartland.co.nz/.well-known/security.txt
+  - Contact: [security@heartland.co.nz](mailto:security@heartland.co.nz)
+  - [Policy](https://www.heartland.co.nz/fraud-scams-and-security/online-security)
+  - [security.txt](https://www.heartland.co.nz/.well-known/security.txt)
   - Languages: EN
   - Domains: `heartland.co.nz`
   - Channels: email, security_txt
   - security.txt lists a security email and phone. The linked online-security page explains how to report suspicious activity, not a testing programme; no scope or safe harbour is published.
 
   </details>
-- [Kiwibank Responsible Disclosure Programme](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Kiwibank Responsible Disclosure Programme](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Submission: https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/#report-a-vulnerability
+  - [Submission](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/#report-a-vulnerability)
   - Languages: EN
   - Domains: `kiwibank.co.nz`
   - Channels: form
   - Kiwibank responsible disclosure programme, covering kiwibank.co.nz and the Kiwibank mobile apps. Reports are submitted through the online form linked from the policy page. Kiwibank promises to acknowledge reports within 10 business days, offers no bug bounty or financial incentive, and the page has no safe-harbour statement.
 
   </details>
-- [Pushpay](https://www.pushpay.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Pushpay](https://www.pushpay.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `security@pushpay.com`
-  - security.txt: https://www.pushpay.com/.well-known/security.txt
+  - Contact: [security@pushpay.com](mailto:security@pushpay.com)
+  - [security.txt](https://www.pushpay.com/.well-known/security.txt)
   - Languages: EN
   - Domains: `pushpay.com`
   - Channels: email, security_txt
   - security.txt gives a security email and states that Pushpay does not pay bug bounties.
 
   </details>
-- [Trade Me](https://www.trademe.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
+- [Trade Me](https://www.trademe.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
   <details>
   <summary>Additional information</summary>
 
-  - Contact: `sitesecurity@trademe.co.nz`
-  - security.txt: https://www.trademe.co.nz/.well-known/security.txt
-  - PGP: https://keyserver.ubuntu.com/pks/lookup?search=E2BB542E0D06716081704D9E206E45416DD2D5B7&fingerprint=on&op=index
+  - Contact: [sitesecurity@trademe.co.nz](mailto:sitesecurity@trademe.co.nz)
+  - [security.txt](https://www.trademe.co.nz/.well-known/security.txt)
+  - [PGP](https://keyserver.ubuntu.com/pks/lookup?search=E2BB542E0D06716081704D9E206E45416DD2D5B7&fingerprint=on&op=index)
   - Languages: EN
   - Domains: `trademe.co.nz`
   - Channels: email, security_txt
