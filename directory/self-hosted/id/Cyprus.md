@@ -1,8 +1,19 @@
 # Siprus
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Cyprus.md)
 
-**1 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**1 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -11,18 +22,10 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**municipalities via CSIRT-CY**](https://csirt.cy/en/contact-us) (`info@csirt.cy`, EL/EN) - Menerbitkan penasihat CVE sebagai jalur kredit yang realistis.
-
+- [municipalities via CSIRT-CY](https://csirt.cy/en/contact-us) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
 ## Perusahaan & platform (1)
 
-- [**Cyprus Connect (Topify Consulting Ltd)**](https://cyprusconnect.net/legal/vulnerability-disclosure) · `security@cyprusconnect.net` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/EL
-  Perusahaan perangkat lunak kepatuhan dan hosting di Limassol, Siprus (Topify Consulting Ltd). Kebijakan Vulnerability Disclosure v1.1 dengan security.txt yang dipublikasikan (kontak security@cyprusconnect.net, tautan kebijakan). Tidak ada bounty berbayar; peneliti dapat menerima kredit publik atas permintaan.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "If you act in good faith and follow this policy, we will consider your research authorised, we will not take legal action against you for it, and we will support you if a third party does."
-
-  </details>
-
+- [Cyprus Connect (Topify Consulting Ltd)](https://cyprusconnect.net/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 ## Universitas & institusi (1)
 
 ### Kontak pelaporan pasif (1)
@@ -30,7 +33,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- **University of Cyprus / UCY** (`webmaster@ucy.ac.cy`, EN) - Terima kasih personal terbukti + ditelepon keesokan hari + perbaikan ±2 minggu (2024); izin-dulu; kanal keamanan khusus belum ditemukan (webmaster@ucy.ac.cy / dpo@ucy.ac.cy terverifikasi sebagian)
+- **University of Cyprus / UCY** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/cy.json`](../../../data/self-hosted/cy.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

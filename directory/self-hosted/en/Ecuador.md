@@ -1,8 +1,20 @@
 # Ecuador
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Ecuador.md)
 
-**3 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (1)](#universities--institutions-1)
+**3 active VDPs/bounties** · **4 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (1)](#universities--institutions-1)
+
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
 
 ## National government (1)
 
@@ -11,34 +23,21 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**EcuCERT**](http://www.ecucert.gob.ec/rfc2350/) (`incidente@ecucert.gob.ec`, ES/EN) - Cybersecurity guidelines require explicit consent for testing; permission-first absolute.
-
+- [EcuCERT](http://www.ecucert.gob.ec/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Subnational governments (1)
 
-- [**UTPL**](https://csirt.utpl.edu.ec/vulnerabilidades) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES
-  UTPL CSIRT vulnerability disclosure page requiring prior authorization for active testing.
-
+- [UTPL](https://csirt.utpl.edu.ec/vulnerabilidades) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 ## Companies & platforms (4)
 
-- [**MiBoleto.ec**](https://www.miboleto.ec/uso-aceptable) · **Safe harbor:** Partial · ES
-  Narrow conditional protection; permission-first; digital security guidelines require explicit consent for testing.
-
-- [**Prendy (VENDLY S.A.S.)**](https://prendy.ec/es/security) · `security@prendy.ec` · **Safe harbor:** Explicit · ES/EN
-  Ecuadorian online fashion retailer operated by VENDLY S.A.S. Publishes a responsible disclosure program (scope: prendy.ec and subdomains, public /api/* endpoints, mobile apps) and an RFC 9116 security.txt. Contact is security@prendy.ec. No rewards or hall of fame, but an explicit no-legal-action commitment for researchers who follow the rules.
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "Prendy se compromete a no tomar acciones legales contra investigadores que cumplan estas reglas de divulgación responsable."
-
-  </details>
-
+- [MiBoleto.ec](https://www.miboleto.ec/uso-aceptable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
+- [Prendy (VENDLY S.A.S.)](https://prendy.ec/es/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 ### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CEDIA CSIRT**](https://www.investigacionsalud.gob.ec/socializacion-de-servicios/) (ES) - University-network CSIRT for member institutions; coordination referral only, with asset-owner permission.
-- [**CERT Radical (Grupo Radical)**](https://www.gruporadical.com/servicios/cert) (`info@gruporadical.com`, ES/EN) - Ecuadorian cybersecurity company headquartered in Quito. CERT Radical publishes an RFC 2350 policy, a PGP key and a public incident report form. Its community is described as commercial, public and private institutions, government agencies, critical infrastructure and SMEs, nationally and internationally. No testing authorization or reward is stated.
-
+- [CEDIA CSIRT](https://www.investigacionsalud.gob.ec/socializacion-de-servicios/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [CERT Radical (Grupo Radical)](https://www.gruporadical.com/servicios/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (1)
 
 ### Passive reporting channels (1)
@@ -46,7 +45,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**UTA**](https://uta.edu.ec/seguridad-de-la-informacion/) (ES) - ⚠️ digital security guidelines require explicit consent; ask first.
+- [UTA](https://uta.edu.ec/seguridad-de-la-informacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ec.json`](../../../data/self-hosted/ec.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

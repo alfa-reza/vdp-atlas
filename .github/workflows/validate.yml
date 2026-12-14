@@ -101,6 +101,34 @@ jobs:
           print("Smoke test OK.")
           PY
 
+      - name: Smoke-test platform-hosted export does not leak into active targets
+        run: |
+          python3 scripts/export.py --source hosted --format json,sqlite,domains --out ${{ runner.temp }}/dist-hosted
+          python3 - "${{ runner.temp }}/dist-hosted" <<'PY'
+          import json, pathlib, sqlite3, sys
+          out = pathlib.Path(sys.argv[1])
+          payload = json.loads((out / "vdp-atlas.hosted.json").read_text(encoding="utf-8"))
+          types = {p["program_type"] for p in payload["programs"]}
+          conn = sqlite3.connect(out / "vdp-atlas.hosted.sqlite")
+          active = conn.execute("SELECT COUNT(*) FROM v_active_programs").fetchone()[0]
+          conn.close()
+          domains = (out / "domains.hosted.txt").read_text(encoding="utf-8").split()
+          failures = []
+          if types != {"platform_hosted"}:
+              failures.append(f"hosted program_type(s) {types} != platform_hosted")
+          if active != 0:
+              failures.append(f"v_active_programs for hosted export = {active}, expected 0")
+          if domains:
+              failures.append(f"domains.hosted.txt not empty ({len(domains)} entries)")
+          if any(p.get("safe_harbor") == "explicit" for p in payload["programs"]):
+              failures.append("hosted listing upgraded to explicit safe harbor")
+          print(f"hosted total={payload['meta']['total_programs']} types={types} active_view={active} domains={len(domains)}")
+          if failures:
+              print("HOSTED SMOKE TEST FAILED:", failures)
+              sys.exit(1)
+          print("Hosted smoke test OK.")
+          PY
+
       - name: Auto-commit generated outputs on push to main
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |

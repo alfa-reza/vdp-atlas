@@ -1,8 +1,17 @@
 # Guyana
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Guyana.md)
 
-**0 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2)
+**0 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
@@ -11,8 +20,8 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Board of Industrial Training / BIT**](https://bit.gov.gy/.well-known/security.txt) (`info@bit.gov.gy`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; memproses nomor ID nasional; kehati-hatian ekstra, temuan pasif saja.
-- [**CIRT.GY**](https://incidentreporting.cirt.gy/) (EN) - Tanpa pengakuan dijanjikan; portal pelaporan insiden nasional, kolom formulir perlu cek live.
+- [Board of Industrial Training / BIT](https://bit.gov.gy/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [CIRT.GY](https://incidentreporting.cirt.gy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/gy.json`](../../../data/self-hosted/gy.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

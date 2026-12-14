@@ -1,8 +1,21 @@
 # Swedia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Sweden.md)
 
-**10 VDP & bounty aktif** · **23 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (4)](#universitas--institusi-4)
+**10 VDP & bounty aktif** · **23 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (4)](#universitas--institusi-4)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -11,85 +24,44 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CERT-SE (Swedish national CERT)**](https://www.cert.se/) (`cert@cert.se`, SV/EN)
-
+- [CERT-SE (Swedish national CERT)](https://www.cert.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Pemerintah daerah (21)
 
-- [**City of Stockholm**](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) · `security@stockholm.se` · **Safe harbor:** Eksplisit · SV
-  Halaman resmi "Rapportera säkerhetsbrister" (diperbarui 2025-11-13): komitmen tertulis tidak mengambil tindakan hukum untuk pelaporan itikad baik tanpa kerusakan; laporan anonim diterima; scope situs web kota; tanpa HoF.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "Vi kommer inte att vidta några rättsliga åtgärder mot dig som rapporterar i god tro och utan att orsaka skada."
-
-  </details>
-
-- [**Sotenäs kommun**](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) · `info@sotenas.se` · **Safe harbor:** Eksplisit · SV/EN
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "Vi vidtar inga rättsliga åtgärder mot dig som följer denna policy och agerar ansvarsfullt."
-
-  </details>
-
-- [**Täby kommun**](https://www.taby.se/sakerhetsbrist) · `cyberincident@taby.se` · **Safe harbor:** Eksplisit · EN/SV
-  Halaman pelaporan bertanggung jawab milik kotamadya: "Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet." Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt." Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt."
-
-  </details>
-
+- [City of Stockholm](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [Sotenäs kommun](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [Täby kommun](https://www.taby.se/sakerhetsbrist) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 ### Kontak pelaporan pasif (18)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Alingsås kommun**](https://www.alingsas.se/) (`it@alingsas.se`, SV) - security.txt sudah melewati tanggal Expires (2026-09-30) tetapi masih dipublikasikan di alingsas.se/security.txt.
-- [**Göteborgs Stad**](https://goteborg.se/.well-known/security.txt) (`it-sak-soc@intraservice.goteborg.se`, EN/SV) - Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut.
-- [**Helsingborgs stad**](https://helsingborg.se/) (`wpadmin@helsingborg.se`, SV)
-- [**Karlskrona kommun**](https://www.karlskrona.se/) (`csirt@karlskrona.se`, SV/EN)
-- [**Partille kommun**](https://www.partille.se/) (`kommunikation@partille.se`, SV)
-- [**Region Gävleborg**](https://regiongavleborg.se/) (`itsakerhet@regiongavleborg.se`, SV/EN)
-- [**Region Jämtland Härjedalen**](https://regionjh.se/) (`itsakerhet@regionjh.se`, SV/EN)
-- [**Region Kalmar län**](https://regionkalmar.se/) (`security@regionkalmar.se`, SV/EN)
-- [**Region Kronoberg**](https://regionkronoberg.se/) (`security@regionkronoberg.se`, SV/EN)
-- [**Region Stockholm**](https://regionstockholm.se/) (`externwebb@regionstockholm.se`, SV/EN)
-- [**Region Sörmland**](https://regionsormland.se/) (`security@regionsormland.se`, SV/EN)
-- [**Region Uppsala**](https://regionuppsala.se/) (`itsakerhet@regionuppsala.se`, SV/EN)
-- [**Region Västerbotten**](https://regionvasterbotten.se/) (`security@regionvasterbotten.se`, SV/EN) - Baris Contact di security.txt ditulis tanpa awalan mailto:. Berkas ini ditandatangani dengan PGP.
-- [**Region Östergötland**](https://regionostergotland.se/) (`security@regionostergotland.se`, SV/EN)
-- [**Skövde kommun**](https://www.skovde.se/) (`webb@skovde.se`, SV/EN)
-- [**Sunne kommun**](https://sunne.se/) (`cert@sunne.se`, SV/EN)
-- [**Södertälje kommun**](https://www.sodertalje.se/) (`kommunikation@sodertalje.se`, SV)
-- [**Trollhättans stad**](https://www.trollhattan.se/) (`sakerhet@trollhattan.se`, SV/EN)
-
+- [Alingsås kommun](https://www.alingsas.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Göteborgs Stad](https://goteborg.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Helsingborgs stad](https://helsingborg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Karlskrona kommun](https://www.karlskrona.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Partille kommun](https://www.partille.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Region Gävleborg](https://regiongavleborg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
+- [Region Jämtland Härjedalen](https://regionjh.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Region Kalmar län](https://regionkalmar.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Region Kronoberg](https://regionkronoberg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Region Stockholm](https://regionstockholm.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Region Sörmland](https://regionsormland.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Region Uppsala](https://regionuppsala.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Region Västerbotten](https://regionvasterbotten.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Region Östergötland](https://regionostergotland.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Skövde kommun](https://www.skovde.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Sunne kommun](https://sunne.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Södertälje kommun](https://www.sodertalje.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Trollhättans stad](https://www.trollhattan.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Perusahaan & platform (7)
 
-- [**Accodeing**](https://accodeing.com/security/policy) · `info@accodeing.com` · **Safe harbor:** Belum diketahui
-  Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
-
-- [**Avanza**](https://www.avanza.se/sakerhet-villkor/sakerhet.html) · `securityreport@avanza.se` · **Safe harbor:** Belum diketahui
-  Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan.
-
-- [**BankID**](https://www.bankid.com/en/disclosure) · `responsible-disclosure@bankid.com` · **Safe harbor:** Belum diketahui
-  Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm.
-
-- [**Min Stora Dag**](https://intl.betternow.org/security) · `security@betternow.org` · **Safe harbor:** Belum diketahui
-  BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya.
-
-- [**SBAB**](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html) · `sirt@sbab.se` · **Safe harbor:** Belum diketahui
-  SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
-
-- [**Trustly**](https://www.trustly.com/security/disclosure) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
-  Kebijakan pengungkapan bertanggung jawab dengan pengakuan hall of fame.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "Responsible disclosure policy for reporting security issues."
-
-  </details>
-
-- [**Vattenfall**](https://group.vattenfall.com/site-assets/privacy-policy---general) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
-  Apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter.
-
+- [Accodeing](https://accodeing.com/security/policy)
+- [Avanza](https://www.avanza.se/sakerhet-villkor/sakerhet.html)
+- [BankID](https://www.bankid.com/en/disclosure)
+- [Min Stora Dag](https://intl.betternow.org/security)
+- [SBAB](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html)
+- [Trustly](https://www.trustly.com/security/disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
+- [Vattenfall](https://group.vattenfall.com/site-assets/privacy-policy---general) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
 ## Universitas & institusi (4)
 
 ### Kontak pelaporan pasif (4)
@@ -97,10 +69,10 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Karlstads universitet**](https://kau.se/) (`abuse@kau.se`, SV/EN) - security.txt sudah melewati tanggal Expires (2026-06-04) tetapi masih dipublikasikan.
-- [**KTH Royal Institute of Technology**](https://www.kth.se/.well-known/security.txt) (`abuse@kth.se`, EN/SV) - Tanpa pengakuan terjanji; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)
-- [**Lund University**](https://www.lunduniversity.lu.se/.well-known/security.txt) (`abuse@lu.se`, EN/SV) - Tanpa pengakuan terjanji; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)
-- [**UU-CSIRT (Uppsala University)**](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) (`security@uu.se`, SV/EN) - Laporkan intrusi, upaya intrusi, penyalahgunaan jaringan, dan insiden siber lain di infrastruktur universitas ke security@uu.se; tersedia tautan profil RFC 2350 UU-CSIRT. security.txt di uu.se adalah bawaan CMS SiteVision yang menunjuk ke soc@sitevision.se, bukan universitas, sehingga tidak dipakai di sini.
+- [Karlstads universitet](https://kau.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [KTH Royal Institute of Technology](https://www.kth.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Lund University](https://www.lunduniversity.lu.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [UU-CSIRT (Uppsala University)](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/se.json`](../../../data/self-hosted/se.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

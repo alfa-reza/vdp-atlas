@@ -3,30 +3,37 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **20 public programs** synced from Bugbase (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **20 public programs** synced from Bugbase (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
-| Program | Country | Type | Reward | In-scope | State |
-|---|---|---|---|---:|---|
-| [Airmeet](https://bugbase.ai/programs/airmeet) | IN | unknown | VDP | 0 | open |
-| [Axion Ray VDP](https://bugbase.ai/programs/axionray) | IN | unknown | VDP | 2 | open |
-| [boAt Lifestyle](https://bugbase.ai/programs/boat-lifestyle) | IN | unknown | VDP | 1 | open |
-| [BugBase](https://bugbase.ai/programs/bugbase) | IN | unknown | up to 500 USD | 4 | open |
-| [Cloud Software Group](https://bugbase.ai/programs/cloud-software-group) | IN | unknown | up to 10,000 USD | 1 | open |
-| [dekco.ai](https://bugbase.ai/programs/dekcoai) | IN | unknown | VDP | 0 | open |
-| [FourCore VDP](https://bugbase.ai/programs/fourcore) | IN | unknown | VDP | 0 | open |
-| [Groww BugBounty](https://bugbase.ai/programs/groww) | IN | unknown | up to 3,000 USD | 0 | open |
-| [Happy Numbers](https://bugbase.ai/programs/happynumbers) | IN | unknown | VDP | 0 | open |
-| [Moreficent Bug Bounty](https://bugbase.ai/programs/moreficent_bug_bounty) | IN | unknown | VDP | 0 | open |
-| [Needl.Ai](https://bugbase.ai/programs/needl.ai) | IN | unknown | VDP | 0 | open |
-| [OLX India](https://bugbase.ai/programs/olx) | IN | unknown | VDP | 0 | open |
-| [Razorpay BugBounty](https://bugbase.ai/programs/razorpay-bugbounty) | IN | unknown | up to 3,000 USD | 1 | open |
-| [Shelfmerch VDP](https://bugbase.ai/programs/shelfmerch) | IN | unknown | VDP | 1 | open |
-| [SilverTouch-VDP](https://bugbase.ai/programs/silvertouch-vdp) | IN | unknown | VDP | 0 | open |
-| [Socialveins Bug Bounty](https://bugbase.ai/programs/socialveins-bug-bounty) | IN | unknown | VDP | 2 | open |
-| [Subspace Money](https://bugbase.ai/programs/subspace) | IN | unknown | VDP | 0 | open |
-| [Tata Motors](https://bugbase.ai/programs/tatamotors) | IN | unknown | VDP | 0 | open |
-| [Think Future Technology VDP](https://bugbase.ai/programs/thinkfuturetechnologies) | IN | unknown | VDP | 2 | open |
-| [Vibinex](https://bugbase.ai/programs/vibinex) | IN | unknown | VDP | 0 | open |
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
+
+- [Airmeet](https://bugbase.ai/programs/airmeet)
+- [Axion Ray VDP](https://bugbase.ai/programs/axionray)
+- [boAt Lifestyle](https://bugbase.ai/programs/boat-lifestyle)
+- [BugBase](https://bugbase.ai/programs/bugbase) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Cloud Software Group](https://bugbase.ai/programs/cloud-software-group) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [dekco.ai](https://bugbase.ai/programs/dekcoai)
+- [FourCore VDP](https://bugbase.ai/programs/fourcore)
+- [Groww BugBounty](https://bugbase.ai/programs/groww) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Happy Numbers](https://bugbase.ai/programs/happynumbers)
+- [Moreficent Bug Bounty](https://bugbase.ai/programs/moreficent_bug_bounty)
+- [Needl.Ai](https://bugbase.ai/programs/needl.ai)
+- [OLX India](https://bugbase.ai/programs/olx)
+- [Razorpay BugBounty](https://bugbase.ai/programs/razorpay-bugbounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Shelfmerch VDP](https://bugbase.ai/programs/shelfmerch)
+- [SilverTouch-VDP](https://bugbase.ai/programs/silvertouch-vdp)
+- [Socialveins Bug Bounty](https://bugbase.ai/programs/socialveins-bug-bounty)
+- [Subspace Money](https://bugbase.ai/programs/subspace)
+- [Tata Motors](https://bugbase.ai/programs/tatamotors)
+- [Think Future Technology VDP](https://bugbase.ai/programs/thinkfuturetechnologies)
+- [Vibinex](https://bugbase.ai/programs/vibinex)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/bugbase.json`](../../data/platforms/bugbase.json) via `vdp-atlas-scraper`. Do not edit manually.*

@@ -1,8 +1,20 @@
 # Croatia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Croatia.md)
 
-**2 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3)
+**2 active VDPs/bounties** · **2 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3)
+
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
 
 ## National government (1)
 
@@ -11,32 +23,18 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**NCSC-HR via CERT.hr**](https://cert.hr/en/prijava-incidenta/) (`incident@cert.hr`, HR/EN) - CERT.hr officially routes state bodies and local/regional self-government units to NCSC-HR; the official path for grad/županija assets.
-
+- [NCSC-HR via CERT.hr](https://cert.hr/en/prijava-incidenta/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Companies & platforms (3)
 
-- [**Infobip**](https://www.infobip.com/security-trust-center/cvd-policy) · `bugbounty@infobip.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit, Discretionary · **Reward:** Discretionary reward (Monetary rewards or other recognition for valid, in-scope, previously unknown vulnerabilities, at Infobip's sole discretion.) · EN
-  Scope covers publicly accessible Infobip products, domains, APIs and public-facing services; internal systems are excluded. **Restriction:** Researchers must request an invitation to the Bugcrowd submission platform by email before reporting..
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "Infobip pledges NOT to pursue legal action against Participants who:"
-
-  </details>
-
-- [**Resilix d.o.o.**](https://www.resilix.hr/) · `info@resilix.hr` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · HR/EN
-  Croatian cybersecurity consultancy based in Bjelovar. Its responsible disclosure page and RFC 9116 security.txt promise no legal action against good-faith researchers, public thanks and no cash rewards.
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "Potvrdu primitka šaljemo u roku od tri radna dana, a istraživače koji poštuju ova pravila ne prijavljujemo i ne tužimo."
-
-  </details>
-
+- [Infobip](https://www.infobip.com/security-trust-center/cvd-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
+  - Researchers must request an invitation to the Bugcrowd submission platform by email before reporting.
+- [Resilix d.o.o.](https://www.resilix.hr/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 ### Passive reporting channels (1)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Zagrebačka banka**](https://www.zaba.hr/) (`security@unicreditgroup.zaba.hr`, HR/EN) - Croatian bank in the UniCredit group. A security.txt served with an HTML wrapper lists a security email, an encryption key URL and a 2027 expiry, but no disclosure policy, safe harbor or reward.
+- [Zagrebačka banka](https://www.zaba.hr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/hr.json`](../../../data/self-hosted/hr.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

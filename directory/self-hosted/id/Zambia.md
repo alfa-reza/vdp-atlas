@@ -1,23 +1,25 @@
 # Zambia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Zambia.md)
 
-**2 VDP & bounty aktif** · **0 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**2 VDP & bounty aktif** · **0 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
-- [**ZCSA CIRT**](https://www.csa.gov.zm/cirt) · `incidents@csa.gov.zm` · **Safe harbor:** Parsial · EN
-  Terbuka untuk peneliti internasional. Layanan Vulnerability Coordination formal: bila peneliti atau publik menemukan kerentanan di sistem Zambia, ZCSA memfasilitasi responsible disclosure sebagai perantara tepercaya dengan organisasi terdampak.
-
+- [ZCSA CIRT](https://www.csa.gov.zm/cirt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 ## Perusahaan & platform (1)
 
-- [**Devosec**](https://www.devosec.com/security) · **Safe harbor:** Eksplisit · EN
-  Ack 3 hari kerja; sistem klien memerlukan izin tertulis klien.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "We will not pursue legal action against researchers who act in good faith, stay within scope, and avoid privacy violations, data destruction or service disruption."
-
-  </details>
+- [Devosec](https://www.devosec.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/zm.json`](../../../data/self-hosted/zm.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

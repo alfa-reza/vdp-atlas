@@ -1,8 +1,18 @@
 # Etiopia
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Ethiopia.md)
 
-**0 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**0 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -11,8 +21,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**ETHIO-CERT / INSA**](https://www.ethiocert.gov.et/) (`ethiocert@insa.gov.et`, EN) - Responsivitas ke peneliti asing diragukan; temuan pasif saja.
-
+- [ETHIO-CERT / INSA](https://www.ethiocert.gov.et/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Perusahaan & platform (1)
 
 ### Kontak pelaporan pasif (1)
@@ -20,8 +29,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Commercial Bank of Ethiopia Vulnerability Disclosure**](https://combanketh.et/) (`cybersecurity@cbe.com.et`, EN) - Prosedur pengungkapan kerentanan yang diterbitkan sendiri oleh bank milik negara terbesar di Ethiopia, pertama terbit 25 Maret 2023. Cakupannya meliputi *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, aplikasi seluler, dan desktop. Laporan dikirim ke cybersecurity@cbe.com.et (informationsecurity@cbe.com.et juga tercantum); peneliti diminta menunggu setidaknya 120 hari kerja sebelum mengungkapkan ke publik. Tidak ada hadiah maupun pengakuan. PDF kebijakan tidak dapat dijangkau saat verifikasi akhir pada 2026-12-10, jadi status safe harbor dicatat sebagai unknown.
-
+- [Commercial Bank of Ethiopia Vulnerability Disclosure](https://combanketh.et/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Universitas & institusi (1)
 
 ### Kontak pelaporan pasif (1)
@@ -29,7 +37,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Addis Ababa University**](https://aau.edu.et) (`ict@aau.edu.et`, EN) - Surat apresiasi terbukti (24 Agu 2026); temuan pasif saja, minta surat secara sopan.
+- [Addis Ababa University](https://aau.edu.et) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/et.json`](../../../data/self-hosted/et.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

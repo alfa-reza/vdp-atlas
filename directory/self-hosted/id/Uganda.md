@@ -1,8 +1,17 @@
 # Uganda
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Uganda.md)
 
-**0 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (1)](#universitas--institusi-1)
+**0 VDP & bounty aktif** · **6 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (1)](#universitas--institusi-1)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
@@ -11,9 +20,8 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CERT.UG/CC (NITA-U)**](https://cert.ug/) (`servicedesk@gou.go.ug`, EN) - CERT nasional di bawah NITA-U (juga info@nita.go.ug). Catatan identitas: berbeda dari UCC CERT di bawah; entri ini sebelumnya menggabungkan keduanya.
-- [**UCC CERT**](https://www.ug-cert.ug/) (`info@ug-cert.ug`, EN) - CERT Uganda Communications Commission; berbeda dari CERT.UG/CC (NITA-U) di atas.
-
+- [CERT.UG/CC (NITA-U)](https://cert.ug/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [UCC CERT](https://www.ug-cert.ug/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Perusahaan & platform (3)
 
 ### Kontak pelaporan pasif (3)
@@ -21,10 +29,9 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**MTN Uganda security.txt**](https://www.mtn.co.ug/.well-known/security.txt) (`ITSSSecurity.UG@mtn.com`, EN) - security.txt RFC 9116 lokal berjudul 'MTN Secure Vulnerability Disclosure'; kontaknya cybersecurity@mtn.com (grup) dan ITSSSecurity.UG@mtn.com (Uganda). Program HackerOne MTN Group sudah tercatat terpisah di GLOBAL; entri ini mencatat kanal domain milik anak perusahaan Uganda. Tidak ada kebijakan, safe harbor, atau hadiah.
-- [**RENU-CERT (Uganda)**](https://cert.renu.ac.ug/about/) (`cert@renu.ac.ug`, EN) - Kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); konstituensi institusi anggota RENU; RFC 2350 di https://cert.renu.ac.ug/csirt-character/ (juga info@renu.ac.ug); rekam jejak terkuat di grup ini.
-- [**Wifii / Liky Corporation**](https://www.likycorporation.com/legal/security) (EN) - Klaim ack 24 jam kerja; verifikasi kebijakan penuh + scope secara live sebelum pengujian aktif.
-
+- [MTN Uganda security.txt](https://www.mtn.co.ug/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [RENU-CERT (Uganda)](https://cert.renu.ac.ug/about/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Wifii / Liky Corporation](https://www.likycorporation.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Universitas & institusi (1)
 
 ### Kontak pelaporan pasif (1)
@@ -32,7 +39,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Makerere University DICTS**](https://dicts.mak.ac.ug/articles/setting-your-it-resources-makerere-university) (`ictsupport@mak.ac.ug`, EN) - Kanal insiden terverifikasi ictsupport@mak.ac.ug.
+- [Makerere University DICTS](https://dicts.mak.ac.ug/articles/setting-your-it-resources-makerere-university) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/ug.json`](../../../data/self-hosted/ug.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -1,8 +1,23 @@
 # Uzbekistan
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Uzbekistan.md)
 
-**6 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (10)](#perusahaan--platform-10)
+**6 VDP & bounty aktif** · **6 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (10)](#perusahaan--platform-10)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> Kredit CVE
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
@@ -11,53 +26,25 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CERT-CBU (Cybersecurity Center of the Central Bank of Uzbekistan)**](https://cbu.uz/en/cert/about/) (UZ/RU/EN) - CERT-CBU didirikan pada Juli 2021 di bawah Bank Sentral Uzbekistan untuk menangani keamanan siber operator sistem pembayaran serta organisasi kredit dan pembayaran. Halaman tanya-jawab resmi UZCERT mencantumkan formulir laporannya di cert.cbu.uz/report dan telepon +998 (71) 232-10-13; formulir tersebut tidak dapat dibuka dari jaringan ini (koneksi terputus), sehingga safe harbor tidak diketahui. Halaman Bank Sentral mencantumkan telepon CERT 71-212-60-88.
-- [**UZCERT**](https://uzcert.uz/) (`info@uzcert.uz`) - Kanal temuan pasif saja.
-
+- [CERT-CBU (Cybersecurity Center of the Central Bank of Uzbekistan)](https://cbu.uz/en/cert/about/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [UZCERT](https://uzcert.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Perusahaan & platform (10)
 
-- [**Birinchi Shop**](https://birinchishop.uz/en/vulnerability-disclosure) · **Safe harbor:** Eksplisit · EN/RU/UZ
-  Tanpa Hall of Fame yang dijanjikan; respons SLA tertulis adalah buktinya; akui ≤3 hari, penilaian ≤10 hari; cakupan: web, /api/v1, server MCP, OAuth, aplikasi Android, bot Telegram (@birinchishop_support); eksplisit tanpa bounty berbayar; ⚠️ jangan pernah membuat pesanan sungguhan (call center menelepon orang asli)
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "We do not intend to pursue claims against anyone who tested in good faith, followed these rules and reported the finding to us first."
-
-  </details>
-
-- [**cdCTF.uz**](https://www.cdctf.uz/security) · **Safe harbor:** Eksplisit · EN/UZ
-  Pengakuan belum terkonfirmasi; safe harbor eksplisit tertulis di kebijakan; triase 24-48 jam; imbalan belum terkonfirmasi; konfirmasi sebelum menguji.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "Any security research conducted in good faith, within designated scope, and following our responsible disclosure process will NOT be subjected to legal prosecution under Criminal Code Article 278."
-
-  </details>
-
-- [**EYWA Responsible Disclosure Policy (Alcyone Technologies)**](https://eywa.uz/legal/responsible-disclosure) · `security@eywa.uz` · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi, Ucapan terima kasih · **Imbalan:** Imbalan opsional · RU/IS/EN
-  Edisi kebijakan 2026-04-01. Cakupan: eywa.uz dan subdomain miliknya, aplikasi web, API publik, klien seluler dan Telegram, infrastruktur inferensi; integrasi pihak ketiga dan sistem pelanggan dikecualikan. Laporan ke security@eywa.uz. Safe harbor di bagian 8: tidak ada gugatan perdata atau tindakan hukum lain bagi kepatuhan beriktikad baik, dengan pengecualian tindakan ilegal, penanganan data pribadi berlebihan, pemerasan, DoS, dan pengungkapan publik dini. Hadiah hanya diskresioner sampai bounty publik diluncurkan.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "Исполнитель обязуется не инициировать гражданско-правовых и иных юридических действий против Исследователя, который добросовестно действовал в рамках настоящей Политики, а также не содействовать таким действиям третьих лиц."
-
-  </details>
-
-- [**RDC (Ravshanov Digital)**](https://rdc.uz/) · `security@rdc.uz` · **Safe harbor:** Tidak ada · EN
-  Kebijakan berjanji mengakui dan menyelidiki laporan serta meminta waktu wajar sebelum pengungkapan publik, tetapi tidak menyatakan safe harbor atau tidak menempuh jalur hukum.
-
-- [**Temurid**](https://timurid.uz/) · `amir@timurid.uz` · **Safe harbor:** Tidak ada · UZ/RU
-  Halaman menyatakan ini bukan program bug bounty publik dan tidak menjanjikan hadiah ('Bu sahifa ommaviy bug bounty dasturi emas va mukofot va'da qilmaydi'). Pengujian hanya pada akun dan perangkat milik sendiri.
-
-- [**Turan Security (TuranSec) CNA Vulnerability Disclosure Policy**](https://cve.turansec.uz/disclosure) · `security@turansec.uz` · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Ucapan terima kasih · EN
-  CNA riset di bawah CVE Program (CNA Rules v4.1). Laporan ke security@turansec.uz atau formulir https://cve.turansec.uz/submit; kunci PGP dipublikasikan. Cakupan terbatas pada kerentanan dari riset independen TuranSec sendiri. Memberi ID CVE dan menerbitkan advisory di https://cve.turansec.uz/cve. Tidak ditemukan hadiah atau pernyataan safe harbor.
-
+- [Birinchi Shop](https://birinchishop.uz/en/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [cdCTF.uz](https://www.cdctf.uz/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [EYWA Responsible Disclosure Policy (Alcyone Technologies)](https://eywa.uz/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
+- [RDC (Ravshanov Digital)](https://rdc.uz/)
+- [Temurid](https://timurid.uz/)
+- [Turan Security (TuranSec) CNA Vulnerability Disclosure Policy](https://cve.turansec.uz/disclosure) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 ### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Beeline Uzbekistan (LLC Unitel)**](https://beeline.uz/) (`cybersecurity@beeline.uz`, RU/UZ/EN) - LLC Unitel menerbitkan security.txt RFC 9116 untuk beeline.uz dengan kontak cybersecurity@beeline.uz dan bahasa pilihan ru, uz, dan en. Tidak ada halaman kebijakan terpisah, skema imbalan, atau pengakuan yang dipublikasikan.
-- [**Clary**](https://clary.uz/) (`clarysupport@gmail.com`, UZ) - Hanya pemberitahuan singkat: laporan keamanan ke clarysupport@gmail.com atau Telegram. Tidak ada cakupan, aturan, atau pernyataan safe harbor yang dipublikasikan.
-- [**Cybernode LLC**](https://cybernode.uz/) (`security@cybernode.uz`, UZ/RU/EN) - Halaman kebijakan hanya tampil dengan JavaScript dan tidak dapat dibaca; security.txt sendiri mencantumkan kebijakan, kunci PGP, dan hall of fame.
-- [**Payme**](https://payme.uz/) (`info@payme.uz`, EN) - Payme menerbitkan security.txt singkat di /security.txt (bukan jalur well-known standar) yang meminta peneliti melaporkan masalah keamanan ke info@payme.uz. Berkas ini tidak memiliki kolom Expires sehingga belum sepenuhnya sesuai RFC 9116. Tidak ada kebijakan, imbalan, atau skema pengakuan yang dipublikasikan.
+- [Beeline Uzbekistan (LLC Unitel)](https://beeline.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Clary](https://clary.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> (pasif)
+- [Cybernode LLC](https://cybernode.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
+- [Payme](https://payme.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/uz.json`](../../../data/self-hosted/uz.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

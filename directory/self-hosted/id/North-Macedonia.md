@@ -1,14 +1,21 @@
 # Makedonia Utara
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/North-Macedonia.md)
 
-**1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1)
+**1 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
-- [**MKD-CIRT CVD Portal**](https://mkd-cirt.mk/upatstvo-za-prijavuvanje/) · **Safe harbor:** Tidak ada · MK
-  Terbuka untuk peneliti internasional. Koordinasi CVD formal: kerentanan produk IKT dilaporkan terpisah via portal CVD khusus (cvd.mkd-cirt.mk); formulir aman, opsi anonim, ID kasus + kode pelacakan; MKD-CIRT meninjau tiap laporan, mengoordinasikan remediasi, dan menerbitkan pemberitahuan keamanan setelah perbaikan/mitigasi; tanpa safe harbor tertulis, jadi koordinasikan lewat portal dan jangan menguji melebihi pembuktian temuan; kompetisi sangat rendah.
-
+- [MKD-CIRT CVD Portal](https://mkd-cirt.mk/upatstvo-za-prijavuvanje/)
 ## Pemerintah daerah (1)
 
 ### Kontak pelaporan pasif (1)
@@ -16,7 +23,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Opština Mogila**](https://mogila.gov.mk/.well-known/security.txt) (`websec@mogila.gov.mk`, EN/MK) - Tidak diketahui (policy tidak terakses); satu-satunya munisipalitas Balkan dengan kontak websec@ sendiri + tautan policy sendiri; ⚠️ security.txt kedaluwarsa 2025-12-31 dan halaman policy 404; email websec@mogila.gov.mk meminta policy terkini sebelum apa pun.
+- [Opština Mogila](https://mogila.gov.mk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/mk.json`](../../../data/self-hosted/mk.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -1,8 +1,17 @@
 # El Salvador
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/El-Salvador.md)
 
-**0 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1)
+**0 active VDPs/bounties** · **1 passive reporting channels** · [National government (1)](#national-government-1)
+
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
 
 ## National government (1)
 
@@ -11,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**ACE (Agencia de Ciberseguridad del Estado): Reporte de Incidentes**](https://ace.gob.sv/page/formularios) (`contacto@ace.gob.sv`, ES) - National cybersecurity agency. The forms page includes a "Reporte de Incidentes" service (24/7 emergencies) plus data-protection forms, and lists contacto@ace.gob.sv / (503) 7530-6114. No vulnerability disclosure policy, scope or safe harbor is published. Passive incident channel only.
+- [ACE (Agencia de Ciberseguridad del Estado): Reporte de Incidentes](https://ace.gob.sv/page/formularios) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/sv.json`](../../../data/self-hosted/sv.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

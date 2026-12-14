@@ -1,38 +1,60 @@
 # Contributing to VDP Atlas
 
-> [!NOTE]
-> **Primary Repository:** All contributions, issues, and pull requests must be submitted on **GitHub** at [https://github.com/alfa-reza/vdp-atlas](https://github.com/alfa-reza/vdp-atlas). The **GitLab** and **Codeberg** repositories are read-only mirrors synced daily from GitHub.
+Thanks for helping keep this directory accurate. Contributions go through [GitHub](https://github.com/alfa-reza/vdp-atlas) (GitLab/Codeberg are read-only mirrors).
 
-Contributions are welcome via **GitHub Issues** (no Git setup needed) or **Pull Requests** at [https://github.com/alfa-reza/vdp-atlas](https://github.com/alfa-reza/vdp-atlas). Primary source URLs are mandatory.
+**[Report a new program](https://github.com/alfa-reza/vdp-atlas/issues/new?template=new-vdp.md)** · **[Correct an entry](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md)** · [Submit a pull request](#submit-a-pull-request) · [Fix a platform listing](#fix-a-platform-listing)
 
-## Ways to Contribute
+> [!WARNING]
+> **Never hand-edit** `README.md`, `README-id.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
 
-### Option A: Open a GitHub Issue (Recommended if you don't use Git)
-Use the [New VDP template](.github/ISSUE_TEMPLATE/new-vdp.md) or [Correction template](.github/ISSUE_TEMPLATE/correction.md) and include:
-1. Organization & country
-2. Live official policy URL (`https://...`)
-3. Safe harbor status from that page: **Explicit**, **Partial**, **None**, or **Unknown** + check date (`YYYY-MM-DD`)
+## Report a new program
 
----
+No Git needed: open the [new-program form](https://github.com/alfa-reza/vdp-atlas/issues/new?template=new-vdp.md) and provide:
 
-### Option B: Edit JSON Directly via Pull Request
+- Organisation name and country
+- Link to the official policy page, on the organisation's **own domain**
+- Whether it's **Active** (testing allowed) or **Passive** (contact only, no testing authorization; never scan or probe passive entries)
+- Safe harbor status (below), the date you checked, and a short verbatim quote if you choose `explicit` or `partial`
 
-> [!IMPORTANT]
-> **Never hand-edit** `README.md`, `README-id.md`, `directory/`, or `data/platforms/*.json`.
-> - `README*.md` and `directory/` are auto-generated from [`data/`](data/).
-> - `data/platforms/*.json` is synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper); contributor PRs touching `data/platforms/` are rejected by CI. To fix a platform scraper, open an issue/PR in `vdp-atlas-scraper`.
+Everything else in the form is optional; fill in what you can and a maintainer completes the rest.
 
-#### Accepted vs Rejected Submissions
-| Accepted | Rejected |
+**Safe harbor: `none` vs `unknown` is the part people get wrong:**
+
+| Value | Use it when |
 |---|---|
-| Public VDPs / bug bounties with an active official URL and intake channel | Unverified claims, rumors, or subjective labels |
-| Official passive CSIRTs or institutional `security.txt` tagged `program_type: "passive"` (contact only, no testing authorization) | Private/invite-only programs without a public policy URL |
-| Programs whose official URL is the organisation's own page (even if intake also runs through a platform, recorded as channel `portal`) | Programs hosted entirely on a third-party bug bounty platform (HackerOne, Bugcrowd, Intigriti, YesWeHack, HackenProof, and other platforms listed in `scripts/platforms.py`) with no organisation-owned disclosure page |
-| Setting `safe_harbor` after reading the live official page | Default vendor `security.txt` files (Moodle/Nextcloud/Atlassian on client domains) |
-| Verified `do-not-test.json` warnings with primary source URLs | Unreviewed AI-generated bulk PRs without live source quotes |
+| `explicit` | The page promises safe harbor or authorizes good-faith testing (quote required) |
+| `partial` | The page grants only limited or conditional protection (quote required) |
+| `none` | **You read the page** and found no safe harbor statement |
+| `unknown` | **You have not verified it**: didn't read, couldn't open, or no usable evidence |
 
-#### JSON Schema & Minimal Entry Example (`data/self-hosted/<country_code>.json`)
-Each entry in `data/self-hosted/<country_code>.json` (e.g., `data/self-hosted/nl.json`, `data/self-hosted/id.json`, `data/self-hosted/global.json`) is validated against [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json) using [`scripts/validate.py`](scripts/validate.py):
+If in doubt, choose `unknown`; never guess.
+
+**We accept:** public VDPs/bounties with an own-domain policy page and intake channel · official passive CSIRT / `security.txt` contacts · verified do-not-test warnings with a primary source.
+
+**We cannot accept:** rumors or unverified claims · private/invite-only programs without a public policy page · programs that exist only on a bug-bounty platform · default vendor `security.txt` files on client domains · bulk submissions without live source quotes.
+
+## Correct an existing entry
+
+Open the [correction form](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md) with the current value, the updated value, the official source, the date checked, and a direct quote or evidence.
+
+## Submit a pull request
+
+1. Fork and branch.
+2. Edit only `data/self-hosted/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`.
+3. Validate locally (below) and open the PR; generated pages rebuild after merge.
+
+**One rule to know before you start:** the `portal` channel only *labels* the reporting route. It never makes a platform URL acceptable. If reports go through HackerOne etc. but the policy page is organisation-owned, record `portal`, yet every URL field, `domains[]`, and the contact-email domain must still be the organisation's own, never a platform host.
+
+**Language:** English-only contributions are welcome. Entries carry both `en` and `id` text: write the English, draft the Indonesian as best you can, and ask for an Indonesian review in your PR description. A maintainer will help polish it.
+
+```bash
+python3 scripts/validate.py data
+python3 scripts/validate_platforms.py data
+python3 scripts/build.py .
+```
+
+<details>
+<summary><strong>JSON example: core fields</strong></summary>
 
 ```json
 {
@@ -42,23 +64,13 @@ Each entry in `data/self-hosted/<country_code>.json` (e.g., `data/self-hosted/nl
   "category": "subnational_government",
   "program_type": "active",
   "official_url": "https://example.nl/security",
-  "policy_url": "https://example.nl/security",
-  "contact_url": null,
-  "contact_email": "security@example.nl",
-  "securitytxt_url": "https://example.nl/.well-known/security.txt",
-  "pgp_key_url": null,
-  "hall_of_fame_url": null,
-  "domains": ["example.nl"],
   "channels": ["email", "security_txt"],
   "safe_harbor": "explicit",
-  "safe_harbor_evidence": null,
+  "safe_harbor_evidence": "We will not pursue legal action against researchers who follow this policy.",
   "recognition": ["thanks"],
   "reward": "none",
-  "reward_details": null,
   "languages": ["NL", "EN"],
-  "restriction": null,
   "source": "vdp-atlas",
-  "featured_beginner": false,
   "notes": {
     "en": "Ack within 5 business days; 90-day disclosure window.",
     "id": "Konfirmasi dalam 5 hari kerja; jangka pengungkapan 90 hari."
@@ -66,26 +78,64 @@ Each entry in `data/self-hosted/<country_code>.json` (e.g., `data/self-hosted/nl
 }
 ```
 
-Key enum rules (checked automatically by [`scripts/validate.py`](scripts/validate.py)):
-- **`official_url` vs `contact_email`:** Every program requires a valid `https?://` `official_url`, or `null` when an email-only channel supplies `contact_email`.
-- **`category`:** the organisation type. One of five values: `national_government`, `subnational_government`, `company`, `university`, `open_source`. This field no longer carries passive-reporting semantics (those moved to `program_type`).
-- **`program_type`:** whether the program authorises active testing. One of two values:
-  - `"active"`: a public VDP or bug bounty that allows good-faith testing (the default for most entries).
-  - `"passive"`: a contact-only channel such as a CSIRT or `security.txt` with no testing authorization. Passive entries are for reporting incidental findings only; never scan or probe them.
-- **`channels`:** how intake is received. Platform-specific tokens (`hackerone`, `bugcrowd`, `intigriti`, `yeswehack`, `hackenproof`) are no longer accepted. When a program's only intake runs through a third-party platform and there is no organisation-owned channel, use `portal` to record that the reporting path goes via the platform. Use `email`, `form`, `security_txt`, `cert`, or `other` for direct organisation channels.
-- **`safe_harbor`:** use exactly one of four values, based on the live official page:
-  - `explicit`: the page states safe harbor or authorizes good-faith testing.
-  - `partial`: the page grants only conditional or narrow permission.
-  - `none`: the page was read and has no safe harbor statement.
-  - `unknown`: the page was not read, could not be opened, or has no usable evidence.
-- **Bilingual fields (`en` / `id`):** `notes`, `reward_details`, `restriction`, and `do-not-test.json` summaries (`summary_en`, `summary_id`) require both non-empty `en` and `id` strings. If you don't speak Indonesian, put English in `en`, draft `id`, and ask for Indonesian review in your PR. Use plain hyphens (`-`), never Unicode em-dashes (U+2014).
+</details>
 
-#### Local Validation, Rebuild & Export
-Run Python 3 (stdlib only, zero extra packages required):
-```bash
-python3 scripts/validate.py data
-python3 scripts/validate_platforms.py data
-python3 scripts/build.py .
-python3 scripts/export.py   # interactive local export to dist/ (gitignored)
-```
-CI (`.github/workflows/validate.yml`) runs `validate.py`, `validate_platforms.py`, and `build.py` on every PR. **You only need to edit and commit `data/self-hosted/*.json` or `data/do-not-test.json` in your PR**; GitHub Actions automatically rebuilds and commits `README.md`, `README-id.md`, and `directory/` after merge to `main`. Exported datasets in `dist/` are generated locally on demand via `scripts/export.py` and are intentionally ignored by Git.
+<details>
+<summary><strong>Optional fields explained</strong></summary>
+
+- URL fields you may add when they exist: `policy_url`, `contact_url`, `contact_email`, `securitytxt_url`, `pgp_key_url`, `hall_of_fame_url`. Use `null` for ones you don't have.
+- `domains`: the organisation's own domains only, never a platform or shared-SaaS host. Leave empty rather than guess.
+- `reward_details` and `restriction`: short reader-facing explanations; when present, provide both `en` and `id`.
+- `featured_beginner`: leave `false` unless the entry is active with explicit safe harbor.
+- `safe_harbor_evidence`: the verbatim quote behind `explicit`/`partial`. Include it even though the validator doesn't check this field, but reviewers require it.
+
+</details>
+
+<details>
+<summary><strong>Field values</strong></summary>
+
+Authoritative list: [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json) (`validate.py` loads its enums from there and applies its own checks).
+
+- `category`: `national_government` · `subnational_government` · `company` · `university` · `open_source`
+- `program_type`: `active` · `passive`
+- `channels` (at least one): `email` · `form` · `portal` · `security_txt` · `cert` · `other` · `unknown`; platform names are not valid tokens; use `portal` for platform-routed intake
+- `safe_harbor`: see [Report a new program](#report-a-new-program)
+- `recognition`: `hall_of_fame` · `thanks` · `letter` · `certificate` · `cve` · `leaderboard` · `swag` · `discretionary` · `none` · `unknown`
+- `reward`: `none` · `token` · `discretionary` · `paid` · `unknown`
+- `restriction.type` (when used): `local_only` · `students_staff` · `invite_only` · `id_required` · `permission_first` · `other`
+- Do-not-test entries: `category` ∈ `testing_prohibited`, `no_safe_harbor`, `active_incident`, `invite_only`, `vendor_default`, `closed_channel`, `policy_conflict`; plus a valid `source_url` and `last_checked` date
+
+</details>
+
+<details>
+<summary><strong>Validation details</strong></summary>
+
+The failures reviewers see most often:
+
+- `id` must match `^[a-z0-9-]+$` and be unique everywhere; `official_url` duplicates are detected after lower-casing and stripping `www.`/trailing `/`.
+- Uppercase `country_code` must match the lowercase file name (`nl.json` → `"NL"`) and exist in [`data/countries.json`](data/countries.json).
+- Platform hosts (authoritative list: [`scripts/platforms.py`](scripts/platforms.py)) are rejected in **every** URL field, in `domains[]`, and as the contact-email domain. The `portal` channel does not exempt any of these checks.
+- `official_url` can be `null` only when `contact_email` is present; a present value must be a valid `https?://` URL.
+- `recognition` needs at least one value; `languages` items match `^([A-Z]{2,3}|unknown)$`; `source` ∈ `vdp-atlas`, `diodb`, `public-bugbounty-programs`, `merged`.
+- `featured_beginner: true` only for `active` entries with `explicit` safe harbor.
+- `restriction` texts and do-not-test summaries must be non-empty in both languages; `notes` must contain `en` and `id` strings. Throughout `data/` JSON, use plain hyphens, never Unicode em-dashes.
+
+</details>
+
+<details>
+<summary><strong>Dataset export (optional)</strong></summary>
+
+`python3 scripts/export.py` writes JSON/SQLite/CSV/JSONL/`domains.txt` to `dist/` (gitignored). `--source hosted|external|all` selects platform-hosted listings or external references; the default `self-hosted` output is unchanged, and platform/external records are never exported as active targets.
+
+</details>
+
+## Fix a platform listing
+
+Please don't edit `data/platforms/*.json` here. Those listings stay synced from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). Open an issue in that repo naming the platform and program, the field that's wrong, and the platform page showing the correct value.
+
+## Technical reference
+
+- Schema: [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json)
+- Validators: [`scripts/validate.py`](scripts/validate.py) · [`scripts/validate_platforms.py`](scripts/validate_platforms.py)
+- Platform hosts: [`scripts/platforms.py`](scripts/platforms.py)
+- Countries: [`data/countries.json`](data/countries.json)

@@ -1,8 +1,17 @@
 # Montenegro
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Montenegro.md)
 
-**0 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
+**0 active VDPs/bounties** · **2 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
+
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
 
 ## National government (1)
 
@@ -11,8 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CIRT.ME / Government CIRT**](https://www.gov.me/cirt) (`kontakt@cirt.me`, EN) - Public incident form + kontakt@cirt.me; government states 170 systems security-checked in the past year; real responsiveness signal.
-
+- [CIRT.ME / Government CIRT](https://www.gov.me/cirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Companies & platforms (1)
 
 ### Passive reporting channels (1)
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**ABIIS (Asocijacija za Bezbjednost i Istraživanje Informacionih Sistema)**](https://abiis.me/) (`security@abiis.me`, SR/EN) - Montenegrin non-profit cybersecurity association in Herceg Novi. Publishes security.txt plus a trust page with a vulnerability reporting section; no safe harbor or reward is stated.
+- [ABIIS (Asocijacija za Bezbjednost i Istraživanje Informacionih Sistema)](https://abiis.me/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/me.json`](../../../data/self-hosted/me.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

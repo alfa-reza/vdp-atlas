@@ -1,8 +1,20 @@
 # Iceland
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Iceland.md)
 
-**3 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4)
+**3 active VDPs/bounties** · **2 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4)
+
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
 
 ## National government (1)
 
@@ -11,25 +23,19 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CERT-IS**](https://island.is/en/report-security-incidents-to-cert-is) (EN/IS) - Is is the fallback). Incident channel for telecom operators + ministries; no CVD policy or safe harbor. **Restriction:** report form requires Icelandic eID.
-
+- [CERT-IS](https://island.is/en/report-security-incidents-to-cert-is) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
+  - report form requires Icelandic eID
 ## Companies & platforms (4)
 
-- [**Defend Iceland / Hackpod VDP**](https://vdp.defendiceland.is/onboarding/) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
-  Per-program recognition; free VDP tier with published security policy + safe harbor template for participating Icelandic SMEs/government bodies; enumerate the program list and foreign eligibility in the portal before touching any target; avoid participating banks at first; project funding ended 21 Oct 2026; check continuation.
-
-- [**EVE Online**](https://vdp.fenris.com) · `security@ccpgames.com` · **Safe harbor:** Unknown
-  Icelandic game studio CCP Games publishes a responsible disclosure policy for EVE Online.
-
-- [**ISNIC - .is registry**](https://www.isnic.is/en/about/disclosure) · `isnic@isnic.is` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
-  Public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); passive/minimal findings only, coordinate the timeline first.
-
+- [Defend Iceland / Hackpod VDP](https://vdp.defendiceland.is/onboarding/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
+- [EVE Online](https://vdp.fenris.com)
+- [ISNIC - .is registry](https://www.isnic.is/en/about/disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 ### Passive reporting channels (1)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Íslandsbanki**](https://www.islandsbanki.is/) (`secops@islandsbanki.is`, IS/EN) - Íslandsbanki publishes an RFC 9116 security.txt with a direct SecOps mailbox (secops@islandsbanki.is), a public thanks page listing responsible disclosures, and Icelandic/English language preferences. Its BugBounty field points to the Defend Iceland platform; no own policy page with safe-harbor terms was found.
+- [Íslandsbanki](https://www.islandsbanki.is/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/is.json`](../../../data/self-hosted/is.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
