@@ -20,27 +20,8 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Board of Industrial Training / BIT](https://bit.gov.gy/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [info@bit.gov.gy](mailto:info@bit.gov.gy)
-  - Languages: EN
-  - Domains: `bit.gov.gy`
-  - Channels: email, security_txt
-  - Open to international researchers. Processes national ID numbers; extra caution, passive findings only.
-
-  </details>
-- [CIRT.GY](https://incidentreporting.cirt.gy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Languages: EN
-  - Domains: `incidentreporting.cirt.gy`
-  - Channels: portal
-  - National incident-reporting portal, form fields need live check.
-
-  </details>
+- [Board of Industrial Training / BIT](https://bit.gov.gy/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [CIRT.GY](https://incidentreporting.cirt.gy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

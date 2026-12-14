@@ -20,17 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ANSICE](https://www.ansice.td) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [contact@ansice.td](mailto:contact@ansice.td)
-  - Languages: FR/AR
-  - Domains: `ansice.td`
-  - Channels: email
-  - contact@ansice.td from official poster, verify live.
-
-  </details>
+- [ANSICE](https://www.ansice.td) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

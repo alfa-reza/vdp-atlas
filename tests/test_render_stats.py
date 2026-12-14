@@ -61,11 +61,16 @@ class TestSelfRender(unittest.TestCase):
         self.assertIn("coins.svg", out.splitlines()[0])
         self.assertIn("shield-check.svg", out.splitlines()[0])
         self.assertIn("trophy.svg", out.splitlines()[0])
-        self.assertIn("Ask permission first.", out.splitlines()[0])
+        self.assertIn("lock.svg", out.splitlines()[0])
+        # Restriction moves to its own continuation line, still fully visible.
+        self.assertEqual(out.splitlines()[1], "  - Ask permission first.")
+        self.assertNotIn("<details>", out)
+        self.assertNotIn("Additional information", out)
 
     def test_passive_marked(self):
         out = render_self_entry(self_prog(program_type="passive"), "Xland", False, "en")
         self.assertIn("inbox.svg", out.splitlines()[0])
+        self.assertIn("(passive)", out.splitlines()[0])
 
 
 class TestHostedRender(unittest.TestCase):
@@ -81,9 +86,14 @@ class TestHostedRender(unittest.TestCase):
 
     def test_stated_never_presented_as_explicit(self):
         out = render_hosted_entry(self.base())
-        self.assertIn("stated by platform", out)
-        self.assertNotIn("Safe harbor: explicit", out)
-        self.assertNotIn("unknown", out.lower().split("additional information")[0])
+        self.assertIn("shield.svg", out.splitlines()[0])
+        self.assertNotIn("shield-check.svg", out)
+        self.assertNotIn("explicit", out)
+        self.assertNotIn("unknown", out.lower())
+
+    def test_unknown_safe_harbor_shows_no_shield(self):
+        out = render_hosted_entry(self.base(safe_harbor="unknown"))
+        self.assertNotIn("shield", out)
 
     def test_closed_and_invite_visible_on_headline(self):
         self.assertIn("(closed)", render_hosted_entry(self.base(submission_state="closed")).splitlines()[0])
@@ -91,8 +101,11 @@ class TestHostedRender(unittest.TestCase):
         self.assertIn("invite-only", out.splitlines()[0])
         self.assertIn("lock.svg", out.splitlines()[0])
 
-    def test_zero_scope_is_shown(self):
-        self.assertIn("Out-of-scope assets: 0", render_hosted_entry(self.base()))
+    def test_scraper_metadata_not_shown_in_compact_list(self):
+        out = render_hosted_entry(self.base())
+        for gone in ("In-scope", "Out-of-scope", "reward_min", "USD", "Country:", "Organisation"):
+            self.assertNotIn(gone, out)
+        self.assertNotIn("<details>", out)
 
 
 class TestExternalRender(unittest.TestCase):
@@ -125,6 +138,7 @@ class TestChunkKey(unittest.TestCase):
         self.assertEqual(_chunk_key("Apple"), "a")
         self.assertEqual(_chunk_key("9lives"), "other")
         self.assertEqual(_chunk_key("Ångström"), "other")
+        self.assertEqual(_chunk_key("  Apple"), "a")
 
 
 class TestIconsAndLegend(unittest.TestCase):
@@ -161,11 +175,14 @@ class TestIconsAndLegend(unittest.TestCase):
                                       "submission_state": "open"}])
         self.assertEqual(hosted, set())
 
-    def test_detail_urls_are_descriptive_links_not_bare_long_urls(self):
-        p = self_prog(policy_url="https://example.com/a/very/long/policy/url/path")
+    def test_no_per_entry_detail_metadata_in_compact_list(self):
+        p = self_prog(policy_url="https://example.com/a/very/long/policy/url/path",
+                      contact_email="sec@example.com", languages=["EN"], domains=["example.com"])
         out = render_self_entry(p, "Xland", False, "en")
-        self.assertIn("- [Policy](https://example.com/a/very/long/policy/url/path)", out)
-        self.assertNotIn("- Policy: https://", out)
+        self.assertNotIn("very/long/policy", out)
+        self.assertNotIn("sec@example.com", out)
+        self.assertNotIn("<details>", out)
+        self.assertEqual(out, "- [Example Co](https://example.com/security)")
 
 
 class TestAlphaNav(unittest.TestCase):
@@ -182,7 +199,7 @@ class TestAlphaNav(unittest.TestCase):
 
 
 class TestReadmeStructure(unittest.TestCase):
-    def test_active_and_passive_only_countries_split_and_dataset_anchor_first(self):
+    def test_short_landing_page_and_dataset_anchor_first(self):
         import tempfile
         import build as build_mod
         countries = [
@@ -200,33 +217,91 @@ class TestReadmeStructure(unittest.TestCase):
             build_mod.build_readmes(root, progs, countries, [], [])
             en = (root / "README.md").read_text()
             id_ = (root / "README-id.md").read_text()
-        # Split lists with dynamic counts.
-        self.assertIn("Countries with active programs (1)", en)
-        self.assertIn("Passive-only countries (1): reporting contacts only", en)
-        self.assertIn("Negara hanya kontak pasif (1)", id_)
+        # Badge shows total raw records (3 synthetic records, no platform docs).
+        self.assertIn("records-3-", en)
+        # Country/platform lists moved to index pages; no recommendations.
+        self.assertIn("](directory/self-hosted/en/README.md)", en)
+        self.assertIn("](directory/self-hosted/id/README.md)", id_)
+        self.assertIn("](directory/platforms/README.md)", en)
+        for gone in ("Top hubs", "Beginner-friendly", "Program Ramah Pemula", "Icon legend", "Legenda ikon",
+                     "Countries with active programs ("):
+            self.assertNotIn(gone, en)
+            self.assertNotIn(gone, id_)
         # #dataset anchor precedes its heading (lands at section start).
         self.assertLess(en.index('<a id="dataset">'), en.index("## Dataset & Statistics"))
         self.assertLess(id_.index('<a id="dataset">'), id_.index("## Dataset & Statistik"))
-        # No details-inside-details nesting between Browse and Dataset sections.
-        browse = en.split("## Browse Directory")[1].split('<a id="dataset">')[0]
-        self.assertNotIn("<details>\n<summary><strong>Self-hosted", browse)
+        # Landing page carries no program-list icons.
+        self.assertNotIn("assets/icons", en)
+        self.assertNotIn("<details>", en.split("## Browse Directory")[1].split('<a id="dataset">')[0])
 
-    def test_country_page_language_switch_and_filtered_legend(self):
+    def test_country_pages_and_indexes(self):
         import tempfile
         import build as build_mod
         countries = [
             {"country_code": "AA", "name_en": "Zululand", "name_id": "Aardvarkia", "slug": "Zululand"},
+            {"country_code": "BB", "name_en": "Passivia", "name_id": "Passivia", "slug": "Passivia"},
         ]
-        progs = [self_prog(country_code="AA", safe_harbor="explicit", reward="paid")]
+        progs = [
+            self_prog(country_code="AA", safe_harbor="explicit", reward="paid"),
+            self_prog(country_code="BB", program_type="passive", name="Passive Only Co"),
+        ]
         with tempfile.TemporaryDirectory() as td:
             root = pathlib.Path(td)
             build_mod.build_directory(root, progs, countries, [])
             en = (root / "directory" / "self-hosted" / "en" / "Zululand.md").read_text()
             id_ = (root / "directory" / "self-hosted" / "id" / "Zululand.md").read_text()
+            en_idx = (root / "directory" / "self-hosted" / "en" / "README.md").read_text()
+            id_idx = (root / "directory" / "self-hosted" / "id" / "README.md").read_text()
         self.assertIn("[Bahasa Indonesia](../id/Zululand.md)", en)
         self.assertIn("[English](../en/Zululand.md)", id_)
         self.assertIn("shield-check.svg", en)  # used on this page
         self.assertNotIn("trophy.svg", en.split("## Companies")[0])  # not used here
+        # Compact pages: no per-entry detail folds anywhere.
+        self.assertNotIn("Additional information", en)
+        self.assertNotIn("Informasi tambahan", id_)
+        # Country indexes split active vs passive-only, localized names.
+        self.assertIn("Countries with active programs (1)", en_idx)
+        self.assertIn("Passive-only countries (1): reporting contacts only", en_idx)
+        self.assertIn("[Zululand](Zululand.md) | 1 | 0 |", en_idx)
+        self.assertIn("[Passivia](Passivia.md) | 1 |", en_idx)
+        self.assertIn("Negara dengan program aktif (1)", id_idx)
+        self.assertIn("[Aardvarkia](Zululand.md) | 1 | 0 |", id_idx)
+
+
+class TestHostedSplit(unittest.TestCase):
+    def test_large_hosted_dataset_splits_and_small_one_does_not(self):
+        import json
+        import tempfile
+        import build_platforms as bp_mod
+        letters = "ABC"
+        big = [{"name": f"{letters[i % 3]} Proj {i:04d}", "program_url": "https://h.example/x",
+                "offers_bounties": False, "safe_harbor": "unknown", "submission_state": "open"} for i in range(1005)]
+        small = [{"name": "Tiny Co", "program_url": "https://h.example/t", "offers_bounties": True,
+                  "safe_harbor": "stated", "submission_state": "paused"}]
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            plat = root / "data" / "platforms"
+            plat.mkdir(parents=True)
+            (plat / "bugcrowd.json").write_text(json.dumps({"synced_at": "2026-01-01", "programs": big}))
+            (plat / "tinyplatform.json").write_text(json.dumps({"synced_at": "2026-01-01", "programs": small}))
+            bp_mod.build_platforms(root)
+            out = root / "directory" / "platforms"
+            index = (out / "bugcrowd.md").read_text()
+            chunk_files = sorted(out.glob("bugcrowd-*.md"))
+            total_bullets = sum(
+                sum(1 for ln in f.read_text().splitlines() if ln.startswith("- ["))
+                for f in chunk_files
+            )
+            tiny_text = (out / "tinyplatform.md").read_text()
+            tiny_chunks = list(out.glob("tinyplatform-*.md"))
+        # Legacy URL is now an index; every record survives in chunks.
+        self.assertIn("bugcrowd-a.md", index)
+        self.assertEqual([f.name for f in chunk_files], ["bugcrowd-a.md", "bugcrowd-b.md", "bugcrowd-c.md"])
+        self.assertEqual(total_bullets, 1005)
+        # Small dataset: single page, no split files, compact entry.
+        self.assertEqual(tiny_chunks, [])
+        self.assertIn("(paused)", tiny_text)
+        self.assertNotIn("Additional information", tiny_text)
 
 
 if __name__ == "__main__":

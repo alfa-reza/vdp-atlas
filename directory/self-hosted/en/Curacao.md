@@ -20,16 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CARICERT](https://www.caricert.cw/caricert-profile/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Languages: EN
-  - Domains: `caricert.cw`
-  - Channels: form
-  - RFC 2350 profile, reporting email hidden behind contact form.
-
-  </details>
+- [CARICERT](https://www.caricert.cw/caricert-profile/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

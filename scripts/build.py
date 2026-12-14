@@ -203,7 +203,6 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     for p in active_items:
                         maybe_anchor(p)
                         out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
-                        out.append("")
                     if passive_items:
                         sub = (f"### Passive reporting channels ({fmt_num(len(passive_items), lang)})" if lang == "en"
                                else f"### Kontak pelaporan pasif ({fmt_num(len(passive_items), lang)})")
@@ -214,63 +213,95 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                         for p in passive_items:
                             maybe_anchor(p)
                             out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
-                        out.append("")
 
             (dir_root / "self-hosted" / lang / f"{c['slug']}.md").write_text("\n".join(out).rstrip() + notice, encoding="utf-8")
 
+    build_country_indexes(dir_root, programs, countries)
 
-def _country_bullet(c: dict, stats: dict, lang: str) -> str:
-    cc = c["country_code"]
-    name_key = "name_id" if lang == "id" else "name_en"
-    active = stats["by_country_active"].get(cc, 0)
-    passive = stats["by_country_passive"].get(cc, 0)
-    bits = []
-    if active:
-        bits.append(f"{fmt_num(active, lang)} {'aktif' if lang=='id' else 'active'}")
-    if passive:
-        bits.append(f"{fmt_num(passive, lang)} {'pasif' if lang=='id' else 'passive'}")
-    suffix = f" · {' · '.join(bits)}" if bits else ""
-    return f"- [{esc_text(c[name_key])}](directory/self-hosted/{lang}/{c['slug']}.md){suffix}"
+
+def build_country_indexes(dir_root: pathlib.Path, programs: list, countries: list) -> None:
+    """Per-language country index pages (tables: counts are compared here).
+
+    Countries with at least one active program and passive-only countries
+    are listed separately, each sorted by the localized country name.
+    """
+    active_counts: defaultdict = defaultdict(int)
+    passive_counts: defaultdict = defaultdict(int)
+    for p in programs:
+        if p["program_type"] == "passive":
+            passive_counts[p["country_code"]] += 1
+        else:
+            active_counts[p["country_code"]] += 1
+
+    for lang, other in (("en", "id"), ("id", "en")):
+        is_id = lang == "id"
+        name_key = "name_id" if is_id else "name_en"
+        active_cs = sorted(
+            (c for c in countries if c["country_code"] != "GLOBAL" and active_counts[c["country_code"]] > 0),
+            key=lambda c: c[name_key].lower(),
+        )
+        passive_cs = sorted(
+            (c for c in countries if c["country_code"] != "GLOBAL"
+             and active_counts[c["country_code"]] == 0 and passive_counts[c["country_code"]] > 0),
+            key=lambda c: c[name_key].lower(),
+        )
+        home = "../../../README-id.md#browse-directory" if is_id else "../../../README.md#browse-directory"
+        guide = "../../../GUIDE-id.md" if is_id else "../../../GUIDE.md"
+        other_lbl = "English" if is_id else "Bahasa Indonesia"
+        lines = [
+            "# " + ("Program self-hosted per negara" if is_id else "Self-hosted programs by country"),
+            "",
+            f"[{'Kembali ke Beranda' if is_id else 'Back to Home'}]({home}) · "
+            f"[{'Panduan' if is_id else 'Guide'}]({guide}) · [{other_lbl}](../{other}/README.md)",
+            "",
+            f"- [{('Program Global & Lintas Negara' if is_id else 'Global & Multi-Country Programs')}](global.md)"
+            f" · {fmt_num(active_counts['GLOBAL'], lang)} {'aktif' if is_id else 'active'}"
+            f" · {fmt_num(passive_counts['GLOBAL'], lang)} {'pasif' if is_id else 'passive'}",
+            "",
+            "## " + (f"Negara dengan program aktif ({fmt_num(len(active_cs), lang)})" if is_id
+                      else f"Countries with active programs ({fmt_num(len(active_cs), lang)})"),
+            "",
+            "| " + ("Negara" if is_id else "Country") + " | " + ("Aktif" if is_id else "Active") + " | " + ("Pasif" if is_id else "Passive") + " |",
+            "|---|---:|---:|",
+        ]
+        for c in active_cs:
+            lines.append(
+                f"| [{esc_text(c[name_key])}]({c['slug']}.md) | {fmt_num(active_counts[c['country_code']], lang)} | {fmt_num(passive_counts[c['country_code']], lang)} |"
+            )
+        lines.extend([
+            "",
+            "## " + (f"Negara hanya kontak pasif ({fmt_num(len(passive_cs), lang)}): hanya kontak pelaporan"
+                     if is_id else f"Passive-only countries ({fmt_num(len(passive_cs), lang)}): reporting contacts only"),
+            "",
+            ("*Kontak ini hanya untuk pelaporan temuan yang terlihat secara pasif; bukan izin pengujian aktif.*"
+             if is_id else
+             "*Contact details for reporting passively observed issues only; never authorization for active testing.*"),
+            "",
+            "| " + ("Negara" if is_id else "Country") + " | " + ("Kontak pasif" if is_id else "Passive reporting") + " |",
+            "|---|---:|",
+        ])
+        for c in passive_cs:
+            lines.append(
+                f"| [{esc_text(c[name_key])}]({c['slug']}.md) | {fmt_num(passive_counts[c['country_code']], lang)} |"
+            )
+        notice = ("\n\n---\n*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n"
+                  if is_id else
+                  "\n\n---\n*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*\n")
+        (dir_root / "self-hosted" / lang / "README.md").write_text("\n".join(lines).rstrip() + notice, encoding="utf-8")
 
 
 def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list, platform_docs: list | None = None) -> None:
     if platform_docs is None:
         platform_docs = load_platform_docs(root)
     stats = compute_stats(programs, platform_docs, countries)
-    cmap = {c["country_code"]: c for c in countries}
     latest_sync = stats["latest_platform_sync"]
 
-    featured = sorted(
-        [p for p in programs if p.get("featured_beginner")],
-        key=lambda x: clean_display_name(x["name"], cmap[x["country_code"]]["name_en"], x["country_code"] == "GLOBAL").lower(),
-    )
-    def _loc_name(c: dict, lang_code: str) -> str:
-        return (c.get("name_id") or c.get("name_en", "")) if lang_code == "id" else c.get("name_en", "")
-
-    def _split_countries(lang_code: str):
-        """(countries with >=1 active program, passive-only countries),
-        each sorted by the localized country name used on that page."""
-        active_cs, passive_cs = [], []
-        for c in countries:
-            if c["country_code"] == "GLOBAL":
-                continue
-            a = stats["by_country_active"].get(c["country_code"], 0)
-            p_ = stats["by_country_passive"].get(c["country_code"], 0)
-            if a > 0:
-                active_cs.append(c)
-            elif p_ > 0:
-                passive_cs.append(c)
-        key = lambda c: _loc_name(c, lang_code).lower()  # noqa: E731
-        return sorted(active_cs, key=key), sorted(passive_cs, key=key)
-
-    countries_with = [c for c in countries if stats["by_country_active"].get(c["country_code"], 0) + stats["by_country_passive"].get(c["country_code"], 0) > 0]
-    top_hubs = [c for c in sorted(countries_with, key=lambda c: (-stats["by_country_active"].get(c["country_code"], 0), _loc_name(c, "en").lower())) if c["country_code"] != "GLOBAL"][:5]
-    global_c = cmap.get("GLOBAL")
+    active_country_count = sum(1 for c in countries if c["country_code"] != "GLOBAL" and stats["by_country_active"].get(c["country_code"], 0) > 0)
+    passive_country_count = sum(1 for c in countries if c["country_code"] != "GLOBAL" and stats["by_country_active"].get(c["country_code"], 0) == 0 and stats["by_country_passive"].get(c["country_code"], 0) > 0)
 
     for lang in ("en", "id"):
         is_id = lang == "id"
         n = lambda v: fmt_num(v, lang)  # noqa: E731
-        main_entries = stats["main_entries"]
 
         def T(en: str, id_: str) -> str:
             return id_ if is_id else en
@@ -287,7 +318,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             "",
             "**English** · [Bahasa Indonesia](README-id.md)" if not is_id else "[English](README.md) · **Bahasa Indonesia**",
             "",
-            f"![Entries](https://img.shields.io/badge/entries-{main_entries}-2563eb) "
+            f"![Records](https://img.shields.io/badge/records-{stats['total_raw_records']}-2563eb) "
             f"![Countries](https://img.shields.io/badge/countries-{stats['num_countries']}-2563eb) "
             f"![Platforms](https://img.shields.io/badge/platforms-{stats['hosted_platform_count']}-7c3aed) {CIRCLECI_BADGE}",
             "",
@@ -302,106 +333,53 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             f"[{'Contributing' if not is_id else 'Kontribusi'}](CONTRIBUTING.md) · "
             f"[{'Dataset' if not is_id else 'Dataset'}](#dataset)",
             "",
-            legend(lang, ""),
-            "",
             '<a id="browse-directory"></a>',
             "",
             "## " + T("Browse Directory", "Jelajahi Direktori"),
             "",
         ]
 
-        # --- Self-hosted: visible heading, country lists collapsed once ---
-        active_countries, passive_only_countries = _split_countries(lang)
+        # --- Short landing-page navigation; lists live on index pages ---
+        by_state = stats["hosted_by_state"]
+        state_bits = " \u00b7 ".join(
+            f"{k.replace('_', '-')} {n(by_state[k])}" for k in ("open", "paused", "closed", "invite_only", "unknown") if by_state.get(k)
+        )
         lines.extend([
             "### " + T(f"Self-hosted Programs ({n(stats['self_total'])})", f"Program Self-hosted ({n(stats['self_total'])})"),
             "",
             f"- [{T('Global & Multi-Country Programs', 'Program Global & Lintas Negara')}](directory/self-hosted/{lang}/global.md)"
-            f" · {n(stats['by_country_active'].get('GLOBAL', 0))} {T('active', 'aktif')} · {n(stats['by_country_passive'].get('GLOBAL', 0))} {T('passive', 'pasif')}",
+            f" \u00b7 {n(stats['by_country_active'].get('GLOBAL', 0))} {T('active', 'aktif')} \u00b7 {n(stats['by_country_passive'].get('GLOBAL', 0))} {T('passive', 'pasif')}",
+            f"- [{T('Browse by Country Index', 'Indeks Negara')}](directory/self-hosted/{lang}/README.md)"
+            f" \u00b7 {n(active_country_count)} {T('countries with active programs', 'negara dengan program aktif')} \u00b7 {n(passive_country_count)} {T('passive-only countries (reporting only)', 'negara hanya kontak pasif (hanya pelaporan)')}",
             "",
-            T("**Top hubs:** ", "**Sorotan:** ") + " · ".join(
-                f"[{esc_text(_loc_name(c, lang))}](directory/self-hosted/{lang}/{c['slug']}.md)"
-                for c in top_hubs if c["country_code"] != "GLOBAL"
-            ),
+            T(f"Passive reporting channels ({n(stats['self_passive'])} of the self-hosted total) are reporting-only contacts: **no testing authorization**.",
+              f"Kontak pelaporan pasif ({n(stats['self_passive'])} dari total self-hosted) hanya untuk pelaporan: **tanpa izin pengujian**."),
             "",
-            f"{icon('inbox', lang)} " + T(
-                f"Passive reporting channels ({n(stats['self_passive'])} of the self-hosted total) are reporting-only contacts: **no testing authorization**. Countries whose only entries are passive channels are listed separately below.",
-                f"Kontak pelaporan pasif ({n(stats['self_passive'])} dari total self-hosted) hanya untuk pelaporan: **tanpa izin pengujian**. Negara yang seluruh entrinya kontak pasif dicantumkan terpisah di bawah.",
-            ),
-            "",
-        ])
-        lines.extend(_details(
-            T(f"Countries with active programs ({n(len(active_countries))})", f"Negara dengan program aktif ({n(len(active_countries))})"),
-            [_country_bullet(c, stats, lang) for c in active_countries],
-        ))
-        lines.extend(_details(
-            T(f"Passive-only countries ({n(len(passive_only_countries))}): reporting contacts only", f"Negara hanya kontak pasif ({n(len(passive_only_countries))}): hanya kontak pelaporan"),
-            [_country_bullet(c, stats, lang) for c in passive_only_countries],
-        ))
-        lines.append("")
-
-        # --- Platform-hosted ---
-        plat_body: list[str] = [
-            "> " + T(
-                "Automated scraper listings from third-party platforms, unverified by VDP Atlas, and **not** counted as hand-verified self-hosted programs. Counts below are records, not unique organisations.",
-                "Daftar hasil scraping otomatis dari platform pihak ketiga, belum diverifikasi VDP Atlas, dan **tidak** dihitung sebagai program self-hosted terverifikasi. Angka di bawah adalah jumlah record, bukan organisasi unik.",
-            ),
-            "",
-        ]
-        by_state = stats["hosted_by_state"]
-        state_bits = " · ".join(
-            f"{k.replace('_', '-')} {n(by_state[k])}" for k in ("open", "paused", "closed", "invite_only", "unknown") if by_state.get(k)
-        )
-        if state_bits:
-            plat_body.extend([f"**{T('Submission state', 'Status pengajuan')}**: {state_bits}", ""])
-        for doc in sorted([d for d in platform_docs if d["kind"] == "hosted"], key=lambda d: -len(d["entries"])):
-            plat_body.append(f"- [{esc_text(doc['name'])}](directory/platforms/{doc['stem']}.md) · {n(len(doc['entries']))}")
-        if stats["hosted_safe_harbor_stated"] or stats["hosted_safe_harbor_partial"]:
-            plat_body.append("")
-            plat_body.append(T(
-                f"{icon('shield')} on platform pages means safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) or *partial* ({n(stats['hosted_safe_harbor_partial'])}) by the platform listing; never upgraded here to verified “explicit”.",
-                f"{icon('shield', 'id')} di halaman platform berarti safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) atau *partial* ({n(stats['hosted_safe_harbor_partial'])}) menurut listing platform; tidak pernah dinaikkan di sini menjadi “explicit” terverifikasi.",
-            ))
-        lines.extend([
             "### " + T(f"Platform-hosted Programs ({n(stats['hosted_total'])})", f"Program Platform-hosted ({n(stats['hosted_total'])})"),
             "",
-            *plat_body,
+            "> " + T(
+                "Automated scraper listings from third-party platforms, unverified by VDP Atlas, and **not** counted as hand-verified self-hosted programs. Counts are records, not unique organisations.",
+                "Daftar hasil scraping otomatis dari platform pihak ketiga, belum diverifikasi VDP Atlas, dan **tidak** dihitung sebagai program self-hosted terverifikasi. Angka adalah jumlah record, bukan organisasi unik.",
+            ),
             "",
         ])
-
-        # --- External directories ---
-        ext_body = [
+        if state_bits:
+            lines.append(f"**{T('Submission state', 'Status pengajuan')}**: {state_bits}")
+            lines.append("")
+        lines.extend([
+            f"- [{T('Platform Index', 'Indeks Platform')}](directory/platforms/README.md) \u00b7 {n(stats['hosted_platform_count'])} {T('platforms', 'platform')}",
+            "",
+            "### " + T(f"External Directories ({n(stats['external_total'])})", f"Direktori Eksternal ({n(stats['external_total'])})"),
+            "",
             "> [!WARNING]",
             "> " + T(
                 "External references are **not hosted programs**, have **not been verified by VDP Atlas**, and are **not counted as active VDPs**. They may duplicate self-hosted records.",
                 "Referensi eksternal **bukan** program yang dihosting platform, **belum** diverifikasi VDP Atlas, dan **tidak** dihitung sebagai VDP aktif. Dapat menumpuk dengan record self-hosted.",
             ),
             "",
-        ]
-        for doc in [d for d in platform_docs if d["kind"] == "external"]:
-            ext_body.append(f"- [{esc_text(doc['name'])}](directory/platforms/{doc['stem']}.md) · {n(len(doc['entries']))} {T('references', 'referensi')}"
-                            + (f" · {T('synced', 'sinkron')} `{doc['synced_at']}`" if doc.get("synced_at") else ""))
-        lines.extend([
-            "### " + T(f"External Directories ({n(stats['external_total'])})", f"Direktori Eksternal ({n(stats['external_total'])})"),
-            "",
-            *ext_body,
+            f"- [{T('External References Index', 'Indeks Referensi Eksternal')}](directory/platforms/README.md#external-directories-unverified-references) \u00b7 {n(stats['external_total'])} {T('references', 'referensi')}",
             "",
         ])
-
-        # --- Beginner-friendly ---
-        beg_body = [
-            T(f"Programs with explicit written safe harbor, live-reviewed terms, and verified public recognition ({n(len(featured))}).",
-              f"Program dengan safe harbor tertulis eksplisit, ketentuan yang telah diperiksa langsung, dan apresiasi publik terverifikasi ({n(len(featured))})."),
-            "",
-        ]
-        for p in featured:
-            cc = p["country_code"]
-            cname = cmap[cc]["name_id"] if (is_id and cc != "GLOBAL") else cmap[cc]["name_en"]
-            first_line = render_self_entry(p, cmap[cc]["name_en"], cc == "GLOBAL", lang).splitlines()[0]
-            beg_body.append(f"{first_line} · [{esc_text(cname)}](directory/self-hosted/{lang}/{cmap[cc]['slug']}.md)")
-        lines.extend(_details(
-            T(f"Beginner-friendly Programs ({n(len(featured))})", f"Program Ramah Pemula ({n(len(featured))})"),
-            beg_body,
-        ))
 
         # --- Dataset & Statistics ---
         def row(label_en: str, label_id: str, value: int) -> str:
@@ -459,8 +437,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             "",
             "> [!CAUTION]",
             "> " + T(
-                f"Listed here does not mean authorized to test. Read the live official policy, stay in scope, and stop if in doubt. Passive channels ({icon('inbox')}) and external references are reporting/discovery aids only.",
-                f"Tercantum di sini bukan berarti diizinkan untuk menguji. Baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu. Kanal pasif ({icon('inbox', 'id')}) dan referensi eksternal hanya alat pelaporan/penemuan.",
+                f"Listed here does not mean authorized to test. Read the live official policy, stay in scope, and stop if in doubt. Passive channels and external references are reporting/discovery aids only.",
+                f"Tercantum di sini bukan berarti diizinkan untuk menguji. Baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu. Kanal pasif dan referensi eksternal hanya alat pelaporan/penemuan.",
             ),
             "",
             "## " + T("License", "Lisensi"),

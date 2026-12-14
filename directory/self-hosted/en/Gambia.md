@@ -20,16 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [gmCSIRT](https://gmcsirt.gm/report-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Languages: EN
-  - Domains: `gmcsirt.gm`
-  - Channels: form
-  - National CVD coordination channel, FIRST member since Nov 2026; report-vulnerability page requires direct browser verification.
-
-  </details>
+- [gmCSIRT](https://gmcsirt.gm/report-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

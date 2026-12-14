@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Builder for platform pages (directory/platforms/), using the shared renderer.
 
-Hosted listings and external references stay separate. Very large external
-datasets are split alphabetically: the legacy page (e.g.
-``hackerone-external.md``) becomes an index linking to ``<stem>-<letter>.md``
-chunks, so old links keep working and no record is lost.
+Hosted listings and external references stay separate. Any platform
+dataset over SPLIT_THRESHOLD records is split alphabetically: the legacy
+page (e.g. ``hackerone-external.md``) becomes an index linking to
+``<stem>-<letter>.md`` chunks, so old links keep working and no record is
+lost. Smaller pages are never split.
 """
 import pathlib
 import string
@@ -28,7 +29,7 @@ SPLIT_THRESHOLD = 1000
 
 
 def _chunk_key(name: str) -> str:
-    ch = (name or "#")[0].upper()
+    ch = ((name or "").strip()[:1] or "#").upper()
     return ch.lower() if ch in string.ascii_uppercase else "other"
 
 
@@ -41,16 +42,20 @@ def _footer(base: str) -> list[str]:
     ]
 
 
-def _render_hosted_page(name: str, entries: list, synced_at: str) -> list[str]:
+def _render_hosted_page(name: str, entries: list, synced_at: str, index_stem: str | None = None) -> list[str]:
+    nav = "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)"
+    if index_stem:
+        nav += f" · [All letters]({index_stem}.md)"
     lines = [
         f"# {name} programs",
         "",
-        "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
+        nav,
         "",
         f"> [!NOTE]\n> **{fmt_num(len(entries))} public programs** synced from {esc_text(name)} (last synced `{synced_at}`). "
         "Entries are automated scraper listings for initial discovery only; verify live scope, rewards, "
         "eligibility, and safe harbor directly on the platform before testing. Hosted listings are not "
-        "counted as hand-verified self-hosted programs.",
+        "counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor "
+        "icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.",
         "",
     ]
     # Legend lists only icons this page's entries actually use.
@@ -113,6 +118,51 @@ def _render_external_index(name: str, chunks: list[tuple[str, int]], total: int,
     return lines
 
 
+def _render_hosted_index(name: str, chunks: list[tuple[str, int]], total: int, synced_at: str, stem: str = "") -> list[str]:
+    lines = [
+        f"# {name} programs",
+        "",
+        "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
+        "",
+        f"> [!NOTE]\n> **{fmt_num(total)} public programs** synced from {esc_text(name)} (last synced `{synced_at}`), split alphabetically "
+        "to keep each page readable. Entries are automated scraper listings, unverified by VDP Atlas, and not "
+        "counted as hand-verified self-hosted programs.",
+        "",
+    ]
+    for key, count in chunks:
+        lines.append(f"- [{key.upper()}]({stem}-{key}.md) ({fmt_num(count)})")
+    return lines
+
+
+def _split_chunks(entries: list) -> list[tuple[str, list]]:
+    """Alphabetical chunks (deterministic names, 'other' last).
+
+    Chunk file names depend only on entry initials, so a routine scraper
+    sync does not rename pages unless a letter appears/disappears entirely.
+    """
+    chunks: dict[str, list] = {}
+    for e in entries:
+        chunks.setdefault(_chunk_key(e.get("name", "")), []).append(e)
+    return [
+        (key, sorted(chunks[key], key=lambda e: str(e.get("name", "")).strip().lower()))
+        for key in sorted(chunks, key=lambda k: (k == "other", k))
+    ]
+
+
+def _write_split(out_dir, stem: str, entries: list, active_stems: set, make_page, make_index) -> None:
+    """Write chunk pages plus the legacy stem page as their index."""
+    chunk_rows = []
+    for key, chunk_entries in _split_chunks(entries):
+        chunk_rows.append((key, len(chunk_entries)))
+        lines = make_page(key, chunk_entries)
+        lines.extend(_footer("../../"))
+        (out_dir / f"{stem}-{key}.md").write_text("\n".join(lines), encoding="utf-8")
+        active_stems.add(f"{stem}-{key}")
+    lines = make_index(chunk_rows, len(entries))
+    lines.extend(_footer("../../"))
+    (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
+
+
 def build_platforms(root: pathlib.Path) -> int:
     out_dir = root / "directory" / "platforms"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -134,33 +184,35 @@ def build_platforms(root: pathlib.Path) -> int:
         for old_chunk in out_dir.glob(f"{stem}-*.md"):
             old_chunk.unlink()
 
+        # Pages over SPLIT_THRESHOLD records are split alphabetically into
+        # deterministic chunk files; the legacy stem page becomes the index
+        # so existing URLs keep working. Small pages are never split.
         if doc["kind"] == "external":
             external_rows.append(f"| [{esc_text(name)}]({stem}.md) | {fmt_num(len(entries))} | `{synced_at}` |")
             if len(entries) > SPLIT_THRESHOLD:
-                chunks: dict[str, list] = {}
-                for e in entries:
-                    chunks.setdefault(_chunk_key(e.get("name", "")), []).append(e)
-                chunk_rows = []
-                for key in sorted(chunks, key=lambda k: (k == "other", k)):
-                    chunk_entries = chunks[key]
-                    chunk_rows.append((key, len(chunk_entries)))
-                    lines = _render_external_page(name, chunk_entries, synced_at, index_stem=stem)
-                    lines[0] = f"# {name}: {key.upper()} ({fmt_num(len(chunk_entries))})"
-                    lines.extend(_footer("../../"))
-                    (out_dir / f"{stem}-{key}.md").write_text("\n".join(lines), encoding="utf-8")
-                    active_stems.add(f"{stem}-{key}")
-                lines = _render_external_index(name, chunk_rows, len(entries), synced_at, stem)
-                lines.extend(_footer("../../"))
-                (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
+                def make_external_page(key, chunk_entries, _name=name, _stem=stem, _synced=synced_at):
+                    lines = _render_external_page(_name, chunk_entries, _synced, index_stem=_stem)
+                    lines[0] = f"# {_name}: {key.upper()} ({fmt_num(len(chunk_entries))})"
+                    return lines
+                _write_split(out_dir, stem, entries, active_stems, make_external_page,
+                             lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_external_index(_n, rows, total, _s, _stem))
             else:
                 lines = _render_external_page(name, entries, synced_at)
                 lines.extend(_footer("../../"))
                 (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
         else:
             hosted_rows.append(f"| [{esc_text(name)}]({stem}.md) | {fmt_num(len(entries))} | `{synced_at}` |")
-            lines = _render_hosted_page(name, entries, synced_at)
-            lines.extend(_footer("../../"))
-            (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
+            if len(entries) > SPLIT_THRESHOLD:
+                def make_hosted_page(key, chunk_entries, _name=name, _stem=stem, _synced=synced_at):
+                    lines = _render_hosted_page(_name, chunk_entries, _synced, index_stem=_stem)
+                    lines[0] = f"# {_name} programs: {key.upper()} ({fmt_num(len(chunk_entries))})"
+                    return lines
+                _write_split(out_dir, stem, entries, active_stems, make_hosted_page,
+                             lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_hosted_index(_n, rows, total, _s, _stem))
+            else:
+                lines = _render_hosted_page(name, entries, synced_at)
+                lines.extend(_footer("../../"))
+                (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
 
     for old_md in out_dir.glob("*.md"):
         if old_md.name != "README.md" and old_md.stem not in active_stems:

@@ -20,16 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-PY](https://www.cert.gov.py/rfc-2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Languages: ES
-  - Domains: `cert.gov.py`
-  - Open to international researchers. Incident-management service explicitly open to anyone incl. foreign organizations reporting incidents on Paraguay's digital ecosystem.
-
-  </details>
-
+- [CERT-PY](https://www.cert.gov.py/rfc-2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Companies & platforms (2)
 
 ### Passive reporting channels (2)
@@ -37,28 +28,8 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [INFODOC](https://infodoc.com.py/seguridad) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Languages: ES
-  - Domains: `infodoc.com.py`
-  - Channels: portal
-  - Permission-first: report invitation only, no safe harbor/HoF/SLA promised.
-
-  </details>
-- [Nova Labs](https://www.novalabs.com.py/confianza/divulgacion-vulnerabilidades) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [contacto@novalabs.com.py](mailto:contacto@novalabs.com.py)
-  - [security.txt](https://www.novalabs.com.py/.well-known/security.txt)
-  - Languages: ES/EN
-  - Domains: `novalabs.com.py`
-  - Channels: email, security_txt
-  - Paraguayan AI and software company in Asuncion. Publishes a good-faith vulnerability reporting channel with an RFC 9116 security.txt. The page states it is neither a reward program nor an authorization to access information or systems, so there is no safe-harbor grant.
-
-  </details>
+- [INFODOC](https://infodoc.com.py/seguridad) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Nova Labs](https://www.novalabs.com.py/confianza/divulgacion-vulnerabilidades) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

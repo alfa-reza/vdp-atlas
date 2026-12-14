@@ -20,17 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT Tonga](https://www.cert.gov.to) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [report@cert.gov.to](mailto:report@cert.gov.to)
-  - Languages: EN
-  - Domains: `cert.gov.to`
-  - Channels: email
-  - Mandate includes application/hardware vulnerabilities.
-
-  </details>
+- [CERT Tonga](https://www.cert.gov.to) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

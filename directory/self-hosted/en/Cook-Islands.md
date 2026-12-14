@@ -20,18 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Cook Islands Office of the Prime Minister - ICT Division](https://www.pmoffice.gov.ck/our-work/ict/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [pmoffice@cookislands.gov.ck](mailto:pmoffice@cookislands.gov.ck)
-  - [Policy](https://www.pmoffice.gov.ck/our-work/national-security/)
-  - Languages: EN
-  - Domains: `pmoffice.gov.ck`
-  - Channels: email
-  - The ICT Division of the Office of the Prime Minister provides security oversight of government IT infrastructure. No dedicated security-reporting address is published; the office contact is pmoffice@cookislands.gov.ck. The National Security page publishes the Cook Islands Cyber Security Policy 2024.
-
-  </details>
+- [Cook Islands Office of the Prime Minister - ICT Division](https://www.pmoffice.gov.ck/our-work/ict/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

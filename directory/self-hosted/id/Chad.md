@@ -20,17 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ANSICE](https://www.ansice.td) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Kontak: [contact@ansice.td](mailto:contact@ansice.td)
-  - Bahasa: FR/AR
-  - Domain: `ansice.td`
-  - Kanal: email
-  - contact@ansice.td dari poster resmi, verifikasi live.
-
-  </details>
+- [ANSICE](https://www.ansice.td) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

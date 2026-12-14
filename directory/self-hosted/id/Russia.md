@@ -16,15 +16,6 @@
 ## Perusahaan & platform (1)
 
 - [Wamba](http://corp.wamba.com/en/developer/security/#form) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Imbalan: Bounty berbayar
-  - Domain: `corp.wamba.com`
-  - Kanal: form
-  - Platform kencan lintas negara dengan formulir pengungkapan keamanan untuk pengembang.
-
-  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

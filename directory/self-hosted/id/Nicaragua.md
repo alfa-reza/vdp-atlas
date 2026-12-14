@@ -20,18 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [MIFIC (Ministerio de Fomento, Industria y Comercio)](https://mific.gob.ni) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Kontak: [informatica@mific.gob.ni](mailto:informatica@mific.gob.ni)
-  - [security.txt](https://mific.gob.ni/.well-known/security.txt)
-  - Bahasa: ES/EN
-  - Domain: `mific.gob.ni`
-  - Kanal: security_txt, email
-  - Kementerian pemerintah Nikaragua yang menerbitkan security.txt RFC 9116 dengan kontak keamanan langsung (email dan telepon). Tidak ada kebijakan pengungkapan atau pernyataan safe harbor yang dipublikasikan.
-
-  </details>
+- [MIFIC (Ministerio de Fomento, Industria y Comercio)](https://mific.gob.ni) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

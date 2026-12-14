@@ -20,15 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ANSSI-BF / CIRT.BF](https://anssi.bf/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Languages: FR
-  - Domains: `anssi.bf`
-  - CSIRT/SOC operational since Apr 2025; incident emails from AFRINIC records, verify on official site.
-
-  </details>
+- [ANSSI-BF / CIRT.BF](https://anssi.bf/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

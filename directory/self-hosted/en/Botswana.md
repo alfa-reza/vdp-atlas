@@ -20,18 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Botswana-CSIRT](https://www.cirt.org.bw/services) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [security@cirt.org.bw](mailto:security@cirt.org.bw)
-  - Languages: EN
-  - Domains: `cirt.org.bw`
-  - Channels: email
-  - FIRST member; vulnerability monitoring service.
-
-  </details>
-
+- [Botswana-CSIRT](https://www.cirt.org.bw/services) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Companies & platforms (2)
 
 ### Passive reporting channels (2)
@@ -39,29 +28,8 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ExpressCredit Responsible Vulnerability Disclosure](https://www.expresscredit.co.bw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [security@expresscredit.co.bw](mailto:security@expresscredit.co.bw)
-  - [Policy](https://www.expresscredit.co.bw/page/responsible-vulnerability-disclosure)
-  - [security.txt](https://www.expresscredit.co.bw/.well-known/security.txt)
-  - Languages: EN
-  - Domains: `expresscredit.co.bw`
-  - Channels: security_txt, email
-  - ExpressCredit, an installment lender in Botswana, publishes a responsible vulnerability disclosure page and a security.txt pointing to security@expresscredit.co.bw. It acknowledges reports, asks for reproduction steps and evidence, and states that no monetary rewards are offered. No safe harbour or testing authorization is stated.
-
-  </details>
-- [KYC.me.co.bw](https://kyc.me.co.bw/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Languages: EN
-  - Domains: `kyc.me.co.bw`
-  - Channels: portal
-  - KYC platform; ⚠️ sensitive identity data; passive findings only.
-
-  </details>
+- [ExpressCredit Responsible Vulnerability Disclosure](https://www.expresscredit.co.bw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [KYC.me.co.bw](https://kyc.me.co.bw/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

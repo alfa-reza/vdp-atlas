@@ -20,16 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [gmCSIRT](https://gmcsirt.gm/report-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Bahasa: EN
-  - Domain: `gmcsirt.gm`
-  - Kanal: form
-  - Kanal koordinasi CVD nasional, anggota FIRST sejak Nov 2026; halaman pelaporan kerentanan perlu diverifikasi langsung di browser.
-
-  </details>
+- [gmCSIRT](https://gmcsirt.gm/report-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

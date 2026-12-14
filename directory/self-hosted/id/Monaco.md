@@ -20,17 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-MC](https://amsn.gouv.mc/CERT-MC) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Kontak: [cert-mc@gouv.mc](mailto:cert-mc@gouv.mc)
-  - Bahasa: FR
-  - Domain: `amsn.gouv.mc`
-  - Kanal: email
-  - CERT nasional untuk pemerintah/operator vital.
-
-  </details>
+- [CERT-MC](https://amsn.gouv.mc/CERT-MC) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

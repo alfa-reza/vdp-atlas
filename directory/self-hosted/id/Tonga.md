@@ -20,17 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT Tonga](https://www.cert.gov.to) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Kontak: [report@cert.gov.to](mailto:report@cert.gov.to)
-  - Bahasa: EN
-  - Domain: `cert.gov.to`
-  - Kanal: email
-  - Mandat mencakup kerentanan aplikasi/perangkat keras.
-
-  </details>
+- [CERT Tonga](https://www.cert.gov.to) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -20,17 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CSEC CSIRT](https://www.csec.ba/rfc2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [report@csec.ba](mailto:report@csec.ba)
-  - Languages: BS/EN
-  - Domains: `csec.ba`
-  - Channels: email
-  - Non-governmental centre (Cybersecurity Excellence Center, Sarajevo), not a national CSIRT; passive-findings channel only.
-
-  </details>
+- [CSEC CSIRT](https://www.csec.ba/rfc2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

@@ -20,15 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [SICERT](https://www.mca.gov.sb/news-updates/520-solomon-islands-launches-sicert-project-to-combat-cybersecurity-threats.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Bahasa: EN
-  - Domain: `mca.gov.sb`
-  - Diluncurkan 2 Apr 2025; kanal pasif early-mover, kontak lapor publik masih perlu konfirmasi.
-
-  </details>
+- [SICERT](https://www.mca.gov.sb/news-updates/520-solomon-islands-launches-sicert-project-to-combat-cybersecurity-threats.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -20,18 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [LGT Group Foundation (LGT Bank)](https://www.lgt.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [vulnerability-disclosure@lgt.com](mailto:vulnerability-disclosure@lgt.com)
-  - [security.txt](https://www.lgt.com/.well-known/security.txt)
-  - Languages: DE/EN
-  - Domains: `lgt.com`
-  - Channels: security_txt, email
-  - security.txt published by LGT Group Foundation, a private bank headquartered in Vaduz, Liechtenstein. Contact is vulnerability-disclosure@lgt.com; no public policy page was found, so this is recorded as a passive channel only.
-
-  </details>
+- [LGT Group Foundation (LGT Bank)](https://www.lgt.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

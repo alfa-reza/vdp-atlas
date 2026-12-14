@@ -20,16 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Ministry of Communications and Information Technology](https://www.mtit.gov.ye/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Bahasa: AR
-  - Domain: `mtit.gov.ye`
-  - Kanal: email
-  - ⚠ PERINGATAN. Zona konflik. Kementerian menerbitkan inisiatif keamanan siber tetapi tanpa VDP, cakupan, safe harbor, atau SLA. Jangan menguji. Hanya kontak pasif; jangan kirim data sensitif. Halaman konferensi siber nasional ada di ncsc.ye.
-
-  </details>
+- [Ministry of Communications and Information Technology](https://www.mtit.gov.ye/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

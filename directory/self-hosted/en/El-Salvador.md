@@ -20,17 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ACE (Agencia de Ciberseguridad del Estado): Reporte de Incidentes](https://ace.gob.sv/page/formularios) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [contacto@ace.gob.sv](mailto:contacto@ace.gob.sv)
-  - Languages: ES
-  - Domains: `ace.gob.sv`
-  - Channels: email, portal
-  - National cybersecurity agency. The forms page includes a "Reporte de Incidentes" service (24/7 emergencies) plus data-protection forms, and lists contacto@ace.gob.sv / (503) 7530-6114. No vulnerability disclosure policy, scope or safe harbor is published. Passive incident channel only.
-
-  </details>
+- [ACE (Agencia de Ciberseguridad del Estado): Reporte de Incidentes](https://ace.gob.sv/page/formularios) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

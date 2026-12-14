@@ -20,17 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-MC](https://amsn.gouv.mc/CERT-MC) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [cert-mc@gouv.mc](mailto:cert-mc@gouv.mc)
-  - Languages: FR
-  - Domains: `amsn.gouv.mc`
-  - Channels: email
-  - National CERT for government/vital operators.
-
-  </details>
+- [CERT-MC](https://amsn.gouv.mc/CERT-MC) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

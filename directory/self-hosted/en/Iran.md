@@ -20,16 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [MAHER (Iran National CERT)](https://cert.ir/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Languages: FA/EN
-  - Domains: `cert.ir`
-  - Channels: email
-  - National CERT vulnerability reporting channel; incident management and coordination contact; passive reporting mechanism.
-
-  </details>
+- [MAHER (Iran National CERT)](https://cert.ir/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

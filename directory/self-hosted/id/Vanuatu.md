@@ -20,17 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT VU](https://cert.gov.vu/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Kontak: [incident@cert.gov.vu](mailto:incident@cert.gov.vu)
-  - Bahasa: EN
-  - Domain: `cert.gov.vu`
-  - Kanal: email
-  - CERT Pasifik paling aktif (387 advisory per Nov 2026, buletin bulanan, FIRST/APCERT); kanal pasif prioritas Pasifik.
-
-  </details>
+- [CERT VU](https://cert.gov.vu/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

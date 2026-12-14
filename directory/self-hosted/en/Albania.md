@@ -20,18 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [AKSK](https://www.aksk.gov.al) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [info@aksk.gov.al](mailto:info@aksk.gov.al)
-  - Languages: SQ/EN
-  - Domains: `aksk.gov.al`
-  - Channels: email
-  - Open to international researchers. National CVD coordinator: accepts vulnerability reports, protects reporter anonymity, coordinates with product/system owners, public disclosure only after mitigation; no safe harbor stated; non-aggressive proof only.
-
-  </details>
-
+- [AKSK](https://www.aksk.gov.al) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Subnational governments (1)
 
 ### Passive reporting channels (1)
@@ -39,16 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Këshilli i Qarkut Elbasan](https://qarkuelbasan.gov.al) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Languages: SQ
-  - Domains: `qarkuelbasan.gov.al`
-  - Channels: security_txt
-  - Unknown; only Albanian regional government with a security.txt, but the contact is a personal Gmail (vendor pattern); verify ownership via an official council channel before sending details; security.txt requires direct browser verification.
-
-  </details>
+- [Këshilli i Qarkut Elbasan](https://qarkuelbasan.gov.al) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

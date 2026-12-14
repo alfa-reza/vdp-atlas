@@ -21,60 +21,17 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [TZ-CERT](https://tzcert.go.tz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [incidents@tzcert.go.tz](mailto:incidents@tzcert.go.tz)
-  - Languages: EN
-  - Domains: `tzcert.go.tz`
-  - Channels: email
-  - incidents@tzcert.go.tz with "Report Incident" feature;. Also publishes weekly honeypot reports on tzcert.go.tz.
-
-  </details>
-- [TZ-FinCERT (Financial Sector CERT, Bank of Tanzania)](https://tzfincert.bot.go.tz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [tz-fincert@bot.go.tz](mailto:tz-fincert@bot.go.tz)
-  - Languages: EN
-  - Domains: `tzfincert.bot.go.tz`
-  - Channels: form, email, cert
-  - Sectorial financial CERT hosted by the Bank of Tanzania and coordinated under TZ-CERT. Its site offers an incident report form (anonymous reporting allowed) and lists email tz-fincert@bot.go.tz and phone +255 26 2963182. The CERT services include receiving vulnerability information and vulnerability discovery. No safe harbor or reward statement appears on the site.
-
-  </details>
-
+- [TZ-CERT](https://tzcert.go.tz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [TZ-FinCERT (Financial Sector CERT, Bank of Tanzania)](https://tzfincert.bot.go.tz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Companies & platforms (2)
 
 - [Vodacom Tanzania Bug Bounty](https://www.vodacom.co.tz/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [bugbounty@vodacom.co.tz](mailto:bugbounty@vodacom.co.tz)
-  - Reward: Paid bounty (amounts not published; HackerOne payout)
-  - Languages: EN
-  - Domains: `vodacom.co.tz`
-  - Channels: email, portal
-  - Vodacom Tanzania PLC. Rules prohibit third-party attacks, social engineering, DoS, physical attacks, spam; one vulnerability per report; use own/test accounts or accounts with written consent; no public sharing before agreement. Vodacom may share severity, payout and researcher ID with HackerOne for payouts, so international payout through HackerOne is possible. No participant limit stated.
-
-  </details>
-
 ### Passive reporting channels (1)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Exim Bank Tanzania security.txt](https://eximbank.co.tz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization">
-  <details>
-  <summary>Additional information</summary>
-
-  - Contact: [security@eximbank.co.tz](mailto:security@eximbank.co.tz)
-  - Languages: EN
-  - Domains: `eximbank.co.tz`
-  - Channels: security_txt, email
-  - Minimal RFC 9116 security.txt on the bank's own domain: only a contact address (security@eximbank.co.tz), English as preferred language and the canonical URL. No policy page, safe harbor, reward or acknowledgement is offered.
-
-  </details>
+- [Exim Bank Tanzania security.txt](https://eximbank.co.tz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

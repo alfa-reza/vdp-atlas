@@ -20,27 +20,8 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT.tg / ANCy](https://ancy.gouv.tg) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Kontak: [incidents@cert.tg](mailto:incidents@cert.tg)
-  - Bahasa: FR
-  - Domain: `ancy.gouv.tg`
-  - Kanal: email
-  - Anggota FIRST.
-
-  </details>
-- [Togo ministries security.txt cluster](https://numerique.gouv.tg/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian">
-  <details>
-  <summary>Informasi tambahan</summary>
-
-  - Bahasa: FR/EN
-  - Domain: `numerique.gouv.tg`
-  - Kanal: security_txt
-  - Kontak bersama lintas kementerian; halaman policy masih dalam pembangunan.
-
-  </details>
+- [CERT.tg / ANCy](https://ancy.gouv.tg) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Togo ministries security.txt cluster](https://numerique.gouv.tg/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
