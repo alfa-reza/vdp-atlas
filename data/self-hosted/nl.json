@@ -74,6 +74,55 @@
     }
   },
   {
+    "id": "nl-afas-software",
+    "name": "AFAS Software",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure",
+    "policy_url": "https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@afas.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.afas.nl/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "afas.nl",
+      "afas.be",
+      "afas.com",
+      "help.afas.nl",
+      "afas.help",
+      "klant.afas.nl",
+      "connect.afas.nl",
+      "refinery.afaslink.nl",
+      "afaslink.nl",
+      "idp.afasonline.com",
+      "login.afasonline.com",
+      "portal.afasonline.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-ahold-delhaize",
     "name": "Ahold Delhaize",
     "country_code": "NL",
@@ -182,6 +231,45 @@
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; explicitly no monetary reward; very strict scope (only new, substantially impactful vulnerabilities; known CVEs and missing DNSSEC/SPF/DKIM/DMARC are rejected); ack 5 days, response/solution target 60 days",
       "id": "halaman responsible disclosure resmi; safe harbor eksplisit; eksplisit tanpa reward uang; scope sangat ketat (hanya kerentanan baru berdampak substansial; CVE dikenal dan absennya DNSSEC/SPF/DKIM/DMARC ditolak); ack 5 hari, target respons/solusi 60 hari"
+    }
+  },
+  {
+    "id": "nl-alliander",
+    "name": "Alliander",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.alliander.com/en/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.alliander.com/en/coordinated-vulnerability-disclosure",
+    "contact_url": "https://www.alliander.com/en/contact-form-cvd/",
+    "contact_email": "responsible.disclosure@alliander.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.alliander.com/.well-known/responsible.disclosure.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "alliander.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you adhere to the above conditions, we will not take legal action regarding the report",
+    "recognition": [
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -713,6 +801,43 @@
     }
   },
   {
+    "id": "nl-buckaroo",
+    "name": "Buckaroo",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.buckaroo.nl/media/fwdj2uvv/responsible-disclosure-policy-eng.pdf",
+    "policy_url": "https://www.buckaroo.nl/media/fwdj2uvv/responsible-disclosure-policy-eng.pdf",
+    "contact_url": null,
+    "contact_email": "security@buckaroo.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.buckaroo.nl/media/0xrn552s/public-pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "buckaroo.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-bunq",
     "name": "Bunq",
     "country_code": "NL",
@@ -784,6 +909,44 @@
     "notes": {
       "en": "Canon Europe is the EMEA arm of Canon and operates from Amstelveen in the Netherlands, where it publishes this VDP policy.",
       "id": "Canon Europe adalah cabang Canon untuk EMEA yang beroperasi dari Amstelveen, Belanda, tempat kebijakan VDP ini diterbitkan."
+    }
+  },
+  {
+    "id": "nl-centric",
+    "name": "Centric",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/",
+    "policy_url": "https://centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security.disclosures@centric.eu",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://stccchostorageaccountprd.blob.core.windows.net/media/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "centric.eu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Target konfirmasi 3 hari. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
     }
   },
   {
@@ -933,6 +1096,44 @@
     "notes": {
       "en": "Netherlands-based cybersecurity marketplace with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Marketplace keamanan siber asal Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "nl-cz",
+    "name": "CZ",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.cz.nl/over-cz/beveiligingsprobleem-melden",
+    "policy_url": "https://www.cz.nl/over-cz/beveiligingsprobleem-melden",
+    "contact_url": null,
+    "contact_email": "disclosure@cz.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.cz.nl/over-cz/beveiligingsprobleem-melden",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cz.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {

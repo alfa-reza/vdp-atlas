@@ -1,5 +1,45 @@
 [
   {
+    "id": "global-0din",
+    "name": "0DIN",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://0din.ai/policy",
+    "policy_url": "https://0din.ai/policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "0din.ai"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 500 to 15,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 500 to 15.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 15,000. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 15.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-0x",
     "name": "0x",
     "country_code": "GLOBAL",
@@ -900,6 +940,43 @@
     }
   },
   {
+    "id": "global-alaan",
+    "name": "Alaan",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.alaan.com/responsible-disclosure-policy",
+    "policy_url": "https://www.alaan.com/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@alaan.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alaan.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-alcatel-lucent",
     "name": "Alcatel Lucent",
     "country_code": "GLOBAL",
@@ -1010,6 +1087,43 @@
     "notes": {
       "en": "HQ: Slovakia. Slovak IT services company with a vulnerability disclosure policy.",
       "id": "Perusahaan layanan TI asal Slovakia dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "global-almalinux",
+    "name": "AlmaLinux",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://almalinux.org/p/vulnerability-disclosure-policy/",
+    "policy_url": "https://almalinux.org/p/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@almalinux.org",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://almalinux.org/files/security-pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "almalinux.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -1124,6 +1238,53 @@
     "notes": {
       "en": "HQ: United States. AI coding tool from Sourcegraph with a security policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Alat pengkodean AI dari Sourcegraph dengan kebijakan keamanan."
+    }
+  },
+  {
+    "id": "global-ancestry",
+    "name": "Ancestry",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ancestry.com/c/legal/security",
+    "policy_url": "https://www.ancestry.com/c/legal/security",
+    "contact_url": null,
+    "contact_email": "bugbounty@ancestry.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ancestry.com",
+      "newspapers.com",
+      "findagrave.com",
+      "weremember.com",
+      "archives.com",
+      "fold3.com",
+      "progenealogists.com",
+      "genealogy.com",
+      "geneanet.org",
+      "geneastar.org",
+      "rootsweb.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
     }
   },
   {
@@ -1436,6 +1597,43 @@
     }
   },
   {
+    "id": "global-arcjet",
+    "name": "Arcjet",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://docs.arcjet.com/security",
+    "policy_url": "https://docs.arcjet.com/security",
+    "contact_url": null,
+    "contact_email": "security@arcjet.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "docs.arcjet.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-arctic-wolf",
     "name": "Arctic Wolf",
     "country_code": "GLOBAL",
@@ -1546,6 +1744,43 @@
     }
   },
   {
+    "id": "global-arup",
+    "name": "Arup",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vulnerability.cyber.arup.com/Vulnerability-Disclosure-Policy.pdf",
+    "policy_url": "https://vulnerability.cyber.arup.com/Vulnerability-Disclosure-Policy.pdf",
+    "contact_url": null,
+    "contact_email": "vulnerability@arup.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://vulnerability.cyber.arup.com/Vulnerability-arup-public-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "vulnerability.cyber.arup.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "6 Legal Safe Harbour If you act in good faith and in accordance with this Statement, Arup does not intend to pursue action against you solely for your responsible disclosure activity",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-asml-securitytxt",
     "name": "ASML",
     "country_code": "GLOBAL",
@@ -1621,6 +1856,84 @@
     }
   },
   {
+    "id": "global-atlan",
+    "name": "Atlan",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://atlan.com/responsible-disclosure-program/",
+    "policy_url": "https://atlan.com/responsible-disclosure-program/",
+    "contact_url": null,
+    "contact_email": "security@atlan.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "atlan.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks",
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-atmail",
+    "name": "Atmail",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.atmail.com/bug-bounty-terms/",
+    "policy_url": "https://www.atmail.com/bug-bounty-terms/",
+    "contact_url": null,
+    "contact_email": "security@atmail.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "atmail.cloud"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Researchers who act in good faith get legal safe harbor, defined response commitments, and a fair appeal process",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 50 to 5,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 50 to 5.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 5,000. 90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 5.000. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-augur",
     "name": "Augur",
     "country_code": "GLOBAL",
@@ -1655,6 +1968,46 @@
     "notes": {
       "en": "Global decentralized prediction market project with a bug bounty post. Listed in diodb as partial safe harbor (unverified).",
       "id": "Proyek pasar prediksi terdesentralisasi global dengan artikel bug bounty. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-aurasell",
+    "name": "AuraSell",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.aurasell.ai/bug-bounty",
+    "policy_url": "https://www.aurasell.ai/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@aurasell.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aurasell.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 5 to 1,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 5 to 1.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 1,000. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 1.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -1918,6 +2271,45 @@
     }
   },
   {
+    "id": "global-bambu-lab",
+    "name": "Bambu Lab",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bambulab.com/en/bug-bounty-program",
+    "policy_url": "https://bambulab.com/en/bug-bounty-program",
+    "contact_url": "https://bambulab.com/en/bug-bounty-program/reports/create",
+    "contact_email": "security@bambulab.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bambulab.com",
+      "makerworld.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 10 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 10 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-barclays-securitytxt",
     "name": "Barclays",
     "country_code": "GLOBAL",
@@ -2031,6 +2423,134 @@
     }
   },
   {
+    "id": "global-betterteam",
+    "name": "Betterteam",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.betterteam.com/bug-bounty",
+    "policy_url": "https://www.betterteam.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@betterteam.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "betterteam.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 150 to 2,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 150 to 2.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 2,000. Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Pembayaran terpublikasi hingga USD 2.000. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    }
+  },
+  {
+    "id": "global-beyondmemory",
+    "name": "BeyondMemory",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://beyondmemory.io/security",
+    "policy_url": "https://beyondmemory.io/security",
+    "contact_url": null,
+    "contact_email": "info@beyondmemory.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "beyondmemory.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not initiate or recommend legal action against you for accidental, good-faith violations of this policy, and we will treat your research as authorized under applicable anti-hacking and anti-circumvention laws",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 250 to 5,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 250 to 5.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 5,000. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 5.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-billie",
+    "name": "Billie",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
+    "policy_url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "disclosure@billie.io",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://billie.io/.well-known/openpgpkey/hu/g5gwkdcmobphsnqnboxbhu1edf98x87x",
+    "hall_of_fame_url": null,
+    "domains": [
+      "billie.io",
+      "portal.billie.io",
+      "partners.billie.io",
+      "partners-sandbox.billie.io",
+      "paella.billie.io",
+      "paella-sandbox.billie.io",
+      "fp.billie.io",
+      "media.billie.io",
+      "demoshop.billie.io",
+      "bnpl.demo.billie.io",
+      "transaction-monitoring.billie.io",
+      "tagging.billie.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-birdview-psa",
     "name": "Birdview PSA",
     "country_code": "GLOBAL",
@@ -2065,6 +2585,46 @@
     "notes": {
       "en": "Easy Projects, now branded Birdview PSA, runs a vulnerability reward program on its own site with a report form and CVSS 4.0-based cash rewards from USD 10 to USD 500.",
       "id": "Easy Projects, yang kini bermerek Birdview PSA, menjalankan program imbalan kerentanan di situsnya sendiri dengan formulir laporan dan imbalan uang tunai berbasis CVSS 4.0 dari USD 10 hingga USD 500."
+    }
+  },
+  {
+    "id": "global-bisecthosting",
+    "name": "BisectHosting",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.bisecthosting.com/bug-bounty",
+    "policy_url": "https://www.bisecthosting.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bisecthosting.com"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 100 to 2,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 100 to 2.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 2,000. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 2.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -2216,6 +2776,82 @@
     }
   },
   {
+    "id": "global-blazephoenix",
+    "name": "BlazePhoenix",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://blazephoenix.xyz/bounty",
+    "policy_url": "https://blazephoenix.xyz/bounty",
+    "contact_url": null,
+    "contact_email": "contact@blazephoenix.xyz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://blazephoenix.xyz/bounty",
+    "domains": [
+      "blazephoenix.xyz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-blender",
+    "name": "Blender",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://developer.blender.org/docs/handbook/bug_reports/vulnerability_reports/",
+    "policy_url": "https://developer.blender.org/docs/handbook/bug_reports/vulnerability_reports/",
+    "contact_url": null,
+    "contact_email": "security@blender.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "developer.blender.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 14 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 14 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-bluesnap",
     "name": "bluesnap",
     "country_code": "GLOBAL",
@@ -2250,6 +2886,43 @@
     "notes": {
       "en": "HQ: United States. BlueSnap is a global payment platform with a security bounty page; listed in diodb as full safe harbor (unverified).",
       "id": "Kantor pusat di Amerika Serikat. BlueSnap adalah platform pembayaran global dengan halaman bounty keamanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-bonterra-formerly-deed",
+    "name": "Bonterra (formerly Deed)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.joindeed.com/security",
+    "policy_url": "https://www.joindeed.com/security",
+    "contact_url": null,
+    "contact_email": "security@joindeed.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.joindeed.com/security",
+    "domains": [
+      "joindeed.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
     }
   },
   {
@@ -2777,6 +3450,43 @@
     }
   },
   {
+    "id": "global-c-sint",
+    "name": "C-SINT",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.csint.pro/bug_bounty",
+    "policy_url": "https://www.csint.pro/bug_bounty",
+    "contact_url": null,
+    "contact_email": "bugbounty@csint.pro",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csint.pro"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Target konfirmasi 2 hari. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    }
+  },
+  {
     "id": "global-campaign-monitor",
     "name": "Campaign Monitor",
     "country_code": "GLOBAL",
@@ -3038,6 +3748,82 @@
     }
   },
   {
+    "id": "global-checkly",
+    "name": "Checkly",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.checklyhq.com/security-response/",
+    "policy_url": "https://www.checklyhq.com/security-response/",
+    "contact_url": null,
+    "contact_email": "security@checklyhq.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "checklyhq.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 1 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-checkmk",
+    "name": "Checkmk",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://checkmk.com/vulnerability-disclosure-policy",
+    "policy_url": "https://checkmk.com/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@checkmk.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://checkmk.com/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "checkmk.com",
+      "tribe29.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-chocolatey-org",
     "name": "chocolatey.org",
     "country_code": "GLOBAL",
@@ -3224,6 +4010,83 @@
     }
   },
   {
+    "id": "global-cleanshot",
+    "name": "CleanShot",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://cleanshot.com/disclosure",
+    "policy_url": "https://cleanshot.com/disclosure",
+    "contact_url": null,
+    "contact_email": "security@cleanshot.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cleanshot.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe Harbor Any activities conducted in a manner consistent with this policy will be considered authorized conduct, and we will not initiate legal action against you",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 50 to 4,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 50 to 4.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 4,000. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 4.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-clerk",
+    "name": "Clerk",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://clerk.com/docs/guides/how-clerk-works/security/vulnerability-disclosure-policy",
+    "policy_url": "https://clerk.com/docs/guides/how-clerk-works/security/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@clerk.dev",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clerk.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. 90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-clever-cloud-com",
     "name": "clever-cloud.com",
     "country_code": "GLOBAL",
@@ -3370,6 +4233,43 @@
     "notes": {
       "en": "Clio's responsible disclosure page invites reports on its digital assets via a secure submission form and security@clio.com, and valid vulnerabilities in its apps may be eligible for a reward.",
       "id": "Halaman responsible disclosure Clio mengundang laporan tentang aset digitalnya melalui formulir pengiriman aman dan security@clio.com, dan kerentanan valid di aplikasinya dapat memenuhi syarat untuk imbalan."
+    }
+  },
+  {
+    "id": "global-closedloop-ai",
+    "name": "ClosedLoop AI",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://closedloop.sh/vulnerability-disclosure",
+    "policy_url": "https://closedloop.sh/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@closedloop.sh",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "closedloop.sh"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. 90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -3671,6 +4571,120 @@
     }
   },
   {
+    "id": "global-coderabbit",
+    "name": "CodeRabbit",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.coderabbit.ai/vulnerability-disclosure",
+    "policy_url": "https://www.coderabbit.ai/vulnerability-disclosure",
+    "contact_url": "https://www.coderabbit.ai/vulnerability-disclosure/submit-vulnerability",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coderabbit.ai"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 100 to 20,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 100 to 20.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 20,000. Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 20.000. Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-coderpad",
+    "name": "CoderPad",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://coderpad.io/vulnerability-disclosure-policy/",
+    "policy_url": "https://coderpad.io/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "bugbounty@coderpad.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coderpad.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-cognite",
+    "name": "Cognite",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy",
+    "policy_url": "https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "ext-security-disclosures@cognite.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "docs.cognite.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-coin-wallet",
     "name": "Coin Wallet",
     "country_code": "GLOBAL",
@@ -3816,6 +4830,46 @@
     "notes": {
       "en": "HQ: United States. CoinTracker is a crypto tax platform with a security page. Listed in diodb as full safe harbor (unverified).",
       "id": "CoinTracker adalah platform pajak kripto asal Amerika Serikat dengan halaman keamanan."
+    }
+  },
+  {
+    "id": "global-collibra",
+    "name": "Collibra",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.collibra.com/legal/documents/collibra-bug-bounty-program-rules",
+    "policy_url": "https://www.collibra.com/legal/documents/collibra-bug-bounty-program-rules",
+    "contact_url": "https://www.collibra.com/security-requests",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "collibra.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 10 to 500 per published payout range; check official policy for current tiers.",
+      "id": "USD 10 to 500 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 500. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 500. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -3969,6 +5023,43 @@
     }
   },
   {
+    "id": "global-connectwise",
+    "name": "ConnectWise",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.connectwise.com/company/trust/security/vulnerability-disclosure-policy",
+    "policy_url": "https://www.connectwise.com/company/trust/security/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "disclosure@connectwise.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "connectwise.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "SAFE HARBOR Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-contentful",
     "name": "Contentful",
     "country_code": "GLOBAL",
@@ -4040,6 +5131,43 @@
     "notes": {
       "en": "HQ: United States. Contrast Security is an application security SaaS provider with a disclosure policy.",
       "id": "Contrast Security adalah penyedia SaaS keamanan aplikasi asal Amerika Serikat dengan kebijakan pengungkapan."
+    }
+  },
+  {
+    "id": "global-convex",
+    "name": "Convex",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.convex.dev/security",
+    "policy_url": "https://www.convex.dev/security",
+    "contact_url": null,
+    "contact_email": "security@convex.dev",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "convex.dev"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 1 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -4266,6 +5394,43 @@
     }
   },
   {
+    "id": "global-cribl",
+    "name": "Cribl",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://cribl.io/vulnerability-disclosure-program/",
+    "policy_url": "https://cribl.io/vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": "security@cribl.io",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://cribl.io/.well-known/cribl_security_pgp.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cribl.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-crowdin",
     "name": "Crowdin",
     "country_code": "GLOBAL",
@@ -4413,6 +5578,43 @@
     "notes": {
       "en": "HQ: United Kingdom. Currencycloud is a cross-border payments fintech with a responsible disclosure policy.",
       "id": "Currencycloud adalah fintech pembayaran lintas negara asal Inggris dengan kebijakan pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "global-cursor",
+    "name": "Cursor",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cursor.com/security",
+    "policy_url": "https://cursor.com/security",
+    "contact_url": null,
+    "contact_email": "security-reports@cursor.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cursor.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -4639,6 +5841,44 @@
     }
   },
   {
+    "id": "global-datachain",
+    "name": "DataChain",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.datachain.ai/bug-bounty",
+    "policy_url": "https://www.datachain.ai/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@datachain.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "datachain.ai",
+      "docs.datachain.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you followed the instructions above, we will not take legal action against you in regard to your report",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-debian-security-tracker",
     "name": "Debian Security Tracker",
     "country_code": "GLOBAL",
@@ -4710,6 +5950,43 @@
     "notes": {
       "en": "Request written credit in first report; disclosure after 60 days; own test accounts only.",
       "id": "Minta kredit tertulis dalam laporan pertama; pengungkapan setelah 60 hari; akun uji sendiri saja."
+    }
+  },
+  {
+    "id": "global-deepset",
+    "name": "deepset",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.deepset.ai/disclosure",
+    "policy_url": "https://www.deepset.ai/disclosure",
+    "contact_url": null,
+    "contact_email": "security@deepset.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "deepset.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. 90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -4826,6 +6103,81 @@
     "notes": {
       "en": "Delta Assets include website and mobile app; disclosure process outlined in the guidelines. HQ: United States (Atlanta).",
       "id": "aset Delta termasuk situs dan aplikasi mobile; HQ AS (Atlanta)."
+    }
+  },
+  {
+    "id": "global-deno",
+    "name": "Deno",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://docs.deno.com/deploy/security/",
+    "policy_url": "https://docs.deno.com/deploy/security/",
+    "contact_url": null,
+    "contact_email": "security@deno.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "docs.deno.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Our commitment Jump to heading # If you act in accordance with this policy, we will not take legal action against you in regard to your report",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-denso-wave",
+    "name": "DENSO WAVE",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.denso-wave.com/en/psirt/",
+    "policy_url": "https://www.denso-wave.com/en/psirt/",
+    "contact_url": "https://www.denso-wave.com/en/contact/psirt/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "denso-wave.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "JA"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -5316,6 +6668,44 @@
     }
   },
   {
+    "id": "global-dnslookup",
+    "name": "DNSLookup",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://dnslookup.pro/security",
+    "policy_url": "https://dnslookup.pro/security",
+    "contact_url": null,
+    "contact_email": "security@dnslookup.pro",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://dnslookup.pro/security",
+    "domains": [
+      "dnslookup.pro"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "swag",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-docker",
     "name": "Docker",
     "country_code": "GLOBAL",
@@ -5579,6 +6969,80 @@
     "notes": {
       "en": "HQ: United States. Digital product delivery platform with a security disclosures page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Platform e-commerce digital dengan halaman pengungkapan keamanan."
+    }
+  },
+  {
+    "id": "global-dragos",
+    "name": "Dragos",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.dragos.com/reporting-security-issues-to-dragos/",
+    "policy_url": "https://www.dragos.com/reporting-security-issues-to-dragos/",
+    "contact_url": null,
+    "contact_email": "psirt@dragos.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dragos.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-dremio",
+    "name": "Dremio",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.dremio.com/platform/security/responsible-disclosure-limitations/",
+    "policy_url": "https://www.dremio.com/platform/security/responsible-disclosure-limitations/",
+    "contact_url": null,
+    "contact_email": "security@dremio.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dremio.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -5876,6 +7340,43 @@
     "notes": {
       "en": "Einride is a Swedish electric freight technology company with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Einride adalah perusahaan teknologi angkutan listrik Swedia dengan kebijakan pengungkapan kerentanan dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-element",
+    "name": "Element",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://element.io/security/security-disclosure-policy",
+    "policy_url": "https://element.io/security/security-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@element.io",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://element.io/.well-known/pgp-key.txt",
+    "hall_of_fame_url": "https://element.io/security/security-hall-of-fame",
+    "domains": [
+      "element.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. 90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -6212,6 +7713,43 @@
     "notes": {
       "en": "HQ: Australia. Envato is a digital marketplace operator with a dedicated helpful hacker disclosure page.",
       "id": "Envato, operator marketplace digital asal Australia, memiliki halaman pengungkapan khusus bagi peneliti keamanan."
+    }
+  },
+  {
+    "id": "global-epic-systems",
+    "name": "Epic Systems",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.epic.com/epic/page/reporting-potential-security-vulnerability/",
+    "policy_url": "https://www.epic.com/epic/page/reporting-potential-security-vulnerability/",
+    "contact_url": null,
+    "contact_email": "securitycontact@epic.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.epic.com/.well-known/pgpkey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "epic.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {

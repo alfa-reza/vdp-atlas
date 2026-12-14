@@ -303,6 +303,44 @@
     }
   },
   {
+    "id": "ch-cern",
+    "name": "CERN",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://security.web.cern.ch/home/en/cvd.shtml",
+    "policy_url": "https://security.web.cern.ch/home/en/cvd.shtml",
+    "contact_url": null,
+    "contact_email": "Computer.Security@cern.ch",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://security.web.cern.ch/home/en/kudos.shtml",
+    "domains": [
+      "security.web.cern.ch"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "ch-city-geneva-securitytxt",
     "name": "Ville de Genève",
     "country_code": "CH",

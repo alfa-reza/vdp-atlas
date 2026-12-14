@@ -75,6 +75,43 @@
     }
   },
   {
+    "id": "be-cegeka",
+    "name": "Cegeka",
+    "country_code": "BE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.cegeka.com/.well-known/responsibledisclosurepolicy.txt",
+    "policy_url": "https://www.cegeka.com/.well-known/responsibledisclosurepolicy.txt",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure@cegeka.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cegeka.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "be-council-of-european-national-top-level-domain-regi",
     "name": "Council of European National Top-Level Domain Registries",
     "country_code": "BE",

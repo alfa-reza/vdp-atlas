@@ -78,6 +78,44 @@
     }
   },
   {
+    "id": "dk-danfoss",
+    "name": "Danfoss",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/",
+    "contact_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/report-a-vulnerability/",
+    "contact_email": "security@danfoss.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://file.danfoss.com/download/dgit/security/Danfoss_PSIRT_0x905E5A79_public.asc",
+    "hall_of_fame_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/hall-of-thanks/",
+    "domains": [
+      "danfoss.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "dk-danske-bank",
     "name": "Danske Bank",
     "country_code": "DK",
