@@ -246,8 +246,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Flatpay will not recommend or pursue legal action related to your research.",
     "recognition": [
       "unknown"
     ],
@@ -475,8 +475,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We will not report any findings to authorities when reported in accordance with our guidelines.",
     "recognition": [
       "unknown"
     ],
@@ -513,8 +513,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and comply with the requirements of this policy, Ørsted will not initiate legal action against you for your activities under this policy.",
     "recognition": [
       "unknown"
     ],

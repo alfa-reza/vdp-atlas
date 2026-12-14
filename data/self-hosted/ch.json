@@ -967,7 +967,7 @@
     "name": "Skribble",
     "country_code": "CH",
     "category": "company",
-    "program_type": "passive",
+    "program_type": "active",
     "official_url": "https://www.skribble.com/security/disclosure",
     "policy_url": "https://www.skribble.com/security/disclosure",
     "contact_url": null,
@@ -984,8 +984,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "As long as you act in accordance with this policy, we will not take any legal action against you in respect of your report.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -1236,7 +1236,7 @@
     "name": "Zitadel",
     "country_code": "CH",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://zitadel.com/vulnerability",
     "policy_url": "https://zitadel.com/vulnerability",
     "contact_url": null,

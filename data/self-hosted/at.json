@@ -280,8 +280,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "ORF will not seek prosecution of anyone who acts in accordance with the policy and, in the event of a violation of the policy, will not initiate any legal action based on the information provided.",
     "recognition": [
       "hall_of_fame"
     ],

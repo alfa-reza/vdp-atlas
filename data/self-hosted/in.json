@@ -18,8 +18,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who follow our responsible disclosure guidelines.",
     "recognition": [
       "unknown"
     ],
@@ -172,7 +172,7 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "partial",
+    "safe_harbor": "explicit",
     "safe_harbor_evidence": "We will not initiate legal action against you for accidental, good-faith violations of this policy",
     "recognition": [
       "hall_of_fame"

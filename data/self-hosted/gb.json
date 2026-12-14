@@ -1924,8 +1924,8 @@
     "channels": [
       "form"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy.",
     "recognition": [
       "unknown"
     ],

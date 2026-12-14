@@ -93,8 +93,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Not taking legal action against you for your research",
     "recognition": [
       "thanks"
     ],

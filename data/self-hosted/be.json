@@ -93,8 +93,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Cegeka undertakes to implement this policy in good faith and not to make legal claims against participants that comply with this policy.",
     "recognition": [
       "unknown"
     ],
@@ -264,7 +264,7 @@
     "name": "iBanFirst",
     "country_code": "BE",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.ibanfirst.com/security-policy.html",
     "policy_url": "https://www.ibanfirst.com/security-policy.html",
     "contact_url": null,
@@ -346,7 +346,7 @@
     "name": "Oh Dear",
     "country_code": "BE",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://ohdear.app/security",
     "policy_url": "https://ohdear.app/security",
     "contact_url": null,

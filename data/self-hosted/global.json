@@ -1601,7 +1601,7 @@
     "name": "Arcjet",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://docs.arcjet.com/security",
     "policy_url": "https://docs.arcjet.com/security",
     "contact_url": null,
@@ -1874,8 +1874,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "To qualify for safe harbor protection and be eligible for recognition, you must:",
     "recognition": [
       "thanks",
       "swag"
@@ -1989,8 +1989,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Activities conducted in compliance with this program are considered authorized under applicable computer misuse laws.",
     "recognition": [
       "unknown"
     ],
@@ -2441,8 +2441,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If someone else brings a claim over it, we will say that it was authorized.",
     "recognition": [
       "thanks"
     ],
@@ -2532,8 +2532,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We consider security research performed in line with this policy to be authorised.",
     "recognition": [
       "thanks"
     ],
@@ -2780,7 +2780,7 @@
     "name": "BlazePhoenix",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://blazephoenix.xyz/bounty",
     "policy_url": "https://blazephoenix.xyz/bounty",
     "contact_url": null,
@@ -2799,7 +2799,7 @@
     "recognition": [
       "hall_of_fame"
     ],
-    "reward": "paid",
+    "reward": "discretionary",
     "reward_details": null,
     "languages": [
       "EN",
@@ -2809,8 +2809,8 @@
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
     "notes": {
-      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
-      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+      "en": "Bounty campaign closed on 2026-12-12; only urgent critical reports on listed components are still considered. Check the official page for current status.",
+      "id": "Kampanye bounty ditutup 2026-12-12; hanya laporan kritis mendesak pada komponen terdaftar yang masih dipertimbangkan. Periksa halaman resmi untuk status terkini."
     }
   },
   {
@@ -2886,43 +2886,6 @@
     "notes": {
       "en": "HQ: United States. BlueSnap is a global payment platform with a security bounty page; listed in diodb as full safe harbor (unverified).",
       "id": "Kantor pusat di Amerika Serikat. BlueSnap adalah platform pembayaran global dengan halaman bounty keamanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "global-bonterra-formerly-deed",
-    "name": "Bonterra (formerly Deed)",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.joindeed.com/security",
-    "policy_url": "https://www.joindeed.com/security",
-    "contact_url": null,
-    "contact_email": "security@joindeed.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": "https://www.joindeed.com/security",
-    "domains": [
-      "joindeed.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Policy page returned bot protection during checks; verify current rules on the official page.",
-      "id": "Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
     }
   },
   {
@@ -3804,8 +3767,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Not pursue any claims against reporting parties provided that:",
     "recognition": [
       "thanks"
     ],
@@ -3819,8 +3782,8 @@
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
     "notes": {
-      "en": "90-day disclosure window. Check the official policy for current scope and rules.",
-      "id": "Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+      "en": "Bug bounty paused; vulnerability disclosure remains active. Check the official policy for current scope and rules.",
+      "id": "Bug bounty dijeda; pengungkapan kerentanan tetap aktif. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -4068,8 +4031,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Not pursue or support any legal action related to your research;",
     "recognition": [
       "unknown"
     ],
@@ -4254,8 +4217,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "ClosedLoop AI will not initiate legal action against individuals who:",
     "recognition": [
       "thanks"
     ],
@@ -4589,8 +4552,8 @@
     "channels": [
       "form"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Refrain from taking legal action as further set forth in the Safe Harbor section below;",
     "recognition": [
       "thanks"
     ],
@@ -5971,8 +5934,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We will not take adverse action against researchers who follow this policy.",
     "recognition": [
       "unknown"
     ],
@@ -6124,7 +6087,7 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "partial",
+    "safe_harbor": "explicit",
     "safe_harbor_evidence": "Our commitment Jump to heading # If you act in accordance with this policy, we will not take legal action against you in regard to your report",
     "recognition": [
       "unknown"
@@ -6686,8 +6649,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action for good faith research",
     "recognition": [
       "swag",
       "hall_of_fame"
@@ -6990,8 +6953,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Dragos will not initiate legal action or law enforcement investigation against an individual who, in our judgement, complies with these guidelines.",
     "recognition": [
       "unknown"
     ],
@@ -10647,8 +10610,8 @@
     "country_code": "GLOBAL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.hitachi.com/hirt/",
-    "policy_url": "https://www.hitachi.com/hirt/",
+    "official_url": "https://www.hitachi.com/en/hirt/",
+    "policy_url": "https://www.hitachi.com/en/hirt/",
     "contact_url": "https://www8.hitachi.co.jp/inquiry/hitachi-ltd/it/hirt/en/form.jsp",
     "contact_email": null,
     "securitytxt_url": null,
@@ -11091,51 +11054,6 @@
     }
   },
   {
-    "id": "global-iceline-hosting",
-    "name": "Iceline Hosting",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://iceline-hosting.com/bug-bounty",
-    "policy_url": "https://iceline-hosting.com/bug-bounty",
-    "contact_url": "https://support.retraflow.io/iceline-hosting",
-    "contact_email": "reply@support.iceline-hosting.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "iceline-hosting.com",
-      "shield.iceline-hosting.com",
-      "game.iceline-hosting.com",
-      "billing.iceline-hosting.com",
-      "vps.iceline-hosting.com",
-      "status.iceline-hosting.com",
-      "auth.iceline-hosting.com"
-    ],
-    "channels": [
-      "email",
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks",
-      "swag"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
-  },
-  {
     "id": "global-icinga",
     "name": "Icinga",
     "country_code": "GLOBAL",
@@ -11275,8 +11193,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "IDnow commits not to take legal action against security researchers who discover and report vulnerabilities in accordance with this policy, provided they act in good faith and comply with the legal and ethical principles set out in this document.",
     "recognition": [
       "thanks"
     ],
@@ -11312,12 +11230,12 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Idura is committed to not pursuing legal action against security researchers who report vulnerabilities in accordance with this Policy and act in good faith.",
     "recognition": [
       "unknown"
     ],
-    "reward": "paid",
+    "reward": "none",
     "reward_details": null,
     "languages": [
       "EN"
@@ -11326,8 +11244,8 @@
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
     "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+      "en": "Bounty paused since 2026-10-26; vulnerability disclosure policy remains in place. Check the official policy for current scope and rules.",
+      "id": "Bounty dijeda sejak 2026-10-26; kebijakan pengungkapan kerentanan tetap berlaku. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -11859,7 +11777,7 @@
     "name": "IONOS",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.ionos.com/it-security",
     "policy_url": "https://www.ionos.com/it-security",
     "contact_url": null,
@@ -12300,7 +12218,7 @@
     "name": "Job&Talent",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "passive",
+    "program_type": "active",
     "official_url": "https://www.jobandtalent.com/legal/vulnerability-disclosure-policy",
     "policy_url": "https://www.jobandtalent.com/legal/vulnerability-disclosure-policy",
     "contact_url": null,
@@ -12711,7 +12629,7 @@
     "name": "KDE",
     "country_code": "GLOBAL",
     "category": "open_source",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://kde.org/info/security/",
     "policy_url": "https://kde.org/info/security/",
     "contact_url": null,
@@ -12904,7 +12822,7 @@
     "name": "Kirby CMS",
     "country_code": "GLOBAL",
     "category": "open_source",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://getkirby.com/security",
     "policy_url": "https://getkirby.com/security",
     "contact_url": null,
@@ -14046,8 +13964,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "As long as you comply with the terms of this Policy, we will not initiate civil litigation against you, or refer your conduct to law enforcement for criminal prosecution, for accidental, good faith violations of this Policy.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -15753,9 +15671,9 @@
     "name": "MoneyKit",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "active",
-    "official_url": "https://moneykit.com/bounty",
-    "policy_url": "https://moneykit.com/bounty",
+    "program_type": "passive",
+    "official_url": "https://moneykit.com/security",
+    "policy_url": "https://moneykit.com/security",
     "contact_url": null,
     "contact_email": "security@moneykit.com",
     "securitytxt_url": null,
@@ -15772,11 +15690,8 @@
     "recognition": [
       "unknown"
     ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "USD 1,000 to 5,000 per published payout range; check official policy for current tiers.",
-      "id": "USD 1.000 to 5.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
-    },
+    "reward": "unknown",
+    "reward_details": null,
     "languages": [
       "unknown"
     ],
@@ -17490,8 +17405,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Not pursue legal action for research that follows this policy",
     "recognition": [
       "thanks"
     ],
@@ -18349,8 +18264,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will work with you to understand and resolve the issue quickly, and Pactum AI will not recommend or pursue legal action related to your research.",
     "recognition": [
       "thanks"
     ],
@@ -18372,7 +18287,7 @@
     "name": "Paessler",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.paessler.com/trust-center#Vulnerability",
     "policy_url": "https://www.paessler.com/trust-center#Vulnerability",
     "contact_url": null,
@@ -18513,46 +18428,6 @@
     "notes": {
       "en": "Panic’s public vulnerability disclosure policy covers its products, services, infrastructure and documentation. Reports are directed through Panic’s own security.txt; the policy provides an explicit safe harbor and says no bounty or reward is currently offered.",
       "id": "Kebijakan pengungkapan kerentanan publik Panic mencakup produk, layanan, infrastruktur, dan dokumentasi. Laporan diarahkan melalui security.txt milik Panic; kebijakan memberikan safe harbor eksplisit dan menyatakan saat ini tidak ada bug bounty atau imbalan."
-    }
-  },
-  {
-    "id": "global-pantera-capital",
-    "name": "Pantera Capital",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://panteracapital.com/pantera-bug-bounty/",
-    "policy_url": "https://panteracapital.com/pantera-bug-bounty/",
-    "contact_url": null,
-    "contact_email": "security@panteracapital.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "panteracapital.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "USD up to 5,000 per published payout range; check official policy for current tiers.",
-      "id": "USD up to 5.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
-    },
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Published payouts up to USD 5,000. Check the official policy for current scope and rules.",
-      "id": "Pembayaran terpublikasi hingga USD 5.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -19019,8 +18894,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good-faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Pine will not recommend or pursue legal action related to your research.",
     "recognition": [
       "hall_of_fame",
       "swag"
@@ -19095,8 +18970,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Pitch will not seek prosecution of anyone who acts in accordance with the policy and, in the event of a violation of the policy, will not initiate any legal action based on the information provided.",
     "recognition": [
       "unknown"
     ],
@@ -19711,7 +19586,7 @@
     "name": "Printful",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "passive",
+    "program_type": "active",
     "official_url": "https://developers.printful.com/docs/#tag/Other-resources/Bug-reporting",
     "policy_url": "https://developers.printful.com/docs/#tag/Other-resources/Bug-reporting",
     "contact_url": null,
@@ -19937,7 +19812,7 @@
     "name": "ProoN",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "passive",
+    "program_type": "active",
     "official_url": "https://www.proon.ai/security",
     "policy_url": "https://www.proon.ai/security",
     "contact_url": null,
@@ -19951,8 +19826,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Responsible disclosures will not result in legal action from us, provided you act in good faith and do not exploit, retain, or share data beyond what is necessary to demonstrate the issue.",
     "recognition": [
       "thanks",
       "swag"
@@ -20216,8 +20091,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "PubNub will not initiate legal action or law enforcement investigation of you if you discover and report security vulnerabilities in accordance with this Policy.",
     "recognition": [
       "unknown"
     ],
@@ -20629,8 +20504,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": "Good-faith research If a researcher tests and reports in good faith in accordance with this page and the QNAP Security Bounty Program Terms and Conditions , QNAP will not take legal action against the researcher for such research activities",
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -21005,8 +20880,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Range will not pursue legal action against researchers who:",
     "recognition": [
       "unknown"
     ],
@@ -22687,8 +22562,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "not take legal action against you if you comply with this Policy",
     "recognition": [
       "thanks"
     ],
@@ -23393,8 +23268,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "SenseOn will not pursue legal action against individuals who:",
     "recognition": [
       "thanks"
     ],
@@ -23642,9 +23517,9 @@
     "name": "ShieldFive",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "active",
-    "official_url": "https://shieldfive.com/security/bug-bounty",
-    "policy_url": "https://shieldfive.com/security/bug-bounty",
+    "program_type": "passive",
+    "official_url": "https://shieldfive.com/security",
+    "policy_url": "https://shieldfive.com/security",
     "contact_url": null,
     "contact_email": "security@shieldfive.com",
     "securitytxt_url": null,
@@ -23661,11 +23536,8 @@
     "recognition": [
       "thanks"
     ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "USD up to 1,000 per published payout range; check official policy for current tiers.",
-      "id": "USD up to 1.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
-    },
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "unknown"
     ],
@@ -23673,8 +23545,8 @@
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
     "notes": {
-      "en": "Published payouts up to USD 1,000. Check the official policy for current scope and rules.",
-      "id": "Pembayaran terpublikasi hingga USD 1.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+      "en": "Bug bounty closed in July 2026; security reports still accepted by email. Check the official page for current status.",
+      "id": "Bug bounty ditutup Juli 2026; laporan keamanan tetap diterima via email. Periksa halaman resmi untuk status terkini."
     }
   },
   {
@@ -23918,8 +23790,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against you for security research conducted according to this policy",
     "recognition": [
       "thanks",
       "swag"
@@ -23996,8 +23868,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Simply Voting will not pursue legal action against researchers who act in good faith and in accordance with this policy.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -24464,22 +24336,22 @@
   },
   {
     "id": "global-somnoai",
-    "name": "SomnoAI",
+    "name": "Vynalth AI",
     "country_code": "GLOBAL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://sleepsomno.com/en/security/bug-bounty",
-    "policy_url": "https://sleepsomno.com/en/security/bug-bounty",
+    "official_url": "https://vynalthai.com/en/security/bug-bounty",
+    "policy_url": "https://vynalthai.com/en/security/bug-bounty",
     "contact_url": null,
-    "contact_email": "sleepsomno.com",
+    "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "sleepsomno.com"
+      "vynalthai.com"
     ],
     "channels": [
-      "email"
+      "other"
     ],
     "safe_harbor": "unknown",
     "safe_harbor_evidence": null,
@@ -24495,8 +24367,8 @@
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
     "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+      "en": "Program page now under the Vynalth AI name. Check the official policy for current scope and rules.",
+      "id": "Halaman program kini memakai nama Vynalth AI. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -24896,8 +24768,8 @@
       "email",
       "portal"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and comply with this policy, Stalwart Labs S.L. will: Not initiate or support legal action against you in connection with your research;",
     "recognition": [
       "hall_of_fame",
       "swag"
@@ -25046,8 +24918,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who: Act in good faith, follow this policy, do not exploit vulnerabilities beyond proof-of-concept, and do not access or modify other users' data",
     "recognition": [
       "thanks"
     ],
@@ -25176,43 +25048,6 @@
     "notes": {
       "en": "HQ: United States. CRM software vendor with a bug bounty program page.",
       "id": "Vendor perangkat lunak CRM yang berbasis di Amerika Serikat dengan halaman program bug bounty."
-    }
-  },
-  {
-    "id": "global-superside",
-    "name": "Superside",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.superside.com/bug-bounty-program-policy",
-    "policy_url": "https://www.superside.com/bug-bounty-program-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "superside.com"
-    ],
-    "channels": [
-      "other"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "We agree not to pursue legal action against individuals who: Engage in testing of systems/research without harming Superside or its customers/users",
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -25385,8 +25220,8 @@
       "email",
       "security_txt"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in regard to the report,",
     "recognition": [
       "hall_of_fame"
     ],
@@ -26607,7 +26442,7 @@
     "name": "Toolglade",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "passive",
+    "program_type": "active",
     "official_url": "https://toolglade.com/security-policy",
     "policy_url": "https://toolglade.com/security-policy",
     "contact_url": null,
@@ -26621,8 +26456,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We won't pursue legal action against researchers who: Make a good-faith effort to follow this policy",
     "recognition": [
       "thanks"
     ],
@@ -27780,8 +27615,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will work with you to understand and resolve the issue quickly, and urlscan.io will not recommend or pursue legal action related to your research.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -27990,47 +27825,6 @@
     }
   },
   {
-    "id": "global-val-town",
-    "name": "Val Town",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://docs.val.town/contact-us/security/",
-    "policy_url": "https://docs.val.town/contact-us/security/",
-    "contact_url": null,
-    "contact_email": "security@val.town",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "val.town",
-      "valtown.email",
-      "api.val.town",
-      "esm.town",
-      "val.run"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Policy page returned bot protection during checks; verify current rules on the official page.",
-      "id": "Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
-    }
-  },
-  {
     "id": "global-vanta",
     "name": "Vanta",
     "country_code": "GLOBAL",
@@ -28049,8 +27843,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Vanta will not recommend or pursue legal action related to your research.",
     "recognition": [
       "unknown"
     ],
@@ -28517,7 +28311,7 @@
     "name": "voibly.app",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://voibly.app/security",
     "policy_url": "https://voibly.app/security",
     "contact_url": null,
@@ -28832,8 +28626,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research authorized, and Wallbox will not pursue legal action for accidental and good faith violations of this policy.",
     "recognition": [
       "unknown"
     ],
@@ -29122,7 +28916,7 @@
     "name": "Whirlpool",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "passive",
+    "program_type": "active",
     "official_url": "https://www.whirlpool.com/productsecurity.html",
     "policy_url": "https://www.whirlpool.com/productsecurity.html",
     "contact_url": null,
@@ -29147,8 +28941,8 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We adopt the Gold Standard Safe Harbor to enable security researchers to conduct vulnerability research without fear of legal action.",
     "recognition": [
       "thanks"
     ],
@@ -29542,7 +29336,7 @@
     "name": "WorkoutGen",
     "country_code": "GLOBAL",
     "category": "company",
-    "program_type": "passive",
+    "program_type": "active",
     "official_url": "https://workoutgen.app/security/",
     "policy_url": "https://workoutgen.app/security/",
     "contact_url": null,
@@ -29743,8 +29537,8 @@
       "email",
       "form"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Not pursuing legal action against researchers who adhere to this policy.",
     "recognition": [
       "thanks"
     ],

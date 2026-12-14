@@ -103,8 +103,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wanneer je je aan onze spelregels houdt ondernemen we geen juridische stappen n.a.v. je onderzoek",
     "recognition": [
       "unknown"
     ],
@@ -819,8 +819,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you adhere to the above conditions, we will not take any criminal or civil action against you regarding the report.",
     "recognition": [
       "unknown"
     ],
@@ -916,7 +916,7 @@
     "name": "Centric",
     "country_code": "NL",
     "category": "company",
-    "program_type": "passive",
+    "program_type": "active",
     "official_url": "https://centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/",
     "policy_url": "https://centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/",
     "contact_url": null,
@@ -930,8 +930,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als je aan de bovenstaande voorwaarden hebt voldaan, ondernemen wij geen juridische stappen tegen je met betrekking tot de melding;",
     "recognition": [
       "thanks"
     ],
@@ -1117,8 +1117,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Houd je je aan onze spelregels, dan doen we geen aangifte tegen je voor strafbare feiten die je begaat bij het melden van een beveiligingsprobleem.",
     "recognition": [
       "thanks"
     ],
@@ -2701,8 +2701,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in regard to the report",
     "recognition": [
       "unknown"
     ],
@@ -3865,8 +3865,8 @@
       "email",
       "portal"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not initiate legal action against you",
     "recognition": [
       "thanks"
     ],
@@ -4044,7 +4044,7 @@
     "name": "NN Group",
     "country_code": "NL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.nn-group.com/ethical-hacking-responsible-disclosure",
     "policy_url": "https://www.nn-group.com/ethical-hacking-responsible-disclosure",
     "contact_url": null,
@@ -4063,11 +4063,8 @@
     "recognition": [
       "unknown"
     ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "EUR 25 to 300 per published payout range; check official policy for current tiers.",
-      "id": "EUR 25 to 300 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
-    },
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
@@ -4075,8 +4072,8 @@
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
     "notes": {
-      "en": "Published payouts up to EUR 300. Acknowledgement target 5 days. Check the official policy for current scope and rules.",
-      "id": "Pembayaran terpublikasi hingga EUR 300. Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+      "en": "Responsible disclosure submissions paused since 2026-11-09, except for critical vulnerabilities. Check the official page for current status.",
+      "id": "Pengiriman responsible disclosure dijeda sejak 2026-11-09, kecuali kerentanan kritis. Periksa halaman resmi untuk status terkini."
     }
   },
   {
@@ -4173,8 +4170,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "As long as you take the necessary efforts to prevent further violations of privacy, destruction of data, or interruptions or negative effects on our services, we will not take steps against your having violated our security, unless we have reasonable grounds to suspect that you are not acting in good faith.",
     "recognition": [
       "unknown"
     ],
@@ -4285,8 +4282,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Houd je je aan de voorwaarden hierboven? Dan ondernemen we geen juridische stappen.",
     "recognition": [
       "thanks"
     ],
@@ -4924,8 +4921,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "ProRail zal in dat geval geen juridische stappen tegen je ondernemen.",
     "recognition": [
       "thanks"
     ],
@@ -5747,8 +5744,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als je hebt gehandeld in overeenstemming met de hierboven genoemde voorwaarden, zullen we geen juridische stappen tegen je ondernemen met betrekking tot de melding.",
     "recognition": [
       "thanks",
       "swag"
@@ -6166,8 +6163,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "If you have acted in accordance with the above conditions, Van Lanschot Kempen will have no reason to press charges.",
     "recognition": [
       "unknown"
     ],
@@ -6676,7 +6673,7 @@
     "name": "Waternet",
     "country_code": "NL",
     "category": "company",
-    "program_type": "active",
+    "program_type": "passive",
     "official_url": "https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/",
     "policy_url": "https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/",
     "contact_url": "https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/",

@@ -514,8 +514,8 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have met the above requirements, you will not be unduly penalized or subjected to any legal action for performing research.",
     "recognition": [
       "hall_of_fame"
     ],
