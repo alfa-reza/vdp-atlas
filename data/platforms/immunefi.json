@@ -1,6 +1,6 @@
 {
   "platform": "immunefi",
-  "synced_at": "2026-12-12",
+  "synced_at": "2026-12-13",
   "programs": [
     {
       "id": "im-0x",
@@ -17,7 +17,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -36,7 +36,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 32,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -55,7 +55,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 32,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -74,7 +74,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -93,7 +93,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 12,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -112,7 +112,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -131,7 +131,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -150,7 +150,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -169,7 +169,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 82,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -188,26 +188,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 29,
-      "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": true
-    },
-    {
-      "id": "im-aevo",
-      "platform": "immunefi",
-      "name": "Aevo",
-      "program_url": "https://immunefi.com/bug-bounty/Aevo/information/",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": 300000,
-      "reward_currency": "USD",
-      "safe_harbor": "unknown",
-      "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -226,7 +207,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -245,7 +226,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -264,7 +245,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -283,7 +264,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -302,7 +283,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 181,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -321,7 +302,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 13,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -340,7 +321,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 12,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -359,7 +340,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -378,7 +359,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -397,7 +378,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 77,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -416,7 +397,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -435,7 +416,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 18,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "paused",
       "managed": true
     },
@@ -454,7 +435,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 28,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "paused",
       "managed": true
     },
@@ -473,7 +454,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 22,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -492,7 +473,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 24,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "paused",
       "managed": true
     },
@@ -511,7 +492,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 244,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -530,7 +511,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -549,7 +530,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 38,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -568,7 +549,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -587,7 +568,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 11,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -606,7 +587,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -625,7 +606,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -644,7 +625,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 12,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -663,7 +644,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 16,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -681,8 +662,8 @@
       "reward_max": 3000000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 25,
-      "scope_out_count": 0,
+      "scope_in_count": 26,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -701,7 +682,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -720,7 +701,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 255,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -739,7 +720,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 24,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -758,7 +739,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 27,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -777,7 +758,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -796,7 +777,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 90,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -815,7 +796,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -834,7 +815,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 39,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "paused",
       "managed": true
     },
@@ -853,7 +834,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 11,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -872,7 +853,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -891,7 +872,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -910,7 +891,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 15,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -929,7 +910,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 46,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -948,7 +929,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 304,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -967,7 +948,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 28,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -986,7 +967,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 62,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1005,7 +986,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 9,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1024,7 +1005,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 36,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1043,7 +1024,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 30,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1062,7 +1043,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 9,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1081,7 +1062,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 21,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1100,7 +1081,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1119,7 +1100,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 27,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1138,7 +1119,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1157,7 +1138,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1176,7 +1157,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 250,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1195,7 +1176,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1214,7 +1195,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 36,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1233,7 +1214,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1252,7 +1233,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1271,7 +1252,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 8,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1290,7 +1271,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 14,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1309,7 +1290,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1328,7 +1309,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 9,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1347,7 +1328,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 73,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1366,7 +1347,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 222,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1385,7 +1366,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1404,7 +1385,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1423,7 +1404,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 10,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1442,7 +1423,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 15,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1461,7 +1442,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 18,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1480,7 +1461,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 13,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1499,7 +1480,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 55,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1518,7 +1499,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 23,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1537,7 +1518,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 11,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1556,7 +1537,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 19,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1575,7 +1556,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 11,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1594,7 +1575,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1613,7 +1594,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 30,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1632,7 +1613,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1651,7 +1632,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 45,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1670,7 +1651,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 23,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1689,7 +1670,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 53,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1708,7 +1689,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "paused",
       "managed": true
     },
@@ -1727,7 +1708,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 40,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1746,7 +1727,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1765,7 +1746,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 10,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1784,7 +1765,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1803,7 +1784,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 56,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1822,7 +1803,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 33,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1841,7 +1822,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1860,7 +1841,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 11,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "paused",
       "managed": true
     },
@@ -1879,7 +1860,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 11,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1898,7 +1879,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 72,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1917,7 +1898,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 123,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1936,7 +1917,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1955,7 +1936,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1974,7 +1955,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -1993,7 +1974,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 45,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2012,7 +1993,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2031,7 +2012,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 64,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2050,7 +2031,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 19,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2069,7 +2050,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2088,7 +2069,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 217,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2107,7 +2088,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 24,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2126,7 +2107,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 15,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2145,7 +2126,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 13,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2164,7 +2145,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 9,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2183,7 +2164,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 74,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2202,7 +2183,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 9,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2221,7 +2202,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 77,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2240,7 +2221,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 18,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2259,7 +2240,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 10,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2278,7 +2259,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 27,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2297,7 +2278,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2316,7 +2297,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2335,7 +2316,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 11,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2354,7 +2335,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 29,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2373,7 +2354,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 263,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2392,7 +2373,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 9,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2411,7 +2392,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "paused",
       "managed": true
     },
@@ -2430,7 +2411,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 355,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2449,7 +2430,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2468,7 +2449,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 37,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2487,7 +2468,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 8,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2506,7 +2487,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 22,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2525,7 +2506,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2544,7 +2525,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 11,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2563,7 +2544,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2582,7 +2563,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2601,7 +2582,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2620,7 +2601,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 0,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "invite_only",
       "managed": true
     },
@@ -2639,7 +2620,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 36,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2658,7 +2639,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 32,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2677,7 +2658,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2696,7 +2677,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 10,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2715,7 +2696,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "paused",
       "managed": true
     },
@@ -2734,7 +2715,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 47,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2753,7 +2734,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2772,7 +2753,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2791,7 +2772,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 14,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2810,7 +2791,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 31,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2829,7 +2810,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 50,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2848,7 +2829,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 11,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2867,7 +2848,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 9,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2886,7 +2867,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 20,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "paused",
       "managed": true
     },
@@ -2905,7 +2886,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 32,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2924,7 +2905,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 235,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     },
@@ -2943,7 +2924,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 236,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": true
     }

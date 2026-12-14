@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **143 public programs** synced from Intigriti (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **135 public programs** synced from Intigriti (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -14,7 +14,7 @@
 
 </details>
 
-**Jump to letter:** [#](#letter-other) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Y](#letter-y) · [Z](#letter-z)
+**Jump to letter:** [#](#letter-other) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Z](#letter-z)
 
 <a id="letter-other"></a>
 
@@ -77,16 +77,13 @@
 - [Exoscale Bug Bounty](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-f"></a>
 
-- [Fing Bug Bounty Program](https://www.intigriti.com/programs/lansweeper/fing/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Flywire Vulnerability Disclose Program](https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail)
 <a id="letter-g"></a>
 
 - [Grafana Labs - Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail)
-- [GULP](https://www.intigriti.com/programs/randstad/gulp/detail)
 <a id="letter-h"></a>
 
-- [Here Technologies](https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Het Laatste Nieuws](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Het Parool](https://www.intigriti.com/programs/dpgm/hetparool/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Hex Vulnerability Disclosure Program](https://www.intigriti.com/programs/hex/hex/detail)
@@ -127,7 +124,6 @@
 - [Nexuzhealth](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Nexuzhealth VDP](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail)
 - [Nexuzhealth Web PACS](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Ninja Kiwi Games Bug Bounty program](https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NVIDIA Public Bug Bounty](https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NVIDIA Vulnerability Disclosure Program](https://www.intigriti.com/programs/nvidia/nvidiavdp/detail)
 - [NxtPort VDP](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail)
@@ -139,7 +135,6 @@
 <a id="letter-p"></a>
 
 - [PeopleCert VDP](https://www.intigriti.com/programs/peoplecert/peoplecert/detail)
-- [Personio](https://www.intigriti.com/programs/personio/personio/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Port of Antwerp-Bruges](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Posten Bring Responsible Disclosure](https://www.intigriti.com/programs/postenbringas/vdp/detail)
 - [Posti Bug Bounty](https://www.intigriti.com/programs/posti/postibugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -172,7 +167,6 @@
 <a id="letter-t"></a>
 
 - [Tekion VDP](https://www.intigriti.com/programs/tekion/tekionvdp/detail)
-- [Tempo-Team](https://www.intigriti.com/programs/randstad/tempo-team/detail)
 - [The Coca-Cola Company Vulnerability Disclosure Program](https://www.intigriti.com/programs/tccc/coca-cola/detail)
 - [The Perfume Shop](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [The Telegraph VDP](https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail)
@@ -187,7 +181,6 @@
 - [Ubisoft Responsible Disclosure Program](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail)
 - [University of Basel VDP](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)
 - [Universitätsspital Zürich VDP](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail)
-- [Uphold](https://www.intigriti.com/programs/Uphold/upholdcom/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [UZ Leuven](https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-v"></a>
 
@@ -203,9 +196,6 @@
 - [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [WP Engine VDP](https://www.intigriti.com/programs/wpengine/wpengine/detail)
 - [Wärtsilä Vulnerability Disclosure Program](https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail)
-<a id="letter-y"></a>
-
-- [Yacht](https://www.intigriti.com/programs/randstad/yacht/detail)
 <a id="letter-z"></a>
 
 - [Zabka Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)

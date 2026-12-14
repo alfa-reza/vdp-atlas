@@ -1,26 +1,7 @@
 {
   "platform": "redstorm",
-  "synced_at": "2026-12-11",
+  "synced_at": "2026-12-13",
   "programs": [
-    {
-      "id": "rs-axisnetapp",
-      "platform": "redstorm",
-      "name": "XLSMART - AXISnet Bug Bounty Program",
-      "program_url": "https://www.redstorm.io/program/axisnetapp",
-      "website": null,
-      "country_code": "ID",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": 10000000,
-      "reward_currency": "IDR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 1,
-      "scope_out_count": 8,
-      "submission_state": "open",
-      "managed": true
-    },
     {
       "id": "rs-rswebapppltf",
       "platform": "redstorm",

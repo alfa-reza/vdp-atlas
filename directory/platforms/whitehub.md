@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **8 public programs** synced from WhiteHub (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **10 public programs** synced from WhiteHub (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -19,8 +19,10 @@
 - [Farm](https://whitehub.net/programs/farm)
 - [Hackme](https://whitehub.net/programs/hackme)
 - [Locker Password Manager](https://whitehub.net/programs/locker) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Nami Exchange](https://whitehub.net/programs/nami) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [NukeViet](https://whitehub.net/programs/nukeviet)
 - [One Mount Group](https://whitehub.net/programs/one-mount) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [oRPC](https://whitehub.net/programs/orpc) (paused)
 - [Vulnerability Disclosure](https://whitehub.net/programs/vdp)
 
 ---

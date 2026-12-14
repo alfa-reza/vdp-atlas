@@ -1,6 +1,6 @@
 {
   "platform": "whitehub",
-  "synced_at": "2026-12-12",
+  "synced_at": "2026-12-13",
   "programs": [
     {
       "id": "wh-cystack",
@@ -79,6 +79,25 @@
       "managed": true
     },
     {
+      "id": "wh-nami",
+      "platform": "whitehub",
+      "name": "Nami Exchange",
+      "program_url": "https://whitehub.net/programs/nami",
+      "website": null,
+      "country_code": "VN",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": 7000000,
+      "reward_currency": "VND",
+      "safe_harbor": "unknown",
+      "scope_in_count": 4,
+      "scope_out_count": 0,
+      "submission_state": "paused",
+      "managed": true
+    },
+    {
       "id": "wh-nukeviet",
       "platform": "whitehub",
       "name": "NukeViet",
@@ -114,6 +133,25 @@
       "scope_in_count": 0,
       "scope_out_count": 0,
       "submission_state": "open",
+      "managed": true
+    },
+    {
+      "id": "wh-orpc",
+      "platform": "whitehub",
+      "name": "oRPC",
+      "program_url": "https://whitehub.net/programs/orpc",
+      "website": null,
+      "country_code": "VN",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": false,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": 1,
+      "scope_out_count": 0,
+      "submission_state": "paused",
       "managed": true
     },
     {
