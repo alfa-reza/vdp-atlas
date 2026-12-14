@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **594 public programs** synced from HackerOne (Hosted) (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **594 public programs** synced from HackerOne (Hosted) (last synced `2026-12-14`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -92,7 +92,7 @@
 - [Boozt Fashion AB](https://hackerone.com/boozt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Bose (VDP)](https://hackerone.com/bose_vdp)
 - [Box BB](https://hackerone.com/box_private) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
+- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Braze, Inc.](https://hackerone.com/braze_inc) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Brightspeed](https://hackerone.com/brightspeed)
 - [British Airways VDP](https://hackerone.com/british_airways_vdp)
@@ -188,7 +188,7 @@
 - [Elastic](https://hackerone.com/elastic) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [eMoney Advisor](https://hackerone.com/emoney-advisor)
 - [Endless Group](https://hackerone.com/endless_group) (paused)
-- [Enjin](https://hackerone.com/enjin) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Enjin](https://hackerone.com/enjin) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Epic Games](https://hackerone.com/epicgames) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Epic Games VDP](https://hackerone.com/epicgames-vdp)
 - [Equifax-vdp](https://hackerone.com/equifax)
@@ -247,7 +247,7 @@
 - [Global Payments](https://hackerone.com/global-payments) (paused)
 - [Glovo](https://hackerone.com/glovo) (paused)
 - [Gmelius](https://hackerone.com/gmelius)
-- [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [GoCD](https://hackerone.com/gocd) (paused)
 - [GoDaddy VDP](https://hackerone.com/godaddy-vdp)
 - [Gogo VDP](https://hackerone.com/gogo_vdp)
@@ -452,7 +452,7 @@
 - [Pfizer](https://hackerone.com/pfizer)
 - [Phabricator](https://hackerone.com/phabricator) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [PhonePe](https://hackerone.com/phonepe_vdp)
-- [phpBB](https://hackerone.com/phpbb)
+- [phpBB](https://hackerone.com/phpbb) (paused)
 - [Picsart](https://hackerone.com/picsart)
 - [Ping Identity](https://hackerone.com/pingidentity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [pixiv](https://hackerone.com/pixiv) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
