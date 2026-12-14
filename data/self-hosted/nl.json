@@ -5729,6 +5729,45 @@
     }
   },
   {
+    "id": "nl-topicus",
+    "name": "Topicus",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://topicus.nl/disclosure",
+    "policy_url": "https://topicus.nl/disclosure",
+    "contact_url": null,
+    "contact_email": "security@topicus.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "topicus.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks",
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-touch-incentive",
     "name": "Touch Incentive",
     "country_code": "NL",
@@ -6099,6 +6138,51 @@
     "notes": {
       "en": "Amsterdam museum. Detailed report template requested (URL, type, steps, risk). No malware, no data copying/altering/deleting. No participant limit.",
       "id": "Museum Amsterdam. Diminta templat laporan rinci (URL, tipe, langkah, risiko). Tanpa malware, tanpa menyalin/mengubah/menghapus data. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "nl-van-lanschot-kempen",
+    "name": "Van Lanschot Kempen",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.vanlanschotkempen.com/en-nl/security/responsible-disclosure-policy",
+    "policy_url": "https://www.vanlanschotkempen.com/en-nl/security/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure@vanlanschotkempen.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "evivanlanschot.nl",
+      "merciervanlanschot.be",
+      "vanlanschot.be",
+      "vanlanschot.com",
+      "vanlanschot.nl",
+      "vanlanschotkempen.com",
+      "vanlanschotkempen.nl",
+      "vlkdigital.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -6588,6 +6672,44 @@
     }
   },
   {
+    "id": "nl-waternet",
+    "name": "Waternet",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/",
+    "policy_url": "https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/",
+    "contact_url": "https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.waternet.nl/securitytxt/pgp-key",
+    "hall_of_fame_url": null,
+    "domains": [
+      "waternet.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-waterschap-hollandse-delta",
     "name": "Waterschap Hollandse Delta",
     "country_code": "NL",
@@ -7035,6 +7157,43 @@
     "notes": {
       "en": "official provincial responsible-disclosure page; explicit safe harbor; discretionary relationship gift (\"relatiegeschenk\"); no name mention promised; fix ≤60 days; report generally first, then a secure upload link follows",
       "id": "halaman responsible disclosure resmi provinsi; safe harbor eksplisit; hadiah relasi diskresioner (\"relatiegeschenk\"); tanpa janji penyebutan nama; perbaikan ≤60 hari; laporan umum dulu, lalu tautan upload aman menyusul"
+    }
+  },
+  {
+    "id": "nl-zenya",
+    "name": "Zenya",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://zenya-software.com/coordinated-vulnerability-disclosure/",
+    "policy_url": "https://zenya-software.com/coordinated-vulnerability-disclosure/",
+    "contact_url": "https://forms.zenya.work/psbr6j9omo/1325",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zenya-software.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {

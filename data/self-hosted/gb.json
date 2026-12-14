@@ -4227,6 +4227,43 @@
     }
   },
   {
+    "id": "gb-tribepad",
+    "name": "Tribepad",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://tribepad.b-cdn.net/app/uploads/2025/09/Vulnerability-Disclosure-Program.pdf",
+    "policy_url": "https://tribepad.b-cdn.net/app/uploads/2025/09/Vulnerability-Disclosure-Program.pdf",
+    "contact_url": null,
+    "contact_email": "security@tribepad.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tribepad.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "gb-uk-gov-uk-vulnerability-reporting",
     "name": "UK; GOV.UK vulnerability reporting",
     "country_code": "GB",

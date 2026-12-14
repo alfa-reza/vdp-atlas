@@ -80,6 +80,46 @@
     "program_type": "passive"
   },
   {
+    "id": "lt-spectrocoin",
+    "name": "SpectroCoin",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://spectrocoin.com/bug-bounty.html",
+    "policy_url": "https://spectrocoin.com/bug-bounty.html",
+    "contact_url": null,
+    "contact_email": "technical@spectrocoin.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "spectrocoin.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 200 to 15,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 200 to 15.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 15,000. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 15.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "lt-vilnius-cyber-grid",
     "name": "Vilnius Cyber Grid",
     "country_code": "LT",

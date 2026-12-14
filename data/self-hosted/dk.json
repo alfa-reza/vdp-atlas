@@ -495,6 +495,43 @@
     }
   },
   {
+    "id": "dk-orsted",
+    "name": "Ørsted",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://orsted.com/.well-known/vulnerability-disclosure-policy.html",
+    "policy_url": "https://orsted.com/.well-known/vulnerability-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": "offsec@orsted.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://orsted.com/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "orsted.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "dk-punktum-dk-dk-registry",
     "name": "Punktum dk; .dk registry",
     "country_code": "DK",

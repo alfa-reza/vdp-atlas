@@ -2508,6 +2508,43 @@
     }
   },
   {
+    "id": "de-strato",
+    "name": "STRATO",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.strato.de/sicherheit/#content-area-5",
+    "policy_url": "https://www.strato.de/sicherheit/#content-area-5",
+    "contact_url": null,
+    "contact_email": "security@strato.de",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://keys.openpgp.org/search?q=security%40strato.de",
+    "hall_of_fame_url": null,
+    "domains": [
+      "strato.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 1 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "de-stuttgart",
     "name": "Stuttgart",
     "country_code": "DE",
