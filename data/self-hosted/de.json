@@ -1858,6 +1858,44 @@
     }
   },
   {
+    "id": "de-password-depot",
+    "name": "Password Depot",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.password-depot.de/en/resources/trust-center/vulnerability-disclosure-policy.htm",
+    "policy_url": "https://www.password-depot.de/en/resources/trust-center/vulnerability-disclosure-policy.htm",
+    "contact_url": null,
+    "contact_email": "security@password-depot.de",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.password-depot.de/.well-known/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "password-depot.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "de-paymill",
     "name": "Paymill",
     "country_code": "DE",
@@ -2005,6 +2043,45 @@
     "notes": {
       "en": "Saxony State Chancellery CVD policy providing explicit safe harbor guarantees.",
       "id": "Kebijakan CVD Kanselir Negara Bagian Sachsen yang memberikan jaminan safe harbor eksplisit."
+    }
+  },
+  {
+    "id": "de-s-communication-services",
+    "name": "S-Communication Services",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.s-communication.de/BugBounty.html",
+    "policy_url": "https://www.s-communication.de/BugBounty.html",
+    "contact_url": null,
+    "contact_email": "bugbounty@s-communication.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sparkasse.de",
+      "s-communication.de",
+      "sparkassen-finanzportal.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {

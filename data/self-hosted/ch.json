@@ -963,6 +963,48 @@
     }
   },
   {
+    "id": "ch-skribble",
+    "name": "Skribble",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.skribble.com/security/disclosure",
+    "policy_url": "https://www.skribble.com/security/disclosure",
+    "contact_url": null,
+    "contact_email": "security@skribble.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.skribble.com/security/pgp.asc",
+    "hall_of_fame_url": "https://www.skribble.com/security/acknowledgements",
+    "domains": [
+      "my.skribble.com",
+      "api.skribble.com",
+      "skribble.com",
+      "skribble.cloud"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "category": "subnational_government",
     "channels": [
       "form"

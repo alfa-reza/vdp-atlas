@@ -496,6 +496,44 @@
     }
   },
   {
+    "id": "se-nordnet",
+    "name": "Nordnet",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.nordnet.se/security-disclosure",
+    "policy_url": "https://www.nordnet.se/security-disclosure",
+    "contact_url": null,
+    "contact_email": "security@nordnet.se",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/BF1F52796C852E645B2F35124D3DBD211E9192F5",
+    "hall_of_fame_url": "https://www.nordnet.se/security-disclosure/hall-of-fame",
+    "domains": [
+      "nordnet.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "se-partille-kommun",
     "name": "Partille kommun",
     "country_code": "SE",

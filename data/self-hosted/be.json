@@ -342,6 +342,43 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "be-oh-dear",
+    "name": "Oh Dear",
+    "country_code": "BE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ohdear.app/security",
+    "policy_url": "https://ohdear.app/security",
+    "contact_url": null,
+    "contact_email": "security@ohdear.app",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ohdear.app"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Email: security@ohdear.app Response time: We commit to responding within 24 hours Safe harbor: We won't pursue legal action against security researchers acting in good faith Please give us reasonable time to fix issues before disclosing them publicly",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 1 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "be-port-of-antwerp-bruges",
     "name": "Port of Antwerp-Bruges",
     "country_code": "BE",

@@ -1,5 +1,42 @@
 [
   {
+    "id": "lu-circl",
+    "name": "CIRCL",
+    "country_code": "LU",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.circl.lu/pub/responsible-vulnerability-disclosure/",
+    "policy_url": "https://www.circl.lu/pub/responsible-vulnerability-disclosure/",
+    "contact_url": "https://www.circl.lu/report/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "circl.lu"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Luxembourg national computer security incident response center with a vulnerability disclosure policy.",
+      "id": "Pusat tanggap insiden keamanan komputer nasional Luksemburg dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
     "id": "lu-govcert-lu",
     "name": "GOVCERT.LU",
     "country_code": "LU",
@@ -38,6 +75,43 @@
     }
   },
   {
+    "id": "lu-passbolt",
+    "name": "Passbolt",
+    "country_code": "LU",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.passbolt.com/docs/contribute/security/vulnerability/",
+    "policy_url": "https://www.passbolt.com/docs/contribute/security/vulnerability/",
+    "contact_url": null,
+    "contact_email": "security@passbolt.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://keys.mailvelope.com/pks/lookup?op=get&search=security%40passbolt.com",
+    "hall_of_fame_url": null,
+    "domains": [
+      "passbolt.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "lu-restena-csirt",
     "name": "Restena-CSIRT",
     "country_code": "LU",
@@ -73,43 +147,6 @@
     "notes": {
       "en": "no recognition promised; passive-findings channel; research/education NREN CSIRT (incl. University of Luxembourg community); coordination channel, not a university VDP",
       "id": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT NREN riset/pendidikan (termasuk komunitas University of Luxembourg); kanal koordinasi, bukan VDP universitas"
-    }
-  },
-  {
-    "id": "lu-circl",
-    "name": "CIRCL",
-    "country_code": "LU",
-    "category": "national_government",
-    "program_type": "active",
-    "official_url": "https://www.circl.lu/pub/responsible-vulnerability-disclosure/",
-    "policy_url": "https://www.circl.lu/pub/responsible-vulnerability-disclosure/",
-    "contact_url": "https://www.circl.lu/report/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "circl.lu"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Luxembourg national computer security incident response center with a vulnerability disclosure policy.",
-      "id": "Pusat tanggap insiden keamanan komputer nasional Luksemburg dengan kebijakan pengungkapan kerentanan."
     }
   }
 ]

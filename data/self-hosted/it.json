@@ -1016,6 +1016,44 @@
     }
   },
   {
+    "id": "it-prima",
+    "name": "Prima",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.helloprima.com/security",
+    "policy_url": "https://www.helloprima.com/security",
+    "contact_url": null,
+    "contact_email": "security-report@prima.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "helloprima.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "What we promise If you have followed the instructions above, we will not take any legal action against you concerning the report",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IT"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "it-provincia-di-benevento",
     "name": "Provincia di Benevento",
     "country_code": "IT",

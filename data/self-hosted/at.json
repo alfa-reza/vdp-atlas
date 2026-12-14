@@ -262,6 +262,82 @@
     }
   },
   {
+    "id": "at-orf",
+    "name": "ORF",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://der.orf.at/vdp100.html",
+    "policy_url": "https://der.orf.at/vdp100.html",
+    "contact_url": null,
+    "contact_email": "ciso@orf.at",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://der.orf.at/vdp100.html#HOF2",
+    "domains": [
+      "orf.at"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "at-proxmox",
+    "name": "Proxmox",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://pve.proxmox.com/wiki/Security_Reporting",
+    "policy_url": "https://pve.proxmox.com/wiki/Security_Reporting",
+    "contact_url": null,
+    "contact_email": "security@proxmox.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://enterprise.proxmox.com/debian/security-report.gpg.pub",
+    "hall_of_fame_url": null,
+    "domains": [
+      "pve.proxmox.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 1 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "at-sparkasse-austria",
     "name": "Sparkasse Austria",
     "country_code": "AT",

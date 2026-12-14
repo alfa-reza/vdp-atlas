@@ -4155,6 +4155,44 @@
     }
   },
   {
+    "id": "nl-ns-nederlandse-spoorwegen",
+    "name": "NS (Nederlandse Spoorwegen)",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf",
+    "policy_url": "https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@ns.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ocp.ns.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-nwb-bank",
     "name": "NWB Bank",
     "country_code": "NL",
@@ -4226,6 +4264,44 @@
     "notes": {
       "en": "NXP is a Netherlands-headquartered semiconductor company with a PSIRT vulnerability reporting page.",
       "id": "NXP adalah perusahaan semikonduktor yang berbasis di Belanda dengan halaman pelaporan kerentanan PSIRT."
+    }
+  },
+  {
+    "id": "nl-odido",
+    "name": "Odido",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://assets.odido.nl/x/70e0c93ba2/responsible_disclosure.pdf",
+    "policy_url": "https://assets.odido.nl/x/70e0c93ba2/responsible_disclosure.pdf",
+    "contact_url": null,
+    "contact_email": "cert@odido.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "assets.odido.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -4527,6 +4603,46 @@
     }
   },
   {
+    "id": "nl-picnic",
+    "name": "Picnic",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://picnic.app/responsible-disclosure",
+    "policy_url": "https://picnic.app/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@picnic.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://picnic.app/responsible-disclosure/hall-of-fame",
+    "domains": [
+      "picnic.app"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL",
+      "DE",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-pixelbar",
     "name": "Pixelbar",
     "country_code": "NL",
@@ -4787,6 +4903,43 @@
     "notes": {
       "en": "PostNL's responsible disclosure page promises no legal action for compliant reports, hall-of-fame mention and goodies for medium/high-risk findings, with reports assessed via Zerocopter.",
       "id": "Halaman responsible disclosure PostNL menjanjikan tidak ada tindakan hukum bagi laporan yang mematuhi aturan, penyebutan di hall of fame dan goodies untuk temuan risiko sedang/tinggi, dengan laporan dinilai melalui Zerocopter."
+    }
+  },
+  {
+    "id": "nl-prorail",
+    "name": "ProRail",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.prorail.nl/responsible-disclosure",
+    "policy_url": "https://www.prorail.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@prorail.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prorail.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -5087,6 +5240,44 @@
     "notes": {
       "en": "HoF (4 names); 5-day response; confirm contact email on the official page",
       "id": "HoF (4 nama); respons 5 hari; konfirmasi email kontak di halaman resmi"
+    }
+  },
+  {
+    "id": "nl-schuberg-philis",
+    "name": "Schuberg Philis",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://schubergphilis.com/security",
+    "policy_url": "https://schubergphilis.com/security",
+    "contact_url": null,
+    "contact_email": "abuse@schubergphilis.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://schubergphilis.com/security-hall-of-fame",
+    "domains": [
+      "schubergphilis.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
     }
   },
   {
