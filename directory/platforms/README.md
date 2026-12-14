@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **1,870 public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md) and are not counted as verified self-hosted programs.
+> **1,874 public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md) and are not counted as verified self-hosted programs.
 
 ## Hosted Platforms
 
@@ -14,10 +14,10 @@
 | [Bug Bounty CH (SignalFisher)](bugbountych.md) | 45 | `2026-12-13` |
 | [Bugcrowd](bugcrowd.md) | 515 | `2026-12-13` |
 | [GoBugFree](gobugfree.md) | 27 | `2026-12-13` |
-| [HackenProof](hackenproof.md) | 192 | `2026-12-13` |
-| [HackerOne (Hosted)](hackerone-hosted.md) | 594 | `2026-12-13` |
-| [Immunefi](immunefi.md) | 154 | `2026-12-13` |
-| [Intigriti](intigriti.md) | 135 | `2026-12-13` |
+| [HackenProof](hackenproof.md) | 192 | `2026-12-14` |
+| [HackerOne (Hosted)](hackerone-hosted.md) | 594 | `2026-12-14` |
+| [Immunefi](immunefi.md) | 154 | `2026-12-14` |
+| [Intigriti](intigriti.md) | 139 | `2026-12-14` |
 | [IssueHunt](issuehunt.md) | 26 | `2026-12-13` |
 | [RedStorm](redstorm.md) | 1 | `2026-12-13` |
 | [Secuna](secuna.md) | 4 | `2026-12-13` |
