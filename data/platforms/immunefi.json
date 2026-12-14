@@ -1,6 +1,6 @@
 {
   "platform": "immunefi",
-  "synced_at": "2026-12-13",
+  "synced_at": "2026-12-14",
   "programs": [
     {
       "id": "im-0x",
@@ -225,7 +225,7 @@
       "reward_max": 30000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 3,
+      "scope_in_count": 2,
       "scope_out_count": null,
       "submission_state": "open",
       "managed": true
@@ -1498,7 +1498,7 @@
       "reward_max": 80000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 23,
+      "scope_in_count": 38,
       "scope_out_count": null,
       "submission_state": "open",
       "managed": true
@@ -1593,7 +1593,7 @@
       "reward_max": 2000000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 30,
+      "scope_in_count": 31,
       "scope_out_count": null,
       "submission_state": "open",
       "managed": true
