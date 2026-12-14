@@ -8577,6 +8577,82 @@
     }
   },
   {
+    "id": "global-flatexdegiro",
+    "name": "flatexDEGIRO",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://flatexdegiro.com/English/vulnerability-disclosure/default.aspx",
+    "policy_url": "https://flatexdegiro.com/English/vulnerability-disclosure/default.aspx",
+    "contact_url": null,
+    "contact_email": "vulnerability@flatexdegiro.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flatexdegiro.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Target konfirmasi 3 hari. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    }
+  },
+  {
+    "id": "global-flixbus",
+    "name": "FlixBus",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://global.flixbus.com/responsible-disclosure",
+    "policy_url": "https://global.flixbus.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@flixbus.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://responsible-disclosure.security.flix.tech/pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "global.flixbus.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-flo",
     "name": "Flo",
     "country_code": "GLOBAL",
@@ -8724,6 +8800,50 @@
     }
   },
   {
+    "id": "global-fluxer",
+    "name": "Fluxer",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://fluxer.com/security",
+    "policy_url": "https://fluxer.com/security",
+    "contact_url": null,
+    "contact_email": "security@fluxer.app",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fluxer.app",
+      "fluxer.gg",
+      "fluxer.gift",
+      "fluxerapp.com",
+      "fluxer.dev",
+      "fluxerusercontent.com",
+      "fluxerstatic.com",
+      "fluxer.media"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe harbour If you follow this policy in good faith, your testing is authorised by us and we won't take legal action against you for it",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-forage",
     "name": "Forage",
     "country_code": "GLOBAL",
@@ -8761,6 +8881,49 @@
     }
   },
   {
+    "id": "global-forex-factory",
+    "name": "Forex Factory",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.forexfactory.com/bug-bounty",
+    "policy_url": "https://www.forexfactory.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "forexfactory.com",
+      "cryptocraft.com",
+      "energyexch.com",
+      "metalsmine.com"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 100 to 10,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 100 to 10.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 10,000. Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Pembayaran terpublikasi hingga USD 10.000. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    }
+  },
+  {
     "id": "global-fortiguard",
     "name": "Fortiguard",
     "country_code": "GLOBAL",
@@ -8795,6 +8958,43 @@
     "notes": {
       "en": "HQ: United States. Fortinet is a global cybersecurity vendor whose FortiGuard team runs a responsible disclosure page.",
       "id": "Berkantor pusat di Amerika Serikat, Fortinet adalah vendor keamanan siber global yang tim FortiGuard-nya mengelola halaman pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "global-foundation",
+    "name": "Foundation",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://foundation.xyz/responsible-disclosure/",
+    "policy_url": "https://foundation.xyz/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@foundation.xyz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "foundation.xyz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a genuine effort to follow this policy, we treat your research as authorized, will not pursue or support legal action against you, and will work with you to resolve the issue",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -8980,6 +9180,43 @@
     "notes": {
       "en": "HQ: United States. Free Law Project is a nonprofit open legal data initiative; listed in diodb as full safe harbor (unverified).",
       "id": "HQ: United States. Free Law Project adalah inisiatif data hukum terbuka nirlaba; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-freebsd",
+    "name": "FreeBSD",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://www.freebsd.org/security/reporting/",
+    "policy_url": "https://www.freebsd.org/security/reporting/",
+    "contact_url": null,
+    "contact_email": "secteam@FreeBSD.org",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.freebsd.org/security/so_public_key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "freebsd.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -9764,6 +10001,46 @@
     }
   },
   {
+    "id": "global-glia",
+    "name": "Glia",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.glia.com/security-bounty",
+    "policy_url": "https://www.glia.com/security-bounty",
+    "contact_url": null,
+    "contact_email": "bounty-hunters@glia.atlassian.net",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.glia.com/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "glia.com",
+      "glia.eu",
+      "salemove.com",
+      "salemove.eu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe Harbor: Activities conducted in a manner consistent with this program will be considered authorized conduct and we will not initiate legal action for such activities",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-globant-vdp",
     "name": "Globant",
     "country_code": "GLOBAL",
@@ -9799,6 +10076,43 @@
       "id": "Globant, perusahaan layanan TI Argentina, menerbitkan kebijakan pengungkapan kerentanan dengan kanal email vulnerabilities@globant.com dan pernyataan otorisasi eksplisit untuk riset yang dilakukan dengan itikad baik. Sistem dalam cakupan mencakup globant.com, Jira, PowerBI, dan properti StarMeUp."
     },
     "program_type": "active"
+  },
+  {
+    "id": "global-gnome",
+    "name": "GNOME",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://security.gnome.org/",
+    "policy_url": "https://security.gnome.org/",
+    "contact_url": "https://security.gnome.org/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.gnome.org"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. 90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
   },
   {
     "id": "global-gocardless",
@@ -10140,6 +10454,45 @@
     }
   },
   {
+    "id": "global-hellomatik",
+    "name": "Hellomatik",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://hellomatik.com/security",
+    "policy_url": "https://hellomatik.com/security",
+    "contact_url": "https://hellomatik.com/contact",
+    "contact_email": "administracion@hellomatik.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hellomatik.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against anyone who researches in good faith under this policy",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-hellosign",
     "name": "Hellosign",
     "country_code": "GLOBAL",
@@ -10286,6 +10639,44 @@
     "notes": {
       "en": "US AI security company with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Perusahaan keamanan AI asal Amerika Serikat dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "global-hitachi",
+    "name": "Hitachi",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hitachi.com/hirt/",
+    "policy_url": "https://www.hitachi.com/hirt/",
+    "contact_url": "https://www8.hitachi.co.jp/inquiry/hitachi-ltd/it/hirt/en/form.jsp",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.hitachi.com/hirt/security/acknowledgments.html",
+    "domains": [
+      "hitachi.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "JA"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -10700,6 +11091,89 @@
     }
   },
   {
+    "id": "global-iceline-hosting",
+    "name": "Iceline Hosting",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://iceline-hosting.com/bug-bounty",
+    "policy_url": "https://iceline-hosting.com/bug-bounty",
+    "contact_url": "https://support.retraflow.io/iceline-hosting",
+    "contact_email": "reply@support.iceline-hosting.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iceline-hosting.com",
+      "shield.iceline-hosting.com",
+      "game.iceline-hosting.com",
+      "billing.iceline-hosting.com",
+      "vps.iceline-hosting.com",
+      "status.iceline-hosting.com",
+      "auth.iceline-hosting.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks",
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-icinga",
+    "name": "Icinga",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://icinga.com/company/contact/security-issues/",
+    "policy_url": "https://icinga.com/company/contact/security-issues/",
+    "contact_url": null,
+    "contact_email": "security@icinga.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://keys.openpgp.org/search?q=security%40icinga.com",
+    "hall_of_fame_url": null,
+    "domains": [
+      "icinga.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "If you make a genuine effort to comply with this policy while investigating and reporting an issue, we will not pursue or support legal action against you for that research",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-idcdc-iranian-diaspora-cooperation-development-council-iranian-",
     "name": "IDCDC; Iranian Diaspora Cooperation & Development Council (Iranian diaspora)",
     "country_code": "GLOBAL",
@@ -10772,6 +11246,88 @@
     "notes": {
       "en": "Decentralized identity blockchain project with a public vulnerability reporting section on its contribute page.",
       "id": "Proyek blockchain identitas terdesentralisasi dengan bagian pelaporan kerentanan di halaman kontribusinya."
+    }
+  },
+  {
+    "id": "global-idnow",
+    "name": "IDnow",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://idnow.io/vulnerability-disclosure-policy/",
+    "policy_url": "https://idnow.io/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@idnow.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "test.idnow.de",
+      "test.idnow.io",
+      "-sandbox.ariadnext.io",
+      "-test.idcheck.io",
+      "-demo.ariadnext.com",
+      "-test.ariadnext.com",
+      "-demo.yris.eu",
+      "integration.idvos.de",
+      "studio.eu.platform.idnow.sx"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-idura",
+    "name": "Idura",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://idura.eu/legal/vulnerability-disclosure-policy",
+    "policy_url": "https://idura.eu/legal/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "cvd@idura.eu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "idura.eu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -10922,6 +11478,43 @@
     }
   },
   {
+    "id": "global-incident-io",
+    "name": "incident.io",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://incident.io/legal/vulnerability-disclosure",
+    "policy_url": "https://incident.io/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@incident.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "incident.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-infineon-psirt",
     "name": "Infineon PSIRT",
     "country_code": "GLOBAL",
@@ -10957,6 +11550,46 @@
     "notes": {
       "en": "PSIRT@infineon.com handles product issues; CERT@infineon.com handles internet-exposed systems, IT systems, network devices and HTTP endpoints.",
       "id": "PSIRT@infineon.com menangani masalah produk; CERT@infineon.com menangani sistem yang terpapar internet, sistem TI, perangkat jaringan dan endpoint HTTP."
+    }
+  },
+  {
+    "id": "global-infisical",
+    "name": "Infisical",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://infisical.com/vulnerability-disclosure",
+    "policy_url": "https://infisical.com/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "disclosure@infisical.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "app.infisical.com",
+      "eu.infisical.com",
+      "portal.infisical.com",
+      "infisical.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe harbor If you make a good-faith effort to comply with this policy during your research, we will consider your research authorized, we will work with you to understand and resolve the issue quickly, and Infisical, Inc. and its affiliates will not pursue or support legal action against you in connection with it",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -11108,6 +11741,83 @@
     }
   },
   {
+    "id": "global-insight-health",
+    "name": "Insight Health",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.insighthealth.ai/security",
+    "policy_url": "https://www.insighthealth.ai/security",
+    "contact_url": null,
+    "contact_email": "security@insighthealth.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nsighthealth.ai",
+      "auth.insighthealth.ai",
+      "app.insighthealth.ai",
+      "api.insighthealth.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-instant-gaming",
+    "name": "Instant Gaming",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.instant-gaming.com/en/docs/bugbounty/",
+    "policy_url": "https://www.instant-gaming.com/en/docs/bugbounty/",
+    "contact_url": "https://www.instant-gaming.com/en/support/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "instant-gaming.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "When working within the rules of this program: We will not pursue legal action against you",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-intermedia",
     "name": "Intermedia",
     "country_code": "GLOBAL",
@@ -11142,6 +11852,43 @@
     "notes": {
       "en": "HQ: United States. Intermedia is a cloud communications provider with a dedicated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Intermedia adalah penyedia layanan komunikasi cloud yang memiliki kebijakan pengungkapan kerentanan khusus. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-ionos",
+    "name": "IONOS",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.ionos.com/it-security",
+    "policy_url": "https://www.ionos.com/it-security",
+    "contact_url": null,
+    "contact_email": "security@ionos.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://keys.openpgp.org/search?q=security%40ionos.com",
+    "hall_of_fame_url": "https://www.ionos.com/it-security/hall-of-fame",
+    "domains": [
+      "ionos.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 1 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -11549,6 +12296,44 @@
     }
   },
   {
+    "id": "global-job-and-talent",
+    "name": "Job&Talent",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.jobandtalent.com/legal/vulnerability-disclosure-policy",
+    "policy_url": "https://www.jobandtalent.com/legal/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security.team@jobandtalent.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.jobandtalent.com/public.gpg.pgp",
+    "hall_of_fame_url": null,
+    "domains": [
+      "jobandtalent.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    }
+  },
+  {
     "id": "global-johnson-controls-cvd",
     "name": "Johnson Controls",
     "country_code": "GLOBAL",
@@ -11659,6 +12444,44 @@
     "notes": {
       "en": "JRuby is an open-source Ruby implementation with a security disclosure page.",
       "id": "JRuby adalah implementasi Ruby sumber terbuka dengan halaman pengungkapan keamanan."
+    }
+  },
+  {
+    "id": "global-juicebox",
+    "name": "Juicebox",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://juicebox.ai/responsible-disclosure",
+    "policy_url": "https://juicebox.ai/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@juicebox.work",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "juicebox.ai",
+      "chat.juicebox.work"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -11884,6 +12707,43 @@
     }
   },
   {
+    "id": "global-kde",
+    "name": "KDE",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://kde.org/info/security/",
+    "policy_url": "https://kde.org/info/security/",
+    "contact_url": null,
+    "contact_email": "security@kde.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kde.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-keming-labs",
     "name": "Keming Labs",
     "country_code": "GLOBAL",
@@ -11996,6 +12856,85 @@
     "notes": {
       "en": "Kinde is an authentication SaaS provider with a published vulnerability disclosure policy and security hall of fame.",
       "id": "Kinde adalah penyedia SaaS autentikasi dengan kebijakan pengungkapan kerentanan dan hall of fame keamanan yang dipublikasikan."
+    }
+  },
+  {
+    "id": "global-kindo",
+    "name": "Kindo",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.kindo.ai/vulnerability-disclosure-program",
+    "policy_url": "https://www.kindo.ai/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": "bugs@kindo.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kindo.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow the guidelines outlined in this VDP, we will not initiate legal action against you for accidentally accessing systems or data while conducting security research",
+    "recognition": [
+      "thanks",
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 50 to 1,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 50 to 1.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 1,000. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 1.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-kirby-cms",
+    "name": "Kirby CMS",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://getkirby.com/security",
+    "policy_url": "https://getkirby.com/security",
+    "contact_url": null,
+    "contact_email": "security@getkirby.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://getkirby.com/pgp.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "getkirby.com"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -12144,6 +13083,46 @@
     "notes": {
       "en": "HQ: Russia. SaaS CRM with a vulnerability disclosure program. Listed in diodb as full safe harbor (unverified).",
       "id": "HQ: Rusia. SaaS CRM dengan program pengungkapan kerentanan. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-kontent-ai",
+    "name": "Kontent.ai",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://kontent.ai/vulnerability-disclosure-policy",
+    "policy_url": "https://kontent.ai/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@kontent.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://app.kontent.ai/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "kontent.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe harbor Kontent.ai will not initiate a lawsuit or law enforcement investigation against you in response to reporting a vulnerability if you fully comply with this policy",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 50 to 200 per published payout range; check official policy for current tiers.",
+      "id": "USD 50 to 200 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 200. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 200. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -13041,6 +14020,51 @@
     }
   },
   {
+    "id": "global-livekit",
+    "name": "LiveKit",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://livekit.com/security/policy",
+    "policy_url": "https://livekit.com/security/policy",
+    "contact_url": null,
+    "contact_email": "security@livekit.io",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://livekit.com/.well-known/pgp-publickey.txt",
+    "hall_of_fame_url": "https://livekit.com/security/hall-of-fame",
+    "domains": [
+      "livekit.com",
+      "livekit.io",
+      "livekit.cloud",
+      "docs.livekit.io",
+      "cloud.livekit.io",
+      "meet.livekit.io",
+      "example.livekit.io",
+      "rtmp.livekit.cloud",
+      "turn.livekit.cloud"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-livesport",
     "name": "Livesport",
     "country_code": "GLOBAL",
@@ -13673,6 +14697,43 @@
     }
   },
   {
+    "id": "global-mamentis",
+    "name": "Mamentis",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://mamentis.com/docs/resources/miscellaneous/submit-bug-request#security-issues",
+    "policy_url": "https://mamentis.com/docs/resources/miscellaneous/submit-bug-request#security-issues",
+    "contact_url": null,
+    "contact_email": "security@mamentis.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mamentis.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against you or treat it as a breach of our terms, and we will work with you to understand and fix the issue",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 1 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-mariadb",
     "name": "MariaDB",
     "country_code": "GLOBAL",
@@ -13890,6 +14951,43 @@
     "notes": {
       "en": "HQ: United States. MathWorks publishes a vulnerability disclosure policy for its MATLAB and Simulink products.",
       "id": "MathWorks menerbitkan kebijakan pengungkapan kerentanan untuk produk MATLAB dan Simulink."
+    }
+  },
+  {
+    "id": "global-matrix-org-foundation",
+    "name": "Matrix.org Foundation",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://matrix.org/security-disclosure-policy/",
+    "policy_url": "https://matrix.org/security-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@matrix.org",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://matrix.org/.well-known/pgp-key.txt",
+    "hall_of_fame_url": "https://matrix.org/hall-of-fame",
+    "domains": [
+      "matrix.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. 90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -14500,6 +15598,43 @@
     }
   },
   {
+    "id": "global-mintlify",
+    "name": "Mintlify",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.mintlify.com/security/responsible-disclosure",
+    "policy_url": "https://www.mintlify.com/security/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@mintlify.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mintlify.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-mitsubishi-electric-psirt",
     "name": "Mitsubishi Electric PSIRT",
     "country_code": "GLOBAL",
@@ -14611,6 +15746,46 @@
     "notes": {
       "en": "HQ: United States. Monarx documents responsible disclosure for its hosting security software in a support article. Listed in diodb as full safe harbor (unverified).",
       "id": "Monarx mendokumentasikan pengungkapan kerentanan untuk perangkat lunak keamanan hosting-nya di artikel bantuan. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-moneykit",
+    "name": "MoneyKit",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://moneykit.com/bounty",
+    "policy_url": "https://moneykit.com/bounty",
+    "contact_url": null,
+    "contact_email": "security@moneykit.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moneykit.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 1,000 to 5,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 1.000 to 5.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 5,000. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga USD 5.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -15062,6 +16237,43 @@
     }
   },
   {
+    "id": "global-n8n",
+    "name": "n8n",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://n8n.io/report-a-vulnerability/",
+    "policy_url": "https://n8n.io/report-a-vulnerability/",
+    "contact_url": "https://n8n.io/report-a-vulnerability/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "n8n.io"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-namazu",
     "name": "Namazu",
     "country_code": "GLOBAL",
@@ -15170,6 +16382,160 @@
     "notes": {
       "en": "HQ: Norway. NBX is a crypto exchange with a responsible disclosure policy on its support site. Listed in diodb as full safe harbor (unverified).",
       "id": "NBX adalah bursa kripto dengan kebijakan pengungkapan kerentanan di situs dukungannya. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-nelko",
+    "name": "Nelko",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://nelko.com/pages/vulnerability-disclosure-policy",
+    "policy_url": "https://nelko.com/pages/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nelko.com"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with the guidelines below, we commit to the following: 2.2 No Legal Action: We will not initiate legal action against researchers who discover and report vulnerabilities in good faith",
+    "recognition": [
+      "thanks",
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-neo4j",
+    "name": "Neo4j",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://neo4j.com/trust-center/responsible-disclosure/",
+    "policy_url": "https://neo4j.com/trust-center/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@neo4j.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/5B7D17782C3B3F228C8AFF54B69ACF2EA0297D6E",
+    "hall_of_fame_url": null,
+    "domains": [
+      "neo4j.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-netbsd",
+    "name": "NetBSD",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://www.netbsd.org/support/security/",
+    "policy_url": "https://www.netbsd.org/support/security/",
+    "contact_url": null,
+    "contact_email": "security-alert@NetBSD.org",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://cdn.NetBSD.org/pub/NetBSD/security/PGP/security-officer@netbsd.org.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "netbsd.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE",
+      "FR",
+      "JA"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-netguru",
+    "name": "Netguru",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.netguru.com/report-a-vulnerability",
+    "policy_url": "https://www.netguru.com/report-a-vulnerability",
+    "contact_url": null,
+    "contact_email": "security@netguru.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.netguru.com/hubfs/.well-known/security-public.gpg",
+    "hall_of_fame_url": null,
+    "domains": [
+      "netguru.co",
+      "netguru.com",
+      "netguru.pl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {

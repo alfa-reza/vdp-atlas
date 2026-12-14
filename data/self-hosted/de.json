@@ -1088,6 +1088,44 @@
     }
   },
   {
+    "id": "de-gmx",
+    "name": "GMX",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bugbounty.gmx.net/",
+    "policy_url": "https://bugbounty.gmx.net/",
+    "contact_url": null,
+    "contact_email": "report@bugbounty.gmx.net",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://bugbounty.gmx.net/halloffame-index.html",
+    "domains": [
+      "bugbounty.gmx.net"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "de-goethe-universit-t-frankfurt",
     "name": "Goethe-Universität Frankfurt",
     "country_code": "DE",
@@ -1161,6 +1199,44 @@
     "notes": {
       "en": "German security software vendor behind the open-source OpenVAS scanner, with a responsible disclosure page.",
       "id": "Perusahaan perangkat lunak keamanan asal Jerman dengan halaman pengungkapan kerentanan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "de-greenmark-it-do-de",
+    "name": "Greenmark IT (do.de)",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.do.de/bug-bounty/",
+    "policy_url": "https://www.do.de/bug-bounty/",
+    "contact_url": null,
+    "contact_email": "security@greenmark-it.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "do.de",
+      "resellerinterface.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -1315,6 +1391,49 @@
     "notes": {
       "en": "Internetwache is a Berlin-based security research firm with a dedicated security disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Internetwache adalah perusahaan riset keamanan asal Berlin dengan halaman pengungkapan keamanan khusus. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-jochen-schweizer-mydays-group",
+    "name": "Jochen Schweizer mydays Group",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.jochen-schweizer.de/.well-known/security.txt",
+    "policy_url": "https://www.jochen-schweizer.de/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "it-security@jsmd-group.com",
+    "securitytxt_url": "https://www.jochen-schweizer.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jochen-schweizer.de",
+      "mydays.de",
+      "jsmd-group.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "EUR up to 500 per published payout range; check official policy for current tiers.",
+      "id": "EUR up to 500 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty ended 2026-11-23 per official security.txt; security reports still welcome without financial reward.",
+      "id": "Bug bounty berakhir 2026-11-23 menurut security.txt resmi; laporan keamanan tetap diterima tanpa imbalan finansial."
     }
   },
   {
@@ -1476,6 +1595,44 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://lmu.de/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "de-mail-com",
+    "name": "mail.com",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.mail.com/bugbounty/",
+    "policy_url": "https://www.mail.com/bugbounty/",
+    "contact_url": null,
+    "contact_email": "report@bugbounty.mail.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.mail.com/bugbounty/halloffame/",
+    "domains": [
+      "mail.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
   },
   {
     "id": "de-main-kinzig-kreis",

@@ -268,6 +268,43 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "no-neat",
+    "name": "Neat",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/",
+    "policy_url": "https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/",
+    "contact_url": null,
+    "contact_email": "security@neat.no",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "support.neat.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. 90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "no-nrk",
     "name": "NRK",
     "country_code": "NO",
