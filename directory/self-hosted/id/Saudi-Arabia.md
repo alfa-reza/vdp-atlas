@@ -63,4 +63,4 @@
   - Pemberitahuan ini hanya ditujukan kepada anggota Universitas Taif ("para anggota Universitas Taif").
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/sa.json`](../../../data/self-hosted/sa.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

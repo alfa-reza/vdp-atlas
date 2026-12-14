@@ -43,4 +43,4 @@
 - [株式会社ワンキャリア - ONE CAREER Vulnerability Disclosure Program](https://issuehunt.io/programs/f7cde24a-0640-4815-b59d-acc24d43e0bd)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/issuehunt.json`](../../data/platforms/issuehunt.json) via `vdp-atlas-scraper`. Do not edit manually.*

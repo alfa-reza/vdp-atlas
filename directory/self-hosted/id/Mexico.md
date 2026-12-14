@@ -48,4 +48,4 @@
   - Layanan pelaporan insiden disebutkan tersedia bagi pengguna komunitas Universidad Veracruzana, dan CSIRT melayani unit akademik universitas tersebut.
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/mx.json`](../../../data/self-hosted/mx.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -28,4 +28,4 @@
   - Pengujian penetrasi atau pemindaian kerentanan tidak boleh dilakukan tanpa koordinasi dan persetujuan tertulis sebelumnya dari Departemen Keamanan Informasi.
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/ps.json`](../../../data/self-hosted/ps.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -28,4 +28,4 @@
   - Penetration testing or vulnerability scanning must not be performed without prior coordination and written approval from the Information Security Department.
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ps.json`](../../../data/self-hosted/ps.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

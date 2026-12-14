@@ -33,4 +33,4 @@
   - Terbuka untuk siapa saja berusia 18 tahun ke atas kecuali karyawan Deutsche Telekom Group saat ini atau mantan karyawan dan kerabat mereka; cakupan adalah portal www.telekom.sk.
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/sk.json`](../../../data/self-hosted/sk.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

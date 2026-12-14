@@ -31,4 +31,4 @@
   - The policy asks researchers not to disclose a reported vulnerability to others without consulting QatarEnergy analysts, and prohibits automated scanning, denial-of-service testing and social engineering.
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/qa.json`](../../../data/self-hosted/qa.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

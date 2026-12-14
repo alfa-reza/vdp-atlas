@@ -18,4 +18,4 @@
 - [XLSMART - AXISnet Bug Bounty Program](https://www.redstorm.io/program/axisnetapp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/redstorm.json`](../../data/platforms/redstorm.json) via `vdp-atlas-scraper`. Do not edit manually.*

@@ -129,13 +129,13 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                 "en", CATEGORIES_EN, "Back to Home", "../../../README.md#browse-directory", "../../../GUIDE.md", "id", "Bahasa Indonesia",
                 "> [!WARNING]\n> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.",
                 "No programs or reporting channels currently listed.",
-                "\n\n---\n*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*\n",
+                "\n\n---\n*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*\n",
             ),
             (
                 "id", CATEGORIES_ID, "Kembali ke Beranda", "../../../README-id.md#browse-directory", "../../../GUIDE-id.md", "en", "English",
                 "> [!WARNING]\n> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.",
                 "Belum ada program atau kontak pelaporan yang tercatat.",
-                "\n\n---\n*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n",
+                "\n\n---\n*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n",
             ),
         ):
             title = c[f"name_{lang}"]
@@ -169,25 +169,6 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                 lg = legend(lang, "../../../", page_icons_self(progs))
                 if lg:
                     out.extend([lg, ""])
-            # Alphabet jump nav on long pages; anchors are emitted inline
-            # before the first entry of each letter below.
-            show_alpha = len(progs) >= 100
-            seen_letters: set = set()
-            if show_alpha:
-                names = [clean_display_name(p["name"], c["name_en"], is_global) for p in progs]
-                out.append(f"**{'Jump to letter' if lang=='en' else 'Loncat ke huruf'}:** {alpha_nav(names)}")
-                out.append("")
-
-            def maybe_anchor(p):
-                if not show_alpha:
-                    return
-                disp = clean_display_name(p["name"], c["name_en"], is_global)
-                ch = disp[0].upper() if disp and disp[0].isascii() and disp[0].isalpha() else "#"
-                if ch not in seen_letters:
-                    seen_letters.add(ch)
-                    out.append(alpha_anchor(disp))
-                    out.append("")
-
             if not progs:
                 out.append(empty_msg)
             else:
@@ -201,7 +182,6 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     out.append(f"## {clbl} ({fmt_num(len(items), lang)})")
                     out.append("")
                     for p in active_items:
-                        maybe_anchor(p)
                         out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
                     if passive_items:
                         sub = (f"### Passive reporting channels ({fmt_num(len(passive_items), lang)})" if lang == "en"
@@ -211,10 +191,10 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                         out.append(passive_warn)
                         out.append("")
                         for p in passive_items:
-                            maybe_anchor(p)
                             out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
 
-            (dir_root / "self-hosted" / lang / f"{c['slug']}.md").write_text("\n".join(out).rstrip() + notice, encoding="utf-8")
+            rendered_notice = notice.replace("{cc}", cc.lower())
+            (dir_root / "self-hosted" / lang / f"{c['slug']}.md").write_text("\n".join(out).rstrip() + rendered_notice, encoding="utf-8")
 
     build_country_indexes(dir_root, programs, countries)
 
@@ -307,14 +287,12 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             return id_ if is_id else en
 
         lines: list[str] = [
-            '<div align="center">',
-            "",
             "# VDP Atlas",
             "",
-            "**" + T(
-                f"Curated directory of Vulnerability Disclosure Programs (VDPs), public bug bounties, and official security contacts across {n(stats['num_countries'])} countries and global platforms.",
-                f"Direktori kurasi Vulnerability Disclosure Program (VDP), bug bounty publik, dan kontak keamanan resmi di {n(stats['num_countries'])} negara serta platform global.",
-            ) + "**",
+            T(
+                f"An open dataset of vulnerability disclosure programs, bug bounties, and security reporting channels across {n(stats['num_countries'])} countries and global platforms.",
+                f"Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pelaporan keamanan di {n(stats['num_countries'])} negara serta platform global.",
+            ),
             "",
             "**English** · [Bahasa Indonesia](README-id.md)" if not is_id else "[English](README.md) · **Bahasa Indonesia**",
             "",
@@ -322,129 +300,65 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             f"![Countries](https://img.shields.io/badge/countries-{stats['num_countries']}-2563eb) "
             f"![Platforms](https://img.shields.io/badge/platforms-{stats['hosted_platform_count']}-7c3aed) {CIRCLECI_BADGE}",
             "",
-            "</div>",
-            "",
-            "> [!WARNING]",
-            "> " + T("**Always read the live official policy before touching any target.**",
-                     "**Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**"),
-            "",
-            f"[{'Researcher Guide' if not is_id else 'Panduan Peneliti'}]({'GUIDE.md' if not is_id else 'GUIDE-id.md'}) · "
-            f"[Do-Not-Test]({'directory/do-not-test.md' if not is_id else 'directory/do-not-test-id.md'}) · "
-            f"[{'Contributing' if not is_id else 'Kontribusi'}](CONTRIBUTING.md) · "
-            f"[{'Dataset' if not is_id else 'Dataset'}](#dataset)",
-            "",
             '<a id="browse-directory"></a>',
             "",
-            "## " + T("Browse Directory", "Jelajahi Direktori"),
+            "## " + T("Directory", "Direktori"),
             "",
-        ]
-
-        # --- Short landing-page navigation; lists live on index pages ---
-        by_state = stats["hosted_by_state"]
-        state_bits = " \u00b7 ".join(
-            f"{k.replace('_', '-')} {n(by_state[k])}" for k in ("open", "paused", "closed", "invite_only", "unknown") if by_state.get(k)
-        )
-        lines.extend([
-            "### " + T(f"Self-hosted Programs ({n(stats['self_total'])})", f"Program Self-hosted ({n(stats['self_total'])})"),
-            "",
-            f"- [{T('Global & Multi-Country Programs', 'Program Global & Lintas Negara')}](directory/self-hosted/{lang}/global.md)"
-            f" \u00b7 {n(stats['by_country_active'].get('GLOBAL', 0))} {T('active', 'aktif')} \u00b7 {n(stats['by_country_passive'].get('GLOBAL', 0))} {T('passive', 'pasif')}",
-            f"- [{T('Browse by Country Index', 'Indeks Negara')}](directory/self-hosted/{lang}/README.md)"
-            f" \u00b7 {n(active_country_count)} {T('countries with active programs', 'negara dengan program aktif')} \u00b7 {n(passive_country_count)} {T('passive-only countries (reporting only)', 'negara hanya kontak pasif (hanya pelaporan)')}",
-            "",
-            T(f"Passive reporting channels ({n(stats['self_passive'])} of the self-hosted total) are reporting-only contacts: **no testing authorization**.",
-              f"Kontak pelaporan pasif ({n(stats['self_passive'])} dari total self-hosted) hanya untuk pelaporan: **tanpa izin pengujian**."),
-            "",
-            "### " + T(f"Platform-hosted Programs ({n(stats['hosted_total'])})", f"Program Platform-hosted ({n(stats['hosted_total'])})"),
-            "",
-            "> " + T(
-                "Automated scraper listings from third-party platforms, unverified by VDP Atlas, and **not** counted as hand-verified self-hosted programs. Counts are records, not unique organisations.",
-                "Daftar hasil scraping otomatis dari platform pihak ketiga, belum diverifikasi VDP Atlas, dan **tidak** dihitung sebagai program self-hosted terverifikasi. Angka adalah jumlah record, bukan organisasi unik.",
-            ),
-            "",
-        ])
-        if state_bits:
-            lines.append(f"**{T('Submission state', 'Status pengajuan')}**: {state_bits}")
-            lines.append("")
-        lines.extend([
-            f"- [{T('Platform Index', 'Indeks Platform')}](directory/platforms/README.md) \u00b7 {n(stats['hosted_platform_count'])} {T('platforms', 'platform')}",
-            "",
-            "### " + T(f"External Directories ({n(stats['external_total'])})", f"Direktori Eksternal ({n(stats['external_total'])})"),
-            "",
-            "> [!WARNING]",
-            "> " + T(
-                "External references are **not hosted programs**, have **not been verified by VDP Atlas**, and are **not counted as active VDPs**. They may duplicate self-hosted records.",
-                "Referensi eksternal **bukan** program yang dihosting platform, **belum** diverifikasi VDP Atlas, dan **tidak** dihitung sebagai VDP aktif. Dapat menumpuk dengan record self-hosted.",
-            ),
-            "",
-            f"- [{T('External References Index', 'Indeks Referensi Eksternal')}](directory/platforms/README.md#external-directories-unverified-references) \u00b7 {n(stats['external_total'])} {T('references', 'referensi')}",
-            "",
-        ])
-
-        # --- Dataset & Statistics ---
-        def row(label_en: str, label_id: str, value: int) -> str:
-            return f"| {T(label_en, label_id)} | {n(value)} |"
-        ds_body = [
             "| " + T("Dataset", "Dataset") + " | " + T("Records", "Record") + " |",
             "|---|---:|",
-            row("Self-hosted active VDPs & bounties", "Self-hosted VDP & bounty aktif", stats["self_active"]),
-            row("Self-hosted passive reporting channels", "Self-hosted kontak pelaporan pasif", stats["self_passive"]),
-            row("Platform-hosted listings (unverified)", "Listing platform-hosted (belum diverifikasi)", stats["hosted_total"]),
-            row("External directory references (unverified, counted separately)", "Referensi direktori eksternal (belum terverifikasi, dihitung terpisah)", stats["external_total"]),
-            row("**Main directory entries (self-hosted + platform-hosted)**", "**Total entri direktori utama (self-hosted + platform-hosted)**", stats["main_entries"]),
-            row("Total raw records (main + external)", "Total record mentah (utama + eksternal)", stats["total_raw_records"]),
-            row("Self-hosted with explicit safe harbor", "Self-hosted dengan safe harbor eksplisit", stats["self_explicit_safe_harbor"]),
-            row("Do-Not-Test entries", "Entri Do-Not-Test", len(dnt)),
+            f"| {T('Self-hosted active programs', 'Program aktif self-hosted')} | {n(stats['self_active'])} |",
+            f"| {T('Passive reporting channels', 'Kanal pelaporan pasif')} | {n(stats['self_passive'])} |",
+            f"| {T('Platform-hosted programs', 'Program platform-hosted')} | {n(stats['hosted_total'])} |",
+            f"| {T('External references', 'Referensi eksternal')} | {n(stats['external_total'])} |",
+            f"| **{T('Total', 'Total')}** | **{n(stats['total_raw_records'])}** |",
             "",
-            T("Counts are records, not deduplicated unique organisations. Platform-hosted and external records may overlap self-hosted ones.",
-              "Angka adalah jumlah record, bukan organisasi unik yang telah dideduplikasi. Record platform-hosted dan eksternal dapat tumpang tindih dengan self-hosted."),
+            " · ".join([
+                f"[{T('Browse by Country', 'Indeks Negara')}](directory/self-hosted/{lang}/README.md)",
+                f"[{T('Global Programs', 'Program Global')}](directory/self-hosted/{lang}/global.md)",
+                f"[{T('Hosted Platforms', 'Platform Hosted')}](directory/platforms/README.md)",
+                f"[{T('External References', 'Referensi Eksternal')}](directory/platforms/README.md#external-directories-unverified-references)",
+            ]),
             "",
-            ("*" + T(f"Platform data last synced `{latest_sync}`.", f"Data platform terakhir disinkronkan `{latest_sync}`.") + "*") if latest_sync else "",
+            T(
+                "Counts represent records, not unique organizations or authorized testing targets. Passive channels and external references do not grant testing authorization.",
+                "Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yang diizinkan. Kanal pasif dan referensi eksternal tidak memberikan izin pengujian.",
+            ),
             "",
-            T("Structured JSON in [`data/`](data/) is the single source of truth; all `directory/` pages and READMEs are auto-generated (`python3 scripts/build.py .`).",
-              "JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dibuat otomatis (`python3 scripts/build.py .`)."),
-            "",
-            "```bash",
-            "python3 scripts/export.py                                 # self-hosted (default, unchanged)",
-            "python3 scripts/export.py --source hosted               # platform-hosted listings only",
-            "python3 scripts/export.py --source external             # external references only",
-            "python3 scripts/export.py --source all                  # self-hosted + hosted + external (dataset field distinguishes them)",
-            "```",
-            "",
-            T("`domains.txt` is only produced from self-hosted active programs; platform domains and external references are never exported as active targets.",
-              "`domains.txt` hanya dihasilkan dari program aktif self-hosted; domain platform dan referensi eksternal tidak pernah diekspor sebagai target aktif."),
-        ]
-        # Anchor sits directly before its heading, at the section start, so
-        # the top nav link lands on the heading (not after the table).
-        lines.extend([
             '<a id="dataset"></a>',
             "",
-            "## " + T("Dataset & Statistics", "Dataset & Statistik"),
+            "## " + T("Dataset", "Dataset"),
             "",
-            *ds_body,
+            " · ".join([
+                f"[{T('JSON data', 'Data JSON')}](data/)",
+                f"[{T('Schema', 'Skema')}](schema/)",
+                f"[{T('Export documentation', 'Dokumentasi ekspor')}](data/README.md)",
+            ]),
             "",
-        ])
+        ]
+        if latest_sync:
+            lines.extend([
+                T(f"Latest platform sync: `{latest_sync}`", f"Sinkronisasi platform terakhir: `{latest_sync}`"),
+                "",
+            ])
 
-        # --- Researcher resources + safety + license (always visible) ---
         lines.extend([
-            "## " + T("Researcher Resources", "Sumber Daya Peneliti"),
+            "## " + T("Resources", "Sumber Daya"),
             "",
-            f"- [{T('Researcher Guide & Safety Rules', 'Panduan Peneliti & Etika Pengujian')}]({'GUIDE.md' if not is_id else 'GUIDE-id.md'})",
-            f"- [Do-Not-Test ({n(len(dnt))})]({'directory/do-not-test.md' if not is_id else 'directory/do-not-test-id.md'})",
-            f"- [{T('Contributing: add or verify a program', 'Kontribusi: tambah atau verifikasi program')}](CONTRIBUTING.md)",
-            "",
-            "## " + T("Safety Notice", "Peringatan Keamanan"),
+            " · ".join([
+                f"[{T('Researcher Guide', 'Panduan Peneliti')}]({'GUIDE.md' if not is_id else 'GUIDE-id.md'})",
+                f"[Do-Not-Test]({'directory/do-not-test.md' if not is_id else 'directory/do-not-test-id.md'})",
+                f"[{T('Contributing', 'Kontribusi')}](CONTRIBUTING.md)",
+            ]),
             "",
             "> [!CAUTION]",
             "> " + T(
-                f"Listed here does not mean authorized to test. Read the live official policy, stay in scope, and stop if in doubt. Passive channels and external references are reporting/discovery aids only.",
-                f"Tercantum di sini bukan berarti diizinkan untuk menguji. Baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu. Kanal pasif dan referensi eksternal hanya alat pelaporan/penemuan.",
+                "Being listed here does not grant permission to test. Always read the live official policy, stay within scope, and stop if in doubt.",
+                "Tercantum di sini bukan berarti diizinkan untuk menguji. Selalu baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu.",
             ),
             "",
             "## " + T("License", "Lisensi"),
             "",
-            f"[{T('Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)', 'Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)')}](LICENSE) "
-            "[![CC BY-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)",
+            "[CC BY-SA 4.0](LICENSE)",
             "",
         ])
         fname = "README-id.md" if is_id else "README.md"

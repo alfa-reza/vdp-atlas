@@ -44,4 +44,4 @@
 - [La Tinka](https://blog.latinka.com.pe/politica-de-divulgacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/pe.json`](../../../data/self-hosted/pe.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

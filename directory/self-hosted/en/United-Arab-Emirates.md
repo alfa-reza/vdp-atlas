@@ -63,4 +63,4 @@
   - No public disclosure without explicit written authorization from ZAND Bank and an agreed coordinated disclosure timeline.
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ae.json`](../../../data/self-hosted/ae.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

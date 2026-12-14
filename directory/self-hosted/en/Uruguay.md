@@ -41,4 +41,4 @@
 - [GNS Software](https://www.gns.com.uy/legal/gestion-de-incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/uy.json`](../../../data/self-hosted/uy.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

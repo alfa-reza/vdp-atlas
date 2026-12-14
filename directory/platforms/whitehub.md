@@ -24,4 +24,4 @@
 - [Vulnerability Disclosure](https://whitehub.net/programs/vdp)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/whitehub.json`](../../data/platforms/whitehub.json) via `vdp-atlas-scraper`. Do not edit manually.*

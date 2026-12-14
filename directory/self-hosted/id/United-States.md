@@ -23,18 +23,10 @@
 
 </details>
 
-**Loncat ke huruf:** [#](#letter-other) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [X](#letter-x) · [Z](#letter-z)
-
 ## Pemerintah pusat (72)
 
-<a id="letter-a"></a>
-
 - [American Battle Monuments Commission](https://www.abmc.gov/vulnerability-disclosure-policy)
-<a id="letter-b"></a>
-
 - [Board of Governors of the Federal Reserve](https://www.federalreserve.gov/vulnerability-disclosure-policy)
-<a id="letter-c"></a>
-
 - [Centers for Medicare & Medicaid Services](https://www.cms.gov/Research-Statistics-Data-and-Systems/CMS-Information-Technology/CIO-Directives-and-Policies/Downloads/CMS-Vulnerability-Disclosure-Policy.pdf)
 - [CERT/CC](https://www.kb.cert.org/vuls/report/)
 - [CISA CVD Program](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE">
@@ -43,8 +35,6 @@
 - [Consumer Product Safety Commission](https://www.cpsc.gov/vulnerability-disclosure-policy)
 - [Council of the Inspectors General on Integrity and Efficiency](https://www.ignet.gov/vulnerability-disclosure-policy)
 - [Court Services and Offender Supervision Agency](https://www.csosa.gov/vulnerability-disclosure-policy)
-<a id="letter-d"></a>
-
 - [Defense Nuclear Facilities Safety Board](https://www.dnfsb.gov/vulnerability-disclosure-policy)
 - [Denali Commission](https://www.denali.gov/vulnerability-disclosure-policy)
 - [Department of Commerce](https://www.commerce.gov/vulnerability-disclosure-policy)
@@ -59,14 +49,10 @@
 - [Department of the Treasury](https://www.treasury.gov/vulnerability-disclosure-policy)
 - [Department of Transportation](https://www.transportation.gov/vulnerability-disclosure-policy)
 - [Department of Veterans Affairs](https://www.va.gov/vulnerability-disclosure-policy/)
-<a id="letter-e"></a>
-
 - [Election Assistance Commission](https://www.eac.gov/vulnerability-disclosure-policy)
 - [Environmental Protection Agency](https://www.epa.gov/privacy/vulnerability-disclosure-policy)
 - [Equal Employment Opportunity Commission](https://www.eeoc.gov/vulnerability-disclosure-policy)
 - [Export-Import Bank of the United States](https://www.exim.gov/vulnerability-disclosure-policy)
-<a id="letter-f"></a>
-
 - [Farm Credit Administration](https://www.fca.gov/required-notices/vulnerability-disclosure-policy)
 - [Farm Credit System Insurance Corporation](https://www.fcsic.gov/vulnerability-disclosure-policy)
 - [Federal Communications Commission](https://www.fcc.gov/vulnerability-disclosure-policy)
@@ -77,19 +63,11 @@
 - [Federal Retirement Thrift Investment Board](https://www.frtib.gov/vulnerability-disclosure-policy)
 - [Federal Trade Commission](https://www.ftc.gov/vulnerability-disclosure-policy)
 - [Fermi Laboratory](https://computing.fnal.gov/cybersecurity/vulnerability-disclosure-policy/)
-<a id="letter-i"></a>
-
 - [Institute of Museum and Library Services](https://www.imls.gov/vulnerability-disclosure-policy)
-<a id="letter-j"></a>
-
 - [James Madison Memorial Fellowship Foundation](https://www.jamesmadison.gov/vulnerability-disclosure-policy)
-<a id="letter-m"></a>
-
 - [Merit Systems Protection Board](https://www.mspb.gov/vulnerability-disclosure-policy/)
 - [Millennium Challenge Corporation](https://www.mcc.gov/resources/doc/vulnerability-disclosure-policy/)
 - [Morris K. Udall and Stewart L. Udall Foundation](https://www.udall.gov/vulnerability-disclosure-policy)
-<a id="letter-n"></a>
-
 - [National Archives and Records Administration](https://www.nara.gov/vulnerability-disclosure-policy)
 - [National Capital Planning Commission](https://www.ncpc.gov/policies/vdp/)
 - [National Endowment for the Arts](https://www.arts.gov/vulnerability-disclosure-policy)
@@ -99,26 +77,18 @@
 - [National Transportation Safety Board (NTSB)](https://www.ntsb.gov/Pages/vulnerability-disclosure-policy.aspx) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Nuclear Regulatory Commission](https://www.nrc.gov/vulnerability-disclosure-policy)
 - [Nuclear Waste Technical Review Board](https://www.nwtrb.gov/vulnerability-disclosure-policy)
-<a id="letter-o"></a>
-
 - [Occupational Safety and Health Review Commission](https://www.oshrc.gov/vulnerability-disclosure-policy)
 - [Office of Government Ethics](https://www.oge.gov/vulnerability-disclosure-policy)
 - [Office of Navajo and Hopi Indian Relocation](https://www.onhir.gov/vulnerability-disclosure-policy)
-<a id="letter-p"></a>
-
 - [Peace Corps](https://www.peacecorps.gov/about-the-agency/policies-and-publications/vulnerability-disclosure-policy/)
 - [Pension Benefit Guaranty Corporation](https://www.pbgc.gov/vulnerability-disclosure-policy)
 - [Postal Regulatory Commission](https://www.prc.gov/vulnerability-disclosure-policy)
 - [Presidio Trust](https://presidio.gov/about/presidio-trust/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Privacy and Civil Liberties Oversight Board](https://www.pclob.gov/vulnerability-disclosure-policy)
-<a id="letter-s"></a>
-
 - [SEC](https://www.sec.gov/vulnerability-disclosure-policy)
 - [Selective Service System](https://www.sss.gov/vulnerability-disclosure-policy)
 - [Small Business Administration](https://www.sba.gov/about-sba/open-government/about-the-sba-gov-website/)
 - [Social Security Administration](https://www.ssa.gov/vulnerability-disclosure-policy)
-<a id="letter-u"></a>
-
 - [U.S. Department of Energy Office of Scientific and Technical Information](https://www.osti.gov/.well-known/security.txt)
 - [U.S. General Services Administration (GSA)](https://www.gsa.gov/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [U.S. National Park Service / NPS](https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
@@ -137,13 +107,9 @@
 - [DC OCTO](https://octo.dc.gov/publication/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
 - [Delaware](https://delaware.gov/freedom-of-information-act/PORTAL_GUIDES_DOMAIN/responsible-disclosure/)
 - [Fairfax County Public Schools Vulnerability Disclosure Program](https://www.fcps.edu/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
-<a id="letter-g"></a>
-
 - [Guernsey County Board of Elections (Ohio)](https://boe.guernseycounty.gov/documents/guernsey-county-vulnerability-disclosure-policy-july-31-2024/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Idaho Secretary of State](https://sos.idaho.gov/vulnerability-disclosure-policy/)
 - [Iowa Secretary of State](https://sos.iowa.gov/vulnerabilitydisclosureprogram.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
-<a id="letter-k"></a>
-
 - [Kenton County Fiscal Court (Kentucky)](https://www.kentoncountyky.gov/705/Vulnerability-Disclosure-Policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Maryland](https://doit.maryland.gov/services/cybersecurity/vulnerability_disclosure_program/Pages/default.aspx) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [MBTA - Massachusetts Bay Transportation Authority](https://www.mbta.com/policies/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
@@ -169,8 +135,6 @@
 - [South Carolina Election Commission](https://scvotes.gov/resources/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [State of Georgia Vulnerability Disclosure Program (SOG VDP)](https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (parsial)
   - Keanggotaan peneliti hanya dengan undangan; peserta harus terdaftar pada vendor yang disetujui Office of Information Security dan memiliki Memorandum of Understanding yang ditandatangani.
-<a id="letter-t"></a>
-
 - [Texas A&M System](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [TJHSST](https://tjhsst.edu/security/policy.txt)
 - [Town of Chemung, New York](https://townofchemung.gov/post.php?pid=376) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
@@ -180,11 +144,7 @@
 - [Tuscarawas County Board of Elections](https://www.boe.ohio.gov/tuscarawas/c/pdf/VULNERABILITYDISCLOSUREPOLICY.pdf)
 - [UMMC](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Union County Board of Elections (Ohio)](https://www.unioncountyohio.gov/media/Agencies/Board%20of%20Elections/VDP%20participant%20policy%20final%20082022.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
-<a id="letter-v"></a>
-
 - [Village of Wheeling, Illinois](https://www.wheelingil.gov/2367/Report-a-Vulnerability-VDP) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
-<a id="letter-w"></a>
-
 - [Wayne County Board of Elections](https://www.waynecountyoh.gov/vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 ### Kontak pelaporan pasif (59)
 
@@ -210,8 +170,6 @@
 - [Emergency Medical Services Authority (EMSA), Oklahoma](https://emsaok.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Florida Digital Service Cybersecurity Operations Center (CSOC)](https://ir.digital.fl.gov/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Gwinnett County, Georgia](https://www.gwinnettcounty.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-<a id="letter-h"></a>
-
 - [Hawaii Department of Transportation](https://hidot.hawaii.gov/security-txt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Hocking County, Ohio](https://hocking.oh.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Humble, Texas](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
@@ -251,12 +209,8 @@
 - [Washington Secretary of State](https://sos.wa.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Washington Technology Solutions (WaTech) Office of Cybersecurity](https://watech.wa.gov/ocs-state-agency-resources) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Wisconsin Lottery](https://wilottery.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-<a id="letter-z"></a>
-
 - [Zero Waste Sonoma](https://zerowastesonoma.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Perusahaan & platform (193)
-
-<a id="letter-other"></a>
 
 - [4leggedIT](https://www.4leggedit.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Abbott](https://www.cybersecurity.abbott/home/coordinated-disclosure-program.html)
@@ -388,8 +342,6 @@
 - [Joyus](https://joyus.zendesk.com/hc/en-us/articles/115005402923-Responsible-Disclosure-of-Security-Vulnerabilities-)
 - [KISS Investments](https://kissinvestments.com/responsible-disclosure/)
 - [Kroger](https://www.kroger.com/.well-known/security.txt)
-<a id="letter-l"></a>
-
 - [LMCU - Lake Michigan Credit Union](https://www.lmcu.org/learn/security-center/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> (parsial)
 - [Lyft](https://www.lyft.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Mayo Clinic](https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
@@ -416,11 +368,7 @@
 - [PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy](https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [PJM Interconnection Vulnerability Disclosure Policy](https://www.pjm.com/VDP/securityVDP-policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [PNC](https://www.pnc.com/en/security-privacy/responsible-disclosure-program.html)
-<a id="letter-q"></a>
-
 - [Qualcomm](https://www.qualcomm.com/company/product-security/report-a-bug) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-<a id="letter-r"></a>
-
 - [Realtor](https://www.realtor.com/responsible-disclosure-policy/)
 - [Regions](https://www.regions.com/about-regions/privacy-security/vulnerability-disclosure-program)
 - [Resmed](https://www.resmed.com/en-us/security/)
@@ -453,8 +401,6 @@
 - [Wagwalking](https://wagwalking.com/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [Wells Fargo](https://www.wellsfargo.com/privacy-security/fraud/responsible-disclosure-program/)
 - [Western Digital](https://www.westerndigital.com/support/product-security/vulnerability-disclosure-policy)
-<a id="letter-x"></a>
-
 - [Xerox](https://www.xerox.com/perl-bin/formeng.pl?form=product_security_information_request_7285)
 - [Zelle](https://www.zelle.com/security)
 ### Kontak pelaporan pasif (2)
@@ -502,4 +448,4 @@
 - [Ryan Finnie](https://www.finnie.org/vuln/)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/us.json`](../../../data/self-hosted/us.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

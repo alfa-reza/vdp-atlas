@@ -666,4 +666,4 @@
 - [Zurich Insurance](https://hackerone.com/zurich-insurance)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/hackerone-hosted.json`](../../data/platforms/hackerone-hosted.json) via `vdp-atlas-scraper`. Do not edit manually.*

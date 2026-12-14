@@ -64,4 +64,4 @@
   - Vulnerability testing on UPV systems requires prior express authorisation; only incidental findings, without security testing, are accepted.
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/es.json`](../../../data/self-hosted/es.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

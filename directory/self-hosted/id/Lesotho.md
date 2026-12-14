@@ -29,4 +29,4 @@
   - karyawan/kontraktor aktif maupun mantan (dalam 3 tahun) Safaricom, Vodacom, dan Vodafone tidak memenuhi syarat
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/ls.json`](../../../data/self-hosted/ls.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

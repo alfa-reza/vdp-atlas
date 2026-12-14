@@ -22,4 +22,4 @@
 - [Secuna](https://platform.secuna.io/programs/12bb3f0e-4ab2-418e-873e-ea479ebf51f1) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (invite-only)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/secuna.json`](../../data/platforms/secuna.json) via `vdp-atlas-scraper`. Do not edit manually.*

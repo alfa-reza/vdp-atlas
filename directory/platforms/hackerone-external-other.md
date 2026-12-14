@@ -85,4 +85,4 @@
 - [매일경제신문 AD 마케팅](https://hackerone.com/ad)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/hackerone-external.json`](../../data/platforms/hackerone-external.json) via `vdp-atlas-scraper`. Do not edit manually.*

@@ -54,4 +54,4 @@
   - The service targets campus units, faculty and students only: "服务对象：校内单位、教职工、学生".
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/cn.json`](../../../data/self-hosted/cn.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

@@ -56,4 +56,4 @@
 - [Lyceum International School](https://www.lyceum.lk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/lk.json`](../../../data/self-hosted/lk.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

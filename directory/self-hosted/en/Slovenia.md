@@ -30,4 +30,4 @@
   - All security testing must be communicated to the security team in advance and approved in writing (responsible-disclosure@bankart.si); only passive or accidental discoveries may be reported without prior notice
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/si.json`](../../../data/self-hosted/si.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

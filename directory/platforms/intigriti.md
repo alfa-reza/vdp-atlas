@@ -211,4 +211,4 @@
 - [Zabka Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/intigriti.json`](../../data/platforms/intigriti.json) via `vdp-atlas-scraper`. Do not edit manually.*

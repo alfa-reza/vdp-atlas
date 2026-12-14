@@ -23,30 +23,18 @@
 
 </details>
 
-**Jump to letter:** [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [X](#letter-x) · [Z](#letter-z)
-
 ## National government (44)
-
-<a id="letter-b"></a>
 
 - [BMKG-CSIRT Vulnerability Disclosure Program](https://csirt.bmkg.go.id/page/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (partial)
   - NDA form required before reporting
 - [BPK-CSIRT](https://csirt.bpk.go.id/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [BSSN VVIP](https://vvip-program.bssn.go.id) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (partial)
   - registration and identity verification required; testing only on approved program targets under confidentiality terms
-<a id="letter-e"></a>
-
 - [ESDM-CSIRT Vulnerability Disclosure Program](https://csirt.esdm.go.id/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (partial)
   - Testing is limited to *.esdm.go.id. Testers must sign the VDP NDA, submit full identity and contact details with the report, avoid DoS and further exploitation, keep findings confidential, and send reports only on the 1st-15th of each month.
-<a id="letter-k"></a>
-
 - [Kemendikdasmen Bug Bounty](https://amanbersama.kemendikdasmen.go.id/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - active student/teacher/lecturer in DAPODIK/PDDIKTI only
-<a id="letter-m"></a>
-
 - [MK-CSIRT (Mahkamah Konstitusi)](https://csirt.mkri.id/)
-<a id="letter-o"></a>
-
 - [OIKN-CSIRT VDP (Otorita Ibu Kota Nusantara)](https://csirt.ikn.go.id/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (partial)
   - testing only for parties under a cooperation agreement with Otorita IKN; public registration opens periodically
 ### Passive reporting channels (37)
@@ -65,8 +53,6 @@
 - [BPODT-CSIRT](https://bpodt.kemenpar.go.id/storage/2025/09/RFC2350-BPODT-CSIRT.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [BPOM-CSIRT](https://csirt.pom.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [BRIN-CSIRT](https://csirt.brin.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-<a id="letter-g"></a>
-
 - [Gov-CSIRT](https://www.bssn.go.id/gov-csirt-indonesia/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Kemendag-CSIRT](https://csirt.kemendag.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Kemendagri-CSIRT](https://csirt.kemendagri.go.id/storage/uploads/KEMENDAGRI-RFC2350-Koreksi.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
@@ -85,25 +71,15 @@
 - [KOMDIGI-CSIRT](https://csirt.komdigi.go.id/page/layanan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [KPI-CSIRT](https://csirt.kpi.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [KPK-CSIRT](https://csirt.kpk.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-<a id="letter-l"></a>
-
 - [LPS](https://lps.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [MA-CSIRT (Mahkamah Agung)](https://csirt.mahkamahagung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [OJK-CSIRT](https://ojk.go.id/id/csirt/Pages/Layanan-OJK-CSIRT.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-<a id="letter-p"></a>
-
 - [Polri CSIRT ticket portal](https://ticket.divtik.polri.go.id/?lang=en_US) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [PU-CSIRT (Kementerian Pekerjaan Umum)](https://csirt.pu.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-<a id="letter-r"></a>
-
 - [RSKD-CSIRT (Rumah Sakit Kanker Dharmais)](https://www.rskdharmais.go.id/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
   - Reports must attach the reporter's identity, incident evidence and a chronology; confidential reports should be encrypted with the RSKD-CSIRT PGP key.
-<a id="letter-s"></a>
-
 - [Setneg-CSIRT](https://www.setneg.go.id/baca/index/kemensetneg_dan_ksp_launching_bersama_setneg_csirt_dan_ksp_csirt_1) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
   - internal Kemensetneg constituency
-<a id="letter-t"></a>
-
 - [TTIS BIG](https://big.go.id/en/content/announcement/tim-tanggap-insiden-siber-ttis-badan-informasi-geospasial) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [TTIS Kemhan (Pus Siber Inteltekhan)](https://csirt.kemhan.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Subnational governments (123)
@@ -111,14 +87,10 @@
 - [BALIPROV-CSIRT](https://csirt.baliprov.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
 - [Banda Aceh-CSIRT](https://csirt.bandaacehkota.go.id/persyaratan-sertifikat-apresiasi.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
 - [BandungKota-CSIRT](https://tiketing.csirt.bandung.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
-<a id="letter-c"></a>
-
 - [Cimahi-CSIRT](https://cimahi-csirt.cimahikota.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
 - [CSIRT Kota Magelang](https://aduan.magelangkota.go.id) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
 - [GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)](https://govhunter.madiunkab.go.id/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - Safe harbor applies only to researchers with an active GovHunter account; testing without registration voids the protection
-<a id="letter-j"></a>
-
 - [JatimProv-CSIRT Bounty](https://csirt.jatimprov.go.id/bounty) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> (partial)
 - [KaltaraProv-CSIRT, North Kalimantan](https://csirt.kaltaraprov.go.id/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - Safe harbor applies only to hunters registered on the Bug Hunter Kaltara platform who comply with its terms
@@ -133,15 +105,11 @@
 - [Tangsel Bug Bounty Program (Diskominfo Kota Tangerang Selatan)](https://bounty.tangerangselatankota.go.id/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [TTIS Kukar "VDP Etam", Kutai Kartanegara](https://ttis.kukarkab.go.id/page/vdp-etam) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - national ID required
-<a id="letter-w"></a>
-
 - [WonosoboKab-CSIRT](https://diskominfo.wonosobokab.go.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
 ### Passive reporting channels (104)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
-
-<a id="letter-a"></a>
 
 - [Aceh Tamiang (Diskominfo)](https://sikepo-api.acehtamiangkab.go.id/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Aceh-CSIRT](https://csirt.acehprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
@@ -172,14 +140,10 @@
 - [CSIRT Manggarai Barat (Pemerintah Kabupaten Manggarai Barat)](https://csirt.manggaraibaratkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [CSIRT-Bjm (Banjarmasin)](https://layanan-csirt.banjarmasinkota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [CSIRT-Pontianak](https://csirt.pontianak.go.id/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-<a id="letter-d"></a>
-
 - [DemakKab-CSIRT (Pemerintah Kabupaten Demak)](https://csirt.demakkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Denpasar-CSIRT](https://csirt.denpasarkota.go.id/portal/kontak) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Dharmasraya-CSIRT (Pemerintah Kabupaten Dharmasraya)](https://csirt.dharmasrayakab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [GroboganKab-CSIRT (Pemerintah Kabupaten Grobogan)](https://csirt.grobogan.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-<a id="letter-i"></a>
-
 - [Indramayu-CSIRT (Pemerintah Kabupaten Indramayu)](https://csirt.indramayukab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [JabarProv-CSIRT](https://csirt.jabarprov.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [JakartaProv-CSIRT](https://csirt.jakarta.go.id/profile) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> (passive)
@@ -224,8 +188,6 @@
 - [MEMPAWAH-CSIRT (Pemerintah Kabupaten Mempawah)](https://csirt.mempawahkab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Mojokerto-CSIRT](https://csirt.mojokertokota.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [MojokertoKab-CSIRT (Pemerintah Kabupaten Mojokerto)](https://csirt.mojokertokab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-<a id="letter-n"></a>
-
 - [Nganjuk-CSIRT](https://csirt.nganjukkab.go.id/storage/uploads/RFC2350-Nganjuk.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
   - national ID required
 - [NTBProv-CSIRT](https://csirt.ntbprov.go.id/portal/aduan) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
@@ -285,13 +247,9 @@
 - [dama.id Security Disclosure](https://dama.id/id/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [DomaiNesia](https://domainesia.com/.well-known/security.txt)
 - [Eximtech Responsible Disclosure](https://eximtech.co.id/responsible-disclosure)
-<a id="letter-f"></a>
-
 - [FauzanNet Bug Bounty](https://www.fauzannet.co.id/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Flip](https://vdp.flip.id) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [GajiGesa Responsible Security Disclosure](https://gajigesa.com/responsible-security-disclosure-program/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-<a id="letter-h"></a>
-
 - [Halo AI Security Disclosure](https://www.haloai.co.id/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Halodoc Bug Bounty](https://www.halodoc.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Honest Vulnerability Disclosure Program](https://www.honest.co.id/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
@@ -312,8 +270,6 @@
 - [Pintu Bug Bounty](https://bugbounty.pintu.co.id/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Poltek SCI](https://csirt.polteksci.ac.id/leaderboard) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard">
 - [PT Akulaku Finance Indonesia](https://akulakufinance.co.id/kebijakan-pengungkapan-kerentanan) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
-<a id="letter-q"></a>
-
 - [Qoin VVDP](https://www.qoinservice.id/vvdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
 - [RupiahToken](https://rupiahtoken.com/blog/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Sawah Cyber](https://sawahcyber.id/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -324,21 +280,13 @@
 - [Taraloka](https://taraloka.id/security)
 - [This Cirebon](https://thiscrb.com/vulnerability-disclosure-policy-vdp/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [TrueMoney Indonesia VDP](https://www.truemoney.co.id/en/vdp-vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
-<a id="letter-u"></a>
-
 - [UB - Universitas Brawijaya](https://csirt.ub.ac.id/pengaduan-insiden/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
 - [Ubhara Jaya](https://csirt.ubharajaya.ac.id/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [UNAIR](https://csirt.unair.ac.id/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate">
 - [UOB Indonesia VDP](https://forms.uob.co.id/appforms/vdp-en.page)
-<a id="letter-v"></a>
-
 - [Vidio Bug Bounty Program](https://www.vidio.com/pages/vidio-bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-<a id="letter-x"></a>
-
 - [Xendit](https://www.xendit.co/en/report-a-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Xyverse](https://www.xyverse.my.id/en/legal/keamanan/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
-<a id="letter-z"></a>
-
 - [ZeroGuard.ID](https://www.zeroguard.id/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 ### Passive reporting channels (43)
 
@@ -483,4 +431,4 @@
 - [UNUJA-CSIRT (Universitas Nurul Jadid)](https://csirt.unuja.ac.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/id.json`](../../../data/self-hosted/id.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

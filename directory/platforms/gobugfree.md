@@ -44,4 +44,4 @@
 - [ylah (Vulnerability Disclosure Program)](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/gobugfree.json`](../../data/platforms/gobugfree.json) via `vdp-atlas-scraper`. Do not edit manually.*

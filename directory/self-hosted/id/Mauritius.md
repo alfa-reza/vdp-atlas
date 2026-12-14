@@ -25,4 +25,4 @@
   - Laporan harus berasal dari orang perseorangan, bukan robot atau AI; penggunaan alat otomatis harus diungkapkan. Pengujian terbatas pada akun milik peneliti sendiri atau dengan izin eksplisit pemilik akun.
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/mu.json`](../../../data/self-hosted/mu.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

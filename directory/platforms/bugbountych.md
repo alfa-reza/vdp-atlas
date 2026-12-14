@@ -61,4 +61,4 @@
 - [XpertCenter VDP](https://app.signalfisher.com/public/engagement/list)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/bugbountych.json`](../../data/platforms/bugbountych.json) via `vdp-atlas-scraper`. Do not edit manually.*

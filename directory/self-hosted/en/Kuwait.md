@@ -32,4 +32,4 @@
 - [Gulf Bank](https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/kw.json`](../../../data/self-hosted/kw.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

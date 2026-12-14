@@ -222,4 +222,4 @@
 - [ZKsync OS](https://immunefi.com/bug-bounty/zksync-os/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/immunefi.json`](../../data/platforms/immunefi.json) via `vdp-atlas-scraper`. Do not edit manually.*

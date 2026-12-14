@@ -19,4 +19,4 @@
 - [TAS Belize Limited](https://www.tasbelize.com/tas_policy/security-responsible-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/bz.json`](../../../data/self-hosted/bz.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

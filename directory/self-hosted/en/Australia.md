@@ -114,4 +114,4 @@
 - [University of Sydney](https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/au.json`](../../../data/self-hosted/au.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

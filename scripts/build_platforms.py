@@ -33,11 +33,12 @@ def _chunk_key(name: str) -> str:
     return ch.lower() if ch in string.ascii_uppercase else "other"
 
 
-def _footer(base: str) -> list[str]:
+def _footer(base: str, stem: str | None = None) -> list[str]:
+    src = f"[`data/platforms/{stem}.json`]({base}data/platforms/{stem}.json)" if stem else f"[`data/platforms/`]({base}data/platforms/)"
     return [
         "",
         "---",
-        f"*Auto-generated from [`data/platforms/`]({base}data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*",
+        f"*Auto-generated from {src} via `vdp-atlas-scraper`. Do not edit manually.*",
         "",
     ]
 
@@ -62,7 +63,7 @@ def _render_hosted_page(name: str, entries: list, synced_at: str, index_stem: st
     lg = legend("en", "../../", page_icons_hosted(entries))
     if lg:
         lines.extend([lg, ""])
-    show_alpha = len(entries) >= 100
+    show_alpha = not index_stem and len(entries) >= 100
     if show_alpha:
         lines.append(f"**Jump to letter:** {alpha_nav([e.get('name', '') for e in entries])}")
         lines.append("")
@@ -155,11 +156,11 @@ def _write_split(out_dir, stem: str, entries: list, active_stems: set, make_page
     for key, chunk_entries in _split_chunks(entries):
         chunk_rows.append((key, len(chunk_entries)))
         lines = make_page(key, chunk_entries)
-        lines.extend(_footer("../../"))
+        lines.extend(_footer("../../", stem))
         (out_dir / f"{stem}-{key}.md").write_text("\n".join(lines), encoding="utf-8")
         active_stems.add(f"{stem}-{key}")
     lines = make_index(chunk_rows, len(entries))
-    lines.extend(_footer("../../"))
+    lines.extend(_footer("../../", stem))
     (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -198,7 +199,7 @@ def build_platforms(root: pathlib.Path) -> int:
                              lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_external_index(_n, rows, total, _s, _stem))
             else:
                 lines = _render_external_page(name, entries, synced_at)
-                lines.extend(_footer("../../"))
+                lines.extend(_footer("../../", stem))
                 (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
         else:
             hosted_rows.append(f"| [{esc_text(name)}]({stem}.md) | {fmt_num(len(entries))} | `{synced_at}` |")
@@ -211,7 +212,7 @@ def build_platforms(root: pathlib.Path) -> int:
                              lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_hosted_index(_n, rows, total, _s, _stem))
             else:
                 lines = _render_hosted_page(name, entries, synced_at)
-                lines.extend(_footer("../../"))
+                lines.extend(_footer("../../", stem))
                 (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
 
     for old_md in out_dir.glob("*.md"):

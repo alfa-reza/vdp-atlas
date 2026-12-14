@@ -64,4 +64,4 @@
   - Pengujian kerentanan pada sistem UPV memerlukan otorisasi tertulis sebelumnya; hanya temuan insidental, tanpa pengujian keamanan, yang diterima.
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/es.json`](../../../data/self-hosted/es.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

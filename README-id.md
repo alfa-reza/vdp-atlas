@@ -1,87 +1,42 @@
-<div align="center">
-
 # VDP Atlas
 
-**Direktori kurasi Vulnerability Disclosure Program (VDP), bug bounty publik, dan kontak keamanan resmi di 173 negara serta platform global.**
+Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pelaporan keamanan di 173 negara serta platform global.
 
 [English](README.md) · **Bahasa Indonesia**
 
 ![Records](https://img.shields.io/badge/records-10671-2563eb) ![Countries](https://img.shields.io/badge/countries-173-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
 
-</div>
-
-> [!WARNING]
-> **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**
-
-[Panduan Peneliti](GUIDE-id.md) · [Do-Not-Test](directory/do-not-test-id.md) · [Kontribusi](CONTRIBUTING.md) · [Dataset](#dataset)
-
 <a id="browse-directory"></a>
 
-## Jelajahi Direktori
-
-### Program Self-hosted (3.077)
-
-- [Program Global & Lintas Negara](directory/self-hosted/id/global.md) · 641 aktif · 26 pasif
-- [Indeks Negara](directory/self-hosted/id/README.md) · 111 negara dengan program aktif · 62 negara hanya kontak pasif (hanya pelaporan)
-
-Kontak pelaporan pasif (1.169 dari total self-hosted) hanya untuk pelaporan: **tanpa izin pengujian**.
-
-### Program Platform-hosted (2.011)
-
-> Daftar hasil scraping otomatis dari platform pihak ketiga, belum diverifikasi VDP Atlas, dan **tidak** dihitung sebagai program self-hosted terverifikasi. Angka adalah jumlah record, bukan organisasi unik.
-
-**Status pengajuan**: open 1.669 · paused 189 · closed 144 · invite-only 9
-
-- [Indeks Platform](directory/platforms/README.md) · 15 platform
-
-### Direktori Eksternal (5.583)
-
-> [!WARNING]
-> Referensi eksternal **bukan** program yang dihosting platform, **belum** diverifikasi VDP Atlas, dan **tidak** dihitung sebagai VDP aktif. Dapat menumpuk dengan record self-hosted.
-
-- [Indeks Referensi Eksternal](directory/platforms/README.md#external-directories-unverified-references) · 5.583 referensi
-
-<a id="dataset"></a>
-
-## Dataset & Statistik
+## Direktori
 
 | Dataset | Record |
 |---|---:|
-| Self-hosted VDP & bounty aktif | 1.908 |
-| Self-hosted kontak pelaporan pasif | 1.169 |
-| Listing platform-hosted (belum diverifikasi) | 2.011 |
-| Referensi direktori eksternal (belum terverifikasi, dihitung terpisah) | 5.583 |
-| **Total entri direktori utama (self-hosted + platform-hosted)** | 5.088 |
-| Total record mentah (utama + eksternal) | 10.671 |
-| Self-hosted dengan safe harbor eksplisit | 500 |
-| Entri Do-Not-Test | 79 |
+| Program aktif self-hosted | 1.908 |
+| Kanal pelaporan pasif | 1.169 |
+| Program platform-hosted | 2.011 |
+| Referensi eksternal | 5.583 |
+| **Total** | **10.671** |
 
-Angka adalah jumlah record, bukan organisasi unik yang telah dideduplikasi. Record platform-hosted dan eksternal dapat tumpang tindih dengan self-hosted.
+[Indeks Negara](directory/self-hosted/id/README.md) · [Program Global](directory/self-hosted/id/global.md) · [Platform Hosted](directory/platforms/README.md) · [Referensi Eksternal](directory/platforms/README.md#external-directories-unverified-references)
 
-*Data platform terakhir disinkronkan `2026-12-12`.*
+Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yang diizinkan. Kanal pasif dan referensi eksternal tidak memberikan izin pengujian.
 
-JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dibuat otomatis (`python3 scripts/build.py .`).
+<a id="dataset"></a>
 
-```bash
-python3 scripts/export.py                                 # self-hosted (default, unchanged)
-python3 scripts/export.py --source hosted               # platform-hosted listings only
-python3 scripts/export.py --source external             # external references only
-python3 scripts/export.py --source all                  # self-hosted + hosted + external (dataset field distinguishes them)
-```
+## Dataset
 
-`domains.txt` hanya dihasilkan dari program aktif self-hosted; domain platform dan referensi eksternal tidak pernah diekspor sebagai target aktif.
+[Data JSON](data/) · [Skema](schema/) · [Dokumentasi ekspor](data/README.md)
 
-## Sumber Daya Peneliti
+Sinkronisasi platform terakhir: `2026-12-12`
 
-- [Panduan Peneliti & Etika Pengujian](GUIDE-id.md)
-- [Do-Not-Test (79)](directory/do-not-test-id.md)
-- [Kontribusi: tambah atau verifikasi program](CONTRIBUTING.md)
+## Sumber Daya
 
-## Peringatan Keamanan
+[Panduan Peneliti](GUIDE-id.md) · [Do-Not-Test](directory/do-not-test-id.md) · [Kontribusi](CONTRIBUTING.md)
 
 > [!CAUTION]
-> Tercantum di sini bukan berarti diizinkan untuk menguji. Baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu. Kanal pasif dan referensi eksternal hanya alat pelaporan/penemuan.
+> Tercantum di sini bukan berarti diizinkan untuk menguji. Selalu baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu.
 
 ## Lisensi
 
-[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE) [![CC BY-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[CC BY-SA 4.0](LICENSE)

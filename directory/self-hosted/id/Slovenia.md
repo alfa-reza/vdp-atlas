@@ -30,4 +30,4 @@
   - Semua pengujian keamanan harus dikomunikasikan kepada tim keamanan terlebih dahulu dan disetujui secara tertulis (responsible-disclosure@bankart.si); hanya temuan pasif atau tidak sengaja yang boleh dilaporkan tanpa pemberitahuan awal
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/si.json`](../../../data/self-hosted/si.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

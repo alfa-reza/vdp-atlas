@@ -47,4 +47,4 @@
 - [LUMII (Latvian University Institute of Mathematics and Computer Science)](https://cvd.cert.lv/programs/view/113) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/lv.json`](../../../data/self-hosted/lv.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

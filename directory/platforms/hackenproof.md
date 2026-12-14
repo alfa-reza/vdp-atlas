@@ -405,4 +405,4 @@
 - [Zynk Protocol](https://hackenproof.com/programs/zynk-protocol) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/hackenproof.json`](../../data/platforms/hackenproof.json) via `vdp-atlas-scraper`. Do not edit manually.*

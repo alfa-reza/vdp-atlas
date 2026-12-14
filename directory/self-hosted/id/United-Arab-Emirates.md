@@ -63,4 +63,4 @@
   - Tidak ada pengungkapan publik tanpa otorisasi tertulis eksplisit dari ZAND Bank dan jadwal pengungkapan terkoordinasi yang disepakati.
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/ae.json`](../../../data/self-hosted/ae.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -18,4 +18,4 @@
 - [CIRT-MG](https://www.cirt.gov.mg/rfc2350) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/mg.json`](../../../data/self-hosted/mg.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

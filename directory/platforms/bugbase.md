@@ -36,4 +36,4 @@
 - [Vibinex](https://bugbase.ai/programs/vibinex)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/bugbase.json`](../../data/platforms/bugbase.json) via `vdp-atlas-scraper`. Do not edit manually.*

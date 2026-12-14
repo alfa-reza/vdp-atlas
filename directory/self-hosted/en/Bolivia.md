@@ -31,4 +31,4 @@
 - [GADSC Santa Cruz](https://seguridad.santacruz.gob.bo/alcance) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/bo.json`](../../../data/self-hosted/bo.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

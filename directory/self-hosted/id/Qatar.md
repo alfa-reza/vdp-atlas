@@ -31,4 +31,4 @@
   - Kebijakan meminta peneliti untuk tidak mengungkapkan kerentanan yang dilaporkan kepada pihak lain tanpa berkonsultasi dengan analis QatarEnergy, serta melarang pemindaian otomatis, pengujian denial-of-service, dan rekayasa sosial.
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/qa.json`](../../../data/self-hosted/qa.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

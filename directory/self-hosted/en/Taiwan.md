@@ -65,4 +65,4 @@
 - [NTU Information Security Center (臺大資訊安全中心)](https://cert.ntu.edu.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/tw.json`](../../../data/self-hosted/tw.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

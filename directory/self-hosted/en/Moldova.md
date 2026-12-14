@@ -27,4 +27,4 @@
   - registered-researcher route requires registration, certification, and authorized testing only
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/md.json`](../../../data/self-hosted/md.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

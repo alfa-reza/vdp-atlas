@@ -21,48 +21,28 @@
 
 </details>
 
-**Jump to letter:** [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Z](#letter-z)
-
 ## National government (8)
-
-<a id="letter-d"></a>
 
 - [De Rechtspraak](https://www.rechtspraak.nl/English/Contact/Pages/Contact-point-vulnerabilities-responsible-disclosure.aspx) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [DeNederlandscheBank](https://www.dnb.nl/en/privacy-and-security/report-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Dutch Tax / FIOD / Toeslagen CVD](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
-<a id="letter-e"></a>
-
 - [Eerste Kamer der Staten-Generaal](https://www.eerstekamer.nl/begrip/responsible_disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
-<a id="letter-g"></a>
-
 - [Government of Netherlands](https://www.government.nl/topics/cybercrime/fighting-cybercrime-in-the-netherlands/responsible-disclosure)
-<a id="letter-n"></a>
-
 - [NCSC-NL CVD](https://www.ncsc.nl/en/services/report-a-vulnerability) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Nederlandse Omroep Stichting (NOS)](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
-<a id="letter-s"></a>
-
 - [Statistics Netherlands (CBS)](https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 ## Subnational governments (67)
-
-<a id="letter-a"></a>
 
 - [Alkmaar](https://www.alkmaar.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Amsterdam](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Apeldoorn](https://www.apeldoorn.nl/en/coordinated-vulnerability-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
-<a id="letter-b"></a>
-
 - [Beverwijk](https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Breda](https://www.breda.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
-<a id="letter-c"></a>
-
 - [CERT-WM](https://www.cert-wm.nl/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [De Fryske Marren](https://www.defryskemarren.nl/privacy/datalek-melden-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Emmen](https://gemeente.emmen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Enschede](https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Epe](https://www.epe.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-<a id="letter-f"></a>
-
 - [Flevoland Province](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Fryslân Province](https://www.fryslan.frl/over-deze-site) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Gelderland Province](https://www.gelderland.nl/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -85,45 +65,27 @@
 - [Gemeente Wageningen](https://www.wageningen.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Groningen city](https://gemeente.groningen.nl/file/beleid-responsible-disclosure-gemeente-groningen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Groningen Province](https://www.provinciegroningen.nl/service/kwetsbaarheid-melden-/-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
-<a id="letter-h"></a>
-
 - [Het Waterschapshuis](https://www.hetwaterschapshuis.nl/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> (partial)
 - [Hoorn](https://www.hoorn.nl/responsibledisclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-<a id="letter-l"></a>
-
 - [Leiden](https://gemeente.leiden.nl/responsible-disclosure-meld-een-zwakke-plek-in-onze-systemen/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Limburg Province](https://www.limburg.nl/publish/pages/133/beleid_responsible_disclosure_provincie_limburg_1.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
-<a id="letter-m"></a>
-
 - [Maasdriel](https://www.maasdriel.nl/inwoner-en-ondernemer/privacy/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Moerdijk](https://werkenbij.moerdijk.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Noord-Brabant Province](https://www.brabant.nl/loket/klachten-bezwaar/@5679/responsible-disclosure-provincie/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Noord-Holland Province](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
-<a id="letter-o"></a>
-
 - [Omgevingsdienst Zuidoost-Brabant](https://odzob.nl/file-download/download/public/2962) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Overbetuwe](https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Overijssel Province](https://www.overijssel.nl/over-overijssel/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-<a id="letter-r"></a>
-
 - [RID Utrecht](https://www.rid-utrecht.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Rotterdam](https://www.rotterdam.nl/responsible-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Súdwest-Fryslân](https://sudwestfryslan.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-<a id="letter-t"></a>
-
 - [Tilburg](https://www.tilburg.nl/proclaimer/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
-<a id="letter-u"></a>
-
 - [Utrecht Province](https://www.provincie-utrecht.nl/responsible-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
-<a id="letter-v"></a>
-
 - [Veenendaal](https://www.veenendaal.nl/algemeen/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Veere](https://www.veere.nl/coordinated-vulnerability-disclosure-veere) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Veiligheidsregio IJsselland](https://www.vrijsselland.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Velsen](https://www.velsen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [VNG](https://vng.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
-<a id="letter-z"></a>
-
 - [Zaanstad](https://www.zaanstad.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Zaltbommel](https://www.zaltbommel.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Zeeland Province](https://www.zeeland.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
@@ -141,8 +103,6 @@
 - [Hoogheemraadschap van Rijnland](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Veiligheidsregio Rotterdam-Rijnmond](https://vr-rr.nl/contact/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Veiligheidsregio Zeeland](https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-<a id="letter-w"></a>
-
 - [Waterschap Hollandse Delta](https://www.wshd.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Waterschap Rijn en IJssel](https://www.wrij.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> (passive)
 ## Companies & platforms (75)
@@ -174,13 +134,9 @@
 - [Holland Controls](https://holland-controls.com/responsible-disclosure/)
 - [HostFact](https://www.hostfact.nl/security/)
 - [HTM](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-<a id="letter-i"></a>
-
 - [IHC](https://www.royalihc.com/en/responsible-disclosure-policy)
 - [Independer](https://www.independer.nl/algemeen/info/responsible-disclosure.aspx) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Ing](https://ing.com/pages/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-<a id="letter-k"></a>
-
 - [keeping.nl](https://keeping.nl/en/security)
 - [Kiwa](https://www.kiwa.com/en/responsible-disclosure-policy/)
 - [KNB NL](https://www.notaris.nl/page/beveiliging-niet-in-orde-meld-het-ons)
@@ -191,8 +147,6 @@
 - [NXP](https://www.nxp.com/support/support/product-security-vulnerability:PSIRT)
 - [ON2IT](https://on2it.net/responsible-disclosure/)
 - [OV-chipkaart / Translink](https://www.ov-chipkaart.nl/en/responsible-disclocure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-<a id="letter-p"></a>
-
 - [PGGM](https://www.pggm.nl/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Philips](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure.html)
 - [Pon Cat](https://www.pon-cat.com/en-nl/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -265,4 +219,4 @@
 - [Pixelbar](https://pixelbar.nl/responsibledisclosure/)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/nl.json`](../../../data/self-hosted/nl.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

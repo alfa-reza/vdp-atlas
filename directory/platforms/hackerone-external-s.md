@@ -536,4 +536,4 @@
 - [Sysco](https://hackerone.com/sysco)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/hackerone-external.json`](../../data/platforms/hackerone-external.json) via `vdp-atlas-scraper`. Do not edit manually.*

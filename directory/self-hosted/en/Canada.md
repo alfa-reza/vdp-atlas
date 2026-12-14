@@ -71,4 +71,4 @@
 - [DMOJ](https://dmoj.ca/security/)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ca.json`](../../../data/self-hosted/ca.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

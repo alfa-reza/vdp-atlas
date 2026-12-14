@@ -63,4 +63,4 @@
   - The notice addresses Taif University affiliates only ("Dear members of Taif University").
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/sa.json`](../../../data/self-hosted/sa.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

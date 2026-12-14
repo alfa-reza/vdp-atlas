@@ -33,4 +33,4 @@
   - Open to anyone aged 18 or older except current or former employees of Deutsche Telekom group companies and their relatives; scope is the www.telekom.sk portal.
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/sk.json`](../../../data/self-hosted/sk.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

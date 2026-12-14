@@ -48,4 +48,4 @@
   - The incident reporting service is described as available to users of the Universidad Veracruzana community, and the CSIRT serves Universidad Veracruzana academic entities.
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/mx.json`](../../../data/self-hosted/mx.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

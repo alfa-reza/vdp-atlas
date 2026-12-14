@@ -228,11 +228,15 @@ class TestReadmeStructure(unittest.TestCase):
             self.assertNotIn(gone, en)
             self.assertNotIn(gone, id_)
         # #dataset anchor precedes its heading (lands at section start).
-        self.assertLess(en.index('<a id="dataset">'), en.index("## Dataset & Statistics"))
-        self.assertLess(id_.index('<a id="dataset">'), id_.index("## Dataset & Statistik"))
+        self.assertLess(en.index('<a id="dataset">'), en.index("## Dataset"))
+        self.assertLess(id_.index('<a id="dataset">'), id_.index("## Dataset"))
+        # Left-aligned natural Markdown: no centered HTML wrapper, single alert.
+        self.assertNotIn('<div align="center">', en)
+        self.assertNotIn('<div align="center">', id_)
+        self.assertEqual(en.count("[!CAUTION]") + en.count("[!WARNING]"), 1)
         # Landing page carries no program-list icons.
         self.assertNotIn("assets/icons", en)
-        self.assertNotIn("<details>", en.split("## Browse Directory")[1].split('<a id="dataset">')[0])
+        self.assertNotIn("<details>", en.split("## Directory")[1].split('<a id="dataset">')[0])
 
     def test_country_pages_and_indexes(self):
         import tempfile

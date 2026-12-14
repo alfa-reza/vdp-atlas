@@ -28,4 +28,4 @@
 - [Unify Bug Bounty](https://bugbop.com/programs/69b2fd6f-1308-41e7-994e-274263bb373d) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (invite-only)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/bugbop.json`](../../data/platforms/bugbop.json) via `vdp-atlas-scraper`. Do not edit manually.*

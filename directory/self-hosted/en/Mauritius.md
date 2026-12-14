@@ -25,4 +25,4 @@
   - Reports must come from a natural person, not a robot or AI; use of automated tools must be disclosed. Testing is limited to accounts the researcher owns or has the account holder's explicit permission to test.
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/mu.json`](../../../data/self-hosted/mu.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

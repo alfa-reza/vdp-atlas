@@ -29,4 +29,4 @@
   - Employees/contractors, and former ones within 3 years, of Safaricom, Vodacom and Vodafone markets are not eligible
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ls.json`](../../../data/self-hosted/ls.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

@@ -578,4 +578,4 @@
 - [Zoopla Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/houseful-zoopla-vdp) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/bugcrowd.json`](../../data/platforms/bugcrowd.json) via `vdp-atlas-scraper`. Do not edit manually.*

@@ -33,4 +33,4 @@
 - [University of Economics - Varna](https://ue-varna.bg/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/bg.json`](../../../data/self-hosted/bg.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

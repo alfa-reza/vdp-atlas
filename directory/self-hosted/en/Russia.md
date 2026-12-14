@@ -18,4 +18,4 @@
 - [Wamba](http://corp.wamba.com/en/developer/security/#form) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ru.json`](../../../data/self-hosted/ru.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

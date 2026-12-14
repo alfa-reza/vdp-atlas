@@ -104,4 +104,4 @@
 - [Центральный Университет](https://bugbounty.standoff365.com/en-US/programs/cu) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/standoff365.json`](../../data/platforms/standoff365.json) via `vdp-atlas-scraper`. Do not edit manually.*
