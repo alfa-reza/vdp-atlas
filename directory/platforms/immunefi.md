@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **154 public programs** synced from Immunefi (last synced `2026-12-14`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **154 public programs** synced from Immunefi (last synced `2026-12-15`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -87,6 +87,7 @@
 - [Filecoin](https://immunefi.com/bug-bounty/filecoin/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Flux Finance](https://immunefi.com/bug-bounty/fluxfinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Folks Finance](https://immunefi.com/bug-bounty/folksfinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Formation (Orca)](https://immunefi.com/bug-bounty/orca/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-g"></a>
 
 - [Gamma](https://immunefi.com/bug-bounty/gamma/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -153,7 +154,6 @@
 - [OpenZeppelin](https://immunefi.com/bug-bounty/openzeppelin/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [OpenZeppelin on Stellar](https://immunefi.com/bug-bounty/openzeppelin-stellar/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Optimism](https://immunefi.com/bug-bounty/optimism/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Orca](https://immunefi.com/bug-bounty/orca/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Origin Protocol](https://immunefi.com/bug-bounty/originprotocol/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Ostium](https://immunefi.com/bug-bounty/ostium/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-p"></a>

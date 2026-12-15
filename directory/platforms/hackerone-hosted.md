@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **594 public programs** synced from HackerOne (Hosted) (last synced `2026-12-14`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **593 public programs** synced from HackerOne (Hosted) (last synced `2026-12-15`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -144,7 +144,7 @@
 - [Cosmos](https://hackerone.com/cosmos) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Costco](https://hackerone.com/costco)
 - [Coupang](https://hackerone.com/coupang) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Coupang Taiwan](https://hackerone.com/coupang_tw) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Coupang Taiwan](https://hackerone.com/coupang_tw) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Courier](https://hackerone.com/trycourier) (paused)
 - [Coursera](https://hackerone.com/coursera)
 - [Credit Karma](https://hackerone.com/creditkarma) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -215,7 +215,7 @@
 - [Fertitta Entertainment](https://hackerone.com/fertitta_entertainment)
 - [FetLife](https://hackerone.com/fetlife) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Fidelity](https://hackerone.com/fidelity)
-- [Fifth Third Bank VDP](https://hackerone.com/fifth_third_bank_vdp)
+- [Fifth Third Bank VDP](https://hackerone.com/fifth_third_bank_vdp) (paused)
 - [Fig](https://hackerone.com/fig) (paused)
 - [Figma](https://hackerone.com/figma) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Files.com](https://hackerone.com/files) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -233,7 +233,7 @@
 - [ForeScout Technologies](https://hackerone.com/forescout_technologies) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [FormAssembly](https://hackerone.com/formassembly)
 - [Fresenius](https://hackerone.com/fresenius)
-- [Freshworks](https://hackerone.com/freshworks) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Freshworks](https://hackerone.com/freshworks) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Front](https://hackerone.com/fronthq) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-g"></a>
 
@@ -270,7 +270,6 @@
 - [Hemi VDP](https://hackerone.com/hemi_labs_vdp) (paused)
 - [Henkel](https://hackerone.com/henkel_vdp)
 - [Hertz VDP](https://hackerone.com/hertz)
-- [Hex](https://hackerone.com/hex) (paused)
 - [Hexagon-VDP](https://hackerone.com/hexagon_vdp)
 - [Hilton](https://hackerone.com/hilton) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Hiro](https://hackerone.com/hiro) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
@@ -294,7 +293,7 @@
 - [Inditex](https://hackerone.com/inditex) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [inDrive](https://hackerone.com/indrive) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Infogram](https://hackerone.com/infogram) (paused)
-- [Informatica](https://hackerone.com/informatica)
+- [Informatica](https://hackerone.com/informatica) (paused)
 - [Insightly](https://hackerone.com/insightly) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Inspectorio](https://hackerone.com/inspectorio) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Instacart](https://hackerone.com/instacart) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -365,7 +364,7 @@
 - [MariaDB](https://hackerone.com/mariadb) (paused)
 - [Marriott Bug Bounty Program](https://hackerone.com/marriott) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Mars](https://hackerone.com/mars)
-- [Matomo](https://hackerone.com/matomo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Matomo](https://hackerone.com/matomo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Mavenlink](https://hackerone.com/mavenlink) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [McGraw Hill](https://hackerone.com/mcgrawhill)
 - [MCUboot](https://hackerone.com/mcuboot) (paused)

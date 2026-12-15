@@ -1,6 +1,6 @@
 {
   "platform": "standoff365",
-  "synced_at": "2026-12-13",
+  "synced_at": "2026-12-15",
   "programs": [
     {
       "id": "standoff365-1",
@@ -1278,7 +1278,7 @@
     {
       "id": "standoff365-605",
       "platform": "standoff365",
-      "name": "Т-БКИ",
+      "name": "T-BKI (T-Bank Credit Bureau)",
       "program_url": "https://bugbounty.standoff365.com/en-US/programs/tbki",
       "website": null,
       "country_code": "RU",
@@ -1297,7 +1297,7 @@
     {
       "id": "standoff365-606",
       "platform": "standoff365",
-      "name": "Центральный Университет",
+      "name": "Central University",
       "program_url": "https://bugbounty.standoff365.com/en-US/programs/cu",
       "website": null,
       "country_code": "RU",
@@ -1392,7 +1392,7 @@
     {
       "id": "standoff365-658",
       "platform": "standoff365",
-      "name": "Сбер2B ЭДО",
+      "name": "Sber2B EDI",
       "program_url": "https://bugbounty.standoff365.com/en-US/programs/sber2b_edo",
       "website": null,
       "country_code": "RU",
@@ -1411,7 +1411,7 @@
     {
       "id": "standoff365-668",
       "platform": "standoff365",
-      "name": "Т-Крипто",
+      "name": "T-Crypto",
       "program_url": "https://bugbounty.standoff365.com/en-US/programs/t-crypto",
       "website": null,
       "country_code": "RU",
@@ -1449,7 +1449,7 @@
     {
       "id": "standoff365-670",
       "platform": "standoff365",
-      "name": "Московская школа программистов",
+      "name": "Moscow School of Programmers",
       "program_url": "https://bugbounty.standoff365.com/en-US/programs/mshp",
       "website": null,
       "country_code": "RU",
@@ -1487,7 +1487,7 @@
     {
       "id": "standoff365-691",
       "platform": "standoff365",
-      "name": "Авто.ру",
+      "name": "Auto.ru",
       "program_url": "https://bugbounty.standoff365.com/en-US/programs/autoru",
       "website": null,
       "country_code": "RU",

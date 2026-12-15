@@ -1,6 +1,6 @@
 {
   "platform": "intigriti",
-  "synced_at": "2026-12-14",
+  "synced_at": "2026-12-15",
   "programs": [
     {
       "id": "ig-adac-adacvulnerabilitydisclosureprogram",
@@ -607,25 +607,6 @@
       "safe_harbor": "unknown",
       "scope_in_count": 6,
       "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "ig-datacamp-datacamp",
-      "platform": "intigriti",
-      "name": "DataCamp",
-      "program_url": "https://www.intigriti.com/programs/datacamp/datacamp/detail",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 25,
-      "reward_max": 1500,
-      "reward_currency": "EUR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 15,
-      "scope_out_count": 13,
       "submission_state": "open",
       "managed": false
     },
@@ -2621,6 +2602,25 @@
       "safe_harbor": "unknown",
       "scope_in_count": 15,
       "scope_out_count": 2,
+      "submission_state": "open",
+      "managed": false
+    },
+    {
+      "id": "ig-wpengine-wpenginebugbounty",
+      "platform": "intigriti",
+      "name": "WP Engine Bug Bounty",
+      "program_url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": 2500,
+      "reward_currency": "EUR",
+      "safe_harbor": "unknown",
+      "scope_in_count": 18,
+      "scope_out_count": 1,
       "submission_state": "open",
       "managed": false
     },
