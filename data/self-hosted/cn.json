@@ -309,6 +309,45 @@
     }
   },
   {
+    "id": "cn-tencent",
+    "name": "Tencent",
+    "country_code": "CN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://en.security.tencent.com/",
+    "policy_url": "https://en.security.tencent.com/index.php/policy",
+    "contact_url": "https://en.security.tencent.com/index.php/Report",
+    "contact_email": "security@tencent.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tencent.com"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "leaderboard"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tencent Security Response Center bounty; an account is required to submit.",
+      "id": "Bounty Tencent Security Response Center; akun diperlukan untuk mengirim laporan."
+    }
+  },
+  {
     "id": "cn-unionpay",
     "name": "UnionPay",
     "country_code": "CN",

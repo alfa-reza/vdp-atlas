@@ -16230,6 +16230,44 @@
     }
   },
   {
+    "id": "global-moodle",
+    "name": "Moodle",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://docs.moodle.org/dev/Moodle_security_procedures",
+    "policy_url": "https://docs.moodle.org/dev/Moodle_security_procedures",
+    "contact_url": null,
+    "contact_email": "security@moodle.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moodle.org"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security procedures and responsible disclosure; credit is given and there is no paid public bug bounty.",
+      "id": "Prosedur keamanan dan responsible disclosure; kredit diberikan dan tidak ada bug bounty publik berbayar."
+    }
+  },
+  {
     "id": "global-moodle-hq",
     "name": "Moodle HQ",
     "country_code": "GLOBAL",
@@ -16342,6 +16380,43 @@
     "notes": {
       "en": "Firefox, Thunderbird, web services; duplicates within 48h split bounty; internal-report rules apply. HQ: United States.",
       "id": "Firefox, Thunderbird, layanan web; duplikat dalam 48 jam dibagi; HQ AS."
+    }
+  },
+  {
+    "id": "global-msv",
+    "name": "MSV",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.msv.com/privacy-policy",
+    "policy_url": "https://www.msv.com/privacy-policy",
+    "contact_url": null,
+    "contact_email": "vulnerability@msv.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "msv.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure section in the privacy policy; report by email.",
+      "id": "Bagian vulnerability disclosure di kebijakan privasi; laporkan melalui email."
     }
   },
   {
@@ -19251,6 +19326,43 @@
     "notes": {
       "en": "HQ: Norway. Pexip is a multinational video conferencing SaaS provider with a vulnerability disclosure page.",
       "id": "Pexip adalah penyedia SaaS konferensi video multinasional asal Norwegia dengan halaman pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "global-pfizer",
+    "name": "Pfizer",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.pfizer.com/cybersecurity",
+    "policy_url": "https://www.pfizer.com/cybersecurity",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@pfizer.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pfizer.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure by email; the page states it is not encouragement or permission to hack Pfizer systems.",
+      "id": "Responsible disclosure melalui email; halaman menyatakan ini bukan dorongan atau izin untuk meretas sistem Pfizer."
     }
   },
   {
@@ -23482,6 +23594,44 @@
     }
   },
   {
+    "id": "global-seagate",
+    "name": "Seagate",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.seagate.com/legal-privacy/responsible-vulnerability-disclosure-policy/",
+    "policy_url": "https://www.seagate.com/legal-privacy/responsible-vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "seagate.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible vulnerability disclosure policy; compensation may be offered through Bugcrowd.",
+      "id": "Kebijakan responsible vulnerability disclosure; kompensasi mungkin ditawarkan melalui Bugcrowd."
+    }
+  },
+  {
     "id": "global-secrethub",
     "name": "SecretHub",
     "country_code": "GLOBAL",
@@ -25466,6 +25616,46 @@
     }
   },
   {
+    "id": "global-stripe",
+    "name": "Stripe",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://docs.stripe.com/security",
+    "policy_url": "https://docs.stripe.com/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stripe.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Tier 1 up to USD 15,000, exceptional cases up to USD 25,000; lower tiers for SDKs and open-source utilities.",
+      "id": "Tier 1 hingga USD 15.000, kasus luar biasa hingga USD 25.000; tier lebih rendah untuk SDK dan utilitas open-source."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty run with HackerOne; paid tiers by asset class. Unverified scanner or LLM reports are out of scope.",
+      "id": "Bug bounty bersama HackerOne; tingkatan berbayar menurut kelas aset. Laporan scanner atau LLM yang belum terverifikasi di luar cakupan."
+    }
+  },
+  {
     "id": "global-substack",
     "name": "Substack",
     "country_code": "GLOBAL",
@@ -25537,6 +25727,45 @@
     "notes": {
       "en": "HQ: United States. CRM software vendor with a bug bounty program page.",
       "id": "Vendor perangkat lunak CRM yang berbasis di Amerika Serikat dengan halaman program bug bounty."
+    }
+  },
+  {
+    "id": "global-supabase",
+    "name": "Supabase",
+    "country_code": "GLOBAL",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://supabase.com/security",
+    "policy_url": "https://supabase.com/security",
+    "contact_url": null,
+    "contact_email": "security@supabase.com",
+    "securitytxt_url": "https://supabase.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "supabase.com",
+      "supabase.io"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure program run with HackerOne; automated scanning requires prior notice.",
+      "id": "Program vulnerability disclosure bersama HackerOne; pemindaian otomatis memerlukan pemberitahuan sebelumnya."
     }
   },
   {
@@ -26214,6 +26443,46 @@
     "notes": {
       "en": "Global vulnerability discovery program plus internal RedTeam and CSIRT; responsible disclosure to vendors/CERTs. HQ: Spain (Madrid).",
       "id": "program penemuan kerentanan global + RedTeam internal + CSIRT; HQ Spanyol (Madrid)."
+    }
+  },
+  {
+    "id": "global-telegram",
+    "name": "Telegram",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://core.telegram.org/bug-bounty",
+    "policy_url": "https://core.telegram.org/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@telegram.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "telegram.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against you or ban your account if you comply with these guidelines.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 100 to 100,000 or more per issue.",
+      "id": "USD 100 hingga 100.000 atau lebih per isu."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty paying USD 100 to 100,000 or more per issue; a proof of concept is required.",
+      "id": "Bug bounty membayar USD 100 hingga 100.000 atau lebih per isu; proof of concept diwajibkan."
     }
   },
   {
@@ -28086,6 +28355,44 @@
     }
   },
   {
+    "id": "global-upsun",
+    "name": "Upsun",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://upsun.com/trust-center/security/responsible-disclosure/",
+    "policy_url": "https://upsun.com/trust-center/security/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@upsun.com",
+    "securitytxt_url": "https://upsun.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "upsun.com",
+      "platform.sh"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We will make every effort to allow you to report vulnerabilities without fear of legal action, provided you comply with this policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure for Upsun and platform.sh; the public program has no bounty and low-effort AI or scanner reports are rejected.",
+      "id": "Responsible disclosure untuk Upsun dan platform.sh; program publik tanpa bounty dan laporan AI atau scanner rendah upaya ditolak."
+    }
+  },
+  {
     "id": "global-urlscan-io",
     "name": "urlscan.io",
     "country_code": "GLOBAL",
@@ -28385,6 +28692,44 @@
     "notes": {
       "en": "HQ: United States. Application security company with a responsible disclosure policy.",
       "id": "HQ: Amerika Serikat. Perusahaan keamanan aplikasi dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "global-verance",
+    "name": "Verance",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.verance.com/.well-known/security.txt",
+    "policy_url": "https://www.verance.com/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "vulnerabilities@verance.com",
+    "securitytxt_url": "https://www.verance.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "verance.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability reporting contact published in security.txt.",
+      "id": "Kontak pelaporan kerentanan diterbitkan di security.txt."
     }
   },
   {

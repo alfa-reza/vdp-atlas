@@ -3067,6 +3067,44 @@
     }
   },
   {
+    "id": "gb-office-of-rail-and-road",
+    "name": "Office of Rail and Road",
+    "country_code": "GB",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.orr.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.orr.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@orr.gov.uk",
+    "securitytxt_url": "https://www.orr.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "orr.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt.",
+      "id": "Kontak keamanan diterbitkan di security.txt."
+    }
+  },
+  {
     "id": "gb-ofwat",
     "name": "Ofwat",
     "country_code": "GB",
@@ -3364,6 +3402,43 @@
     "notes": {
       "en": "UK challenger bank; internet-facing services in scope; PGP key offered. No participant limit.",
       "id": "Bank tantangan Inggris; layanan yang menghadap internet masuk lingkup; kunci PGP ditawarkan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "gb-redgate",
+    "name": "Redgate",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.red-gate.com/trust/privacy-notice/",
+    "policy_url": "https://www.red-gate.com/trust/privacy-notice/",
+    "contact_url": null,
+    "contact_email": "security@red-gate.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "red-gate.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against you if you:",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security issue reporting described in the privacy notice; PGP available.",
+      "id": "Pelaporan isu keamanan dijelaskan di pemberitahuan privasi; PGP tersedia."
     }
   },
   {

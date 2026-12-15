@@ -1061,6 +1061,45 @@
     }
   },
   {
+    "id": "fr-outscale",
+    "name": "OUTSCALE",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://en.outscale.com/reporting-vulnerabilities/",
+    "policy_url": "https://en.outscale.com/reporting-vulnerabilities/",
+    "contact_url": null,
+    "contact_email": "outscale.bugbounty@3ds.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "outscale.com"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Paid bug bounty run with YesWeHack; check the official page for current scope and rules.",
+      "id": "Bug bounty berbayar bersama YesWeHack; periksa halaman resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "fr-pathe",
     "name": "Pathé",
     "country_code": "FR",

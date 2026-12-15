@@ -9279,6 +9279,44 @@
     }
   },
   {
+    "id": "us-nasa",
+    "name": "NASA",
+    "country_code": "US",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.nasa.gov/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.nasa.gov/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "vulnerabilitydisclosurepolicy@nasa.gov",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nasa.gov"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "In addition, NASA will not recommend or pursue legal action related to the research.",
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy for *.nasa.gov; recognition letter only, no financial compensation.",
+      "id": "Kebijakan vulnerability disclosure untuk *.nasa.gov; hanya surat pengakuan, tanpa kompensasi finansial."
+    }
+  },
+  {
     "id": "us-nashville-davidson-metro-government",
     "name": "Nashville-Davidson Metro Government",
     "country_code": "US",
@@ -9387,6 +9425,43 @@
     "notes": {
       "en": "The US National Capital Planning Commission publishes a vulnerability disclosure policy for ncpc.gov.",
       "id": "Komisi Perencanaan Ibu Kota Nasional Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk ncpc.gov."
+    }
+  },
+  {
+    "id": "us-national-credit-union-administration",
+    "name": "National Credit Union Administration",
+    "country_code": "US",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://ncua.gov/vulnerability-disclosure-policy",
+    "policy_url": "https://ncua.gov/vulnerability-disclosure-policy",
+    "contact_url": "https://ncua.gov/vulnerability-disclosure-policy/vulnerability-disclosure-reporting-form",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncua.gov"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and NCUA will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy for public NCUA systems.",
+      "id": "Kebijakan vulnerability disclosure untuk sistem publik NCUA."
     }
   },
   {
@@ -12676,6 +12751,43 @@
     "notes": {
       "en": "US insurance company publishing a vulnerability disclosure policy on its security page.",
       "id": "Perusahaan asuransi Amerika Serikat yang menerbitkan kebijakan pengungkapan kerentanan di halaman keamanannya."
+    }
+  },
+  {
+    "id": "us-state-of-delaware",
+    "name": "State of Delaware",
+    "country_code": "US",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://webfiles.dti.delaware.gov/pdfs/pp/Vulnerability%20Disclosure%20Policy.pdf",
+    "policy_url": "https://webfiles.dti.delaware.gov/pdfs/pp/Vulnerability%20Disclosure%20Policy.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "delaware.gov"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "DTI agrees not to pursue claims against those who disclose potential vulnerabilities to this policy where the contributor:",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy for delaware.gov and its subdomains (version 1.0, 2023).",
+      "id": "Kebijakan vulnerability disclosure untuk delaware.gov dan subdomainnya (versi 1.0, 2023)."
     }
   },
   {

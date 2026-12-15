@@ -5163,6 +5163,46 @@
     }
   },
   {
+    "id": "nl-rotterdam-university-of-applied-sciences",
+    "name": "Rotterdam University of Applied Sciences",
+    "country_code": "NL",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.rotterdamuas.com/footer/security/",
+    "policy_url": "https://www.rotterdamuas.com/footer/security/",
+    "contact_url": null,
+    "contact_email": "cert@hr.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rotterdamuas.com",
+      "hr.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "If you have complied with the above conditions, Rotterdam University of Applied Sciences will not prosecute you.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT reporting channel; scanning is not invited and a reward may be offered at discretion.",
+      "id": "Kanal pelaporan CERT; pemindaian tidak diundang dan imbalan mungkin ditawarkan secara diskresioner."
+    }
+  },
+  {
     "id": "nl-royal-schiphol-group",
     "name": "Royal Schiphol Group",
     "country_code": "NL",
@@ -5424,6 +5464,44 @@
     "notes": {
       "en": "Dutch lighting company headquartered in the Netherlands with a product security page.",
       "id": "Perusahaan pencahayaan Belanda yang berkantor pusat di Belanda dengan halaman keamanan produk."
+    }
+  },
+  {
+    "id": "nl-solvinity",
+    "name": "Solvinity",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.solvinity.com/coordinated-vulnerability-disclosure/",
+    "policy_url": "https://www.solvinity.com/coordinated-vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@solvinity.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "solvinity.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have acted in good faith in accordance with the guidelines, Solvinity will not take legal action against you.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure; thanks only, no bounty. PGP available.",
+      "id": "Coordinated vulnerability disclosure; hanya ucapan terima kasih, tanpa bounty. PGP tersedia."
     }
   },
   {
@@ -6553,6 +6631,44 @@
     "notes": {
       "en": "The Dutch Association of Municipalities' responsible disclosure page takes reports by email to redactie@vng.nl, promises no criminal complaint or civil case if conditions are met, shares reports with the municipal IBD, and names the discoverer only in consultation and if wished, with no payment.",
       "id": "Halaman responsible disclosure Asosiasi Kotamadya Belanda menerima laporan lewat email ke redactie@vng.nl, menjanjikan tidak ada pengaduan pidana atau perkara perdata bila syarat terpenuhi, membagikan laporan dengan IBD kotamadya, dan hanya menyebut nama penemu atas kesepakatan dan bila dikehendaki, tanpa pembayaran."
+    }
+  },
+  {
+    "id": "nl-vodafone-netherlands",
+    "name": "Vodafone Netherlands",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vodafone.nl/support/over-deze-website/privacy-en-disclaimer",
+    "policy_url": "https://www.vodafone.nl/support/over-deze-website/privacy-en-disclaimer",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vodafone.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Report a security problem or vulnerability through the form on the privacy and disclaimer page; anonymous reporting is possible.",
+      "id": "Laporkan masalah keamanan atau kerentanan melalui formulir di halaman privasi dan disclaimer; pelaporan anonim dimungkinkan."
     }
   },
   {
