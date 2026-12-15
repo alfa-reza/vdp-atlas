@@ -2529,6 +2529,48 @@
     }
   },
   {
+    "id": "id-crowdproof",
+    "name": "CrowdProof",
+    "country_code": "ID",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://crowdproof.id/security",
+    "policy_url": "https://crowdproof.id/security",
+    "contact_url": null,
+    "contact_email": "security@crowdproof.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://crowdproof.id/security#acknowledgments",
+    "domains": [
+      "crowdproof-api.azurewebsites.net",
+      "portal.crowdproof.id",
+      "crowdproof.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 100 to 25,000 per published payout range; check official policy for current tiers.",
+      "id": "USD 100 to 25.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 25,000. Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Pembayaran terpublikasi hingga USD 25.000. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    }
+  },
+  {
     "id": "id-csirt-kota-magelang",
     "name": "CSIRT Kota Magelang",
     "country_code": "ID",

@@ -303,6 +303,44 @@
     }
   },
   {
+    "id": "ch-cern",
+    "name": "CERN",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://security.web.cern.ch/home/en/cvd.shtml",
+    "policy_url": "https://security.web.cern.ch/home/en/cvd.shtml",
+    "contact_url": null,
+    "contact_email": "Computer.Security@cern.ch",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://security.web.cern.ch/home/en/kudos.shtml",
+    "domains": [
+      "security.web.cern.ch"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "ch-city-geneva-securitytxt",
     "name": "Ville de Genève",
     "country_code": "CH",
@@ -925,6 +963,48 @@
     }
   },
   {
+    "id": "ch-skribble",
+    "name": "Skribble",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.skribble.com/security/disclosure",
+    "policy_url": "https://www.skribble.com/security/disclosure",
+    "contact_url": null,
+    "contact_email": "security@skribble.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.skribble.com/security/pgp.asc",
+    "hall_of_fame_url": "https://www.skribble.com/security/acknowledgements",
+    "domains": [
+      "my.skribble.com",
+      "api.skribble.com",
+      "skribble.com",
+      "skribble.cloud"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "As long as you act in accordance with this policy, we will not take any legal action against you in respect of your report.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "category": "subnational_government",
     "channels": [
       "form"
@@ -1150,5 +1230,90 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://www.unibe.ch/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "ch-zitadel",
+    "name": "Zitadel",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://zitadel.com/vulnerability",
+    "policy_url": "https://zitadel.com/vulnerability",
+    "contact_url": null,
+    "contact_email": "security@zitadel.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zitadel.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "ch-zurcher-kantonalbank",
+    "name": "Zürcher Kantonalbank",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.zkb.ch/reporting-security-vulnerabilities",
+    "policy_url": "https://www.zkb.ch/reporting-security-vulnerabilities",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.zkb.ch/media/zkb/offsys/sec/security-bugs-encryption.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "zkb.ch",
+      "swisscanto.com",
+      "swisscanto-fondsleitungen.com",
+      "zkb-philanthropie-stiftung.ch",
+      "frankly.ch"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe harbor terms The Bank interprets any of your activities that comply with this Policy as authorized access to the Bank's IT systems and will refrain from filing criminal charges or civil actions against you",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "CHF 100 to 2,000 per published payout range; check official policy for current tiers.",
+      "id": "CHF 100 to 2.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "DE",
+      "EN",
+      "FR",
+      "IT"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to CHF 2,000. Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Pembayaran terpublikasi hingga CHF 2.000. Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
   }
 ]

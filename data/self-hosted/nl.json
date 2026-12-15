@@ -74,6 +74,55 @@
     }
   },
   {
+    "id": "nl-afas-software",
+    "name": "AFAS Software",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure",
+    "policy_url": "https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@afas.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.afas.nl/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "afas.nl",
+      "afas.be",
+      "afas.com",
+      "help.afas.nl",
+      "afas.help",
+      "klant.afas.nl",
+      "connect.afas.nl",
+      "refinery.afaslink.nl",
+      "afaslink.nl",
+      "idp.afasonline.com",
+      "login.afasonline.com",
+      "portal.afasonline.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wanneer je je aan onze spelregels houdt ondernemen we geen juridische stappen n.a.v. je onderzoek",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-ahold-delhaize",
     "name": "Ahold Delhaize",
     "country_code": "NL",
@@ -182,6 +231,45 @@
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; explicitly no monetary reward; very strict scope (only new, substantially impactful vulnerabilities; known CVEs and missing DNSSEC/SPF/DKIM/DMARC are rejected); ack 5 days, response/solution target 60 days",
       "id": "halaman responsible disclosure resmi; safe harbor eksplisit; eksplisit tanpa reward uang; scope sangat ketat (hanya kerentanan baru berdampak substansial; CVE dikenal dan absennya DNSSEC/SPF/DKIM/DMARC ditolak); ack 5 hari, target respons/solusi 60 hari"
+    }
+  },
+  {
+    "id": "nl-alliander",
+    "name": "Alliander",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.alliander.com/en/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.alliander.com/en/coordinated-vulnerability-disclosure",
+    "contact_url": "https://www.alliander.com/en/contact-form-cvd/",
+    "contact_email": "responsible.disclosure@alliander.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.alliander.com/.well-known/responsible.disclosure.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "alliander.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you adhere to the above conditions, we will not take legal action regarding the report",
+    "recognition": [
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -713,6 +801,43 @@
     }
   },
   {
+    "id": "nl-buckaroo",
+    "name": "Buckaroo",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.buckaroo.nl/media/fwdj2uvv/responsible-disclosure-policy-eng.pdf",
+    "policy_url": "https://www.buckaroo.nl/media/fwdj2uvv/responsible-disclosure-policy-eng.pdf",
+    "contact_url": null,
+    "contact_email": "security@buckaroo.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.buckaroo.nl/media/0xrn552s/public-pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "buckaroo.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you adhere to the above conditions, we will not take any criminal or civil action against you regarding the report.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-bunq",
     "name": "Bunq",
     "country_code": "NL",
@@ -784,6 +909,44 @@
     "notes": {
       "en": "Canon Europe is the EMEA arm of Canon and operates from Amstelveen in the Netherlands, where it publishes this VDP policy.",
       "id": "Canon Europe adalah cabang Canon untuk EMEA yang beroperasi dari Amstelveen, Belanda, tempat kebijakan VDP ini diterbitkan."
+    }
+  },
+  {
+    "id": "nl-centric",
+    "name": "Centric",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/",
+    "policy_url": "https://centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security.disclosures@centric.eu",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://stccchostorageaccountprd.blob.core.windows.net/media/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "centric.eu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als je aan de bovenstaande voorwaarden hebt voldaan, ondernemen wij geen juridische stappen tegen je met betrekking tot de melding;",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Target konfirmasi 3 hari. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
     }
   },
   {
@@ -933,6 +1096,44 @@
     "notes": {
       "en": "Netherlands-based cybersecurity marketplace with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Marketplace keamanan siber asal Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "nl-cz",
+    "name": "CZ",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.cz.nl/over-cz/beveiligingsprobleem-melden",
+    "policy_url": "https://www.cz.nl/over-cz/beveiligingsprobleem-melden",
+    "contact_url": null,
+    "contact_email": "disclosure@cz.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.cz.nl/over-cz/beveiligingsprobleem-melden",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cz.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Houd je je aan onze spelregels, dan doen we geen aangifte tegen je voor strafbare feiten die je begaat bij het melden van een beveiligingsprobleem.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -1641,6 +1842,44 @@
     "notes": {
       "en": "GarantiBank International N.V., trading as Garanti BBVA International, is a bank headquartered in Amsterdam, Netherlands.",
       "id": "GarantiBank International N.V., yang beroperasi sebagai Garanti BBVA International, adalah bank yang berkantor pusat di Amsterdam, Belanda."
+    }
+  },
+  {
+    "id": "nl-gasunie",
+    "name": "Gasunie",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.gasunie.nl/en/responsible-disclosure",
+    "policy_url": "https://www.gasunie.nl/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure@gasunie.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gasunie.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We will not pursue legal action against the reporter as long as their actions remain within the scope of our policy and they have acted in a manner commensurate to the vulnerability, as specified by the NCSC",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -2444,6 +2683,43 @@
     }
   },
   {
+    "id": "nl-hadrian",
+    "name": "Hadrian",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://hadrian.io/vulnerability-disclosure-policy",
+    "policy_url": "https://hadrian.io/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@hadrian.io",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://files.hadrian.io/hubfs/Website/hadrian-security.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "hadrian.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in regard to the report",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-han-uas",
     "name": "HAN UAS",
     "country_code": "NL",
@@ -2891,6 +3167,44 @@
     "notes": {
       "en": "IHC is an Abu Dhabi investment holding company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
       "id": "IHC adalah perusahaan induk investasi di Abu Dhabi dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "nl-ilionx",
+    "name": "ilionx",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.ilionx.com/en/contact/report-vulnerability-cvd/",
+    "policy_url": "https://www.ilionx.com/en/contact/report-vulnerability-cvd/",
+    "contact_url": null,
+    "contact_email": "cert@ilionx.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ilionx.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Target konfirmasi 3 hari. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
     }
   },
   {
@@ -3532,6 +3846,45 @@
     }
   },
   {
+    "id": "nl-nedap",
+    "name": "Nedap",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.nedap.com/en/coordinated-vulnerability-disclosure-policy",
+    "policy_url": "https://www.nedap.com/en/coordinated-vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "cvd@nedap.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.nedap.com/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "nedap.com"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not initiate legal action against you",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-nederlandse-omroep-stichting-nos",
     "name": "Nederlandse Omroep Stichting (NOS)",
     "country_code": "NL",
@@ -3687,6 +4040,43 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "nl-nn-group",
+    "name": "NN Group",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nn-group.com/ethical-hacking-responsible-disclosure",
+    "policy_url": "https://www.nn-group.com/ethical-hacking-responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@nn-group.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nn-group.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure submissions paused since 2026-11-09, except for critical vulnerabilities. Check the official page for current status.",
+      "id": "Pengiriman responsible disclosure dijeda sejak 2026-11-09, kecuali kerentanan kritis. Periksa halaman resmi untuk status terkini."
+    }
+  },
+  {
     "id": "nl-noord-brabant-province",
     "name": "Noord-Brabant Province",
     "country_code": "NL",
@@ -3762,6 +4152,44 @@
     }
   },
   {
+    "id": "nl-ns-nederlandse-spoorwegen",
+    "name": "NS (Nederlandse Spoorwegen)",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf",
+    "policy_url": "https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@ns.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ocp.ns.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "As long as you take the necessary efforts to prevent further violations of privacy, destruction of data, or interruptions or negative effects on our services, we will not take steps against your having violated our security, unless we have reasonable grounds to suspect that you are not acting in good faith.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-nwb-bank",
     "name": "NWB Bank",
     "country_code": "NL",
@@ -3833,6 +4261,44 @@
     "notes": {
       "en": "NXP is a Netherlands-headquartered semiconductor company with a PSIRT vulnerability reporting page.",
       "id": "NXP adalah perusahaan semikonduktor yang berbasis di Belanda dengan halaman pelaporan kerentanan PSIRT."
+    }
+  },
+  {
+    "id": "nl-odido",
+    "name": "Odido",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://assets.odido.nl/x/70e0c93ba2/responsible_disclosure.pdf",
+    "policy_url": "https://assets.odido.nl/x/70e0c93ba2/responsible_disclosure.pdf",
+    "contact_url": null,
+    "contact_email": "cert@odido.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "assets.odido.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Houd je je aan de voorwaarden hierboven? Dan ondernemen we geen juridische stappen.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -4134,6 +4600,46 @@
     }
   },
   {
+    "id": "nl-picnic",
+    "name": "Picnic",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://picnic.app/responsible-disclosure",
+    "policy_url": "https://picnic.app/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@picnic.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://picnic.app/responsible-disclosure/hall-of-fame",
+    "domains": [
+      "picnic.app"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL",
+      "DE",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-pixelbar",
     "name": "Pixelbar",
     "country_code": "NL",
@@ -4394,6 +4900,43 @@
     "notes": {
       "en": "PostNL's responsible disclosure page promises no legal action for compliant reports, hall-of-fame mention and goodies for medium/high-risk findings, with reports assessed via Zerocopter.",
       "id": "Halaman responsible disclosure PostNL menjanjikan tidak ada tindakan hukum bagi laporan yang mematuhi aturan, penyebutan di hall of fame dan goodies untuk temuan risiko sedang/tinggi, dengan laporan dinilai melalui Zerocopter."
+    }
+  },
+  {
+    "id": "nl-prorail",
+    "name": "ProRail",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.prorail.nl/responsible-disclosure",
+    "policy_url": "https://www.prorail.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@prorail.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prorail.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "ProRail zal in dat geval geen juridische stappen tegen je ondernemen.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -4694,6 +5237,44 @@
     "notes": {
       "en": "HoF (4 names); 5-day response; confirm contact email on the official page",
       "id": "HoF (4 nama); respons 5 hari; konfirmasi email kontak di halaman resmi"
+    }
+  },
+  {
+    "id": "nl-schuberg-philis",
+    "name": "Schuberg Philis",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://schubergphilis.com/security",
+    "policy_url": "https://schubergphilis.com/security",
+    "contact_url": null,
+    "contact_email": "abuse@schubergphilis.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://schubergphilis.com/security-hall-of-fame",
+    "domains": [
+      "schubergphilis.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
     }
   },
   {
@@ -5145,6 +5726,45 @@
     }
   },
   {
+    "id": "nl-topicus",
+    "name": "Topicus",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://topicus.nl/disclosure",
+    "policy_url": "https://topicus.nl/disclosure",
+    "contact_url": null,
+    "contact_email": "security@topicus.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "topicus.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als je hebt gehandeld in overeenstemming met de hierboven genoemde voorwaarden, zullen we geen juridische stappen tegen je ondernemen met betrekking tot de melding.",
+    "recognition": [
+      "thanks",
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-touch-incentive",
     "name": "Touch Incentive",
     "country_code": "NL",
@@ -5515,6 +6135,51 @@
     "notes": {
       "en": "Amsterdam museum. Detailed report template requested (URL, type, steps, risk). No malware, no data copying/altering/deleting. No participant limit.",
       "id": "Museum Amsterdam. Diminta templat laporan rinci (URL, tipe, langkah, risiko). Tanpa malware, tanpa menyalin/mengubah/menghapus data. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "nl-van-lanschot-kempen",
+    "name": "Van Lanschot Kempen",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.vanlanschotkempen.com/en-nl/security/responsible-disclosure-policy",
+    "policy_url": "https://www.vanlanschotkempen.com/en-nl/security/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure@vanlanschotkempen.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "evivanlanschot.nl",
+      "merciervanlanschot.be",
+      "vanlanschot.be",
+      "vanlanschot.com",
+      "vanlanschot.nl",
+      "vanlanschotkempen.com",
+      "vanlanschotkempen.nl",
+      "vlkdigital.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "If you have acted in accordance with the above conditions, Van Lanschot Kempen will have no reason to press charges.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -6004,6 +6669,44 @@
     }
   },
   {
+    "id": "nl-waternet",
+    "name": "Waternet",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/",
+    "policy_url": "https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/",
+    "contact_url": "https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.waternet.nl/securitytxt/pgp-key",
+    "hall_of_fame_url": null,
+    "domains": [
+      "waternet.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "nl-waterschap-hollandse-delta",
     "name": "Waterschap Hollandse Delta",
     "country_code": "NL",
@@ -6451,6 +7154,43 @@
     "notes": {
       "en": "official provincial responsible-disclosure page; explicit safe harbor; discretionary relationship gift (\"relatiegeschenk\"); no name mention promised; fix ≤60 days; report generally first, then a secure upload link follows",
       "id": "halaman responsible disclosure resmi provinsi; safe harbor eksplisit; hadiah relasi diskresioner (\"relatiegeschenk\"); tanpa janji penyebutan nama; perbaikan ≤60 hari; laporan umum dulu, lalu tautan upload aman menyusul"
+    }
+  },
+  {
+    "id": "nl-zenya",
+    "name": "Zenya",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://zenya-software.com/coordinated-vulnerability-disclosure/",
+    "policy_url": "https://zenya-software.com/coordinated-vulnerability-disclosure/",
+    "contact_url": "https://forms.zenya.work/psbr6j9omo/1325",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zenya-software.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {

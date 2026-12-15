@@ -116,7 +116,7 @@ The failures reviewers see most often:
 - Uppercase `country_code` must match the lowercase file name (`nl.json` → `"NL"`) and exist in [`data/countries.json`](data/countries.json).
 - Platform hosts (authoritative list: [`scripts/platforms.py`](scripts/platforms.py)) are rejected in **every** URL field, in `domains[]`, and as the contact-email domain. The `portal` channel does not exempt any of these checks.
 - `official_url` can be `null` only when `contact_email` is present; a present value must be a valid `https?://` URL.
-- `recognition` needs at least one value; `languages` items match `^([A-Z]{2,3}|unknown)$`; `source` ∈ `vdp-atlas`, `diodb`, `public-bugbounty-programs`, `merged`.
+- `recognition` needs at least one value; `languages` items match `^([A-Z]{2,3}|unknown)$`; `source` ∈ `vdp-atlas`, `diodb`, `public-bugbounty-programs`, `lissy93-bug-bounties`, `merged`.
 - `featured_beginner: true` only for `active` entries with `explicit` safe harbor.
 - `restriction` texts and do-not-test summaries must be non-empty in both languages; `notes` must contain `en` and `id` strings. Throughout `data/` JSON, use plain hyphens, never Unicode em-dashes.
 
