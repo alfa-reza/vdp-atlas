@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/China.md)
 
-**6 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (3)](#universitas--institusi-3)
+**8 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (3)](#universitas--institusi-3)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -35,13 +35,21 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [CNCERT Guangdong Branch (广东分中心)](https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (5)
+## Perusahaan & platform (8)
 
+- [ByteDance](https://security.bytedance.com/src/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">
 - [Meituan](https://security.meituan.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">
 - [OPPO](https://security.oppo.com/en/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Tencent](https://en.security.tencent.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">
 - [UnionPay](https://security.unionpay.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [vivo](https://security.vivo.com.cn/#/home) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [ZTE](https://www.zte.com.cn/global/about/trust-center/ztepsirt.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [Alibaba](https://security.alibaba.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> (pasif)
 ## Universitas & institusi (3)
 
 - [Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)](https://src.njupt.edu.cn/) <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">

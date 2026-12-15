@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Netherlands.md)
 
-**180 VDP & bounty aktif** · **15 kontak pelaporan pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (67)](#pemerintah-daerah-67) · [Perusahaan & platform (94)](#perusahaan--platform-94) · [Universitas & institusi (24)](#universitas--institusi-24) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
+**180 VDP & bounty aktif** · **19 kontak pelaporan pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (67)](#pemerintah-daerah-67) · [Perusahaan & platform (97)](#perusahaan--platform-97) · [Universitas & institusi (25)](#universitas--institusi-25) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -105,7 +105,7 @@
 - [Veiligheidsregio Zeeland](https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Waterschap Hollandse Delta](https://www.wshd.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Waterschap Rijn en IJssel](https://www.wrij.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> (pasif)
-## Perusahaan & platform (94)
+## Perusahaan & platform (97)
 
 - [Abn Amro](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Achmea](https://www.achmea.nl/en/responsibledisclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
@@ -194,19 +194,22 @@
 - [Wefact](https://www.wefact.nl/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Z-Cert](https://www.z-cert.nl/en/responsible-disclosure-z-cert)
 - [Zenya](https://zenya-software.com/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
-### Kontak pelaporan pasif (7)
+### Kontak pelaporan pasif (10)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [Brabant Water](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Groningen Seaports](https://www.groningen-seaports.com/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Informatiebeveiliging](https://informatiebeveiliging.nl/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial) (pasif)
 - [Mediawijzer.net](https://www.mediawijzer.net/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [NN Group](https://www.nn-group.com/ethical-hacking-responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Omroep Gelderland](https://www.gld.nl) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
 - [Royal Schiphol Group](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
+- [Solvinity](https://www.solvinity.com/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
+- [Vodafone Netherlands](https://www.vodafone.nl/support/over-deze-website/privacy-en-disclaimer) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Waternet](https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Universitas & institusi (24)
+## Universitas & institusi (25)
 
 - [Amsterdam University of Applied Sciences (AUAS)](https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [Avans UAS](https://www.avans.nl/en/int/about-avans/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
@@ -232,6 +235,12 @@
 - [Wageningen WUR](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Windesheim UAS](https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Zuyd](https://www.zuyd.nl/en/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [Rotterdam University of Applied Sciences](https://www.rotterdamuas.com/footer/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial) (pasif)
 ## Open-source & infrastruktur (2)
 
 - [Internet Standards Platform (Internet.nl)](https://internet.nl/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">

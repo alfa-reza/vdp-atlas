@@ -228,6 +228,44 @@
     }
   },
   {
+    "id": "fi-supercell",
+    "name": "Supercell",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://supercell.com/.well-known/security.txt",
+    "policy_url": "https://supercell.com/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "vulncoord@supercell.com",
+    "securitytxt_url": "https://supercell.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "supercell.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability coordination contact published in security.txt.",
+      "id": "Kontak koordinasi kerentanan diterbitkan di security.txt."
+    }
+  },
+  {
     "id": "fi-tampere-university",
     "name": "Tampere University",
     "country_code": "FI",

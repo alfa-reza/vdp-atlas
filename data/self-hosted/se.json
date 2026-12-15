@@ -381,6 +381,45 @@
     }
   },
   {
+    "id": "se-klarna",
+    "name": "Klarna",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.klarna.com/international/responsible-disclosure/",
+    "policy_url": "https://www.klarna.com/international/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@klarna.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "klarna.com"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure reporting channel; submissions are reviewed with HackerOne.",
+      "id": "Kanal pelaporan responsible disclosure; pengiriman ditinjau bersama HackerOne."
+    }
+  },
+  {
     "id": "se-kth-royal-institute-of-technology",
     "name": "KTH Royal Institute of Technology",
     "country_code": "SE",

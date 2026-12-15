@@ -573,6 +573,43 @@
     }
   },
   {
+    "id": "no-secure-practice",
+    "name": "Secure Practice",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://securepractice.co/support",
+    "policy_url": "https://securepractice.co/support",
+    "contact_url": null,
+    "contact_email": "security@securepractice.co",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "securepractice.co"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Report security issues by email.",
+      "id": "Laporkan isu keamanan melalui email."
+    }
+  },
+  {
     "id": "no-stavanger-kommune",
     "name": "Stavanger kommune",
     "country_code": "NO",

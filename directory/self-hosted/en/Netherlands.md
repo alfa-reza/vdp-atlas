@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Netherlands.md)
 
-**180 active VDPs/bounties** · **15 passive reporting channels** · [National government (8)](#national-government-8) · [Subnational governments (67)](#subnational-governments-67) · [Companies & platforms (94)](#companies--platforms-94) · [Universities & institutions (24)](#universities--institutions-24) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
+**180 active VDPs/bounties** · **19 passive reporting channels** · [National government (8)](#national-government-8) · [Subnational governments (67)](#subnational-governments-67) · [Companies & platforms (97)](#companies--platforms-97) · [Universities & institutions (25)](#universities--institutions-25) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -105,7 +105,7 @@
 - [Veiligheidsregio Zeeland](https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Waterschap Hollandse Delta](https://www.wshd.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Waterschap Rijn en IJssel](https://www.wrij.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> (passive)
-## Companies & platforms (94)
+## Companies & platforms (97)
 
 - [Abn Amro](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Achmea](https://www.achmea.nl/en/responsibledisclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
@@ -194,19 +194,22 @@
 - [Wefact](https://www.wefact.nl/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Z-Cert](https://www.z-cert.nl/en/responsible-disclosure-z-cert)
 - [Zenya](https://zenya-software.com/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-### Passive reporting channels (7)
+### Passive reporting channels (10)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [Brabant Water](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Groningen Seaports](https://www.groningen-seaports.com/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Informatiebeveiliging](https://informatiebeveiliging.nl/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial) (passive)
 - [Mediawijzer.net](https://www.mediawijzer.net/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [NN Group](https://www.nn-group.com/ethical-hacking-responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Omroep Gelderland](https://www.gld.nl) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Royal Schiphol Group](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
+- [Solvinity](https://www.solvinity.com/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [Vodafone Netherlands](https://www.vodafone.nl/support/over-deze-website/privacy-en-disclaimer) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Waternet](https://www.waternet.nl/en/service-and-contact/help-us-improve-our-service/report-a-security-problem/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Universities & institutions (24)
+## Universities & institutions (25)
 
 - [Amsterdam University of Applied Sciences (AUAS)](https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Avans UAS](https://www.avans.nl/en/int/about-avans/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
@@ -232,6 +235,12 @@
 - [Wageningen WUR](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Windesheim UAS](https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Zuyd](https://www.zuyd.nl/en/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [Rotterdam University of Applied Sciences](https://www.rotterdamuas.com/footer/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial) (passive)
 ## Open-source & infrastructure (2)
 
 - [Internet Standards Platform (Internet.nl)](https://internet.nl/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">

@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-States.md)
 
-**322 active VDPs/bounties** · **72 passive reporting channels** · [National government (72)](#national-government-72) · [Subnational governments (105)](#subnational-governments-105) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**325 active VDPs/bounties** · **72 passive reporting channels** · [National government (74)](#national-government-74) · [Subnational governments (106)](#subnational-governments-106) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -23,7 +23,7 @@
 
 </details>
 
-## National government (72)
+## National government (74)
 
 - [American Battle Monuments Commission](https://www.abmc.gov/vulnerability-disclosure-policy)
 - [Board of Governors of the Federal Reserve](https://www.federalreserve.gov/vulnerability-disclosure-policy)
@@ -68,8 +68,10 @@
 - [Merit Systems Protection Board](https://www.mspb.gov/vulnerability-disclosure-policy/)
 - [Millennium Challenge Corporation](https://www.mcc.gov/resources/doc/vulnerability-disclosure-policy/)
 - [Morris K. Udall and Stewart L. Udall Foundation](https://www.udall.gov/vulnerability-disclosure-policy)
+- [NASA](https://www.nasa.gov/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
 - [National Archives and Records Administration](https://www.nara.gov/vulnerability-disclosure-policy)
 - [National Capital Planning Commission](https://www.ncpc.gov/policies/vdp/)
+- [National Credit Union Administration](https://ncua.gov/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [National Endowment for the Arts](https://www.arts.gov/vulnerability-disclosure-policy)
 - [National Endowment for the Humanities](https://www.neh.gov/vulnerability-disclosure-policy)
 - [National Labor Relations Board](https://www.nlrb.gov/vulnerability-disclosure-policy)
@@ -97,7 +99,7 @@
 - [United States Commission on Civil Rights](https://www.usccr.gov/vulnerability-disclosure-policy)
 - [United States Department of Agriculture](https://www.usda.gov/vulnerability-disclosure-policy)
 - [United States International Trade Commission](https://www.usitc.gov/vulnerability-disclosure-policy)
-## Subnational governments (105)
+## Subnational governments (106)
 
 - [Anne Arundel County](https://www.aacounty.org/oit/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [California Lottery](https://static.www.calottery.com/-/media/project/calottery/pws/pdfs/responsible-disclosure-policy/responsible-disclosure-policy.pdf?rev=-1) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
@@ -133,6 +135,7 @@
 - [Seattle](https://www.seattle.gov/tech/data-privacy/information-security)
 - [Seneca County Board of Elections (Ohio)](https://www.boe.ohio.gov/seneca/c/pdf/SenecaCoVDP.pdf)
 - [South Carolina Election Commission](https://scvotes.gov/resources/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [State of Delaware](https://webfiles.dti.delaware.gov/pdfs/pp/Vulnerability%20Disclosure%20Policy.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [State of Georgia Vulnerability Disclosure Program (SOG VDP)](https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (partial)
   - Researcher membership is invitation only; participants must be registered with the Office of Information Security's approved vendor and have a signed Memorandum of Understanding on file.
 - [Texas A&M System](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
