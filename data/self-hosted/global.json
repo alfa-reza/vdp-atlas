@@ -20862,8 +20862,8 @@
     }
   },
   {
-    "id": "global-range-2",
-    "name": "Range",
+    "id": "global-range-security",
+    "name": "Range Security",
     "country_code": "GLOBAL",
     "category": "company",
     "program_type": "active",
