@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/United-States.md)
 
-**322 VDP & bounty aktif** · **72 kontak pelaporan pasif** · [Pemerintah pusat (72)](#pemerintah-pusat-72) · [Pemerintah daerah (105)](#pemerintah-daerah-105) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**325 VDP & bounty aktif** · **72 kontak pelaporan pasif** · [Pemerintah pusat (74)](#pemerintah-pusat-74) · [Pemerintah daerah (106)](#pemerintah-daerah-106) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -23,7 +23,7 @@
 
 </details>
 
-## Pemerintah pusat (72)
+## Pemerintah pusat (74)
 
 - [American Battle Monuments Commission](https://www.abmc.gov/vulnerability-disclosure-policy)
 - [Board of Governors of the Federal Reserve](https://www.federalreserve.gov/vulnerability-disclosure-policy)
@@ -68,8 +68,10 @@
 - [Merit Systems Protection Board](https://www.mspb.gov/vulnerability-disclosure-policy/)
 - [Millennium Challenge Corporation](https://www.mcc.gov/resources/doc/vulnerability-disclosure-policy/)
 - [Morris K. Udall and Stewart L. Udall Foundation](https://www.udall.gov/vulnerability-disclosure-policy)
+- [NASA](https://www.nasa.gov/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
 - [National Archives and Records Administration](https://www.nara.gov/vulnerability-disclosure-policy)
 - [National Capital Planning Commission](https://www.ncpc.gov/policies/vdp/)
+- [National Credit Union Administration](https://ncua.gov/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [National Endowment for the Arts](https://www.arts.gov/vulnerability-disclosure-policy)
 - [National Endowment for the Humanities](https://www.neh.gov/vulnerability-disclosure-policy)
 - [National Labor Relations Board](https://www.nlrb.gov/vulnerability-disclosure-policy)
@@ -97,7 +99,7 @@
 - [United States Commission on Civil Rights](https://www.usccr.gov/vulnerability-disclosure-policy)
 - [United States Department of Agriculture](https://www.usda.gov/vulnerability-disclosure-policy)
 - [United States International Trade Commission](https://www.usitc.gov/vulnerability-disclosure-policy)
-## Pemerintah daerah (105)
+## Pemerintah daerah (106)
 
 - [Anne Arundel County](https://www.aacounty.org/oit/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [California Lottery](https://static.www.calottery.com/-/media/project/calottery/pws/pdfs/responsible-disclosure-policy/responsible-disclosure-policy.pdf?rev=-1) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
@@ -133,6 +135,7 @@
 - [Seattle](https://www.seattle.gov/tech/data-privacy/information-security)
 - [Seneca County Board of Elections (Ohio)](https://www.boe.ohio.gov/seneca/c/pdf/SenecaCoVDP.pdf)
 - [South Carolina Election Commission](https://scvotes.gov/resources/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [State of Delaware](https://webfiles.dti.delaware.gov/pdfs/pp/Vulnerability%20Disclosure%20Policy.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [State of Georgia Vulnerability Disclosure Program (SOG VDP)](https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (parsial)
   - Keanggotaan peneliti hanya dengan undangan; peserta harus terdaftar pada vendor yang disetujui Office of Information Security dan memiliki Memorandum of Understanding yang ditandatangani.
 - [Texas A&M System](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">

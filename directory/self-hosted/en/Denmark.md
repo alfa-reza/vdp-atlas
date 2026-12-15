@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Denmark.md)
 
-**11 active VDPs/bounties** · **8 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (2)](#universities--institutions-2)
+**11 active VDPs/bounties** · **9 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -39,7 +39,7 @@
 - [Lolland Kommune](https://www.lolland.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> (passive)
 - [Varde Kommune](https://varde.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Viborg Kommune](https://viborg.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (10)
+## Companies & platforms (11)
 
 - [Danfoss](https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Danske Bank](https://danskebank.com/responsible-disclosure)
@@ -51,6 +51,12 @@
 - [Punktum dk - .dk registry](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Saxo Bank / Saxo Group](https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Ørsted](https://orsted.com/.well-known/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [TV 2 Denmark](https://omtv2.tv2.dk/media/126365/tv_2_responsible_disclosure.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (2)
 
 - [IT University of Copenhagen (ITU)](https://www.itu.dk/)

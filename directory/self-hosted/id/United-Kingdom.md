@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/United-Kingdom.md)
 
-**93 VDP & bounty aktif** · **36 kontak pelaporan pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (55)](#pemerintah-daerah-55) · [Perusahaan & platform (60)](#perusahaan--platform-60) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**93 VDP & bounty aktif** · **39 kontak pelaporan pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (55)](#pemerintah-daerah-55) · [Perusahaan & platform (62)](#perusahaan--platform-62) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -20,7 +20,7 @@
 
 </details>
 
-## Pemerintah pusat (7)
+## Pemerintah pusat (8)
 
 - [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
 - [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
@@ -28,12 +28,13 @@
 - [NCSC](https://www.ncsc.gov.uk/vulnerability-reporting)
 - [Ofwat](https://www.ofwat.gov.uk/vulnerability-disclosure-policy)
 - [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [NHS England VDP](https://www.england.nhs.uk/security-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
+- [Office of Rail and Road](https://www.orr.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Pemerintah daerah (55)
 
 - [ACE Learning - multi-academy trust](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (parsial)
@@ -97,7 +98,7 @@
 - [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (60)
+## Perusahaan & platform (62)
 
 - [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [Arm](https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities)
@@ -156,14 +157,16 @@
 - [The National Lottery](https://www.national-lottery.co.uk/security)
 - [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [Tribepad](https://tribepad.b-cdn.net/app/uploads/2025/09/Vulnerability-Disclosure-Program.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [ANS](https://www.ans.co.uk/wp-content/uploads/2024/01/POL-ANS-Vulnerability-Disclosure-Policy.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
+- [Redgate](https://www.red-gate.com/trust/privacy-notice/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> (pasif)
 ## Universitas & institusi (6)
 
 - [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">

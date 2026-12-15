@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/India.md)
 
-**71 active VDPs/bounties** · **22 passive reporting channels** · [National government (5)](#national-government-5) · [Subnational governments (14)](#subnational-governments-14) · [Companies & platforms (72)](#companies--platforms-72) · [Universities & institutions (2)](#universities--institutions-2)
+**72 active VDPs/bounties** · **22 passive reporting channels** · [National government (5)](#national-government-5) · [Subnational governments (14)](#subnational-governments-14) · [Companies & platforms (73)](#companies--platforms-73) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -54,7 +54,7 @@
 - [State Common Entrance Test Cell, Government of Maharashtra](https://cet.maharashtra.gov.in/security-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [TTFC - Tamil Nadu](https://ttfc.tn.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Ulhasnagar Municipal Corporation](https://library.umc.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (72)
+## Companies & platforms (73)
 
 - [Abhieo](https://www.abhieo.in/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Apna](https://apna.co/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -89,6 +89,7 @@
 - [MakeMyTrip](https://www.makemytrip.com/pwa-hlp/mmtbb/report) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Mata Sundri College for Women, Univ. of Delhi](https://mail.mscw.ac.in/gallery/terms-and-conditions)
 - [McDelivery (McDonald's India West & South)](https://mcdelivery.co.in/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [MobiKwik](https://www.mobikwik.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [MoEngage](https://www.moengage.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [MPL (Mobile Premier League)](https://www.mpl.live/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Myntra](http://www.myntra.com/security/whitehat)

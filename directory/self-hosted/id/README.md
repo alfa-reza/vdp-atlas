@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/README.md)
 
-- [Program Global & Lintas Negara](global.md) · 753 aktif · 51 pasif
+- [Program Global & Lintas Negara](global.md) · 764 aktif · 62 pasif
 
 ## Negara dengan program aktif (111)
 
@@ -10,7 +10,7 @@
 |---|---:|---:|
 | [Afrika Selatan](South-Africa.md) | 15 | 10 |
 | [Aljazair](Algeria.md) | 1 | 5 |
-| [Amerika Serikat](United-States.md) | 322 | 72 |
+| [Amerika Serikat](United-States.md) | 325 | 72 |
 | [Andorra](Andorra.md) | 1 | 1 |
 | [Arab Saudi](Saudi-Arabia.md) | 10 | 10 |
 | [Argentina](Argentina.md) | 6 | 16 |
@@ -20,7 +20,7 @@
 | [Bahamas](Bahamas.md) | 1 | 1 |
 | [Bahrain](Bahrain.md) | 2 | 1 |
 | [Bangladesh](Bangladesh.md) | 13 | 9 |
-| [Belanda](Netherlands.md) | 180 | 15 |
+| [Belanda](Netherlands.md) | 180 | 19 |
 | [Belgia](Belgium.md) | 14 | 5 |
 | [Belize](Belize.md) | 1 | 0 |
 | [Bhutan](Bhutan.md) | 1 | 1 |
@@ -30,17 +30,17 @@
 | [Bulgaria](Bulgaria.md) | 2 | 1 |
 | [Ceko](Czech-Republic.md) | 9 | 11 |
 | [Chili](Chile.md) | 3 | 6 |
-| [Denmark](Denmark.md) | 11 | 8 |
+| [Denmark](Denmark.md) | 11 | 9 |
 | [Ekuador](Ecuador.md) | 3 | 4 |
 | [Estonia](Estonia.md) | 2 | 4 |
 | [Filipina](Philippines.md) | 3 | 11 |
-| [Finlandia](Finland.md) | 4 | 8 |
+| [Finlandia](Finland.md) | 4 | 9 |
 | [Georgia](Georgia.md) | 3 | 3 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hongaria](Hungary.md) | 1 | 1 |
-| [India](India.md) | 71 | 22 |
+| [India](India.md) | 72 | 22 |
 | [Indonesia](Indonesia.md) | 89 | 239 |
-| [Inggris](United-Kingdom.md) | 93 | 36 |
+| [Inggris](United-Kingdom.md) | 93 | 39 |
 | [Irak](Iraq.md) | 3 | 4 |
 | [Irlandia](Ireland.md) | 1 | 1 |
 | [Islandia](Iceland.md) | 3 | 2 |
@@ -50,7 +50,7 @@
 | [Jepang](Japan.md) | 4 | 50 |
 | [Jerman](Germany.md) | 50 | 29 |
 | [Kamboja](Cambodia.md) | 1 | 1 |
-| [Kanada](Canada.md) | 18 | 8 |
+| [Kanada](Canada.md) | 19 | 8 |
 | [Kazakhstan](Kazakhstan.md) | 4 | 4 |
 | [Kenya](Kenya.md) | 5 | 8 |
 | [Kolombia](Colombia.md) | 2 | 6 |
@@ -76,7 +76,7 @@
 | [Namibia](Namibia.md) | 1 | 2 |
 | [Nepal](Nepal.md) | 9 | 5 |
 | [Nigeria](Nigeria.md) | 5 | 8 |
-| [Norwegia](Norway.md) | 12 | 11 |
+| [Norwegia](Norway.md) | 12 | 12 |
 | [Oman](Oman.md) | 4 | 2 |
 | [Pakistan](Pakistan.md) | 8 | 2 |
 | [Palestina](Palestine.md) | 1 | 1 |
@@ -85,7 +85,7 @@
 | [Peru](Peru.md) | 5 | 3 |
 | [Polandia](Poland.md) | 4 | 2 |
 | [Portugal](Portugal.md) | 5 | 9 |
-| [Prancis](France.md) | 10 | 30 |
+| [Prancis](France.md) | 12 | 31 |
 | [Qatar](Qatar.md) | 2 | 1 |
 | [Republik Dominika](Dominican-Republic.md) | 5 | 0 |
 | [Romania](Romania.md) | 4 | 4 |
@@ -102,12 +102,12 @@
 | [Sri Lanka](Sri-Lanka.md) | 9 | 10 |
 | [Sudan](Sudan.md) | 1 | 4 |
 | [Suriah](Syria.md) | 1 | 1 |
-| [Swedia](Sweden.md) | 11 | 23 |
+| [Swedia](Sweden.md) | 11 | 24 |
 | [Swiss](Switzerland.md) | 19 | 15 |
 | [Taiwan](Taiwan.md) | 9 | 7 |
 | [Tanzania](Tanzania.md) | 1 | 3 |
 | [Thailand](Thailand.md) | 4 | 17 |
-| [Tiongkok](China.md) | 6 | 4 |
+| [Tiongkok](China.md) | 8 | 5 |
 | [Tunisia](Tunisia.md) | 6 | 8 |
 | [Turki](Turkey.md) | 8 | 5 |
 | [Ukraina](Ukraine.md) | 4 | 1 |
