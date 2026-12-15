@@ -115,6 +115,44 @@
     }
   },
   {
+    "id": "fr-alwaysdata",
+    "name": "alwaysdata",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://help.alwaysdata.com/en/security/bug-bounty/",
+    "policy_url": "https://help.alwaysdata.com/en/security/bug-bounty/",
+    "contact_url": "https://security.alwaysdata.com/",
+    "contact_email": null,
+    "securitytxt_url": "https://www.alwaysdata.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alwaysdata.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty program documented in the help centre; reporting via the security site.",
+      "id": "Program bug bounty terdokumentasi di pusat bantuan; pelaporan melalui situs keamanan."
+    }
+  },
+  {
     "id": "fr-ap-hp-paris",
     "name": "AP-HP Paris",
     "country_code": "FR",
@@ -865,6 +903,44 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://www.grandlyon.com/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "fr-kreezalid",
+    "name": "Kreezalid",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kreezalid.com/trust/responsible-disclosure",
+    "policy_url": "https://www.kreezalid.com/trust/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "support@kreezalid.com",
+    "securitytxt_url": "https://www.kreezalid.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kreezalid.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure page linked from security.txt.",
+      "id": "Halaman responsible disclosure tertaut dari security.txt."
+    }
   },
   {
     "id": "fr-la-fabrique-de-la-cite",

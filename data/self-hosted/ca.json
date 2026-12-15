@@ -336,6 +336,44 @@
     }
   },
   {
+    "id": "ca-desjardins",
+    "name": "Desjardins",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.desjardins.com/en/security/report-potential-vulnerability.html",
+    "policy_url": "https://www.desjardins.com/en/security/report-potential-vulnerability.html",
+    "contact_url": null,
+    "contact_email": "divulgation-responsable@desjardins.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "desjardins.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability reporting with investigation rules; automated scanning is prohibited and legal consequences are warned of.",
+      "id": "Pelaporan kerentanan dengan aturan investigasi; pemindaian otomatis dilarang dan ada peringatan konsekuensi hukum."
+    }
+  },
+  {
     "id": "ca-dmoj",
     "name": "DMOJ",
     "country_code": "CA",

@@ -1,5 +1,86 @@
 [
   {
+    "id": "cn-alibaba",
+    "name": "Alibaba",
+    "country_code": "CN",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://security.alibaba.com/",
+    "policy_url": "https://security.alibaba.com/",
+    "contact_url": "https://security.alibaba.com/online/submit",
+    "contact_email": "security@service.alibaba.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alibaba.com"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "leaderboard"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Alibaba Security Response Center; an account is required and the policy is not a licence to test.",
+      "id": "Alibaba Security Response Center; akun diperlukan dan kebijakan ini bukan lisensi pengujian."
+    }
+  },
+  {
+    "id": "cn-bytedance",
+    "name": "ByteDance",
+    "country_code": "CN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://security.bytedance.com/src/",
+    "policy_url": "https://security.bytedance.com/src/",
+    "contact_url": null,
+    "contact_email": "security@bytedance.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bytedance.com"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "leaderboard"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Up to CNY 200,000 per vulnerability.",
+      "id": "Hingga CNY 200.000 per kerentanan."
+    },
+    "languages": [
+      "ZH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ByteDance Security Response Center for products in China; bounties up to CNY 200,000 per vulnerability.",
+      "id": "ByteDance Security Response Center untuk produk di Tiongkok; bounty hingga CNY 200.000 per kerentanan."
+    }
+  },
+  {
     "id": "cn-cncert-cc",
     "name": "CNCERT/CC (National Computer Network Emergency Response Technical Team/Coordination Center of China)",
     "country_code": "CN",

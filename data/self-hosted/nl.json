@@ -3245,6 +3245,43 @@
     }
   },
   {
+    "id": "nl-informatiebeveiliging",
+    "name": "Informatiebeveiliging",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://informatiebeveiliging.nl/responsible-disclosure/",
+    "policy_url": "https://informatiebeveiliging.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "directie@informatiebeveiliging.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "informatiebeveiliging.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Wij zullen geen juridische stappen ondernemen tegen melders die te goeder trouw en volgens dit beleid handelen.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy (Dutch); optional recognition for reporters.",
+      "id": "Kebijakan responsible disclosure (Belanda); pengakuan opsional bagi pelapor."
+    }
+  },
+  {
     "id": "nl-ing",
     "name": "Ing",
     "country_code": "NL",
