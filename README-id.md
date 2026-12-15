@@ -28,7 +28,7 @@ Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yan
 
 [Data JSON](data/) · [Skema](schema/) · [Dokumentasi ekspor](data/README.md)
 
-Sinkronisasi platform terakhir: `2026-12-14`
+Sinkronisasi platform terakhir: `2026-12-15`
 
 ## Sumber Daya
 

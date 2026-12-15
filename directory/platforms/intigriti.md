@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **139 public programs** synced from Intigriti (last synced `2026-12-14`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **139 public programs** synced from Intigriti (last synced `2026-12-15`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -53,7 +53,6 @@
 <a id="letter-d"></a>
 
 - [Dashlane Vulnerability Disclosure Program](https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail)
-- [DataCamp](https://www.intigriti.com/programs/datacamp/datacamp/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [De Morgen](https://www.intigriti.com/programs/dpgm/demorgen/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [De Volkskrant](https://www.intigriti.com/programs/dpgm/devolkskrant/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Delen Private Bank](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -198,6 +197,7 @@
 
 - [Water-Link VDP](https://www.intigriti.com/programs/waterlink/water-linkvdp/detail)
 - [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [WP Engine Bug Bounty](https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [WP Engine VDP](https://www.intigriti.com/programs/wpengine/wpengine/detail)
 - [Wärtsilä Vulnerability Disclosure Program](https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail)
 <a id="letter-z"></a>
