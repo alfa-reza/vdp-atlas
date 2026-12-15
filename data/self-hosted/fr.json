@@ -115,6 +115,44 @@
     }
   },
   {
+    "id": "fr-alwaysdata",
+    "name": "alwaysdata",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://help.alwaysdata.com/en/security/bug-bounty/",
+    "policy_url": "https://help.alwaysdata.com/en/security/bug-bounty/",
+    "contact_url": "https://security.alwaysdata.com/",
+    "contact_email": null,
+    "securitytxt_url": "https://www.alwaysdata.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alwaysdata.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty program documented in the help centre; reporting via the security site.",
+      "id": "Program bug bounty terdokumentasi di pusat bantuan; pelaporan melalui situs keamanan."
+    }
+  },
+  {
     "id": "fr-ap-hp-paris",
     "name": "AP-HP Paris",
     "country_code": "FR",
@@ -867,6 +905,44 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "fr-kreezalid",
+    "name": "Kreezalid",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kreezalid.com/trust/responsible-disclosure",
+    "policy_url": "https://www.kreezalid.com/trust/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "support@kreezalid.com",
+    "securitytxt_url": "https://www.kreezalid.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kreezalid.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure page linked from security.txt.",
+      "id": "Halaman responsible disclosure tertaut dari security.txt."
+    }
+  },
+  {
     "id": "fr-la-fabrique-de-la-cite",
     "name": "La Fabrique de la Cite",
     "country_code": "FR",
@@ -982,6 +1058,45 @@
     "notes": {
       "en": "Regional cyber emergency centre (CSIRT) for Normandie, operated by AD Normandie with the Région Normandie and ANSSI. It offers an incident hotline and first-level assistance to regional SMEs, mid-caps and local authorities. The page does not publish testing rules or safe harbor.",
       "id": "Pusat darurat siber regional (CSIRT) untuk Normandie, dijalankan oleh AD Normandie bersama Région Normandie dan ANSSI. Menyediakan hotline insiden dan bantuan tingkat pertama bagi UKM, perusahaan menengah, dan pemerintah daerah setempat. Halaman tidak memuat aturan pengujian atau safe harbor."
+    }
+  },
+  {
+    "id": "fr-outscale",
+    "name": "OUTSCALE",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://en.outscale.com/reporting-vulnerabilities/",
+    "policy_url": "https://en.outscale.com/reporting-vulnerabilities/",
+    "contact_url": null,
+    "contact_email": "outscale.bugbounty@3ds.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "outscale.com"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Paid bug bounty run with YesWeHack; check the official page for current scope and rules.",
+      "id": "Bug bounty berbayar bersama YesWeHack; periksa halaman resmi untuk cakupan dan aturan terkini."
     }
   },
   {

@@ -646,6 +646,44 @@
     }
   },
   {
+    "id": "dk-tv-2-denmark",
+    "name": "TV 2 Denmark",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://omtv2.tv2.dk/media/126365/tv_2_responsible_disclosure.pdf",
+    "policy_url": "https://omtv2.tv2.dk/media/126365/tv_2_responsible_disclosure.pdf",
+    "contact_url": null,
+    "contact_email": "security@tv2.dk",
+    "securitytxt_url": "https://tv2.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tv2.dk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy published as a PDF; report by email.",
+      "id": "Kebijakan responsible disclosure diterbitkan sebagai PDF; laporkan melalui email."
+    }
+  },
+  {
     "id": "dk-varde-kommune",
     "name": "Varde Kommune",
     "country_code": "DK",

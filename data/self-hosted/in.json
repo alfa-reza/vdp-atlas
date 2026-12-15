@@ -1866,6 +1866,43 @@
     }
   },
   {
+    "id": "in-mobikwik",
+    "name": "MobiKwik",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.mobikwik.com/bug-bounty",
+    "policy_url": "https://www.mobikwik.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": "vdp@mobikwik.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mobikwik.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty program for MobiKwik websites and apps; bounties by severity and hall of fame for critical and high findings.",
+      "id": "Program bug bounty untuk situs dan aplikasi MobiKwik; bounty menurut tingkat keparahan dan hall of fame untuk temuan kritis dan tinggi."
+    }
+  },
+  {
     "id": "in-moengage",
     "name": "MoEngage",
     "country_code": "IN",
