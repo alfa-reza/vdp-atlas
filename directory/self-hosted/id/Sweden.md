@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Sweden.md)
 
-**10 VDP & bounty aktif** · **23 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (4)](#universitas--institusi-4)
+**11 VDP & bounty aktif** · **23 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -53,12 +53,13 @@
 - [Sunne kommun](https://sunne.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Södertälje kommun](https://www.sodertalje.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Trollhättans stad](https://www.trollhattan.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (7)
+## Perusahaan & platform (8)
 
 - [Accodeing](https://accodeing.com/security/policy)
 - [Avanza](https://www.avanza.se/sakerhet-villkor/sakerhet.html)
 - [BankID](https://www.bankid.com/en/disclosure)
 - [Min Stora Dag](https://intl.betternow.org/security)
+- [Nordnet](https://www.nordnet.se/security-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [SBAB](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html)
 - [Trustly](https://www.trustly.com/security/disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
 - [Vattenfall](https://group.vattenfall.com/site-assets/privacy-policy---general) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)

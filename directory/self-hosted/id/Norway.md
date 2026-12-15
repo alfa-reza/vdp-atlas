@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Norway.md)
 
-**10 VDP & bounty aktif** · **11 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (3)](#universitas--institusi-3)
+**12 VDP & bounty aktif** · **11 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (3)](#universitas--institusi-3)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -45,13 +45,15 @@
 - [Stavanger kommune](https://www.stavanger.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
 - [Vestland fylkeskommune](https://www.vestlandfylke.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Voss herad](https://voss.herad.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
-## Perusahaan & platform (7)
+## Perusahaan & platform (9)
 
 - [itslearning](https://itslearning.com/privacy-commitment/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
 - [Kahoot!](https://kahoot.com/disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [Neat](https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [NRK](https://info.nrk.no/hjem/responsible-disclosure-policy/)
 - [OSLO BORS](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)
 - [Qbee](https://docs.qbee.io/security/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
+- [TV 2 Norway](https://info.tv2.no/info/artikkel/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
 - [Vipps AS](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [Vy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 ## Universitas & institusi (3)

@@ -742,6 +742,54 @@
     "program_type": "passive"
   },
   {
+    "id": "br-nuuvem",
+    "name": "Nuuvem",
+    "country_code": "BR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.nuuvem.com/us-en/security",
+    "policy_url": "https://www.nuuvem.com/us-en/security",
+    "contact_url": null,
+    "contact_email": "security@nuuvem.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nuuvem.com",
+      "nuuvem.com.br",
+      "nuuvem.co",
+      "nuuvem.host",
+      "nuuvem.dev",
+      "nuuvem.net",
+      "nuuvem.games",
+      "nuuvem.io",
+      "n-arcade.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD up to 5,000 per published payout range; check official policy for current tiers.",
+      "id": "USD up to 5.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published payouts up to USD 5,000. Policy page returned bot protection during checks; verify current rules on the official page.",
+      "id": "Pembayaran terpublikasi hingga USD 5.000. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    }
+  },
+  {
     "id": "br-planton-planton-genius",
     "name": "Planton / Planton Genius",
     "country_code": "BR",
@@ -851,6 +899,45 @@
     "notes": {
       "en": "abuse@prodam.am.gov.br; permission-first channel",
       "id": "abuse@prodam.am.gov.br; kanal izin-dulu"
+    }
+  },
+  {
+    "id": "br-reclame-aqui",
+    "name": "Reclame Aqui",
+    "country_code": "BR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://reclameaqui.com.br/.well-known/security.txt",
+    "policy_url": "https://reclameaqui.com.br/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@reclameaqui.com.br",
+    "securitytxt_url": "https://reclameaqui.com.br/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "reclameaqui.com.br"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Responsible Disclosure Policy If you comply with the policies below when reporting a security issue to ReclameAQUI, we will not initiate a lawsuit or law enforcement investigation against you in response to your report",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {

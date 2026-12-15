@@ -78,6 +78,44 @@
     }
   },
   {
+    "id": "dk-danfoss",
+    "name": "Danfoss",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/",
+    "contact_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/report-a-vulnerability/",
+    "contact_email": "security@danfoss.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://file.danfoss.com/download/dgit/security/Danfoss_PSIRT_0x905E5A79_public.asc",
+    "hall_of_fame_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/hall-of-thanks/",
+    "domains": [
+      "danfoss.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "dk-danske-bank",
     "name": "Danske Bank",
     "country_code": "DK",
@@ -187,6 +225,43 @@
     "notes": {
       "en": "name/alias credit after fix on request; good-faith research under the policy is treated as authorized (no civil action, no police referral by Enkelt Overblik); ack ≤3 workdays, assessment ≤10, 90-day embargo; housing-association platform (not a kommune); ask for a test account in the first message; scanner output without CIA impact rejected",
       "id": "kredit nama/alias setelah perbaikan atas permintaan; riset itikad baik sesuai kebijakan diperlakukan sebagai terotorisasi (tanpa gugatan perdata, tanpa rujukan polisi oleh Enkelt Overblik); tanda terima ≤3 hari kerja, asesmen ≤10, embargo 90 hari; platform asosiasi perumahan (bukan kommune); minta akun uji pada pesan pertama; output scanner tanpa dampak CIA ditolak"
+    }
+  },
+  {
+    "id": "dk-flatpay",
+    "name": "Flatpay",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://flatpay.com/responsible-disclosure",
+    "policy_url": "https://flatpay.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@flatpay.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flatpay.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Flatpay will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {
@@ -341,6 +416,119 @@
     "notes": {
       "en": "security.txt says it is for \"security findings only\" and warns vendors that sales mail will be marked spam. \"Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation...\" No testing permission or safe-harbor language; expires 2026-12-31.",
       "id": "security.txt menyatakan hanya untuk \"security findings\" dan memperingatkan vendor bahwa email penjualan akan ditandai spam. \"Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation...\" Tidak ada izin pengujian atau pernyataan safe harbor; berlaku hingga 2026-12-31."
+    }
+  },
+  {
+    "id": "dk-lunar",
+    "name": "Lunar",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.lunar.app/.well-known/vulnerability-disclosure-policy.txt",
+    "policy_url": "https://www.lunar.app/.well-known/vulnerability-disclosure-policy.txt",
+    "contact_url": null,
+    "contact_email": "security@lunar.app",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://lunar.app/.well-known/lunar-security-gpg.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "lunar.app"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Authorization If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Lunar A/S will not pursue legal action related to your research",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "dk-netcompany",
+    "name": "Netcompany",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://netcompany.com/responsible-disclosure/",
+    "policy_url": "https://netcompany.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@netcompany.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "netcompany.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We will not report any findings to authorities when reported in accordance with our guidelines.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 15 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 15 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "dk-orsted",
+    "name": "Ørsted",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://orsted.com/.well-known/vulnerability-disclosure-policy.html",
+    "policy_url": "https://orsted.com/.well-known/vulnerability-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": "offsec@orsted.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://orsted.com/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "orsted.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and comply with the requirements of this policy, Ørsted will not initiate legal action against you for your activities under this policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {

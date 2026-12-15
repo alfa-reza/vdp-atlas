@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/README.md)
 
-- [Global & Multi-Country Programs](global.md) · 641 active · 26 passive
+- [Global & Multi-Country Programs](global.md) · 753 active · 51 passive
 
 ## Countries with active programs (111)
 
@@ -12,46 +12,46 @@
 | [Andorra](Andorra.md) | 1 | 1 |
 | [Argentina](Argentina.md) | 6 | 16 |
 | [Australia](Australia.md) | 39 | 23 |
-| [Austria](Austria.md) | 5 | 10 |
+| [Austria](Austria.md) | 7 | 11 |
 | [Azerbaijan](Azerbaijan.md) | 3 | 3 |
 | [Bahamas](Bahamas.md) | 1 | 1 |
 | [Bahrain](Bahrain.md) | 2 | 1 |
 | [Bangladesh](Bangladesh.md) | 13 | 9 |
-| [Belgium](Belgium.md) | 13 | 3 |
+| [Belgium](Belgium.md) | 14 | 5 |
 | [Belize](Belize.md) | 1 | 0 |
 | [Bhutan](Bhutan.md) | 1 | 1 |
 | [Bolivia](Bolivia.md) | 2 | 1 |
-| [Brazil](Brazil.md) | 6 | 39 |
+| [Brazil](Brazil.md) | 8 | 39 |
 | [Brunei](Brunei.md) | 1 | 1 |
 | [Bulgaria](Bulgaria.md) | 2 | 1 |
 | [Cambodia](Cambodia.md) | 1 | 1 |
 | [Canada](Canada.md) | 18 | 8 |
 | [Chile](Chile.md) | 3 | 6 |
-| [China](China.md) | 5 | 4 |
+| [China](China.md) | 6 | 4 |
 | [Colombia](Colombia.md) | 2 | 6 |
 | [Croatia](Croatia.md) | 2 | 2 |
 | [Cyprus](Cyprus.md) | 1 | 2 |
-| [Czech Republic](Czech-Republic.md) | 8 | 11 |
+| [Czech Republic](Czech-Republic.md) | 9 | 11 |
 | [Côte d'Ivoire](Cote-d-Ivoire.md) | 2 | 3 |
-| [Denmark](Denmark.md) | 6 | 8 |
+| [Denmark](Denmark.md) | 11 | 8 |
 | [Dominican Republic](Dominican-Republic.md) | 5 | 0 |
 | [Ecuador](Ecuador.md) | 3 | 4 |
 | [Egypt](Egypt.md) | 7 | 5 |
 | [Estonia](Estonia.md) | 2 | 4 |
-| [Finland](Finland.md) | 3 | 8 |
-| [France](France.md) | 9 | 30 |
+| [Finland](Finland.md) | 4 | 8 |
+| [France](France.md) | 10 | 30 |
 | [Georgia](Georgia.md) | 3 | 3 |
-| [Germany](Germany.md) | 44 | 28 |
+| [Germany](Germany.md) | 50 | 29 |
 | [Greece](Greece.md) | 1 | 4 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hungary](Hungary.md) | 1 | 1 |
 | [Iceland](Iceland.md) | 3 | 2 |
-| [India](India.md) | 68 | 22 |
-| [Indonesia](Indonesia.md) | 88 | 239 |
+| [India](India.md) | 71 | 22 |
+| [Indonesia](Indonesia.md) | 89 | 239 |
 | [Iraq](Iraq.md) | 3 | 4 |
 | [Ireland](Ireland.md) | 1 | 1 |
 | [Israel](Israel.md) | 4 | 3 |
-| [Italy](Italy.md) | 10 | 23 |
+| [Italy](Italy.md) | 11 | 23 |
 | [Jamaica](Jamaica.md) | 2 | 3 |
 | [Japan](Japan.md) | 4 | 50 |
 | [Jordan](Jordan.md) | 1 | 3 |
@@ -62,8 +62,8 @@
 | [Lesotho](Lesotho.md) | 1 | 1 |
 | [Liberia](Liberia.md) | 1 | 0 |
 | [Libya](Libya.md) | 1 | 1 |
-| [Lithuania](Lithuania.md) | 1 | 3 |
-| [Luxembourg](Luxembourg.md) | 2 | 1 |
+| [Lithuania](Lithuania.md) | 2 | 3 |
+| [Luxembourg](Luxembourg.md) | 3 | 1 |
 | [Madagascar](Madagascar.md) | 1 | 0 |
 | [Malaysia](Malaysia.md) | 8 | 12 |
 | [Maldives](Maldives.md) | 1 | 2 |
@@ -74,11 +74,11 @@
 | [Myanmar](Myanmar.md) | 1 | 3 |
 | [Namibia](Namibia.md) | 1 | 2 |
 | [Nepal](Nepal.md) | 9 | 5 |
-| [Netherlands](Netherlands.md) | 163 | 13 |
+| [Netherlands](Netherlands.md) | 180 | 15 |
 | [New Zealand](New-Zealand.md) | 13 | 10 |
 | [Nigeria](Nigeria.md) | 5 | 8 |
 | [North Macedonia](North-Macedonia.md) | 1 | 1 |
-| [Norway](Norway.md) | 10 | 11 |
+| [Norway](Norway.md) | 12 | 11 |
 | [Oman](Oman.md) | 4 | 2 |
 | [Pakistan](Pakistan.md) | 8 | 2 |
 | [Palestine](Palestine.md) | 1 | 1 |
@@ -102,8 +102,8 @@
 | [Spain](Spain.md) | 6 | 11 |
 | [Sri Lanka](Sri-Lanka.md) | 9 | 10 |
 | [Sudan](Sudan.md) | 1 | 4 |
-| [Sweden](Sweden.md) | 10 | 23 |
-| [Switzerland](Switzerland.md) | 17 | 13 |
+| [Sweden](Sweden.md) | 11 | 23 |
+| [Switzerland](Switzerland.md) | 19 | 15 |
 | [Syria](Syria.md) | 1 | 1 |
 | [Taiwan](Taiwan.md) | 9 | 7 |
 | [Tanzania](Tanzania.md) | 1 | 3 |
@@ -112,7 +112,7 @@
 | [Turkey](Turkey.md) | 8 | 5 |
 | [Ukraine](Ukraine.md) | 4 | 1 |
 | [United Arab Emirates](United-Arab-Emirates.md) | 12 | 5 |
-| [United Kingdom](United-Kingdom.md) | 91 | 36 |
+| [United Kingdom](United-Kingdom.md) | 93 | 36 |
 | [United States](United-States.md) | 322 | 72 |
 | [Uruguay](Uruguay.md) | 4 | 3 |
 | [Uzbekistan](Uzbekistan.md) | 6 | 6 |

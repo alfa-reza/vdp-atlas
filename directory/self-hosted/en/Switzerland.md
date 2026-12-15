@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Switzerland.md)
 
-**17 active VDPs/bounties** · **13 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (18)](#subnational-governments-18) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (5)](#universities--institutions-5)
+**19 active VDPs/bounties** · **15 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (18)](#subnational-governments-18) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (5)](#universities--institutions-5)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -46,14 +46,23 @@
 - [Stadt Luzern](https://www.stadtluzern.ch) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Ville de Genève](https://www.ville-geneve.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Ville de Lausanne](https://www.lausanne.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (6)
+## Companies & platforms (10)
 
 - [Aargau Verkehr AG](https://www.aargauverkehr.ch/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Authress](https://authress.io/app/#/disclosure)
 - [ea-foundation.org](https://ea-foundation.org/security-policy/)
 - [exoscale.ch](https://www.exoscale.com/security/)
+- [Skribble](https://www.skribble.com/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Swisscom](https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [switch.ch](https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt)
+- [Zürcher Kantonalbank](https://www.zkb.ch/reporting-security-vulnerabilities) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+### Passive reporting channels (2)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [CERN](https://security.web.cern.ch/home/en/cvd.shtml) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
+- [Zitadel](https://zitadel.com/vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (5)
 
 - [Berner Fachhochschule (BFH)](https://www.bfh.ch/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">

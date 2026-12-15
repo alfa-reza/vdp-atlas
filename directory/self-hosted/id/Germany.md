@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Germany.md)
 
-**44 VDP & bounty aktif** · **28 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (30)](#pemerintah-daerah-30) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Universitas & institusi (10)](#universitas--institusi-10)
+**50 VDP & bounty aktif** · **29 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (30)](#pemerintah-daerah-30) · [Perusahaan & platform (37)](#perusahaan--platform-37) · [Universitas & institusi (10)](#universitas--institusi-10)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -63,7 +63,7 @@
 - [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
 - [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (30)
+## Perusahaan & platform (37)
 
 - [Audi](https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html)
 - [Avira](https://www.avira.com/en/support-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
@@ -80,25 +80,32 @@
 - [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Forgejo](https://forgejo.org/faq/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> (parsial)
 - [G Data](https://www.gdata-software.com/vulnerability-disclosure)
+- [GMX](https://bugbounty.gmx.net/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [GreenBone](https://www.greenbone.net/en/security-response/)
+- [Greenmark IT (do.de)](https://www.do.de/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Helios](https://www.helios-gesundheit.de/bugbounty.html)
 - [Internetwache](https://en.internetwache.org/security/)
 - [Leica Biosystems](https://www.leicabiosystems.com/about/product-security/)
+- [mail.com](https://www.mail.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Mercedes-Benz](https://www.mercedes-benz.com/en/whitehat/?owda=misc#coordinated-disclosure-guidlines)
 - [NoSpamProxy](https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/)
+- [Password Depot](https://www.password-depot.de/en/resources/trust-center/vulnerability-disclosure-policy.htm) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Paymill](https://www.paymill.com/security/)
 - [raidboxes](https://raidboxes.io/vulnerability-disclosure-program/)
+- [S-Communication Services](https://www.s-communication.de/BugBounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Siemens](https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html)
 - [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [STRATO](https://www.strato.de/sicherheit/#content-area-5)
 - [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [XING](https://www.xing.com/rfc-2350.txt)
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [AKDB](https://www.akdb.de/service/schwachstelle-melden/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Jochen Schweizer mydays Group](https://www.jochen-schweizer.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Stadtwerke München (SWM)](https://www.swm.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Universitas & institusi (10)
 

@@ -268,6 +268,43 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "no-neat",
+    "name": "Neat",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/",
+    "policy_url": "https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/",
+    "contact_url": null,
+    "contact_email": "security@neat.no",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "support.neat.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Neat will not pursue legal action against researchers who:",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 2 days. 90-day disclosure window. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 2 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "no-nrk",
     "name": "NRK",
     "country_code": "NO",
@@ -571,6 +608,44 @@
     "notes": {
       "en": "the security.txt contents (collected 2026-10-23) welcome \"friendly bug reports\" with public acknowledgment for high-severity findings, but the file expired 2024-01-01; ask first and check whether it has been renewed",
       "id": "isi security.txt (dikoleksi 2026-10-23) menyambut \"friendly bug report\" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui"
+    }
+  },
+  {
+    "id": "no-tv-2-norway",
+    "name": "TV 2 Norway",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://info.tv2.no/info/artikkel/responsible-disclosure-policy",
+    "policy_url": "https://info.tv2.no/info/artikkel/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "sikkerhet@tv2.no",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/AADD8146909668B30DCB154D4DED174A3AAE2549",
+    "hall_of_fame_url": "https://info.tv2.no/info/artikkel/acknowledgements",
+    "domains": [
+      "info.tv2.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "TV 2 will not bring a claim against you for circumvention of technological measures under the Copyright Act § 99a or similar laws in other jurisdictions.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check the official policy for current scope and rules.",
+      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
     }
   },
   {

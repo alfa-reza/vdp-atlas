@@ -985,6 +985,48 @@
     }
   },
   {
+    "id": "fr-pathe",
+    "name": "Pathé",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.pathe.com/wp-content/uploads/2023/12/Pathe-Politique-CVD.1.2.EN_.pdf",
+    "policy_url": "https://www.pathe.com/wp-content/uploads/2023/12/Pathe-Politique-CVD.1.2.EN_.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pathe.com",
+      "cannes.patheinternational.com",
+      "tiff.patheinternational.com",
+      "afm.patheinternational.com",
+      "parisrdv.patheinternational.com",
+      "efm.patheinternational.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action if you comply with the conditions set by us regarding your finding",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "fr-pays-de-la-loire-cyberassistance",
     "name": "CSIRT Pays de la Loire Cyber Assistance",
     "country_code": "FR",

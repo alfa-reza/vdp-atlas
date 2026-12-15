@@ -189,6 +189,45 @@
     }
   },
   {
+    "id": "fi-sanoma",
+    "name": "Sanoma",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.sanoma.com/en/responsible-disclosure-statement/",
+    "policy_url": "https://www.sanoma.com/en/responsible-disclosure-statement/",
+    "contact_url": null,
+    "contact_email": "cert@sanoma.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sanoma.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "fi-tampere-university",
     "name": "Tampere University",
     "country_code": "FI",

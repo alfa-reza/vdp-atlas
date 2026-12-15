@@ -341,5 +341,43 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": null,
     "source": "vdp-atlas"
+  },
+  {
+    "id": "cn-zte",
+    "name": "ZTE",
+    "country_code": "CN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.zte.com.cn/global/about/trust-center/ztepsirt.html",
+    "policy_url": "https://www.zte.com.cn/global/about/trust-center/ztepsirt.html",
+    "contact_url": null,
+    "contact_email": "psirt@zte.com.cn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zte.com.cn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "lissy93-bug-bounties",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Acknowledgement target 1 days. Check the official policy for current scope and rules.",
+      "id": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
   }
 ]

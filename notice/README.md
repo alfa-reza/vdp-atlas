@@ -20,7 +20,15 @@ The following third-party datasets have been incorporated (in whole or in filter
 - **Full License Copy:** [public-bugbounty-programs-MIT.txt](./public-bugbounty-programs-MIT.txt)
 - **Usage Notes:** Entries imported from `public-bugbounty-programs` are marked with `"source": "public-bugbounty-programs"`, filtered to exclude third-party bug bounty platforms, duplicates already present in this directory, and pages that are not official vulnerability disclosure or security reporting pages. Every imported entry is checked against its live official page.
 
-## 3. thesvg UI Icons
+## 3. lissy93/bug-bounties (independent programs)
+- **Source Repository:** <https://github.com/lissy93/bug-bounties>
+- **Source File:** `independent-programs.yml`
+- **Original License:** MIT License (**MIT**) - Copyright (c) 2023 Alicia Sykes
+- **License Compatibility:** The MIT License is permissive and permits use, modification, and redistribution provided the copyright and permission notice are retained, making it compatible with incorporation into this CC BY-SA 4.0 directory. The full notice is preserved in [lissy93-bug-bounties-MIT.txt](./lissy93-bug-bounties-MIT.txt).
+- **Full License Copy:** [lissy93-bug-bounties-MIT.txt](./lissy93-bug-bounties-MIT.txt)
+- **Usage Notes:** Only independently run (self-hosted) programs are imported; platform-hosted listings from that repository are not used. Entries are marked with `"source": "lissy93-bug-bounties"`, deduplicated against this directory, and checked against each program's official policy page. Safe harbor is marked `explicit` or `partial` only with a verbatim quote from the official page, and `unknown` otherwise.
+
+## 4. thesvg UI Icons
 - **Source Repository:** <https://github.com/glincker/thesvg> ([thesvg.org/ui](https://thesvg.org/ui))
 - **Files Used:** [`assets/icons/`](../assets/icons/) (SVG icons referenced from generated directory pages)
 - **Original License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
