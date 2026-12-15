@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/France.md)
 
-**9 VDP & bounty aktif** · **30 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (19)](#pemerintah-daerah-19) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (9)](#universitas--institusi-9)
+**10 VDP & bounty aktif** · **30 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (19)](#pemerintah-daerah-19) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (9)](#universitas--institusi-9)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -58,11 +58,12 @@
 - [Ville d'Albi](https://albi.fr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
 - [Ville d'Orléans / Orléans Métropole](https://www.orleans.fr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Ville de Bourges](https://www.ville-bourges.fr/site/securite-informatique?accessibilite=0) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (8)
+## Perusahaan & platform (9)
 
 - [Aegirex](https://www.aegirex.eu/en-gb/securite) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [ETSI](https://www.etsi.org/standards/coordinated-vulnerability-disclosure)
 - [La Fabrique de la Cite](https://www.vinci.com/publi/vinci/cert/index-en.html)
+- [Pathé](https://www.pathe.com/wp-content/uploads/2023/12/Pathe-Politique-CVD.1.2.EN_.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 ### Kontak pelaporan pasif (5)
 
 > [!WARNING]

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/India.md)
 
-**68 VDP & bounty aktif** · **22 kontak pelaporan pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (69)](#perusahaan--platform-69) · [Universitas & institusi (2)](#universitas--institusi-2)
+**71 VDP & bounty aktif** · **22 kontak pelaporan pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (72)](#perusahaan--platform-72) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -54,10 +54,12 @@
 - [State Common Entrance Test Cell, Government of Maharashtra](https://cet.maharashtra.gov.in/security-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [TTFC - Tamil Nadu](https://ttfc.tn.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Ulhasnagar Municipal Corporation](https://library.umc.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (69)
+## Perusahaan & platform (72)
 
+- [Abhieo](https://www.abhieo.in/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Apna](https://apna.co/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Axis Bank](https://www.axisbank.com/docs/default-source/default-document-library/responsible-disclosure-policy.pdf)
+- [AxisPay](https://axispay.tech/legal/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Brisk Infosec](https://www.briskinfosec.com/responsibledisclosure)
 - [BrowserStack](https://www.browserstack.com/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
   - Pengiriman laporan melalui program HackerOne BrowserStack; peneliti terlebih dahulu mengirim ringkasan ke security@browserstack.com untuk menerima undangan. Kebijakannya sendiri diterbitkan di browserstack.com.
@@ -121,6 +123,7 @@
 - [Winni](https://www.winni.in/bug-bounty)
 - [YATRA](https://www.yatra.com/online/bug-bounty)
 - [Yubi](https://www.go-yubi.com/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Zaakpay](https://zaakpay.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Zerodha](https://zerodha.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Zomato](https://www.zomato.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 ### Kontak pelaporan pasif (5)

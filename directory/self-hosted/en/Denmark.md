@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Denmark.md)
 
-**6 active VDPs/bounties** · **8 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (2)](#universities--institutions-2)
+**11 active VDPs/bounties** · **8 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -39,13 +39,18 @@
 - [Lolland Kommune](https://www.lolland.dk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> (passive)
 - [Varde Kommune](https://varde.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Viborg Kommune](https://viborg.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (5)
+## Companies & platforms (10)
 
+- [Danfoss](https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Danske Bank](https://danskebank.com/responsible-disclosure)
 - [DFDS](https://www.dfds.com/en/legal/responsible-disclosure-policy)
 - [Enkelt Overblik](https://enkeltoverblik.dk/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Flatpay](https://flatpay.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Lunar](https://www.lunar.app/.well-known/vulnerability-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Netcompany](https://netcompany.com/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Punktum dk - .dk registry](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Saxo Bank / Saxo Group](https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Ørsted](https://orsted.com/.well-known/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 ## Universities & institutions (2)
 
 - [IT University of Copenhagen (ITU)](https://www.itu.dk/)

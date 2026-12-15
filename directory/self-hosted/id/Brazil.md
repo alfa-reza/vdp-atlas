@@ -2,11 +2,12 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Brazil.md)
 
-**6 VDP & bounty aktif** · **39 kontak pelaporan pasif** · [Pemerintah pusat (9)](#pemerintah-pusat-9) · [Pemerintah daerah (9)](#pemerintah-daerah-9) · [Perusahaan & platform (12)](#perusahaan--platform-12) · [Universitas & institusi (15)](#universitas--institusi-15)
+**8 VDP & bounty aktif** · **39 kontak pelaporan pasif** · [Pemerintah pusat (9)](#pemerintah-pusat-9) · [Pemerintah daerah (9)](#pemerintah-daerah-9) · [Perusahaan & platform (14)](#perusahaan--platform-14) · [Universitas & institusi (15)](#universitas--institusi-15)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
 - <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
 - <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
 - <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
@@ -50,10 +51,12 @@
 - [TJDFT ETIR](https://www.tjdft.jus.br/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [TJGO](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [TJRJ DESEG](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (12)
+## Perusahaan & platform (14)
 
 - [Lexxen](https://www.lexxen.com/pt-br/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
+- [Nuuvem](https://www.nuuvem.com/us-en/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Planton / Planton Genius](https://planton.eco.br/es/seguridad) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [Reclame Aqui](https://reclameaqui.com.br/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [SentinelHub](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
 ### Kontak pelaporan pasif (9)
 

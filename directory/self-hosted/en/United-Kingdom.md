@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-Kingdom.md)
 
-**91 active VDPs/bounties** · **36 passive reporting channels** · [National government (7)](#national-government-7) · [Subnational governments (55)](#subnational-governments-55) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**93 active VDPs/bounties** · **36 passive reporting channels** · [National government (7)](#national-government-7) · [Subnational governments (55)](#subnational-governments-55) · [Companies & platforms (60)](#companies--platforms-60) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -97,7 +97,7 @@
 - [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (58)
+## Companies & platforms (60)
 
 - [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Arm](https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities)
@@ -125,6 +125,7 @@
 - [Hindawi](https://www.hindawi.com/responsible-disclosure-policy/)
 - [Historic Environment Scotland](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Hive Home](https://www.hivehome.com/security)
+- [Idox Group](https://www.idoxgroup.com/.well-known/Idox-Group-Vulnerability-Disclosure-Policy.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [IHG](https://www.ihg.com/content/us/en/customer-care/privacy-and-cookie-center/responsible-disclosure)
 - [Imperial War Museums / IWM](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Impero Software](https://www.ativion.com/security)
@@ -154,6 +155,7 @@
 - [The National Archives](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [The National Lottery](https://www.national-lottery.co.uk/security)
 - [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
+- [Tribepad](https://tribepad.b-cdn.net/app/uploads/2025/09/Vulnerability-Disclosure-Program.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 ### Passive reporting channels (3)
 
 > [!WARNING]

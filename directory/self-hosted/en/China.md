@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/China.md)
 
-**5 active VDPs/bounties** · **4 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (3)](#universities--institutions-3)
+**6 active VDPs/bounties** · **4 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (3)](#universities--institutions-3)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -35,12 +35,13 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [CNCERT Guangdong Branch (广东分中心)](https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (4)
+## Companies & platforms (5)
 
 - [Meituan](https://security.meituan.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard">
 - [OPPO](https://security.oppo.com/en/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [UnionPay](https://security.unionpay.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [vivo](https://security.vivo.com.cn/#/home) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [ZTE](https://www.zte.com.cn/global/about/trust-center/ztepsirt.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 ## Universities & institutions (3)
 
 - [Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)](https://src.njupt.edu.cn/) <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">

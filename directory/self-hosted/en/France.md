@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/France.md)
 
-**9 active VDPs/bounties** · **30 passive reporting channels** · [National government (3)](#national-government-3) · [Subnational governments (19)](#subnational-governments-19) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (9)](#universities--institutions-9)
+**10 active VDPs/bounties** · **30 passive reporting channels** · [National government (3)](#national-government-3) · [Subnational governments (19)](#subnational-governments-19) · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (9)](#universities--institutions-9)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -58,11 +58,12 @@
 - [Ville d'Albi](https://albi.fr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Ville d'Orléans / Orléans Métropole](https://www.orleans.fr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Ville de Bourges](https://www.ville-bourges.fr/site/securite-informatique?accessibilite=0) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (8)
+## Companies & platforms (9)
 
 - [Aegirex](https://www.aegirex.eu/en-gb/securite) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [ETSI](https://www.etsi.org/standards/coordinated-vulnerability-disclosure)
 - [La Fabrique de la Cite](https://www.vinci.com/publi/vinci/cert/index-en.html)
+- [Pathé](https://www.pathe.com/wp-content/uploads/2023/12/Pathe-Politique-CVD.1.2.EN_.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 ### Passive reporting channels (5)
 
 > [!WARNING]

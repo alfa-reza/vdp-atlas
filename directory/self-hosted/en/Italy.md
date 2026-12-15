@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Italy.md)
 
-**10 active VDPs/bounties** · **23 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (5)](#universities--institutions-5)
+**11 active VDPs/bounties** · **23 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (5)](#universities--institutions-5)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -52,7 +52,7 @@
 - [CSIRT Umbria](https://csirt.regione.umbria.it) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità](https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Sardegna Servizio SicurezzaIT / Settore CERT](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (7)
+## Companies & platforms (8)
 
 - [Arduino](https://www.arduino.cc/en/Main/Security)
 - [Clipperz](https://clipperz.is/security_privacy/responsible_disclosure_policy/)
@@ -61,6 +61,7 @@
 - [Fastweb](https://www.fastweb.it/corporate/responsible-disclosure/)
 - [OpenContent - Stanza del Cittadino](https://www.opencontent.it/responsible-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [PagoPA S.p.A. - pagoPA & IO](https://www.pagopa.gov.it/security.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Prima](https://www.helloprima.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 ## Universities & institutions (5)
 
 - [Bocconi University](https://www.unibocconi.it/)

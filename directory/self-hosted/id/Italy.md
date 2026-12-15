@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Italy.md)
 
-**10 VDP & bounty aktif** · **23 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (5)](#universitas--institusi-5)
+**11 VDP & bounty aktif** · **23 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (5)](#universitas--institusi-5)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -52,7 +52,7 @@
 - [CSIRT Umbria](https://csirt.regione.umbria.it) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità](https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Sardegna Servizio SicurezzaIT / Settore CERT](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (7)
+## Perusahaan & platform (8)
 
 - [Arduino](https://www.arduino.cc/en/Main/Security)
 - [Clipperz](https://clipperz.is/security_privacy/responsible_disclosure_policy/)
@@ -61,6 +61,7 @@
 - [Fastweb](https://www.fastweb.it/corporate/responsible-disclosure/)
 - [OpenContent - Stanza del Cittadino](https://www.opencontent.it/responsible-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [PagoPA S.p.A. - pagoPA & IO](https://www.pagopa.gov.it/security.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [Prima](https://www.helloprima.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 ## Universitas & institusi (5)
 
 - [Bocconi University](https://www.unibocconi.it/)

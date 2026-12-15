@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Indonesia.md)
 
-**88 VDP & bounty aktif** · **239 kontak pelaporan pasif** · [Pemerintah pusat (44)](#pemerintah-pusat-44) · [Pemerintah daerah (123)](#pemerintah-daerah-123) · [Perusahaan & platform (97)](#perusahaan--platform-97) · [Universitas & institusi (63)](#universitas--institusi-63)
+**89 VDP & bounty aktif** · **239 kontak pelaporan pasif** · [Pemerintah pusat (44)](#pemerintah-pusat-44) · [Pemerintah daerah (123)](#pemerintah-daerah-123) · [Perusahaan & platform (98)](#perusahaan--platform-98) · [Universitas & institusi (63)](#universitas--institusi-63)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -228,7 +228,7 @@
 - [Tulungagung-CSIRT (Pemerintah Kabupaten Tulungagung)](https://csirt.tulungagung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (pasif)
   - Penanganan kerawanan hanya berlaku apabila pelapor adalah pemilik sistem elektronik; laporan dari bukan pemilik sistem tidak dapat ditangani.
 - [Wonogiri-CSIRT (Pemerintah Kabupaten Wonogiri)](https://csirt.wonogirikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (97)
+## Perusahaan & platform (98)
 
 - [AIFI (Asosiasi Ilmu Forensik Indonesia)](https://www.aifi.or.id/report-a-bug) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Amartha](https://amartha.com/en/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -242,6 +242,7 @@
 - [Cloudin](https://www.cloudin.id/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [CodeAtHome](https://codeathome.id/vulnerability-disclosure-program) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Computa Responsible Disclosure](https://www.computa.co.id/legal/security-responsible-disclosure)
+- [CrowdProof](https://crowdproof.id/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [CSIRT MIKA (Mitra Keluarga)](https://csirt.mitrakeluarga.com/)
 - [Dahono Cloud](https://dhn.ai.id/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [dama.id Security Disclosure](https://dama.id/id/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
