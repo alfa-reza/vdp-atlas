@@ -718,6 +718,45 @@
     }
   },
   {
+    "id": "fr-decathlon",
+    "name": "Decathlon",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vdp.decathlon.net",
+    "policy_url": "https://vdp.decathlon.net",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "decathlon.nl"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Decathlon won't take legal action if you followed the rules of engagement as listed above.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-dept-bouches-seines-vdp",
     "name": "Département des Bouches-du-Rhône - Politique de Divulgation de Vulnérabilités",
     "country_code": "FR",

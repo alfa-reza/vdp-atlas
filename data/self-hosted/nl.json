@@ -653,6 +653,47 @@
     }
   },
   {
+    "id": "nl-bitonic",
+    "name": "Bitonic",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bitonic.nl/nl/responsible-disclosure",
+    "policy_url": "https://bitonic.nl/nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@bitonic.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bitonic.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": "Discretionary reward paid in Bitcoin to verified account holders only.",
+    "languages": [
+      "unknown"
+    ],
+    "restriction": {
+      "type": "account_required",
+      "en": "Reward only for verified Bitonic account holders; reporting is open.",
+      "id": "Beloning hanya untuk pemilik akun Bitonic terverifikasi; pelaporan terbuka."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith research under its rules; report via security@bitonic.nl.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui security@bitonic.nl."
+    }
+  },
+  {
     "id": "nl-bitsoffreedom",
     "name": "Bitsoffreedom",
     "country_code": "NL",
@@ -988,6 +1029,43 @@
     }
   },
   {
+    "id": "nl-closure",
+    "name": "Closure",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://closure.nl/responsible-disclosure/",
+    "policy_url": "https://closure.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@closure.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "closure.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Closure BV will not pursue legal action related to your report.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": "Monetary reward may be offered, typical range 30 to 300 euro by severity.",
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith research under its rules; report via security@closure.nl.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui security@closure.nl."
+    }
+  },
+  {
     "id": "nl-clubcollect",
     "name": "ClubCollect",
     "country_code": "NL",
@@ -1059,6 +1137,46 @@
     "notes": {
       "en": "Dutch IT consultancy with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Konsultan TI Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "nl-coret-genealogy",
+    "name": "Coret Genealogy",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://genealogie.coret.org/en/beleid/responsible_disclosure.php",
+    "policy_url": "https://genealogie.coret.org/en/beleid/responsible_disclosure.php",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure@coret.org",
+    "securitytxt_url": "https://www.genealogieonline.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "genealogieonline.nl",
+      "coret.org"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against you in respect of your report.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
     }
   },
   {
@@ -1208,6 +1326,45 @@
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 7 days",
       "id": "halaman responsible disclosure resmi; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 7 hari"
+    }
+  },
+  {
+    "id": "nl-de-online-drogist",
+    "name": "De Online Drogist",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.deonlinedrogist.nl/responsible-disclosure-policy",
+    "policy_url": "https://www.deonlinedrogist.nl/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "rdp@deonlinedrogist.nl",
+    "securitytxt_url": "https://www.deonlinedrogist.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "deonlinedrogist.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not report these activities or claim damages if you have followed these rules:",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith research under its rules; report via rdp@deonlinedrogist.nl.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui rdp@deonlinedrogist.nl."
     }
   },
   {
@@ -2156,6 +2313,45 @@
     }
   },
   {
+    "id": "nl-gemeente-ede",
+    "name": "Gemeente Ede",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://ede.nl/over-de-site-en-privacyverklaring",
+    "policy_url": "https://ede.nl/over-de-site-en-privacyverklaring",
+    "contact_url": null,
+    "contact_email": "security@ede.nl",
+    "securitytxt_url": "https://www.ede.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ede.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Dan ondernemen wij geen juridische stappen tegen u.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-gemeente-gouda-responsible-disclosure",
     "name": "Gemeente Gouda",
     "country_code": "NL",
@@ -2227,6 +2423,45 @@
     "notes": {
       "en": "Mail findings to informatiebeveiliging@heerlen.nl, encrypted via Cryptshare if possible. The municipality aims to fix issues within 30 days.",
       "id": "Kirim temuan ke informatiebeveiliging@heerlen.nl, terenkripsi via Cryptshare jika memungkinkan. Pemerintah kota menargetkan perbaikan dalam 30 hari."
+    }
+  },
+  {
+    "id": "nl-gemeente-hengelo",
+    "name": "Gemeente Hengelo",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://www.hengelo.nl/kwetsbaarheid-melden-cvd",
+    "policy_url": "https://www.hengelo.nl/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.hengelo.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hengelo.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wij ondernemen geen juridische stappen als u zich aan de spelregels houdt.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
     }
   },
   {
@@ -3396,6 +3631,46 @@
     }
   },
   {
+    "id": "nl-jeroen-bosch-ziekenhuis",
+    "name": "Jeroen Bosch Ziekenhuis",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.jeroenboschziekenhuis.nl/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.jeroenboschziekenhuis.nl/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "cvd@z-cert.nl",
+    "securitytxt_url": "https://jeroenboschziekenhuis.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.z-cert.nl/pgp/",
+    "hall_of_fame_url": null,
+    "domains": [
+      "jeroenboschziekenhuis.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als je te goeder trouw bent, zorgvuldig en volgens de aangegeven spelregels handelt, is er voor het JBZ geen aanleiding om aangifte te doen.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith research under its rules; report via cvd@z-cert.nl.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui cvd@z-cert.nl."
+    }
+  },
+  {
     "id": "nl-keeping-nl",
     "name": "keeping.nl",
     "country_code": "NL",
@@ -3433,6 +3708,46 @@
     }
   },
   {
+    "id": "nl-kersten-hulpmiddelen",
+    "name": "Kersten Hulpmiddelen",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://kerstenhulpmiddelen.nl/coordinated-vulnerability-disclosure/",
+    "policy_url": "https://kerstenhulpmiddelen.nl/coordinated-vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@kerstenhulpmiddelen.nl",
+    "securitytxt_url": "https://bertstevensorthesebouw.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bertstevensorthesebouw.nl",
+      "kerstenhulpmiddelen.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als u zich aan bovenstaande voorwaarden heeft gehouden, zullen wij geen juridische stappen tegen u ondernemen betreffende de melding.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports under stated rules via email, security_txt.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, security_txt."
+    }
+  },
+  {
     "id": "nl-kiwa",
     "name": "Kiwa",
     "country_code": "NL",
@@ -3467,6 +3782,45 @@
     "notes": {
       "en": "Kiwa is a Dutch testing and certification company that publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
       "id": "Kiwa adalah perusahaan pengujian dan sertifikasi asal Belanda yang menerbitkan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "nl-knab",
+    "name": "Knab",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.knab.nl/veiligheid/beveiligingslek-melden",
+    "policy_url": "https://www.knab.nl/veiligheid/beveiligingslek-melden",
+    "contact_url": null,
+    "contact_email": "security@knab.nl",
+    "securitytxt_url": "https://www.knab.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "knab.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als jij je aan de spelregels van onze Responsible Disclosure houdt, zullen wij geen juridische stappen tegen je ondernemen betreffende de melding.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "token",
+    "reward_details": "Discretionary non-monetary reward decided per case.",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith research under its rules; report via security@knab.nl.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui security@knab.nl."
     }
   },
   {
@@ -3541,6 +3895,45 @@
     "notes": {
       "en": "Dutch telecommunications provider with a dedicated page for reporting security vulnerabilities.",
       "id": "Penyedia telekomunikasi Belanda dengan halaman khusus untuk melaporkan kerentanan keamanan."
+    }
+  },
+  {
+    "id": "nl-kro-ncrv",
+    "name": "KRO-NCRV",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://kro-ncrv.nl/kwetsbaarheid-website-melden",
+    "policy_url": "https://kro-ncrv.nl/kwetsbaarheid-website-melden",
+    "contact_url": "https://kro-ncrv.nl/kwetsbaarheid-website-melden",
+    "contact_email": null,
+    "securitytxt_url": "https://kro-ncrv.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://kro-ncrv.nl/security-hall-of-fame",
+    "domains": [
+      "kro-ncrv.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Geen juridische stappen als u zich aan de Responsible Disclosure-principes houdt.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports under stated rules via form, security_txt.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui form, security_txt."
     }
   },
   {
@@ -3619,6 +4012,41 @@
     }
   },
   {
+    "id": "nl-lets-serve",
+    "name": "Let's Serve",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.letsserve.nl/over-ons/responsible-disclosure-beleid/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.letsserve.nl/over-ons/responsible-disclosure-beleid/",
+    "contact_email": "abuse@letsserve.nl",
+    "securitytxt_url": "https://www.letsserve.nl/.well-known/security.txt",
+    "domains": [
+      "letsserve.nl"
+    ],
+    "safe_harbor_evidence": "Indien je aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen jou doen en ook geen civielrechtelijke zaak tegen jou aanspannen.",
+    "reward_details": "Sometimes a small token of appreciation; no entitlement to a reward.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
+    }
+  },
+  {
     "id": "nl-limburg-province",
     "name": "Limburg Province",
     "country_code": "NL",
@@ -3654,6 +4082,45 @@
     "notes": {
       "en": "official provincial responsible-disclosure policy (PDF; parent page https://www.limburg.nl/algemeen/informatieveiligheid/); explicit safe harbor; name mentioned on consent; ack 1 day, assessment 5 days",
       "id": "kebijakan responsible disclosure resmi provinsi (PDF; halaman induk https://www.limburg.nl/algemeen/informatieveiligheid/); safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 5 hari"
+    }
+  },
+  {
+    "id": "nl-linqhost",
+    "name": "LinQhost",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://kb.linqhost.nl/portal/en/kb/articles/responsible-disclosure-and-bug-bounty-notifications",
+    "policy_url": "https://kb.linqhost.nl/portal/en/kb/articles/responsible-disclosure-and-bug-bounty-notifications",
+    "contact_url": null,
+    "contact_email": "security@linqhost.nl",
+    "securitytxt_url": "https://www.linqhost.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "linqhost.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not take legal action against you in relation to your report.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
     }
   },
   {
@@ -3772,6 +4239,45 @@
     }
   },
   {
+    "id": "nl-mijndomein",
+    "name": "Mijndomein",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.mijndomein.nl/over-mijndomein/ethisch-hacken",
+    "policy_url": "https://www.mijndomein.nl/over-mijndomein/ethisch-hacken",
+    "contact_url": null,
+    "contact_email": "securitybugs@mdmail.nl",
+    "securitytxt_url": "https://www.mijndomein.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.mijndomein.nl/over-mijndomein/ethisch-hacken",
+    "domains": [
+      "mijndomein.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith research under its rules; report via securitybugs@mdmail.nl.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui securitybugs@mdmail.nl."
+    }
+  },
+  {
     "id": "nl-mmc",
     "name": "MMC",
     "country_code": "NL",
@@ -3843,6 +4349,76 @@
     "notes": {
       "en": "official responsible-disclosure page (hosted on the werkenbij subdomain); explicit safe harbor; Hall of Fame on request; discretionary reward; response 5 days; strict scope (long in/out-of-scope list, automated scanning without consultation prohibited, no publication within 30 days after fix without written permission)",
       "id": "halaman responsible disclosure resmi (di subdomain werkenbij); safe harbor eksplisit; Hall of Fame atas permintaan; reward diskresioner; respons 5 hari; scope ketat (daftar in/out-of-scope panjang, scan otomatis tanpa konsultasi dilarang, publikasi tidak boleh <30 hari setelah perbaikan tanpa izin tertulis)"
+    }
+  },
+  {
+    "id": "nl-myclusters",
+    "name": "MyClusters",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.myclusters.nl/policy/vulnerability-disclosure",
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "languages": [
+      "unknown"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.myclusters.nl/policy/vulnerability-disclosure",
+    "contact_email": "security@myclusters.nl",
+    "domains": [
+      "myclusters.nl"
+    ],
+    "safe_harbor_evidence": "MyClusters will not pursue legal action against users who report vulnerabilities in good faith, stay within the scope of this policy, do not access or modify data beyond what is needed to demonstrate the issue, and respect the disclosure timeline.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
+    }
+  },
+  {
+    "id": "nl-naturalis",
+    "name": "Naturalis Biodiversity Center",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.naturalis.nl/en/responsible-disclosure",
+    "policy_url": "https://www.naturalis.nl/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@naturalis.nl",
+    "securitytxt_url": "https://www.naturalis.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "naturalis.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "to not to take legal action if these conditions are met;",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
     }
   },
   {
@@ -4077,6 +4653,82 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "nl-nipv",
+    "name": "Nederlands Instituut Publieke Veiligheid",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://nipv.nl/kwetsbaarheidmelden/",
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://nipv.nl/kwetsbaarheidmelden/",
+    "contact_email": "cert@nipv.nl",
+    "securitytxt_url": "https://nipv.nl/.well-known/security.txt",
+    "pgp_key_url": "https://nipv.nl/CERT-public.pgp",
+    "domains": [
+      "nipv.nl"
+    ],
+    "safe_harbor_evidence": "Als u zich aan bovenstaande voorwaarden heeft gehouden zullen wij geen juridische stappen tegen u ondernemen betreffende de melding.",
+    "reward_details": "Non-monetary reward based on severity, impact and report quality; never in monetary form.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
+    }
+  },
+  {
+    "id": "nl-nivel",
+    "name": "Nivel",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.nivel.nl/nl/responsible-disclosure-policy",
+    "policy_url": "https://www.nivel.nl/nl/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@nivel.nl",
+    "securitytxt_url": "https://nivel.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nivel.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against security researchers who comply with this policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith research under its rules; report via security@nivel.nl.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui security@nivel.nl."
+    }
+  },
+  {
     "id": "nl-nn-group",
     "name": "NN Group",
     "country_code": "NL",
@@ -4224,6 +4876,45 @@
     "notes": {
       "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "nl-ntvg",
+    "name": "Nederlands Tijdschrift voor Geneeskunde",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.ntvg.nl/disclaimer",
+    "policy_url": "https://www.ntvg.nl/disclaimer",
+    "contact_url": null,
+    "contact_email": "security@ntvg.nl",
+    "securitytxt_url": "https://www.ntvg.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ntvg.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "geen juridische stappen tegen u te ondernemen, als u zich aan de volgende voorwaarden houdt.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
     }
   },
   {
@@ -4413,6 +5104,42 @@
     }
   },
   {
+    "id": "nl-omroep-max",
+    "name": "Omroep MAX",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.omroepmax.nl/kwetsbaarheid-melden/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN",
+      "DE"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.omroepmax.nl/kwetsbaarheid-melden/",
+    "contact_email": "security@omroepmax.nl",
+    "securitytxt_url": "https://www.omroepmax.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.omroepmax.nl/.well-known/pgp-key.txt",
+    "domains": [
+      "omroepmax.nl"
+    ],
+    "safe_harbor_evidence": "Als je je aan de bovenstaande voorwaarden hebt gehouden, ondernemen we geen juridische stappen over de melding.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
+    }
+  },
+  {
     "id": "nl-on2it",
     "name": "ON2IT",
     "country_code": "NL",
@@ -4447,6 +5174,45 @@
     "notes": {
       "en": "Dutch cybersecurity firm ON2IT publishes this responsible disclosure policy without a bounty.",
       "id": "Perusahaan keamanan siber Belanda ON2IT menerbitkan kebijakan pengungkapan bertanggung jawab ini tanpa hadiah."
+    }
+  },
+  {
+    "id": "nl-onvz",
+    "name": "ONVZ",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.onvz.nl/veiligheid",
+    "policy_url": "https://www.onvz.nl/veiligheid",
+    "contact_url": null,
+    "contact_email": "security@onvz.nl",
+    "securitytxt_url": "https://onvz.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.onvz.nl/.well-known/pgp_key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "onvz.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als u daarbij te goeder trouw, zorgvuldig en volgens onderstaande spelregels heeft gehandeld, doen wij geen aangifte",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports under stated rules via email, security_txt.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, security_txt."
     }
   },
   {
@@ -4560,6 +5326,77 @@
     "notes": {
       "en": "official \"Informatiebeveiliging\" page (canonical security.txt: https://overijssel.nl/.well-known/security.txt); open the CVD section in a browser to read full details and confirm safe-harbor wording before active testing",
       "id": "halaman resmi \"Informatiebeveiliging\" (security.txt kanonis: https://overijssel.nl/.well-known/security.txt); buka bagian CVD di browser untuk membaca detail lengkap dan mengonfirmasi redaksi safe harbor sebelum uji aktif"
+    }
+  },
+  {
+    "id": "nl-partij-voor-de-dieren",
+    "name": "Partij voor de Dieren",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.partijvoordedieren.nl/responsible-disclosure",
+    "policy_url": "https://www.partijvoordedieren.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "beveiliging@partijvoordedieren.nl",
+    "securitytxt_url": "https://www.partijvoordedieren.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.partijvoordedieren.nl/gpg.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "partijvoordedieren.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als je je aan bovenstaande voorwaarden hebt gehouden zullen wij geen juridische stappen tegen jou ondernemen betreffende de melding",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy sets rules for good-faith research and reporting; report through the published channel.",
+      "id": "Kebijakan coordinated vulnerability disclosure menetapkan aturan penelitian dan pelaporan dengan itikad baik; laporkan melalui saluran resmi."
+    }
+  },
+  {
+    "id": "nl-pay",
+    "name": "Pay.",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.pay.nl/en/responsible-disclosure",
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "languages": [
+      "unknown"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.pay.nl/en/responsible-disclosure",
+    "contact_email": "security@pay.nl",
+    "domains": [
+      "pay.nl"
+    ],
+    "safe_harbor_evidence": "If you act in good faith, carefully and in accordance with the rules below, we will not file a report.",
+    "reward_details": "Reward based on risk and impact, varying from a t-shirt to a monetary reward.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
     }
   },
   {
@@ -4977,6 +5814,46 @@
     }
   },
   {
+    "id": "nl-rabobank",
+    "name": "Rabobank",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.rabobank.com/responsible-disclosure",
+    "policy_url": "https://www.rabobank.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.rabobank.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rabobank.nl",
+      "rabobank.com"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and as per set rules of engagement then there is no reason for Rabobank to report this with Law Enforcement.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-radboud-university",
     "name": "Radboud University",
     "country_code": "NL",
@@ -5011,6 +5888,45 @@
     "notes": {
       "en": "finder naming in public info; contact CERT before active scanning",
       "id": "nama penemu di info publik; kontak CERT dulu sebelum scanning aktif"
+    }
+  },
+  {
+    "id": "nl-rdw",
+    "name": "RDW",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.rdw.nl/over-rdw/privacy-en-security/security-operations-center",
+    "policy_url": "https://www.rdw.nl/over-rdw/privacy-en-security/security-operations-center",
+    "contact_url": null,
+    "contact_email": "security@rdw.nl",
+    "securitytxt_url": "https://www.rdw.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.rdw.nl/-/media/rdwnl/documenten/privacy-en-toegankelijkheid/rdw-soc-public-pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "rdw.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als uw melding aan de bovenstaande voorwaarden voldoet, verbindt de RDW geen juridische consequenties aan deze melding.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports under stated rules via email, security_txt.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, security_txt."
     }
   },
   {
@@ -5317,6 +6233,43 @@
     }
   },
   {
+    "id": "nl-sbb",
+    "name": "Samenwerkingsorganisatie Beroepsonderwijs Bedrijfsleven",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.s-bb.nl/contact/responsible-disclosure-policy/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.s-bb.nl/contact/responsible-disclosure-policy/",
+    "contact_email": "informatiebeveiliging@s-bb.nl",
+    "securitytxt_url": "https://www.s-bb.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.s-bb.nl/.well-known/pgp.txt",
+    "domains": [
+      "s-bb.nl",
+      "stagemarkt.nl"
+    ],
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in regard to the report.",
+    "reward_details": "Reward for previously unknown security problems, minimum a 50 euro gift certificate.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
+    }
+  },
+  {
     "id": "nl-schuberg-philis",
     "name": "Schuberg Philis",
     "country_code": "NL",
@@ -5502,6 +6455,43 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure; thanks only, no bounty. PGP available.",
       "id": "Coordinated vulnerability disclosure; hanya ucapan terima kasih, tanpa bounty. PGP tersedia."
+    }
+  },
+  {
+    "id": "nl-somi",
+    "name": "SOMI",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://somi.nl/en/responsible-disclosure-policy",
+    "policy_url": "https://somi.nl/en/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@somi.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "somi.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have complied with the above terms of the Responsible Disclosure Policy and have not committed any other breaches, we will not take any legal action against you.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy sets rules for good-faith research and reporting; report through the published channel.",
+      "id": "Kebijakan coordinated vulnerability disclosure menetapkan aturan penelitian dan pelaporan dengan itikad baik; laporkan melalui saluran resmi."
     }
   },
   {
@@ -6597,6 +7587,42 @@
     }
   },
   {
+    "id": "nl-vimexx",
+    "name": "Vimexx",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.vimexx.nl/security/bug-bounty",
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.vimexx.nl/security/bug-bounty",
+    "contact_email": "disclosure@nl.team.blue",
+    "securitytxt_url": "https://www.vimexx.nl/.well-known/security.txt",
+    "domains": [
+      "vimexx.nl"
+    ],
+    "safe_harbor_evidence": "Never taking legal action against responsible researchers.",
+    "reward_details": "Bounty rewards for accepted reports via the submission portal named in the policy.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
+    }
+  },
+  {
     "id": "nl-vng",
     "name": "VNG",
     "country_code": "NL",
@@ -7081,6 +8107,48 @@
     "notes": {
       "en": "public HoF (\"No entries yet\") + thank-you letter; ack 3 workdays",
       "id": "HoF publik (\"belum ada entri\") + surat terima kasih; ack 3 hari kerja"
+    }
+  },
+  {
+    "id": "nl-websec",
+    "name": "Websec",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://websec.nl/responsible-disclosure",
+    "policy_url": "https://websec.nl/responsible-disclosure",
+    "contact_url": "https://websec.nl/responsible-disclosure",
+    "contact_email": "security@websec.nl",
+    "securitytxt_url": "https://websec.nl/.well-known/security.txt",
+    "pgp_key_url": "https://websec.nl/websec-nl.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "websec.nl"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als u de bovenstaande instructies hebt gevolgd, zullen we geen juridische stappen tegen u ondernemen met betrekking tot het rapport",
+    "recognition": [
+      "hall_of_fame",
+      "swag",
+      "letter"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports under stated rules via email, form, security_txt.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, form, security_txt."
     }
   },
   {
