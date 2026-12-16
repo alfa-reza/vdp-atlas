@@ -646,6 +646,49 @@
     }
   },
   {
+    "id": "dk-tryg",
+    "name": "Tryg",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tryg.com/en/responsible-disclosure",
+    "policy_url": "https://tryg.com/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "irt@tryg.com",
+    "securitytxt_url": "https://www.modernaforsakringar.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "modernaforsakringar.se",
+      "tryg.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA",
+      "NB",
+      "NN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive group responsible disclosure channel for Tryg, including its Swedish Moderna Försäkringar brand; policy states testing Tryg systems may be illegal and asks finders to report instead.",
+      "id": "Saluran responsible disclosure grup pasif untuk Tryg, termasuk brand Swedia Moderna Försäkringar; kebijakan menyatakan pengujian sistem Tryg dapat melanggar hukum dan meminta penemu melapor sebagai gantinya."
+    }
+  },
+  {
     "id": "dk-tv-2-denmark",
     "name": "TV 2 Denmark",
     "country_code": "DK",

@@ -861,6 +861,86 @@
     }
   },
   {
+    "id": "de-eon",
+    "name": "E.ON",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.eon.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@eon.com",
+    "securitytxt_url": "https://www.eon.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eon.se",
+      "eon.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for E.ON; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk E.ON; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-eventim",
+    "name": "Eventim",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://eventim.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsecurity@eventim.de",
+    "securitytxt_url": "https://eventim.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eventim.se",
+      "eventim.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-fh-aachen",
     "name": "FH Aachen",
     "country_code": "DE",
@@ -1316,6 +1396,46 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "de-hornbach",
+    "name": "HORNBACH",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hornbach.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec@hornbach.com",
+    "securitytxt_url": "https://www.hornbach.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hornbach.se",
+      "hornbach.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "category": "university",
     "channels": [
       "email",
@@ -1554,6 +1674,45 @@
     "notes": {
       "en": "Medical device and pathology company headquartered in Nussloch, Germany, with a product security page.",
       "id": "Perusahaan alat medis dan patologi yang berkantor pusat di Nussloch, Jerman, dengan halaman keamanan produk."
+    }
+  },
+  {
+    "id": "de-lidl",
+    "name": "Lidl",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lidl.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@lidl.com",
+    "securitytxt_url": "https://www.lidl.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lidl.se",
+      "lidl.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Lidl; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Lidl; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2158,6 +2317,47 @@
     "notes": {
       "en": "German industrial and technology conglomerate with a dedicated CERT vulnerability process. Listed in diodb as partial safe harbor (unverified).",
       "id": "Konglomerat industri dan teknologi Jerman dengan proses kerentanan CERT khusus; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-spreadshirt",
+    "name": "Spreadshirt",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.spreadshirt.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@spreadshirt.net",
+    "securitytxt_url": "https://spreadshirt.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "spreadshirt.se",
+      "spreadshirt.net",
+      "spreadshirt.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -3033,6 +3233,45 @@
     "notes": {
       "en": "Xing is a German social network headquartered in Hamburg that publishes an RFC 2350 security policy.",
       "id": "Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350."
+    }
+  },
+  {
+    "id": "de-xing-se-co-kg",
+    "name": "XING SE & Co KG",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://new-work.se/en",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-reports@xing.com",
+    "securitytxt_url": "https://www.xing.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.xing.com/.well-known/openpgpkey/xing-security.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "new-work.se",
+      "xing.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   }
 ]

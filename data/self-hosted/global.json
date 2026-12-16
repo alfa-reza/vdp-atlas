@@ -755,6 +755,45 @@
     }
   },
   {
+    "id": "global-aimo-park",
+    "name": "Aimo Park",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.aimopark.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it.servicedesk@aimopark.com",
+    "securitytxt_url": "https://www.aimopark.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aimopark.se",
+      "aimopark.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-aircrack-ng",
     "name": "Aircrack-ng",
     "country_code": "GLOBAL",
@@ -3934,6 +3973,46 @@
     "notes": {
       "en": "Bug bounty paused; vulnerability disclosure remains active. Check the official policy for current scope and rules.",
       "id": "Bug bounty dijeda; pengungkapan kerentanan tetap aktif. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-cheffelo",
+    "name": "Cheffelo",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.linasmatkasse.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@cheffelo.com",
+    "securitytxt_url": "https://www.linasmatkasse.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "linasmatkasse.se",
+      "cheffelo.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -7904,6 +7983,48 @@
     }
   },
   {
+    "id": "global-epassi",
+    "name": "Epassi",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.epassi.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@epassi.com",
+    "securitytxt_url": "https://epassi.se/.well-known/security.txt",
+    "pgp_key_url": "https://services.epassi.com/.well-known/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "epassi.se",
+      "epassi.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI",
+      "SV",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-epic-systems",
     "name": "Epic Systems",
     "country_code": "GLOBAL",
@@ -8014,6 +8135,48 @@
     "notes": {
       "en": "HQ: Slovakia. ESET is a global cybersecurity vendor with a dedicated vulnerability reporting policy.",
       "id": "ESET adalah vendor keamanan siber global asal Slovakia dengan kebijakan pelaporan kerentanan khusus."
+    }
+  },
+  {
+    "id": "global-essilorluxottica",
+    "name": "EssilorLuxottica",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.synoptik.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@essilorluxottica.com",
+    "securitytxt_url": "https://www.synoptik.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "synoptik.se",
+      "essilorluxottica.com"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IT",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for EssilorLuxottica; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk EssilorLuxottica; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -10039,6 +10202,45 @@
     }
   },
   {
+    "id": "global-getty-images",
+    "name": "Getty Images",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.gettyimages.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@gettyimages.com",
+    "securitytxt_url": "https://www.gettyimages.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gettyimages.se",
+      "gettyimages.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive global security reporting channel via security@gettyimages.com, published for the Swedish Getty Images storefront; no testing authorization stated.",
+      "id": "Saluran laporan keamanan global pasif melalui security@gettyimages.com, diterbitkan untuk etalase Getty Images Swedia; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-getyourguide",
     "name": "GetYourGuide",
     "country_code": "GLOBAL",
@@ -10754,6 +10956,45 @@
     "notes": {
       "en": "Security Hall of Fame (~40 names); working PoC with concrete impact required (scanner/enumeration/header-only rejected); ⚠️ patient-community data; own test accounts only; confirm safe harbor in writing first",
       "id": "Security Hall of Fame (±40 nama); PoC bekerja berdampak konkret wajib (scanner/enumerasi/header-saja ditolak); ⚠️ data komunitas pasien; hanya akun uji sendiri; konfirmasi safe harbor tertulis dulu"
+    }
+  },
+  {
+    "id": "global-heidelberg-materials",
+    "name": "Heidelberg Materials",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.heidelbergmaterials.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security.info@heidelbergmaterials.com",
+    "securitytxt_url": "https://www.heidelbergmaterials.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "heidelbergmaterials.se",
+      "heidelbergmaterials.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -11845,6 +12086,45 @@
     "notes": {
       "en": "PSIRT@infineon.com handles product issues; CERT@infineon.com handles internet-exposed systems, IT systems, network devices and HTTP endpoints.",
       "id": "PSIRT@infineon.com menangani masalah produk; CERT@infineon.com menangani sistem yang terpapar internet, sistem TI, perangkat jaringan dan endpoint HTTP."
+    }
+  },
+  {
+    "id": "global-infinitas-learning",
+    "name": "Infinitas Learning",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.liber.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@infinitaslearning.com",
+    "securitytxt_url": "https://www.liber.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "liber.se",
+      "infinitaslearning.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -15741,6 +16021,45 @@
     }
   },
   {
+    "id": "global-michelin",
+    "name": "Michelin",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.michelin.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@michelin.com",
+    "securitytxt_url": "https://michelin.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://cert.michelin.com/halloffame",
+    "domains": [
+      "michelin.se",
+      "michelin.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-micro-focus",
     "name": "Micro Focus",
     "country_code": "GLOBAL",
@@ -16339,6 +16658,45 @@
     "notes": {
       "en": "The responsible disclosure program is managed by a third-party vendor. Morgan Stanley does not waive any rights or claims for activities in violation of the law or that could be interpreted as such.",
       "id": "Program pengungkapan bertanggung jawab dikelola oleh vendor pihak ketiga. Morgan Stanley tidak melepaskan hak atau klaim apa pun atas aktivitas yang melanggar hukum atau dapat ditafsirkan demikian."
+    }
+  },
+  {
+    "id": "global-motatos",
+    "name": "Motatos",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.matsmart.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@motatos.com",
+    "securitytxt_url": "https://www.matsmart.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "matsmart.se",
+      "motatos.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -22994,6 +23352,47 @@
     "notes": {
       "en": "Open-source Node.js framework with a dedicated security page for reporting vulnerabilities.",
       "id": "Kerangka kerja Node.js sumber terbuka dengan halaman keamanan khusus untuk melaporkan kerentanan."
+    }
+  },
+  {
+    "id": "global-saint-gobain",
+    "name": "Saint-Gobain",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.optimera.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@saint-gobain.com",
+    "securitytxt_url": "https://csirt.saint-gobain.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "optimera.se",
+      "saint-gobain.com",
+      "dahl.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {

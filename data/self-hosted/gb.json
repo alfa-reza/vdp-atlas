@@ -1609,6 +1609,45 @@
     }
   },
   {
+    "id": "gb-gear4music",
+    "name": "Gear4music",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://gear4music.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@gear4music.com",
+    "securitytxt_url": "https://gear4music.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gear4music.se",
+      "gear4music.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Gear4music; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Gear4music; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "gb-global",
     "name": "Global",
     "country_code": "GB",
