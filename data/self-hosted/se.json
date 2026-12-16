@@ -37,6 +37,45 @@
     }
   },
   {
+    "id": "se-albanova",
+    "name": "AlbaNova University Center",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.albanova.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@albanova.se",
+    "securitytxt_url": "https://www.albanova.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "albanova.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for AlbaNova University Center; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk AlbaNova University Center; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-alingsas-kommun",
     "name": "Alingsås kommun",
     "country_code": "SE",
@@ -72,6 +111,121 @@
     "notes": {
       "en": "The security.txt is past its Expires date (2026-09-30) but is still published at alingsas.se/security.txt.",
       "id": "security.txt sudah melewati tanggal Expires (2026-09-30) tetapi masih dipublikasikan di alingsas.se/security.txt."
+    }
+  },
+  {
+    "id": "se-alvsbyns-kommun",
+    "name": "Älvsbyns kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.alvsbyn.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.alvsbyn.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alvsbyn.se"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-arbetsformedlingen",
+    "name": "Arbetsförmedlingen",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://arbetsformedlingen.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@arbetsformedlingen.se",
+    "securitytxt_url": "https://arbetsformedlingen.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "arbetsformedlingen.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Arbetsförmedlingen; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Arbetsförmedlingen; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-arbetsgivarverket",
+    "name": "Arbetsgivarverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.arbetsgivarverket.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webb@arbetsgivarverket.se",
+    "securitytxt_url": "https://www.arbetsgivarverket.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "arbetsgivarverket.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Arbetsgivarverket; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Arbetsgivarverket; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -149,6 +303,45 @@
     }
   },
   {
+    "id": "se-blekinge-tekniska-hogskola",
+    "name": "Blekinge Tekniska Högskola",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.bth.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bth.se",
+    "securitytxt_url": "https://www.bth.se/.well-known/security.txt",
+    "pgp_key_url": "https://bth.se/pgp-key",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bth.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-bokadirekt",
     "name": "Bokadirekt",
     "country_code": "SE",
@@ -185,6 +378,46 @@
     "notes": {
       "en": "Active bug bounty scheme with testing and disclosure requirements and awards for critical flaws; report by email.",
       "id": "Skema bug bounty aktif dengan persyaratan pengujian dan disclosure serta hadiah untuk celah kritis; laporkan melalui email."
+    }
+  },
+  {
+    "id": "se-business-region-goteborg",
+    "name": "Business Region Göteborg",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.businessregiongoteborg.se/",
+    "policy_url": null,
+    "contact_url": "https://www.businessregiongoteborg.se/kontakta-oss#kontakt",
+    "contact_email": "info@businessregion.se",
+    "securitytxt_url": "https://www.businessregiongoteborg.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "businessregiongoteborg.se",
+      "businessregion.se"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -265,6 +498,435 @@
     }
   },
   {
+    "id": "se-digg",
+    "name": "Digg",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.digg.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sakerhet@digg.se",
+    "securitytxt_url": "https://www.digg.se/download/18.129a4fef1939e2e1c1fbc96/1762869237353/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "digg.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-dunkers-kulturhus",
+    "name": "Dunkers kulturhus",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://dunkerskulturhus.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dennis.camitz@helsingborg.se",
+    "securitytxt_url": "https://dunkerskulturhus.se/.well-known/security.txt/",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dunkerskulturhus.se",
+      "helsingborg.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Dunkers kulturhus; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Dunkers kulturhus; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-eksjo-kommun",
+    "name": "Eksjö kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://eksjo.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@hoglandet.se",
+    "securitytxt_url": "https://eksjo.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eksjo.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-falkopings-kommun",
+    "name": "Falköpings kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.falkoping.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@falkoping.se",
+    "securitytxt_url": "https://www.falkoping.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "falkoping.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-fastighetsmaklarinspektionen",
+    "name": "Fastighetsmäklarinspektionen",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://fmi.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "registrator@fmi.se",
+    "securitytxt_url": "https://fmi.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fmi.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-finansinspektionen",
+    "name": "Finansinspektionen",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.fi.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "finansinspektionen@fi.se",
+    "securitytxt_url": "https://fi.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fi.se",
+      "finansinspektionen.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-folkhalsomyndigheten",
+    "name": "Folkhälsomyndigheten",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.folkhalsomyndigheten.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@folkhalsomyndigheten.se",
+    "securitytxt_url": "https://www.folkhalsomyndigheten.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "folkhalsomyndigheten.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-forsakringskassan",
+    "name": "Försäkringskassan",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.forsakringskassan.se/",
+    "policy_url": null,
+    "contact_url": "https://www.forsakringskassan.se/kontakta-forsakringskassan/kundcenter-for-privatpersoner/skicka-allmanna-fragor-via-mejl#/privat",
+    "contact_email": null,
+    "securitytxt_url": "https://www.forsakringskassan.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "forsakringskassan.se"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-forskning-se",
+    "name": "forskning.se",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://forskning.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@vr.se",
+    "securitytxt_url": "https://forskning.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "forskning.se",
+      "vr.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-forsvarshogskolan",
+    "name": "Försvarshögskolan",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.fhs.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "irt@fhs.se",
+    "securitytxt_url": "https://www.fhs.se/download/18.7c7dc22718a9c7a3a771a4f/1773136751447/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fhs.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Försvarshögskolan; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Försvarshögskolan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-forsvarsmakten",
+    "name": "Försvarsmakten",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.forsvarsmakten.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@mil.se",
+    "securitytxt_url": "https://www.forsvarsmakten.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "forsvarsmakten.se",
+      "mil.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-g-teborgs-stad",
     "name": "Göteborgs Stad",
     "country_code": "SE",
@@ -301,6 +963,83 @@
     "notes": {
       "en": "Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file.",
       "id": "Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut."
+    }
+  },
+  {
+    "id": "se-gavle-kommun",
+    "name": "Gävle kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.gavle.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webbadmin@gavle.se",
+    "securitytxt_url": "https://www.gavle.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gavle.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-gislaveds-kommun",
+    "name": "Gislaveds kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.gislaved.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@gislaved.se",
+    "securitytxt_url": "https://gislaved.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gislaved.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -351,6 +1090,201 @@
     }
   },
   {
+    "id": "se-goteborg-energi",
+    "name": "Göteborg Energi",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.goteborgenergi.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@goteborgenergi.se",
+    "securitytxt_url": "https://www.goteborgenergi.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "goteborgenergi.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Göteborg Energi; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Göteborg Energi; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-gotene-kommun",
+    "name": "Götene kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.gotene.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "servicedesk@goliskait.se",
+    "securitytxt_url": "https://www.gotene.se/webdav/files/Centrumhuset/Information-hemsida/Fasta-filer/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gotene.se",
+      "goliskait.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-haninge-kommun",
+    "name": "Haninge kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.haninge.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@haninge.se",
+    "securitytxt_url": "https://www.haninge.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "haninge.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-harnosands-kommun",
+    "name": "Härnösands kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://harnosand.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@harnosand.se",
+    "securitytxt_url": "https://harnosand.se/.well-known/security.txt",
+    "pgp_key_url": "https://harnosand.se/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "harnosand.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-hedemora-kommun",
+    "name": "Hedemora kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://hedemora.se/",
+    "policy_url": null,
+    "contact_url": "https://hedemora.se/kommun-och-demokrati/sa-fungerar-kommunen/kontakta-oss/",
+    "contact_email": null,
+    "securitytxt_url": "https://hedemora.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hedemora.se"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Hedemora kommun; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Hedemora kommun; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-helsingborg-stad",
     "name": "Helsingborgs stad",
     "country_code": "SE",
@@ -386,6 +1320,439 @@
     "notes": {
       "en": "",
       "id": ""
+    }
+  },
+  {
+    "id": "se-hoglandet",
+    "name": "Höglandet",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://savsjo.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@hoglandet.se",
+    "securitytxt_url": "https://savsjo.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "savsjo.se",
+      "vetlanda.se",
+      "hoglandet.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-hogskolan-i-halmstad",
+    "name": "Högskolan i Halmstad",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.hh.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webbredaktion@hh.se",
+    "securitytxt_url": "https://www.hh.se/download/18.4e63f10517f0e2b2088b53b2/1645436800679/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hh.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-hogskolan-i-skovde",
+    "name": "Högskolan i Skövde",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.his.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@his.se",
+    "securitytxt_url": "https://www.his.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "his.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-hudiksvalls-kommun",
+    "name": "Hudiksvalls kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://hudiksvall.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kommunikation@hudiksvall.se",
+    "securitytxt_url": "https://hudiksvall.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hudiksvall.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-imy",
+    "name": "Integritetsskyddsmyndigheten",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.imy.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@imy.se",
+    "securitytxt_url": "https://www.imy.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "imy.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Integritetsskyddsmyndigheten; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Integritetsskyddsmyndigheten; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-inera",
+    "name": "Inera",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.rikshandboken-bhv.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@inera.se",
+    "securitytxt_url": "https://www.rikshandboken-bhv.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rikshandboken-bhv.se",
+      "vardhandboken.se",
+      "inera.se",
+      "1177.se",
+      "umo.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-institutet-for-rymdfysik",
+    "name": "Institutet för rymdfysik",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.irf.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@irf.se",
+    "securitytxt_url": "https://www.irf.se/.well-known/security.txt",
+    "pgp_key_url": "https://www.irf.se/pgp/team/datagruppen",
+    "hall_of_fame_url": null,
+    "domains": [
+      "irf.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-jamtkraft",
+    "name": "Jämtkraft",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.jamtkraft.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kommunikation@jamtkraft.se",
+    "securitytxt_url": "https://www.jamtkraft.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jamtkraft.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-jo-riksdagens-ombudsman",
+    "name": "JO - Riksdagens Ombudsmän",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.jo.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@jo.se",
+    "securitytxt_url": "https://www.jo.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jo.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-jonkopings-kommun",
+    "name": "Jönköpings kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.jonkoping.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsakerhet@jonkoping.se",
+    "securitytxt_url": "https://www.jonkoping.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jonkoping.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-jordbruksverket",
+    "name": "Jordbruksverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://jordbruksverket.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@jordbruksverket.se",
+    "securitytxt_url": "https://jordbruksverket.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jordbruksverket.se",
+      "sjv.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -425,6 +1792,84 @@
     "notes": {
       "en": "Active security policy inviting reports on Kalender services and apps, with research rules using own accounts and test data and reporting by email.",
       "id": "Kebijakan keamanan aktif yang mengundang laporan tentang layanan dan aplikasi Kalender, dengan aturan riset memakai akun dan data uji sendiri serta pelaporan melalui email."
+    }
+  },
+  {
+    "id": "se-kalmar-kommun",
+    "name": "Kalmar kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://kalmar.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "noc@kalmar.se",
+    "securitytxt_url": "https://kalmar.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kalmar.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-karlshamns-kommun",
+    "name": "Karlshamns kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.karlshamn.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@karlshamn.se",
+    "securitytxt_url": "https://www.karlshamn.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "karlshamn.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Karlshamns kommun; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Karlshamns kommun; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -506,6 +1951,45 @@
     }
   },
   {
+    "id": "se-karolinska-institutet",
+    "name": "Karolinska Institutet",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.ki.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@ki.se",
+    "securitytxt_url": "https://ki.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ki.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-klarna",
     "name": "Klarna",
     "country_code": "SE",
@@ -545,6 +2029,202 @@
     }
   },
   {
+    "id": "se-konjunkturinstitutet",
+    "name": "Konjunkturinstitutet",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.konj.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@konj.se",
+    "securitytxt_url": "https://www.konj.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "konj.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-konkurrensverket",
+    "name": "Konkurrensverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.konkurrensverket.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "postmaster@kkv.se",
+    "securitytxt_url": "https://www.konkurrensverket.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "konkurrensverket.se",
+      "kkv.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-konsumentverket",
+    "name": "Konsumentverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.konsumentverket.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webbutveckling@konsumentverket.se",
+    "securitytxt_url": "https://www.konsumentverket.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hallakonsument.se",
+      "konsumentverket.se",
+      "konsumenteuropa.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-kopings-kommun",
+    "name": "Köpings kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://koping.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sakerhetsavdelningen@koping.se",
+    "securitytxt_url": "https://koping.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "koping.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Köpings kommun; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Köpings kommun; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-kronofogden",
+    "name": "Kronofogden",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.kronofogden.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sakerhet@kronofogden.se",
+    "securitytxt_url": "https://kronofogden.se/.well-known/security.txt",
+    "pgp_key_url": "https://kronofogden.se/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "kronofogden.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-kth-royal-institute-of-technology",
     "name": "KTH Royal Institute of Technology",
     "country_code": "SE",
@@ -581,6 +2261,84 @@
     "notes": {
       "en": "no recognition promised; passive-findings channel; security.txt contact abuse@kth.se (expires 31 Dec 2026)",
       "id": "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)"
+    }
+  },
+  {
+    "id": "se-kungahuset",
+    "name": "Kungahuset",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.kungahuset.se/",
+    "policy_url": null,
+    "contact_url": "https://www.kungahuset.se/kontakt",
+    "contact_email": null,
+    "securitytxt_url": "https://www.kungahuset.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kungahuset.se",
+      "royalcourt.se"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-kustbevakningen",
+    "name": "Kustbevakningen",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.kustbevakningen.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "registrator@kustbevakningen.se",
+    "securitytxt_url": "https://kustbevakningen.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kustbevakningen.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -626,6 +2384,237 @@
     }
   },
   {
+    "id": "se-lantmateriet",
+    "name": "Lantmäteriet",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.lantmateriet.se/",
+    "policy_url": null,
+    "contact_url": "https://www.lantmateriet.se/security/vulnerability-form",
+    "contact_email": null,
+    "securitytxt_url": "https://www.lantmateriet.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lantmateriet.se"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-lidkopings-kommun",
+    "name": "Lidköpings kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://lidkoping.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://lidkoping.se/download/18.58c0c4d6185e79b2bbdac65/1793691405917/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lidkoping.se"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-linkopings-kommun",
+    "name": "Linköpings kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.linkoping.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "gustav.lindh@linkoping.se",
+    "securitytxt_url": "https://www.linkoping.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "linkoping.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-linkopings-universitet",
+    "name": "Linköpings universitet",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://liu.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec@liu.se",
+    "securitytxt_url": "https://liu.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "liu.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-ljusdals-kommun",
+    "name": "Ljusdals kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.ljusdal.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webbansvarig@ljusdal.se",
+    "securitytxt_url": "https://www.ljusdal.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ljusdal.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Ljusdals kommun; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Ljusdals kommun; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-lulea-kommun",
+    "name": "Luleå kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.lulea.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kommunikation@lulea.se",
+    "securitytxt_url": "https://www.lulea.se/download/18.25ec393f186785abd1e9156/1716187145212/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lulea.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-lund-university",
     "name": "Lund University",
     "country_code": "SE",
@@ -665,6 +2654,278 @@
     }
   },
   {
+    "id": "se-malardalens-universitet",
+    "name": "Mälardalens universitet",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.mdu.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@mdu.se",
+    "securitytxt_url": "https://www.mdu.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mdh.se",
+      "mdu.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-malarenergi",
+    "name": "Mälarenergi",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.malarenergi.se/om-webbplatsen/digital-security/",
+    "policy_url": "https://www.malarenergi.se/om-webbplatsen/digital-security/",
+    "contact_url": null,
+    "contact_email": "security@malarenergi.se",
+    "securitytxt_url": "https://www.malarenergi.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "malarenergi.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Anyone acting in good faith and in accordance with this policy will not be subject to legal action by us in relation to their report.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-malmo-opera",
+    "name": "Malmö Opera",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.malmoopera.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@malmoopera.se",
+    "securitytxt_url": "https://www.malmoopera.se/security.txt",
+    "pgp_key_url": "https://www.malmoopera.se/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "malmoopera.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Malmö Opera; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Malmö Opera; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-malmo-stad",
+    "name": "Malmö stad",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://malmo.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@malmo.se",
+    "securitytxt_url": "https://malmo.se/download/18.cc49022193d3c46067166bf/1741699498090/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "malmo.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-malmo-universitet",
+    "name": "Malmö universitet",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://mau.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@mau.se",
+    "securitytxt_url": "https://mau.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mau.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-mediemyndigheten",
+    "name": "Mediemyndigheten",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://mediemyndigheten.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "registratur@mediemyndigheten.se",
+    "securitytxt_url": "https://mediemyndigheten.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mediemyndigheten.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Mediemyndigheten; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Mediemyndigheten; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-migrationsverket",
+    "name": "Migrationsverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.migrationsverket.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-soc@migrationsverket.se",
+    "securitytxt_url": "https://www.migrationsverket.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "migrationsverket.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-min-stora-dag",
     "name": "Min Stora Dag",
     "country_code": "SE",
@@ -699,6 +2960,237 @@
     "notes": {
       "en": "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.",
       "id": "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
+    }
+  },
+  {
+    "id": "se-mittuniversitetet",
+    "name": "Mittuniversitetet",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.miun.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webb@miun.se",
+    "securitytxt_url": "https://www.miun.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "miun.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Mittuniversitetet; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Mittuniversitetet; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-mucf",
+    "name": "MUCF",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.mucf.se/",
+    "policy_url": null,
+    "contact_url": "https://www.mucf.se/om-oss/kontakta-oss",
+    "contact_email": null,
+    "securitytxt_url": "https://www.mucf.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mucf.se"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for MUCF; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk MUCF; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-myndigheten-for-civilt-forsvar",
+    "name": "Myndigheten för civilt försvar",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.mcf.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@mcf.se",
+    "securitytxt_url": "https://www.mcf.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mcf.se",
+      "msb.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-nacka-kommun",
+    "name": "Nacka kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.nacka.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@nacka.se",
+    "securitytxt_url": "https://www.nacka.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nacka.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-nassjo-kommun",
+    "name": "Nässjö kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.nassjo.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@hoglandet.se",
+    "securitytxt_url": "https://nassjo.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nassjo.se",
+      "hoglandet.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-ncsc",
+    "name": "NCSC",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.ncsc.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@msb.se",
+    "securitytxt_url": "https://www.ncsc.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.se",
+      "msb.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -782,6 +3274,84 @@
     }
   },
   {
+    "id": "se-orebro-universitet",
+    "name": "Örebro universitet",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.oru.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informationssakerhetsrad@oru.se",
+    "securitytxt_url": "https://www.oru.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oru.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-ornskoldsviks-kommun",
+    "name": "Örnsköldsviks kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.ornskoldsvik.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@ornskoldsvik.se",
+    "securitytxt_url": "https://www.ornskoldsvik.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ornskoldsvik.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-partille-kommun",
     "name": "Partille kommun",
     "country_code": "SE",
@@ -817,6 +3387,240 @@
     "notes": {
       "en": "",
       "id": ""
+    }
+  },
+  {
+    "id": "se-pensionsmyndigheten",
+    "name": "Pensionsmyndigheten",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.pensionsmyndigheten.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tf-internet@pensionsmyndigheten.se",
+    "securitytxt_url": "https://pensionsmyndigheten.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pensionsmyndigheten.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Pensionsmyndigheten; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Pensionsmyndigheten; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-plikt-och-provningsverket",
+    "name": "Plikt- och prövningsverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.pliktverket.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@pliktverket.se",
+    "securitytxt_url": "https://pliktverket.se/.well-known/security.txt",
+    "pgp_key_url": "https://www.pliktverket.se/.well-known/encryption.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "pliktverket.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-polisen",
+    "name": "Polisen",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://polisen.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@polisen.se",
+    "securitytxt_url": "https://polisen.se/.well-known/security.txt",
+    "pgp_key_url": "https://polisen.se/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "polisen.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-pts",
+    "name": "Post- och telestyrelsen",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://pts.se/",
+    "policy_url": null,
+    "contact_url": "https://pts.se/kontakt/",
+    "contact_email": null,
+    "securitytxt_url": "https://pts.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pts.se"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Post- och telestyrelsen; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Post- och telestyrelsen; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-rattsmedicinalverket",
+    "name": "Rättsmedicinalverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.rmv.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@rmv.se",
+    "securitytxt_url": "https://www.rmv.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rmv.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-regeringskansliet",
+    "name": "Regeringskansliet",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.government.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "rk.externwebb.forvaltning@regeringskansliet.se",
+    "securitytxt_url": "https://government.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "government.se",
+      "regeringen.se",
+      "regeringskansliet.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1172,6 +3976,84 @@
     }
   },
   {
+    "id": "se-region-vasternorrland",
+    "name": "Region Västernorrland",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.rvn.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tillganglighet@rvn.se",
+    "securitytxt_url": "https://www.rvn.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rvn.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Region Västernorrland; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Region Västernorrland; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-riksgalden",
+    "name": "Riksgälden",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.riksgalden.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sec@riksgalden.se",
+    "securitytxt_url": "https://riksgalden.se/.well-known/security.txt",
+    "pgp_key_url": "https://meta.riksgalden.se/it-sec-2024.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "riksgalden.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Riksgälden; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Riksgälden; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-sambla-group",
     "name": "Sambla Group",
     "country_code": "SE",
@@ -1248,6 +4130,123 @@
     }
   },
   {
+    "id": "se-scilifelab",
+    "name": "SciLifeLab",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.scilifelab.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@scilifelab.se",
+    "securitytxt_url": "https://www.scilifelab.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "scilifelab.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-sfv",
+    "name": "SFV",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.sfv.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@sfv.se",
+    "securitytxt_url": "https://www.sfv.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sfv.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-sida",
+    "name": "Sida",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.sida.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@sida.se",
+    "securitytxt_url": "https://sida.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "openaid.se",
+      "sida.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-skandia",
     "name": "Skandia",
     "country_code": "SE",
@@ -1283,6 +4282,84 @@
     "notes": {
       "en": "Active responsible disclosure program for Skandia domains, encouraging security community reports by email within stated rules of engagement.",
       "id": "Program responsible disclosure aktif untuk domain Skandia, mengundang laporan komunitas keamanan melalui email dalam aturan keterlibatan yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-skara-kommun",
+    "name": "Skara kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://skara.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "maria.roland-lind@skara.se",
+    "securitytxt_url": "https://skara.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skara.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Skara kommun; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Skara kommun; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-skatteverket",
+    "name": "Skatteverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.skatteverket.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@skatteverket.se",
+    "securitytxt_url": "https://www.skatteverket.se/.well-known/security.txt",
+    "pgp_key_url": "https://skatteverket.se/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "skatteverket.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1322,6 +4399,124 @@
     "notes": {
       "en": "",
       "id": ""
+    }
+  },
+  {
+    "id": "se-slu",
+    "name": "SLU",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.slu.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webbredaktionen@slu.se",
+    "securitytxt_url": "https://www.slu.se/.well-known/security.txt",
+    "pgp_key_url": "https://www.slu.se/SecurityPubKeyPGP.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "slu.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for SLU; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk SLU; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-soderkopings-kommun",
+    "name": "Söderköpings kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.soderkoping.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kommun@soderkoping.se",
+    "securitytxt_url": "https://soderkoping.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "soderkoping.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-sodersjukhuset",
+    "name": "Södersjukhuset",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.sodersjukhuset.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "externwebb@regionstockholm.se",
+    "securitytxt_url": "https://www.sodersjukhuset.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sodersjukhuset.se",
+      "regionstockholm.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1442,6 +4637,125 @@
     }
   },
   {
+    "id": "se-spelinspektionen",
+    "name": "Spelinspektionen",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://spelpaus.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "registrator@spelinspektionen.se",
+    "securitytxt_url": "https://spelpaus.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "spelpaus.se",
+      "spelinspektionen.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Spelinspektionen; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Spelinspektionen; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-statistikmyndigheten-scb",
+    "name": "Statistikmyndigheten SCB",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.scb.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@scb.se",
+    "securitytxt_url": "https://www.scb.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "scb.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-stockholm-business-region",
+    "name": "Stockholm Business Region",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.stockholmbusinessregion.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "business@stockholm.se",
+    "securitytxt_url": "https://www.stockholmbusinessregion.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stockholmbusinessregion.se",
+      "visitstockholm.se",
+      "stockholm.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-sunne-kommun",
     "name": "Sunne kommun",
     "country_code": "SE",
@@ -1481,6 +4795,46 @@
     }
   },
   {
+    "id": "se-svenljunga-kommun",
+    "name": "Svenljunga kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.svenljunga.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@svlj.net",
+    "securitytxt_url": "https://www.svenljunga.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "svenljunga.se",
+      "svlj.net"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-svensk-exportkredit-sek",
     "name": "Svensk Exportkredit (SEK)",
     "country_code": "SE",
@@ -1517,6 +4871,86 @@
     "notes": {
       "en": "Active vulnerability disclosure policy inviting good-faith research within scope; report via the published channel.",
       "id": "Kebijakan pengungkapan kerentanan aktif yang mengundang riset beritikad baik dalam cakupan; laporkan melalui saluran yang diterbitkan."
+    }
+  },
+  {
+    "id": "se-sveriges-domstolar",
+    "name": "Sveriges Domstolar",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.domstol.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dom.se",
+    "securitytxt_url": "https://www.domstol.se/.well-known/security.txt",
+    "pgp_key_url": "https://www.domstol.se/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "domstol.se",
+      "hogstadomstolen.se",
+      "dom.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-sveriges-riksdag",
+    "name": "Sveriges riksdag",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.riksdagen.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informationssakerhet@riksdagen.se",
+    "securitytxt_url": "https://www.riksdagen.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "riksdagen.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1595,6 +5029,122 @@
     "notes": {
       "en": "Active public bug bounty program via the Telenor vulnerability disclosure portal, with rewards for critical findings and a hall of fame.",
       "id": "Program bug bounty publik aktif melalui portal disclosure kerentanan Telenor, dengan reward untuk temuan kritis dan hall of fame."
+    }
+  },
+  {
+    "id": "se-trafikanalys",
+    "name": "Trafikanalys",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.trafa.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "trafa@trafa.se",
+    "securitytxt_url": "https://www.trafa.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trafa.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Trafikanalys; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Trafikanalys; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-trafikverket",
+    "name": "Trafikverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.trafikverket.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@trafikverket.se",
+    "securitytxt_url": "https://www.trafikverket.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trafikverket.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-transportstyrelsen",
+    "name": "Transportstyrelsen",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.transportstyrelsen.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@transportstyrelsen.se",
+    "securitytxt_url": "https://transportstyrelsen.se/.well-known/security.txt",
+    "pgp_key_url": "https://transportstyrelsen.se/openpgp-pubkey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "transportstyrelsen.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1715,6 +5265,124 @@
     }
   },
   {
+    "id": "se-uddevalla-kommun",
+    "name": "Uddevalla kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.uddevalla.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@uddevalla.se",
+    "securitytxt_url": "https://www.uddevalla.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uddevalla.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-umea-universitet",
+    "name": "Umeå universitet",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.umu.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@umu.se",
+    "securitytxt_url": "https://www.umu.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "umu.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Umeå universitet; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Umeå universitet; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-universitets-och-hogskoleradet",
+    "name": "Universitets- och högskolerådet",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.antagning.se/se/start",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "uhr.produktionssamordning@uhr.se",
+    "securitytxt_url": "https://antagning.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "antagning.se",
+      "universityadmissions.se",
+      "uhr.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "category": "university",
     "channels": [
       "email",
@@ -1754,6 +5422,163 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "se-valmyndigheten",
+    "name": "Valmyndigheten",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.val.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sakerhet@val.se",
+    "securitytxt_url": "https://www.val.se/.well-known/security.txt",
+    "pgp_key_url": "https://val.se/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "val.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-vara-kommun",
+    "name": "Vara kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.vara.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "servicedesk@goliskait.se",
+    "securitytxt_url": "https://vara.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vara.se",
+      "goliskait.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-vasterviks-kommun",
+    "name": "Västerviks kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.vastervik.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kommun@vastervik.se",
+    "securitytxt_url": "https://www.vastervik.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vastervik.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "se-vasttrafik",
+    "name": "Västtrafik",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.vasttrafik.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsak@vasttrafik.se",
+    "securitytxt_url": "https://www.vasttrafik.se/.well-known/security.txt",
+    "pgp_key_url": "https://www.vasttrafik.se/.well-known/pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "vasttrafik.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-vattenfall",
     "name": "Vattenfall",
     "country_code": "SE",
@@ -1789,6 +5614,45 @@
     "notes": {
       "en": "discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form",
       "id": "apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter"
+    }
+  },
+  {
+    "id": "se-yrkeshogskolan",
+    "name": "Yrkeshögskolan",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.yrkeshogskolan.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@myh.se",
+    "securitytxt_url": "https://www.yrkeshogskolan.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "yrkeshogskolan.se",
+      "myh.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   }
 ]
