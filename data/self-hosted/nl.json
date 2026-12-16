@@ -1,5 +1,83 @@
 [
   {
+    "id": "nl-013-poppodium-tilburg",
+    "name": "013 Poppodium Tilburg",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.013.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@013.nl",
+    "securitytxt_url": "https://www.013.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "013.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-123inkt",
+    "name": "123inkt",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://123inkt.nl/",
+    "policy_url": "https://www.123inkt.nl/page/responsible_disclosure.html",
+    "contact_url": "https://www.123inkt.nl/action/contact.html",
+    "contact_email": "security@123inkt.nl",
+    "securitytxt_url": "https://www.123inkt.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.123inkt.nl/.well-known/CAAFE123BC541428BB0C5BE37B8F64C96C9BCAAD.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "123inkt.nl"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-abn-amro",
     "name": "Abn Amro",
     "country_code": "NL",
@@ -71,6 +149,45 @@
     "notes": {
       "en": "Dutch insurance group with a responsible disclosure page.",
       "id": "Grup asuransi Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "nl-aedes",
+    "name": "Aedes",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://aedes.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "website@aedes.nl",
+    "securitytxt_url": "https://aedes.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aedes.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -277,6 +394,37 @@
     }
   },
   {
+    "id": "nl-ajax",
+    "name": "AFC Ajax",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ajax.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "unknown"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "it-security@ajax.nl",
+    "securitytxt_url": "https://www.ajax.nl/.well-known/security.txt",
+    "domains": [
+      "ajax.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-algemene-rekenkamer",
     "name": "Algemene Rekenkamer",
     "country_code": "NL",
@@ -393,6 +541,45 @@
     }
   },
   {
+    "id": "nl-allianz",
+    "name": "Allianz",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.allianz.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "information.security@allianz.nl",
+    "securitytxt_url": "https://allianz.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "allianz.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "category": "subnational_government",
     "channels": [
       "email",
@@ -432,6 +619,84 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "nl-alzheimer-nederland",
+    "name": "Alzheimer Nederland",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.alzheimer-nederland.nl/responsible-disclosure",
+    "policy_url": "https://www.alzheimer-nederland.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@alzheimer-nederland.nl",
+    "securitytxt_url": "https://www.alzheimer-nederland.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alzheimer-nederland.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-amnesty-international",
+    "name": "Amnesty International",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.amnesty.nl/",
+    "policy_url": null,
+    "contact_url": "https://www.amnesty.nl/contact",
+    "contact_email": null,
+    "securitytxt_url": "https://www.amnesty.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "amnesty.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-amsterdam",
     "name": "Amsterdam",
     "country_code": "NL",
@@ -466,6 +731,48 @@
     "notes": {
       "en": "IBD Hall of Fame; first reply ≤5 workdays",
       "id": "Hall of Fame IBD; balasan pertama ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "nl-amsterdam-umc",
+    "name": "Amsterdam UMC",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.amsterdamumc.org/en/responsible-disclosure",
+    "policy_url": "https://www.amsterdamumc.org/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "rd-cert@amc.nl",
+    "securitytxt_url": "https://www.amsterdamumc.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.amsterdamumc.nl/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "amsterdamumc.nl",
+      "amsterdamumc.org",
+      "amc.nl",
+      "vumc.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have adhered to the rules below, we will not instigate any legal proceedings against you concerning your notification.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
     }
   },
   {
@@ -505,6 +812,117 @@
     "notes": {
       "en": "Open to international researchers. official CVD page: reports via a Zerocopter form; response ≤5 days; gift-card rewards; Hall of Fame with 9 names including researchers from India and Nepal; foreign eligibility proven in practice. No explicit anti-prosecution commitment (confidential handling only); confirm terms before active testing",
       "id": "Terbuka untuk peneliti internasional. halaman CVD resmi: laporan via formulir Zerocopter; respons ≤5 hari; reward gift card; Hall of Fame 9 nama termasuk peneliti India & Nepal; kelayakan asing terbukti dalam praktik. Tanpa komitmen anti-tuntutan eksplisit (hanya kerahasiaan penanganan); konfirmasi syarat sebelum uji aktif"
+    }
+  },
+  {
+    "id": "nl-antagonist",
+    "name": "Antagonist",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.antagonist.nl/security/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.antagonist.nl/security/",
+    "contact_email": "security@antagonist.nl",
+    "securitytxt_url": "https://www.antagonist.nl/.well-known/security.txt",
+    "domains": [
+      "antagonist.nl"
+    ],
+    "safe_harbor_evidence": "Heb je aan bovenstaande voorwaarden voldaan, dan zullen wij uiteraard geen juridische stappen tegen je ondernemen betreffende de melding.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
+    "id": "nl-anthura",
+    "name": "Anthura",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://anthura.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@anthura.nl",
+    "securitytxt_url": "https://anthura.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "anthura.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-anwb",
+    "name": "ANWB",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.anwb.nl/meldpunt-kwetsbaarheden",
+    "policy_url": "https://www.anwb.nl/meldpunt-kwetsbaarheden",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure@anwb.nl",
+    "securitytxt_url": "https://anwb.nl/.well-known/security.txt",
+    "pgp_key_url": "https://anwb.nl/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "anwb.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
     }
   },
   {
@@ -622,6 +1040,44 @@
     }
   },
   {
+    "id": "nl-architectenweb",
+    "name": "Architectenweb",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://architectenweb.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tech@architectenweb.nl",
+    "securitytxt_url": "https://architectenweb.nl/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "architectenweb.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "category": "subnational_government",
     "channels": [
       "email",
@@ -694,6 +1150,45 @@
     }
   },
   {
+    "id": "nl-artis",
+    "name": "ARTIS",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.artis.nl/nl",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@artis.nl",
+    "securitytxt_url": "https://www.artis.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "artis.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-asn-bank",
     "name": "ASN Bank",
     "country_code": "NL",
@@ -728,6 +1223,116 @@
     "notes": {
       "en": "Dutch retail bank (part of de Volksbank) with a vulnerability disclosure page.",
       "id": "Bank ritel Belanda (bagian dari de Volksbank) dengan halaman pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "nl-asr",
+    "name": "a.s.r.",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.asrnederland.nl/meldpunt-digitale-kwetsbaarheden",
+    "policy_url": "https://www.asrnederland.nl/meldpunt-digitale-kwetsbaarheden",
+    "contact_url": null,
+    "contact_email": "veiliginternetten@asr.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "asr.nl",
+      "asrnederland.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via published contact; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui kontak yang diterbitkan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-asterict",
+    "name": "Asterict",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.asterict.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tech@tabs-spaces.nl",
+    "securitytxt_url": "https://www.asterict.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "asterict.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-at5",
+    "name": "AT5",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.at5.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@at5.nl",
+    "securitytxt_url": "https://www.at5.nl/.well-known/security.txt",
+    "domains": [
+      "at5.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -928,6 +1533,124 @@
     }
   },
   {
+    "id": "nl-bdo-netherlands",
+    "name": "BDO Netherlands",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bdo.nl/en-gb/about/quality#2",
+    "policy_url": "https://www.bdo.nl/en-gb/about/quality#2",
+    "contact_url": null,
+    "contact_email": "cvd@bdo.nl",
+    "securitytxt_url": "https://www.bdo.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bdo.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
+    "id": "nl-belsimpel",
+    "name": "Belsimpel",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.belsimpel.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@gomibogroup.com",
+    "securitytxt_url": "https://www.belsimpel.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "belsimpel.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-berenschot",
+    "name": "Berenschot",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.berenschot.nl/contact/cvd-melding",
+    "policy_url": "https://www.berenschot.nl/contact/cvd-melding",
+    "contact_url": "https://www.berenschot.nl/contact/cvd-melding",
+    "contact_email": "security-alerts@berenschot.nl",
+    "securitytxt_url": "https://www.berenschot.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "berenschot.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als u zich aan bovenstaande voorwaarden heeft gehouden zullen wij geen juridische stappen tegen u ondernemen betreﬀende de melding",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": "Reward for a previously unknown security problem; size depends on severity and report quality.",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
     "id": "nl-beverwijk",
     "name": "Beverwijk",
     "country_code": "NL",
@@ -1083,6 +1806,47 @@
     }
   },
   {
+    "id": "nl-bigspark",
+    "name": "BigSpark",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.androidworld.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bigspark.com",
+    "securitytxt_url": "https://androidworld.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "androidworld.nl",
+      "androidplanet.nl",
+      "iphoned.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-bij12",
     "name": "BIJ12",
     "country_code": "NL",
@@ -1119,6 +1883,45 @@
     "notes": {
       "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
       "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-bit",
+    "name": "BIT",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bit.nl/en/about-bit/terms-and-policies/responsible-disclosure/",
+    "policy_url": "https://www.bit.nl/en/about-bit/terms-and-policies/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "cert@bit.nl",
+    "securitytxt_url": "https://bit.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.bit.nl/app/uploads/2026/08/pgp_cert_bit_nl.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bit.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with the above conditions, we will not take any legal action against you as the result of the report.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
     }
   },
   {
@@ -1537,6 +2340,84 @@
     }
   },
   {
+    "id": "nl-casinonieuws",
+    "name": "CasinoNieuws",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://casinonieuws.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@casinonieuws.nl",
+    "securitytxt_url": "https://www.casinonieuws.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "casinonieuws.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-catharina-ziekenhuis",
+    "name": "Catharina Ziekenhuis",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.catharinaziekenhuis.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cvd@z-cert.nl",
+    "securitytxt_url": "https://www.catharinaziekenhuis.nl/security.txt",
+    "pgp_key_url": "https://www.z-cert.nl/pgp-key-z-cert.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "catharinaziekenhuis.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-centric",
     "name": "Centric",
     "country_code": "NL",
@@ -1610,6 +2491,42 @@
     "notes": {
       "en": "official CVD policy of the Dutch water-sector CERT: explicit safe harbor (no police report for rule-compliant reports); ack ≤3 workdays, substantive response ≤30 workdays; ranked Hall of Fame for the whole water sector (21 waterschappen) at https://www.cert-wm.nl/coordinated-vulnerability-disclosure-cvd-hall-of-fame; tiered rewards (thanks → gift), money only for major vulnerabilities affecting the whole domain",
       "id": "kebijakan CVD resmi CERT sektor air Belanda: safe harbor eksplisit (tidak ada laporan polisi untuk laporan yang patuh aturan); ack ≤3 hari kerja, respons substantif ≤30 hari kerja; Hall of Fame berperingkat sektor air (21 waterschappen) di https://www.cert-wm.nl/coordinated-vulnerability-disclosure-cvd-hall-of-fame; reward bertingkat (terima kasih → gift), uang hanya untuk kerentanan besar berdampak seluruh domain"
+    }
+  },
+  {
+    "id": "nl-cito",
+    "name": "Cito",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cito.nl/over-cito/contact/responsible-disclosure/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "token",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://cito.nl/over-cito/contact/responsible-disclosure/",
+    "contact_email": "responsible-disclosure@cito.nl",
+    "securitytxt_url": "https://cito.nl/.well-known/security.txt",
+    "domains": [
+      "cito.nl"
+    ],
+    "safe_harbor_evidence": "Als je je aan bovenstaande voorwaarden hebt gehouden zullen wij in principe geen juridische stappen tegen je ondernemen betreffende de melding.",
+    "reward_details": "Reward for previously unknown problems; in principle no financial compensation.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
     }
   },
   {
@@ -1879,6 +2796,45 @@
     }
   },
   {
+    "id": "nl-commercive",
+    "name": "Commercive",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://commercive.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@commercive.nl",
+    "securitytxt_url": "https://commercive.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "commercive.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-conclusion",
     "name": "Conclusion",
     "country_code": "NL",
@@ -1913,6 +2869,77 @@
     "notes": {
       "en": "Dutch IT consultancy with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Konsultan TI Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "nl-coolblue",
+    "name": "Coolblue",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.coolblue.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@coolblue.nl",
+    "securitytxt_url": "https://www.coolblue.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coolblue.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-corendon",
+    "name": "Corendon",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.corendon.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "vulnerability@corendon.nl",
+    "securitytxt_url": "https://www.corendon.nl/.well-known/security.txt",
+    "domains": [
+      "corendon.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1953,6 +2980,47 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
       "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-creds",
+    "name": "CREDS",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://creds.nl/en/responsible-disclosure/",
+    "policy_url": "https://creds.nl/en/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@creds.nl",
+    "securitytxt_url": "https://creds.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "creds.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": "Minimum reward is a EUR 50 gift certificate for a previously unknown security problem.",
+    "languages": [
+      "EN",
+      "NL",
+      "DE",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
     }
   },
   {
@@ -2031,6 +3099,46 @@
     }
   },
   {
+    "id": "nl-d-reizen",
+    "name": "D-reizen",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.d-reizen.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@prijsvrij.nl",
+    "securitytxt_url": "https://d-reizen.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "d-reizen.nl",
+      "prijsvrij.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-d66",
     "name": "D66",
     "country_code": "NL",
@@ -2068,6 +3176,193 @@
     }
   },
   {
+    "id": "nl-dagjeweg",
+    "name": "DagjeWeg.nl",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dagjeweg.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dagjeweg.nl",
+    "securitytxt_url": "https://www.dagjeweg.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dagjeweg.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-das",
+    "name": "DAS",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.das.nl/kwetsbaarheid-melden",
+    "policy_url": "https://www.das.nl/kwetsbaarheid-melden",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure@das.nl",
+    "securitytxt_url": "https://www.das.nl/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "das.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Voldoe je bij je melding aan deze voorwaarden? Dan verbindt DAS geen juridische consequenties aan de melding.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
+    "id": "nl-datarotonde",
+    "name": "Datarotonde",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://datarotonde.nl/responsible-disclosure/",
+    "policy_url": "https://datarotonde.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@datarotonde.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "datarotonde.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via published contact; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui kontak yang diterbitkan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-dds",
+    "name": "DDS",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://dds.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@dds.nl",
+    "securitytxt_url": "https://www.dds.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.dds.nl/pgp/",
+    "domains": [
+      "dds.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-de-correspondent",
+    "name": "De Correspondent",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://decorrespondent.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@decorrespondent.nl",
+    "securitytxt_url": "https://decorrespondent.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "decorrespondent.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-de-fryske-marren",
     "name": "De Fryske Marren",
     "country_code": "NL",
@@ -2102,6 +3397,45 @@
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 7 days",
       "id": "halaman responsible disclosure resmi; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 7 hari"
+    }
+  },
+  {
+    "id": "nl-de-hypotheker",
+    "name": "De Hypotheker",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hypotheker.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@hypotheker.nl",
+    "securitytxt_url": "https://www.hypotheker.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.hypotheker.nl/bedankt-voor-het-melden/",
+    "domains": [
+      "hypotheker.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2218,6 +3552,39 @@
     }
   },
   {
+    "id": "nl-deltares",
+    "name": "Deltares",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.deltares.nl/",
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "csirt@deltares.nl",
+    "securitytxt_url": "https://deltares.nl/.well-known/security.txt",
+    "domains": [
+      "deltares.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-denederlandschebank",
     "name": "DeNederlandscheBank",
     "country_code": "NL",
@@ -2252,6 +3619,44 @@
     "notes": {
       "en": "Dutch central bank with a responsible disclosure policy.",
       "id": "Bank sentral Belanda dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "nl-diabetes-fonds",
+    "name": "Diabetes Fonds",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.diabetesfonds.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@diabetesfonds.nl",
+    "securitytxt_url": "https://www.diabetesfonds.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "diabetesfonds.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2459,6 +3864,44 @@
     }
   },
   {
+    "id": "nl-doornroosje",
+    "name": "Doornroosje",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://doornroosje.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@doornroosje.nl",
+    "securitytxt_url": "https://doornroosje.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "doornroosje.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-drenthe-province",
     "name": "Drenthe Province",
     "country_code": "NL",
@@ -2493,6 +3936,77 @@
     "notes": {
       "en": "Passive reporting channel: the province asks reporters not to search further at the slightest suspicion of a weakness (\"bij het geringste vermoeden niet verder te zoeken\") and to report incidental findings via the general contact form or anonymously via NCSC. Its legal sentence is defective as published (it states legal consequences will in principle attach to a report), so no safe harbor is recorded; do not test. A fitting token of appreciation may be offered.",
       "id": "Kanal pelaporan pasif: provinsi meminta pelapor tidak mencari lebih jauh pada kecurigaan sekecil apa pun (\"bij het geringste vermoeden niet verder te zoeken\") dan melaporkan temuan insidental lewat formulir kontak umum atau secara anonim via NCSC. Kalimat hukumnya cacat sebagaimana diterbitkan (menyatakan konsekuensi hukum pada prinsipnya akan melekat pada laporan), sehingga tidak ada safe harbor yang dicatat; jangan melakukan pengujian. Tanda terima kasih yang layak dapat diberikan."
+    }
+  },
+  {
+    "id": "nl-dsw-zorgverzekeraar",
+    "name": "DSW Zorgverzekeraar",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dsw.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "informatiebeveiligingsfunctionaris@dsw.nl",
+    "securitytxt_url": "https://www.dsw.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.dsw.nl/pgp-key.txt",
+    "domains": [
+      "dsw.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-easyhosting",
+    "name": "Easyhosting",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://easyhosting.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@easyhosting.nl",
+    "securitytxt_url": "https://easyhosting.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "easyhosting.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2612,6 +4126,39 @@
     }
   },
   {
+    "id": "nl-encyclo",
+    "name": "Encyclo",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.encyclo.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@infrapod.nl",
+    "securitytxt_url": "https://encyclo.nl/.well-known/security.txt",
+    "domains": [
+      "encyclo.nl",
+      "mijnwoordenboek.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-eneco-group",
     "name": "Eneco Group",
     "country_code": "NL",
@@ -2649,6 +4196,45 @@
     }
   },
   {
+    "id": "nl-enexis-netbeheer",
+    "name": "Enexis Netbeheer",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.enexis.nl/",
+    "policy_url": null,
+    "contact_url": "https://www.enexis.nl/service-en-contact/beveiligingslek-melden",
+    "contact_email": null,
+    "securitytxt_url": "https://www.enexis.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.enexis.nl/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "enexis.nl"
+    ],
+    "channels": [
+      "security_txt",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt and the published report form; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt dan formulir laporan resmi; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-enschede",
     "name": "Enschede",
     "country_code": "NL",
@@ -2683,6 +4269,45 @@
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 3 days",
       "id": "halaman responsible disclosure resmi; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-eo",
+    "name": "EO",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.eo.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "studiodigitaal@eo.nl",
+    "securitytxt_url": "https://www.eo.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eo.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2763,6 +4388,118 @@
     }
   },
   {
+    "id": "nl-erdee-media-groep",
+    "name": "Erdee Media Groep",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://service.erdee.nl/security/responsible-disclosure-policy",
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://service.erdee.nl/security/responsible-disclosure-policy",
+    "contact_url": "https://service.erdee.nl/security/responsible-disclosure-form",
+    "contact_email": "security-alert@erdee.nl",
+    "securitytxt_url": "https://www.rd.nl/.well-known/security.txt",
+    "domains": [
+      "refdag.nl",
+      "rd.nl",
+      "erdee.nl"
+    ],
+    "safe_harbor_evidence": "Als u zich aan bovenstaande voorwaarden heeft gehouden zullen wij geen juridische stappen tegen u ondernemen betreffende de melding",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
+    "id": "nl-fd-mediagroep",
+    "name": "FD Mediagroep",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://fd.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@fdmediagroep.nl",
+    "securitytxt_url": "https://fd.nl/.well-known/security.txt",
+    "domains": [
+      "fd.nl",
+      "bnr.nl",
+      "fdmediagroep.nl",
+      "fdmg.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-filmfestival-rotterdam",
+    "name": "International Film Festival Rotterdam",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.filmfestival.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "klantenservice@filmfestival.nl",
+    "securitytxt_url": "https://www.filmfestival.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "filmfestival.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-firda",
     "name": "Firda",
     "country_code": "NL",
@@ -2792,6 +4529,86 @@
     "languages": [
       "NL",
       "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-fl-media",
+    "name": "F&L Media",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.gardenersworldmagazine.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "online@fnl.nl",
+    "securitytxt_url": "https://www.gardenersworldmagazine.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gardenersworldmagazine.nl",
+      "fnl.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-fletcher-hotels",
+    "name": "Fletcher Hotels",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fletcher.nl/nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "swijnreder@fletcher.nl",
+    "securitytxt_url": "https://fletcher.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fletcher.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN",
+      "DE",
+      "FR"
     ],
     "restriction": null,
     "source": "vdp-atlas",
@@ -2836,6 +4653,45 @@
     "notes": {
       "en": "official \"Zwakke plek informatiesystemen\" page with on-page form; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 5 days",
       "id": "halaman resmi \"Zwakke plek informatiesystemen\" dengan formulir di halaman; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 5 hari"
+    }
+  },
+  {
+    "id": "nl-follow-the-money",
+    "name": "Follow the Money",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ftm.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ftm.nl",
+    "securitytxt_url": "https://www.ftm.nl/.well-known/security.txt",
+    "pgp_key_url": "https://ftm.nl/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ftm.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -3135,6 +4991,45 @@
     "notes": {
       "en": "official \"Informatiebeveiliging\" page with a Responsible Disclosure section (English: https://www.gelderland.nl/en/informatiebeveiliging); open the collapsible Responsible Disclosure section in a browser to read the reporting procedure and confirm safe-harbor wording before active testing",
       "id": "halaman resmi \"Informatiebeveiliging\" dengan bagian Responsible Disclosure (Inggris: https://www.gelderland.nl/en/informatiebeveiliging); buka bagian lipat Responsible Disclosure di browser untuk membaca prosedur pelaporan dan mengonfirmasi redaksi safe harbor sebelum uji aktif"
+    }
+  },
+  {
+    "id": "nl-geldersch-landschap-kasteelen",
+    "name": "Geldersch Landschap & Kasteelen",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.glk.nl/",
+    "policy_url": null,
+    "contact_url": "https://www.glk.nl/contact",
+    "contact_email": null,
+    "securitytxt_url": "https://glk.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "glk.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -4393,6 +6288,47 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "nl-hcc",
+    "name": "HCC",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://hcc.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@hobby.nl",
+    "securitytxt_url": "https://hcc.nl/.well-known/security.txt",
+    "pgp_key_url": "https://hobby.nl/abuseathobbynl-pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "hcc.nl",
+      "hobby.nl",
+      "hccnet.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-het-koninklijk-huis",
     "name": "Het Koninklijk Huis",
     "country_code": "NL",
@@ -4732,6 +6668,47 @@
     }
   },
   {
+    "id": "nl-hosting2go",
+    "name": "Hosting2GO",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hosting2go.nl/",
+    "policy_url": null,
+    "contact_url": "https://www.hosting2go.nl/sales-abuse",
+    "contact_email": "abuse@hosting2go.nl",
+    "securitytxt_url": "https://www.hosting2go.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.hosting2go.nl/.well-known/gpg.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "hosting2go.nl"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-htm",
     "name": "HTM",
     "country_code": "NL",
@@ -4849,6 +6826,161 @@
     }
   },
   {
+    "id": "nl-ics",
+    "name": "ICS",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.icscards.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@icscards.nl",
+    "securitytxt_url": "https://www.icscards.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "icscards.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-iculture",
+    "name": "iCulture",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.iculture.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://iculture.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iculture.nl"
+    ],
+    "channels": [
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-ideal",
+    "name": "iDEAL",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ideal.nl/coordinated-vulnerability-disclosure.html",
+    "policy_url": "https://ideal.nl/coordinated-vulnerability-disclosure.html",
+    "contact_url": null,
+    "contact_email": "CVD@betaalvereniging.nl",
+    "securitytxt_url": "https://ideal.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.ideal.nl/.well-known/pgp.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ideal.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We zullen geen juridische stappen ondernemen met betrekking tot de melding als u aan bovenstaande voorwaarden heeft voldaan.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-idfa",
+    "name": "IDFA",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.idfa.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "web-security@idfa.nl",
+    "securitytxt_url": "https://www.idfa.nl/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "idfa.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-ihc",
     "name": "IHC",
     "country_code": "NL",
@@ -4884,6 +7016,40 @@
       "en": "IHC is an Abu Dhabi investment holding company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
       "id": "IHC adalah perusahaan induk investasi di Abu Dhabi dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
     }
+  },
+  {
+    "id": "nl-iknl",
+    "name": "IKNL",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://iknl.nl/beveiligingskwetsbaarheid-melden",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://iknl.nl/beveiligingskwetsbaarheid-melden",
+    "contact_email": "security@iknl.nl",
+    "securitytxt_url": "https://iknl.nl/.well-known/security.txt",
+    "domains": [
+      "iknl.nl"
+    ],
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "safe_harbor_evidence": null
   },
   {
     "id": "nl-ilionx",
@@ -4998,6 +7164,38 @@
     "notes": {
       "en": "Dutch insurance comparison site Independer responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Halaman pengungkapan yang bertanggung jawab situs perbandingan asuransi Belanda Independer. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "nl-infinitas-learning",
+    "name": "Infinitas Learning",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.infinitaslearning.com/security-policy/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.infinitaslearning.com/security-policy/",
+    "contact_email": "security@infinitaslearning.com",
+    "securitytxt_url": "https://www.noordhoff.nl/.well-known/security.txt",
+    "domains": [
+      "noordhoff.nl"
+    ],
+    "notes": {
+      "en": "Passive reporting channel; the group security policy states active testing is not permitted without prior written authorization and offers no rewards or recognition.",
+      "id": "Saluran laporan pasif; kebijakan keamanan grup menyatakan pengujian aktif tidak diizinkan tanpa izin tertulis sebelumnya dan tidak menawarkan hadiah atau pengakuan."
     }
   },
   {
@@ -5154,6 +7352,39 @@
     }
   },
   {
+    "id": "nl-inschrijven",
+    "name": "Inschrijven.nl",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://inschrijven.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@inschrijven.nl",
+    "securitytxt_url": "https://inschrijven.nl/.well-known/security.txt",
+    "pgp_key_url": "https://inschrijven.nl/.well-known/pgp-key.txt",
+    "domains": [
+      "inschrijven.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-inspectie-gezondheidszorg-en-jeugd",
     "name": "Inspectie Gezondheidszorg en Jeugd",
     "country_code": "NL",
@@ -5274,6 +7505,46 @@
     }
   },
   {
+    "id": "nl-instituut-nederlandse-taal",
+    "name": "Instituut voor de Nederlandse Taal",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ivdnt.org/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dev@ivdnt.org",
+    "securitytxt_url": "https://ivdnt.org/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "inl.nl",
+      "ivdnt.org"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-internet-standards-platform-internet-nl",
     "name": "Internet Standards Platform (Internet.nl)",
     "country_code": "NL",
@@ -5353,6 +7624,149 @@
     }
   },
   {
+    "id": "nl-intratuin",
+    "name": "Intratuin",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.intratuin.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "feedback@intratuin.nl",
+    "securitytxt_url": "https://www.intratuin.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "intratuin.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-ivn",
+    "name": "IVN",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ivn.nl/",
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_url": "https://www.ivn.nl/contact/",
+    "securitytxt_url": "https://www.ivn.nl/.well-known/security.txt",
+    "domains": [
+      "ivn.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-jaarbeurs",
+    "name": "Jaarbeurs",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.jaarbeurs.nl/responsible-disclosure",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.jaarbeurs.nl/responsible-disclosure",
+    "contact_email": "security@jaarbeurs.nl",
+    "securitytxt_url": "https://jaarbeurs.nl/.well-known/security.txt",
+    "domains": [
+      "jaarbeurs.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-jeito",
+    "name": "Jeito",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://jeito.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@jeito.nl",
+    "securitytxt_url": "https://jeito.nl/.well-known/security.txt",
+    "pgp_key_url": "https://jeito.nl/public.pgp",
+    "hall_of_fame_url": "https://jeito.nl/hall-of-fame.html",
+    "domains": [
+      "jeito.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-jeroen-bosch-ziekenhuis",
     "name": "Jeroen Bosch Ziekenhuis",
     "country_code": "NL",
@@ -5393,6 +7807,85 @@
     }
   },
   {
+    "id": "nl-jeugdfonds-sport-cultuur",
+    "name": "Jeugdfonds Sport & Cultuur",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://jeugdfondssportencultuur.nl/",
+    "policy_url": null,
+    "contact_url": "https://jeugdfondssportencultuur.nl/contact/",
+    "contact_email": null,
+    "securitytxt_url": "https://jeugdfondssportencultuur.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jeugdfondssportencultuur.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-jouwweb",
+    "name": "JouwWeb",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.jouwweb.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@webador.com",
+    "securitytxt_url": "https://www.jouwweb.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jouwweb.nl",
+      "webador.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-justis",
     "name": "Justis",
     "country_code": "NL",
@@ -5430,6 +7923,45 @@
     "notes": {
       "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
       "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-kaartje2go",
+    "name": "Kaartje2go",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kaartje2go.nl/",
+    "policy_url": "https://www.kaartje2go.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@kaartje2go.nl",
+    "securitytxt_url": "https://www.kaartje2go.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kaartje2go.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -5552,6 +8084,44 @@
     }
   },
   {
+    "id": "nl-kanker-nl",
+    "name": "kanker.nl",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kanker.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@kanker.nl",
+    "securitytxt_url": "https://www.kanker.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kanker.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-kansspelautoriteit",
     "name": "Kansspelautoriteit",
     "country_code": "NL",
@@ -5667,6 +8237,46 @@
     "notes": {
       "en": "Dutch company Keeping (305.nl) with a security section in its terms.",
       "id": "Perusahaan Belanda Keeping (305.nl) dengan bagian keamanan dalam ketentuannya."
+    }
+  },
+  {
+    "id": "nl-kennisnet",
+    "name": "Kennisnet",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kennisnet.nl/",
+    "policy_url": null,
+    "contact_url": "https://www.kennisnet.nl/responsible-disclosure/",
+    "contact_email": null,
+    "securitytxt_url": "https://kennisnet.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.kennisnet.nl/responsible-disclosure/pgp-key/",
+    "hall_of_fame_url": null,
+    "domains": [
+      "kennisnet.nl",
+      "wikikids.nl",
+      "wikiwijs.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -5860,6 +8470,118 @@
     "notes": {
       "en": "Dutch organization KNB responsible disclosure page.",
       "id": "Halaman pengungkapan yang bertanggung jawab organisasi Belanda KNB."
+    }
+  },
+  {
+    "id": "nl-kngf-geleidehonden",
+    "name": "KNGF Geleidehonden",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kngf.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cvd@z-cert.nl",
+    "securitytxt_url": "https://www.kngf.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kngf.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-knmp",
+    "name": "KNMP",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.knmp.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@knmp.nl",
+    "securitytxt_url": "https://www.knmp.nl/.well-known/security.txt",
+    "domains": [
+      "knmp.nl",
+      "apotheek.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-knrm",
+    "name": "Koninklijke Nederlandse Redding Maatschappij (KNRM)",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.knrm.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "privacy@knrm.nl",
+    "securitytxt_url": "https://www.knrm.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "knrm.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -6325,6 +9047,45 @@
     }
   },
   {
+    "id": "nl-longfonds",
+    "name": "Longfonds",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.longfonds.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "web@longfonds.nl",
+    "securitytxt_url": "https://www.longfonds.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "longfonds.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-lumc",
     "name": "Leids Universitair Medisch Centrum (LUMC)",
     "country_code": "NL",
@@ -6362,6 +9123,84 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
       "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
+    "id": "nl-lumero",
+    "name": "Luméro",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://lumero.nl/nl/security/",
+    "policy_url": "https://lumero.nl/nl/security/",
+    "contact_url": null,
+    "contact_email": "security@lumero.nl",
+    "securitytxt_url": "https://lumero.nl/.well-known/security.txt",
+    "pgp_key_url": "https://lumero.nl/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "lumero.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als u zich aan de voorwaarden van dit beleid houdt en te goeder trouw handelt, beschouwen wij uw melding als rechtmatig en ondernemen wij geen juridische stappen tegen u naar aanleiding van uw melding.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
+    "id": "nl-maas-schilderwerken",
+    "name": "Maas Schilderwerken",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://maasschilder-limburg.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@maasschilder-limburg.nl",
+    "securitytxt_url": "https://maasschilder-limburg.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "maasschilder-limburg.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -6521,6 +9360,45 @@
     }
   },
   {
+    "id": "nl-managementboek",
+    "name": "Managementboek.nl",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.managementboek.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@managementboek.nl",
+    "securitytxt_url": "https://www.managementboek.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "managementboek.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-mediawijzer-net",
     "name": "Mediawijzer.net",
     "country_code": "NL",
@@ -6555,6 +9433,83 @@
     "notes": {
       "en": "Mediawijzer.net is a Dutch media literacy organization that publishes a responsible disclosure policy for its Media Ukkie Dagen site.",
       "id": "Mediawijzer.net adalah organisasi literasi media Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk situs Media Ukkie Dagen."
+    }
+  },
+  {
+    "id": "nl-meld-misdaad-anoniem",
+    "name": "Meld Misdaad Anoniem",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.meldmisdaadanoniem.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ict@meldmisdaadanoniem.nl",
+    "securitytxt_url": "https://meldmisdaadanoniem.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "meldmisdaadanoniem.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-menzis",
+    "name": "Menzis",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.menzis.nl/klantenservice/responsible-disclosure",
+    "policy_url": "https://www.menzis.nl/klantenservice/responsible-disclosure",
+    "contact_url": "https://vdp.cooperatiemenzis.nl/p/Policy?lang=nl-nl",
+    "contact_email": null,
+    "securitytxt_url": "https://www.menzis.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.menzis.nl/.well-known/pgp-pubkey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "menzis.nl"
+    ],
+    "channels": [
+      "security_txt",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als dit gebeurt vanuit goed vertrouwen en goede bedoelingen, is er voor Menzis geen aanleiding om aangifte te doen of een schadeclaim in te dienen.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
     }
   },
   {
@@ -6594,6 +9549,45 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith research under its rules; report via securitybugs@mdmail.nl.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui securitybugs@mdmail.nl."
+    }
+  },
+  {
+    "id": "nl-mijnwebwinkel",
+    "name": "Mijnwebwinkel",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mijnwebwinkel.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@visma.com",
+    "securitytxt_url": "https://www.mijnwebwinkel.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mijnwebwinkel.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -6708,6 +9702,46 @@
     "notes": {
       "en": "official responsible-disclosure page (hosted on the werkenbij subdomain); explicit safe harbor; Hall of Fame on request; discretionary reward; response 5 days; strict scope (long in/out-of-scope list, automated scanning without consultation prohibited, no publication within 30 days after fix without written permission)",
       "id": "halaman responsible disclosure resmi (di subdomain werkenbij); safe harbor eksplisit; Hall of Fame atas permintaan; reward diskresioner; respons 5 hari; scope ketat (daftar in/out-of-scope panjang, scan otomatis tanpa konsultasi dilarang, publikasi tidak boleh <30 hari setelah perbaikan tanpa izin tertulis)"
+    }
+  },
+  {
+    "id": "nl-movisie",
+    "name": "Movisie",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.movisie.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ict@movisie.nl",
+    "securitytxt_url": "https://www.movisie.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.movisie.nl/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "movisie.nl",
+      "socialevraagstukken.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -6861,6 +9895,46 @@
     }
   },
   {
+    "id": "nl-natuurmonumenten",
+    "name": "Natuurmonumenten",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.natuurmonumenten.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@natuurmonumenten.nl",
+    "securitytxt_url": "https://www.natuurmonumenten.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "natuurmonumenten.nl",
+      "nm.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-nautadutilh",
     "name": "NautaDutilh",
     "country_code": "NL",
@@ -6974,6 +10048,38 @@
     "notes": {
       "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "nl-nederlands-dagblad",
+    "name": "Nederlands Dagblad",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nd.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "securitymelding@nd.nl",
+    "securitytxt_url": "https://www.nd.nl/security.txt",
+    "domains": [
+      "nd.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -7217,6 +10323,42 @@
     }
   },
   {
+    "id": "nl-netherlands-cancer-institute",
+    "name": "Netherlands Cancer Institute",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.avl.nl/en/about-the-netherlands-cancer-institute/organization/disclaimer/information-security-and-coordinated-vulnerability-disclosure/",
+    "channels": [
+      "email",
+      "cert",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.avl.nl/en/about-the-netherlands-cancer-institute/organization/disclaimer/information-security-and-coordinated-vulnerability-disclosure/",
+    "contact_email": "cvd@z-cert.nl",
+    "domains": [
+      "avl.nl",
+      "nki.nl"
+    ],
+    "safe_harbor_evidence": "If you report vulnerabilities to us via our Coordinated Vulnerability Disclosure policy, we have no reason to attach legal consequences to your report.",
+    "reward_details": "In exceptional cases a reward may be provided depending on the nature of the report.",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
     "id": "nl-netherlands-dutch-tax-fiod-toeslagen-cvd",
     "name": "Netherlands; Dutch Tax / FIOD / Toeslagen CVD",
     "country_code": "NL",
@@ -7331,6 +10473,123 @@
     "notes": {
       "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
       "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-new-scientist-nederland",
+    "name": "New Scientist Nederland",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.newscientist.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dma.nl",
+    "securitytxt_url": "https://www.newscientist.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "newscientist.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-nh-nieuws",
+    "name": "NH Nieuws",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nhnieuws.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@nhmedia.nl",
+    "securitytxt_url": "https://www.nhnieuws.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nhnieuws.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-nierstichting",
+    "name": "Nierstichting",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://nierstichting.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "privacy@nierstichting.nl",
+    "securitytxt_url": "https://nierstichting.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nierstichting.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -7449,6 +10708,153 @@
     }
   },
   {
+    "id": "nl-nl-times",
+    "name": "NL Times",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://nltimes.nl/vulnerability-disclosure-policy",
+    "policy_url": "https://nltimes.nl/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@nltimes.nl",
+    "securitytxt_url": "https://nltimes.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nltimes.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-nlnet",
+    "name": "NLnet Foundation",
+    "country_code": "NL",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://nlnet.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "unknown"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@nlnet.nl",
+    "securitytxt_url": "https://nlnet.nl/.well-known/security.txt",
+    "domains": [
+      "nlnet.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-nlnet-labs",
+    "name": "NLnet Labs",
+    "country_code": "NL",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://www.nlnetlabs.nl/security-report/",
+    "policy_url": "https://www.nlnetlabs.nl/security-report/",
+    "contact_url": null,
+    "contact_email": "sep@nlnetlabs.nl",
+    "securitytxt_url": "https://nlnetlabs.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.nlnetlabs.nl/downloads/keys/sep-g2.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "nlnetlabs.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
+    "id": "nl-nluug",
+    "name": "NLUUG",
+    "country_code": "NL",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://nluug.nl/security/",
+    "policy_url": "https://nluug.nl/security/",
+    "contact_url": null,
+    "contact_email": "bestuur@nluug.nl",
+    "securitytxt_url": "https://nluug.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://nluug.nl/security/",
+    "domains": [
+      "nluug.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-nn-group",
     "name": "NN Group",
     "country_code": "NL",
@@ -7561,6 +10967,55 @@
     }
   },
   {
+    "id": "nl-npo",
+    "name": "Nederlandse Publieke Omroep (NPO)",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://npo.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsecurity@npo.nl",
+    "securitytxt_url": "https://npo.nl/.well-known/security.txt",
+    "pgp_key_url": "https://npo.nl/.well-known/pgp-publickey.txt",
+    "hall_of_fame_url": "https://npo.nl/overnpo/privacy-en-security/responsible-disclosure",
+    "domains": [
+      "3fm.nl",
+      "npoklassiek.nl",
+      "nporadio5.nl",
+      "radio1.nl",
+      "npo.nl",
+      "npo3fm.nl",
+      "nporadio1.nl",
+      "funx.nl",
+      "nporadio2.nl",
+      "nporadio4.nl",
+      "omroep.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-ns-nederlandse-spoorwegen",
     "name": "NS (Nederlandse Spoorwegen)",
     "country_code": "NL",
@@ -7596,6 +11051,46 @@
     "notes": {
       "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "nl-ntr",
+    "name": "NTR",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://schooltv.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "websecurity@ntr.nl",
+    "securitytxt_url": "https://schooltv.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ntr.nl",
+      "schooltv.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -7635,6 +11130,78 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
       "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-nuffic",
+    "name": "Nuffic",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nuffic.nl/over-nuffic/contact/kwetsbaarheid-melden",
+    "policy_url": "https://www.nuffic.nl/over-nuffic/contact/kwetsbaarheid-melden",
+    "contact_url": "https://www.nuffic.nl/cvd-formulier",
+    "contact_email": null,
+    "securitytxt_url": "https://www.nuffic.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nuffic.nl",
+      "studyinholland.nl",
+      "studyinnl.org"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-nvb",
+    "name": "Nederlandse Vereniging van Banken",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nvb.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "unknown"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "contact@nvb-v2.nl",
+    "securitytxt_url": "https://www.nvb.nl/.well-known/security.txt",
+    "domains": [
+      "nvb.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -7941,6 +11508,45 @@
     }
   },
   {
+    "id": "nl-omroep-brabant",
+    "name": "Omroep Brabant",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.omroepbrabant.nl/",
+    "policy_url": null,
+    "contact_url": "https://www.omroepbrabant.nl/cvd",
+    "contact_email": "security@omroepbrabant.nl",
+    "securitytxt_url": "https://www.omroepbrabant.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "omroepbrabant.nl"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-omroep-gelderland",
     "name": "Omroep Gelderland",
     "country_code": "NL",
@@ -8091,6 +11697,45 @@
     }
   },
   {
+    "id": "nl-online-casino-ground",
+    "name": "Online Casino Ground",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.onlinecasinoground.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bcbleads.nl",
+    "securitytxt_url": "https://www.onlinecasinoground.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "onlinecasinoground.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-onvz",
     "name": "ONVZ",
     "country_code": "NL",
@@ -8167,6 +11812,45 @@
     "notes": {
       "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
       "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-oranje-fonds",
+    "name": "Oranje Fonds",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.oranjefonds.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@oranjefonds.nl",
+    "securitytxt_url": "https://www.oranjefonds.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oranjefonds.nl",
+      "nldoet.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -8362,6 +12046,38 @@
     }
   },
   {
+    "id": "nl-patientenfederatie-nederland",
+    "name": "Patiëntenfederatie Nederland",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.patientenfederatie.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "webmaster@patientenfederatie.nl",
+    "securitytxt_url": "https://www.patientenfederatie.nl/.well-known/security.txt",
+    "domains": [
+      "patientenfederatie.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-pay",
     "name": "Pay.",
     "country_code": "NL",
@@ -8431,6 +12147,45 @@
     "notes": {
       "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
       "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-petities",
+    "name": "Petities.nl",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://petities.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "help@petities.nl",
+    "securitytxt_url": "https://petities.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "petities.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -8891,6 +12646,45 @@
     }
   },
   {
+    "id": "nl-primera",
+    "name": "Primera",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.primera.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@primera.nl",
+    "securitytxt_url": "https://primera.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "primera.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-prorail",
     "name": "ProRail",
     "country_code": "NL",
@@ -8925,6 +12719,78 @@
     "notes": {
       "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "nl-psv",
+    "name": "PSV",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.psv.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@psv.nl",
+    "securitytxt_url": "https://www.psv.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.psv.nl/.well-known/PublicPGPKey.txt",
+    "domains": [
+      "psv.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-pwn",
+    "name": "PWN",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.pwn.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "beveiligingsmelding@pwn.nl",
+    "securitytxt_url": "https://www.pwn.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pwn.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -9161,6 +13027,87 @@
     "notes": {
       "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
       "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-regiogroei",
+    "name": "Regiogroei",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.regiogroei.nl/responsible-disclosure",
+    "policy_url": "https://www.regiogroei.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@regiogroei.nl",
+    "securitytxt_url": "https://www.gld.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rtvutrecht.nl",
+      "omropfryslan.nl",
+      "regiogroei.nl",
+      "l1.nl",
+      "1limburg.nl",
+      "denhaagfm.nl",
+      "l1nieuws.nl",
+      "omroepwest.nl",
+      "rtvdrenthe.nl",
+      "omroepzeeland.nl",
+      "rtvnoord.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Indien u bij de melding van een door u geconstateerde kwetsbaarheid in een ICT-systeem van Regiogroei aan de bovenstaande voorwaarden voldoet, zal Regiogroei geen juridische consequenties verbinden aan deze melding.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
+    "id": "nl-rendement-uitgeverij",
+    "name": "Rendement Uitgeverij",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rendement.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "webservices@rendement.nl",
+    "securitytxt_url": "https://rendement.nl/.well-known/security.txt",
+    "domains": [
+      "rendement.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -9588,6 +13535,44 @@
     }
   },
   {
+    "id": "nl-roc-van-amsterdam",
+    "name": "ROC van Amsterdam",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rocva.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@rocva.nl",
+    "securitytxt_url": "https://rocva.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.rocva.nl/.well-known/pgp-publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "rocva.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-rotterdam",
     "name": "Rotterdam",
     "country_code": "NL",
@@ -9702,6 +13687,46 @@
     "notes": {
       "en": "Passive reporting channel: Schiphol accepts reports of discovered flaws by email but offers no safe harbor; its page warns that looking into its systems may break Dutch or international law and asks reporters not to take further action to demonstrate an issue. Do not test.",
       "id": "Kanal pelaporan pasif: Schiphol menerima laporan celah yang ditemukan lewat email tetapi tidak menawarkan safe harbor; halamannya memperingatkan bahwa meneliti sistemnya dapat melanggar hukum Belanda atau internasional dan meminta pelapor tidak mengambil tindakan lebih lanjut untuk membuktikan masalah. Jangan melakukan pengujian."
+    }
+  },
+  {
+    "id": "nl-rtv-oost",
+    "name": "RTV Oost",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.oost.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "automatisering@rtvoost.nl",
+    "securitytxt_url": "https://pages.rtvoost.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rtvoost.nl",
+      "oost.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -9824,6 +13849,46 @@
     }
   },
   {
+    "id": "nl-s-heeren-loo",
+    "name": "'s Heeren Loo",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sheerenloo.nl/over-de-website/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.sheerenloo.nl/over-de-website/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "cvd@z-cert.nl",
+    "securitytxt_url": "https://www.sheerenloo.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.z-cert.nl/pgp-key-z-cert.asc",
+    "hall_of_fame_url": "https://z-cert.nl/kwetsbaarheid-melden/hall-of-fame",
+    "domains": [
+      "sheerenloo.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel via the healthcare sector CERT named in security.txt; no testing authorization stated in the evidence.",
+      "id": "Saluran laporan pasif melalui CERT sektor kesehatan yang disebut di security.txt; tidak ada izin pengujian yang dinyatakan dalam bukti."
+    }
+  },
+  {
     "id": "nl-saxion",
     "name": "Saxion",
     "country_code": "NL",
@@ -9895,6 +13960,37 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
+    }
+  },
+  {
+    "id": "nl-sc-heerenveen",
+    "name": "sc Heerenveen",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sc-heerenveen.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "unknown"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "contact@sc-heerenveen.nl",
+    "securitytxt_url": "https://www.sc-heerenveen.nl/.well-known/security.txt",
+    "domains": [
+      "sc-heerenveen.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -9970,6 +14066,46 @@
     "notes": {
       "en": "Dutch cybersecurity firm headquartered in Eindhoven with a responsible disclosure policy.",
       "id": "Perusahaan keamanan siber Belanda yang berkantor pusat di Eindhoven dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "nl-sgp",
+    "name": "SGP",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://sgp.nl/",
+    "policy_url": null,
+    "contact_url": "https://sgp.nl/contact",
+    "contact_email": "info@sgp.nl",
+    "securitytxt_url": "https://sgp.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sgp.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -10088,6 +14224,161 @@
     }
   },
   {
+    "id": "nl-skg-collect",
+    "name": "SKG Collect",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://appostel.nl/responsible-disclosure/",
+    "policy_url": "https://appostel.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "cert@multoo.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "appostel.nl",
+      "multoo.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als u zich aan bovenstaande voorwaarden heeft gehouden zullen wij geen juridische stappen tegen u ondernemen betreffende de melding",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
+    "id": "nl-slachtofferhulp-nederland",
+    "name": "Slachtofferhulp Nederland",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.slachtofferhulp.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@slachtofferhulp.nl",
+    "securitytxt_url": "https://www.slachtofferhulp.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "slachtofferhulp.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-slimster",
+    "name": "Slimster",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://slimster.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tech@slimster.nl",
+    "securitytxt_url": "https://slimster.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "slimster.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-slo",
+    "name": "SLO",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.slo.nl/",
+    "policy_url": null,
+    "contact_url": "https://www.slo.nl/over-slo/contact/",
+    "contact_email": null,
+    "securitytxt_url": "https://slo.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "slo.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-sociaal-en-cultureel-planbureau",
     "name": "Sociaal en Cultureel Planbureau",
     "country_code": "NL",
@@ -10125,6 +14416,83 @@
     "notes": {
       "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
       "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-solcon",
+    "name": "Solcon",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.solcon.nl/",
+    "policy_url": null,
+    "contact_url": "https://www.solcon.nl/beveiligingslek-melden/",
+    "contact_email": null,
+    "securitytxt_url": "https://solcon.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "solcon.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-solvari",
+    "name": "Solvari",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.solvari.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@solvari.com",
+    "securitytxt_url": "https://www.solvari.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "solvari.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -10203,6 +14571,40 @@
     }
   },
   {
+    "id": "nl-spar-nederland",
+    "name": "SPAR Nederland",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.spar.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@despar.nl",
+    "securitytxt_url": "https://www.spar.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.spar.nl/.well-known/pgp-key.txt",
+    "domains": [
+      "spar.nl",
+      "despar.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-sqills",
     "name": "Sqills",
     "country_code": "NL",
@@ -10237,6 +14639,45 @@
     "notes": {
       "en": "Dutch rail software vendor with a responsible disclosure policy.",
       "id": "Vendor perangkat lunak perkeretaapian asal Belanda dengan kebijakan pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "nl-sron",
+    "name": "SRON",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sron.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "postmaster@sron.nl",
+    "securitytxt_url": "https://www.sron.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sron.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -10344,6 +14785,46 @@
     "notes": {
       "en": "public resolved-vulns list with finder names + LinkedIn/X (60+ entries since 2017; more competitive); response ≤5 workdays; submit via Zerocopter (check platform terms live)",
       "id": "daftar publik kerentanan teratasi dengan nama penemu + LinkedIn/X (60+ entri sejak 2017; lebih kompetitif); respons ≤5 hari kerja; kirim via Zerocopter (cek syarat platform live)"
+    }
+  },
+  {
+    "id": "nl-studiekeuze123",
+    "name": "Studiekeuze123",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.studiekeuze123.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@lcsk.nl",
+    "securitytxt_url": "https://www.studiekeuze123.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "studiekeuze123.nl",
+      "lcsk.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -10462,6 +14943,45 @@
     }
   },
   {
+    "id": "nl-terre-des-hommes",
+    "name": "Terre des Hommes",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.terredeshommes.nl/",
+    "policy_url": null,
+    "contact_url": "https://www.terredeshommes.nl/contact",
+    "contact_email": null,
+    "securitytxt_url": "https://www.terredeshommes.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "terredeshommes.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-the-dutch-security-cluster",
     "name": "The Dutch Security Cluster",
     "country_code": "NL",
@@ -10496,6 +15016,46 @@
     "notes": {
       "en": "Dutch security cluster organization in The Hague with a responsible disclosure page.",
       "id": "Organisasi klaster keamanan Belanda di Den Haag dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "nl-thuisarts",
+    "name": "Thuisarts",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nhg.org/coordinatedvulnerabilitydisclosure/",
+    "policy_url": "https://www.nhg.org/coordinatedvulnerabilitydisclosure/",
+    "contact_url": null,
+    "contact_email": "privacymeldingen@nhg.org",
+    "securitytxt_url": "https://www.thuisarts.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thuisarts.nl",
+      "nhg.org"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als je je aan bovenstaande voorwaarden heeft gehouden zullen wij geen juridische stappen tegen jou ondernemen betreffende de melding",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NHG coordinated vulnerability disclosure policy covering Thuisarts systems with a security.txt file; reporting only, voucher of at least EUR 50 for qualifying reports.",
+      "id": "Kebijakan coordinated vulnerability disclosure NHG untuk sistem Thuisarts yang memiliki berkas security.txt; hanya pelaporan, voucer minimal 50 euro untuk laporan yang memenuhi syarat."
     }
   },
   {
@@ -10723,6 +15283,117 @@
     }
   },
   {
+    "id": "nl-trimbos-instituut",
+    "name": "Trimbos-instituut",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.trimbos.nl/over-deze-website/responsible-disclosure/",
+    "policy_url": "https://www.trimbos.nl/over-deze-website/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://portal.threatlabs.eu/api/vdp/69e664ac-a3fd-404c-836e-f47379fcedbb/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trimbos.nl",
+      "drugsinfo.nl",
+      "ikstopnu.nl"
+    ],
+    "channels": [
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-triodos-bank",
+    "name": "Triodos Bank",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.triodos.nl/",
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "unknown"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_url": "https://www.triodos.com/en/security-contact",
+    "securitytxt_url": "https://www.triodos.nl/.well-known/security.txt",
+    "domains": [
+      "triodos.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-triple",
+    "name": "Triple",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://webklik.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@triple.nl",
+    "securitytxt_url": "https://webklik.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "webklik.nl",
+      "triple.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-tu-delft",
     "name": "TU Delft",
     "country_code": "NL",
@@ -10875,6 +15546,45 @@
     "notes": {
       "en": "Passive reporting channel via the healthcare sector CERT named in security.txt; no testing authorization stated in the evidence.",
       "id": "Saluran laporan pasif melalui CERT sektor kesehatan yang disebut di security.txt; tidak ada izin pengujian yang dinyatakan dalam bukti."
+    }
+  },
+  {
+    "id": "nl-unive",
+    "name": "Univé",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.unive.nl/kwetsbaarheid-melden",
+    "policy_url": "https://www.unive.nl/kwetsbaarheid-melden",
+    "contact_url": null,
+    "contact_email": "security@unive.nl",
+    "securitytxt_url": "https://www.unive.nl/.well-known/security.txt",
+    "pgp_key_url": "https://unive.nl/.well-known/pgp-publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "unive.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We ondernemen geen juridische stappen tegen je voor deze melding als je je aan de wettelijke voorwaarden houdt.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
     }
   },
   {
@@ -11340,6 +16050,44 @@
     }
   },
   {
+    "id": "nl-veiligheidnl",
+    "name": "VeiligheidNL",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.veiligheid.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@veiligheid.nl",
+    "securitytxt_url": "https://www.veiligheid.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "veiligheid.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-veiligheidsregio-ijsselland",
     "name": "Veiligheidsregio IJsselland",
     "country_code": "NL",
@@ -11601,6 +16349,124 @@
     }
   },
   {
+    "id": "nl-visit-friesland",
+    "name": "Visit Friesland",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.friesland.nl/nl",
+    "policy_url": null,
+    "contact_url": "https://www.friesland.nl/nl/contact",
+    "contact_email": null,
+    "securitytxt_url": "https://www.friesland.nl/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "friesland.nl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-vitens",
+    "name": "Vitens",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vitens.nl/",
+    "policy_url": null,
+    "contact_url": "https://vitens.nl/Privacy/Beveiligingsmelding",
+    "contact_email": "beveiligingsmelding@vitens.nl",
+    "securitytxt_url": "https://vitens.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vitens.nl"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-vluchtelingenwerk-nederland",
+    "name": "VluchtelingenWerk Nederland",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vluchtelingenwerk.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@vluchtelingenwerk.nl",
+    "securitytxt_url": "https://www.vluchtelingenwerk.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vluchtelingenwerk.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-vng",
     "name": "VNG",
     "country_code": "NL",
@@ -11635,6 +16501,47 @@
     "notes": {
       "en": "The Dutch Association of Municipalities' responsible disclosure page takes reports by email to redactie@vng.nl, promises no criminal complaint or civil case if conditions are met, shares reports with the municipal IBD, and names the discoverer only in consultation and if wished, with no payment.",
       "id": "Halaman responsible disclosure Asosiasi Kotamadya Belanda menerima laporan lewat email ke redactie@vng.nl, menjanjikan tidak ada pengaduan pidana atau perkara perdata bila syarat terpenuhi, membagikan laporan dengan IBD kotamadya, dan hanya menyebut nama penemu atas kesepakatan dan bila dikehendaki, tanpa pembayaran."
+    }
+  },
+  {
+    "id": "nl-vno-ncw-mkb-nederland",
+    "name": "VNO-NCW en MKB-Nederland",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mkb.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "servicedesk@vnoncw-mkb.nl",
+    "securitytxt_url": "https://www.mkb.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mkb.nl",
+      "vno-ncw.nl",
+      "vnoncw-mkb.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -11713,6 +16620,45 @@
     "notes": {
       "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
       "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-voordekunst",
+    "name": "voordekunst",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.voordekunst.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "hallo@voordekunst.nl",
+    "securitytxt_url": "https://voordekunst.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "voordekunst.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -12092,6 +17038,40 @@
     }
   },
   {
+    "id": "nl-webcambabes",
+    "name": "WebcamBabes",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://webcambabes.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@webcambabes.nl",
+    "securitytxt_url": "https://webcambabes.nl/.well-known/security.txt",
+    "pgp_key_url": "https://webcambabes.nl/pgp-key.txt",
+    "hall_of_fame_url": "https://webcambabes.nl/hall-of-fame.html",
+    "domains": [
+      "webcambabes.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-webmethod",
     "name": "Webmethod",
     "country_code": "NL",
@@ -12247,6 +17227,78 @@
     }
   },
   {
+    "id": "nl-wehkamp",
+    "name": "Wehkamp",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.wehkamp.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://images.wehkamp.nl/raw/responsible_disclosure_policy_Wehkamp.pdf",
+    "contact_email": "security@wehkamp.nl",
+    "securitytxt_url": "https://www.wehkamp.nl/.well-known/security.txt",
+    "domains": [
+      "wehkamp.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-werk-aan-de-muur",
+    "name": "Werk aan de Muur",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.werkaandemuur.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "development@werkaandemuur.nl",
+    "securitytxt_url": "https://www.werkaandemuur.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "werkaandemuur.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-werken-voor-nederland",
     "name": "Werken voor Nederland",
     "country_code": "NL",
@@ -12284,6 +17336,45 @@
     "notes": {
       "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
       "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-werkspot",
+    "name": "Werkspot",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.werkspot.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@instaprogroup.com",
+    "securitytxt_url": "https://www.werkspot.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "werkspot.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -12403,6 +17494,70 @@
     "notes": {
       "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
       "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-xel",
+    "name": "xel",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.xel.nl/",
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_url": "https://www.xel.nl/contact",
+    "securitytxt_url": "https://www.xel.nl/.well-known/security.txt",
+    "domains": [
+      "xel.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-yourhosting",
+    "name": "Yourhosting",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.yourhosting.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "security@yourhosting.nl",
+    "securitytxt_url": "https://www.yourhosting.nl/.well-known/security.txt",
+    "domains": [
+      "yourhosting.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -12590,6 +17745,125 @@
     "notes": {
       "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "nl-zonnet",
+    "name": "Zonnet",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.zonnet.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@totaalnet.nl",
+    "securitytxt_url": "https://www.zonnet.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zonnet.nl",
+      "totaalnet.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-zoover",
+    "name": "Zoover",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.zoover.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@zoover.nl",
+    "securitytxt_url": "https://www.zoover.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zoover.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "nl-zorg-voor-beter",
+    "name": "Zorg voor Beter",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.zorgvoorbeter.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "privacy@vilans.nl",
+    "securitytxt_url": "https://www.zorgvoorbeter.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zorgvoorbeter.nl",
+      "vilans.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {

@@ -37,6 +37,40 @@
     }
   },
   {
+    "id": "de-allianz-direct",
+    "name": "Allianz Direct",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.allianzdirect.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "DE",
+      "ES"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "informationsecurity@allianzdirect.de",
+    "securitytxt_url": "https://www.allianzdirect.nl/.well-known/security.txt",
+    "pgp_key_url": "https://allianzdirect.com/dam/documents/public-key.asc",
+    "domains": [
+      "allianzdirect.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-audi",
     "name": "Audi",
     "country_code": "DE",

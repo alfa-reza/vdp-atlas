@@ -7421,6 +7421,45 @@
     }
   },
   {
+    "id": "global-easyfairs",
+    "name": "Easyfairs",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.evenementenhal.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@easyfairs.com",
+    "securitytxt_url": "https://www.evenementenhal.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.easyfairs.com/Easyfairs_pub.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "evenementenhal.nl",
+      "easyfairs.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-ebay",
     "name": "eBay",
     "country_code": "GLOBAL",
