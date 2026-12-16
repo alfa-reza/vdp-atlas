@@ -5196,7 +5196,8 @@
     "pgp_key_url": "https://www.emgag.com/security.pgp-key.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "gameswelt.de"
+      "gameswelt.de",
+      "gameswelt.ch"
     ],
     "channels": [
       "email",
@@ -12050,7 +12051,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "tchibo.de"
+      "tchibo.de",
+      "tchibo.ch"
     ],
     "channels": [
       "email",
