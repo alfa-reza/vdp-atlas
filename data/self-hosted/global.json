@@ -1090,6 +1090,49 @@
     }
   },
   {
+    "id": "global-alma-career",
+    "name": "Alma Career",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.almacareer.com/vulnerability-disclosure",
+    "policy_url": "https://www.almacareer.com/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@almacareer.com",
+    "securitytxt_url": "https://www.jobs.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "almacareer.com",
+      "atmoskop.cz",
+      "jobs.cz",
+      "pracezarohem.cz",
+      "seduo.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with the rules of our program we will not bring any lawsuit against you or ask law enforcement to investigate you, unless we have reason to believe that you did not act in good faith.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group disclosure program of Alma Career covering its job market services including Jobs.cz; reports by email; no bug bounties or rewards are offered.",
+      "id": "Program disclosure grup Alma Career mencakup layanan pasar kerjanya termasuk Jobs.cz; laporan via email; tidak ada bug bounty atau reward yang ditawarkan."
+    }
+  },
+  {
     "id": "global-almalinux",
     "name": "AlmaLinux",
     "country_code": "GLOBAL",
@@ -2495,6 +2538,45 @@
     "notes": {
       "en": "Finnish procurement and invoicing SaaS headquartered in Espoo.",
       "id": "SaaS pengadaan dan penagihan Finlandia yang berkantor pusat di Espoo."
+    }
+  },
+  {
+    "id": "global-bdo",
+    "name": "BDO",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bdo.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bdo.global",
+    "securitytxt_url": "https://www.bdo.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bdo.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global BDO security contact published in the Czech site security.txt; reporting contact only, no testing authorization is stated.",
+      "id": "Kontak keamanan global BDO diterbitkan di security.txt situs Ceko; hanya kontak pelaporan, tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -24860,6 +24942,48 @@
     }
   },
   {
+    "id": "global-societe-generale",
+    "name": "Société Générale",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vdp.societegenerale.com",
+    "policy_url": "https://vdp.societegenerale.com",
+    "contact_url": null,
+    "contact_email": "cert.sg@socgen.com",
+    "securitytxt_url": "https://www.essox.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "essox.cz",
+      "societegenerale.com"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Societe Generale group vulnerability disclosure portal and CERT contact, listed in the security.txt of Czech subsidiary ESSOX. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Portal pengungkapan kerentanan grup Societe Generale dan kontak CERT, tercantum di security.txt anak perusahaan Ceko ESSOX. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-socket",
     "name": "Socket",
     "country_code": "GLOBAL",
@@ -25766,6 +25890,44 @@
     "notes": {
       "en": "Vulnerability disclosure program run with HackerOne; automated scanning requires prior notice.",
       "id": "Program vulnerability disclosure bersama HackerOne; pemindaian otomatis memerlukan pemberitahuan sebelumnya."
+    }
+  },
+  {
+    "id": "global-supersaas",
+    "name": "SuperSaaS",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.supersaas.com/info/disclosure_policy",
+    "policy_url": "https://www.supersaas.com/info/disclosure_policy",
+    "contact_url": null,
+    "contact_email": "security@supersaas.com",
+    "securitytxt_url": "https://supersaas.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "supersaas.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Disclosure policy welcomes responsible disclosure by email, says the company does not want to encourage looking for vulnerabilities, and offers no reward; no permission for security testing is stated.",
+      "id": "Policy disclosure menerima pelaporan bertanggung jawab lewat email, menyatakan perusahaan tidak ingin mendorong pencarian kerentanan, dan tidak menawarkan reward; tidak ada izin pengujian keamanan yang dinyatakan."
     }
   },
   {

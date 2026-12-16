@@ -84,6 +84,49 @@
     }
   },
   {
+    "id": "pl-grupa-wp",
+    "name": "Grupa WP",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://holding.wp.pl/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@grupawp.pl",
+    "securitytxt_url": "https://holding.wp.pl/.well-known/security.txt",
+    "pgp_key_url": "https://holding.wp.pl/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "holding.wp.pl",
+      "hotel.cz",
+      "hotely.cz",
+      "penzion.cz",
+      "turistik.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Grupa WP security.txt reporting contact only, reached via penzion.cz; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt Grupa WP, dicapai melalui penzion.cz; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pl-kn-white-hats-wroc-aw-university-of-science-and-technology",
     "name": "KN White Hats, Wrocław University of Science and Technology",
     "country_code": "PL",

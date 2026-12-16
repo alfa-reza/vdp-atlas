@@ -1,5 +1,44 @@
 [
   {
+    "id": "nl-1001hry",
+    "name": "Admeen B.V. (1001hry.cz)",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.1001hry.cz/",
+    "policy_url": null,
+    "contact_url": "https://admeen.com/?ref=1001hry.cz",
+    "contact_email": null,
+    "securitytxt_url": "https://www.1001hry.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "1001hry.cz"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt, operated by Dutch Admeen B.V.; no testing authorization is stated.",
+      "id": "Kontak pelaporan diterbitkan di security.txt, dioperasikan Admeen B.V. Belanda; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-abn-amro",
     "name": "Abn Amro",
     "country_code": "NL",
