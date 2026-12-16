@@ -12094,16 +12094,17 @@
     "country_code": "GLOBAL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.liber.se/",
-    "policy_url": null,
+    "official_url": "https://www.infinitaslearning.com/security-policy/",
+    "policy_url": "https://www.infinitaslearning.com/security-policy/",
     "contact_url": null,
     "contact_email": "security@infinitaslearning.com",
     "securitytxt_url": "https://www.liber.se/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
+      "infinitaslearning.com",
       "liber.se",
-      "infinitaslearning.com"
+      "noordhoff.nl"
     ],
     "channels": [
       "email",
