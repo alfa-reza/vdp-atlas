@@ -1,6 +1,6 @@
 {
   "platform": "bugcrowd",
-  "synced_at": "2026-12-15",
+  "synced_at": "2026-12-16",
   "programs": [
     {
       "id": "bc-abinbev-vdp",
@@ -16,7 +16,7 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 358,
+      "scope_in_count": 336,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": true
@@ -2866,7 +2866,7 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 10,
+      "scope_in_count": 9,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": true
@@ -4899,7 +4899,7 @@
       "reward_max": 3500,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 13,
+      "scope_in_count": 9,
       "scope_out_count": 1,
       "submission_state": "open",
       "managed": true
@@ -5127,7 +5127,7 @@
       "reward_max": 2000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 17,
+      "scope_in_count": 16,
       "scope_out_count": 7,
       "submission_state": "open",
       "managed": true
@@ -9004,7 +9004,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 51,
+      "scope_out_count": 54,
       "submission_state": "open",
       "managed": true
     },
@@ -9413,7 +9413,7 @@
       "name": "Volkswagen ",
       "program_url": "https://bugcrowd.com/engagements/volkswagen-og",
       "website": null,
-      "country_code": "DE",
+      "country_code": "GLOBAL",
       "country_basis": "domain",
       "org_type": "unknown",
       "offers_bounties": true,
