@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **48 public programs** synced from YesWeHack (last synced `2026-12-15`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **49 public programs** synced from YesWeHack (last synced `2026-12-16`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -28,6 +28,7 @@
 - [Dossier Medical Partagé Bug Bounty Program](https://yeswehack.com/programs/dossier-medical-partage-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [ExpressVPN - Bug Bounty Program](https://yeswehack.com/programs/expressvpn-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Ezviz - Bug Bounty Program](https://yeswehack.com/programs/ezviz-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [FDJ United (Online Betting and Gaming) - Bug Bounty program](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [GovTech - Vulnerability Disclosure Programme](https://yeswehack.com/programs/govtech-vulnerability-disclosure-programme-policy)
 - [GRW Trading FZE - Open Bug Bounty Program](https://yeswehack.com/programs/grw-trading-fze-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [HARMAN International - Web Applications](https://yeswehack.com/programs/harman-international-web-applications) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
