@@ -123,6 +123,46 @@
     }
   },
   {
+    "id": "nl-agroberichten-buitenland",
+    "name": "Agroberichten Buitenland",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.agroberichtenbuitenland.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "agroberichtenbuitenland.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-ahold-delhaize",
     "name": "Ahold Delhaize",
     "country_code": "NL",
@@ -194,6 +234,86 @@
     "notes": {
       "en": "Dutch loyalty program with a responsible disclosure page.",
       "id": "Program loyalitas Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "nl-aivd",
+    "name": "Algemene Inlichtingen- en Veiligheidsdienst",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.aivd.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "aivd.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-algemene-rekenkamer",
+    "name": "Algemene Rekenkamer",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.rekenkamer.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "rekenkamer.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -462,6 +582,46 @@
     }
   },
   {
+    "id": "nl-arboportaal",
+    "name": "Arboportaal",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.arboportaal.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "arboportaal.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "category": "subnational_government",
     "channels": [
       "email",
@@ -536,6 +696,127 @@
     "notes": {
       "en": "Dutch retail bank (part of de Volksbank) with a vulnerability disclosure page.",
       "id": "Bank ritel Belanda (bagian dari de Volksbank) dengan halaman pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "nl-atlas-leefomgeving",
+    "name": "Atlas Leefomgeving",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.atlasleefomgeving.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "atlasleefomgeving.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-autoriteit-consument-en-markt",
+    "name": "Autoriteit Consument & Markt",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.acm.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "acm.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-autoriteit-persoonsgegevens",
+    "name": "Autoriteit Persoonsgegevens",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.autoriteitpersoonsgegevens.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.autoriteitpersoonsgegevens.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "autoriteitpersoonsgegevens.nl"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -650,6 +931,46 @@
     "notes": {
       "en": "HoF promised for valid reports, appears empty; ack 2 workdays",
       "id": "HoF dijanjikan untuk laporan valid, tampak kosong; ack 2 hari kerja"
+    }
+  },
+  {
+    "id": "nl-big-register",
+    "name": "BIG-register",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.bigregister.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "bigregister.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -916,6 +1237,46 @@
     }
   },
   {
+    "id": "nl-business-gov-nl",
+    "name": "Business.gov.nl",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://business.gov.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "business.gov.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-canon-europe",
     "name": "Canon Europe",
     "country_code": "NL",
@@ -1029,6 +1390,46 @@
     }
   },
   {
+    "id": "nl-cjib",
+    "name": "CJIB",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.cjib.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "cjib.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-closure",
     "name": "Closure",
     "country_code": "NL",
@@ -1100,6 +1501,126 @@
     "notes": {
       "en": "ClubCollect is an Amsterdam-based club management and payments platform. Listed in diodb as partial safe harbor (unverified).",
       "id": "ClubCollect adalah platform manajemen klub dan pembayaran yang berbasis di Amsterdam, Belanda."
+    }
+  },
+  {
+    "id": "nl-coa",
+    "name": "Centraal Orgaan opvang asielzoekers",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.coa.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "coa.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-college-ter-beoordeling-van-geneesmiddelen",
+    "name": "College ter Beoordeling van Geneesmiddelen",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.cbg-meb.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "cbg-meb.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-college-voor-de-rechten-van-de-mens",
+    "name": "College voor de Rechten van de Mens",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.mensenrechten.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "mensenrechten.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -1479,6 +2000,210 @@
     }
   },
   {
+    "id": "nl-dienst-justitiele-inrichtingen",
+    "name": "Dienst Justitiële Inrichtingen",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.dji.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "dji.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-digid",
+    "name": "DigiD",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.digid.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.digid.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "digid.nl"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-digital-trust-center",
+    "name": "Digital Trust Center",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.digitaltrustcenter.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.digitaltrustcenter.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "digitaltrustcenter.nl"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-digitale-overheid",
+    "name": "Digitale Overheid",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.digitaleoverheid.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "digitaleoverheid.nl",
+      "nldigitalgovernment.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-digitoegankelijk",
+    "name": "DigiToegankelijk",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.digitoegankelijk.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.digitoegankelijk.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "digitoegankelijk.nl"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-drenthe-province",
     "name": "Drenthe Province",
     "country_code": "NL",
@@ -1551,6 +2276,47 @@
     "notes": {
       "en": "The Dutch Senate's CVD policy in Dutch takes reports at security@eerstekamer.nl, expressly does not invite active scanning, and says a discretionary reward may be given with no guaranteed entitlement.",
       "id": "Kebijakan CVD Senat Belanda dalam bahasa Belanda menerima laporan di security@eerstekamer.nl, secara tegas tidak mengundang pemindaian aktif, dan menyatakan imbalan diskresioner dapat diberikan tanpa hak yang dijamin."
+    }
+  },
+  {
+    "id": "nl-eherkenning",
+    "name": "eHerkenning",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.eherkenning.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.eherkenning.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "eherkenning.nl"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -2729,6 +3495,46 @@
     }
   },
   {
+    "id": "nl-gezondheidsraad",
+    "name": "Gezondheidsraad",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.gezondheidsraad.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "gezondheidsraad.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-government-of-netherlands",
     "name": "Government of Netherlands",
     "country_code": "NL",
@@ -3031,6 +3837,47 @@
     "safe_harbor_evidence": "If you have complied with the conditions below, we will not take any legal action against you. However, the Public Prosecutor still has the right to decide whether to prosecute you.",
     "securitytxt_url": "https://hanze.nl/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "nl-het-koninklijk-huis",
+    "name": "Het Koninklijk Huis",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.koninklijkhuis.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "koninklijkhuis.nl",
+      "royal-house.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
   },
   {
     "id": "nl-het-waterschapshuis",
@@ -3368,6 +4215,46 @@
     }
   },
   {
+    "id": "nl-huurcommissie",
+    "name": "Huurcommissie",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.huurcommissie.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "huurcommissie.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-ihc",
     "name": "IHC",
     "country_code": "NL",
@@ -3443,6 +4330,46 @@
     }
   },
   {
+    "id": "nl-ind",
+    "name": "IND",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://ind.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "ind.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-independer",
     "name": "Independer",
     "country_code": "NL",
@@ -3514,6 +4441,47 @@
     "notes": {
       "en": "Responsible disclosure policy (Dutch); optional recognition for reporters.",
       "id": "Kebijakan responsible disclosure (Belanda); pengakuan opsional bagi pelapor."
+    }
+  },
+  {
+    "id": "nl-informatiepunt-leefomgeving",
+    "name": "Informatiepunt Leefomgeving",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://iplo.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "iplo.nl",
+      "infomil.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -3592,6 +4560,126 @@
     }
   },
   {
+    "id": "nl-inspectie-gezondheidszorg-en-jeugd",
+    "name": "Inspectie Gezondheidszorg en Jeugd",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.igj.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "igj.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-inspectie-leefomgeving-en-transport",
+    "name": "Inspectie Leefomgeving en Transport",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.ilent.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "ilent.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-inspectie-van-het-onderwijs",
+    "name": "Inspectie van het Onderwijs",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.onderwijsinspectie.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "onderwijsinspectie.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-internet-standards-platform-internet-nl",
     "name": "Internet Standards Platform (Internet.nl)",
     "country_code": "NL",
@@ -3628,6 +4716,46 @@
     "notes": {
       "en": "Internet.nl's Coordinated Vulnerability Disclosure page accepts reports by email to question@internet.nl or GitHub security advisory, promises no legal charges for accidental good-faith discovery, and offers a t-shirt and name credit.",
       "id": "Halaman Pengungkapan Kerentanan Terkoordinasi Internet.nl menerima laporan lewat email ke question@internet.nl atau GitHub security advisory, menjanjikan tidak ada tuntutan hukum untuk penemuan tidak sengaja beriktikad baik, dan menawarkan kaos serta kredit nama."
+    }
+  },
+  {
+    "id": "nl-internetconsultatie",
+    "name": "Internetconsultatie",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://internetconsultatie.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "internetconsultatie.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -3668,6 +4796,166 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith research under its rules; report via cvd@z-cert.nl.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui cvd@z-cert.nl."
+    }
+  },
+  {
+    "id": "nl-justis",
+    "name": "Justis",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.justis.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "justis.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-kadaster",
+    "name": "Kadaster",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.kadaster.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "kadaster.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-kamer-van-koophandel",
+    "name": "Kamer van Koophandel",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.kvk.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "kvk.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-kansspelautoriteit",
+    "name": "Kansspelautoriteit",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://kansspelautoriteit.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "kansspelautoriteit.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -3745,6 +5033,46 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith reports under stated rules via email, security_txt.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, security_txt."
+    }
+  },
+  {
+    "id": "nl-kiesraad",
+    "name": "Kiesraad",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.kiesraad.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "kiesraad.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -3937,6 +5265,46 @@
     }
   },
   {
+    "id": "nl-landelijk-register-kinderopvang",
+    "name": "Landelijk Register Kinderopvang",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.landelijkregisterkinderopvang.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "landelijkregisterkinderopvang.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-leiden",
     "name": "Leiden",
     "country_code": "NL",
@@ -4124,6 +5492,87 @@
     }
   },
   {
+    "id": "nl-logius",
+    "name": "Logius",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.logius.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.logius.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "logius.nl"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-loket-gezond-leven",
+    "name": "Loket Gezond Leven",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.loketgezondleven.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "loketgezondleven.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-maasdriel",
     "name": "Maasdriel",
     "country_code": "NL",
@@ -4278,6 +5727,46 @@
     }
   },
   {
+    "id": "nl-ministerie-van-defensie",
+    "name": "Ministerie van Defensie",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.defensie.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "defensie.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-mmc",
     "name": "MMC",
     "country_code": "NL",
@@ -4383,6 +5872,86 @@
     }
   },
   {
+    "id": "nl-nationaal-archief",
+    "name": "Nationaal Archief",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://nationaalarchief.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "nationaalarchief.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-nationale-ombudsman",
+    "name": "Nationale ombudsman",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://nationaleombudsman.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "nationaleombudsman.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-naturalis",
     "name": "Naturalis Biodiversity Center",
     "country_code": "NL",
@@ -4459,6 +6028,46 @@
     }
   },
   {
+    "id": "nl-nctv",
+    "name": "Nationaal Coördinator Terrorismebestrijding en Veiligheid",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.nctv.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "nctv.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-nedap",
     "name": "Nedap",
     "country_code": "NL",
@@ -4498,6 +6107,86 @@
     }
   },
   {
+    "id": "nl-nederlands-jeugdinstituut",
+    "name": "Nederlands Jeugdinstituut",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://nji.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://nji.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "nji.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-nederlandse-arbeidsinspectie",
+    "name": "Nederlandse Arbeidsinspectie",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.nlarbeidsinspectie.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "nlarbeidsinspectie.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-nederlandse-omroep-stichting-nos",
     "name": "Nederlandse Omroep Stichting (NOS)",
     "country_code": "NL",
@@ -4534,6 +6223,127 @@
     "notes": {
       "en": "NOS's coordinated disclosure policy covers *.nos.nl web apps/APIs and its mobile apps, grants legal immunity to good-faith researchers, and offers a collector's t-shirt rather than cash.",
       "id": "Kebijakan coordinated disclosure NOS mencakup web app/API *.nos.nl dan aplikasi selulernya, memberikan kekebalan hukum bagi peneliti beritikad baik, dan menawarkan kaus kolektor alih-alih uang tunai."
+    }
+  },
+  {
+    "id": "nl-nederlandse-zorgautoriteit",
+    "name": "Nederlandse Zorgautoriteit",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.nza.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "nza.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-nederlandwereldwijd",
+    "name": "NederlandWereldwijd",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.nederlandwereldwijd.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "nederlandwereldwijd.nl",
+      "netherlandsworldwide.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-netherlands-and-you",
+    "name": "Netherlands and you",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.netherlandsandyou.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "netherlandsandyou.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -4611,6 +6421,46 @@
     "notes": {
       "en": "annual Wall of Fame; t-shirt to gift certificate for serious findings; possible CVE",
       "id": "Wall of Fame tahunan; kaos s.d. gift certificate untuk temuan serius; kemungkinan CVE"
+    }
+  },
+  {
+    "id": "nl-netherlands-space-agency",
+    "name": "Netherlands Space Agency",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.nlsa.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "nlsa.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -4918,6 +6768,46 @@
     }
   },
   {
+    "id": "nl-nvwa",
+    "name": "Nederlandse Voedsel- en Warenautoriteit",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.nvwa.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "nvwa.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-nwb-bank",
     "name": "NWB Bank",
     "country_code": "NL",
@@ -5027,6 +6917,47 @@
     "notes": {
       "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "nl-officiele-bekendmakingen",
+    "name": "Officiële bekendmakingen",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.officielebekendmakingen.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "officielebekendmakingen.nl",
+      "zoek.officielebekendmakingen.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -5177,6 +7108,46 @@
     }
   },
   {
+    "id": "nl-onderzoeksraad-voor-veiligheid",
+    "name": "Onderzoeksraad voor Veiligheid",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://onderzoeksraad.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "onderzoeksraad.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-onvz",
     "name": "ONVZ",
     "country_code": "NL",
@@ -5213,6 +7184,46 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith reports under stated rules via email, security_txt.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, security_txt."
+    }
+  },
+  {
+    "id": "nl-openbaar-ministerie",
+    "name": "Openbaar Ministerie",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.om.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "om.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -5288,6 +7299,46 @@
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; reward is a typical Overbetuwe present (\"presentje\"); no name-mention or Hall of Fame promised; response 5 days",
       "id": "halaman responsible disclosure resmi; safe harbor eksplisit; reward berupa hadiah khas Overbetuwe (\"presentje\"); tidak ada janji penyebutan nama/Hall of Fame; respons 5 hari"
+    }
+  },
+  {
+    "id": "nl-overheid-nl",
+    "name": "Overheid.nl",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://overheid.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "overheid.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -5400,6 +7451,46 @@
     }
   },
   {
+    "id": "nl-pdok",
+    "name": "PDOK",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.pdok.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "pdok.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-pggm",
     "name": "PGGM",
     "country_code": "NL",
@@ -5471,6 +7562,46 @@
     "notes": {
       "en": "Philips is a Dutch multinational health technology company with a coordinated disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Philips adalah perusahaan teknologi kesehatan multinasional Belanda dengan halaman pengungkapan terkoordinasi; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "nl-pianoo",
+    "name": "PIANOo",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.pianoo.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "pianoo.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -5548,6 +7679,46 @@
     "notes": {
       "en": "Pixelbar is a Dutch hackerspace community that publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Pixelbar adalah komunitas hackerspace Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "nl-politie",
+    "name": "Politie",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.politie.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "politie.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -5814,6 +7985,47 @@
     }
   },
   {
+    "id": "nl-raad-van-state",
+    "name": "Raad van State",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.raadvanstate.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": "https://www.raadvanstate.nl/contact/",
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://raadvanstate.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "raadvanstate.nl"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-rabobank",
     "name": "Rabobank",
     "country_code": "NL",
@@ -5930,6 +8142,46 @@
     }
   },
   {
+    "id": "nl-regelhulp",
+    "name": "Regelhulp",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.regelhulp.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "regelhulp.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-rid-utrecht",
     "name": "RID Utrecht",
     "country_code": "NL",
@@ -5964,6 +8216,287 @@
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; a fitting reward for every report of a previously unknown issue; name mentioned on consent; single door for many Utrecht-region municipalities; ack 1 day, assessment 3 days",
       "id": "halaman responsible disclosure resmi; safe harbor eksplisit; reward yang pantas untuk setiap laporan masalah yang belum diketahui; nama disebut atas persetujuan; satu pintu untuk banyak gemeente regio Utrecht; ack 1 hari, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-rijksdienst-voor-het-cultureel-erfgoed",
+    "name": "Rijksdienst voor het Cultureel Erfgoed",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.cultureelerfgoed.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "cultureelerfgoed.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-rijksinspectie-digitale-infrastructuur",
+    "name": "Rijksinspectie Digitale Infrastructuur",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.rdi.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "rdi.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-rijksoverheid",
+    "name": "Rijksoverheid",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.rijksoverheid.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "rijksoverheid.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-rijksvaccinatieprogramma",
+    "name": "Rijksvaccinatieprogramma",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://rijksvaccinatieprogramma.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "rijksvaccinatieprogramma.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-rijksvastgoedbedrijf",
+    "name": "Rijksvastgoedbedrijf",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.rijksvastgoedbedrijf.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "rijksvastgoedbedrijf.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-rijkswaterstaat",
+    "name": "Rijkswaterstaat",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.rijkswaterstaat.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "rijkswaterstaat.nl",
+      "rws.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-rivm",
+    "name": "Rijksinstituut voor Volksgezondheid en Milieu",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.rivm.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "rivm.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -6155,6 +8688,87 @@
     "notes": {
       "en": "Passive reporting channel: Schiphol accepts reports of discovered flaws by email but offers no safe harbor; its page warns that looking into its systems may break Dutch or international law and asks reporters not to take further action to demonstrate an issue. Do not test.",
       "id": "Kanal pelaporan pasif: Schiphol menerima laporan celah yang ditemukan lewat email tetapi tidak menawarkan safe harbor; halamannya memperingatkan bahwa meneliti sistemnya dapat melanggar hukum Belanda atau internasional dan meminta pelapor tidak mengambil tindakan lebih lanjut untuk membuktikan masalah. Jangan melakukan pengujian."
+    }
+  },
+  {
+    "id": "nl-ruimtelijkeplannen-nl",
+    "name": "Ruimtelijkeplannen.nl",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.ruimtelijkeplannen.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "ruimtelijkeplannen.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-rvo",
+    "name": "Rijksdienst voor Ondernemend Nederland",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.rvo.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.rvo.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "rvo.nl"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -6420,6 +9034,86 @@
     }
   },
   {
+    "id": "nl-sitearchief",
+    "name": "Sitearchief",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.sitearchief.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.sitearchief.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "sitearchief.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-sociaal-en-cultureel-planbureau",
+    "name": "Sociaal en Cultureel Planbureau",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.scp.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "scp.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-solvinity",
     "name": "Solvinity",
     "country_code": "NL",
@@ -6680,6 +9374,46 @@
     "notes": {
       "en": "finder naming in public info; response ≤10 workdays; policy updated May 2026, monetary rewards discontinued",
       "id": "penyebutan penemu dalam info publik; respons ≤10 hari kerja; kebijakan diperbarui Mei 2026, reward uang dihentikan"
+    }
+  },
+  {
+    "id": "nl-tenderned",
+    "name": "TenderNed",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.tenderned.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.tenderned.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "tenderned.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -7015,6 +9749,47 @@
     "notes": {
       "en": "HoF with profile links; 5-7 workday response; 6 reporters/10 reports in 2026",
       "id": "HoF bertautan profil; respons 5-7 hari kerja; 6 pelapor/10 laporan pada 2026"
+    }
+  },
+  {
+    "id": "nl-tweede-kamer",
+    "name": "Tweede Kamer",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.tweedekamer.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": "https://www.tweedekamer.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "tweedekamer.nl"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -7698,6 +10473,46 @@
     }
   },
   {
+    "id": "nl-volkshuisvesting-nederland",
+    "name": "Volkshuisvesting Nederland",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.volkshuisvestingnederland.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "volkshuisvestingnederland.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-vopak",
     "name": "Vopak",
     "country_code": "NL",
@@ -7807,6 +10622,46 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy with partial safe harbor stated on page and Hall of Fame.",
       "id": "Kebijakan pengungkapan kerentanan terkoordinasi dengan safe harbor parsial tertulis di halaman dan Hall of Fame."
+    }
+  },
+  {
+    "id": "nl-vzinfo",
+    "name": "VZinfo",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.vzinfo.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "vzinfo.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -8189,6 +11044,46 @@
     }
   },
   {
+    "id": "nl-werken-voor-nederland",
+    "name": "Werken voor Nederland",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.werkenvoornederland.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "werkenvoornederland.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
     "id": "nl-windesheim-uas",
     "name": "Windesheim UAS",
     "country_code": "NL",
@@ -8225,6 +11120,86 @@
     "notes": {
       "en": "official responsible-disclosure policy; no legal steps for compliant reports; finder named on request; anonymous/pseudonymous reporting possible; response ≤5 workdays; security.txt contact security@windesheim.nl (expires 2027-02-07)",
       "id": "kebijakan responsible disclosure resmi; tidak ada langkah hukum untuk laporan yang patuh; penemu disebut atas permintaan; pelaporan anonim/pseudonim bisa; respons ≤5 hari kerja; kontak security.txt security@windesheim.nl (kedaluwarsa 2027-02-07)"
+    }
+  },
+  {
+    "id": "nl-wodc",
+    "name": "Wetenschappelijk Onderzoek- en Datacentrum",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.wodc.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "wodc.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "nl-wrr",
+    "name": "WRR",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.wrr.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "wrr.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
@@ -8412,6 +11387,46 @@
     "notes": {
       "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "nl-zorginstituut-nederland",
+    "name": "Zorginstituut Nederland",
+    "country_code": "NL",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.zorginstituutnederland.nl/",
+    "policy_url": "https://www.ncsc.nl/producten-en-diensten/kwetsbaarheid-melden-cvd",
+    "contact_url": null,
+    "contact_email": "security@ncsc.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.ncsc.nl/wall-of-fame",
+    "domains": [
+      "zorginstituutnederland.nl"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch central government coordinated vulnerability disclosure via NCSC, with research conditions, a token reward and wall of fame; the NCSC policy states no explicit legal safe harbor.",
+      "id": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
     }
   },
   {
