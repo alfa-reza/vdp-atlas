@@ -149,6 +149,45 @@
     }
   },
   {
+    "id": "se-bokadirekt",
+    "name": "Bokadirekt",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.bokadirekt.se/articles/security-policy",
+    "policy_url": "https://www.bokadirekt.se/articles/security-policy",
+    "contact_url": null,
+    "contact_email": "cto@bokadirekt.se",
+    "securitytxt_url": "https://www.bokadirekt.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.bokadirekt.se/articles/security-acknowledgements",
+    "domains": [
+      "bokadirekt.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active bug bounty scheme with testing and disclosure requirements and awards for critical flaws; report by email.",
+      "id": "Skema bug bounty aktif dengan persyaratan pengujian dan disclosure serta hadiah untuk celah kritis; laporkan melalui email."
+    }
+  },
+  {
     "id": "se-cert-se",
     "name": "CERT-SE (Swedish national CERT)",
     "country_code": "SE",
@@ -265,6 +304,53 @@
     }
   },
   {
+    "id": "se-glesys",
+    "name": "Glesys",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://docs.glesys.com/security/security-overview/responsible-disclosure-and-vulnerability-reporting",
+    "policy_url": "https://docs.glesys.com/security/security-overview/responsible-disclosure-and-vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": "security@glesys.com",
+    "securitytxt_url": "https://glesys.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "glesys.se",
+      "glesys.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Legal safe harbor If research follows this policy and is conducted in good faith: Glesys will not pursue legal action Activity will be treated as authorized under this policy",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Valid, high-impact reports may be acknowledged privately and a small reward or token of appreciation may be offered at Glesys discretion; no formal bug bounty or public hall of fame.",
+      "id": "Laporan valid berdampak tinggi dapat diakui secara privat dan imbalan kecil atau tanda apresiasi dapat ditawarkan atas kebijakan Glesys; tidak ada bug bounty formal atau hall of fame publik."
+    },
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Avoid testing production systems without permission; no test environments are provided, minimal impact only.",
+      "id": "Hindari menguji sistem produksi tanpa izin; tidak ada lingkungan uji yang disediakan, dampak minimal saja."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active responsible disclosure policy with defined scope, research guidelines and explicit safe harbor; reports by email to security@glesys.com. Policy asks researchers to avoid testing production systems without permission and to keep impact minimal.",
+      "id": "Kebijakan responsible disclosure aktif dengan ruang lingkup, panduan riset, dan safe harbor eksplisit; laporan melalui email ke security@glesys.com. Kebijakan meminta peneliti menghindari pengujian sistem produksi tanpa izin dan menjaga dampak seminimal mungkin."
+    }
+  },
+  {
     "id": "se-helsingborg-stad",
     "name": "Helsingborgs stad",
     "country_code": "SE",
@@ -300,6 +386,45 @@
     "notes": {
       "en": "",
       "id": ""
+    }
+  },
+  {
+    "id": "se-kalender",
+    "name": "Kalender.se",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://kalender.se/security/",
+    "policy_url": "https://kalender.se/security/",
+    "contact_url": null,
+    "contact_email": "support@kalender.se",
+    "securitytxt_url": "https://kalender.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://kalender.se/security/#hall-of-fame",
+    "domains": [
+      "kalender.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active security policy inviting reports on Kalender services and apps, with research rules using own accounts and test data and reporting by email.",
+      "id": "Kebijakan keamanan aktif yang mengundang laporan tentang layanan dan aplikasi Kalender, dengan aturan riset memakai akun dan data uji sendiri serta pelaporan melalui email."
     }
   },
   {
@@ -459,6 +584,48 @@
     }
   },
   {
+    "id": "se-lakemedelsverket",
+    "name": "Läkemedelsverket",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.lakemedelsverket.se/en/security/responsible-disclosure",
+    "policy_url": "https://www.lakemedelsverket.se/en/security/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "csirt@lakemedelsverket.se",
+    "securitytxt_url": "https://giftinformation.se/.well-known/security.txt",
+    "pgp_key_url": "https://www.lakemedelsverket.se/.well-known/public.pgp",
+    "hall_of_fame_url": "https://www.lakemedelsverket.se/en/security/thank-you",
+    "domains": [
+      "giftinformation.se",
+      "lakemedelsboken.se",
+      "lakemedelsverket.se",
+      "mpa.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active responsible disclosure policy welcoming independent security research within its scope and code of conduct; report to the CSIRT by email.",
+      "id": "Kebijakan responsible disclosure aktif yang menyambut riset keamanan independen dalam scope dan kode etiknya; laporkan ke CSIRT melalui email."
+    }
+  },
+  {
     "id": "se-lund-university",
     "name": "Lund University",
     "country_code": "SE",
@@ -532,6 +699,48 @@
     "notes": {
       "en": "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.",
       "id": "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
+    }
+  },
+  {
+    "id": "se-nibe-group",
+    "name": "NIBE Group",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vdp.nibegroup.com/",
+    "policy_url": "https://vdp.nibegroup.com/security/policy",
+    "contact_url": "https://vdp.nibegroup.com",
+    "contact_email": "psirt@nibegroup.com",
+    "securitytxt_url": "https://www.nibe.eu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nibe.se",
+      "nibegroup.com",
+      "nibe.eu"
+    ],
+    "channels": [
+      "portal",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active product security disclosure program for NIBE Group with explicit safe harbor and no monetary rewards; report via the portal or PSIRT email.",
+      "id": "Program disclosure keamanan produk aktif untuk NIBE Group dengan safe harbor eksplisit dan tanpa reward uang; laporkan melalui portal atau email PSIRT."
     }
   },
   {
@@ -963,6 +1172,45 @@
     }
   },
   {
+    "id": "se-sambla-group",
+    "name": "Sambla Group",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.samblagroup.com/responsible-disclosure/",
+    "policy_url": "https://www.samblagroup.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@samblagroup.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "advisa.se",
+      "samblagroup.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We offer a safe harbor provision, pledging not to pursue legal action against you for your research activities, provided your activities are conducted in good faith and fully comply with the terms of this vulnerability disclosure policy (VDP).",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active Sambla Group vulnerability disclosure guideline covering group subsidiaries including Advisa, with authorized testing rules and reporting by email.",
+      "id": "Pedoman pengungkapan kerentanan Sambla Group yang aktif, mencakup anak perusahaan grup termasuk Advisa, dengan aturan pengujian yang diizinkan dan pelaporan melalui email."
+    }
+  },
+  {
     "id": "se-sbab",
     "name": "SBAB",
     "country_code": "SE",
@@ -997,6 +1245,44 @@
     "notes": {
       "en": "SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "se-skandia",
+    "name": "Skandia",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.skandia.se/responsible-disclosure/",
+    "policy_url": "https://www.skandia.se/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@skandia.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skandia.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active responsible disclosure program for Skandia domains, encouraging security community reports by email within stated rules of engagement.",
+      "id": "Program responsible disclosure aktif untuk domain Skandia, mengundang laporan komunitas keamanan melalui email dalam aturan keterlibatan yang dinyatakan."
     }
   },
   {
@@ -1115,6 +1401,47 @@
     }
   },
   {
+    "id": "se-spares-nordic",
+    "name": "Spares Nordic AB",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.teknikdelar.se/rapportera-brist",
+    "policy_url": "https://www.teknikdelar.se/rapportera-brist",
+    "contact_url": null,
+    "contact_email": "disclosure@k-nets.se",
+    "securitytxt_url": "https://www.teknikdelar.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "teknikdelar.se",
+      "spares.se",
+      "k-nets.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Extend Safe Harbor for your vulnerability research that is related to this policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active vulnerability disclosure policy inviting good-faith research within scope; report via the published channel.",
+      "id": "Kebijakan pengungkapan kerentanan aktif yang mengundang riset beritikad baik dalam cakupan; laporkan melalui saluran yang diterbitkan."
+    }
+  },
+  {
     "id": "se-sunne-kommun",
     "name": "Sunne kommun",
     "country_code": "SE",
@@ -1154,6 +1481,45 @@
     }
   },
   {
+    "id": "se-svensk-exportkredit-sek",
+    "name": "Svensk Exportkredit (SEK)",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.sek.se/vdp",
+    "policy_url": "https://www.sek.se/vdp",
+    "contact_url": null,
+    "contact_email": "abuse@sek.se",
+    "securitytxt_url": "https://www.sek.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sek.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Not taking any legal action against you as long as you act in good faith and follow the guidelines below.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active vulnerability disclosure policy inviting good-faith research within scope; report via the published channel.",
+      "id": "Kebijakan pengungkapan kerentanan aktif yang mengundang riset beritikad baik dalam cakupan; laporkan melalui saluran yang diterbitkan."
+    }
+  },
+  {
     "id": "se-t-by-kommun",
     "name": "Täby kommun",
     "country_code": "SE",
@@ -1189,6 +1555,46 @@
     "notes": {
       "en": "Municipal responsible-reporting page: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Rules ask researchers not to exploit more than needed to demonstrate, not to read/alter/delete data, and not to affect availability. Promise: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Contact cyberincident@taby.se; receipt confirmed within a few working days. No reward or recognition offered.",
       "id": "Halaman pelaporan bertanggung jawab milik kotamadya: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan."
+    }
+  },
+  {
+    "id": "se-telenor-sverige",
+    "name": "Telenor Sverige",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vdp.telenor.se/",
+    "policy_url": "https://vdp.telenor.se/",
+    "contact_url": "https://vdp.telenor.se/",
+    "contact_email": "security@telenor.se",
+    "securitytxt_url": "https://www.telenor.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://vdp.telenor.se/p/Hall-of-fame",
+    "domains": [
+      "telenor.se"
+    ],
+    "channels": [
+      "portal",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active public bug bounty program via the Telenor vulnerability disclosure portal, with rewards for critical findings and a hall of fame.",
+      "id": "Program bug bounty publik aktif melalui portal disclosure kerentanan Telenor, dengan reward untuk temuan kritis dan hall of fame."
     }
   },
   {
@@ -1265,6 +1671,47 @@
     "notes": {
       "en": "Responsible disclosure policy with hall of fame recognition.",
       "id": "Kebijakan pengungkapan bertanggung jawab dengan pengakuan hall of fame."
+    }
+  },
+  {
+    "id": "se-tv4",
+    "name": "TV4",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://responsible-disclosure.tv4.se/01-policy.html",
+    "policy_url": "https://responsible-disclosure.tv4.se/01-policy.html",
+    "contact_url": "https://responsible-disclosure.tv4.se/40-contact.html",
+    "contact_email": "security@tv4.se",
+    "securitytxt_url": "https://www.tv4.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://responsible-disclosure.tv4.se/70-hall-of-fame.html",
+    "domains": [
+      "tv4.se",
+      "cmore.se",
+      "tv4play.se"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "As long as your intentions were good, you followed the rules of responsible disclosure, and you reported the finding immediately, we will not take any legal action against you.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active responsible disclosure policy inviting good-faith vulnerability research, with reporting via the contact page and security.txt.",
+      "id": "Kebijakan responsible disclosure aktif yang mengundang riset kerentanan dengan itikad baik, dengan pelaporan melalui halaman kontak dan security.txt."
     }
   },
   {

@@ -2657,6 +2657,46 @@
     }
   },
   {
+    "id": "de-truma",
+    "name": "Truma",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.truma.com/responsible-disclosure-policy/",
+    "policy_url": "https://www.truma.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@truma.com",
+    "securitytxt_url": "https://alde.se/.well-known/security.txt",
+    "pgp_key_url": "https://www.truma.com/.well-known/truma-pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "alde.se",
+      "truma.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Where reporting persons act in good faith, comply with this Policy, do not cause harm, do not infringe third-party rights and do not disclose information before coordinated disclosure, Truma will generally not pursue claims against them in relation to the report and the associated policy-compliant security testing.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active responsible disclosure policy for Truma products and digital services, covering the Alde brand domain, with reporting by email and rules for responsible testing.",
+      "id": "Kebijakan responsible disclosure aktif untuk produk dan layanan digital Truma, mencakup domain merek Alde, dengan pelaporan melalui email dan aturan pengujian yang bertanggung jawab."
+    }
+  },
+  {
     "id": "de-tu-braunschweig",
     "name": "TU Braunschweig",
     "country_code": "DE",

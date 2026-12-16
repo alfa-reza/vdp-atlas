@@ -390,6 +390,46 @@
     }
   },
   {
+    "id": "cz-notino",
+    "name": "Notino",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.notino.com/vulnerability-disclosure/",
+    "policy_url": "https://www.notino.com/vulnerability-disclosure/",
+    "contact_url": "https://www.notino.com/contact/",
+    "contact_email": "bugbounty@notino.com",
+    "securitytxt_url": "https://www.notino.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.notino.com/acknowledgements/",
+    "domains": [
+      "notino.se",
+      "notino.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with the rules of our program we will not bring any lawsuit against you or ask law enforcement to investigate you, unless we have reason to believe that you did not act in good faith.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active vulnerability disclosure program with testing rules and acknowledgements; report by email.",
+      "id": "Program disclosure kerentanan aktif dengan aturan pengujian dan pengakuan; laporkan melalui email."
+    }
+  },
+  {
     "id": "cz-npi-mojeedu-national-pedagogical-institute-of-the-czech-republic",
     "name": "NPI / mojeedu (National Pedagogical Institute of the Czech Republic)",
     "country_code": "CZ",
