@@ -7185,38 +7185,6 @@
     }
   },
   {
-    "id": "nl-infinitas-learning",
-    "name": "Infinitas Learning",
-    "country_code": "NL",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.infinitaslearning.com/security-policy/",
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "languages": [
-      "EN"
-    ],
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "policy_url": "https://www.infinitaslearning.com/security-policy/",
-    "contact_email": "security@infinitaslearning.com",
-    "securitytxt_url": "https://www.noordhoff.nl/.well-known/security.txt",
-    "domains": [
-      "noordhoff.nl"
-    ],
-    "notes": {
-      "en": "Passive reporting channel; the group security policy states active testing is not permitted without prior written authorization and offers no rewards or recognition.",
-      "id": "Saluran laporan pasif; kebijakan keamanan grup menyatakan pengujian aktif tidak diizinkan tanpa izin tertulis sebelumnya dan tidak menawarkan hadiah atau pengakuan."
-    }
-  },
-  {
     "id": "nl-informatiebeveiliging",
     "name": "Informatiebeveiliging",
     "country_code": "NL",
