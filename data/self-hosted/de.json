@@ -2704,45 +2704,6 @@
     }
   },
   {
-    "id": "de-tchibo-gmbh",
-    "name": "Tchibo GmbH",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.tchibo.ch/",
-    "policy_url": null,
-    "contact_url": null,
-    "contact_email": "security@tchibo.de",
-    "securitytxt_url": "https://www.tchibo.ch/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "tchibo.ch"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "DE",
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Tchibo GmbH; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Tchibo GmbH; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
-  },
-  {
     "id": "de-thueringen-cert",
     "name": "ThüringenCERT",
     "country_code": "DE",
