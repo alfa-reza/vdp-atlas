@@ -1954,7 +1954,7 @@
       "unknown"
     ],
     "restriction": {
-      "type": "account_required",
+      "type": "other",
       "en": "Reward only for verified Bitonic account holders; reporting is open.",
       "id": "Beloning hanya untuk pemilik akun Bitonic terverifikasi; pelaporan terbuka."
     },
