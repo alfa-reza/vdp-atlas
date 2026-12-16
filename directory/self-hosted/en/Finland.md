@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Finland.md)
 
-**4 active VDPs/bounties** · **9 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (4)](#universities--institutions-4)
+**5 active VDPs/bounties** · **9 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (4)](#universities--institutions-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -10,6 +10,7 @@
 - <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
 - <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
 - <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
 - <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
@@ -34,10 +35,11 @@
 
 - **Helsinki** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [HUS-yhtymä (Helsinki University Hospital)](https://www.hus.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (5)
+## Companies & platforms (6)
 
 - [Aktia Bank](https://www.aktia.fi/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Aves Netsec](https://www.avesnetsec.com/security)
+- [KONE Corporation](https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Sanoma](https://www.sanoma.com/en/responsible-disclosure-statement/)
 - [Verisure](https://www.verisure.fi/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 ### Passive reporting channels (1)

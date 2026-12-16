@@ -38,7 +38,7 @@
 | [Ecuador](Ecuador.md) | 3 | 4 |
 | [Egypt](Egypt.md) | 7 | 5 |
 | [Estonia](Estonia.md) | 2 | 4 |
-| [Finland](Finland.md) | 4 | 9 |
+| [Finland](Finland.md) | 5 | 9 |
 | [France](France.md) | 12 | 31 |
 | [Georgia](Georgia.md) | 3 | 3 |
 | [Germany](Germany.md) | 50 | 29 |

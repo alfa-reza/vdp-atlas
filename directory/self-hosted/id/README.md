@@ -34,7 +34,7 @@
 | [Ekuador](Ecuador.md) | 3 | 4 |
 | [Estonia](Estonia.md) | 2 | 4 |
 | [Filipina](Philippines.md) | 3 | 11 |
-| [Finlandia](Finland.md) | 4 | 9 |
+| [Finlandia](Finland.md) | 5 | 9 |
 | [Georgia](Georgia.md) | 3 | 3 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hongaria](Hungary.md) | 1 | 1 |
