@@ -1637,7 +1637,10 @@
       "unknown"
     ],
     "reward": "discretionary",
-    "reward_details": "Reward for a previously unknown security problem; size depends on severity and report quality.",
+    "reward_details": {
+      "en": "Reward for a previously unknown security problem; size depends on severity and report quality.",
+      "id": "Imbalan untuk masalah keamanan yang belum diketahui; besarnya bergantung pada keparahan dan kualitas laporan."
+    },
     "languages": [
       "EN",
       "NL"
@@ -1949,7 +1952,10 @@
       "unknown"
     ],
     "reward": "discretionary",
-    "reward_details": "Discretionary reward paid in Bitcoin to verified account holders only.",
+    "reward_details": {
+      "en": "Discretionary reward paid in Bitcoin to verified account holders only.",
+      "id": "Imbalan diskresioner dibayar dalam Bitcoin hanya untuk pemilik akun terverifikasi."
+    },
     "languages": [
       "unknown"
     ],
@@ -2523,7 +2529,10 @@
       "cito.nl"
     ],
     "safe_harbor_evidence": "Als je je aan bovenstaande voorwaarden hebt gehouden zullen wij in principe geen juridische stappen tegen je ondernemen betreffende de melding.",
-    "reward_details": "Reward for previously unknown problems; in principle no financial compensation.",
+    "reward_details": {
+      "en": "Reward for previously unknown problems; in principle no financial compensation.",
+      "id": "Imbalan untuk masalah yang belum diketahui; pada prinsipnya tanpa kompensasi finansial."
+    },
     "notes": {
       "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
       "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
@@ -2626,7 +2635,10 @@
       "unknown"
     ],
     "reward": "discretionary",
-    "reward_details": "Monetary reward may be offered, typical range 30 to 300 euro by severity.",
+    "reward_details": {
+      "en": "Monetary reward may be offered, typical range 30 to 300 euro by severity.",
+      "id": "Imbalan uang dapat ditawarkan, kisaran umum 30 sampai 300 euro menurut keparahan."
+    },
     "languages": [
       "unknown"
     ],
@@ -3008,7 +3020,10 @@
       "thanks"
     ],
     "reward": "token",
-    "reward_details": "Minimum reward is a EUR 50 gift certificate for a previously unknown security problem.",
+    "reward_details": {
+      "en": "Minimum reward is a EUR 50 gift certificate for a previously unknown security problem.",
+      "id": "Imbalan minimum berupa voucer hadiah 50 euro untuk masalah keamanan yang belum diketahui."
+    },
     "languages": [
       "EN",
       "NL",
@@ -5754,7 +5769,10 @@
       "schiedam.nl"
     ],
     "safe_harbor_evidence": "Wanneer u zich houdt aan dit CVD-beleid, heeft de gemeente Schiedam geen aanleiding om juridische stappen tegen u te ondernemen vanwege het uitgevoerde beveiligingsonderzoek.",
-    "reward_details": "Possible token of appreciation for a valid report; no standard financial reward.",
+    "reward_details": {
+      "en": "Possible token of appreciation for a valid report; no standard financial reward.",
+      "id": "Kemungkinan tanda terima kasih untuk laporan valid; tanpa imbalan finansial standar."
+    },
     "notes": {
       "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
       "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
@@ -8422,7 +8440,10 @@
       "unknown"
     ],
     "reward": "token",
-    "reward_details": "Discretionary non-monetary reward decided per case.",
+    "reward_details": {
+      "en": "Discretionary non-monetary reward decided per case.",
+      "id": "Imbalan non-uang diskresioner yang diputuskan per kasus."
+    },
     "languages": [
       "NL",
       "EN"
@@ -8882,7 +8903,10 @@
       "letsserve.nl"
     ],
     "safe_harbor_evidence": "Indien je aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen jou doen en ook geen civielrechtelijke zaak tegen jou aanspannen.",
-    "reward_details": "Sometimes a small token of appreciation; no entitlement to a reward.",
+    "reward_details": {
+      "en": "Sometimes a small token of appreciation; no entitlement to a reward.",
+      "id": "Kadang tanda terima kasih kecil; tidak ada hak atas imbalan."
+    },
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
@@ -10352,7 +10376,10 @@
       "nki.nl"
     ],
     "safe_harbor_evidence": "If you report vulnerabilities to us via our Coordinated Vulnerability Disclosure policy, we have no reason to attach legal consequences to your report.",
-    "reward_details": "In exceptional cases a reward may be provided depending on the nature of the report.",
+    "reward_details": {
+      "en": "In exceptional cases a reward may be provided depending on the nature of the report.",
+      "id": "Dalam kasus luar biasa imbalan dapat diberikan bergantung pada sifat laporan."
+    },
     "notes": {
       "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
       "id": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
@@ -10662,7 +10689,10 @@
       "nipv.nl"
     ],
     "safe_harbor_evidence": "Als u zich aan bovenstaande voorwaarden heeft gehouden zullen wij geen juridische stappen tegen u ondernemen betreffende de melding.",
-    "reward_details": "Non-monetary reward based on severity, impact and report quality; never in monetary form.",
+    "reward_details": {
+      "en": "Non-monetary reward based on severity, impact and report quality; never in monetary form.",
+      "id": "Imbalan non-uang berdasarkan keparahan, dampak, dan kualitas laporan; tidak pernah dalam bentuk uang."
+    },
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
@@ -12103,7 +12133,10 @@
       "pay.nl"
     ],
     "safe_harbor_evidence": "If you act in good faith, carefully and in accordance with the rules below, we will not file a report.",
-    "reward_details": "Reward based on risk and impact, varying from a t-shirt to a monetary reward.",
+    "reward_details": {
+      "en": "Reward based on risk and impact, varying from a t-shirt to a monetary reward.",
+      "id": "Imbalan berdasarkan risiko dan dampak, dari kaus sampai imbalan uang."
+    },
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
@@ -12937,7 +12970,10 @@
       "thanks"
     ],
     "reward": "discretionary",
-    "reward_details": "A reward may be given per case; form and amount are not fixed in advance.",
+    "reward_details": {
+      "en": "A reward may be given per case; form and amount are not fixed in advance.",
+      "id": "Imbalan dapat diberikan per kasus; bentuk dan jumlahnya tidak ditetapkan di awal."
+    },
     "languages": [
       "NL",
       "EN"
@@ -13956,7 +13992,10 @@
       "stagemarkt.nl"
     ],
     "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in regard to the report.",
-    "reward_details": "Reward for previously unknown security problems, minimum a 50 euro gift certificate.",
+    "reward_details": {
+      "en": "Reward for previously unknown security problems, minimum a 50 euro gift certificate.",
+      "id": "Imbalan untuk masalah keamanan yang belum diketahui, minimum voucer hadiah 50 euro."
+    },
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
@@ -16342,7 +16381,10 @@
       "vimexx.nl"
     ],
     "safe_harbor_evidence": "Never taking legal action against responsible researchers.",
-    "reward_details": "Bounty rewards for accepted reports via the submission portal named in the policy.",
+    "reward_details": {
+      "en": "Bounty rewards for accepted reports via the submission portal named in the policy.",
+      "id": "Imbalan bounty untuk laporan yang diterima melalui portal pengiriman yang disebut dalam kebijakan."
+    },
     "notes": {
       "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
       "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
