@@ -3234,44 +3234,5 @@
       "en": "Xing is a German social network headquartered in Hamburg that publishes an RFC 2350 security policy.",
       "id": "Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350."
     }
-  },
-  {
-    "id": "de-xing-se-co-kg",
-    "name": "XING SE & Co KG",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://new-work.se/en",
-    "policy_url": null,
-    "contact_url": null,
-    "contact_email": "security-reports@xing.com",
-    "securitytxt_url": "https://www.xing.com/.well-known/security.txt",
-    "pgp_key_url": "https://www.xing.com/.well-known/openpgpkey/xing-security.asc",
-    "hall_of_fame_url": null,
-    "domains": [
-      "new-work.se",
-      "xing.com"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
   }
 ]
