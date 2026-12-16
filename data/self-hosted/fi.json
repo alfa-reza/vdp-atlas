@@ -495,5 +495,42 @@
       "en": "Home-alarm/monitoring company operating in several European countries. No participant limit stated.",
       "id": "Perusahaan alarm/pemantauan rumah yang beroperasi di beberapa negara Eropa. Tidak ada batas peserta."
     }
+  },
+  {
+    "id": "fi-kone-cvd",
+    "name": "KONE Corporation",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html",
+    "policy_url": "https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html",
+    "contact_url": "https://www.kone.com/global/en/contact-us.html",
+    "contact_email": "security@kone.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kone.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "KONE will not initiate or support legal action against you, will not refer your activities to law enforcement for investigation, and will not pursue claims under our Terms of Service or similar restrictions for good-faith CVD activities.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finland-based lift and escalator company. Its official CVD policy accepts anonymous reports to security@kone.com and provides conditional legal safe harbor for good-faith research; reporter credit may appear in advisories. KONE says its bounty program is separate and is not required for CVD reporting.",
+      "id": "Perusahaan lift dan eskalator berbasis di Finlandia. Kebijakan CVD resminya menerima laporan anonim ke security@kone.com dan memberi safe harbor hukum bersyarat untuk riset beriktikad baik; kredit pelapor dapat dicantumkan dalam advisori. KONE menyatakan program bounty terpisah dan tidak diwajibkan untuk pelaporan CVD."
+    }
   }
 ]
