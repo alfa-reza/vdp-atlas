@@ -188,6 +188,45 @@
     }
   },
   {
+    "id": "de-baden-baden",
+    "name": "Stadt Baden-Baden",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.baden-baden.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "irt-ext@komm.one",
+    "securitytxt_url": "https://baden-baden.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "baden-baden.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists irt-ext@komm.one as the reporting contact for Stadt Baden-Baden. Intake is handled by the komm.one incident response team for Baden-Wuerttemberg municipalities. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Baden-Baden. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
     "id": "de-bamf-federal-office-for-migration-and-refugees",
     "name": "BAMF; Federal Office for Migration and Refugees",
     "country_code": "DE",
@@ -260,6 +299,123 @@
     "notes": {
       "en": "German chemical multinational headquartered in Ludwigshafen with a responsible disclosure statement.",
       "id": "Perusahaan kimia multinasional asal Jerman yang berkantor pusat di Ludwigshafen dengan pernyataan pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "de-bauhaus-universitaet-weimar",
+    "name": "Bauhaus-Universität Weimar",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-weimar.de/de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "nutzerservice@uni-weimar.de",
+    "securitytxt_url": "https://www.uni-weimar.de/de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-weimar.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Bauhaus-Universität Weimar via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Bauhaus-Universität Weimar melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-bayerische-staatsbibliothek",
+    "name": "Bayerische Staatsbibliothek",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.bsb-muenchen.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@bsb-muenchen.de",
+    "securitytxt_url": "https://www.bsb-muenchen.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bsb-muenchen.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-bayerischer-landesbeauftragter-datenschutz",
+    "name": "Der Bayerische Landesbeauftragte für den Datenschutz",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.datenschutz-bayern.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "poststelle@datenschutz-bayern.de",
+    "securitytxt_url": "https://datenschutz-bayern.de/security.txt",
+    "pgp_key_url": "https://www.datenschutz-bayern.de/download/BayerDatenschutzbeauftragter.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "datenschutz-bayern.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Der Bayerische Landesbeauftragte für den Datenschutz via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Der Bayerische Landesbeauftragte für den Datenschutz melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -376,6 +532,85 @@
     }
   },
   {
+    "id": "de-bht-berlin",
+    "name": "Berliner Hochschule für Technik (BHT)",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.bht-berlin.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@bht-berlin.de",
+    "securitytxt_url": "https://www.bht-berlin.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.bht-berlin.de/hall-of-fame",
+    "domains": [
+      "bht-berlin.de",
+      "beuth-hochschule.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Berliner Hochschule für Technik (BHT); no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Berliner Hochschule für Technik (BHT); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-bibb",
+    "name": "Bundesinstitut für Berufsbildung (BIBB)",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.bibb.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "isb@bibb.de",
+    "securitytxt_url": "https://bibb.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bibb.de",
+      "anerkennung-in-deutschland.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists isb@bibb.de as the reporting contact for Bundesinstitut für Berufsbildung (BIBB). No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan isb@bibb.de sebagai kontak pelaporan untuk Bundesinstitut für Berufsbildung (BIBB). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
     "id": "de-bitcoin-de",
     "name": "Bitcoin.de",
     "country_code": "DE",
@@ -410,6 +645,46 @@
     "notes": {
       "en": "German cryptocurrency exchange with a bug bounty program.",
       "id": "Bursa kripto Jerman dengan program bug bounty."
+    }
+  },
+  {
+    "id": "de-bkm-kulturstaatsminister",
+    "name": "Der Beauftragte der Bundesregierung für Kultur und Medien (BKM)",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://kulturstaatsminister.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "poststelle@bkm.bund.de",
+    "securitytxt_url": "https://kulturstaatsminister.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kulturstaatsminister.de",
+      "kulturstaatsministerin.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Der Beauftragte der Bundesregierung für Kultur und Medien (BKM) via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Der Beauftragte der Bundesregierung für Kultur und Medien (BKM) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -484,6 +759,281 @@
     "notes": {
       "en": "German engineering and technology company headquartered in Gerlingen; listed in diodb as partial safe harbor (unverified).",
       "id": "Perusahaan teknik dan teknologi Jerman yang berkantor pusat di Gerlingen; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-braunschweig",
+    "name": "Stadt Braunschweig",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.braunschweig.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sicherheit@braunschweig.de",
+    "securitytxt_url": "https://www.braunschweig.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "braunschweig.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-sicherheit@braunschweig.de as the reporting contact for Stadt Braunschweig. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-sicherheit@braunschweig.de sebagai kontak pelaporan untuk Stadt Braunschweig. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-bundesagentur-fuer-arbeit",
+    "name": "Bundesagentur für Arbeit",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.arbeitsagentur.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@arbeitsagentur.de",
+    "securitytxt_url": "https://www.arbeitsagentur.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.arbeitsagentur.de/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "arbeitsagentur.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Bundesagentur für Arbeit; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Bundesagentur für Arbeit; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-bundesamt-soziale-sicherung",
+    "name": "Bundesamt für Soziale Sicherung",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.bundesamtsozialesicherung.de/de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bas.bund.de",
+    "securitytxt_url": "https://www.bundesamtsozialesicherung.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bundesamtsozialesicherung.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Bundesamt für Soziale Sicherung via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Bundesamt für Soziale Sicherung melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-bundesdruckerei",
+    "name": "Bundesdruckerei",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.bundesdruckerei.de/en/vulnerability-policy",
+    "policy_url": "https://www.bundesdruckerei.de/en/vulnerability-policy",
+    "contact_url": null,
+    "contact_email": "vulnerability-report@bdr.de",
+    "securitytxt_url": "https://www.bundesdruckerei.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.bundesdruckerei.de/pub_files/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bundesdruckerei.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive vulnerability reporting channel for Bundesdruckerei under its published policy; no testing authorization stated in the reviewed evidence.",
+      "id": "Saluran laporan kerentanan pasif untuk Bundesdruckerei menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    }
+  },
+  {
+    "id": "de-bundespolizei",
+    "name": "Bundespolizei",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.bundespolizei.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert-bpol@polizei.bund.de",
+    "securitytxt_url": "https://bundespolizei.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bundespolizei.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Bundespolizei; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Bundespolizei; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-bundesportal",
+    "name": "Bundesportal",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://verwaltung.bund.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support-bundesportal@bdr.de",
+    "securitytxt_url": "https://verwaltung.bund.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "verwaltung.bund.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-bundeswehr",
+    "name": "Bundeswehr",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.bundeswehr.de/de/security-policy",
+    "policy_url": "https://www.bundeswehr.de/de/security-policy",
+    "contact_url": null,
+    "contact_email": "security@bundeswehr.org",
+    "securitytxt_url": "https://www.bundeswehr.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.bundeswehr.de/de/security-policy/danksagung",
+    "domains": [
+      "bundeswehr.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive vulnerability reporting channel for Bundeswehr under its published policy; no testing authorization stated in the reviewed evidence.",
+      "id": "Saluran laporan kerentanan pasif untuk Bundeswehr menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
     }
   },
   {
@@ -714,6 +1264,45 @@
     }
   },
   {
+    "id": "de-charite",
+    "name": "Charité – Universitätsmedizin Berlin",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.charite.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sicherheit@charite.de",
+    "securitytxt_url": "https://www.charite.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "charite.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-sicherheit@charite.de as the reporting contact for Charité – Universitätsmedizin Berlin. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-sicherheit@charite.de sebagai kontak pelaporan untuk Charité – Universitätsmedizin Berlin. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
     "id": "de-chip",
     "name": "CHIP",
     "country_code": "DE",
@@ -789,6 +1378,84 @@
     }
   },
   {
+    "id": "de-datenschutz-berlin",
+    "name": "Berliner Beauftragte für Datenschutz und Informationsfreiheit",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.datenschutz-berlin.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec@datenschutz-berlin.de",
+    "securitytxt_url": "https://datenschutz-berlin.de/.well-known/security.txt",
+    "pgp_key_url": "https://datenschutz-berlin.de/.well-known/infosec_public.asc",
+    "hall_of_fame_url": "https://www.datenschutz-berlin.de/infothek/sicherheitsdanksagungen/",
+    "domains": [
+      "datenschutz-berlin.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists infosec@datenschutz-berlin.de as the reporting contact for Berliner Beauftragte für Datenschutz und Informationsfreiheit. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan infosec@datenschutz-berlin.de sebagai kontak pelaporan untuk Berliner Beauftragte für Datenschutz und Informationsfreiheit. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-dena",
+    "name": "Deutsche Energie-Agentur GmbH (dena)",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.dena.de/",
+    "policy_url": null,
+    "contact_url": "https://www.dena.de/security",
+    "contact_email": null,
+    "securitytxt_url": "https://www.dena.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dena.de"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Deutsche Energie-Agentur GmbH (dena); no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsche Energie-Agentur GmbH (dena); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-denic",
     "name": "DENIC eG",
     "country_code": "DE",
@@ -825,6 +1492,45 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
       "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-desy",
+    "name": "Deutsches Elektronen-Synchrotron (DESY)",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://desy.de/index_ger.html",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "d4@desy.de",
+    "securitytxt_url": "https://desy.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "desy.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Deutsches Elektronen-Synchrotron (DESY); no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsches Elektronen-Synchrotron (DESY); tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -865,6 +1571,85 @@
     }
   },
   {
+    "id": "de-deutsche-bundesbank",
+    "name": "Deutsche Bundesbank",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.bundesbank.de/de",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@babiel.com",
+    "securitytxt_url": "https://www.bundesbank.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.bundesbank.de/security/acknowledgments",
+    "domains": [
+      "bundesbank.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Deutsche Bundesbank via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Deutsche Bundesbank melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-deutsche-rentenversicherung-bund",
+    "name": "Deutsche Rentenversicherung Bund",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Home",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert-drv@drv-bund.de",
+    "securitytxt_url": "https://www.deutsche-rentenversicherung.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "deutsche-rentenversicherung.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Deutsche Rentenversicherung Bund; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsche Rentenversicherung Bund; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-dfb",
     "name": "Deutscher Fußball-Bund (DFB)",
     "country_code": "DE",
@@ -901,6 +1686,165 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure channel for Deutscher Fußball-Bund (DFB); follow the published policy rules and scope before any testing.",
       "id": "Saluran coordinated vulnerability disclosure untuk Deutscher Fußball-Bund (DFB); ikuti aturan dan ruang lingkup kebijakan yang diterbitkan sebelum pengujian apa pun."
+    }
+  },
+  {
+    "id": "de-dhbw",
+    "name": "Duale Hochschule Baden-Württemberg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.dhbw.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec@dhbw.de",
+    "securitytxt_url": "https://www.dhbw.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dhbw.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists infosec@dhbw.de as the reporting contact for Duale Hochschule Baden-Württemberg. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan infosec@dhbw.de sebagai kontak pelaporan untuk Duale Hochschule Baden-Württemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-dhbw-stuttgart",
+    "name": "DHBW Stuttgart",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.dhbw-stuttgart.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-contact@dhbw-stuttgart.de",
+    "securitytxt_url": "https://dhbw-stuttgart.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dhbw-stuttgart.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for DHBW Stuttgart via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk DHBW Stuttgart melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-dkfz",
+    "name": "Deutsches Krebsforschungszentrum (DKFZ)",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.dkfz.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@dkfz.de",
+    "securitytxt_url": "https://www.dkfz.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dkfz.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Deutsches Krebsforschungszentrum (DKFZ); no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsches Krebsforschungszentrum (DKFZ); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-dlr",
+    "name": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.dlr.de/de",
+    "policy_url": null,
+    "contact_url": "https://www.dlr.de/en/contact-form",
+    "contact_email": "csirt@dlr.de",
+    "securitytxt_url": "https://dlr.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.dlr.de/.well-known/csirt.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "dlr.de"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Deutsches Zentrum für Luft- und Raumfahrt (DLR); no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsches Zentrum für Luft- und Raumfahrt (DLR); tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -979,6 +1923,84 @@
     }
   },
   {
+    "id": "de-esslingen",
+    "name": "Stadt Esslingen am Neckar",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.esslingen.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "irt-ext@komm.one",
+    "securitytxt_url": "https://www.esslingen.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "esslingen.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists irt-ext@komm.one as the reporting contact for Stadt Esslingen am Neckar. Intake is handled by the komm.one incident response team for Baden-Wuerttemberg municipalities. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Esslingen am Neckar. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-fachhochschule-potsdam",
+    "name": "Fachhochschule Potsdam",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.fh-potsdam.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@fh-potsdam.de",
+    "securitytxt_url": "https://fh-potsdam.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fh-potsdam.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University of applied sciences in Potsdam. Reporting channel only; no testing authorization is stated.",
+      "id": "Kanal pelaporan Fachhochschule Potsdam di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-fairexa-institut",
     "name": "fairEXA Institut gGmbH",
     "country_code": "DE",
@@ -1015,6 +2037,47 @@
     "notes": {
       "en": "German exam software institute; policy covers its software suite, website and operated customer services, with coordinated disclosure timelines. Policy invites good-faith security research within its stated scope and rules.",
       "id": "Program fairEXA Institut gGmbH di Jerman. Kebijakan mengundang riset keamanan dengan itikad baik dalam ruang lingkup dan aturan yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-fau",
+    "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.fau.de/",
+    "policy_url": null,
+    "contact_url": "https://www.rrze.fau.de/infocenter/kontakt-hilfe/sicherheitsvorfaelle/abuse/",
+    "contact_email": "abuse@fau.de",
+    "securitytxt_url": "https://www.fau.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fau.de",
+      "uni-erlangen.de"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Friedrich-Alexander-Universität Erlangen-Nürnberg; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Friedrich-Alexander-Universität Erlangen-Nürnberg; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1057,6 +2120,45 @@
     }
   },
   {
+    "id": "de-fh-dortmund",
+    "name": "Fachhochschule Dortmund",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.fh-dortmund.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sicherheitsvorfall@fh-dortmund.de",
+    "securitytxt_url": "https://fh-dortmund.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fh-dortmund.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-sicherheitsvorfall@fh-dortmund.de as the reporting contact for Fachhochschule Dortmund. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-sicherheitsvorfall@fh-dortmund.de sebagai kontak pelaporan untuk Fachhochschule Dortmund. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
     "id": "de-fh-m-nster",
     "name": "FH Münster",
     "country_code": "DE",
@@ -1092,6 +2194,44 @@
     "notes": {
       "en": "HoF or letter of thanks",
       "id": "HoF atau surat terima kasih"
+    }
+  },
+  {
+    "id": "de-fh-suedwestfalen",
+    "name": "Fachhochschule Südwestfalen",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.fh-swf.de/de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@fh-swf.de",
+    "securitytxt_url": "https://www.fh-swf.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fh-swf.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Fachhochschule Südwestfalen; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Fachhochschule Südwestfalen; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1132,6 +2272,45 @@
     "notes": {
       "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
       "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-foerderdatenbank",
+    "name": "Förderdatenbank des Bundes",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://validate.perfdrive.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sibe@bmwe.bund.de",
+    "securitytxt_url": "https://www.foerderdatenbank.de/static/security/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "foerderdatenbank.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-sibe@bmwe.bund.de as the reporting contact for Förderdatenbank des Bundes. Contact is at the Federal Ministry for Economic Affairs and Energy (BMWE). No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-sibe@bmwe.bund.de sebagai kontak pelaporan untuk Förderdatenbank des Bundes. Kontak berada di Kementerian Federal Urusan Ekonomi dan Energi (BMWE). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
     }
   },
   {
@@ -1255,6 +2434,46 @@
     }
   },
   {
+    "id": "de-fu-berlin",
+    "name": "Freie Universität Berlin",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.fu-berlin.de/",
+    "policy_url": null,
+    "contact_url": "https://security.fu-berlin.de",
+    "contact_email": "abuse@fu-berlin.de",
+    "securitytxt_url": "https://security.fu-berlin.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fu-berlin.de"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Freie Universität Berlin; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Freie Universität Berlin; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-fulda-uas",
     "name": "Fulda UAS",
     "country_code": "DE",
@@ -1329,6 +2548,44 @@
     }
   },
   {
+    "id": "de-gelsenkirchen",
+    "name": "Stadt Gelsenkirchen",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.gelsenkirchen.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "gkd@gkd-el.de",
+    "securitytxt_url": "https://www.gelsenkirchen.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gelsenkirchen.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists gkd@gkd-el.de as the reporting contact for Stadt Gelsenkirchen. Intake contact is at GKD Emscher-Lippe, the municipal IT provider. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan gkd@gkd-el.de sebagai kontak pelaporan untuk Stadt Gelsenkirchen. Kontak penerimaan berada di GKD Emscher-Lippe, penyedia TI pemerintah daerah. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
     "id": "de-germany-bsi-cert-bund-cvd",
     "name": "Germany; BSI/CERT-Bund CVD",
     "country_code": "DE",
@@ -1365,6 +2622,45 @@
     "notes": {
       "en": "Open to international researchers. BSI CVD guideline for German government systems: encrypted CVD form; BSI acts as national CVD coordinator and trusted intermediary; explicit safe harbor stated in policy; PoC + CWE + CVSS required (raw automated-scan reports invalid); feedback on every report, Hall of Fame/acknowledgment on request; vulnerability@bsi.bund.de.",
       "id": "Terbuka untuk peneliti internasional. Pedoman CVD BSI untuk sistem pemerintah Jerman: formulir CVD terenkripsi; BSI bertindak sebagai koordinator CVD nasional dan perantara tepercaya; safe harbor eksplisit tertulis di kebijakan; PoC + CWE + CVSS wajib (laporan pemindai otomatis mentah tidak valid); umpan balik tiap laporan, Hall of Fame/pengakuan atas permintaan; vulnerability@bsi.bund.de."
+    }
+  },
+  {
+    "id": "de-giessen",
+    "name": "Stadt Gießen",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.giessen.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sicherheit@giessen.de",
+    "securitytxt_url": "https://www.giessen.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "giessen.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-sicherheit@giessen.de as the reporting contact for Stadt Gießen. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-sicherheit@giessen.de sebagai kontak pelaporan untuk Stadt Gießen. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
     }
   },
   {
@@ -1445,6 +2741,44 @@
     }
   },
   {
+    "id": "de-govdata",
+    "name": "GovData",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.govdata.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sicherheit@fitko.de",
+    "securitytxt_url": "https://www.govdata.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "govdata.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-sicherheit@fitko.de as the reporting contact for GovData. Contact is at FITKO, which operates the portal for federal and state governments. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-sicherheit@fitko.de sebagai kontak pelaporan untuk GovData. Kontak berada di FITKO, yang mengoperasikan portal untuk pemerintah federal dan negara bagian. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
     "id": "de-greenbone",
     "name": "GreenBone",
     "country_code": "DE",
@@ -1520,6 +2854,161 @@
     }
   },
   {
+    "id": "de-gruene-bundestag",
+    "name": "Bündnis 90/Die Grünen Bundestagsfraktion",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.gruene-bundestag.de/",
+    "policy_url": null,
+    "contact_url": "https://www.gruene-bundestag.de/kontakt/",
+    "contact_email": null,
+    "securitytxt_url": "https://www.gruene-bundestag.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gruene-bundestag.de"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Bündnis 90/Die Grünen Bundestagsfraktion; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Bündnis 90/Die Grünen Bundestagsfraktion; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-h-brs",
+    "name": "Hochschule Bonn-Rhein-Sieg (H-BRS)",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.h-brs.de/de",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@h-brs.de",
+    "securitytxt_url": "https://www.h-brs.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "h-brs.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Hochschule Bonn-Rhein-Sieg (H-BRS); no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Hochschule Bonn-Rhein-Sieg (H-BRS); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-hansestadt-wismar",
+    "name": "Hansestadt Wismar",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.wismar.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "BAlsleben@wismar.de",
+    "securitytxt_url": "https://www.wismar.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wismar.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Hansestadt Wismar via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Hansestadt Wismar melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-heidelberg",
+    "name": "Stadt Heidelberg",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.heidelberg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "irt-ext@komm.one",
+    "securitytxt_url": "https://www.heidelberg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "heidelberg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists irt-ext@komm.one as the reporting contact for Stadt Heidelberg. Intake is handled by the komm.one incident response team for Baden-Wuerttemberg municipalities. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Heidelberg. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
     "id": "de-helios",
     "name": "Helios",
     "country_code": "DE",
@@ -1554,6 +3043,45 @@
     "notes": {
       "en": "German hospital group Helios Gesundheit with a dedicated bug bounty page.",
       "id": "Grup rumah sakit Jerman Helios Gesundheit dengan halaman bug bounty khusus."
+    }
+  },
+  {
+    "id": "de-hmbbfdi-hamburg",
+    "name": "Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit (HmbBfDI)",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://datenschutz-hamburg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "mailbox@datenschutz.hamburg.de",
+    "securitytxt_url": "https://datenschutz-hamburg.de/.well-known/security.txt",
+    "pgp_key_url": "https://datenschutz-hamburg.de/fileadmin/user_upload/HmbBfDI/pgp-schluessel-hmbbfdi.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "datenschutz-hamburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit (HmbBfDI) via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit (HmbBfDI) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1594,6 +3122,276 @@
     "safe_harbor_evidence": "not to initiate criminal proceedings against you as long as you have complied with the principles. This does not apply if recognisable criminal intentions have been or are being pursued.",
     "securitytxt_url": "https://www.hs-bremen.de/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "de-hochschule-koblenz",
+    "name": "Hochschule Koblenz",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.hs-koblenz.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@hs-koblenz.de",
+    "securitytxt_url": "https://www.hs-koblenz.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hs-koblenz.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University of applied sciences in Koblenz. Reporting channel only; no testing authorization is stated.",
+      "id": "Kanal pelaporan Hochschule Koblenz di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-hochschule-niederrhein",
+    "name": "Hochschule Niederrhein",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.hs-niederrhein.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@hs-niederrhein.de",
+    "securitytxt_url": "https://www.hs-niederrhein.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hs-niederrhein.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-hochschule-trier",
+    "name": "Hochschule Trier",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.hochschule-trier.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informationssicherheit@hochschule-trier.de",
+    "securitytxt_url": "https://www.hochschule-trier.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hochschule-trier.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists informationssicherheit@hochschule-trier.de as the reporting contact for Hochschule Trier. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan informationssicherheit@hochschule-trier.de sebagai kontak pelaporan untuk Hochschule Trier. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-hpi",
+    "name": "Hasso-Plattner-Institut",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://hpi.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ciso@hpi.de",
+    "securitytxt_url": "https://hpi.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hpi.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Hasso-Plattner-Institut; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Hasso-Plattner-Institut; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-hs-coburg",
+    "name": "Hochschule Coburg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.hs-coburg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-service@hs-coburg.de",
+    "securitytxt_url": "https://www.hs-coburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hs-coburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-service@hs-coburg.de as the reporting contact for Hochschule Coburg. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-service@hs-coburg.de sebagai kontak pelaporan untuk Hochschule Coburg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-hs-furtwangen",
+    "name": "Hochschule Furtwangen",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.hs-furtwangen.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "isb@hs-furtwangen.de",
+    "securitytxt_url": "https://www.hs-furtwangen.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hs-furtwangen.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists isb@hs-furtwangen.de as the reporting contact for Hochschule Furtwangen. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan isb@hs-furtwangen.de sebagai kontak pelaporan untuk Hochschule Furtwangen. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-hs-heilbronn",
+    "name": "Hochschule Heilbronn",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.hs-heilbronn.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "isb@hs-heilbronn.de",
+    "securitytxt_url": "https://www.hs-heilbronn.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hs-heilbronn.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists isb@hs-heilbronn.de as the reporting contact for Hochschule Heilbronn. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan isb@hs-heilbronn.de sebagai kontak pelaporan untuk Hochschule Heilbronn. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
   },
   {
     "category": "university",
@@ -1637,6 +3435,46 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "de-ibbw",
+    "name": "Institut für Bildungsanalysen Baden-Württemberg (IBBW)",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.schule-bw.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ibbw-srv.de",
+    "securitytxt_url": "https://schule-bw.de/.well-known/security.txt",
+    "pgp_key_url": "https://ibbw-srv.de/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "schule-bw.de",
+      "ibbw-srv.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Baden-Wuerttemberg state education institute; security.txt canonical and contact sit on ibbw-srv.de, and the schule-bw.de homepage announces the state education server shutdown. Reporting channel only; no testing authorization is stated.",
+      "id": "Kanal pelaporan Institut für Bildungsanalysen Baden-Württemberg (IBBW) di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-internetwache",
     "name": "Internetwache",
     "country_code": "DE",
@@ -1671,6 +3509,46 @@
     "notes": {
       "en": "Internetwache is a Berlin-based security research firm with a dedicated security disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Internetwache adalah perusahaan riset keamanan asal Berlin dengan halaman pengungkapan keamanan khusus. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-iu-internationale-hochschule",
+    "name": "IU Internationale Hochschule",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.iu.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@iu.org",
+    "securitytxt_url": "https://www.iu.de/.well-known/security.txt",
+    "pgp_key_url": "https://stiusepgpkeywe1prd1.z6.web.core.windows.net/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "iu.de",
+      "iu.org"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Private university of applied sciences; encrypted email preferred. Reporting channel only; no testing authorization is stated.",
+      "id": "Kanal pelaporan IU Internationale Hochschule di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1714,6 +3592,46 @@
     "notes": {
       "en": "Bug bounty ended 2026-11-23 per official security.txt; security reports still welcome without financial reward.",
       "id": "Bug bounty berakhir 2026-11-23 menurut security.txt resmi; laporan keamanan tetap diterima tanpa imbalan finansial."
+    }
+  },
+  {
+    "id": "de-kbb-berlin",
+    "name": "Kulturveranstaltungen des Bundes in Berlin (KBB)",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.berlinerfestspiele.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vulnerability@kbb.eu",
+    "securitytxt_url": "https://www.berlinerfestspiele.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "berlinerfestspiele.de",
+      "hkw.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1763,6 +3681,84 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "de-konstanz",
+    "name": "Stadt Konstanz",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.konstanz.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "irt-ext@komm.one",
+    "securitytxt_url": "https://www.konstanz.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "konstanz.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists irt-ext@komm.one as the reporting contact for Stadt Konstanz. Intake is handled by the komm.one incident response team for Baden-Wuerttemberg municipalities. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Konstanz. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-kvb",
+    "name": "Kölner Verkehrs-Betriebe",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.kvb.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@kvb.de",
+    "securitytxt_url": "https://www.kvb.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kvb.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-landkreis-miltenberg",
     "name": "Landkreis Miltenberg",
     "country_code": "DE",
@@ -1797,6 +3793,121 @@
     "notes": {
       "en": "HoF on request (high threshold); \"we check reports immediately\"",
       "id": "HoF atas permintaan (ambang tinggi); \"laporan langsung kami periksa\""
+    }
+  },
+  {
+    "id": "de-landkreis-vogelsbergkreis",
+    "name": "Landkreis Vogelsbergkreis",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.vogelsbergkreis.de/informationen/sicherheitsluecke-melden/",
+    "policy_url": "https://www.vogelsbergkreis.de/informationen/sicherheitsluecke-melden/",
+    "contact_url": null,
+    "contact_email": "security@vogelsbergkreis.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vogelsbergkreis.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive vulnerability reporting page; no testing authorization stated in the evidence.",
+      "id": "Halaman pelaporan kerentanan pasif; tidak ada izin pengujian yang dinyatakan dalam bukti."
+    }
+  },
+  {
+    "id": "de-landwirtschaft-bw",
+    "name": "Infodienst Landwirtschaft, Ernährung, Ländlicher Raum Baden-Württemberg",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.landwirtschaft-bw.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@lel.bwl.de",
+    "securitytxt_url": "https://landwirtschaft-bw.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "landwirtschaft-bw.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated. security.txt expiry 2025-01-31 has passed but the file and contact were still served in evidence.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Masa berlaku security.txt 2025-01-31 telah lewat tetapi berkas dan kontak masih tersaji dalam bukti."
+    }
+  },
+  {
+    "id": "de-leibniz-universitaet-hannover",
+    "name": "Leibniz Universität Hannover",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-hannover.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@luis.uni-hannover.de",
+    "securitytxt_url": "https://www.uni-hannover.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-hannover.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Leibniz University Hannover; contact is its IT services security address. Reporting channel only; no testing authorization is stated.",
+      "id": "Kanal pelaporan Leibniz Universität Hannover di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1875,6 +3986,84 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://lmu.de/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "de-ludwigsburg",
+    "name": "Stadt Ludwigsburg",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.ludwigsburg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "irt-ext@komm.one",
+    "securitytxt_url": "https://www.ludwigsburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ludwigsburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists irt-ext@komm.one as the reporting contact for Stadt Ludwigsburg. Intake is handled by the komm.one incident response team for Baden-Wuerttemberg municipalities. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Ludwigsburg. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-lvr",
+    "name": "Landschaftsverband Rheinland (LVR)",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.lvr.de/index.html",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cyber-security@lvr.de",
+    "securitytxt_url": "https://www.lvr.de//.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lvr.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Landschaftsverband Rheinland (LVR); no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Landschaftsverband Rheinland (LVR); tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "de-mail-com",
@@ -1986,6 +4175,45 @@
     "notes": {
       "en": "HoF with name/alias + reference; anonymous/pseudonymous allowed",
       "id": "HoF nama/alias + referensi; anonim/pseudonim boleh"
+    }
+  },
+  {
+    "id": "de-max-delbrueck-center",
+    "name": "Max Delbrück Center",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.mdc-berlin.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@mdc-berlin.de",
+    "securitytxt_url": "https://www.mdc-berlin.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mdc-berlin.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2187,6 +4415,45 @@
     }
   },
   {
+    "id": "de-nrw-bank",
+    "name": "NRW.BANK",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.nrwbank.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@nrwbank.de",
+    "securitytxt_url": "https://www.nrwbank.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nrwbank.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-oberhausen",
     "name": "Oberhausen",
     "country_code": "DE",
@@ -2221,6 +4488,88 @@
     "notes": {
       "en": "HoF for significant findings + possible city-council recognition; program tracked since Nov 2026, 0 public CVEs",
       "id": "HoF temuan signifikan + kemungkinan pengakuan dewan kota; program terlacak sejak Nov 2026, 0 CVE publik"
+    }
+  },
+  {
+    "id": "de-osnabrueck",
+    "name": "Stadt Osnabrück",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.osnabrueck.de/",
+    "policy_url": null,
+    "contact_url": "https://www.osnabrueck.de/de/kontakt/",
+    "contact_email": "it-sicherheit@osnabrueck.de",
+    "securitytxt_url": "https://www.osnabrueck.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.osnabrueck.de/fileadmin/informiert/Downloads/StadtOS_PGPKey_public.pgp",
+    "hall_of_fame_url": null,
+    "domains": [
+      "osnabrueck.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-sicherheit@osnabrueck.de as the reporting contact for Stadt Osnabrück. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-sicherheit@osnabrueck.de sebagai kontak pelaporan untuk Stadt Osnabrück. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-ovgu-magdeburg",
+    "name": "Otto-von-Guericke-Universität Magdeburg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.ovgu.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ovgu.de",
+    "securitytxt_url": "https://ovgu.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.ovgu.de/.well-known/security-pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ovgu.de",
+      "uni-magdeburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "Signed security.txt states beg bounty mails are not answered.",
+      "id": "security.txt bertanda tangan menyatakan email beg bounty tidak dijawab."
+    },
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University in Magdeburg; one signed security.txt covers both university domains. Reporting channel only; no testing authorization is stated.",
+      "id": "Kanal pelaporan Otto-von-Guericke-Universität Magdeburg di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2296,6 +4645,84 @@
     "notes": {
       "en": "Paymill is a German payment provider publishing developer security standards and a security contact.",
       "id": "Paymill adalah penyedia pembayaran asal Jerman yang menerbitkan standar keamanan developer dan kontak keamanan."
+    }
+  },
+  {
+    "id": "de-ph-freiburg",
+    "name": "Pädagogische Hochschule Freiburg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.ph-freiburg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ismt@ph-freiburg.de",
+    "securitytxt_url": "https://ph-freiburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ph-freiburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists ismt@ph-freiburg.de as the reporting contact for Pädagogische Hochschule Freiburg. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan ismt@ph-freiburg.de sebagai kontak pelaporan untuk Pädagogische Hochschule Freiburg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-philipps-universitaet-marburg",
+    "name": "Philipps-Universität Marburg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-marburg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@uni-marburg.de",
+    "securitytxt_url": "https://www.uni-marburg.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.uni-marburg.de/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-marburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2455,6 +4882,164 @@
     }
   },
   {
+    "id": "de-regensburg",
+    "name": "Stadt Regensburg",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.regensburg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sicherheit@regensburg.de",
+    "securitytxt_url": "https://www.regensburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "regensburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-sicherheit@regensburg.de as the reporting contact for Stadt Regensburg. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-sicherheit@regensburg.de sebagai kontak pelaporan untuk Stadt Regensburg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-rki",
+    "name": "Robert Koch-Institut (RKI)",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.rki.de/DE/Home/home_node.html",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-isb@rki.de",
+    "securitytxt_url": "https://www.rki.de/static/security/security.txt",
+    "pgp_key_url": "https://rki.de/static/security/security-isb-at-rki.de_0x44EC8156.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "rki.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Robert Koch-Institut (RKI) via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Robert Koch-Institut (RKI) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-ruhr-universitaet-bochum",
+    "name": "Ruhr-Universität Bochum",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.ruhr-uni-bochum.de/de",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@ruhr-uni-bochum.de",
+    "securitytxt_url": "https://www.cert.ruhr-uni-bochum.de/cert/mam/content/security.txt",
+    "pgp_key_url": "https://www.cert.ruhr-uni-bochum.de/cert/mam/content/rub-cert-pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ruhr-uni-bochum.de",
+      "rub.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Ruhr-Universität Bochum; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Ruhr-Universität Bochum; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-rwth-aachen",
+    "name": "RWTH Aachen University",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.rwth-aachen.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@rwth-aachen.de",
+    "securitytxt_url": "https://rwth-aachen.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rwth-aachen.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-s-chsische-staatskanzlei",
     "name": "Sächsische Staatskanzlei",
     "country_code": "DE",
@@ -2570,6 +5155,45 @@
     }
   },
   {
+    "id": "de-service-bw",
+    "name": "Service-BW (Baden-Württemberg)",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.service-bw.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "service-bw@im.bwl.de",
+    "securitytxt_url": "https://www.service-bw.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "service-bw.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-siemens",
     "name": "Siemens",
     "country_code": "DE",
@@ -2604,6 +5228,45 @@
     "notes": {
       "en": "German industrial and technology conglomerate with a dedicated CERT vulnerability process. Listed in diodb as partial safe harbor (unverified).",
       "id": "Konglomerat industri dan teknologi Jerman dengan proses kerentanan CERT khusus; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-slub-dresden",
+    "name": "SLUB Dresden",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.slub-dresden.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "typo3@slub-dresden.de",
+    "securitytxt_url": "https://www.slub-dresden.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "slub-dresden.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2688,6 +5351,44 @@
     }
   },
   {
+    "id": "de-stadt-aschaffenburg",
+    "name": "Stadt Aschaffenburg",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.aschaffenburg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "digital@aschaffenburg.de",
+    "securitytxt_url": "https://www.aschaffenburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aschaffenburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Stadt Aschaffenburg via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Stadt Aschaffenburg melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-stadt-augsburg-securitytxt",
     "name": "Stadt Augsburg",
     "country_code": "DE",
@@ -2766,6 +5467,44 @@
     }
   },
   {
+    "id": "de-stadt-flensburg",
+    "name": "Stadt Flensburg",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.flensburg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@flensburg.de",
+    "securitytxt_url": "https://www.flensburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flensburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Stadt Flensburg via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Stadt Flensburg melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-stadt-freiburg-securitytxt",
     "name": "Stadt Freiburg im Breisgau",
     "country_code": "DE",
@@ -2802,6 +5541,160 @@
     "notes": {
       "en": "security.txt of the City of Freiburg. Intake is handled by the incident response team of komm.one, the municipal IT service provider for Baden-Wuerttemberg municipalities.",
       "id": "security.txt Kota Freiburg. Penerimaan laporan ditangani tim respons insiden komm.one, penyedia TI pemerintah kota Baden-Wuerttemberg."
+    }
+  },
+  {
+    "id": "de-stadt-fuerth",
+    "name": "Stadt Fürth",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.fuerth.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@fuerth.de",
+    "securitytxt_url": "https://www.fuerth.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fuerth.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-stadt-heilbronn",
+    "name": "Stadt Heilbronn",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.heilbronn.de/startseite.html",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "edv@heilbronn.de",
+    "securitytxt_url": "https://www.heilbronn.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "heilbronn.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Stadt Heilbronn; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Stadt Heilbronn; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-stadt-ingolstadt",
+    "name": "Stadt Ingolstadt",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.ingolstadt.de/Schwachstelle-melden",
+    "policy_url": "https://www.ingolstadt.de/Schwachstelle-melden",
+    "contact_url": null,
+    "contact_email": "security@ingolstadt.de",
+    "securitytxt_url": "https://www.ingolstadt.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ingolstadt.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "City of Ingolstadt; official page for reporting security vulnerabilities. Reporting channel only; no testing authorization is stated.",
+      "id": "Kanal pelaporan Stadt Ingolstadt di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-stadt-kaiserslautern",
+    "name": "Stadt Kaiserslautern",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.kaiserslautern.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@kaiserslautern.de",
+    "securitytxt_url": "https://kaiserslautern.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.kaiserslautern.de/pgp-public-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "kaiserslautern.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "City of Kaiserslautern. Reporting channel only; no testing authorization is stated.",
+      "id": "Kanal pelaporan Stadt Kaiserslautern di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2878,6 +5771,122 @@
     "notes": {
       "en": "security.txt of the City of Leipzig pointing to its information security contact.",
       "id": "security.txt Kota Leipzig yang menunjuk ke kontak keamanan informasinya."
+    }
+  },
+  {
+    "id": "de-stadt-lindau",
+    "name": "Stadt Lindau",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.stadtlindau.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "birgit.russ@lindau.de",
+    "securitytxt_url": "https://www.stadtlindau.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stadtlindau.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Stadt Lindau via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Stadt Lindau melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-stadt-ulm",
+    "name": "Stadt Ulm",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.ulm.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vulnerability@ulm.de",
+    "securitytxt_url": "https://www.ulm.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ulm.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-stadt-waltrop",
+    "name": "Stadt Waltrop",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.waltrop.de/",
+    "policy_url": null,
+    "contact_url": "https://www.gkd-re.de/schwachstellenmeldung?location=wal-website",
+    "contact_email": null,
+    "securitytxt_url": "https://www.waltrop.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "waltrop.de"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Stadt Waltrop; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Stadt Waltrop; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2996,6 +6005,83 @@
     }
   },
   {
+    "id": "de-staedteregion-aachen",
+    "name": "StädteRegion Aachen",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.staedteregion-aachen.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "komcert@regioit.de",
+    "securitytxt_url": "https://www.regioit.de/.well-known/security.txt",
+    "pgp_key_url": "https://komcert.regioit.de/documents/asc/KomCERT_at_regioit_de_asc.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "staedteregion-aachen.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists komcert@regioit.de as the reporting contact for StädteRegion Aachen. Intake is handled by KomCERT of regio iT, the regional municipal IT provider. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan komcert@regioit.de sebagai kontak pelaporan untuk StädteRegion Aachen. Penerimaan laporan ditangani KomCERT dari regio iT, penyedia TI pemerintah daerah. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-statistikportal",
+    "name": "Statistikportal.de",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.statistikportal.de/de",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "disclosure@stala.bwl.de",
+    "securitytxt_url": "https://www.statistikportal.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "statistikportal.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Statistikportal.de; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Statistikportal.de; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-strato",
     "name": "STRATO",
     "country_code": "DE",
@@ -3068,6 +6154,202 @@
     "notes": {
       "en": "Open to international researchers. security.txt contact only; passive findings",
       "id": "Terbuka untuk peneliti internasional. kontak security.txt saja; temuan pasif"
+    }
+  },
+  {
+    "id": "de-tengen",
+    "name": "Stadt Tengen",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.tengen.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "irt-ext@komm.one",
+    "securitytxt_url": "https://www.tengen.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tengen.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists irt-ext@komm.one as the reporting contact for Stadt Tengen. Intake is handled by the komm.one incident response team for Baden-Wuerttemberg municipalities. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Tengen. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-th-deg",
+    "name": "Technische Hochschule Deggendorf",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.th-deg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informationssicherheit@th-deg.de",
+    "securitytxt_url": "https://th-deg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "th-deg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists informationssicherheit@th-deg.de as the reporting contact for Technische Hochschule Deggendorf. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan informationssicherheit@th-deg.de sebagai kontak pelaporan untuk Technische Hochschule Deggendorf. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-th-wildau",
+    "name": "Technische Hochschule Wildau",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.th-wildau.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "isicherheit@th-wildau.de",
+    "securitytxt_url": "https://www.th-wildau.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "th-wildau.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists isicherheit@th-wildau.de as the reporting contact for Technische Hochschule Wildau. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan isicherheit@th-wildau.de sebagai kontak pelaporan untuk Technische Hochschule Wildau. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-tha-augsburg",
+    "name": "Technische Hochschule Augsburg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.tha.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tha.de",
+    "securitytxt_url": "https://www.tha.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tha.de",
+      "hs-augsburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-thi-ingolstadt",
+    "name": "Technische Hochschule Ingolstadt",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.thi.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@thi.de",
+    "securitytxt_url": "https://thi.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thi.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -3184,6 +6466,45 @@
     }
   },
   {
+    "id": "de-tu-bergakademie-freiberg",
+    "name": "TU Bergakademie Freiberg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://tu-freiberg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tu-freiberg.de",
+    "securitytxt_url": "https://tu-freiberg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tu-freiberg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-tu-braunschweig",
     "name": "TU Braunschweig",
     "country_code": "DE",
@@ -3218,6 +6539,123 @@
     "notes": {
       "en": "HoF (9 entries, latest Oct 2026); no legal action if compliant; full report in email body",
       "id": "HoF (9 entri, terbaru Okt 2026); tanpa tindakan hukum bila patuh; laporan utuh di body email"
+    }
+  },
+  {
+    "id": "de-tu-dortmund",
+    "name": "TU Dortmund",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.tu-dortmund.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "typo3.itmc@tu-dortmund.de",
+    "securitytxt_url": "https://tu-dortmund.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tu-dortmund.de",
+      "uni-dortmund.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-tu-dresden",
+    "name": "Technische Universität Dresden",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://tu-dresden.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@tu-dresden.de",
+    "securitytxt_url": "https://tu-dresden.de/.well-known/security.txt",
+    "pgp_key_url": "https://tu-dresden.de/cids/scd/ressourcen/dateien/cert/TUD-CERT.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "tu-dresden.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Technische Universität Dresden; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Technische Universität Dresden; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-tu-ilmenau",
+    "name": "Technische Universität Ilmenau",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.tu-ilmenau.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tu-ilmenau.de",
+    "securitytxt_url": "https://www.tu-ilmenau.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://tu-ilmenau.de/.well-known/seca.txt",
+    "domains": [
+      "tu-ilmenau.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -3258,6 +6696,87 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://tum.de/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "de-tuhh",
+    "name": "Technische Universität Hamburg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.tuhh.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tuhh.de",
+    "securitytxt_url": "https://www.tuhh.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tuhh.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "security.txt states there is no budget for security findings.",
+      "id": "security.txt menyatakan tidak ada anggaran untuk temuan keamanan."
+    },
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-uld-schleswig-holstein",
+    "name": "Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD)",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.datenschutzzentrum.de/",
+    "policy_url": null,
+    "contact_url": "https://www.datenschutzzentrum.de/impressum/",
+    "contact_email": "mail@datenschutzzentrum.de",
+    "securitytxt_url": "https://www.datenschutzzentrum.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "datenschutzzentrum.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD) via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "de-universit-t-augsburg",
@@ -3374,6 +6893,634 @@
     }
   },
   {
+    "id": "de-universitaet-bamberg",
+    "name": "Otto-Friedrich-Universität Bamberg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-bamberg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sicherheit@uni-bamberg.de",
+    "securitytxt_url": "https://www.uni-bamberg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-bamberg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists it-sicherheit@uni-bamberg.de as the reporting contact for Otto-Friedrich-Universität Bamberg. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan it-sicherheit@uni-bamberg.de sebagai kontak pelaporan untuk Otto-Friedrich-Universität Bamberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-universitaet-bonn",
+    "name": "Universität Bonn",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-bonn.de/",
+    "policy_url": null,
+    "contact_url": "https://www.hrz.uni-bonn.de/cert",
+    "contact_email": "sicherheitsteam@uni-bonn.de",
+    "securitytxt_url": "https://www.uni-bonn.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-bonn.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-der-bundeswehr-muenchen",
+    "name": "Universität der Bundeswehr München",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.unibw.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@unibw.de",
+    "securitytxt_url": "https://www.unibw.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unibw.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-duisburg-essen",
+    "name": "Universität Duisburg-Essen",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-due.de/",
+    "policy_url": null,
+    "contact_url": "https://www.uni-due.de/ciso/vulnerability_reporting_form.php",
+    "contact_email": "ciso@uni-due.de",
+    "securitytxt_url": "https://www.uni-due.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.uni-due.de/ciso/pgp-key.txt",
+    "hall_of_fame_url": "https://www.uni-due.de/ciso/hall-of-fame.php",
+    "domains": [
+      "uni-due.de",
+      "uni-duisburg-essen.de"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Universität Duisburg-Essen; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Universität Duisburg-Essen; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-freiburg",
+    "name": "Universität Freiburg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://uni-freiburg.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@uni-freiburg.de",
+    "securitytxt_url": "https://uni-freiburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-freiburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-greifswald",
+    "name": "Universität Greifswald",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-greifswald.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@uni-greifswald.de",
+    "securitytxt_url": "https://uni-greifswald.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-greifswald.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-jena",
+    "name": "Friedrich-Schiller-Universität Jena",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-jena.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.uni-jena.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-jena.de"
+    ],
+    "channels": [
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-kassel",
+    "name": "Universität Kassel",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-kassel.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ism@uni-kassel.de",
+    "securitytxt_url": "https://uni-kassel.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-kassel.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists ism@uni-kassel.de as the reporting contact for Universität Kassel. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan ism@uni-kassel.de sebagai kontak pelaporan untuk Universität Kassel. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-universitaet-koblenz",
+    "name": "Universität Koblenz",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-koblenz.de/de/universitaet/struktur/stabsstellen/sid",
+    "policy_url": "https://www.uni-koblenz.de/de/universitaet/struktur/stabsstellen/sid",
+    "contact_url": null,
+    "contact_email": "incident@uni-koblenz.de",
+    "securitytxt_url": "https://www.uni-koblenz.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-koblenz.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy page describes how to report security issues to Universität Koblenz by email. No testing permission is stated; treat this as a reporting channel only.",
+      "id": "Halaman kebijakan menjelaskan cara melaporkan masalah keamanan ke Universität Koblenz melalui email. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-universitaet-oldenburg",
+    "name": "Carl von Ossietzky Universität Oldenburg",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://uol.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "servicedesk@uol.de",
+    "securitytxt_url": "https://uol.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uol.de",
+      "uni-oldenburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-osnabrueck",
+    "name": "Universität Osnabrück",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-osnabrueck.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@uni-osnabrueck.de",
+    "securitytxt_url": "https://www.uni-osnabrueck.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-osnabrueck.de",
+      "uos.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Universität Osnabrück; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Universität Osnabrück; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-paderborn",
+    "name": "Universität Paderborn",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall",
+    "policy_url": "https://www.uni-paderborn.de/universitaet/informationssicherheit/informationssicherheitsvorfall",
+    "contact_url": "https://www.uni-paderborn.de/ueber-uns/informationssicherheit/informationssicherheitupb",
+    "contact_email": "informationssicherheit@uni-paderborn.de",
+    "securitytxt_url": "https://www.uni-paderborn.de/security.txt",
+    "pgp_key_url": "https://www.uni-paderborn.de/fileadmin/informationssicherheit/encryption/Informationssicherheit.pem",
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-paderborn.de",
+      "upb.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy page describes how to report security issues to Universität Paderborn by email. No testing permission is stated; treat this as a reporting channel only.",
+      "id": "Halaman kebijakan menjelaskan cara melaporkan masalah keamanan ke Universität Paderborn melalui email. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-universitaet-ulm",
+    "name": "Universität Ulm",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-ulm.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@uni-ulm.de",
+    "securitytxt_url": "https://www.uni-ulm.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-ulm.de"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Universität Ulm; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Universität Ulm; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-vechta",
+    "name": "Universität Vechta",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-vechta.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "postmaster@uni-vechta.de",
+    "securitytxt_url": "https://www.uni-vechta.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-vechta.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Universität Vechta via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Universität Vechta melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-wuppertal",
+    "name": "Universität Wuppertal",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-wuppertal.de/de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "disclosure@uni-wuppertal.de",
+    "securitytxt_url": "https://www.uni-wuppertal.de/.well-known/security.txt",
+    "pgp_key_url": "https://uni-wuppertal.de/.well-known/disclosure_at_uni_wuppertal_de.asc",
+    "hall_of_fame_url": "https://zim.uni-wuppertal.de/en/services/it-security/coordinated-vulnerability-disclosure-cvd/acknowledgments",
+    "domains": [
+      "uni-wuppertal.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Universität Wuppertal; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Universität Wuppertal; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-universitaet-zu-luebeck",
+    "name": "Universität zu Lübeck",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uni-luebeck.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsc.security@uni-luebeck.de",
+    "securitytxt_url": "https://www.uni-luebeck.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-luebeck.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists itsc.security@uni-luebeck.de as the reporting contact for Universität zu Lübeck. No public testing permission was found; treat this as a reporting channel only.",
+      "id": "security.txt mencantumkan itsc.security@uni-luebeck.de sebagai kontak pelaporan untuk Universität zu Lübeck. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
     "id": "de-university-of-m-nster",
     "name": "University of Münster",
     "country_code": "DE",
@@ -3446,6 +7593,46 @@
     "notes": {
       "en": "WEB.DE's English bug bounty page scopes authenticated web apps processing customer data across WEB.DE, GMX and mail.com as one product, pays impact-dependent amounts to report@bugbounty.web.de under responsible disclosure rules, and contains no safe harbor statement.",
       "id": "Halaman bug bounty WEB.DE berbahasa Inggris mencakup aplikasi web terautentikasi yang memproses data pelanggan di WEB.DE, GMX dan mail.com sebagai satu produk, membayar jumlah bergantung dampak ke report@bugbounty.web.de berdasarkan aturan responsible disclosure, dan tidak memuat pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "de-westsachsische-hochschule-zwickau",
+    "name": "Westsächsische Hochschule Zwickau",
+    "country_code": "DE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.whz.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@whz.de",
+    "securitytxt_url": "https://www.whz.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fh-zwickau.de",
+      "whz.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
