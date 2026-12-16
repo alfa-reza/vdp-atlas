@@ -3179,6 +3179,43 @@
     }
   },
   {
+    "id": "gb-pagegroup",
+    "name": "PageGroup",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.michaelpage.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.michaelpage.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "michaelpage.ch"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only, with the mailbox obfuscated in the file and expired 2024-10-09; no testing permission is stated.",
+      "id": "Kontak pelaporan security.txt saja, dengan mailbox diobfuskasi di berkas dan kedaluwarsa 2024-10-09; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "gb-peak-district-national-park-authority",
     "name": "Peak District National Park Authority",
     "country_code": "GB",
@@ -3777,6 +3814,44 @@
     "notes": {
       "en": "UK-based small business insurance provider with a responsible disclosure page.",
       "id": "Penyedia asuransi usaha kecil yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-sky",
+    "name": "Sky",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sky.ch/",
+    "policy_url": null,
+    "contact_url": "https://www.sky.com/help/articles/responsible-disclosure",
+    "contact_email": null,
+    "securitytxt_url": "https://www.sky.ch/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sky.ch"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sky.ch security.txt points to the Sky responsible disclosure contact page; reporting only, no testing permission stated in evidence.",
+      "id": "security.txt Sky.ch mengarah ke halaman kontak responsible disclosure Sky; hanya pelaporan, tidak ada izin pengujian yang dinyatakan dalam bukti."
     }
   },
   {

@@ -2494,6 +2494,45 @@
     }
   },
   {
+    "id": "nl-gomibo-mobielwerkt-bv",
+    "name": "Gomibo (MobielWerkt BV)",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.gomibo.ch/de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@gomibogroup.com",
+    "securitytxt_url": "https://www.gomibo.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gomibo.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
     "id": "nl-government-of-netherlands",
     "name": "Government of Netherlands",
     "country_code": "NL",
@@ -7005,6 +7044,45 @@
     "notes": {
       "en": "Reporting channel of the water board: \"Bij iedere melding verrassen we je graag met een leuke beloning!\" The page does not invite active scanning and states no testing authorization or no-action guarantee.",
       "id": "Saluran pelaporan dewan air: \"Bij iedere melding verrassen we je graag met een leuke beloning!\" Halaman tidak mengajak pemindaian aktif dan tidak menyatakan izin pengujian atau jaminan tanpa tindakan hukum."
+    }
+  },
+  {
+    "id": "nl-webador",
+    "name": "Webador",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.webador.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@webador.com",
+    "securitytxt_url": "https://www.webador.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "webador.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Webador; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Webador; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
     }
   },
   {
