@@ -1,5 +1,45 @@
 [
   {
+    "id": "de-activemind",
+    "name": "activeMind AG",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.activemind.de/security-policy/",
+    "policy_url": "https://www.activemind.de/security-policy/",
+    "contact_url": "https://www.activemind.de/unternehmen/kontakt/",
+    "contact_email": "itsecurity@activemind.de",
+    "securitytxt_url": "https://activemind.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "activemind.de"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wenn Sie sich bei Ihrer Schwachstellenmeldung an diese Richtlinie halten, betrachten wir Ihr Vorgehen als autorisiert und begrüßen Ihre Meldung ausdrücklich. Wir werden gegen Sie keine rechtlichen Schritte einleiten oder unterstützen, die sich auf eine solche regelkonforme Sicherheitsforschung beziehen.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security policy permits minimal-scope testing of activeMind websites and systems, with explicit safe harbor for policy-compliant reports. No bug bounty program.",
+      "id": "Kebijakan keamanan mengizinkan pengujian dengan cakupan minimal pada situs dan sistem activeMind, dengan safe harbor eksplisit untuk laporan yang mematuhi kebijakan. Tidak ada program bug bounty."
+    }
+  },
+  {
     "id": "de-akdb",
     "name": "AKDB",
     "country_code": "DE",
@@ -749,6 +789,45 @@
     }
   },
   {
+    "id": "de-denic",
+    "name": "DENIC eG",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.denic.de/reporting-a-vulnerability/",
+    "policy_url": "https://www.denic.de/reporting-a-vulnerability/",
+    "contact_url": null,
+    "contact_email": "security@denic.de",
+    "securitytxt_url": "https://www.denic.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "denic.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Solange Sie im Einklang mit unserer Richtlinie zu der Offenlegung von Schwachstellen handeln, werden wir keine rechtlichen Schritte gegen Sie unternehmen oder Sie bei den Strafverfolgungsbehörden anzeigen.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "de-deutsche-bank",
     "name": "Deutsche Bank",
     "country_code": "DE",
@@ -783,6 +862,45 @@
     "notes": {
       "en": "Deutsche Bank is a German bank that publishes a responsible disclosure process. Listed in diodb as full safe harbor (unverified).",
       "id": "Deutsche Bank adalah bank Jerman yang menerbitkan proses pengungkapan yang bertanggung jawab dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-dfb",
+    "name": "Deutscher Fußball-Bund (DFB)",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung",
+    "policy_url": "https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung",
+    "contact_url": null,
+    "contact_email": "security@dfb.de",
+    "securitytxt_url": "https://www.dfb.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.dfb.de/.well-known/public.asc",
+    "hall_of_fame_url": "https://www.dfb.de/hall-of-fame",
+    "domains": [
+      "dfb.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure channel for Deutscher Fußball-Bund (DFB); follow the published policy rules and scope before any testing.",
+      "id": "Saluran coordinated vulnerability disclosure untuk Deutscher Fußball-Bund (DFB); ikuti aturan dan ruang lingkup kebijakan yang diterbitkan sebelum pengujian apa pun."
     }
   },
   {
@@ -858,6 +976,45 @@
     "notes": {
       "en": "HoF on request; policy 31 Oct 2026",
       "id": "HoF atas permintaan; kebijakan 31 Okt 2026"
+    }
+  },
+  {
+    "id": "de-fairexa-institut",
+    "name": "fairEXA Institut gGmbH",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.fairexa.de/security/",
+    "policy_url": "https://www.fairexa.de/security/",
+    "contact_url": null,
+    "contact_email": "security@fairexa.de",
+    "securitytxt_url": "https://www.fairexa.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fairexa.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wir gehen nicht gegen Personen vor, die in gutem Glauben handeln und sich an folgende Regeln halten",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German exam software institute; policy covers its software suite, website and operated customer services, with coordinated disclosure timelines. Policy invites good-faith security research within its stated scope and rules.",
+      "id": "Program fairEXA Institut gGmbH di Jerman. Kebijakan mengundang riset keamanan dengan itikad baik dalam ruang lingkup dan aturan yang dinyatakan."
     }
   },
   {
@@ -938,6 +1095,86 @@
     }
   },
   {
+    "id": "de-filmmakers-europe",
+    "name": "Filmmakers Europe",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.filmmakers.eu/security-policy",
+    "policy_url": "https://www.filmmakers.eu/security-policy",
+    "contact_url": null,
+    "contact_email": "security@filmmakers.de",
+    "securitytxt_url": "https://www.filmmakers.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "filmmakers.de",
+      "filmmakers.eu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research authorized, we will work with you to understand and resolve the issue quickly, and we will not recommend legal action related to your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-foodsharing",
+    "name": "foodsharing",
+    "country_code": "DE",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://foodsharing.network/content?sub=security",
+    "policy_url": "https://foodsharing.network/content?sub=security",
+    "contact_url": null,
+    "contact_email": "security@foodsharing.network",
+    "securitytxt_url": "https://foodsharing.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://foodsharing.network/content?sub=security",
+    "domains": [
+      "foodsharing.de",
+      "foodsharing.network"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "de-forgejo",
     "name": "Forgejo",
     "country_code": "DE",
@@ -972,6 +1209,49 @@
     "notes": {
       "en": "Forgejo security reporting via email with CVE issuance for valid local instance findings.",
       "id": "Pelaporan keamanan Forgejo melalui email dengan penerbitan CVE untuk temuan instance lokal yang valid."
+    }
+  },
+  {
+    "id": "de-fosbury-tech",
+    "name": "Fosbury Tech GmbH",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://fosbury-tech.de/sicherheit.html",
+    "policy_url": "https://fosbury-tech.de/sicherheit.html",
+    "contact_url": null,
+    "contact_email": "security@fosbury-tech.de",
+    "securitytxt_url": "https://fosbury-tech.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fosbury-tech.de",
+      "wasabi-works.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wer im Rahmen dieser Richtlinie und in gutem Glauben handelt, muss von uns keine rechtlichen Schritte befürchten.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No bug bounty program and no claim to payment; finders can be named on request.",
+      "id": "Tidak ada program bug bounty dan tidak ada hak atas pembayaran; penemu dapat disebut atas permintaan."
+    },
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German industrial software company; policy covers its websites, products and delivered customer software, with explicit testing rules. Policy invites good-faith security research within its stated scope and rules.",
+      "id": "Program Fosbury Tech GmbH di Jerman. Kebijakan mengundang riset keamanan dengan itikad baik dalam ruang lingkup dan aturan yang dinyatakan."
     }
   },
   {
@@ -1784,6 +2064,92 @@
     }
   },
   {
+    "id": "de-ndr",
+    "name": "Norddeutscher Rundfunk (NDR)",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.ndr.de/vulnerability-disclosure-policy",
+    "policy_url": "https://www.ndr.de/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "it-sicherheit@ndr.de",
+    "securitytxt_url": "https://www.ndr.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ndr.de",
+      "ard.de",
+      "mdr.de",
+      "sportschau.de",
+      "tagesschau.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Within the framework of the legal system, we will consider activities conducted consistent with this policy to constitute \"authorized\" conduct and will not pursue civil action or initiate a complaint to law enforcement.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No payment or bounty is possible; helping researchers are added to an appreciation list.",
+      "id": "Tidak ada pembayaran atau bounty; peneliti yang membantu dimasukkan ke daftar apresiasi."
+    },
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NDR vulnerability disclosure policy covers ndr.de, ard.de, mdr.de, sportschau.de and tagesschau.de, with explicit safe harbor for good-faith research. No bounty; researchers are added to an appreciation list.",
+      "id": "Kebijakan pengungkapan kerentanan NDR mencakup ndr.de, ard.de, mdr.de, sportschau.de dan tagesschau.de, dengan safe harbor eksplisit untuk riset beritikad baik. Tidak ada bounty; peneliti dimasukkan ke daftar apresiasi."
+    }
+  },
+  {
+    "id": "de-neoshare",
+    "name": "neoshare",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.neoshare.com/responsible-disclosure-program",
+    "policy_url": "https://www.neoshare.com/responsible-disclosure-program",
+    "contact_url": null,
+    "contact_email": "infosec@neoshare.com",
+    "securitytxt_url": "https://www.neoshare.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "neoshare.de",
+      "neoshare.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure program encourages security researchers to report vulnerabilities in neoshare portals and website, with conduct rules and a hall of fame. No safe harbor statement was found in the policy text.",
+      "id": "Program responsible disclosure mendorong peneliti keamanan melaporkan kerentanan di portal dan situs neoshare, dengan aturan perilaku dan hall of fame. Tidak ditemukan pernyataan safe harbor dalam teks kebijakan."
+    }
+  },
+  {
     "id": "de-nospamproxy",
     "name": "NoSpamProxy",
     "country_code": "DE",
@@ -1933,6 +2299,46 @@
     }
   },
   {
+    "id": "de-ragsuite",
+    "name": "RAGSuite",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ragsuite.de/sicherheitsluecke-melden/",
+    "policy_url": "https://ragsuite.de/sicherheitsluecke-melden/",
+    "contact_url": "https://ragsuite.de/sicherheitsluecke-melden/",
+    "contact_email": "security@ragsuite.de",
+    "securitytxt_url": "https://ragsuite.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ragsuite.de"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wir gehen nicht rechtlich gegen Sie vor und erstatten keine Anzeige, solange Sie sich an diese Richtlinie halten und in guter Absicht handeln.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "de-raidboxes",
     "name": "raidboxes",
     "country_code": "DE",
@@ -2006,6 +2412,46 @@
     "notes": {
       "en": "English summary for international researchers; ack ≤3 days, fix target ≤90 days; acknowledgments list: 3 names",
       "id": "ringkasan Inggris untuk peneliti internasional; ack ≤3 hari, target perbaikan ≤90 hari; daftar pengakuan: 3 nama"
+    }
+  },
+  {
+    "id": "de-rebaze",
+    "name": "rebaze GmbH",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.rebaze.de/security-policy/",
+    "policy_url": "https://www.rebaze.de/security-policy/",
+    "contact_url": "https://www.rebaze.de/kontakt/",
+    "contact_email": "security@rebaze.de",
+    "securitytxt_url": "https://www.rebaze.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rebaze.de"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Sicherheitsforschung im Rahmen dieser Richtlinie betrachten wir als erlaubt.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German software supply chain governance consultancy; policy covers its domains, services and open source projects, excluding automated scans without prior agreement. Policy invites good-faith security research within its stated scope and rules.",
+      "id": "Program rebaze GmbH di Jerman. Kebijakan mengundang riset keamanan dengan itikad baik dalam ruang lingkup dan aturan yang dinyatakan."
     }
   },
   {
@@ -2158,6 +2604,48 @@
     "notes": {
       "en": "German industrial and technology conglomerate with a dedicated CERT vulnerability process. Listed in diodb as partial safe harbor (unverified).",
       "id": "Konglomerat industri dan teknologi Jerman dengan proses kerentanan CERT khusus; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-soscisurvey",
+    "name": "SoSci Survey",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.soscisurvey.de/en/security",
+    "policy_url": "https://www.soscisurvey.de/en/security",
+    "contact_url": null,
+    "contact_email": "info@soscisurvey.de",
+    "securitytxt_url": "https://www.soscisurvey.de/.well-known/security.txt",
+    "pgp_key_url": "https://www.soscisurvey.de/encrypt/",
+    "hall_of_fame_url": null,
+    "domains": [
+      "soscisurvey.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bounties typically range from 25 to 250 euros, set at the company's discretion by severity and report quality; higher amounts possible for critical vulnerabilities.",
+      "id": "Bounty umumnya berkisar 25 sampai 250 euro, ditetapkan perusahaan menurut tingkat keparahan dan kualitas laporan; jumlah lebih tinggi dimungkinkan untuk kerentanan kritis."
+    },
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active security and vulnerability disclosure policy with defined scope (www.soscisurvey.de), reporting by email and a paid bug bounty. Check the policy for current rules before testing.",
+      "id": "Kebijakan keamanan dan pengungkapan kerentanan aktif dengan cakupan yang ditetapkan (www.soscisurvey.de), pelaporan melalui email dan bug bounty berbayar. Periksa kebijakan untuk aturan terkini sebelum menguji."
     }
   },
   {
@@ -2583,6 +3071,45 @@
     }
   },
   {
+    "id": "de-thomann",
+    "name": "Thomann",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.thomann.de/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@thomann.de",
+    "securitytxt_url": "https://www.thomann.de/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thomann.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "de-thueringen-cert",
     "name": "ThüringenCERT",
     "country_code": "DE",
@@ -2993,6 +3520,45 @@
     "notes": {
       "en": "Xing is a German social network headquartered in Hamburg that publishes an RFC 2350 security policy.",
       "id": "Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350."
+    }
+  },
+  {
+    "id": "de-zendis-opencode",
+    "name": "ZenDiS (openCode)",
+    "country_code": "DE",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://zendis.dev/cvd/",
+    "policy_url": "https://zendis.dev/cvd/",
+    "contact_url": null,
+    "contact_email": "product-security@zendis.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://zendis.dev/cvd#hall-of-fame",
+    "domains": [
+      "opencode.de",
+      "zendis.dev"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Keine strafrechtlichen Schritte einzuleiten, solange die Richtlinie eingehalten wird.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure channel for ZenDiS (openCode); follow the published policy rules and scope before any testing.",
+      "id": "Saluran coordinated vulnerability disclosure untuk ZenDiS (openCode); ikuti aturan dan ruang lingkup kebijakan yang diterbitkan sebelum pengujian apa pun."
     }
   }
 ]
