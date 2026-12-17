@@ -3113,6 +3113,44 @@
     }
   },
   {
+    "id": "global-brainly",
+    "name": "Brainly",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://brainly.com/responsible-disclosure-program",
+    "policy_url": "https://brainly.com/responsible-disclosure-program",
+    "contact_url": "https://forms.gle/w6XbkDB9NYyUj4QUA",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brainly.pl",
+      "brainly.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure program welcomes vulnerability reports from researchers and sets rules for security testing, with recognition and possible appreciation but no bounty and no safe harbor stated.",
+      "id": "Program responsible disclosure menyambut laporan kerentanan dari peneliti dan menetapkan aturan pengujian keamanan, dengan pengakuan dan kemungkinan apresiasi tetapi tanpa bounty dan safe harbor tidak dinyatakan."
+    }
+  },
+  {
     "id": "global-brandcast",
     "name": "Brandcast",
     "country_code": "GLOBAL",
@@ -19181,6 +19219,43 @@
     }
   },
   {
+    "id": "global-payu",
+    "name": "PayU",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://corporate.payu.com/responsible-disclosure-policy/",
+    "policy_url": "https://corporate.payu.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "payu.pl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Unless prescribed by law otherwise, not pursuing or take legal action against you or the person who reported such security vulnerabilities",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy invites external researchers to test PayU services in scope and report through the form, with explicit safe harbor for compliant reports.",
+      "id": "Kebijakan responsible disclosure mengundang peneliti luar menguji layanan PayU dalam scope dan melapor via formulir, dengan safe harbor eksplisit bagi laporan yang patuh."
+    }
+  },
+  {
     "id": "global-pega",
     "name": "Pega",
     "country_code": "GLOBAL",
@@ -24971,6 +25046,43 @@
     "notes": {
       "en": "Soldera's disclosure-only VDP for its energy attribute certificate platform invites good-faith reports to security@soldera.org, aims to acknowledge within 7 working days, offers discretionary credit or hall-of-fame entry, and pays no monetary rewards.",
       "id": "VDP khusus disclosure Soldera untuk platform sertifikat atribut energi mengundang laporan beritikad baik ke security@soldera.org, menargetkan konfirmasi dalam 7 hari kerja, menawarkan kredit diskresioner atau entri hall of fame, dan tidak membayar hadiah uang."
+    }
+  },
+  {
+    "id": "global-somfy-group",
+    "name": "Somfy Group",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vdp.somfy-group.com/",
+    "policy_url": "https://vdp.somfy-group.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "somfy.pl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Somfy Group vulnerability disclosure policy encourages reporting identified vulnerabilities through its form, without reward expectation. No testing authorization is stated.",
+      "id": "Kebijakan pengungkapan kerentanan Somfy Group mendorong pelaporan kerentanan yang ditemukan melalui formulirnya, tanpa ekspektasi reward. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {

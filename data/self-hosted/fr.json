@@ -980,6 +980,46 @@
     }
   },
   {
+    "id": "fr-leroy-merlin",
+    "name": "Leroy Merlin",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://leroymerlin.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@leroymerlin.fr",
+    "securitytxt_url": "https://www.leroymerlin.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "leroymerlin.pl",
+      "leroymerlin.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "French group CSIRT reporting contact published in security.txt on the Polish domain, canonical on the French domain. No permission to test is stated.",
+      "id": "Kontak pelaporan CSIRT grup Prancis diterbitkan di security.txt pada domain Polandia, kanonis pada domain Prancis. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-mus-e-du-louvre",
     "name": "Musée du Louvre",
     "country_code": "FR",
