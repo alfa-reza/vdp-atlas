@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Germany.md)
 
-**68 active VDPs/bounties** · **317 passive reporting channels** · [National government (23)](#national-government-23) · [Subnational governments (65)](#subnational-governments-65) · [Companies & platforms (228)](#companies--platforms-228) · [Universities & institutions (62)](#universities--institutions-62) · [Open-source & infrastructure (7)](#open-source--infrastructure-7)
+**68 active VDPs/bounties** · **318 passive reporting channels** · [National government (23)](#national-government-23) · [Subnational governments (65)](#subnational-governments-65) · [Companies & platforms (229)](#companies--platforms-229) · [Universities & institutions (62)](#universities--institutions-62) · [Open-source & infrastructure (7)](#open-source--infrastructure-7)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -124,7 +124,7 @@
 - [Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD)](https://www.datenschutzzentrum.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (228)
+## Companies & platforms (229)
 
 - [activeMind AG](https://www.activemind.de/security-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Audi](https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html)
@@ -175,7 +175,7 @@
 - [Trusted Shops](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [XING](https://www.xing.com/rfc-2350.txt)
-### Passive reporting channels (179)
+### Passive reporting channels (180)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -214,6 +214,7 @@
 - [CHERRY](https://www.cherry.de/de-de) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [codecentric AG](https://www.codecentric.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [ComputerBase](https://www.computerbase.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Conrad Electronic](https://www.conrad.de/de/ueber-conrad/vulnerability-disclosure-program.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Creditreform](https://www.creditreform.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Cure53](https://cure53.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)

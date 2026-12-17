@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/README.md)
 
-- [Global & Multi-Country Programs](global.md) · 767 active · 84 passive
+- [Global & Multi-Country Programs](global.md) · 770 active · 88 passive
 
 ## Countries with active programs (111)
 
@@ -33,15 +33,15 @@
 | [Cyprus](Cyprus.md) | 1 | 2 |
 | [Czech Republic](Czech-Republic.md) | 16 | 151 |
 | [Côte d'Ivoire](Cote-d-Ivoire.md) | 2 | 3 |
-| [Denmark](Denmark.md) | 11 | 10 |
+| [Denmark](Denmark.md) | 11 | 11 |
 | [Dominican Republic](Dominican-Republic.md) | 5 | 0 |
 | [Ecuador](Ecuador.md) | 3 | 4 |
 | [Egypt](Egypt.md) | 7 | 5 |
 | [Estonia](Estonia.md) | 2 | 4 |
 | [Finland](Finland.md) | 5 | 11 |
-| [France](France.md) | 13 | 33 |
+| [France](France.md) | 15 | 90 |
 | [Georgia](Georgia.md) | 3 | 3 |
-| [Germany](Germany.md) | 68 | 317 |
+| [Germany](Germany.md) | 68 | 318 |
 | [Greece](Greece.md) | 1 | 4 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hungary](Hungary.md) | 1 | 1 |
@@ -78,14 +78,14 @@
 | [New Zealand](New-Zealand.md) | 13 | 10 |
 | [Nigeria](Nigeria.md) | 5 | 8 |
 | [North Macedonia](North-Macedonia.md) | 1 | 1 |
-| [Norway](Norway.md) | 12 | 17 |
+| [Norway](Norway.md) | 21 | 128 |
 | [Oman](Oman.md) | 4 | 2 |
 | [Pakistan](Pakistan.md) | 8 | 2 |
 | [Palestine](Palestine.md) | 1 | 1 |
 | [Panama](Panama.md) | 1 | 1 |
 | [Peru](Peru.md) | 5 | 3 |
 | [Philippines](Philippines.md) | 3 | 11 |
-| [Poland](Poland.md) | 4 | 3 |
+| [Poland](Poland.md) | 7 | 54 |
 | [Portugal](Portugal.md) | 5 | 9 |
 | [Qatar](Qatar.md) | 2 | 1 |
 | [Romania](Romania.md) | 4 | 4 |
