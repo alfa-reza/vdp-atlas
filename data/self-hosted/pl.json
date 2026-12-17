@@ -681,7 +681,8 @@
     "hall_of_fame_url": "https://www.esky.com/.well-known/hall-of-fame.txt",
     "domains": [
       "esky.pl",
-      "esky.ro"
+      "esky.ro",
+      "esky.gr"
     ],
     "channels": [
       "email",
