@@ -14448,7 +14448,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.livesport.eu"
+      "bugbounty.livesport.eu",
+      "flashscore.sk"
     ],
     "channels": [
       "form"

@@ -13,7 +13,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "faq.active24.com"
+      "faq.active24.com",
+      "active24.sk"
     ],
     "channels": [
       "email"
@@ -165,7 +166,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "csfd.cz"
+      "csfd.cz",
+      "csfd.sk"
     ],
     "channels": [
       "email"
@@ -227,6 +229,46 @@
       "id": "CSIRT nasional Republik Ceko yang dioperasikan oleh CZ.NIC. Menerima laporan insiden dari publik dan entitas non-regulasi melalui formulir publik dan menyediakan security.txt (kontak abuse@nic.cz)."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "cz-easit",
+    "name": "EASIT",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.easit.cz/well-known/EASIT_Responsible_Disclosure_Policy.pdf",
+    "policy_url": "https://www.easit.cz/well-known/EASIT_Responsible_Disclosure_Policy.pdf",
+    "contact_url": null,
+    "contact_email": "vulnerability@easit.cz",
+    "securitytxt_url": "https://www.etipos.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "etipos.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not take legal action against you nor ask law enforcement to investigate you provided you comply with the following Responsible Disclosure Guidelines",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy of Czech operator EASIT, linked from the eTIPOS security.txt, invites vulnerability reports with conditional legal protection.",
+      "id": "Policy responsible disclosure operator Ceko EASIT, ditautkan dari security.txt eTIPOS, mengundang laporan kerentanan dengan perlindungan hukum bersyarat."
+    }
   },
   {
     "id": "cz-kiwi-com",
