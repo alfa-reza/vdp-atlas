@@ -10510,7 +10510,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "group.renault.com"
+      "group.renault.com",
+      "renault.ua"
     ],
     "channels": [
       "email"
@@ -14448,7 +14449,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.livesport.eu"
+      "bugbounty.livesport.eu",
+      "flashscore.com.ua",
+      "flashscore.ua"
     ],
     "channels": [
       "form"
@@ -30328,7 +30331,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "yandex.com"
+      "yandex.com",
+      "ya.ru",
+      "yandex.ru"
     ],
     "channels": [
       "form"
