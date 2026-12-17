@@ -531,6 +531,45 @@
     }
   },
   {
+    "id": "ca-flare",
+    "name": "Flare",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://flare.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@flare.io",
+    "securitytxt_url": "https://flare.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flare.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ca-macewan-university-security-txt",
     "name": "MacEwan University: security.txt",
     "country_code": "CA",
@@ -642,6 +681,44 @@
     "notes": {
       "en": "Vulnerability disclosure policy authorizing good faith research on assets the company owns and operates, with an explicit safe harbour.",
       "id": "Kebijakan pengungkapan kerentanan yang mengizinkan riset beritikad baik pada aset yang dimiliki dan dioperasikan perusahaan, dengan safe harbour eksplisit."
+    }
+  },
+  {
+    "id": "ca-pingram",
+    "name": "Pingram",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.pingram.io/vulnerability-disclosure-policy",
+    "policy_url": "https://www.pingram.io/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@pingram.io",
+    "securitytxt_url": "https://www.pingram.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pingram.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you conduct security research in good faith, in accordance with this policy, we consider that research authorized.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pingram is a communications platform with a vulnerability disclosure policy and safe harbor; no paid bounty is offered.",
+      "id": "Pingram adalah platform komunikasi dengan kebijakan pengungkapan kerentanan dan safe harbor; tidak ada bounty berbayar."
     }
   },
   {
@@ -1050,6 +1127,46 @@
     "notes": {
       "en": "Signed RFC 9116 file valid until 2027-01-30, with a PGP key. It publishes only the security contact; no policy URL, safe harbor, reward or recognition.",
       "id": "Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-01-30, dengan kunci PGP. Hanya memuat kontak keamanan; tidak ada URL kebijakan, safe harbor, hadiah, atau pengakuan."
+    }
+  },
+  {
+    "id": "ca-vention",
+    "name": "Vention",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vention.com/security",
+    "policy_url": "https://vention.com/security",
+    "contact_url": null,
+    "contact_email": "bugs@vention.com",
+    "securitytxt_url": "https://vention.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vention.io",
+      "vention.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. The security page invites security researchers to report issues on the Vention website.",
+      "id": "Halaman keamanan mengundang peneliti keamanan melaporkan masalah pada situs Vention. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
     }
   },
   {

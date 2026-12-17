@@ -153,6 +153,44 @@
     }
   },
   {
+    "id": "au-alcova",
+    "name": "Alcova",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://alcova.ai/vulnerability-disclosure",
+    "policy_url": "https://alcova.ai/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@alcova.ai",
+    "securitytxt_url": "https://alcova.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://alcova.ai/vulnerability-disclosure#acknowledgements",
+    "domains": [
+      "alcova.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "For good-faith security research that follows this policy, Alcova will neither take legal action against you nor ask law enforcement to investigate you.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Alcova Software Pty Ltd policy covers its own products, sets testing rules, and offers public recognition only, with no monetary bounty.",
+      "id": "Kebijakan Alcova Software Pty Ltd mencakup produknya sendiri, menetapkan aturan pengujian, dan hanya menawarkan pengakuan publik tanpa bounty uang."
+    }
+  },
+  {
     "id": "au-asd-acsc",
     "name": "ASD/ACSC",
     "country_code": "AU",

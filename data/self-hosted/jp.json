@@ -2459,6 +2459,45 @@
     }
   },
   {
+    "id": "jp-wovn",
+    "name": "WOVN",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://wovn.io/security/#vulnerability",
+    "policy_url": "https://wovn.io/security/#vulnerability",
+    "contact_url": null,
+    "contact_email": "security@wovn.io",
+    "securitytxt_url": "https://wovn.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wovn.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. The security page explains how to report vulnerabilities found in WOVN services.",
+      "id": "Halaman keamanan menjelaskan cara melaporkan kerentanan yang ditemukan pada layanan WOVN. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    }
+  },
+  {
     "id": "jp-yatsushiro-city-poc",
     "name": "Yatsushiro City CSIRT",
     "country_code": "JP",

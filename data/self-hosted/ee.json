@@ -1,5 +1,45 @@
 [
   {
+    "id": "ee-apollo-group",
+    "name": "Apollo Group",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://apollokino.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@apollogroup.ee",
+    "securitytxt_url": "https://apollokino.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "apollokino.ee",
+      "apollokino.lv"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Estonian Apollo Group cinema domains in Estonia and Latvia share one group security contact. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Domain bioskop Apollo Group dari Estonia di Estonia dan Latvia berbagi satu kontak keamanan grup. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ee-bigbank",
     "name": "Bigbank",
     "country_code": "EE",
@@ -13,7 +53,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bigbank.eu"
+      "bigbank.eu",
+      "bigbank.ee",
+      "bigbank.lv"
     ],
     "channels": [
       "email",
@@ -152,6 +194,284 @@
     "program_type": "passive"
   },
   {
+    "id": "ee-cryptee",
+    "name": "Cryptee",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://github.com/cryptee/web-client/blob/v3/security.md",
+    "policy_url": "https://github.com/cryptee/web-client/blob/v3/security.md",
+    "contact_url": null,
+    "contact_email": "security@crypt.ee",
+    "securitytxt_url": "https://crypt.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://crypt.ee/acknowledgments",
+    "domains": [
+      "crypt.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with this policy during your security research, your work will be considered authorized under Cryptee’s safe harbor policy. We will assist in resolving the issue quickly and will not pursue legal action against you for your research activities.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Encrypted cloud storage service with a public vulnerability disclosure policy inviting security research on its live and beta web apps within the stated scope, with an acknowledgments page.",
+      "id": "Layanan penyimpanan awan terenkripsi dengan kebijakan pengungkapan kerentanan publik yang mengundang riset keamanan pada aplikasi web live dan beta dalam ruang lingkup yang dinyatakan, dilengkapi halaman pengakuan."
+    }
+  },
+  {
+    "id": "ee-eans",
+    "name": "EANS",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://eans.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "information.security@eans.ee",
+    "securitytxt_url": "https://eans.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.eans.ee/.well-known/acknowledgements.txt",
+    "domains": [
+      "eans.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Estonian air navigation service provider publishing a security.txt with an information security mailbox and an acknowledgements file. Reporting contact only; no testing permission is stated.",
+      "id": "Penyedia layanan navigasi udara Estonia yang menerbitkan security.txt dengan kotak surel keamanan informasi dan berkas pengakuan. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ee-eesti-raudtee",
+    "name": "Eesti Raudtee",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.evr.ee/et/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec@evr.ee",
+    "securitytxt_url": "https://evr.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "evr.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Estonian railway infrastructure company publishing a security.txt with an information security mailbox. Reporting contact only; no testing permission is stated.",
+      "id": "Perusahaan infrastruktur perkeretaapian Estonia yang menerbitkan security.txt dengan kotak surel keamanan informasi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ee-ekspress-grupp",
+    "name": "Ekspress Grupp",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://delfi.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@egrupp.ee",
+    "securitytxt_url": "https://delfi.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "delfi.ee",
+      "delfi.lt",
+      "delfi.lv",
+      "ekspress.delfi.ee",
+      "epl.delfi.ee",
+      "maaleht.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ET",
+      "LT",
+      "LV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Estonian media group whose Delfi, Ekspress and Eesti Päevaleht domains share one group security mailbox via security.txt. Reporting contact only; no testing permission is stated.",
+      "id": "Grup media Estonia yang domain Delfi, Ekspress, dan Eesti Päevaleht-nya berbagi satu kotak surel keamanan grup melalui security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ee-enefit",
+    "name": "Enefit",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.enefit.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@enefit.com",
+    "securitytxt_url": "https://www.enefit.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "enefit.ee",
+      "enefit.lt",
+      "energia.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Estonian energy group whose Estonian and Lithuanian Enefit domains and energia.ee share one group security mailbox via security.txt. Reporting contact only; no testing permission is stated.",
+      "id": "Grup energi Estonia yang domain Enefit Estonia dan Lituania serta energia.ee-nya berbagi satu kotak surel keamanan grup melalui security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ee-err",
+    "name": "ERR (Eesti Rahvusringhääling)",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.err.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@err.ee",
+    "securitytxt_url": "https://err.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "err.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ET",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Estonian public broadcaster publishing a security.txt with an obfuscated security contact address. Reporting contact only; no testing permission is stated.",
+      "id": "Lembaga penyiaran publik Estonia yang menerbitkan security.txt dengan alamat kontak keamanan yang disamarkan. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ee-forum",
+    "name": "Forum.ee",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://forum.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@forum.ee",
+    "securitytxt_url": "https://forum.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "forum.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Forum.ee; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Forum.ee; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ee-lhv-bank",
     "name": "LHV Bank AS",
     "country_code": "EE",
@@ -192,6 +512,123 @@
       "id": "LHV Bank AS menerbitkan kebijakan pengungkapan kerentanan, security.txt, dan kunci PGP yang disematkan. Pengujian diizinkan pada layanan yang dapat diakses publik dengan mengikuti aturan kebijakan; DoS, akses ke data pengguna lain, social engineering, dan malware dilarang. LHV menyatakan tidak menjalankan bug bounty publik dan bahwa pengakuan, termasuk imbalan finansial, bersifat diskresioner."
     },
     "program_type": "active"
+  },
+  {
+    "id": "ee-metalstorm",
+    "name": "Metal Storm",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://metalstorm.net/admin/security.php",
+    "policy_url": "https://metalstorm.net/admin/security.php",
+    "contact_url": null,
+    "contact_email": "security@metalstorm.net",
+    "securitytxt_url": "https://metalstorm.net/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "metalstorm.ee",
+      "metalstorm.net"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact and linked security policy published in security.txt; reporting channel only, no testing permission is stated in the evidence reviewed.",
+      "id": "Kontak keamanan dan tautan policy keamanan diterbitkan di security.txt; hanya kanal pelaporan, tidak ada izin pengujian yang dinyatakan dalam evidence yang ditinjau."
+    }
+  },
+  {
+    "id": "ee-nns",
+    "name": "nns.ee",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://nns.ee/",
+    "policy_url": null,
+    "contact_url": "https://nns.ee/blog/contact/",
+    "contact_email": null,
+    "securitytxt_url": "https://nns.ee/.well-known/security.txt",
+    "pgp_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xfbcc0914013436273ff96298fe14255a6ae7241c",
+    "hall_of_fame_url": null,
+    "domains": [
+      "nns.ee"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Personal site security contact form published in security.txt; reporting channel only, no testing permission is stated.",
+      "id": "Formulir kontak keamanan situs pribadi diterbitkan di security.txt; hanya kanal pelaporan, tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ee-pulmad",
+    "name": "Pulmad.ee",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://pulmad.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "virgo@showcase.ee",
+    "securitytxt_url": "https://pulmad.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pulmad.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing permission is stated.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "ee-seb-pank",
@@ -274,5 +711,125 @@
       "id": "Halaman pengungkapan kerentanan tingkat grup Swedbank (situs induk di Swedia) dengan alamat responsible-disclosure@swedbank.com dan kunci PGP. Berkas security.txt yang sama diterbitkan di swedbank.ee, swedbank.lv, dan swedbank.lt. Laporan anonim diterima, tetapi halaman tersebut tidak memberikan komitmen safe harbor atau imbalan."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "ee-tallinna-sadam",
+    "name": "Tallinna Sadam",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ts.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc+securitytxt@ts.ee",
+    "securitytxt_url": "https://ts.ee/.well-known/security.txt",
+    "pgp_key_url": "https://www.ts.ee/.well-known/pubkey.txt",
+    "hall_of_fame_url": "https://www.ts.ee/acknowledgements.txt",
+    "domains": [
+      "ts.ee",
+      "praamid.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ET",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact via security.txt for Tallinna Sadam, the Port of Tallinn, with a PGP key and acknowledgements page; no testing permission stated.",
+      "id": "Kontak pelaporan keamanan pasif melalui security.txt untuk Tallinna Sadam, Pelabuhan Tallinn, dengan kunci PGP dan halaman acknowledgements; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ee-valimised",
+    "name": "Valimised Eestis",
+    "country_code": "EE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.valimised.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@valimised.ee",
+    "securitytxt_url": "https://www.valimised.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "valimised.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ET",
+      "EN",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact via security.txt for the Estonian elections website; no testing permission stated.",
+      "id": "Kontak pelaporan keamanan pasif melalui security.txt untuk situs pemilu Estonia; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ee-zone",
+    "name": "Zone.ee",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://zone.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@zone.ee",
+    "securitytxt_url": "https://zone.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zone.ee",
+      "planet.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact via security.txt for the Estonian Zone.ee service; no testing permission stated.",
+      "id": "Kontak pelaporan keamanan pasif melalui security.txt untuk layanan Zone.ee dari Estonia; tidak ada izin pengujian yang dinyatakan."
+    }
   }
 ]

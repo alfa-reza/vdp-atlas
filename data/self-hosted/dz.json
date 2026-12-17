@@ -88,9 +88,7 @@
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "domains": [
-      "apis.io"
-    ],
+    "domains": [],
     "channels": [
       "email"
     ],

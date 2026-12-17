@@ -150,6 +150,45 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "nz-ciso360ai",
+    "name": "CISO360AI",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ciso360.ai/legal/security",
+    "policy_url": "https://ciso360.ai/legal/security",
+    "contact_url": null,
+    "contact_email": "security@ciso360.ai",
+    "securitytxt_url": "https://ciso360.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://ciso360.ai/legal/security#hall-of-fame",
+    "domains": [
+      "ciso360.ai",
+      "ciso360.net"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will consider your research to be authorised, we will work with you to understand and resolve the issue quickly, and CISO360AI will not recommend or pursue legal action related to your research",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Provider alterSec Limited (NZBN registered) trades as CISO360AI; policy authorizes good-faith research on ciso360.ai and ciso360.net under New Zealand law.",
+      "id": "Penyedia alterSec Limited (terdaftar NZBN) beroperasi sebagai CISO360AI; kebijakan mengizinkan riset beritikad baik pada ciso360.ai dan ciso360.net menurut hukum Selandia Baru."
+    }
+  },
+  {
     "id": "nz-fenko",
     "name": "Fenko Limited",
     "country_code": "NZ",
@@ -379,6 +418,46 @@
     "notes": {
       "en": "security.txt lists a security email and phone. The linked online-security page explains how to report suspicious activity, not a testing programme; no scope or safe harbour is published.",
       "id": "security.txt mencantumkan email dan telepon keamanan. Halaman online-security yang ditautkan menjelaskan cara melaporkan aktivitas mencurigakan, bukan program pengujian; tidak ada cakupan atau safe harbour."
+    }
+  },
+  {
+    "id": "nz-iso-mate",
+    "name": "ISO Mate",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://isomate.io/en/security-hall-of-fame-2/",
+    "policy_url": "https://isomate.io/en/security-hall-of-fame-2/",
+    "contact_url": null,
+    "contact_email": "security@isomate.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://isomate.io/en/security-hall-of-fame-2/",
+    "domains": [
+      "isomate.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow our disclosure policy, we consider your research authorized and will not pursue legal action against you.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "No guaranteed paid bounty; discretionary retroactive rewards may be issued as the company grows.",
+      "id": "Tidak ada bounty berbayar yang dijamin; hadiah retroaktif diskresioner dapat diberikan seiring pertumbuhan perusahaan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security hall of fame with safe harbor for authorized good-faith research and possible discretionary retroactive rewards.",
+      "id": "Security hall of fame dengan safe harbor untuk riset good-faith yang diizinkan dan kemungkinan hadiah retroaktif diskresioner."
     }
   },
   {
