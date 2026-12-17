@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **593 public programs** synced from HackerOne (Hosted) (last synced `2026-12-15`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **593 public programs** synced from HackerOne (Hosted) (last synced `2026-12-16`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -532,7 +532,7 @@
 - [SMTP2GO BBP](https://hackerone.com/smtp2go) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Smule](https://hackerone.com/smule) (paused)
 - [Snapchat](https://hackerone.com/snapchat) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Solidus](https://hackerone.com/solidus)
+- [Solidus](https://hackerone.com/solidus) (paused)
 - [Sony](https://hackerone.com/sony)
 - [Sorare](https://hackerone.com/sorare) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [SpaceXSI](https://hackerone.com/spacexsi) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -608,7 +608,7 @@
 - [Valve](https://hackerone.com/valve) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Vanguard](https://hackerone.com/vanguard)
 - [Varonis](https://hackerone.com/varonis) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Vectra AI, Inc. (Response)](https://hackerone.com/vectra_ai_vdp)
+- [Vectra AI, Inc. (Response)](https://hackerone.com/vectra_ai_vdp) (paused)
 - [Veeam](https://hackerone.com/veeam)
 - [Vendasta](https://hackerone.com/vendasta)
 - [Vercel](https://hackerone.com/vercel) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
