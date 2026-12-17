@@ -28,7 +28,7 @@
 | [Brasil](Brazil.md) | 10 | 102 |
 | [Brunei](Brunei.md) | 1 | 1 |
 | [Bulgaria](Bulgaria.md) | 2 | 1 |
-| [Ceko](Czech-Republic.md) | 16 | 151 |
+| [Ceko](Czech-Republic.md) | 17 | 151 |
 | [Chili](Chile.md) | 3 | 6 |
 | [Denmark](Denmark.md) | 16 | 70 |
 | [Ekuador](Ecuador.md) | 3 | 4 |
@@ -38,7 +38,7 @@
 | [Georgia](Georgia.md) | 3 | 3 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hong Kong](Hong-Kong.md) | 1 | 6 |
-| [Hongaria](Hungary.md) | 1 | 1 |
+| [Hongaria](Hungary.md) | 1 | 23 |
 | [India](India.md) | 75 | 37 |
 | [Indonesia](Indonesia.md) | 89 | 239 |
 | [Inggris](United-Kingdom.md) | 97 | 46 |
@@ -46,7 +46,7 @@
 | [Irlandia](Ireland.md) | 1 | 1 |
 | [Islandia](Iceland.md) | 3 | 2 |
 | [Israel](Israel.md) | 4 | 3 |
-| [Italia](Italy.md) | 19 | 43 |
+| [Italia](Italy.md) | 20 | 43 |
 | [Jamaica](Jamaica.md) | 2 | 3 |
 | [Jepang](Japan.md) | 4 | 51 |
 | [Jerman](Germany.md) | 70 | 324 |
@@ -98,7 +98,7 @@
 | [Singapura](Singapore.md) | 7 | 10 |
 | [Siprus](Cyprus.md) | 1 | 2 |
 | [Slovenia](Slovenia.md) | 1 | 1 |
-| [Slowakia](Slovakia.md) | 1 | 3 |
+| [Slowakia](Slovakia.md) | 1 | 19 |
 | [Spanyol](Spain.md) | 8 | 37 |
 | [Sri Lanka](Sri-Lanka.md) | 9 | 10 |
 | [Sudan](Sudan.md) | 1 | 4 |

@@ -31,7 +31,7 @@
 | [Colombia](Colombia.md) | 2 | 6 |
 | [Croatia](Croatia.md) | 3 | 2 |
 | [Cyprus](Cyprus.md) | 1 | 2 |
-| [Czech Republic](Czech-Republic.md) | 16 | 151 |
+| [Czech Republic](Czech-Republic.md) | 17 | 151 |
 | [Côte d'Ivoire](Cote-d-Ivoire.md) | 2 | 3 |
 | [Denmark](Denmark.md) | 16 | 70 |
 | [Dominican Republic](Dominican-Republic.md) | 5 | 0 |
@@ -45,14 +45,14 @@
 | [Greece](Greece.md) | 1 | 4 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hong Kong](Hong-Kong.md) | 1 | 6 |
-| [Hungary](Hungary.md) | 1 | 1 |
+| [Hungary](Hungary.md) | 1 | 23 |
 | [Iceland](Iceland.md) | 3 | 2 |
 | [India](India.md) | 75 | 37 |
 | [Indonesia](Indonesia.md) | 89 | 239 |
 | [Iraq](Iraq.md) | 3 | 4 |
 | [Ireland](Ireland.md) | 1 | 1 |
 | [Israel](Israel.md) | 4 | 3 |
-| [Italy](Italy.md) | 19 | 43 |
+| [Italy](Italy.md) | 20 | 43 |
 | [Jamaica](Jamaica.md) | 2 | 3 |
 | [Japan](Japan.md) | 4 | 51 |
 | [Jordan](Jordan.md) | 1 | 3 |
@@ -96,7 +96,7 @@
 | [Senegal](Senegal.md) | 2 | 5 |
 | [Serbia](Serbia.md) | 2 | 1 |
 | [Singapore](Singapore.md) | 7 | 10 |
-| [Slovakia](Slovakia.md) | 1 | 3 |
+| [Slovakia](Slovakia.md) | 1 | 19 |
 | [Slovenia](Slovenia.md) | 1 | 1 |
 | [South Africa](South-Africa.md) | 15 | 10 |
 | [South Korea](South-Korea.md) | 8 | 4 |

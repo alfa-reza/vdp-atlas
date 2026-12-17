@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Czech-Republic.md)
 
-**16 active VDPs/bounties** · **151 passive reporting channels** · [National government (16)](#national-government-16) · [Subnational governments (8)](#subnational-governments-8) · [Companies & platforms (131)](#companies--platforms-131) · [Universities & institutions (9)](#universities--institutions-9) · [Open-source & infrastructure (3)](#open-source--infrastructure-3)
+**17 active VDPs/bounties** · **151 passive reporting channels** · [National government (16)](#national-government-16) · [Subnational governments (8)](#subnational-governments-8) · [Companies & platforms (132)](#companies--platforms-132) · [Universities & institutions (9)](#universities--institutions-9) · [Open-source & infrastructure (3)](#open-source--infrastructure-3)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -60,10 +60,11 @@
 - [Statutární město Brno](https://www.brno.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [SVČ Lužánky](https://www.luzanky.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Velké Meziříčí](https://velkemezirici.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (131)
+## Companies & platforms (132)
 
 - [Active24](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD)
 - [CSFD](https://www.csfd.cz/vyvojari/)
+- [EASIT](https://www.easit.cz/well-known/EASIT_Responsible_Disclosure_Policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [innogy](https://innogy.cz/nahlaseni-zranitelnosti/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Kiwi.com](https://www.kiwi.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Livesport](https://bugbounty.livesport.eu/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard">
