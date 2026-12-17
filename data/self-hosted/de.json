@@ -223,6 +223,45 @@
     }
   },
   {
+    "id": "de-bauhaus",
+    "name": "BAUHAUS",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bauhaus.si/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security.txt@bahag.com",
+    "securitytxt_url": "https://www.bauhaus.si/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bauhaus.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BAUHAUS group domain for Slovenia publishes the central BAHAG group security contact in its security.txt. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Domain grup BAUHAUS untuk Slovenia menerbitkan kontak keamanan pusat grup BAHAG dalam security.txt-nya. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-bayern-cert-lsi-bayern",
     "name": "Bayern-CERT / LSI Bayern",
     "country_code": "DE",

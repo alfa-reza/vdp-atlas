@@ -11823,6 +11823,44 @@
     }
   },
   {
+    "id": "us-s-ee",
+    "name": "S.EE",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://s.ee/",
+    "policy_url": null,
+    "contact_url": "https://s.ee/contact/",
+    "contact_email": null,
+    "securitytxt_url": "https://s.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "s.ee"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact form published in security.txt for the link and file sharing service operated from the United States; reporting channel only, no testing permission is stated.",
+      "id": "Formulir kontak diterbitkan di security.txt untuk layanan berbagi tautan dan berkas yang dioperasikan dari Amerika Serikat; hanya kanal pelaporan, tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "us-sam-houston-state-university",
     "name": "Sam Houston State University",
     "country_code": "US",

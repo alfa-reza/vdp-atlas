@@ -3076,6 +3076,47 @@
     }
   },
   {
+    "id": "global-bovada",
+    "name": "Bovada",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.bovada.lv/bug-bounty",
+    "policy_url": "https://www.bovada.lv/bug-bounty",
+    "contact_url": null,
+    "contact_email": "bugbounty@bovada.lv",
+    "securitytxt_url": "https://www.bovada.lv/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bovada.lv"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Payouts are made only for Medium severity and above; no amounts are published.",
+      "id": "Pembayaran hanya untuk tingkat keparahan Medium ke atas; nominal tidak diterbitkan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Online sportsbook, casino and poker operator licensed in the Union of the Comoros, with a worldwide English bug bounty policy. Testing is limited to your own account with the least invasive check; reports by email. No safe harbor statement was found in the policy.",
+      "id": "Operator sportsbook, kasino, dan poker daring berlisensi di Uni Komoro, dengan kebijakan bug bounty berbahasa Inggris untuk seluruh dunia. Pengujian terbatas pada akun sendiri dengan pemeriksaan paling tidak invasif; laporan lewat email. Tidak ditemukan pernyataan safe harbor dalam kebijakannya."
+    }
+  },
+  {
     "id": "global-box",
     "name": "Box",
     "country_code": "GLOBAL",
@@ -3560,6 +3601,51 @@
     "notes": {
       "en": "Acknowledgement target 2 days. Policy page returned bot protection during checks; verify current rules on the official page.",
       "id": "Target konfirmasi 2 hari. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    }
+  },
+  {
+    "id": "global-cafe-casino",
+    "name": "Cafe Casino",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.cafecasino.lv/bug-bounty",
+    "policy_url": "https://www.cafecasino.lv/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@cafecasino.lv",
+    "securitytxt_url": "https://www.cafecasino.lv/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cafecasino.lv"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Payouts are made only for Medium severity and above; no amounts are published.",
+      "id": "Pembayaran hanya untuk tingkat keparahan Medium ke atas; nominal tidak diterbitkan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Automated tools and AI agents that send traffic to the sites on their own are prohibited",
+      "id": "Alat otomatis dan agen AI yang mengirim trafik ke situs secara mandiri dilarang"
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Online casino operated by Arachis Media in Anjouan, Union of the Comoros, with a worldwide English bug bounty policy. Testing is limited to your own account with the least invasive check; reports by email. No safe harbor statement was found in the policy.",
+      "id": "Kasino daring yang dioperasikan Arachis Media di Anjouan, Uni Komoro, dengan kebijakan bug bounty berbahasa Inggris untuk seluruh dunia. Pengujian terbatas pada akun sendiri dengan pemeriksaan paling tidak invasif; laporan lewat email. Tidak ditemukan pernyataan safe harbor dalam kebijakannya."
     }
   },
   {
@@ -14448,7 +14534,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.livesport.eu"
+      "bugbounty.livesport.eu",
+      "flashscore.si"
     ],
     "channels": [
       "form"
@@ -21315,6 +21402,44 @@
     }
   },
   {
+    "id": "global-r-preston-mcafee",
+    "name": "R. Preston McAfee",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mc4f.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "administrator@prestonmcafee.net",
+    "securitytxt_url": "https://mc4f.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mc4f.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for the personal homepage of R. Preston McAfee; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk halaman pribadi R. Preston McAfee; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-rackspace",
     "name": "Rackspace",
     "country_code": "GLOBAL",
@@ -25346,6 +25471,44 @@
     "notes": {
       "en": "HQ: United States. Global Q&A platform with a security disclosure page.",
       "id": "HQ: Amerika Serikat. Platform tanya jawab global dengan halaman pengungkapan keamanan."
+    }
+  },
+  {
+    "id": "global-stacktree",
+    "name": "Stacktree",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://stacktr.ee/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@stacktr.ee",
+    "securitytxt_url": "https://stacktr.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stacktr.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact via security.txt; the security page describes product security and vendor reviews, with no testing permission stated.",
+      "id": "Kontak pelaporan keamanan pasif melalui security.txt; halaman keamanannya menjelaskan keamanan produk dan vendor review, tanpa izin pengujian yang dinyatakan."
     }
   },
   {
@@ -30328,7 +30491,10 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "yandex.com"
+      "yandex.com",
+      "yandex.ee",
+      "yandex.lt",
+      "yandex.lv"
     ],
     "channels": [
       "form"

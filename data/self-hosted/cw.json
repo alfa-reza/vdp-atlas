@@ -35,5 +35,50 @@
       "en": "no recognition promised; passive-findings channel; RFC 2350 profile, reporting email hidden behind contact form",
       "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; profil RFC 2350, email pelaporan tersembunyi di balik formulir kontak"
     }
+  },
+  {
+    "id": "cw-slotslv",
+    "name": "SlotsLV",
+    "country_code": "CW",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.slots.lv/bug-bounty",
+    "policy_url": "https://www.slots.lv/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@slots.lv",
+    "securitytxt_url": "https://www.slots.lv/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "slots.lv"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Payouts are made only for Medium severity and above; Informational and Low severity issues are not paid.",
+      "id": "Pembayaran hanya untuk tingkat keparahan Medium ke atas; temuan Informational dan Low tidak dibayar."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Employees and business partners are excluded; automated tools and AI agents that send traffic on their own must not be used.",
+      "id": "Karyawan dan mitra bisnis dikecualikan; alat otomatis dan agen AI yang mengirim trafik sendiri tidak boleh digunakan."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty program of SlotsLV, operated by Arbol Media B.V. incorporated in Curacao. Reports go by email to security@slots.lv under the published scope and rules; no safe harbor commitment is stated.",
+      "id": "Program bug bounty SlotsLV yang dioperasikan Arbol Media B.V. berbadan hukum di Curacao. Laporan dikirim lewat email ke security@slots.lv sesuai scope dan aturan yang diterbitkan; tidak ada komitmen safe harbor yang dinyatakan."
+    }
   }
 ]
