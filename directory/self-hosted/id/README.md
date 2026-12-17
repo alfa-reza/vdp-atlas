@@ -30,7 +30,7 @@
 | [Bulgaria](Bulgaria.md) | 2 | 1 |
 | [Ceko](Czech-Republic.md) | 16 | 151 |
 | [Chili](Chile.md) | 3 | 6 |
-| [Denmark](Denmark.md) | 11 | 11 |
+| [Denmark](Denmark.md) | 15 | 70 |
 | [Ekuador](Ecuador.md) | 3 | 4 |
 | [Estonia](Estonia.md) | 2 | 4 |
 | [Filipina](Philippines.md) | 3 | 11 |
@@ -76,7 +76,7 @@
 | [Namibia](Namibia.md) | 1 | 2 |
 | [Nepal](Nepal.md) | 9 | 5 |
 | [Nigeria](Nigeria.md) | 5 | 8 |
-| [Norwegia](Norway.md) | 21 | 128 |
+| [Norwegia](Norway.md) | 21 | 129 |
 | [Oman](Oman.md) | 4 | 2 |
 | [Pakistan](Pakistan.md) | 8 | 2 |
 | [Palestina](Palestine.md) | 1 | 1 |
