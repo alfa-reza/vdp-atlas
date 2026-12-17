@@ -132,7 +132,8 @@
       "aboutyou.de",
       "aboutyou.ro",
       "aboutyou.hu",
-      "aboutyou.sk"
+      "aboutyou.sk",
+      "aboutyou.gr"
     ],
     "channels": [
       "email",
@@ -3755,7 +3756,8 @@
       "dm.de",
       "dm.ro",
       "dm.hu",
-      "mojadm.sk"
+      "mojadm.sk",
+      "dm.si"
     ],
     "channels": [
       "email",
@@ -10245,7 +10247,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "rossmann.de",
-      "rossmann.hu"
+      "rossmann.hu",
+      "rossmann.com.tr"
     ],
     "channels": [
       "email",
@@ -12078,7 +12081,8 @@
       "tchibo.de",
       "tchibo.ch",
       "tchibo.hu",
-      "tchibo.sk"
+      "tchibo.sk",
+      "tchibo.com.tr"
     ],
     "channels": [
       "email",
