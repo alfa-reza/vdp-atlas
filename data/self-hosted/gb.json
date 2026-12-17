@@ -490,6 +490,43 @@
     }
   },
   {
+    "id": "gb-calproof",
+    "name": "CalProof",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://calproof.co.uk/legal/security/",
+    "policy_url": "https://calproof.co.uk/legal/security/",
+    "contact_url": null,
+    "contact_email": "security@calproof.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "calproof.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "we will not pursue legal action against researchers acting in good faith",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security page invites vulnerability reports by email with coordinated disclosure and a bug bounty section; do not access other customer data or disrupt the service while testing. Check the official policy for current scope and reward terms.",
+      "id": "Halaman keamanan mengundang laporan kerentanan lewat email dengan pengungkapan terkoordinasi dan bagian bug bounty; jangan mengakses data pelanggan lain atau mengganggu layanan saat pengujian. Periksa kebijakan resmi untuk cakupan dan ketentuan imbalan terkini."
+    }
+  },
+  {
     "id": "gb-camden-council-vdp",
     "name": "Camden Council",
     "country_code": "GB",
@@ -1473,6 +1510,84 @@
     "notes": {
       "en": "easyHotel is a UK budget hotel chain with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "easyHotel adalah jaringan hotel hemat asal Inggris dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "gb-efficientether",
+    "name": "EfficientEther",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://legal.efficientether.co.uk/vulnerability-disclosure-policy.html",
+    "policy_url": "https://legal.efficientether.co.uk/vulnerability-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": "security@efficientether.co.uk",
+    "securitytxt_url": "https://legal.efficientether.co.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "efficientether.co.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not take legal action against good-faith research that follows this policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated disclosure policy for EfficientEther products; test only against your own installations, tenants, accounts and data; credit if wished.",
+      "id": "Policy coordinated disclosure untuk produk EfficientEther; uji hanya instalasi, tenant, akun, dan data milik sendiri; kredit bila diinginkan."
+    }
+  },
+  {
+    "id": "gb-elite-enterprise-software",
+    "name": "Elite Enterprise Software",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://elite-software.co.uk/",
+    "policy_url": null,
+    "contact_url": "https://support.eliteenterprisesoftware.com/help/3296607452",
+    "contact_email": "security@eliteenterprisesoftware.com",
+    "securitytxt_url": "https://elite-software.co.uk/.well-known/security.txt",
+    "pgp_key_url": "https://eliteenterprisesoftware.com/pgp-key.txt",
+    "hall_of_fame_url": "https://eliteenterprisesoftware.com/hall-of-fame",
+    "domains": [
+      "elite-software.co.uk",
+      "eliteenterprisesoftware.com"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK software reseller; security.txt contact and hall of fame published (security.txt expired 2025-12-31); no testing authorization read, reporting only.",
+      "id": "Reseller software Inggris; kontak security.txt dan hall of fame diterbitkan (security.txt kedaluwarsa 2025-12-31); tidak ada izin pengujian yang terbaca, hanya pelaporan."
     }
   },
   {
@@ -3276,6 +3391,45 @@
     }
   },
   {
+    "id": "gb-ocean-bottle",
+    "name": "Ocean Bottle",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://your.oceanbottle.co/responsible-disclosure-policy",
+    "policy_url": "https://your.oceanbottle.co/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@oceanbottle.co",
+    "securitytxt_url": "https://weareocean.co/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/D8A0DE081DE6FD2C79539AC3576A63C441B60253",
+    "hall_of_fame_url": null,
+    "domains": [
+      "oceanbottle.co",
+      "weareocean.co"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy welcomes well-intentioned ethical researchers to identify and investigate security issues in Ocean Bottle platforms and services, with rules of engagement and a stop-and-ask rule after the first issue; no paid bug bounty and no safe harbor stated. security.txt contact is security@weareocean.co.",
+      "id": "Kebijakan menyambut peneliti etis beritikad baik untuk mengidentifikasi dan menyelidiki isu keamanan di platform dan layanan Ocean Bottle, dengan aturan keterlibatan dan aturan berhenti lalu meminta izin setelah isu pertama; tidak ada bug bounty berbayar dan safe harbor tidak dinyatakan. Kontak security.txt adalah security@weareocean.co."
+    }
+  },
+  {
     "id": "gb-office-of-rail-and-road",
     "name": "Office of Rail and Road",
     "country_code": "GB",
@@ -3763,6 +3917,45 @@
     }
   },
   {
+    "id": "gb-rodmena",
+    "name": "RODMENA",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://rodmena.com/trust/#disclosure",
+    "policy_url": "https://rodmena.com/trust/#disclosure",
+    "contact_url": null,
+    "contact_email": "security@rodmena.co.uk",
+    "securitytxt_url": "https://rodmena.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rodmena.co.uk",
+      "rodmena.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK software company; trust centre lists security@rodmena.co.uk as security contact. No testing authorization is verified in evidence, report findings only.",
+      "id": "Perusahaan perangkat lunak Inggris; trust centre mencantumkan security@rodmena.co.uk sebagai kontak keamanan. Tidak ada izin pengujian yang terverifikasi di evidence, laporkan temuan saja."
+    }
+  },
+  {
     "id": "gb-royal-bank-of-scotland",
     "name": "Royal Bank of Scotland",
     "country_code": "GB",
@@ -3797,6 +3990,48 @@
     "notes": {
       "en": "Royal Bank of Scotland, a UK bank, publishes a responsible disclosure policy through its security centre.",
       "id": "Royal Bank of Scotland, bank Inggris, menerbitkan kebijakan pengungkapan yang bertanggung jawab melalui pusat keamanannya."
+    }
+  },
+  {
+    "id": "gb-scopekit",
+    "name": "ScopeKit",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://scopekit.co.uk/vulnerability-disclosure/",
+    "policy_url": "https://scopekit.co.uk/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@scopekit.co.uk",
+    "securitytxt_url": "https://scopekit.co.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "scopekit.co.uk",
+      "app.scopekit.co.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good-faith effort to follow this policy, we will consider your research to be: authorised under the Computer Misuse Act 1990 and similar laws elsewhere, and we will not start or support legal action against you for accidental, good-faith breaches of this policy",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "We do not pay rewards for reports at present.",
+      "id": "Saat ini tidak ada hadiah uang untuk laporan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope covers scopekit.co.uk, app.scopekit.co.uk and the iOS/Android apps; test only with accounts you own or have permission to use, ask for a test account if needed. Acknowledgement within 3 working days.",
+      "id": "Scope mencakup scopekit.co.uk, app.scopekit.co.uk, dan aplikasi iOS/Android; uji hanya dengan akun milik sendiri atau yang diizinkan, minta akun uji bila perlu. Konfirmasi dalam 3 hari kerja."
     }
   },
   {
@@ -4811,6 +5046,44 @@
     }
   },
   {
+    "id": "gb-uk-hydrographic-office",
+    "name": "UK Hydrographic Office",
+    "country_code": "GB",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.admiralty.co.uk/vulnerability-reporting",
+    "policy_url": "https://www.admiralty.co.uk/vulnerability-reporting",
+    "contact_url": "https://www.admiralty.co.uk/vulnerability-reporting",
+    "contact_email": null,
+    "securitytxt_url": "https://www.admiralty.co.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "admiralty.co.uk"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Disclosure policy for UKHO systems including Admiralty websites; reports go through the submission channel linked on the policy page and no monetary rewards are offered. Check the official policy for current scope and rules.",
+      "id": "Kebijakan pengungkapan untuk sistem UKHO termasuk situs Admiralty; laporan dikirim melalui kanal pengiriman yang tertaut di halaman kebijakan dan tidak ada imbalan uang. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "gb-uk-ministry-of-defence",
     "name": "UK Ministry of Defence",
     "country_code": "GB",
@@ -5114,6 +5387,43 @@
     "notes": {
       "en": "No testing authorization is stated; report only findings you already have. Testing without prior written approval is not authorised; customers may request approval by email.",
       "id": "Pengujian tanpa persetujuan tertulis sebelumnya tidak diizinkan; pelanggan dapat meminta persetujuan lewat email. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    }
+  },
+  {
+    "id": "gb-utonomy",
+    "name": "Utonomy",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://utonomy.co.uk/cvd-policy/",
+    "policy_url": "https://utonomy.co.uk/cvd-policy/",
+    "contact_url": null,
+    "contact_email": "security@utonomy.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "utonomy.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with this policy while investigating and reporting a vulnerability to us, we will not pursue or support legal action against you for research conducted in good faith.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Gas grid technology company with a coordinated vulnerability disclosure policy and explicit safe harbour; reporter credit only with consent and not generally public.",
+      "id": "Perusahaan teknologi jaringan gas dengan kebijakan coordinated vulnerability disclosure dan safe harbour eksplisit; kredit pelapor hanya dengan persetujuan dan umumnya tidak publik."
     }
   },
   {
