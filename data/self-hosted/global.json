@@ -11650,7 +11650,8 @@
       "global.flixbus.com",
       "flixbus.dk",
       "flixbus.es",
-      "flixbus.it"
+      "flixbus.it",
+      "flixbus.ro"
     ],
     "channels": [
       "email"
@@ -13629,7 +13630,8 @@
     "domains": [
       "group.renault.com",
       "dacia.es",
-      "renault.es"
+      "renault.es",
+      "dacia.ro"
     ],
     "channels": [
       "email"
@@ -18744,7 +18746,8 @@
       "flashscore.dk",
       "flashscore.fi",
       "flashscore.com.br",
-      "flashscore.es"
+      "flashscore.es",
+      "flashscore.ro"
     ],
     "channels": [
       "form"

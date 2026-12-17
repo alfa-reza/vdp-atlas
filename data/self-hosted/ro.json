@@ -1,5 +1,197 @@
 [
   {
+    "id": "ro-9z",
+    "name": "9z",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://9z.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "office@9z.ro",
+    "securitytxt_url": "https://9z.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "9z.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for 9z via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk 9z melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-aeroport-craiova",
+    "name": "Aeroport International Craiova",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://aeroportcraiova.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "marian@conceptweb.ro",
+    "securitytxt_url": "https://aeroportcraiova.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://aeroportcraiova.ro/security-hall-of-fame/",
+    "domains": [
+      "aeroportcraiova.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Aeroport International Craiova via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Aeroport International Craiova melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-alist-magazine",
+    "name": "Alist Magazine",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.alistmagazine.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "alex@2shark.ro",
+    "securitytxt_url": "https://alistmagazine.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alistmagazine.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Alist Magazine via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Alist Magazine melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-ancpi",
+    "name": "Agenția Națională de Cadastru și Publicitate Imobiliară",
+    "country_code": "RO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://ancpi.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "alerts@ancpi.ro",
+    "securitytxt_url": "https://ancpi.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ancpi.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Agenția Națională de Cadastru și Publicitate Imobiliară via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Agenția Națională de Cadastru și Publicitate Imobiliară melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-avocatul-poporului",
+    "name": "Instituția Avocatul Poporului",
+    "country_code": "RO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://avp.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "avpinfo@avp.ro",
+    "securitytxt_url": "https://avp.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avp.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Instituția Avocatul Poporului via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Instituția Avocatul Poporului melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ro-banca-transilvania",
     "name": "Banca Transilvania",
     "country_code": "RO",
@@ -35,6 +227,45 @@
     "notes": {
       "en": "Largest Romanian bank; scope = services in AS34184 and AS34358; 60-day fix commitment; PGP key 0x6F077A29C359A429. No participant limit.",
       "id": "Bank terbesar Rumania; ruang lingkup layanan di AS34184 dan AS34358; komitmen perbaikan 60 hari; kunci PGP 0x6F077A29C359A429. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "ro-bb-shop",
+    "name": "BB Shop",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bb-shop.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "web@bbcollection.ro",
+    "securitytxt_url": "https://www.bb-shop.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.bb-shop.ro/hall-of-fame.html",
+    "domains": [
+      "bb-shop.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for BB Shop via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk BB Shop melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -77,6 +308,318 @@
     }
   },
   {
+    "id": "ro-certsign",
+    "name": "certSIGN",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.certsign.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@certsign.ro",
+    "securitytxt_url": "https://www.certsign.ro/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "certsign.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT reporting contact via security.txt (file expired 2024-06-03); no testing authorization is stated.",
+      "id": "Kontak pelaporan CSIRT melalui security.txt (berkas kedaluwarsa 2024-06-03); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-citatepedia",
+    "name": "Citatepedia",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://citatepedia.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "lucian.velea@lexica.ro",
+    "securitytxt_url": "https://citatepedia.ro/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "citatepedia.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
+      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-claus-web",
+    "name": "Claus Web",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.clausweb.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@clausweb.ro",
+    "securitytxt_url": "https://www.clausweb.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clausweb.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RO",
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
+      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-cnas",
+    "name": "CNAS",
+    "country_code": "RO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://cnas.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "suport.site@cnas.gov.ro",
+    "securitytxt_url": "https://cnas.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cnas.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
+      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-cnpp",
+    "name": "Casa Naționala de Pensii Publice din România",
+    "country_code": "RO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.cnpp.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@cnpp.ro",
+    "securitytxt_url": "https://www.cnpp.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cnpp.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
+      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-comuna-dezna",
+    "name": "Comuna Dezna",
+    "country_code": "RO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://comunadezna.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "stefan.milea@faxmedia.ro",
+    "securitytxt_url": "https://www.comunadezna.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "comunadezna.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Comuna Dezna via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Comuna Dezna melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-comuna-dumesti",
+    "name": "Comuna Dumesti",
+    "country_code": "RO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://comunadumesti.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@comunadumesti.ro",
+    "securitytxt_url": "https://comunadumesti.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "comunadumesti.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Comuna Dumesti via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Comuna Dumesti melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-dictie",
+    "name": "Dicție.ro",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dictie.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@dictie.ro",
+    "securitytxt_url": "https://www.dictie.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dictie.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
+      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ro-dnsc",
     "name": "DNSC",
     "country_code": "RO",
@@ -111,6 +654,45 @@
     "notes": {
       "en": "National Directorate for Cyber Security contact; vulnerability coordination channel; operational reporting mechanism.",
       "id": "Kontak Direktorat Nasional Keamanan Siber; kanal koordinasi kerentanan; mekanisme pelaporan operasional."
+    }
+  },
+  {
+    "id": "ro-doctorul-zilei",
+    "name": "Doctorul Zilei",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://doctorulzilei.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@doctorulzilei.ro",
+    "securitytxt_url": "https://doctorulzilei.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "doctorulzilei.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Doctorul Zilei via security.txt; the linked policy page returned 404 and no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif untuk Doctorul Zilei melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -152,6 +734,160 @@
     }
   },
   {
+    "id": "ro-ediconnect",
+    "name": "EDIconnect",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ediconnect.ro/",
+    "policy_url": null,
+    "contact_url": "https://www.ediconnect.ro/contact",
+    "contact_email": "security@ediconnect.ro",
+    "securitytxt_url": "https://www.ediconnect.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ediconnect.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security reporting contact via security.txt; the linked contact page is a general contact and demo form, and no testing authorization is stated.",
+      "id": "Kontak pelaporan keamanan melalui security.txt; halaman kontak yang ditautkan adalah formulir kontak umum dan demo, dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-ejobs",
+    "name": "eJobs",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ejobs.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ejobsgroup.ro",
+    "securitytxt_url": "https://ejobs.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ejobs.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for eJobs via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk eJobs melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-galantom",
+    "name": "Galantom",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://galantom.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@galantom.ro",
+    "securitytxt_url": "https://galantom.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "galantom.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Galantom publishes a security.txt reporting contact. No testing authorization is stated, so this is a reporting channel only.",
+      "id": "Galantom menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan, jadi ini hanya saluran pelaporan."
+    }
+  },
+  {
+    "id": "ro-gorgova",
+    "name": "Gorgova",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://gorgova.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@gorgova.ro",
+    "securitytxt_url": "https://gorgova.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gorgova.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Gorgova publishes a security.txt reporting contact. No testing authorization is stated, so this is a reporting channel only.",
+      "id": "Gorgova menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan, jadi ini hanya saluran pelaporan."
+    }
+  },
+  {
     "id": "ro-growee",
     "name": "Growee",
     "country_code": "RO",
@@ -186,6 +922,165 @@
     "notes": {
       "en": "discovery credit on request; cross-tenant/RBAC targets; very low competition",
       "id": "kredit penemuan atas permintaan; target cross-tenant/RBAC; kompetisi sangat rendah"
+    }
+  },
+  {
+    "id": "ro-imobiliare",
+    "name": "Imobiliare.ro",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://imobiliare.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@imobiliare.ro",
+    "securitytxt_url": "https://www.imobiliare.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "imobiliare.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Imobiliare.ro via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Imobiliare.ro melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-infomusic",
+    "name": "InfoMusic.ro",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://infomusic.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@infomusic.ro",
+    "securitytxt_url": "https://www.infomusic.ro/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "infomusic.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for InfoMusic.ro via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk InfoMusic.ro melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-listafirme",
+    "name": "ListaFirme.ro",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://listafirme.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "office@listafirme.ro",
+    "securitytxt_url": "https://listafirme.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "listafirme.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Written authorization must be requested before performing active security testing.",
+      "id": "Otorisasi tertulis harus diminta sebelum melakukan pengujian keamanan aktif."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ListaFirme.ro security.txt welcomes vulnerability reports, states there is no bug bounty or monetary reward, and does not authorize security testing without written authorization.",
+      "id": "Security.txt ListaFirme.ro menyambut laporan kerentanan, menyatakan tidak ada bug bounty atau imbalan uang, dan tidak mengizinkan pengujian keamanan tanpa otorisasi tertulis."
+    }
+  },
+  {
+    "id": "ro-marius-pavel",
+    "name": "Marius Pavel",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mariuspavel.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@mariuspavel.ro",
+    "securitytxt_url": "https://mariuspavel.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mariuspavel.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Wedding photographer in Brasov. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
+      "id": "Fotografer pernikahan di Brasov. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
     }
   },
   {
@@ -228,6 +1123,470 @@
     }
   },
   {
+    "id": "ro-muzeul-grigore-antipa",
+    "name": "Muzeul Național de Istorie Naturală Grigore Antipa",
+    "country_code": "RO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://antipa.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "forexreview@antipa.ro",
+    "securitytxt_url": "https://antipa.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "antipa.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Muzeul Național de Istorie Naturală Grigore Antipa via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Muzeul Național de Istorie Naturală Grigore Antipa melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-muzeul-national-peles",
+    "name": "Muzeul Național Peleș",
+    "country_code": "RO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://peles.ro/ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tibi.leurzeanu@gmail.com",
+    "securitytxt_url": "https://peles.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "peles.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National museum; security.txt lists a personal Gmail contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
+      "id": "Museum nasional; security.txt mencantumkan kontak Gmail pribadi. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    }
+  },
+  {
+    "id": "ro-observatorul-prahovean",
+    "name": "Observatorul Prahovean",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.observatorulph.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "redactie@observatorulph.ro",
+    "securitytxt_url": "https://observatorulph.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "observatorulph.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Prahova local news outlet; security.txt contact is the editorial address. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
+      "id": "Media berita lokal Prahova; kontak security.txt adalah alamat redaksi. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    }
+  },
+  {
+    "id": "ro-politehnica-bucuresti-centrul-universitar-pitesti",
+    "name": "POLITEHNICA București, Centrul Universitar Pitești",
+    "country_code": "RO",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://upit.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@upit.ro",
+    "securitytxt_url": "https://upit.ro/.well-known/security.txt",
+    "pgp_key_url": "https://www.upit.ro/.well-known/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "upit.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pitești university centre of POLITEHNICA București in Romania. Its security.txt lists a reporting contact and a PGP key. No testing authorization is stated.",
+      "id": "Pusat universitas Pitești dari POLITEHNICA București di Rumania. security.txt-nya mencantumkan kontak pelaporan dan kunci PGP. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-politia-de-frontiera-romana",
+    "name": "Poliția de Frontieră Română",
+    "country_code": "RO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.politiadefrontiera.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersecurity@igpf.ro",
+    "securitytxt_url": "https://www.politiadefrontiera.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "politiadefrontiera.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Romanian Border Police cybersecurity contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
+      "id": "Kontak keamanan siber Kepolisian Perbatasan Rumania. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    }
+  },
+  {
+    "id": "ro-posturi-gov",
+    "name": "Posturi.gov.ro",
+    "country_code": "RO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://posturi.gov.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "posturi@gov.ro",
+    "securitytxt_url": "https://posturi.gov.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "posturi.gov.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Romanian government jobs portal contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
+      "id": "Kontak portal lowongan pemerintah Rumania. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    }
+  },
+  {
+    "id": "ro-primaria-timisoara",
+    "name": "Primaria Timisoara",
+    "country_code": "RO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://primariatm.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@primariatm.ro",
+    "securitytxt_url": "https://www.primariatm.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "primariatm.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Primaria Timisoara via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Primaria Timisoara melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-rompetrol",
+    "name": "Rompetrol",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://rompetrol.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ops@cybertech.ro",
+    "securitytxt_url": "https://www.rompetrol.ro/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rompetrol.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Rompetrol via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Rompetrol melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-senatul-romaniei",
+    "name": "Senatul României",
+    "country_code": "RO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.senat.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "servere@senat.ro",
+    "securitytxt_url": "https://senat.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "senat.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Senate of Romania; security.txt Policy and Acknowledgments lines point to the juridic page, which showed no testing invitation. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
+      "id": "Senat Rumania; baris Policy dan Acknowledgments di security.txt mengarah ke halaman juridic, yang tidak menunjukkan undangan pengujian. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    }
+  },
+  {
+    "id": "ro-teatrul-national-marin-sorescu-craiova",
+    "name": "Teatrul Național Marin Sorescu din Craiova",
+    "country_code": "RO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://tncms.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "adminwp@tncms.ro",
+    "securitytxt_url": "https://tncms.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tncms.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Romanian public cultural institution in Craiova. Its security.txt lists a reporting contact; the linked policy page is a privacy policy, not a vulnerability disclosure policy. No testing authorization is stated.",
+      "id": "Institusi budaya publik Rumania di Craiova. security.txt-nya mencantumkan kontak pelaporan; halaman policy yang ditautkan adalah kebijakan privasi, bukan kebijakan pengungkapan kerentanan. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-tonica-group",
+    "name": "Tonica Group",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tonica.ro/",
+    "policy_url": null,
+    "contact_url": "https://tonicagroup.ro/contact",
+    "contact_email": "security@tonicagroup.ro",
+    "securitytxt_url": "https://tonica.ro/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/22DE6F1C658512A286E449FBE4B30D18EFC9A495",
+    "hall_of_fame_url": null,
+    "domains": [
+      "tonica.ro",
+      "farmaciata.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Tonica Group via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Tonica Group melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-tradeville",
+    "name": "TradeVille",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tradeville.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tradeville.ro",
+    "securitytxt_url": "https://tradeville.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tradeville.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Romanian investment broker. Its security.txt lists a security reporting contact only. No testing authorization is stated.",
+      "id": "Pialang investasi asal Rumania. security.txt-nya hanya mencantumkan kontak pelaporan keamanan. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ro-universitatea-transilvania-din-brasov",
     "name": "Universitatea Transilvania din Brașov",
     "country_code": "RO",
@@ -264,6 +1623,83 @@
     "notes": {
       "en": "",
       "id": ""
+    }
+  },
+  {
+    "id": "ro-versuri",
+    "name": "Versuri.ro",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.versuri.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "versurimania@gmail.com",
+    "securitytxt_url": "https://www.versuri.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "versuri.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Romanian lyrics website. Its security.txt lists a reporting contact only. No testing authorization is stated.",
+      "id": "Situs lirik asal Rumania. security.txt-nya hanya mencantumkan kontak pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ro-vexio",
+    "name": "Vexio",
+    "country_code": "RO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vexio.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "noc@while1.ro",
+    "securitytxt_url": "https://www.vexio.ro/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vexio.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Romanian company website. Its security.txt lists noc@while1.ro as the reporting contact. No testing authorization is stated.",
+      "id": "Situs perusahaan asal Rumania. security.txt-nya mencantumkan noc@while1.ro sebagai kontak pelaporan. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
