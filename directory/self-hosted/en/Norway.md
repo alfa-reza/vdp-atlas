@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Norway.md)
 
-**21 active VDPs/bounties** · **128 passive reporting channels** · [National government (40)](#national-government-40) · [Subnational governments (26)](#subnational-governments-26) · [Companies & platforms (76)](#companies--platforms-76) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**21 active VDPs/bounties** · **129 passive reporting channels** · [National government (40)](#national-government-40) · [Subnational governments (26)](#subnational-governments-26) · [Companies & platforms (77)](#companies--platforms-77) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -104,7 +104,7 @@
 - [Vestre Viken HF](https://www.vestreviken.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Voss herad](https://voss.herad.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Østfold fylkeskommune](https://ofk.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (76)
+## Companies & platforms (77)
 
 - [Andøya Space](https://andoyaspace.no/responsible-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Bare Bitcoin](https://barebitcoin.no/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
@@ -117,7 +117,7 @@
 - [TV 2 Norway](https://info.tv2.no/info/artikkel/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [Vipps AS](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Vy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
-### Passive reporting channels (65)
+### Passive reporting channels (66)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -188,6 +188,7 @@
 - [Thon Gruppen](https://thon.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Thon Hotels](https://www.thonhotels.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
   - Contact in advance before using methods that can trigger warnings or cause denial of service
+- [Vipps MobilePay](https://mobilepay.dk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (6)
 
 - [Kristiania University College](https://www.kristiania.no/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">

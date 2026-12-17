@@ -33,7 +33,7 @@
 | [Cyprus](Cyprus.md) | 1 | 2 |
 | [Czech Republic](Czech-Republic.md) | 16 | 151 |
 | [Côte d'Ivoire](Cote-d-Ivoire.md) | 2 | 3 |
-| [Denmark](Denmark.md) | 11 | 11 |
+| [Denmark](Denmark.md) | 15 | 70 |
 | [Dominican Republic](Dominican-Republic.md) | 5 | 0 |
 | [Ecuador](Ecuador.md) | 3 | 4 |
 | [Egypt](Egypt.md) | 7 | 5 |
@@ -78,7 +78,7 @@
 | [New Zealand](New-Zealand.md) | 13 | 10 |
 | [Nigeria](Nigeria.md) | 5 | 8 |
 | [North Macedonia](North-Macedonia.md) | 1 | 1 |
-| [Norway](Norway.md) | 21 | 128 |
+| [Norway](Norway.md) | 21 | 129 |
 | [Oman](Oman.md) | 4 | 2 |
 | [Pakistan](Pakistan.md) | 8 | 2 |
 | [Palestine](Palestine.md) | 1 | 1 |
