@@ -855,7 +855,8 @@
     "pgp_key_url": "https://keys.openpgp.org/search?q=responsible-disclosure@vippsmobilepay.com",
     "hall_of_fame_url": null,
     "domains": [
-      "mobilepay.dk"
+      "mobilepay.dk",
+      "mobilepay.fi"
     ],
     "channels": [
       "email",
