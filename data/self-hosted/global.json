@@ -9064,7 +9064,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "expedia.com"
+      "expedia.com",
+      "expedia.dk"
     ],
     "channels": [
       "email",
@@ -9512,7 +9513,8 @@
     "pgp_key_url": "https://responsible-disclosure.security.flix.tech/pgp.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "global.flixbus.com"
+      "global.flixbus.com",
+      "flixbus.dk"
     ],
     "channels": [
       "email"
@@ -15274,7 +15276,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.livesport.eu"
+      "bugbounty.livesport.eu",
+      "flashscore.dk"
     ],
     "channels": [
       "form"
@@ -24471,7 +24474,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "sasgroup.net"
+      "sasgroup.net",
+      "sas.dk"
     ],
     "channels": [
       "portal"
@@ -30334,7 +30338,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "visma.com"
+      "visma.com",
+      "dinero.dk"
     ],
     "channels": [
       "email"

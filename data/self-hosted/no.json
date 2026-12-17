@@ -5795,6 +5795,46 @@
     }
   },
   {
+    "id": "no-vipps-mobilepay",
+    "name": "Vipps MobilePay",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mobilepay.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@vippsmobilepay.com",
+    "securitytxt_url": "https://mobilepay.dk/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/search?q=responsible-disclosure@vippsmobilepay.com",
+    "hall_of_fame_url": null,
+    "domains": [
+      "mobilepay.dk",
+      "mobilepay.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Danish MobilePay domain publishes a security.txt listing responsible-disclosure@vippsmobilepay.com as the security contact for Vipps MobilePay. It does not state permission to test.",
+      "id": "Domain MobilePay Denmark menerbitkan security.txt yang mencantumkan responsible-disclosure@vippsmobilepay.com sebagai kontak keamanan Vipps MobilePay. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
     "id": "no-voss-herad",
     "name": "Voss herad",
     "country_code": "NO",
