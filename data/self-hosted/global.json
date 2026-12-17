@@ -3002,6 +3002,45 @@
     }
   },
   {
+    "id": "global-boehringer-ingelheim",
+    "name": "Boehringer Ingelheim",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.boehringer-ingelheim.com/es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@boehringer-ingelheim.com",
+    "securitytxt_url": "https://www.boehringer-ingelheim.com/es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boehringer-ingelheim.com",
+      "boehringer-ingelheim.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists security@boehringer-ingelheim.com as the contact for cyber security observations. Reporting channel only; no testing authorization is stated.",
+      "id": "security.txt mencantumkan security@boehringer-ingelheim.com sebagai kontak untuk observasi keamanan siber. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-bookstack",
     "name": "BookStack",
     "country_code": "GLOBAL",
@@ -6443,6 +6482,44 @@
     }
   },
   {
+    "id": "global-designcrowd",
+    "name": "DesignCrowd",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.designcrowd.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@designcrowd.com",
+    "securitytxt_url": "https://www.designcrowd.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "designcrowd.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Spanish site security.txt points to the global DesignCrowd security address, security@designcrowd.com. No disclosure policy was found and there is no testing permission, so this is a reporting contact only.",
+      "id": "Security.txt situs Spanyol mengarah ke alamat keamanan global DesignCrowd, security@designcrowd.com. Tidak ditemukan kebijakan pengungkapan dan tidak ada izin pengujian, jadi ini hanya kontak pelaporan."
+    }
+  },
+  {
     "id": "global-deskpro",
     "name": "DeskPro",
     "country_code": "GLOBAL",
@@ -7716,6 +7793,44 @@
     }
   },
   {
+    "id": "global-emisora-org-es",
+    "name": "Emisora.org.es",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://emisora.org.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@instant.audio",
+    "securitytxt_url": "https://emisora.org.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "emisora.org.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish radio directory whose security.txt points to the operator contact security@instant.audio. No disclosure policy was found and there is no testing permission, so this is a reporting contact only.",
+      "id": "Direktori radio Spanyol yang security.txt-nya mengarah ke kontak operator security@instant.audio. Tidak ditemukan kebijakan pengungkapan dan tidak ada izin pengujian, jadi ini hanya kontak pelaporan."
+    }
+  },
+  {
     "id": "global-emma",
     "name": "Emma",
     "country_code": "GLOBAL",
@@ -8167,6 +8282,45 @@
     }
   },
   {
+    "id": "global-euromaster",
+    "name": "Euromaster",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.euromaster-neumaticos.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@michelin.com",
+    "securitytxt_url": "https://www.euromaster-neumaticos.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "euromaster-neumaticos.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt directs reports to the Michelin CERT at cert@michelin.com and states Permission: None. This is a reporting contact only, with no testing permission.",
+      "id": "Security.txt mengarahkan laporan ke Michelin CERT di cert@michelin.com dan menyatakan Permission: None. Ini hanya kontak pelaporan, dan tidak ada izin pengujian."
+    }
+  },
+  {
     "id": "global-european-broadcasting-union-ebu-europe",
     "name": "European Broadcasting Union / EBU (Europe)",
     "country_code": "GLOBAL",
@@ -8443,7 +8597,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "expedia.com"
+      "expedia.com",
+      "expedia.es",
+      "homeaway.es"
     ],
     "channels": [
       "email",
@@ -8853,7 +9009,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "flatexdegiro.com"
+      "flatexdegiro.com",
+      "degiro.es"
     ],
     "channels": [
       "email"
@@ -8891,7 +9048,8 @@
     "pgp_key_url": "https://responsible-disclosure.security.flix.tech/pgp.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "global.flixbus.com"
+      "global.flixbus.com",
+      "flixbus.es"
     ],
     "channels": [
       "email"
@@ -10510,7 +10668,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "group.renault.com"
+      "group.renault.com",
+      "dacia.es",
+      "renault.es"
     ],
     "channels": [
       "email"
@@ -12163,7 +12323,9 @@
     "pgp_key_url": "https://keys.openpgp.org/search?q=security%40ionos.com",
     "hall_of_fame_url": "https://www.ionos.com/it-security/hall-of-fame",
     "domains": [
-      "ionos.com"
+      "ionos.com",
+      "1and1.es",
+      "ionos.es"
     ],
     "channels": [
       "email"
@@ -14448,7 +14610,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.livesport.eu"
+      "bugbounty.livesport.eu",
+      "flashscore.es"
     ],
     "channels": [
       "form"
@@ -19627,6 +19790,44 @@
     }
   },
   {
+    "id": "global-pixartprinting",
+    "name": "Pixartprinting",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.pixartprinting.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@cimpress.com",
+    "securitytxt_url": "https://www.pixartprinting.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pixartprinting.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel: the security.txt asks reporters to contact the Cimpress group bug bounty address. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated.",
+      "id": "Kanal pelaporan passive: security.txt meminta pelapor menghubungi alamat bug bounty grup Cimpress. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-platform161",
     "name": "Platform161",
     "country_code": "GLOBAL",
@@ -24675,6 +24876,45 @@
     }
   },
   {
+    "id": "global-slides",
+    "name": "Slides",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://slides.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@slides.com",
+    "securitytxt_url": "https://slid.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "slid.es",
+      "slides.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel: the security.txt on the slid.es short domain lists the Slides support contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated.",
+      "id": "Kanal pelaporan passive: security.txt di domain pendek slid.es mencantumkan kontak dukungan Slides. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-smartling",
     "name": "Smartling",
     "country_code": "GLOBAL",
@@ -28658,6 +28898,45 @@
     }
   },
   {
+    "id": "global-veolia",
+    "name": "Veolia",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.veolia.es/",
+    "policy_url": null,
+    "contact_url": "https://www.veolia.com/en/vulnerability-reporting-form",
+    "contact_email": null,
+    "securitytxt_url": "https://www.veolia.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "veolia.es"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global environmental services group. The Spanish security.txt points to the group vulnerability reporting form on veolia.com; only the form title was readable in the evidence, so no testing authorization is claimed. Reporting channel only.",
+      "id": "Grup layanan lingkungan global. security.txt Spanyolnya mengarah ke formulir pelaporan kerentanan grup di veolia.com; hanya judul formulir yang terbaca dalam evidence, jadi tidak ada izin pengujian yang diklaim. Kanal pelaporan saja."
+    }
+  },
+  {
     "id": "global-veracode",
     "name": "Veracode",
     "country_code": "GLOBAL",
@@ -29192,7 +29471,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "volkswagen-group.com",
-      "volkswagen.de"
+      "volkswagen.de",
+      "volkswagen.es"
     ],
     "channels": [
       "email",

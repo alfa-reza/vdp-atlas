@@ -423,7 +423,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "psirt.bosch.com"
+      "psirt.bosch.com",
+      "grupo-bosch.es"
     ],
     "channels": [
       "form"
