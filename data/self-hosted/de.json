@@ -447,6 +447,45 @@
     }
   },
   {
+    "id": "de-brie",
+    "name": "Briefing (Holtwick)",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://brie.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@brie.fi",
+    "securitytxt_url": "https://brie.fi/.well-known/security.txt",
+    "pgp_key_url": "https://holtwick.de/pub-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "brie.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Video chat service operated from Germany; security.txt asks for private reports and states there is no bug bounty or reward. Reporting channel only; no permission to test is stated.",
+      "id": "Layanan video chat yang dioperasikan dari Jerman; security.txt meminta laporan privat dan menyatakan tidak ada bug bounty atau hadiah. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-caspar-health-com",
     "name": "caspar-health.com",
     "country_code": "DE",

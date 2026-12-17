@@ -905,6 +905,45 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "fr-kiln",
+    "name": "Kiln",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.kiln.fi/vulnerability-disclosure-policy",
+    "policy_url": "https://www.kiln.fi/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@kiln.fi",
+    "securitytxt_url": "https://www.kiln.fi/.well-known/security.txt",
+    "pgp_key_url": "https://www.kiln.fi/.well-known/key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "kiln.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Kiln will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-published vulnerability disclosure policy authorizing good faith security research within its scope and guidelines; a subset of systems has separate bounty arrangements. Check the official policy for current scope and rules.",
+      "id": "Policy vulnerability disclosure yang diterbitkan sendiri dan mengizinkan riset keamanan good faith dalam cakupan dan pedomannya; sebagian sistem memiliki pengaturan bounty terpisah. Periksa policy resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "fr-kreezalid",
     "name": "Kreezalid",
     "country_code": "FR",

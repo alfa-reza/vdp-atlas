@@ -1,5 +1,87 @@
 [
   {
+    "id": "fi-a-lehdet",
+    "name": "A-lehdet",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.a-lehdet.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-security@a-lehdet.fi",
+    "securitytxt_url": "https://www.a-lehdet.fi/.well-known/security.txt",
+    "pgp_key_url": "https://cdn.a-lehdet.fi/pgp/alehdet.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "a-lehdet.fi",
+      "a-lehdet.com",
+      "lily.fi",
+      "terve.fi",
+      "apu.fi",
+      "meillakotona.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish media group; security.txt gives a contact for reporting possible vulnerabilities on its listed sites. Reporting channel only; no permission to test is stated.",
+      "id": "Grup media Finlandia; security.txt memberikan kontak untuk melaporkan kemungkinan kerentanan di situs-situs yang tercantum. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-aimo-park",
+    "name": "Aimo Park Finland",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.aimopark.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it.servicedesk@aimopark.com",
+    "securitytxt_url": "https://www.aimopark.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aimopark.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Parking operator in Finland; security.txt lists an IT service desk contact. Reporting channel only; no permission to test is stated.",
+      "id": "Operator parkir di Finlandia; security.txt mencantumkan kontak IT service desk. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fi-aktia-bank",
     "name": "Aktia Bank",
     "country_code": "FI",
@@ -75,6 +157,491 @@
     }
   },
   {
+    "id": "fi-castren-snellman",
+    "name": "Castrén & Snellman",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.castren.fi/security-policy.txt",
+    "policy_url": "https://www.castren.fi/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "websitesupport@miltton.com",
+    "securitytxt_url": "https://www.castren.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "castren.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish law firm; its own policy text welcomes security reports, states there is no bug bounty program, and asks reporters not to do potentially destructive testing. Reporting channel only; no permission to test is stated.",
+      "id": "Firma hukum Finlandia; teks kebijakannya sendiri menyambut laporan keamanan, menyatakan tidak ada program bug bounty, dan meminta pelapor tidak melakukan pengujian yang berpotensi destruktif. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-city-of-helsinki",
+    "name": "Helsingin kaupunki (City of Helsinki)",
+    "country_code": "FI",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.hel.fi/fi",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@hel.fi",
+    "securitytxt_url": "https://hel.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hel.fi",
+      "hel2.fi",
+      "helmet.fi",
+      "helsinginkaupunginmuseo.fi",
+      "helsinkikanava.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for the City of Helsinki and its services; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Kota Helsinki dan layanannya; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-coronaria",
+    "name": "Coronaria",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.coronaria.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@coronaria.fi",
+    "securitytxt_url": "https://www.coronaria.fi/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coronaria.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish health and rehabilitation services provider; security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
+      "id": "Penyedia layanan kesehatan dan rehabilitasi Finlandia; security.txt mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-csc",
+    "name": "CSC",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://csc.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@csc.fi",
+    "securitytxt_url": "https://csc.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csc.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish research and education IT provider owned by the Finnish Government and higher education institutions; security.txt lists a security contact, and the linked page is a corporate security policy rather than a disclosure invitation. Reporting channel only; no permission to test is stated.",
+      "id": "Penyedia IT riset dan pendidikan Finlandia milik Pemerintah Finlandia dan institusi pendidikan tinggi; security.txt mencantumkan kontak keamanan, dan halaman tertaut adalah kebijakan keamanan korporat, bukan undangan pengungkapan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-digitoimisto-dude",
+    "name": "Digitoimisto Dude Oy",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://handbook.dude.fi/security-policy",
+    "policy_url": "https://handbook.dude.fi/security-policy",
+    "contact_url": null,
+    "contact_email": "security@dude.fi",
+    "securitytxt_url": "https://caravan-lehti.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "caravan-lehti.fi",
+      "figbc.fi",
+      "dude.fi",
+      "kiinteistolehti.fi",
+      "musiikkitalo.fi",
+      "ski.fi",
+      "suomenlatu.fi",
+      "suomenuusiutuvat.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Bounty amount is at the operator's discretion, usually USD 10 to 50, paid via PayPal.",
+      "id": "Jumlah bounty menurut kebijakan operator, biasanya USD 10 sampai 50, dibayar via PayPal."
+    },
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish hosting provider; its handbook policy asks that security issues on client sites be reported directly to Dude, with a discretionary bounty. Reporting channel only; no permission to test is stated.",
+      "id": "Penyedia hosting Finlandia; kebijakan handbook-nya meminta isu keamanan di situs klien dilaporkan langsung ke Dude, dengan bounty diskresioner. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-dna",
+    "name": "DNA",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dna.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dnaip.fi",
+    "securitytxt_url": "https://www.dna.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dna.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish telecom operator; security.txt lists a security contact email only. Reporting channel only; no permission to test is stated.",
+      "id": "Operator telekomunikasi Finlandia; security.txt hanya mencantumkan email kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-doria-national-library",
+    "name": "Doria (National Library of Finland)",
+    "country_code": "FI",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://doria.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@natlib.fi",
+    "securitytxt_url": "https://doria.fi/.well-known/security.txt",
+    "pgp_key_url": "https://static.kansalliskirjasto.fi/1E6EC4593E2E0F031D5DC11AD71B15021431A15D.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "doria.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Library of Finland repository service; security.txt lists the library security contact. Reporting channel only; no permission to test is stated.",
+      "id": "Layanan repositori Perpustakaan Nasional Finlandia; security.txt mencantumkan kontak keamanan perpustakaan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-elenia",
+    "name": "Elenia",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.elenia.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tietoturva@elenia.fi",
+    "securitytxt_url": "https://www.elenia.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "elenia.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish electricity network company; security.txt lists an information security contact. Reporting channel only; no permission to test is stated.",
+      "id": "Perusahaan jaringan listrik Finlandia; security.txt mencantumkan kontak keamanan informasi. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-elisa",
+    "name": "Elisa",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://elisa.fi/",
+    "policy_url": null,
+    "contact_url": "https://elisa.fi/vulnerabilities/",
+    "contact_email": "abuse@elisa.fi",
+    "securitytxt_url": "https://elisa.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "elisa.fi"
+    ],
+    "channels": [
+      "email",
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish telecom operator; security.txt points to a vulnerabilities contact page and an abuse email, with no testing invitation in the evidence. Reporting channel only; no permission to test is stated.",
+      "id": "Operator telekomunikasi Finlandia; security.txt mengarah ke halaman kontak kerentanan dan email abuse, tanpa undangan pengujian dalam bukti. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-fennia",
+    "name": "Fennia",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fennia.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@fennia.fi",
+    "securitytxt_url": "https://www.fennia.fi/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fennia.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish insurance group; security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
+      "id": "Grup asuransi Finlandia; security.txt mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-finavia",
+    "name": "Finavia",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.finavia.fi/",
+    "policy_url": null,
+    "contact_url": "https://securemail.finavia.fi",
+    "contact_email": null,
+    "securitytxt_url": "https://www.finavia.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "finavia.fi"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish airport operator; security.txt points to a secure mail contact form only. Reporting channel only; no permission to test is stated.",
+      "id": "Operator bandara Finlandia; security.txt hanya mengarah ke formulir kontak secure mail. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-finhockey",
+    "name": "Finhockey",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.finhockey.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "jere.lahti@finhockey.fi",
+    "securitytxt_url": "https://www.finhockey.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "finhockey.fi",
+      "leijonat.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish ice hockey federation; finhockey.fi and leijonat.fi publish security.txt files with the same contact email. Reporting channel only; no permission to test is stated.",
+      "id": "Federasi hoki es Finlandia; finhockey.fi dan leijonat.fi menerbitkan security.txt dengan email kontak yang sama. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fi-helsinki",
     "name": "Helsinki",
     "country_code": "FI",
@@ -108,6 +675,82 @@
     "notes": {
       "en": "Open to international researchers. contact-only; passive findings. The previously listed csirt@hel.fi could not be confirmed on hel.fi; the city's official information-security situation address is kaskotietoturvatilanne@hel.fi (data-protection: tietosuoja@hel.fi). https://www.hel.fi/data-breach serves breach victims, not researchers; no public researcher security page found",
       "id": "Terbuka untuk peneliti internasional. contact-only; temuan pasif. csirt@hel.fi yang sebelumnya tercantum tidak terkonfirmasi di hel.fi; alamat resmi situasi keamanan informasi kota adalah kaskotietoturvatilanne@hel.fi (perlindungan data: tietosuoja@hel.fi). https://www.hel.fi/data-breach ditujukan bagi korban kebocoran data, bukan peneliti; tidak ada halaman keamanan peneliti publik"
+    }
+  },
+  {
+    "id": "fi-hintaopas",
+    "name": "Hintaopas",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://hintaopas.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@hintaopas.fi",
+    "securitytxt_url": "https://hintaopas.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hintaopas.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-huoltovarmuuskeskus",
+    "name": "Huoltovarmuuskeskus (National Emergency Supply Agency)",
+    "country_code": "FI",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.huoltovarmuuskeskus.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tietoturva@nesa.fi",
+    "securitytxt_url": "https://www.huoltovarmuuskeskus.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "huoltovarmuuskeskus.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; the file shows an expiry date in 2025 but is still published. No testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; berkasnya menunjukkan tanggal kedaluwarsa pada 2025 tetapi masih diterbitkan. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -151,6 +794,395 @@
     }
   },
   {
+    "id": "fi-kapsi",
+    "name": "Kapsi Internet-käyttäjät ry",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kapsi.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "yllapito@tuki.kapsi.fi",
+    "securitytxt_url": "https://kapsi.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kapsi.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-kela",
+    "name": "Kela",
+    "country_code": "FI",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.kela.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tilannekuvakeskus@kela.fi",
+    "securitytxt_url": "https://www.kela.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kela.fi",
+      "kanta.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kela situation centre contact covering kela.fi and the Kanta services domain kanta.fi. Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pusat situasi Kela mencakup kela.fi dan domain layanan Kanta kanta.fi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-kone-cvd",
+    "name": "KONE Corporation",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html",
+    "policy_url": "https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html",
+    "contact_url": "https://www.kone.com/global/en/contact-us.html",
+    "contact_email": "security@kone.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kone.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "KONE will not initiate or support legal action against you, will not refer your activities to law enforcement for investigation, and will not pursue claims under our Terms of Service or similar restrictions for good-faith CVD activities.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finland-based lift and escalator company. Its official CVD policy accepts anonymous reports to security@kone.com and provides conditional legal safe harbor for good-faith research; reporter credit may appear in advisories. KONE says its bounty program is separate and is not required for CVD reporting.",
+      "id": "Perusahaan lift dan eskalator berbasis di Finlandia. Kebijakan CVD resminya menerima laporan anonim ke security@kone.com dan memberi safe harbor hukum bersyarat untuk riset beriktikad baik; kredit pelapor dapat dicantumkan dalam advisori. KONE menyatakan program bounty terpisah dan tidak diwajibkan untuk pelaporan CVD."
+    }
+  },
+  {
+    "id": "fi-kuntarahoitus",
+    "name": "Kuntarahoitus",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kuntarahoitus.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@kuntarahoitus.fi",
+    "securitytxt_url": "https://www.kuntarahoitus.fi/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kuntarahoitus.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-lahitapiola",
+    "name": "LähiTapiola",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lahitapiola.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@lahitapiola.fi",
+    "securitytxt_url": "https://www.lahitapiola.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lahitapiola.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-liquidium",
+    "name": "Liquidium",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://liquidium.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@liquidium.fi",
+    "securitytxt_url": "https://liquidium.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "liquidium.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-lynex",
+    "name": "Lynex",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://lynex.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@defizoo.fi",
+    "securitytxt_url": "https://lynex.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lynex.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-lyyti",
+    "name": "Lyyti",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lyyti.com/fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@lyyti.com",
+    "securitytxt_url": "https://www.lyyti.fi/.well-known/security.txt",
+    "pgp_key_url": "https://lyyti.fi/pgp/pgp_key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "lyyti.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-mnx",
+    "name": "MNX",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://docs.mnx.fi/security/bug-bounty",
+    "policy_url": "https://docs.mnx.fi/security/bug-bounty",
+    "contact_url": null,
+    "contact_email": "bounty@mnx.fi",
+    "securitytxt_url": "https://docs.mnx.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mnx.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 5,000 to 100,000 per distinct vulnerability, paid in USDC. Critical findings pay the greater of USD 25,000 and 10% of directly affected funds, capped at USD 100,000.",
+      "id": "USD 5.000 sampai 100.000 per kerentanan berbeda, dibayar dalam USDC. Temuan kritis dibayar yang lebih besar antara USD 25.000 dan 10% dana yang terdampak langsung, maksimal USD 100.000."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Paid bug bounty for vulnerabilities in mainnet smart contracts and MNX-controlled systems that can lose or freeze funds or grant unauthorized production access. Check the official policy for current scope and rules.",
+      "id": "Bug bounty berbayar untuk kerentanan smart contract mainnet dan sistem MNX yang dapat menghilangkan atau membekukan dana atau memberi akses produksi tanpa izin. Periksa policy resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "fi-motonet",
+    "name": "Motonet",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.motonet.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@motonet.fi",
+    "securitytxt_url": "https://www.motonet.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "motonet.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fi-ncsc-fi-vulnerability-coordination",
     "name": "NCSC-FI Vulnerability Coordination",
     "country_code": "FI",
@@ -164,7 +1196,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "kyberturvallisuuskeskus.fi"
+      "kyberturvallisuuskeskus.fi",
+      "cert.fi"
     ],
     "channels": [
       "form"
@@ -189,6 +1222,284 @@
     }
   },
   {
+    "id": "fi-omasp",
+    "name": "OmaSp",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.omasp.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@generaxion.fi",
+    "securitytxt_url": "https://www.omasp.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "omasp.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists security@generaxion.fi as the reporting contact. Reporting channel only; no testing authorization is published.",
+      "id": "security.txt mencantumkan security@generaxion.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    }
+  },
+  {
+    "id": "fi-palloliitto",
+    "name": "Palloliitto",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.palloliitto.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@palloliitto.fi",
+    "securitytxt_url": "https://web2.palloliitto.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "palloliitto.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists abuse@palloliitto.fi as the reporting contact. Reporting channel only; no testing authorization is published.",
+      "id": "security.txt mencantumkan abuse@palloliitto.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    }
+  },
+  {
+    "id": "fi-pori",
+    "name": "Porin kaupunki",
+    "country_code": "FI",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.pori.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@pori.fi",
+    "securitytxt_url": "https://www.pori.fi/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pori.fi",
+      "poriartmuseum.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "City of Pori security.txt, also published on the Pori Art Museum domain, lists security@pori.fi. Reporting channel only; no testing authorization is published.",
+      "id": "security.txt Kota Pori, yang juga diterbitkan di domain Museum Seni Pori, mencantumkan security@pori.fi. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    }
+  },
+  {
+    "id": "fi-prasos-coinmotion",
+    "name": "Prasos / Coinmotion",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bittiraha.fi/",
+    "policy_url": null,
+    "contact_url": "https://coinmotion.com/contact/",
+    "contact_email": null,
+    "securitytxt_url": "https://bittiraha.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bittiraha.fi",
+      "coinmotion.com",
+      "prasos.fi",
+      "bittimaatti.fi",
+      "denarium.com"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish crypto group; the shared security.txt lists canonical domains for the group and points to the Coinmotion contact page. Reporting channel only; no permission to test is stated.",
+      "id": "Grup kripto Finlandia; security.txt bersama mencantumkan domain kanonis grup dan mengarah ke halaman kontak Coinmotion. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-proagria",
+    "name": "ProAgria",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.proagria.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "services@agencyleroy.com",
+    "securitytxt_url": "https://www.proagria.fi/.well-known/security.txt",
+    "pgp_key_url": "https://www.proagria.fi/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "proagria.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists services@agencyleroy.com as the reporting contact; the linked policy page returned 404 when checked. Reporting channel only; no testing authorization is published.",
+      "id": "security.txt mencantumkan services@agencyleroy.com sebagai kontak pelaporan; halaman kebijakan yang tertaut mengembalikan 404 saat dicek. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    }
+  },
+  {
+    "id": "fi-rakennustieto",
+    "name": "Rakennustieto Oy",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rakennustieto.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "asiakaspalvelu@rakennustieto.fi",
+    "securitytxt_url": "https://www.rakennustieto.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rakennustieto.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists asiakaspalvelu@rakennustieto.fi as the reporting contact. Reporting channel only; no testing authorization is published.",
+      "id": "security.txt mencantumkan asiakaspalvelu@rakennustieto.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    }
+  },
+  {
+    "id": "fi-rakentaja",
+    "name": "Rakentaja.fi",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://rakentaja.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tekniikka@rakentaja.fi",
+    "securitytxt_url": "https://rakentaja.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rakentaja.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists tekniikka@rakentaja.fi as the reporting contact. Reporting channel only; no testing authorization is published.",
+      "id": "security.txt mencantumkan tekniikka@rakentaja.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    }
+  },
+  {
     "id": "fi-sanoma",
     "name": "Sanoma",
     "country_code": "FI",
@@ -202,7 +1513,20 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "sanoma.com"
+      "sanoma.com",
+      "aamulehti.fi",
+      "etlehti.fi",
+      "gloria.fi",
+      "helsinginsanomat.fi",
+      "hs.fi",
+      "hyvaterveys.fi",
+      "is.fi",
+      "kankaanpaanseutu.fi",
+      "kodinkuvalehti.fi",
+      "sanoma.fi",
+      "satakunnankansa.fi",
+      "tyrvaansanomat.fi",
+      "valkeakoskensanomat.fi"
     ],
     "channels": [
       "email"
@@ -225,6 +1549,161 @@
     "notes": {
       "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "fi-seravo",
+    "name": "Seravo",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://seravo.com/fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@seravo.com",
+    "securitytxt_url": "https://seravo.fi/.well-known/security.txt",
+    "pgp_key_url": "https://seravo.com/security_at_seravo_com.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "seravo.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists security@seravo.com as the reporting contact, with a PGP key. Reporting channel only; no testing authorization is published.",
+      "id": "security.txt mencantumkan security@seravo.com sebagai kontak pelaporan, dengan kunci PGP. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    }
+  },
+  {
+    "id": "fi-solita",
+    "name": "Solita",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.solita.fi/security-policy.txt",
+    "policy_url": "https://www.solita.fi/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "security@solita.fi",
+    "securitytxt_url": "https://solita.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "solita.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy text says there is no bug bounty program but security reports are welcome by email. Reporting channel only; no testing authorization is published.",
+      "id": "Teks kebijakan menyatakan tidak ada program bug bounty tetapi laporan keamanan diterima via email. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    }
+  },
+  {
+    "id": "fi-summarum",
+    "name": "Summarum",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.summarum.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "anssi.hautaviita@summarum.fi",
+    "securitytxt_url": "https://summarum.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "summarum.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists anssi.hautaviita@summarum.fi and asiakaspalvelu@summarum.fi as reporting contacts. Reporting channel only; no testing authorization is published.",
+      "id": "security.txt mencantumkan anssi.hautaviita@summarum.fi dan asiakaspalvelu@summarum.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    }
+  },
+  {
+    "id": "fi-suomi-fi",
+    "name": "Suomi.fi",
+    "country_code": "FI",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.suomi.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "turvallisuus@dvv.fi",
+    "securitytxt_url": "https://www.suomi.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "suomi.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Suomi.fi security.txt lists turvallisuus@dvv.fi, the Digital and Population Data Services Agency, as the reporting contact. Reporting channel only; no testing authorization is published.",
+      "id": "security.txt Suomi.fi mencantumkan turvallisuus@dvv.fi, Badan Layanan Data Digital dan Kependudukan, sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
     }
   },
   {
@@ -266,6 +1745,46 @@
     }
   },
   {
+    "id": "fi-svenska-teatern",
+    "name": "Svenska Teatern",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://svenskateatern.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@svenskateatern.fi",
+    "securitytxt_url": "https://svenskateatern.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "svenskateatern.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fi-tampere-university",
     "name": "Tampere University",
     "country_code": "FI",
@@ -279,7 +1798,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "tuni.fi"
+      "tuni.fi",
+      "uta.fi"
     ],
     "channels": [
       "email",
@@ -342,6 +1862,84 @@
     "notes": {
       "en": "",
       "id": ""
+    }
+  },
+  {
+    "id": "fi-turva",
+    "name": "Turva",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.turva.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@lahitapiola.fi",
+    "securitytxt_url": "https://www.turva.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "turva.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt on turva.fi, with the contact at lahitapiola.fi; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt di turva.fi, dengan kontak di lahitapiola.fi; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-ulkoministerio",
+    "name": "Ulkoministeriö",
+    "country_code": "FI",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://um.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tietoturva.um@gov.fi",
+    "securitytxt_url": "https://um.fi/opendata/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "um.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -435,7 +2033,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "security.utu.fi"
+      "security.utu.fi",
+      "utu.fi"
     ],
     "channels": [
       "email"
@@ -456,6 +2055,165 @@
     "notes": {
       "en": "\"General cybersecurity contact and vulnerability reports: security@utu.fi\". Public acknowledgements page (https://security.utu.fi/acknowledgements.html) credits researchers by year (2023-2025), so recognition exists in practice, but no testing rules or legal safe-harbor text are published.",
       "id": "\"General cybersecurity contact and vulnerability reports: security@utu.fi\". Halaman ucapan terima kasih publik (https://security.utu.fi/acknowledgements.html) mencantumkan peneliti per tahun (2023-2025), jadi pengakuan ada dalam praktik, tetapi tidak ada aturan pengujian atau teks safe harbor hukum yang dipublikasikan."
+    }
+  },
+  {
+    "id": "fi-ursa",
+    "name": "Ursa (Tähdet ja avaruus)",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.avaruus.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@ursa.fi",
+    "securitytxt_url": "https://www.avaruus.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avaruus.fi",
+      "ursa.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Astronomy association Ursa publishes the Tähdet ja avaruus site; security.txt lists its admin contact. Reporting channel only; no permission to test is stated.",
+      "id": "Asosiasi astronomi Ursa menerbitkan situs Tähdet ja avaruus; security.txt mencantumkan kontak adminnya. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-valio",
+    "name": "Valio",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.valio.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@valio.fi",
+    "securitytxt_url": "https://www.valio.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "valio.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-valtiolle",
+    "name": "Valtiolle.fi",
+    "country_code": "FI",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://valtiolle.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tietosuojavastaava@palkeet.fi",
+    "securitytxt_url": "https://valtiolle.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "valtiolle.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt, with the contact at palkeet.fi; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt, dengan kontak di palkeet.fi; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-veikkaus",
+    "name": "Veikkaus",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.veikkausgroup.com/en/veikkaus-vulnerability-disclosure-policy-vdp",
+    "policy_url": "https://www.veikkausgroup.com/en/veikkaus-vulnerability-disclosure-policy-vdp",
+    "contact_url": null,
+    "contact_email": "haavoittuvuudet@veikkaus.fi",
+    "securitytxt_url": "https://www.veikkaus.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "veikkaus.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Veikkaus considers security research activities conducted in accordance with this policy to be authorised.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "Reports are submitted without expectation of financial compensation, reward, or other benefit unless explicitly agreed otherwise by Veikkaus.",
+      "id": "Laporan disampaikan tanpa harapan kompensasi finansial, imbalan, atau manfaat lain kecuali disepakati lain secara eksplisit oleh Veikkaus."
+    },
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active vulnerability disclosure policy authorising good-faith security research under its rules; stop testing and notify Veikkaus if personal data or disruption risk is encountered. No financial reward.",
+      "id": "Kebijakan pengungkapan kerentanan aktif yang mengizinkan riset keamanan beritikad baik menurut aturannya; hentikan pengujian dan beri tahu Veikkaus bila menemukan data pribadi atau risiko gangguan. Tidak ada imbalan finansial."
     }
   },
   {
@@ -497,40 +2255,284 @@
     }
   },
   {
-    "id": "fi-kone-cvd",
-    "name": "KONE Corporation",
+    "id": "fi-verohallinto",
+    "name": "Verohallinto",
     "country_code": "FI",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html",
-    "policy_url": "https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html",
-    "contact_url": "https://www.kone.com/global/en/contact-us.html",
-    "contact_email": "security@kone.com",
-    "securitytxt_url": null,
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.vero.fi/",
+    "policy_url": null,
+    "contact_url": "https://vdp.vero.fi",
+    "contact_email": null,
+    "securitytxt_url": "https://www.vero.fi/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "kone.com"
+      "vero.fi"
     ],
     "channels": [
-      "email"
+      "portal",
+      "security_txt"
     ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "KONE will not initiate or support legal action against you, will not refer your activities to law enforcement for investigation, and will not pursue claims under our Terms of Service or similar restrictions for good-faith CVD activities.",
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
     "recognition": [
-      "thanks"
+      "unknown"
     ],
     "reward": "unknown",
     "reward_details": null,
     "languages": [
+      "FI",
+      "SV",
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Finland-based lift and escalator company. Its official CVD policy accepts anonymous reports to security@kone.com and provides conditional legal safe harbor for good-faith research; reporter credit may appear in advisories. KONE says its bounty program is separate and is not required for CVD reporting.",
-      "id": "Perusahaan lift dan eskalator berbasis di Finlandia. Kebijakan CVD resminya menerima laporan anonim ke security@kone.com dan memberi safe harbor hukum bersyarat untuk riset beriktikad baik; kredit pelapor dapat dicantumkan dalam advisori. KONE menyatakan program bounty terpisah dan tidak diwajibkan untuk pelaporan CVD."
+      "en": "Passive security reporting channel via security.txt pointing to the vdp.vero.fi portal; no testing authorization stated in the evidence read.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt yang menunjuk portal vdp.vero.fi; tidak ada izin pengujian yang dinyatakan dalam evidence yang dibaca."
+    }
+  },
+  {
+    "id": "fi-viestimedia",
+    "name": "Viestimedia",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.koneviesti.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kehitys@viestimedia.fi",
+    "securitytxt_url": "https://www.koneviesti.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "koneviesti.fi",
+      "maaseuduntulevaisuus.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Viestimedia Oy security contact covering koneviesti.fi and maaseuduntulevaisuus.fi. Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak keamanan Viestimedia Oy mencakup koneviesti.fi dan maaseuduntulevaisuus.fi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-visit-pori",
+    "name": "Visit Pori",
+    "country_code": "FI",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.visitpori.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@pori.fi",
+    "securitytxt_url": "https://www.visitpori.fi/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "visitpori.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN",
+      "DE",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt, with the City of Pori contact security@pori.fi; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt, dengan kontak Kota Pori security@pori.fi; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-vr",
+    "name": "VR",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vr.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@vr.fi",
+    "securitytxt_url": "https://www.vr.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vr.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-yle",
+    "name": "Yle",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://yle.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "netsec@yle.fi",
+    "securitytxt_url": "https://yle.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "yle.fi",
+      "yleradio1.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive group security reporting channel via security.txt on Yle domains; no testing authorization stated.",
+      "id": "Saluran laporan keamanan grup pasif melalui security.txt di domain Yle; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-zef",
+    "name": "ZEF",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.zef.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@zef.fi",
+    "securitytxt_url": "https://www.zef.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zef.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-zone-media",
+    "name": "Zone Media (SpeedZone.fi)",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.speedzone.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@zone.ee",
+    "securitytxt_url": "https://www.speedzone.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "speedzone.fi",
+      "zone.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish hosting provider Zone Media Oy; security.txt lists an obfuscated security contact at zone.ee with a PGP fingerprint. Reporting channel only; no permission to test, safe harbor, or expiry is stated.",
+      "id": "Penyedia hosting Finlandia Zone Media Oy; security.txt mencantumkan kontak keamanan terobfuskasi di zone.ee dengan sidik jari PGP. Kanal pelaporan saja; tidak ada izin pengujian, safe harbor, atau tanggal kedaluwarsa yang dinyatakan."
     }
   }
 ]

@@ -115,6 +115,47 @@
     }
   },
   {
+    "id": "global-1xbet",
+    "name": "1xBet",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://1xbet.fi/.well-known/security.txt",
+    "policy_url": "https://1xbet.fi/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security_report@1xbet-team.com",
+    "securitytxt_url": "https://1xbet.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "1xbet.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Estimated payouts are stated in the security.txt, for example USD 3,000 to 5,000 for critical severity; check the official policy for current tiers.",
+      "id": "Estimasi pembayaran dinyatakan di security.txt, misalnya USD 3.000 sampai 5.000 untuk tingkat kritis; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty rules in the security.txt invite testing within the stated scope (domain, subdomains and mobile app), using own accounts only. No safe harbor promise is stated.",
+      "id": "Aturan bug bounty di security.txt mengundang pengujian dalam cakupan yang dinyatakan (domain, subdomain, dan aplikasi mobile), hanya dengan akun sendiri. Tidak ada janji safe harbor yang dinyatakan."
+    }
+  },
+  {
     "id": "global-23andme",
     "name": "23andme",
     "country_code": "GLOBAL",
@@ -5769,6 +5810,45 @@
     }
   },
   {
+    "id": "global-curve-finance",
+    "name": "Curve Finance",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.curve.finance/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@curve.finance",
+    "securitytxt_url": "https://www.curve.finance/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "curve.fi",
+      "curve.finance"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global DeFi service; curve.fi redirects to curve.finance, whose security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
+      "id": "Layanan DeFi global; curve.fi mengarah ke curve.finance, yang security.txt-nya mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-custellence",
     "name": "Custellence",
     "country_code": "GLOBAL",
@@ -8443,7 +8523,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "expedia.com"
+      "expedia.com",
+      "ebookers.fi",
+      "expedia.fi"
     ],
     "channels": [
       "email",
@@ -14448,7 +14530,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.livesport.eu"
+      "bugbounty.livesport.eu",
+      "flashscore.fi"
     ],
     "channels": [
       "form"
