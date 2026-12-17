@@ -149,6 +149,44 @@
     }
   },
   {
+    "id": "se-bookmakerbonus",
+    "name": "BookmakerBonus.it",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bookmakerbonus.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "oscar.carlsson@wsgroupab.se",
+    "securitytxt_url": "https://bookmakerbonus.it/.well-known/security.txt",
+    "pgp_key_url": "https://bookmakerbonus.it/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bookmakerbonus.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian-facing betting bonus comparison site whose security.txt lists a WS Group AB contact in Sweden; the linked security policy page returns 404. Reporting channel only; no testing authorization is stated.",
+      "id": "Situs perbandingan bonus taruhan berbahasa Italia yang security.txt-nya mencantumkan kontak WS Group AB di Swedia; halaman policy keamanan yang ditautkan mengembalikan 404. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-cert-se",
     "name": "CERT-SE (Swedish national CERT)",
     "country_code": "SE",

@@ -1,5 +1,160 @@
 [
   {
+    "id": "it-agid",
+    "name": "Agenzia per l'Italia Digitale (AgID)",
+    "country_code": "IT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.agid.gov.it/",
+    "policy_url": null,
+    "contact_url": "https://cert-agid.gov.it/contatti/",
+    "contact_email": "info@cert-agid.gov.it",
+    "securitytxt_url": "https://www.agid.gov.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "agid.gov.it",
+      "digitpa.gov.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "AgID security.txt lists the CERT-AgID contact info@cert-agid.gov.it for reporting; the file in evidence expired on 2026-07-11. This is a reporting channel only and does not authorize security testing.",
+      "id": "security.txt AgID mencantumkan kontak CERT-AgID info@cert-agid.gov.it untuk pelaporan; berkas dalam evidence kedaluwarsa pada 2026-07-11. Ini hanya kanal pelaporan dan tidak mengizinkan pengujian keamanan."
+    }
+  },
+  {
+    "id": "it-aimag",
+    "name": "AIMAG",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.aimag.it/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.aimag.it/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "cybersecurity@aimag.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aimag.it"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Non verranno intraprese azioni legali nei confronti di ricercatori che agiscono eticamente e nel rispetto della presente policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian multi-utility company. Its vulnerability disclosure policy invites reports on publicly accessible systems to cybersecurity@aimag.it under coordinated disclosure, states no legal action against ethical researchers who follow the policy, and states there is currently no bug bounty reward.",
+      "id": "Perusahaan multi-utilitas Italia. Policy vulnerability disclosure-nya mengundang laporan atas sistem yang dapat diakses publik ke cybersecurity@aimag.it dalam coordinated disclosure, menyatakan tidak ada tindakan hukum terhadap peneliti etis yang mengikuti policy, dan menyatakan saat ini tidak ada hadiah bug bounty."
+    }
+  },
+  {
+    "id": "it-aldolat",
+    "name": "Aldolat",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.aldolat.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "aldolat@gmail.com",
+    "securitytxt_url": "https://www.aldolat.it/.well-known/security.txt",
+    "pgp_key_url": "https://www.aldolat.it/key/aldo_ecc_key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "aldolat.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian personal site. Its signed security.txt lists aldolat@gmail.com with a PGP key, valid to 2030-12-31. Reporting channel only; no testing authorization is stated.",
+      "id": "Situs personal Italia. security.txt bertanda tangannya mencantumkan aldolat@gmail.com dengan kunci PGP, berlaku sampai 2030-12-31. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "it-arcigay",
+    "name": "Arcigay",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.arcigay.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "fabrizio.sorbara@arcigay.it",
+    "securitytxt_url": "https://arcigay.it/.well-known/security.txt",
+    "pgp_key_url": "https://pgp.mit.edu/pks/lookup?op=vindex&search=0xCF4CD8FE54B7325C",
+    "hall_of_fame_url": null,
+    "domains": [
+      "arcigay.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian LGBTQIA+ association. Its security.txt lists fabrizio.sorbara@arcigay.it with a PGP key (expired 2025-12-31). Reporting channel only; no testing authorization is stated.",
+      "id": "Asosiasi LGBTQIA+ Italia. security.txt-nya mencantumkan fabrizio.sorbara@arcigay.it dengan kunci PGP (kedaluwarsa 2025-12-31). Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "it-arduino",
     "name": "Arduino",
     "country_code": "IT",
@@ -34,6 +189,45 @@
     "notes": {
       "en": "Italian open-source hardware company headquartered in Monza, Italy, with a security page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Perusahaan perangkat keras open source asal Italia yang berkantor pusat di Monza, Italia, dengan halaman keamanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "it-bed-and-breakfast",
+    "name": "Bed-and-Breakfast.it",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bed-and-breakfast.it/",
+    "policy_url": null,
+    "contact_url": "https://www.bed-and-breakfast.it/supporto_ticket_nuovo.cfm?idfaq=0&locale=en",
+    "contact_email": null,
+    "securitytxt_url": "https://www.bed-and-breakfast.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bed-and-breakfast.it"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian bed and breakfast booking portal. Its security.txt points only to its support ticket page. Reporting channel only; no testing authorization is stated.",
+      "id": "Portal pemesanan bed and breakfast Italia. security.txt-nya hanya menunjuk halaman tiket dukungannya. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -75,6 +269,47 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://unibocconi.it/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "it-borsa-italiana",
+    "name": "Borsa Italiana",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.borsaitaliana.it/",
+    "policy_url": null,
+    "contact_url": "https://www.euronext.com/en/contact-us",
+    "contact_email": "security.incident@euronext.com",
+    "securitytxt_url": "https://borsaitaliana.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "borsaitaliana.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR",
+      "IT",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian stock exchange operator in the Euronext group. Its security.txt lists Euronext group contacts security.incident@euronext.com and infosecdefensecsirt@euronext.com. Reporting channel only; no testing authorization is stated.",
+      "id": "Operator bursa Italia dalam grup Euronext. security.txt-nya mencantumkan kontak grup Euronext security.incident@euronext.com dan infosecdefensecsirt@euronext.com. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "it-cert-rafvg",
@@ -150,6 +385,45 @@
     "notes": {
       "en": "no recognition promised; passive-findings channel; campus CSIRT cert@unibo.it (named staff, PGP published); permission-first",
       "id": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT kampus cert@unibo.it (staf bernama, PGP terbit); izin-dulu"
+    }
+  },
+  {
+    "id": "it-claypaky",
+    "name": "Claypaky",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.claypaky.it/en/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.claypaky.it/en/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@claypaky.it",
+    "securitytxt_url": "https://claypaky.it/.well-known/security.txt",
+    "pgp_key_url": "https://claypaky.it/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "claypaky.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian professional lighting manufacturer. Its vulnerability disclosure policy supports coordinated disclosure, encourages responsible vulnerability testing, and asks for reports in English to security@claypaky.it, encrypted with its PGP key.",
+      "id": "Produsen pencahayaan profesional Italia. Policy vulnerability disclosure-nya mendukung coordinated disclosure, mendorong responsible vulnerability testing, dan meminta laporan dalam bahasa Inggris ke security@claypaky.it, terenkripsi dengan kunci PGP-nya."
     }
   },
   {
@@ -715,6 +989,51 @@
     }
   },
   {
+    "id": "it-digital360",
+    "name": "Digital360",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.cybersecurity360.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ctmobi.it",
+    "securitytxt_url": "https://cybersecurity360.it/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ai4business.it",
+      "corrierecomunicazioni.it",
+      "cybersecurity360.it",
+      "economyup.it",
+      "esg360.it",
+      "forumpa.it",
+      "innovationpost.it",
+      "zerounoweb.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian Digital360 media group. Eight of its publication sites publish an identical security.txt listing security@ctmobi.it as the contact. Reporting channel only; no testing authorization is stated.",
+      "id": "Grup media Digital360 Italia. Delapan situs publikasinya menerbitkan security.txt identik dengan kontak security@ctmobi.it. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "it-doctorsa",
     "name": "Doctorsa",
     "country_code": "IT",
@@ -754,6 +1073,46 @@
     }
   },
   {
+    "id": "it-enav",
+    "name": "ENAV",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.enav.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@enav.it",
+    "securitytxt_url": "https://www.enav.it/.well-known/security.txt",
+    "pgp_key_url": "https://cdn-web.enav.it/content/2021-05/CERT-ENAV.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "enav.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ENAV, the Italian air navigation service provider, publishes a security.txt listing cert@enav.it. This is a reporting channel only and does not authorize security testing.",
+      "id": "ENAV, penyedia layanan navigasi udara Italia, menerbitkan security.txt yang mencantumkan cert@enav.it. Ini hanya kanal pelaporan dan tidak mengizinkan pengujian keamanan."
+    }
+  },
+  {
     "id": "it-fastweb",
     "name": "Fastweb",
     "country_code": "IT",
@@ -788,6 +1147,90 @@
     "notes": {
       "en": "Italian telecommunications provider Fastweb. Listed in diodb as full safe harbor (unverified).",
       "id": "Penyedia telekomunikasi Italia Fastweb. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "it-gay-it",
+    "name": "Gay.it",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.gay.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@gay.it",
+    "securitytxt_url": "https://gay.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gay.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian media site with a security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Situs media Italia dengan kontak pelaporan security.txt saja. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "it-item",
+    "name": "ITEM S.r.l.",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.item.to.it/en/cybersecurity/",
+    "policy_url": "https://www.item.to.it/en/cybersecurity/",
+    "contact_url": null,
+    "contact_email": "cybersecurity@item.to.it",
+    "securitytxt_url": "https://www.item.to.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "item.to.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow this policy, ITEM will consider your research authorised, will not start legal action against you for it, and will not file a complaint with the authorities.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "ITEM does not offer financial rewards for reports.",
+      "id": "ITEM tidak menawarkan imbalan finansial untuk laporan."
+    },
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Test only on equipment you own or are authorised to test, never on systems installed at customer sites.",
+      "id": "Pengujian hanya pada peralatan milik sendiri atau yang berizin untuk diuji, tidak pernah pada sistem yang terpasang di lokasi pelanggan."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ITEM welcomes good-faith research on its products and website, credits reporters in security advisories unless they prefer anonymity, and offers no financial rewards.",
+      "id": "ITEM menyambut riset beritikad baik pada produk dan situsnya, memberi kredit kepada pelapor di advisory keamanan kecuali bila memilih anonim, dan tidak menawarkan imbalan finansial."
     }
   },
   {
@@ -867,6 +1310,44 @@
     }
   },
   {
+    "id": "it-macitynet",
+    "name": "Macitynet",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.macitynet.it/",
+    "policy_url": null,
+    "contact_url": "https://www.macitynet.it/contatti",
+    "contact_email": null,
+    "securitytxt_url": "https://www.macitynet.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "macitynet.it"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian technology news site whose security.txt points to its own contact page only. No testing authorization is stated.",
+      "id": "Situs berita teknologi Italia yang security.txt-nya hanya menunjuk halaman kontaknya sendiri. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "it-marche-csirt",
     "name": "CSIRT Regione Marche",
     "country_code": "IT",
@@ -902,6 +1383,122 @@
     "notes": {
       "en": "Regional CSIRT of Regione Marche, being activated under PNRR Investment 1.5 and the ACN guidelines (DGR 1637 of 28 October 2024). It serves regional structures, associated municipalities, regional health bodies and entities hosted in regional data centres. The page publishes the digital transition sector contacts segreteria.sisinf@regione.marche.it and PEC regione.marche.informatica@emarche.it; it describes vulnerability management activities but no testing rules or safe harbor.",
       "id": "CSIRT regional Regione Marche, sedang diaktifkan di bawah Investasi PNRR 1.5 dan pedoman ACN (DGR 1637 tanggal 28 Oktober 2024). Melayani struktur regional, kota yang berkonvensi, badan kesehatan regional, dan entitas yang dihosting di pusat data regional. Halaman mencantumkan kontak sektor transisi digital segreteria.sisinf@regione.marche.it dan PEC regione.marche.informatica@emarche.it; menjelaskan kegiatan manajemen kerentanan tetapi tidak memuat aturan pengujian atau safe harbor."
+    }
+  },
+  {
+    "id": "it-meteo-trentino",
+    "name": "Meteo Trentino",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://meteotrentino.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "segnalazione_ext@tndigit.it",
+    "securitytxt_url": "https://meteotrentino.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "meteotrentino.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Weather service of the Autonomous Province of Trento. Its security.txt lists segnalazione_ext@tndigit.it at Trentino Digitale, expired 2024-05-31. Reporting channel only; no testing authorization is stated.",
+      "id": "Layanan cuaca Provinsi Otonom Trento. security.txt-nya mencantumkan segnalazione_ext@tndigit.it di Trentino Digitale, kedaluwarsa 2024-05-31. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "it-movieplayer",
+    "name": "Movieplayer.it",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://movieplayer.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@netaddiction.it",
+    "securitytxt_url": "https://movieplayer.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "movieplayer.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian film and TV site with a security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Situs film dan TV Italia dengan kontak pelaporan security.txt saja. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersecurity@openfiber.it",
+    "securitytxt_url": "https://openfiber.it/security.txt",
+    "pgp_key_url": "https://openfiber.it/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "openfiber.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "it-open-fiber",
+    "name": "Open Fiber",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://openfiber.it/",
+    "notes": {
+      "en": "Italian fiber network operator. A verified security.txt lists a cybersecurity contact and PGP key; the linked disclosure policy was not reachable in the evidence, so this is a reporting channel only with no permission to test.",
+      "id": "Operator jaringan fiber Italia. Security.txt terverifikasi mencantumkan kontak cybersecurity dan kunci PGP; policy pengungkapan yang ditautkan tidak terjangkau dalam evidence, jadi ini hanya kanal pelaporan tanpa izin pengujian."
     }
   },
   {
@@ -976,6 +1573,84 @@
     "notes": {
       "en": "Official policy notes Hall of Fame credit may be listed at PagoPA's discretion for first verified major issues (no dedicated HoF URL published). Response <=7 workdays; 90-day confidentiality; security@pagopa.it (PGP).",
       "id": "Kebijakan resmi menyebut pencantuman Hall of Fame bersifat opsional atas diskresi PagoPA untuk pelapor pertama isu mayor terverifikasi (tautan HoF khusus tidak dipublikasikan). Respons <=7 hari kerja; kerahasiaan 90 hari; security@pagopa.it (PGP)."
+    }
+  },
+  {
+    "policy_url": "https://www.peacelink.it/peacelink/sicurezza",
+    "contact_url": null,
+    "contact_email": "security@peacelink.it",
+    "securitytxt_url": "https://www.peacelink.it/.well-known/security.txt",
+    "pgp_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xd4ee002857fe3b1cf9894e4f12313c78268d7893",
+    "hall_of_fame_url": null,
+    "domains": [
+      "peacelink.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "PeaceLink si impegna a non intraprendere azioni legali nei confronti di chi segnala vulnerabilità in buona fede",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "it-peacelink",
+    "name": "PeaceLink",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.peacelink.it/peacelink/sicurezza",
+    "notes": {
+      "en": "Italian volunteer association running digital services for civil society. Its policy invites responsible vulnerability reports for peacelink.it, mailing lists and hosted collaborative platforms, offers public recognition, and states that no financial compensation is offered.",
+      "id": "Asosiasi relawan Italia yang menjalankan layanan digital untuk masyarakat sipil. Policynya mengundang laporan kerentanan yang bertanggung jawab untuk peacelink.it, mailing list, dan platform kolaboratif yang dihosting, menawarkan pengakuan publik, dan menyatakan tidak ada kompensasi finansial."
+    }
+  },
+  {
+    "id": "it-pontificia-universita-gregoriana",
+    "name": "Pontificia Università Gregoriana",
+    "country_code": "IT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://unigre.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@unigre.it",
+    "securitytxt_url": "https://www.unigre.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unigre.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1054,6 +1729,45 @@
     }
   },
   {
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@privacylab.it",
+    "securitytxt_url": "https://www.privacylab.it/.well-known/security.txt",
+    "pgp_key_url": "https://www.privacylab.it/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "privacylab.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "it-privacylab",
+    "name": "PrivacyLab",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.privacylab.it/",
+    "notes": {
+      "en": "Italian GDPR compliance service based in Reggio Emilia. A verified security.txt lists a support contact and PGP key; this is a reporting channel only with no permission to test.",
+      "id": "Layanan kepatuhan GDPR Italia yang berbasis di Reggio Emilia. Security.txt terverifikasi mencantumkan kontak support dan kunci PGP; ini hanya kanal pelaporan tanpa izin pengujian."
+    }
+  },
+  {
     "id": "it-provincia-di-benevento",
     "name": "Provincia di Benevento",
     "country_code": "IT",
@@ -1088,6 +1802,160 @@
     "notes": {
       "en": "Open to international researchers. explicitly no bounties; response SLA 15 workdays; no HoF; ask for a thank-you letter",
       "id": "Terbuka untuk peneliti internasional. eksplisit tanpa bounty; SLA respons 15 hari kerja; tanpa HoF; minta surat terima kasih"
+    }
+  },
+  {
+    "id": "it-radio-radicale",
+    "name": "Radio Radicale",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.radioradicale.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@radioradicale.it",
+    "securitytxt_url": "https://www.radioradicale.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "radioradicale.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian political radio station. Its security.txt lists abuse@radioradicale.it as the security address, with no policy linked, so this is a reporting contact only with no testing authorization.",
+      "id": "Stasiun radio politik Italia. security.txt-nya mencantumkan abuse@radioradicale.it sebagai alamat keamanan, tanpa policy yang ditautkan, jadi ini hanya kontak pelaporan tanpa izin pengujian."
+    }
+  },
+  {
+    "policy_url": "https://www.rhoss.it/cyber-resilience-act/",
+    "contact_url": "https://vdp.nibegroup.com/",
+    "contact_email": "security@rhoss.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rhoss.it"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "it-rhoss",
+    "name": "Rhoss",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rhoss.it/cyber-resilience-act/",
+    "notes": {
+      "en": "Italian air conditioning and air handling manufacturer based in Codroipo. Its Cyber Resilience Act page directs product vulnerability reports to parent company NIBE Group, which manages responsible disclosure on behalf of Rhoss; this is a reporting channel only with no permission to test.",
+      "id": "Produsen pendingin udara dan penanganan udara Italia yang berbasis di Codroipo. Halaman Cyber Resilience Act-nya mengarahkan laporan kerentanan produk ke perusahaan induk NIBE Group, yang mengelola responsible disclosure atas nama Rhoss; ini hanya kanal pelaporan tanpa izin pengujian."
+    }
+  },
+  {
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@infadawork.ee",
+    "securitytxt_url": "https://richslots.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "richslots.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "it-richslots",
+    "name": "RichSlots",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.richslots.it/",
+    "notes": {
+      "en": "Italian online slot comparison site. A verified security.txt lists an admin contact on infadawork.ee; this is a reporting channel only with no permission to test.",
+      "id": "Situs perbandingan slot online Italia. Security.txt terverifikasi mencantumkan kontak admin di infadawork.ee; ini hanya kanal pelaporan tanpa izin pengujian."
+    }
+  },
+  {
+    "policy_url": "https://www.riello-solartech.com/insight/vulnerability-and-incident-disclosure",
+    "contact_url": null,
+    "contact_email": "security-incident@riello-ups.com",
+    "securitytxt_url": "https://www.riello-solartech.it/.well-known/security.txt",
+    "pgp_key_url": "https://www.riello-solartech.com/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "riello-solartech.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "it-riello-solartech",
+    "name": "Riello Solartech",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.riello-solartech.com/insight/vulnerability-and-incident-disclosure",
+    "notes": {
+      "en": "Italian solar inverter and energy storage brand of Riello. The RPS (Riello UPS) disclosure statement supports coordinated vulnerability disclosure, encourages responsible vulnerability testing, and asks for PGP encrypted email reports.",
+      "id": "Merek inverter surya dan penyimpanan energi Italia dari Riello. Pernyataan pengungkapan RPS (Riello UPS) mendukung coordinated vulnerability disclosure, mendorong pengujian kerentanan yang bertanggung jawab, dan meminta laporan email terenkripsi PGP."
     }
   },
   {
@@ -1128,6 +1996,45 @@
     }
   },
   {
+    "id": "it-sandenvendo",
+    "name": "SandenVendo",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.sandenvendo.it/",
+    "policy_url": "https://www.sandenvendo.it/en/cra-security/",
+    "contact_url": null,
+    "contact_email": "security@sandenvendo.it",
+    "securitytxt_url": "https://www.sandenvendo.it/.well-known/security.txt",
+    "pgp_key_url": "https://my.sandenvendo.it/cra-security/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "sandenvendo.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian vending machine manufacturer. Its CRA security page supports coordinated vulnerability disclosure, encourages responsible vulnerability testing, and asks for reports in English to security@sandenvendo.it, with a PGP key available. No safe harbor statement was read, so safe harbor is recorded as unknown.",
+      "id": "Produsen mesin penjual otomatis Italia. Halaman CRA security-nya mendukung coordinated vulnerability disclosure, mendorong pengujian kerentanan yang bertanggung jawab, dan meminta laporan dalam bahasa Inggris ke security@sandenvendo.it, dengan kunci PGP tersedia. Tidak ada pernyataan safe harbor yang terbaca, jadi safe harbor dicatat unknown."
+    }
+  },
+  {
     "id": "it-sardegna-servizio-sicurezzait-settore-cert",
     "name": "Sardegna Servizio SicurezzaIT / Settore CERT",
     "country_code": "IT",
@@ -1162,6 +2069,122 @@
     "notes": {
       "en": "no recognition promised; regional CERT structure without a promoted public reporting channel; ldevola@regione.sardegna.it; main route remains CSIRT Italia; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; struktur CERT regional tanpa kanal laporan publik yang dipromosikan; ldevola@regione.sardegna.it; jalur utama tetap CSIRT Italia; kanal temuan pasif"
+    }
+  },
+  {
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@seeweb.it",
+    "securitytxt_url": "https://www.seeweb.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "seeweb.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "it-seeweb",
+    "name": "Seeweb",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.seeweb.it/",
+    "notes": {
+      "en": "Italian cloud computing provider. A verified signed security.txt lists its SOC contact; this is a reporting channel only with no permission to test.",
+      "id": "Penyedia cloud computing Italia. Security.txt bertanda tangan yang terverifikasi mencantumkan kontak SOC-nya; ini hanya kanal pelaporan tanpa izin pengujian."
+    }
+  },
+  {
+    "policy_url": "https://www.gruppotim.it/en/footer/responsible-disclosure.html",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@telecomitalia.it",
+    "securitytxt_url": "https://www.tim.it/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tim.it",
+      "gruppotim.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "it-tim",
+    "name": "TIM",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.gruppotim.it/en/footer/responsible-disclosure.html",
+    "notes": {
+      "en": "Italian telecommunications group. Its responsible disclosure policy covers TIM portals, mobile apps, TIM branded devices and network equipment, sets reporting rules including personal data and proof of concept details, and offers Hall of Fame listing with consent.",
+      "id": "Grup telekomunikasi Italia. Policy responsible disclosure-nya mencakup portal TIM, aplikasi mobile, perangkat bermerek TIM, dan peralatan jaringan, menetapkan aturan pelaporan termasuk data pribadi dan detail proof of concept, serta menawarkan pencantuman Hall of Fame dengan persetujuan."
+    }
+  },
+  {
+    "id": "it-unipegaso",
+    "name": "UniPegaso",
+    "country_code": "IT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://unipegaso.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@multiversity.it",
+    "securitytxt_url": "https://unipegaso.it/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unipegaso.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt, with the Multiversity group security mailbox as contact; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt, dengan kotak surat keamanan grup Multiversity sebagai kontak; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1280,6 +2303,46 @@
     "notes": {
       "en": "The University of Genoa security.txt points to its Incident Response Team mailbox incidenti.ict@unige.it. The linked policy is an intranet page with the NIS2 computer-incident notification procedure: suspected cyber attacks or other IT incidents must be reported immediately to the IRT by a person, not through automated systems. No testing rules or safe harbor are published.",
       "id": "security.txt Universitas Genova mengarah ke kotak surat Incident Response Team incidenti.ict@unige.it. Kebijakan yang ditautkan adalah halaman intranet berisi prosedur notifikasi insiden komputer NIS2: dugaan serangan siber atau insiden TI lain harus segera dilaporkan ke IRT oleh orang, bukan melalui sistem otomatis. Tidak ada aturan pengujian atau safe harbor."
+    }
+  },
+  {
+    "id": "it-youmath",
+    "name": "YouMath",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://youmath.it/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@youmath.it",
+    "securitytxt_url": "https://www.youmath.it/.well-known/security.txt",
+    "pgp_key_url": "https://www.youmath.it/.well-known/YM-public-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "youmath.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   }
 ]

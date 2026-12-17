@@ -8443,7 +8443,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "expedia.com"
+      "expedia.com",
+      "expedia.it"
     ],
     "channels": [
       "email",
@@ -8891,7 +8892,8 @@
     "pgp_key_url": "https://responsible-disclosure.security.flix.tech/pgp.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "global.flixbus.com"
+      "global.flixbus.com",
+      "flixbus.it"
     ],
     "channels": [
       "email"
@@ -12163,7 +12165,8 @@
     "pgp_key_url": "https://keys.openpgp.org/search?q=security%40ionos.com",
     "hall_of_fame_url": "https://www.ionos.com/it-security/hall-of-fame",
     "domains": [
-      "ionos.com"
+      "ionos.com",
+      "ionos.it"
     ],
     "channels": [
       "email"
@@ -14617,6 +14620,45 @@
     "notes": {
       "en": "HQ: United States. Lookout is a mobile security company with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified).",
       "id": "Lookout adalah perusahaan keamanan seluler asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-ltk",
+    "name": "LTK",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.shopltk.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@rewardstyle.com",
+    "securitytxt_url": "https://www.shopltk.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "liketoknow.it",
+      "shopltk.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global LTK site reached from liketoknow.it, with a security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Situs global LTK yang dicapai dari liketoknow.it, dengan kontak pelaporan security.txt saja. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -23367,6 +23409,45 @@
     "notes": {
       "en": "Discretionary private recognition; automated scanner output out of scope.",
       "id": "Pengakuan pribadi diskresioner; output pemindai otomatis di luar cakupan."
+    }
+  },
+  {
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "hey@savee.com",
+    "securitytxt_url": "https://savee.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "savee.it",
+      "savee.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "global-savee",
+    "name": "Savee",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://savee.com/",
+    "notes": {
+      "en": "Worldwide visual inspiration service for designers; savee.it resolves to savee.com. A verified security.txt lists a contact email; this is a reporting channel only with no permission to test.",
+      "id": "Layanan inspirasi visual worldwide untuk desainer; savee.it mengarah ke savee.com. Security.txt terverifikasi mencantumkan email kontak; ini hanya kanal pelaporan tanpa izin pengujian."
     }
   },
   {

@@ -935,6 +935,51 @@
     }
   },
   {
+    "id": "gb-coggle",
+    "name": "Coggle",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://coggle.it/security",
+    "policy_url": "https://coggle.it/security",
+    "contact_url": null,
+    "contact_email": "security@coggle.it",
+    "securitytxt_url": "https://coggle.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coggle.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "Coggle states it cannot offer payment for reports.",
+      "id": "Coggle menyatakan tidak dapat menawarkan pembayaran untuk laporan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Security scanning is stated for Coggle customers and must be non-disruptive.",
+      "id": "Pemindaian keamanan dinyatakan untuk pelanggan Coggle dan harus tidak mengganggu."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coggle security policy invites issue reports with full reproduction details to security@coggle.it and states customers may run their own non-disruptive security scanning against coggle.it. No safe harbor is stated.",
+      "id": "Kebijakan keamanan Coggle mengundang laporan masalah dengan detail reproduksi lengkap ke security@coggle.it dan menyatakan pelanggan dapat menjalankan pemindaian keamanan sendiri yang tidak mengganggu terhadap coggle.it. Safe harbor tidak dinyatakan."
+    }
+  },
+  {
     "id": "gb-contensis",
     "name": "Contensis",
     "country_code": "GB",
@@ -1134,7 +1179,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "deliveroo.co.uk",
-      "deliveroo.com"
+      "deliveroo.com",
+      "deliveroo.it"
     ],
     "channels": [
       "email",
