@@ -963,6 +963,44 @@
     }
   },
   {
+    "id": "ch-prem-ai",
+    "name": "Prem AI",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://trust.prem.io/resources?s=2zwuwfh6h7lpg8blrbbi4&name=vulnerability-disclosure-policy",
+    "policy_url": "https://trust.prem.io/resources?s=2zwuwfh6h7lpg8blrbbi4&name=vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@premai.io",
+    "securitytxt_url": "https://www.premai.io/.well-known/security.txt",
+    "pgp_key_url": "https://www.premai.io/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "premai.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Prem AI builds sovereign AI products; its security.txt lists a security contact and trust center policy. Reporting channel only; no permission to test is stated.",
+      "id": "Prem AI membangun produk AI berdaulat; security.txt-nya mencantumkan kontak keamanan dan kebijakan trust center. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ch-skribble",
     "name": "Skribble",
     "country_code": "CH",

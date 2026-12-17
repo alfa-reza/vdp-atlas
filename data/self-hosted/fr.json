@@ -191,6 +191,49 @@
     }
   },
   {
+    "id": "fr-brake-point",
+    "name": "Brake Point",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.brakepoint.io/en/security/",
+    "policy_url": "https://www.brakepoint.io/en/security/",
+    "contact_url": null,
+    "contact_email": "security@brakepoint.io",
+    "securitytxt_url": "https://www.brakepoint.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.brakepoint.io/en/security/#acknowledgements",
+    "domains": [
+      "brakepoint.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "No legal action against researchers who follow this policy",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Prior written authorization required before any testing; new authorizations only for researchers with an established, verifiable track record",
+      "id": "Otorisasi tertulis sebelumnya wajib sebelum pengujian apa pun; otorisasi baru hanya untuk peneliti dengan rekam jejak yang mapan dan dapat diverifikasi"
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting something noticed needs no authorization; testing without authorization is outside the policy, so no open testing permission.",
+      "id": "Melaporkan sesuatu yang terlihat tidak perlu otorisasi; pengujian tanpa otorisasi di luar policy, jadi tidak ada izin pengujian terbuka."
+    }
+  },
+  {
     "id": "fr-breizh-cyber",
     "name": "Breizh Cyber",
     "country_code": "FR",
@@ -377,6 +420,45 @@
     "notes": {
       "en": "Open to international researchers. explicitly no bug bounty; ack within 2 weeks; ⚠️ health data; contact email in security.txt (verify live)",
       "id": "Terbuka untuk peneliti internasional. eksplisit bukan bug bounty; ack dalam 2 minggu; ⚠️ data kesehatan; email kontak di security.txt (verifikasi live)"
+    }
+  },
+  {
+    "id": "fr-cleanfox",
+    "name": "Cleanfox",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cleanfox.io/",
+    "policy_url": null,
+    "contact_url": "https://vdp.nielseniq.com/",
+    "contact_email": "product-security@smb.nielseniq.com",
+    "securitytxt_url": "https://cleanfox.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cleanfox.io"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reports go to NielsenIQ product security; Cleanfox is a NielsenIQ company product. Reporting contact only; no testing permission is stated.",
+      "id": "Laporan ke product security NielsenIQ; Cleanfox produk perusahaan NielsenIQ. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -830,6 +912,47 @@
     }
   },
   {
+    "id": "fr-gladia",
+    "name": "Gladia",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.gladia.io/bug-bounty",
+    "policy_url": "https://www.gladia.io/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@gladia.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gladia.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Critical $2,000, High $1,000, Medium $250, Low $50, paid in USD by bank transfer.",
+      "id": "Critical $2.000, High $1.000, Medium $250, Low $50, dibayar dalam USD via transfer bank."
+    },
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty for eu.api.gladia.io, us.api.gladia.io, eu.app.gladia.io and us.app.gladia.io with research guidelines and paid rewards.",
+      "id": "Bug bounty untuk eu.api.gladia.io, us.api.gladia.io, eu.app.gladia.io, dan us.app.gladia.io dengan panduan riset dan hadiah berbayar."
+    }
+  },
+  {
     "id": "fr-grand-est-cybers-curit",
     "name": "Grand Est Cybersécurité",
     "country_code": "FR",
@@ -943,6 +1066,45 @@
     }
   },
   {
+    "id": "fr-kryll",
+    "name": "Kryll",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kryll.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@kryll.io",
+    "securitytxt_url": "https://kryll.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kryll.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt states there is no bug bounty and security testing is not authorised; report findings privately by email. Reporting channel only. No permission for security testing is stated.",
+      "id": "Security.txt menyatakan tidak ada bug bounty dan pengujian keamanan tidak diizinkan; laporkan temuan secara privat via email. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-la-fabrique-de-la-cite",
     "name": "La Fabrique de la Cite",
     "country_code": "FR",
@@ -977,6 +1139,44 @@
     "notes": {
       "en": "Vinci's CERT page covers La Fabrique de la Cité, a subsidiary of the French construction group.",
       "id": "Halaman CERT Vinci mencakup La Fabrique de la Cité, anak perusahaan grup konstruksi Prancis."
+    }
+  },
+  {
+    "id": "fr-liora",
+    "name": "Liora",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://liora.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@beapi.fr",
+    "securitytxt_url": "https://liora.io/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "liora.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security issues are reported to the parent group security email published in security.txt. Reporting channel only. No permission for security testing is stated.",
+      "id": "Isu keamanan dilaporkan ke email keamanan grup induk yang diterbitkan di security.txt. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
     }
   },
   {
@@ -1186,6 +1386,45 @@
     }
   },
   {
+    "id": "fr-scrapfly",
+    "name": "Scrapfly",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://scrapfly.io/bug-bounty-program",
+    "policy_url": "https://scrapfly.io/bug-bounty-program",
+    "contact_url": null,
+    "contact_email": "legal@scrapfly.io",
+    "securitytxt_url": "https://scrapfly.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "scrapfly.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scrapfly is a web scraping API; its bug bounty program is closed and its security.txt lists a reporting contact. Reporting channel only; no permission to test is stated.",
+      "id": "Scrapfly adalah API web scraping; program bug bounty-nya tutup dan security.txt-nya mencantumkan kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-sipf-dsi-polyn-sie-fran-aise",
     "name": "SIPF / DSI Polynésie française",
     "country_code": "FR",
@@ -1220,6 +1459,84 @@
     "notes": {
       "en": "no recognition promised; territorial IT service with a dedicated security team; a CRC/CSIRT (Clusir Tahiti) is being set up ahead of the 2027 Pacific Games; early-mover window; report .pf passive findings politely in French; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; layanan TI teritorial dengan tim keamanan khusus; CRC/CSIRT (Clusir Tahiti) sedang dibentuk menjelang Jeux du Pacifique 2027; jendela early-mover; laporkan temuan pasif .pf dengan sopan dalam bahasa Prancis; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-spiko",
+    "name": "Spiko",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.spiko.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@spiko.io",
+    "securitytxt_url": "https://www.spiko.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "spiko.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. Security contact published in security.txt.",
+      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    }
+  },
+  {
+    "id": "fr-unitag",
+    "name": "Unitag",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.unitag.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@unitag.io",
+    "securitytxt_url": "https://www.unitag.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unitag.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. Security contact published in security.txt.",
+      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
     }
   },
   {

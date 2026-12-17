@@ -38,6 +38,45 @@
     }
   },
   {
+    "id": "pl-bugbug",
+    "name": "BugBug",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bugbug.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@bugbug.io",
+    "securitytxt_url": "https://bugbug.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbug.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Info inbox listed in security.txt. Reporting contact only; no testing permission is stated.",
+      "id": "Inbox info tercantum di security.txt. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pl-gmina-w-adys-awowo-via-cert-polska",
     "name": "Gmina Władysławowo via CERT Polska",
     "country_code": "PL",
@@ -121,6 +160,45 @@
     }
   },
   {
+    "id": "pl-nodea",
+    "name": "Nodea",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://nodea.io/en/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bok@nodea.pl",
+    "securitytxt_url": "https://nodea.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nodea.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nodea is a Polish cloud provider whose security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
+      "id": "Nodea adalah penyedia cloud Polandia yang security.txt-nya mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pl-poland-cert-polska-cvd",
     "name": "Poland; CERT Polska CVD",
     "country_code": "PL",
@@ -197,6 +275,84 @@
     }
   },
   {
+    "id": "pl-saascity",
+    "name": "SaaSCity",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://saascity.io/security",
+    "policy_url": "https://saascity.io/security",
+    "contact_url": null,
+    "contact_email": "support@saascity.io",
+    "securitytxt_url": "https://saascity.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "saascity.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against research done in good faith that follows these rules:",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SaaSCity is a SaaS directory with a vulnerability reporting policy, safe harbor for good faith research, and credit; no paid bounty.",
+      "id": "SaaSCity adalah direktori SaaS dengan kebijakan pelaporan kerentanan, safe harbor untuk riset good faith, dan kredit; tanpa bounty berbayar."
+    }
+  },
+  {
+    "id": "pl-the-software-house",
+    "name": "The Software House",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tsh.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webtesting@tsh.io",
+    "securitytxt_url": "https://tsh.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tsh.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. A web testing contact is published in security.txt.",
+      "id": "Kontak web testing diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    }
+  },
+  {
     "id": "pl-university-of-cz-stochowa-land",
     "name": "University of Częstochowa Land",
     "country_code": "PL",
@@ -232,6 +388,46 @@
     "notes": {
       "en": "acknowledgment publishable with consent; very new institution",
       "id": "acknowledgment dapat diterbitkan dengan persetujuan; institusi sangat baru"
+    }
+  },
+  {
+    "id": "pl-webdisk",
+    "name": "WebDisk",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://webdisk.io/vdp",
+    "policy_url": "https://webdisk.io/vdp",
+    "contact_url": null,
+    "contact_email": "security@webdisk.io",
+    "securitytxt_url": "https://webdisk.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "webdisk.io",
+      "webdisk.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in accordance with this policy, in good faith and without intent to cause harm, we will not bring civil claims against you or initiate criminal proceedings in relation to the research itself.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope covers webdisk.pl, webdisk.io, panels and applications; customer data and services are out of scope and no monetary rewards are paid.",
+      "id": "Scope mencakup webdisk.pl, webdisk.io, panel dan aplikasi; data dan layanan pelanggan di luar scope dan tidak ada hadiah uang."
     }
   }
 ]

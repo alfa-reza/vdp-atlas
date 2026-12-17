@@ -495,6 +495,45 @@
     }
   },
   {
+    "id": "dk-onpay",
+    "name": "OnPay",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://onpay.io/responsible-disclosure",
+    "policy_url": "https://onpay.io/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@onpay.io",
+    "securitytxt_url": "https://onpay.io/.well-known/security.txt",
+    "pgp_key_url": "https://onpay.io/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "onpay.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue or support legal action against you for security research and disclosure conducted in accordance with this statement.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "OnPay is a Danish payment gateway with a responsible disclosure statement and safe harbour.",
+      "id": "OnPay adalah payment gateway Denmark dengan pernyataan pengungkapan bertanggung jawab dan safe harbour."
+    }
+  },
+  {
     "id": "dk-orsted",
     "name": "Ørsted",
     "country_code": "DK",

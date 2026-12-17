@@ -1,5 +1,47 @@
 [
   {
+    "id": "no-appfarm",
+    "name": "Appfarm",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://policies.appfarm.io/security/responsible-disclosure-policy",
+    "policy_url": "https://policies.appfarm.io/security/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@appfarm.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "appfarm.io",
+      "appfarm.app"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you conduct security research in good faith and within the terms of this policy, we consider that research authorized.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Test appfarm.io and own sandbox environment only; customer solutions on appfarm.app are out of scope",
+      "id": "Uji hanya appfarm.io dan environment sandbox sendiri; solusi pelanggan di appfarm.app di luar scope"
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reward mentioned without amounts; AI tools allowed if findings are demonstrated with own accounts.",
+      "id": "Reward disebut tanpa nominal; alat AI boleh asal temuan dibuktikan dengan akun sendiri."
+    }
+  },
+  {
     "id": "no-askoy-kommune",
     "name": "Askøy kommune",
     "country_code": "NO",
@@ -113,6 +155,44 @@
     "notes": {
       "en": "Open to international researchers. The official security.txt welcomes \"friendly bug reports\" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed",
       "id": "Terbuka untuk peneliti internasional. Security.txt resmi menyambut \"friendly bug report\" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui"
+    }
+  },
+  {
+    "id": "no-bitfocus",
+    "name": "Bitfocus",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bitfocus.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@bitfocus.io",
+    "securitytxt_url": "https://bitfocus.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bitfocus.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Support inbox listed in security.txt. Reporting contact only; no testing permission is stated.",
+      "id": "Inbox support tercantum di security.txt. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -531,6 +611,46 @@
     "notes": {
       "en": "The security.txt is past its Expires date (2025-12-31). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.",
       "id": "security.txt sudah melewati tanggal Expires (2025-12-31). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
+    }
+  },
+  {
+    "id": "no-promon",
+    "name": "Promon",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://promon.io/responsible-disclosure",
+    "policy_url": "https://promon.io/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@promon.io",
+    "securitytxt_url": "https://promon.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "promon.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NO",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Promon provides runtime app protection and supports good faith security research under its disclosure policy.",
+      "id": "Promon menyediakan perlindungan aplikasi runtime dan mendukung riset keamanan good faith menurut kebijakan pengungkapannya."
     }
   },
   {

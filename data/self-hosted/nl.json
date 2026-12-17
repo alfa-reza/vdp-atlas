@@ -3133,6 +3133,44 @@
     }
   },
   {
+    "id": "nl-hyva",
+    "name": "Hyvä",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hyva.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@hyva.io",
+    "securitytxt_url": "https://www.hyva.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hyva.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security email published in security.txt; linked page is a privacy statement, not a disclosure policy. Reporting channel only. No permission for security testing is stated.",
+      "id": "Email keamanan diterbitkan di security.txt; halaman tertaut adalah pernyataan privasi, bukan kebijakan disclosure. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-ihc",
     "name": "IHC",
     "country_code": "NL",
@@ -4714,6 +4752,45 @@
     }
   },
   {
+    "id": "nl-ploi",
+    "name": "Ploi",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ploi.io/",
+    "policy_url": null,
+    "contact_url": "https://ploi.io/contact",
+    "contact_email": "security@ploi.io",
+    "securitytxt_url": "https://ploi.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ploi.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ploi is a server management tool whose security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
+      "id": "Ploi adalah alat manajemen server yang security.txt-nya mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-pon-cat",
     "name": "Pon Cat",
     "country_code": "NL",
@@ -5277,6 +5354,44 @@
     "notes": {
       "en": "official HoF still empty; ack 1 workday, assessment 3 days",
       "id": "HoF resmi masih kosong; ack 1 hari kerja, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-sansec",
+    "name": "Sansec",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://sansec.io/guides/bugs",
+    "policy_url": "https://sansec.io/guides/bugs",
+    "contact_url": null,
+    "contact_email": "support@sansec.io",
+    "securitytxt_url": "https://sansec.io/.well-known/security.txt",
+    "pgp_key_url": "https://sansec.io/downloads/sansec.pubkey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "sansec.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sansec is an eCommerce security firm in the Netherlands; its bug bounty is closed and reports go to its support contact. Reporting channel only; no permission to test is stated.",
+      "id": "Sansec adalah firma keamanan eCommerce di Belanda; bug bounty-nya tutup dan laporan dikirim ke kontak support. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -7157,6 +7272,44 @@
     "notes": {
       "en": "official responsible-disclosure policy; no legal steps for compliant reports; finder named on request; anonymous/pseudonymous reporting possible; response ≤5 workdays; security.txt contact security@windesheim.nl (expires 2027-02-07)",
       "id": "kebijakan responsible disclosure resmi; tidak ada langkah hukum untuk laporan yang patuh; penemu disebut atas permintaan; pelaporan anonim/pseudonim bisa; respons ≤5 hari kerja; kontak security.txt security@windesheim.nl (kedaluwarsa 2027-02-07)"
+    }
+  },
+  {
+    "id": "nl-wooting",
+    "name": "Wooting",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.wooting.io/policies/legal-notice",
+    "policy_url": "https://www.wooting.io/policies/legal-notice",
+    "contact_url": null,
+    "contact_email": "security@wooting.io",
+    "securitytxt_url": "https://wooting.io/.well-known/security.txt",
+    "pgp_key_url": "https://www.wooting.io/.well-known/age.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "wooting.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. Anyone can report a vulnerability to the security email; encrypted reports with the published age key are requested.",
+      "id": "Siapa pun dapat melaporkan kerentanan ke email keamanan; laporan terenkripsi dengan kunci age yang diterbitkan diminta. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
     }
   },
   {

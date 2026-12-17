@@ -74,6 +74,44 @@
     "program_type": "passive"
   },
   {
+    "id": "vn-bitcoinvn",
+    "name": "BitcoinVN",
+    "country_code": "VN",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://support.bitcoinvn.io/help/en-us/3-general/6-responsible-vulnerability-disclosure-policy",
+    "policy_url": "https://support.bitcoinvn.io/help/en-us/3-general/6-responsible-vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "alex@bitcoinvn.io",
+    "securitytxt_url": "https://bitcoinvn.io/.well-known/security.txt",
+    "pgp_key_url": "https://bitcoinvn.io/.well-known/security.pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bitcoinvn.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Encrypt reports with the published PGP key. Reporting contact only; no testing permission is stated.",
+      "id": "Enkripsi laporan dengan kunci PGP yang diterbitkan. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "vn-ctc-smart-tech-vulnerability-disclosure",
     "name": "CTC Smart Tech",
     "category": "company",

@@ -935,6 +935,48 @@
     }
   },
   {
+    "id": "gb-complify",
+    "name": "Complify",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://complify.io/security/disclosure",
+    "policy_url": "https://complify.io/security/disclosure",
+    "contact_url": null,
+    "contact_email": "security@complify.io",
+    "securitytxt_url": "https://complify.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "complify.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will treat your report as made in good faith and will not take legal action against you for it.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No paid bug bounty; public acknowledgement and possibly a token of thanks at Complify discretion",
+      "id": "Tidak ada bug bounty berbayar; acknowledgment publik dan mungkin tanda terima kasih atas kebijakan Complify"
+    },
+    "languages": [
+      "EN",
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reports in English or Turkish; automated scanning outside the rules is not permitted.",
+      "id": "Laporan dalam Bahasa Inggris atau Turki; scanning otomatis di luar aturan tidak diizinkan."
+    }
+  },
+  {
     "id": "gb-contensis",
     "name": "Contensis",
     "country_code": "GB",
@@ -1006,6 +1048,45 @@
     "notes": {
       "en": "welcomes non-exploitative findings (security headers, weak TLS); very beginner-friendly",
       "id": "menyambut temuan non-eksploitatif (header keamanan, TLS lemah); paling ramah pemula"
+    }
+  },
+  {
+    "id": "gb-cryptograb",
+    "name": "CryptoGrab",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cryptograb.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@cryptograb.io",
+    "securitytxt_url": "https://cryptograb.io/.well-known/security.txt",
+    "pgp_key_url": "https://cryptograb.io/security-pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cryptograb.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -3142,6 +3223,44 @@
     }
   },
   {
+    "id": "gb-onsecurity",
+    "name": "OnSecurity",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://onsecurity.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec@onsecurity.co.uk",
+    "securitytxt_url": "https://onsecurity.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "onsecurity.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "OnSecurity is a UK pentesting firm whose security.txt lists an infosec contact. Reporting channel only; no permission to test is stated.",
+      "id": "OnSecurity adalah firma pentesting Inggris yang security.txt-nya mencantumkan kontak infosec. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "gb-oviva",
     "name": "Oviva",
     "country_code": "GB",
@@ -3329,6 +3448,43 @@
       "id": "Fintech Inggris untuk alat pajak terkait HMRC dengan kebijakan self-hosted: laporan via form security report atau email; kredit mengikuti preferensi peneliti dan reward dibayar berdasarkan severity."
     },
     "program_type": "active"
+  },
+  {
+    "id": "gb-ranktide",
+    "name": "Ranktide",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ranktide.io/security",
+    "policy_url": "https://ranktide.io/security",
+    "contact_url": null,
+    "contact_email": "security@ranktide.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ranktide.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow these guidelines, Edington Ltd will treat your research as authorised.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ranktide is an SEO tracking tool with a security policy, testing guidelines, and safe harbour; no paid bounty.",
+      "id": "Ranktide adalah alat pelacakan SEO dengan kebijakan keamanan, pedoman pengujian, dan safe harbour; tanpa bounty berbayar."
+    }
   },
   {
     "id": "gb-reading-borough-council",
@@ -4118,6 +4274,43 @@
     "program_type": "active"
   },
   {
+    "id": "gb-synthesia",
+    "name": "Synthesia",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://help.synthesia.io/en/articles/7182166-how-can-i-contact-synthesia",
+    "policy_url": "https://help.synthesia.io/en/articles/7182166-how-can-i-contact-synthesia",
+    "contact_url": null,
+    "contact_email": "security@synthesia.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "synthesia.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. The help article invites vulnerability reports to the security team.",
+      "id": "Artikel bantuan mengundang laporan kerentanan ke tim keamanan. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    }
+  },
+  {
     "id": "gb-tesco-insurance",
     "name": "Tesco Insurance",
     "country_code": "GB",
@@ -4676,6 +4869,48 @@
     "notes": {
       "en": "University VDP with explicit safe harbor and hall of fame.",
       "id": "VDP universitas dengan safe harbor eksplisit dan hall of fame."
+    }
+  },
+  {
+    "id": "gb-usecure",
+    "name": "usecure",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://usecure.io/security/testing-policy",
+    "policy_url": "https://usecure.io/security/testing-policy",
+    "contact_url": null,
+    "contact_email": "security@usecure.io",
+    "securitytxt_url": "https://usecure.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "usecure.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "No security testing of usecure systems without prior written approval from usecure",
+      "id": "Tidak ada pengujian keamanan sistem usecure tanpa persetujuan tertulis sebelumnya dari usecure"
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. Testing without prior written approval is not authorised; customers may request approval by email.",
+      "id": "Pengujian tanpa persetujuan tertulis sebelumnya tidak diizinkan; pelanggan dapat meminta persetujuan lewat email. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
     }
   },
   {

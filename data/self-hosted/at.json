@@ -112,6 +112,45 @@
     }
   },
   {
+    "id": "at-gleap",
+    "name": "Gleap",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://gleap.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "privacy@gleap.ai",
+    "securitytxt_url": "https://www.gleap.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gleap.io",
+      "gleap.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "at-land-nieder-sterreich",
     "name": "Land Niederösterreich",
     "country_code": "AT",
@@ -222,6 +261,83 @@
     "notes": {
       "en": "via DVT; contact-only; passive findings",
       "id": "via DVT; contact-only; temuan pasif"
+    }
+  },
+  {
+    "id": "at-legalweb",
+    "name": "legalweb.io",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://legalweb.io/",
+    "policy_url": null,
+    "contact_url": "https://legalweb.io/support/",
+    "contact_email": null,
+    "securitytxt_url": "https://legalweb.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "legalweb.io"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Support contact published in security.txt. Reporting channel only. No permission for security testing is stated.",
+      "id": "Kontak dukungan diterbitkan di security.txt. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-nuki",
+    "name": "Nuki",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://nuki.io/legal/security-updates",
+    "policy_url": "https://nuki.io/legal/security-updates",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@nuki.io",
+    "securitytxt_url": "https://nuki.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nuki.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nuki makes smart locks and publishes a responsible disclosure contact on its security updates page. Reporting channel only; no permission to test is stated.",
+      "id": "Nuki membuat kunci pintar dan menerbitkan kontak pengungkapan bertanggung jawab pada halaman pembaruan keamanannya. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
