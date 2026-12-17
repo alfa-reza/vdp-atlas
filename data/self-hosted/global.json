@@ -2814,6 +2814,44 @@
     }
   },
   {
+    "id": "global-bitrix24",
+    "name": "Bitrix24",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bitrix24.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@bitrixsoft.com",
+    "securitytxt_url": "https://www.bitrix24.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bitrix24.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global Bitrix contact published on the French site security.txt; no policy text is in evidence. Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak global Bitrix diterbitkan di security.txt situs Prancis; tidak ada teks policy dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-blackbaud",
     "name": "Blackbaud",
     "country_code": "GLOBAL",
