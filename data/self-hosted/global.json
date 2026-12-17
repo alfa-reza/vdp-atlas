@@ -3065,6 +3065,50 @@
     }
   },
   {
+    "id": "global-black-box-timing",
+    "name": "Black Box Timing",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bbtiming.com/page/vulnerability-policy",
+    "policy_url": "https://bbtiming.com/page/vulnerability-policy",
+    "contact_url": null,
+    "contact_email": "info@blackboxtiming.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "time2win.at",
+      "bbtiming.com",
+      "aarhusmotion.dk",
+      "sportstiming.dk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow these guidelines, we will not pursue legal action against you for your security research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary rewards for now.",
+      "id": "Belum ada hadiah uang untuk saat ini."
+    },
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Black Box Timing / Sportstiming publishes a responsible disclosure policy covering its publicly accessible domains and services, with rules of engagement and explicit safe harbor; no monetary rewards.",
+      "id": "Black Box Timing / Sportstiming menerbitkan kebijakan responsible disclosure yang mencakup domain dan layanan publiknya, dengan aturan engagement dan safe harbor eksplisit; tanpa hadiah uang."
+    }
+  },
+  {
     "id": "global-blackbaud",
     "name": "Blackbaud",
     "country_code": "GLOBAL",
@@ -4303,6 +4347,48 @@
     "notes": {
       "en": "Chocolatey is an open-source Windows package manager with a security disclosure page.",
       "id": "Chocolatey adalah manajer paket Windows sumber terbuka dengan halaman pengungkapan keamanan."
+    }
+  },
+  {
+    "id": "global-cimpress",
+    "name": "Cimpress",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cimpress.com/privacy-security/",
+    "policy_url": "https://cimpress.com/privacy-security/",
+    "contact_url": null,
+    "contact_email": "bugbounty@cimpress.com",
+    "securitytxt_url": "https://www.druck.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cimpress.com",
+      "druck.at",
+      "99designs.es"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cimpress group security reporting page linked from druck.at security.txt; researchers who believe they found an issue are asked to email details. Reporting channel only; no authorization to test is stated.",
+      "id": "Halaman pelaporan keamanan grup Cimpress yang ditautkan dari security.txt druck.at; peneliti yang meyakini menemukan masalah diminta mengirim detail lewat email. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -23915,6 +24001,45 @@
     "notes": {
       "en": "Hall of Fame empty (\"Be the first!\"); niche real-estate closing SaaS; open the policy page directly in a browser to verify terms before reporting",
       "id": "Hall of Fame kosong (\"Be the first!\"); SaaS niche penutupan real-estate; buka halaman kebijakan langsung di browser untuk memverifikasi ketentuan sebelum melapor"
+    }
+  },
+  {
+    "id": "global-sage",
+    "name": "Sage",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sage.com/en-gb/trust-security/",
+    "policy_url": "https://www.sage.com/en-gb/trust-security/",
+    "contact_url": null,
+    "contact_email": "security@sage.com",
+    "securitytxt_url": "https://sagedpw.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sagedpw.at",
+      "sage.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian Sage DPW cloud domain whose security.txt lists global Sage security mailboxes and the Sage trust policy; the policy page was blocked in the evidence, so no testing authorization is claimed. Reporting channel only; no testing authorization is stated.",
+      "id": "Domain cloud Sage DPW Austria yang security.txt-nya mencantumkan kotak keamanan global Sage dan kebijakan trust Sage; halaman kebijakan terblokir dalam evidence, jadi tidak ada izin pengujian yang diklaim. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {

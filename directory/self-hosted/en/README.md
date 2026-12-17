@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/README.md)
 
-- [Global & Multi-Country Programs](global.md) · 770 active · 88 passive
+- [Global & Multi-Country Programs](global.md) · 771 active · 90 passive
 
 ## Countries with active programs (111)
 
@@ -12,7 +12,7 @@
 | [Andorra](Andorra.md) | 1 | 1 |
 | [Argentina](Argentina.md) | 6 | 16 |
 | [Australia](Australia.md) | 39 | 23 |
-| [Austria](Austria.md) | 7 | 12 |
+| [Austria](Austria.md) | 11 | 79 |
 | [Azerbaijan](Azerbaijan.md) | 3 | 3 |
 | [Bahamas](Bahamas.md) | 1 | 1 |
 | [Bahrain](Bahrain.md) | 2 | 1 |
@@ -41,7 +41,7 @@
 | [Finland](Finland.md) | 5 | 11 |
 | [France](France.md) | 15 | 90 |
 | [Georgia](Georgia.md) | 3 | 3 |
-| [Germany](Germany.md) | 68 | 318 |
+| [Germany](Germany.md) | 68 | 320 |
 | [Greece](Greece.md) | 1 | 4 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hungary](Hungary.md) | 1 | 1 |
