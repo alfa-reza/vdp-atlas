@@ -2554,7 +2554,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bdo.cz"
+      "bdo.cz",
+      "bdo.dk"
     ],
     "channels": [
       "email",
@@ -25906,7 +25907,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "supersaas.cz"
+      "supersaas.cz",
+      "supersaas.dk"
     ],
     "channels": [
       "email",
