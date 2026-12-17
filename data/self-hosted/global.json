@@ -11693,7 +11693,8 @@
       "flixbus.dk",
       "flixbus.es",
       "flixbus.it",
-      "flixbus.ro"
+      "flixbus.ro",
+      "flixbus.pt"
     ],
     "channels": [
       "email"
@@ -13674,7 +13675,8 @@
       "dacia.es",
       "renault.es",
       "dacia.ro",
-      "renault.co.in"
+      "renault.co.in",
+      "renault.pt"
     ],
     "channels": [
       "email"
@@ -18834,7 +18836,8 @@
       "flashscore.ro",
       "flashscore.in",
       "livescore.in",
-      "flashscore.sk"
+      "flashscore.sk",
+      "flashscore.pt"
     ],
     "channels": [
       "form"

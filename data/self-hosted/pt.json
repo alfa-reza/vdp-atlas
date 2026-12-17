@@ -39,6 +39,83 @@
     }
   },
   {
+    "id": "pt-aeportugal",
+    "name": "AEP - Associação Empresarial de Portugal",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.aeportugal.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "oscar.azevedo@aeportugal.pt",
+    "securitytxt_url": "https://www.aeportugal.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aeportugal.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel only via security.txt email contact. No testing authorization is stated.",
+      "id": "Saluran pelaporan pasif saja melalui kontak email security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pt-agencia-portuguesa-do-ambiente",
+    "name": "Agência Portuguesa do Ambiente",
+    "country_code": "PT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://apambiente.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "postmaster@apambiente.pt",
+    "securitytxt_url": "https://apambiente.pt/.well-known/security.txt",
+    "pgp_key_url": "https://apambiente.pt/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "apambiente.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact in a PGP-signed security.txt; no testing permission is stated.",
+      "id": "Kontak laporan keamanan pasif dalam security.txt bertanda tangan PGP; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pt-altice-labs",
     "name": "Altice Labs",
     "country_code": "PT",
@@ -74,6 +151,44 @@
       "id": "Lengan teknologi grup Altice di Portugal (Aveiro). Kebijakan Coordinated Vulnerability Disclosure yang mencakup produk, perangkat lunak, dan layanan yang dikembangkan Altice Labs; laporan melalui formulir di alticelabs.com/vdp-submit. Kebijakan mencantumkan aktivitas yang dilarang tetapi tidak memberikan komitmen safe harbor yang eksplisit."
     },
     "program_type": "active"
+  },
+  {
+    "id": "pt-arditi",
+    "name": "ARDITI",
+    "country_code": "PT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://arditi.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "noc@arditi.pt",
+    "securitytxt_url": "https://arditi.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "arditi.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact via security.txt; no testing permission is stated.",
+      "id": "Kontak laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "pt-cert-pt-cncs",
@@ -113,6 +228,278 @@
     }
   },
   {
+    "id": "pt-cm-portimao",
+    "name": "Câmara Municipal de Portimão",
+    "country_code": "PT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://cm-portimao.pt/",
+    "policy_url": null,
+    "contact_url": "https://cm-portimao.pt",
+    "contact_email": null,
+    "securitytxt_url": "https://cm-portimao.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cm-portimao.pt"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel only via security.txt pointing to the municipal site (security.txt expired 2026-10-15 but still served). No testing authorization is stated.",
+      "id": "Saluran pelaporan pasif saja melalui security.txt yang menunjuk ke situs pemerintah kota (security.txt kedaluwarsa 2026-10-15 tetapi masih disajikan). Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pt-guimaraes-digital",
+    "name": "Guimarães Digital",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://guimaraesdigital.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "miguel.magalhaes@gmail.com",
+    "securitytxt_url": "https://guimaraesdigital.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "guimaraesdigital.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Local news site for Guimaraes publishing a security.txt reporting contact (a personal Gmail mailbox). No disclosure policy is published and no testing is authorized; report findings only.",
+      "id": "Situs berita lokal Guimaraes yang menerbitkan kontak pelaporan security.txt (kotak surat Gmail pribadi). Tidak ada kebijakan pengungkapan yang diterbitkan dan tidak ada izin pengujian; laporkan temuan saja."
+    }
+  },
+  {
+    "id": "pt-ibet",
+    "name": "iBET",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ibet.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security.report@ibet.pt",
+    "securitytxt_url": "https://ibet.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ibet.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Biopharmaceutical R&D institute publishing a security.txt contact at security.report@ibet.pt (a second contact, services@eae.pt, is also listed). No disclosure policy is published and no testing is authorized; report findings only.",
+      "id": "Institut R&D biofarmasi yang menerbitkan kontak security.txt di security.report@ibet.pt (kontak kedua, services@eae.pt, juga tercantum). Tidak ada kebijakan pengungkapan yang diterbitkan dan tidak ada izin pengujian; laporkan temuan saja."
+    }
+  },
+  {
+    "id": "pt-imaginando",
+    "name": "Imaginando",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.imaginando.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@imaginando.pt",
+    "securitytxt_url": "https://www.imaginando.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "imaginando.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Music and visual production software company in Braga. Its security.txt gives security@imaginando.pt and explicitly states it does not run a bug bounty programme and does not pay for reports. No testing is authorized; report findings only.",
+      "id": "Perusahaan perangkat lunak produksi musik dan visual di Braga. security.txt-nya mencantumkan security@imaginando.pt dan secara eksplisit menyatakan tidak menjalankan program bug bounty dan tidak membayar laporan. Tidak ada izin pengujian; laporkan temuan saja."
+    }
+  },
+  {
+    "id": "pt-infraestruturas-de-portugal",
+    "name": "Infraestruturas de Portugal",
+    "country_code": "PT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.infraestruturasdeportugal.pt/security-policy-en",
+    "policy_url": "https://www.infraestruturasdeportugal.pt/security-policy-en",
+    "contact_url": null,
+    "contact_email": "csirt@iptelecom.pt",
+    "securitytxt_url": "https://www.infraestruturasdeportugal.pt/.well-known/security.txt",
+    "pgp_key_url": "https://www.infraestruturasdeportugal.pt/pgp-keys.txt",
+    "hall_of_fame_url": "https://www.infraestruturasdeportugal.pt/hall-of-fame.txt",
+    "domains": [
+      "infraestruturasdeportugal.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group security.txt lists a CSIRT contact, hall of fame, and policy links for Infraestruturas de Portugal; the policy text was not read, so no testing permission is claimed.",
+      "id": "Security.txt grup mencantumkan kontak CSIRT, hall of fame, dan tautan policy Infraestruturas de Portugal; teks policy tidak terbaca, jadi tidak ada izin pengujian yang diklaim."
+    }
+  },
+  {
+    "id": "pt-iniav",
+    "name": "INIAV",
+    "country_code": "PT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://iniav.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "geral@iniav.pt",
+    "securitytxt_url": "https://iniav.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iniav.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Portuguese public agricultural and veterinary research institute publishing a security.txt that points to its general mailbox, geral@iniav.pt. No disclosure policy is published and no testing is authorized; report findings only.",
+      "id": "Institut riset pertanian dan veteriner publik Portugal yang menerbitkan security.txt yang mengarah ke kotak surat umumnya, geral@iniav.pt. Tidak ada kebijakan pengungkapan yang diterbitkan dan tidak ada izin pengujian; laporkan temuan saja."
+    }
+  },
+  {
+    "id": "pt-instituto-hidrografico",
+    "name": "Instituto Hidrográfico",
+    "country_code": "PT",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.hidrografico.pt/.well-known/security-policy.txt",
+    "policy_url": "https://www.hidrografico.pt/.well-known/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "security@hidrografico.pt",
+    "securitytxt_url": "https://www.hidrografico.pt/.well-known/security.txt",
+    "pgp_key_url": "https://www.hidrografico.pt/.well-known/pgp-publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "hidrografico.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Portuguese Navy hydrographic institute and state laboratory. PGP-signed responsible disclosure policy in Portuguese and English covering hidrografico.pt and subdomains; reports by email, PGP encryption offered, testing to be limited to the minimum necessary, public hall of fame with researcher consent. No safe harbor commitment is stated.",
+      "id": "Institut hidrografi Angkatan Laut Portugal dan laboratorium negara. Kebijakan pengungkapan bertanggung jawab bertanda tangan PGP dalam bahasa Portugis dan Inggris mencakup hidrografico.pt dan subdomainnya; laporan lewat email, enkripsi PGP tersedia, pengujian dibatasi seminimal mungkin, hall of fame publik dengan persetujuan peneliti. Tidak ada komitmen safe harbor yang dinyatakan."
+    }
+  },
+  {
     "id": "pt-instituto-politecnico-de-braganca",
     "name": "Instituto Politécnico de Bragança (IPB)",
     "country_code": "PT",
@@ -126,7 +513,8 @@
     "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/EBBA3870C79F83BD94EAF33CE3869A790D367A3B",
     "hall_of_fame_url": null,
     "domains": [
-      "ipb.pt"
+      "ipb.pt",
+      "unipb.pt"
     ],
     "channels": [
       "security_txt",
@@ -149,6 +537,45 @@
     "notes": {
       "en": "The Polytechnic Institute of Bragança publishes a PGP-signed RFC 9116 security.txt: report.csirt@ipb.pt for incident response and csirt@ipb.pt as general contact, with a published encryption key. No policy page or safe harbor text is included.",
       "id": "Instituto Politeknik Bragança menerbitkan security.txt RFC 9116 bertanda tangan PGP: report.csirt@ipb.pt untuk respons insiden dan csirt@ipb.pt sebagai kontak umum, dengan kunci enkripsi yang dipublikasikan. Tidak ada halaman kebijakan atau teks safe harbor."
+    }
+  },
+  {
+    "id": "pt-ips",
+    "name": "IPS",
+    "country_code": "PT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://ips.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "report@csirt.ips.pt",
+    "securitytxt_url": "https://ips.pt/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ips.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive CSIRT reporting contact via security.txt; no testing permission is stated.",
+      "id": "Kontak laporan CSIRT pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -187,6 +614,84 @@
     "notes": {
       "en": "permission first",
       "id": "izin dulu"
+    }
+  },
+  {
+    "id": "pt-lip",
+    "name": "Laboratório de Instrumentação e Física Experimental de Partículas (LIP)",
+    "country_code": "PT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://lip.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@lip.pt",
+    "securitytxt_url": "https://lip.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lip.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Portuguese particle physics laboratory with poles in Coimbra, Lisbon and Minho. Its security.txt lists security@lip.pt for reports, with Portuguese and English preferred. No policy or testing authorization is published, so this is a reporting contact only and does not permit testing.",
+      "id": "Laboratorium fisika partikel Portugal dengan polo di Coimbra, Lisboa, dan Minho. File security.txt mencantumkan security@lip.pt untuk laporan, dengan bahasa Portugis dan Inggris yang diutamakan. Tidak ada kebijakan atau izin pengujian yang diterbitkan, jadi ini hanya kontak pelaporan dan tidak mengizinkan pengujian."
+    }
+  },
+  {
+    "id": "pt-lnec",
+    "name": "LNEC",
+    "country_code": "PT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.lnec.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "lnec@lnec.pt",
+    "securitytxt_url": "https://www.lnec.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lnec.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "LNEC, based in Lisbon, publishes a security.txt listing the general mailbox lnec@lnec.pt, with Portuguese and English preferred and an expiry of 2026-12-17 in the fetched file. No policy or testing authorization is published, so this is a reporting contact only and does not permit testing.",
+      "id": "LNEC, yang berbasis di Lisboa, menerbitkan security.txt yang mencantumkan kotak surat umum lnec@lnec.pt, dengan bahasa Portugis dan Inggris yang diutamakan dan masa berlaku hingga 2026-12-17 pada file yang diambil. Tidak ada kebijakan atau izin pengujian yang diterbitkan, jadi ini hanya kontak pelaporan dan tidak mengizinkan pengujian."
     }
   },
   {
@@ -278,6 +783,46 @@
     "program_type": "active"
   },
   {
+    "id": "pt-moto",
+    "name": "Moto.pt",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://auto.moto.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "apoio@moto.pt",
+    "securitytxt_url": "https://auto.moto.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moto.pt",
+      "auto.moto.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact via security.txt; no testing permission is stated.",
+      "id": "Kontak laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pt-munic-pio-de-braga-cisic",
     "name": "Município de Braga; CISIC",
     "country_code": "PT",
@@ -356,6 +901,122 @@
     }
   },
   {
+    "id": "pt-ordem-dos-medicos",
+    "name": "Ordem dos Médicos",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://omd.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sistemas@omd.pt",
+    "securitytxt_url": "https://omd.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "omd.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Ordem dos Médicos; no testing permission is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Ordem dos Médicos; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pt-ren",
+    "name": "Redes Energéticas Nacionais (REN)",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ren.pt/pt-pt/csirt/rfc-2350",
+    "policy_url": "https://www.ren.pt/pt-pt/csirt/rfc-2350",
+    "contact_url": null,
+    "contact_email": "soc@ren.pt",
+    "securitytxt_url": "https://www.ren.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ren.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "REN Security Operations Centre RFC 2350 page gives soc@ren.pt for cybersecurity incident notification; reporting channel only, with no testing permission stated.",
+      "id": "Halaman RFC 2350 Pusat Operasi Keamanan REN mencantumkan soc@ren.pt untuk notifikasi insiden keamanan siber; hanya saluran pelaporan, tanpa izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pt-rui-carlos-goncalves",
+    "name": "Rui Carlos Gonçalves",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://rcgoncalves.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "rcgoncalves.pt@gmail.com",
+    "securitytxt_url": "https://rcgoncalves.pt/.well-known/security.txt",
+    "pgp_key_url": "https://rcgoncalves.pt/.well-known/openpgpkey/rcgoncalves.gpg",
+    "hall_of_fame_url": null,
+    "domains": [
+      "rcgoncalves.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact in the security.txt of this personal site, with a PGP key; the file expired on 2022-01-01 and no testing permission is stated.",
+      "id": "Kontak laporan keamanan pasif di security.txt situs pribadi ini, dengan kunci PGP; berkas kedaluwarsa pada 2022-01-01 dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pt-tap-air-portugal",
     "name": "TAP Air Portugal",
     "country_code": "PT",
@@ -398,6 +1059,45 @@
       "id": "Maskapai nasional Portugal. VDP diterbitkan sendiri di flytap.com untuk domain flytap.com, tapairportugal.com, tap.pt dan domain terkait. Laporan melalui email vdr@tap.pt (disarankan PGP) atau formulir tertaut. Tidak ada imbalan finansial; TAP dapat mencantumkan pelapor sebagai referensi dengan persetujuan. Tidak ada komitmen safe harbor."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "pt-tugatech",
+    "name": "TugaTech",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tugatech.com.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tugatech.com.pt",
+    "securitytxt_url": "https://tugatech.com.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tugatech.com.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for TugaTech; no testing permission is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk TugaTech; tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "pt-universidade-da-beira-interior",
@@ -477,6 +1177,45 @@
     }
   },
   {
+    "id": "pt-universidade-de-coimbra",
+    "name": "Universidade de Coimbra",
+    "country_code": "PT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uc.pt/",
+    "policy_url": "https://www.uc.pt/ucframework/",
+    "contact_url": "https://www.uc.pt/ucframework/",
+    "contact_email": null,
+    "securitytxt_url": "https://www.uc.pt/.well-known/security.txt",
+    "domains": [
+      "uc.pt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "featured_beginner": false
+  },
+  {
     "id": "pt-universidade-de-vora",
     "name": "Universidade de Évora",
     "country_code": "PT",
@@ -516,6 +1255,45 @@
     }
   },
   {
+    "id": "pt-universidade-dos-acores",
+    "name": "Universidade dos Açores",
+    "country_code": "PT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://uac.pt/",
+    "policy_url": null,
+    "contact_url": "https://uac.pt/pt-pt/suporte-informatico#contactos-e-hor-rio-de-atendimento",
+    "contact_email": null,
+    "securitytxt_url": "https://uac.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uac.pt"
+    ],
+    "channels": [
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists the IT support contact page. No testing authorization is stated.",
+      "id": "Security.txt mencantumkan halaman kontak dukungan TI. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pt-universidade-polit-cnica-da-guarda",
     "name": "Universidade Politécnica da Guarda",
     "country_code": "PT",
@@ -551,6 +1329,122 @@
     "notes": {
       "en": "CSIRT vulnerability disclosure policy with explicit safe harbor and official recommendation letters.",
       "id": "Kebijakan pengungkapan kerentanan CSIRT dengan safe harbor eksplisit dan surat rekomendasi resmi."
+    }
+  },
+  {
+    "id": "pt-universidade-politecnica-de-viseu",
+    "name": "Universidade Politécnica de Viseu",
+    "country_code": "PT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://univiseu.pt/csirt-ipv/",
+    "policy_url": "https://univiseu.pt/csirt-ipv/",
+    "contact_url": "https://univiseu.pt/csirt-ipv/",
+    "contact_email": "csirt@sc.ipv.pt",
+    "securitytxt_url": "https://univiseu.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "univiseu.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT page lists incident response contacts for the university. No testing authorization is stated.",
+      "id": "Halaman CSIRT mencantumkan kontak respons insiden universitas. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pt-universidade-portucalense",
+    "name": "Universidade Portucalense",
+    "country_code": "PT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.upt.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@upt.pt",
+    "securitytxt_url": "https://www.upt.pt/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "upt.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact via security.txt; no testing permission is stated.",
+      "id": "Kontak laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pt-virtualdata",
+    "name": "Virtualdata Unipessoal Lda",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://virtualdata.pt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "paulo.barros@virtualdata.pt",
+    "securitytxt_url": "https://virtualdata.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "virtualdata.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists an email contact. No testing authorization is stated.",
+      "id": "Security.txt mencantumkan kontak email. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
