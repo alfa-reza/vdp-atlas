@@ -735,44 +735,6 @@
     }
   },
   {
-    "id": "es-datacentermarket",
-    "name": "Data Center Market",
-    "country_code": "ES",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.datacentermarket.es/",
-    "policy_url": null,
-    "contact_url": null,
-    "contact_email": "security@ctmobi.it",
-    "securitytxt_url": "https://datacentermarket.es/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "datacentermarket.es"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists security@ctmobi.it as the security contact for the Spanish Data Center Market site. No disclosure policy was found and there is no testing permission, so this is a reporting contact only.",
-      "id": "Security.txt mencantumkan security@ctmobi.it sebagai kontak keamanan situs Data Center Market Spanyol. Tidak ditemukan kebijakan pengungkapan dan tidak ada izin pengujian, jadi ini hanya kontak pelaporan."
-    }
-  },
-  {
     "id": "es-devuego",
     "name": "DeVuego",
     "country_code": "ES",
