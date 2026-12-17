@@ -9307,7 +9307,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "parship.de"
+      "parship.de",
+      "parship.be"
     ],
     "channels": [
       "email",
