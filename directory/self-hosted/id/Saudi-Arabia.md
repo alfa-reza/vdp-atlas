@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Saudi-Arabia.md)
 
-**10 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (7)](#universitas--institusi-7)
+**10 VDP & bounty aktif** · **11 kontak pelaporan pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (7)](#universitas--institusi-7)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -31,7 +31,7 @@
 - [General Authority for Media Regulation (GAMR)](https://gmedia.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Ministry of Tourism](https://mt.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Vision 2030 (Saudi Arabia)](https://www.vision2030.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (9)
+## Perusahaan & platform (10)
 
 - [BugBounty.sa](https://bugbounty.sa/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [Five Digital Solutions](https://five.sa/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
@@ -45,6 +45,12 @@
 - [Tarabut](https://tarabut.com/sa/resources/vulnerability-disclosure-programme) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
   - Pengungkapan publik memerlukan persetujuan eksplisit dari Tarabut, bahkan setelah kerentanan diperbaiki.
 - [Zid](https://bounty.zid.sa/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [Rekaz](https://rekaz.io/home/en/vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Universitas & institusi (7)
 
 - [Taibah University](https://www.taibahu.edu.sa/information-security-alert) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)

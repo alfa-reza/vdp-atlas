@@ -2,13 +2,14 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/South-Korea.md)
 
-**7 active VDPs/bounties** · **4 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (4)](#universities--institutions-4)
+**8 active VDPs/bounties** · **4 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (4)](#universities--institutions-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
 - <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
 - <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
 - <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
 - <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
@@ -20,7 +21,7 @@
 
 - [KISA programs](http://www.kisa.or.kr/1020901) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - citizens only
-## Companies & platforms (6)
+## Companies & platforms (7)
 
 - [LG U+ Bug Bounty](https://bugbounty.lguplus.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - Bounty payouts may be limited for residents of some jurisdictions under applicable law; the HackerOne route is by private invitation, while the KISA portal is public.
@@ -29,6 +30,7 @@
 - [Naver Whale](http://bugbounty.whale.naver.com) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Samsung](https://securityreport.samsung.com)
 - [Samsung SmartTV](https://samsungtvbounty.com/reportVulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [WIZnet](https://wiznet.io/security) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 ### Passive reporting channels (1)
 
 > [!WARNING]

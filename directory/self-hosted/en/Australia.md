@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Australia.md)
 
-**39 active VDPs/bounties** · **23 passive reporting channels** · [National government (6)](#national-government-6) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (34)](#companies--platforms-34) · [Universities & institutions (6)](#universities--institutions-6)
+**40 active VDPs/bounties** · **23 passive reporting channels** · [National government (6)](#national-government-6) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (35)](#companies--platforms-35) · [Universities & institutions (6)](#universities--institutions-6)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -58,9 +58,10 @@
 
 - [City of Bendigo (Greater Bendigo City Council)](https://www.bendigo.vic.gov.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Lake Macquarie City Council](https://security.lakemac.com.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (34)
+## Companies & platforms (35)
 
 - [Airwallex](https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules)
+- [Alcova](https://alcova.ai/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Ausgrid](https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program)
 - [Aussie Broadband](https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Australia Post](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">

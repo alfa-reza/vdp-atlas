@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Saudi-Arabia.md)
 
-**10 active VDPs/bounties** · **10 passive reporting channels** · [National government (4)](#national-government-4) · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (7)](#universities--institutions-7)
+**10 active VDPs/bounties** · **11 passive reporting channels** · [National government (4)](#national-government-4) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (7)](#universities--institutions-7)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -31,7 +31,7 @@
 - [General Authority for Media Regulation (GAMR)](https://gmedia.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Ministry of Tourism](https://mt.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Vision 2030 (Saudi Arabia)](https://www.vision2030.gov.sa/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (9)
+## Companies & platforms (10)
 
 - [BugBounty.sa](https://bugbounty.sa/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Five Digital Solutions](https://five.sa/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
@@ -45,6 +45,12 @@
 - [Tarabut](https://tarabut.com/sa/resources/vulnerability-disclosure-programme) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - Public disclosure requires explicit consent from Tarabut, even after a vulnerability is resolved.
 - [Zid](https://bounty.zid.sa/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [Rekaz](https://rekaz.io/home/en/vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (7)
 
 - [Taibah University](https://www.taibahu.edu.sa/information-security-alert) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)

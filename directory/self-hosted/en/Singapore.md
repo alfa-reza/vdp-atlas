@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Singapore.md)
 
-**7 active VDPs/bounties** · **9 passive reporting channels** · [National government (4)](#national-government-4) · [Companies & platforms (12)](#companies--platforms-12)
+**7 active VDPs/bounties** · **10 passive reporting channels** · [National government (4)](#national-government-4) · [Companies & platforms (13)](#companies--platforms-13)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -30,7 +30,7 @@
 - [Maritime and Port Authority of Singapore - OCEANS-X Report Vulnerability](https://oceans-x.mpa.gov.sg/report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [SingCERT (Cyber Security Agency of Singapore) Responsible Vulnerability Disclosure](https://www.csa.gov.sg/resources/singcert/csa-as-a-cve-numbering-authority--cna-) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
   - Report to the system owner first; SingCERT coordinates only when the owner cannot be reached. Obtain the owner's permission before testing where possible.
-## Companies & platforms (12)
+## Companies & platforms (13)
 
 - [Aztech](https://kylaconnect.com/vulnerability-disclosure-policy/)
 - [DBS Bank](https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp)
@@ -39,12 +39,13 @@
 - [Payboy](https://payboy.biz/security)
 - [RedStorm](https://www.redstorm.io/researcher/programs/rswebapppltf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Zinc](https://www.zinc.sg/disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
-### Passive reporting channels (5)
+### Passive reporting channels (6)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [Changi Airport Group](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [GetBlock](https://getblock.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [M1 Vulnerability Disclosure Policy](https://www.m1.com.sg/report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [NTUC Enterprise](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Trust Bank Vulnerability Disclosure Policy](https://trustbank.sg/vulnerability-disclosure-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)

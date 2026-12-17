@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/New-Zealand.md)
 
-**13 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (14)](#perusahaan--platform-14)
+**15 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (16)](#perusahaan--platform-16)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -40,12 +40,14 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [Bay of Plenty Regional Council](https://www.boprc.govt.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (14)
+## Perusahaan & platform (16)
 
 - [.nz Registry](https://internetnz.nz/report-a-vulnerability/)
 - [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Air New Zealand](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [ASB Bank Responsible Disclosure Programme](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
+- [CISO360AI](https://ciso360.ai/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [ISO Mate](https://isomate.io/en/security-hall-of-fame-2/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [loans.cashconverters.co.nz](https://loans.cashconverters.co.nz/.well-known/security.txt)
 - [movieXchange](https://moviexchange.com/responsible-disclosure-policy/)
 - [Sky TV](https://help.sky.co.nz/s/coordinated-vulnerability)

@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Taiwan.md)
 
-**9 active VDPs/bounties** · **7 passive reporting channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (1)](#universities--institutions-1)
+**9 active VDPs/bounties** · **8 passive reporting channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (1)](#universities--institutions-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -38,7 +38,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [Taipei City Government Cybersecurity Center (臺北市政府資訊局資通安全中心)](https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (10)
+## Companies & platforms (11)
 
 - [ASUS PSIRT](https://www.asus.com/security-advisory) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [AUO Display Plus](https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -47,12 +47,13 @@
 - [LILIN PSIRT](https://meritlilin.com/en/security)
 - [MediaTek Product Security](https://corp.mediatek.com/product-security-bulletin/January-2026) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Synology](https://www.synology.com/de-de/security/bounty_program#scope_and_reward) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-### Passive reporting channels (3)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [D-Link Security](http://securityadvisories.dlink.com/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> (passive)
+- [SUPER 8 Studio](https://no8.io/zh-tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [ZyTemp / Radiant Innovation](https://www.zytemp.com/support/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Zyxel PSIRT](https://www.zyxel.com/global/en/support/security-psirt-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (1)

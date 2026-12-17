@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Turkey.md)
 
-**8 active VDPs/bounties** · **5 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (10)](#companies--platforms-10)
+**10 active VDPs/bounties** · **5 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (12)](#companies--platforms-12)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -38,10 +38,12 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [İstanbul Büyükşehir Belediyesi (İBB)](https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (10)
+## Companies & platforms (12)
 
 - [Akçansa](https://www.akcansa.com.tr/security-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Appcircle](https://appcircle.io/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Bildirim.io](https://bildirim.io/en/guvenlik) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Brandefense](https://brandefense.io/responsible-disclosure/)
 - [BtcTurk](https://www.btcturk.com/odul-avciligi) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [DenizBank](https://www.denizbank.com/hakkimizda/guvenlik-bildirimi) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [EMKO Elektronik](https://www.emkoelektronik.com.tr/kurumsal/politikalarimiz/zafiyet-bildirim-proseduru) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)

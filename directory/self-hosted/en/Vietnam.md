@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Vietnam.md)
 
-**5 active VDPs/bounties** · **7 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (8)](#companies--platforms-8)
+**5 active VDPs/bounties** · **8 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (9)](#companies--platforms-9)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -36,7 +36,7 @@
 
 - [Ha Tinh Province cyber security incident hotline (Công an tỉnh Hà Tĩnh)](https://hatinh.gov.vn/vi/chuyen-muc/duong-day-nong-tiep-nhan-su-co-man) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Hung Yen Province](https://hungyen.gov.vn/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (8)
+## Companies & platforms (9)
 
 - [AgileTech](https://agiletech.vn/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [CTC Smart Tech](https://smarttechctc.io/vulnerability)
@@ -44,12 +44,13 @@
   - Only High or Critical severity reports (CVSS 7.0 or above) are accepted.
 - [VNG Security Response Center / Zalo](https://vsrc.vng.com.vn/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Z-SOFT](https://z-soft.com.vn/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
-### Passive reporting channels (3)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [Be Group](https://be.com.vn/en/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [BitcoinVN](https://support.bitcoinvn.io/help/en-us/3-general/6-responsible-vulnerability-disclosure-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [FPT Software](https://fptsoftware.com/en/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [NST Group (National Security Technology JSC)](https://nstgroup.vn/en/support/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 

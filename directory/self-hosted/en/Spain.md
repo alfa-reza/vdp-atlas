@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Spain.md)
 
-**7 active VDPs/bounties** · **35 passive reporting channels** · [National government (4)](#national-government-4) · [Subnational governments (15)](#subnational-governments-15) · [Companies & platforms (19)](#companies--platforms-19) · [Universities & institutions (4)](#universities--institutions-4)
+**8 active VDPs/bounties** · **37 passive reporting channels** · [National government (4)](#national-government-4) · [Subnational governments (15)](#subnational-governments-15) · [Companies & platforms (22)](#companies--platforms-22) · [Universities & institutions (4)](#universities--institutions-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -53,11 +53,13 @@
 - [Illes Balears - IB Digital / Consell de Mallorca](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Navarra Cybersecurity Center (NavCC)](https://www.navcc.es) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Talaia / CSIRT-CV](https://talaia.gva.es/es/contacte-csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (19)
+## Companies & platforms (22)
 
 - [Arsys](https://www.arsys.es/it-security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Athento](https://athento.zendesk.com/hc/es/articles/360010484720)
-### Passive reporting channels (17)
+- [Plexicus](https://www.plexicus.ai/legal/vulnerability-disclosure/) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
+  - Staging may be tested only with prior written permission from security@plexicus.ai; production is never authorised for testing. Self-installed copies may be tested.
+### Passive reporting channels (19)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -67,6 +69,7 @@
 - [CatalunyaPress](https://www.catalunyapress.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Crazy Time Casino España](https://www.crazytime.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [DeVuego](https://devuego.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Flanks](https://flanks.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [IM Médico (Publimas Digital)](https://www.immedicohospitalario.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [LALIGA](https://www.laliga.com/informacion-legal/laliga-cvd) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Objetivo Castilla-La Mancha](https://objetivocastillalamancha.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
@@ -78,6 +81,7 @@
 - [Vademecum](https://www.vademecum.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Vila Viniteca](https://vilaviniteca.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [WerStreamt.es](https://www.werstreamt.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Xygeni](https://xygeni.io/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Última Hora](https://www.ultimahora.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (4)
 

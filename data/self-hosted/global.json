@@ -4481,6 +4481,47 @@
     }
   },
   {
+    "id": "global-buzzfeed",
+    "name": "BuzzFeed",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.huffpost.com/",
+    "policy_url": null,
+    "contact_url": "https://www.buzzfeed.com/bug-bounty-program",
+    "contact_email": null,
+    "securitytxt_url": "https://www.huffpost.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "huffingtonpost.in",
+      "huffpost.com",
+      "buzzfeed.com",
+      "huffingtonpost.jp"
+    ],
+    "channels": [
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel: huffingtonpost.in redirects to HuffPost, whose security.txt points to the BuzzFeed bug bounty program page. The program page was not in the evidence, so no testing authorization is stated here.",
+      "id": "Saluran laporan keamanan pasif: huffingtonpost.in mengalihkan ke HuffPost, yang security.txt-nya mengarah ke halaman program bug bounty BuzzFeed. Halaman program tidak ada dalam evidence, jadi tidak ada izin pengujian yang dinyatakan di sini."
+    }
+  },
+  {
     "id": "global-bynder",
     "name": "Bynder",
     "country_code": "GLOBAL",
@@ -11046,7 +11087,8 @@
       "expedia.com.br",
       "expedia.es",
       "homeaway.es",
-      "expedia.it"
+      "expedia.it",
+      "expedia.co.in"
     ],
     "channels": [
       "email",
@@ -13631,7 +13673,8 @@
       "group.renault.com",
       "dacia.es",
       "renault.es",
-      "dacia.ro"
+      "dacia.ro",
+      "renault.co.in"
     ],
     "channels": [
       "email"
@@ -15818,6 +15861,47 @@
     "notes": {
       "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-intel",
+    "name": "Intel",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.intel.com/content/www/us/en/security-center/vulnerability-handling-guidelines.html",
+    "policy_url": "https://www.intel.com/content/www/us/en/security-center/vulnerability-handling-guidelines.html",
+    "contact_url": null,
+    "contact_email": "secure@intel.com",
+    "securitytxt_url": "https://www.intel.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html",
+    "hall_of_fame_url": null,
+    "domains": [
+      "intel.in",
+      "intel.com",
+      "intel.ru"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Intel publishes its own vulnerability handling guidelines and a structured disclosure program for researchers; the policy routes report submission through the Intigriti platform and promises acknowledgement of reporters on request. Check the official policy for current scope and eligibility before any testing.",
+      "id": "Intel menerbitkan pedoman penanganan kerentanannya sendiri dan program pengungkapan terstruktur untuk peneliti; kebijakannya mengarahkan pengiriman laporan melalui platform Intigriti dan menjanjikan pengakuan bagi pelapor atas permintaan. Periksa kebijakan resmi untuk cakupan dan kelayakan terkini sebelum pengujian apa pun."
     }
   },
   {
@@ -18747,7 +18831,9 @@
       "flashscore.fi",
       "flashscore.com.br",
       "flashscore.es",
-      "flashscore.ro"
+      "flashscore.ro",
+      "flashscore.in",
+      "livescore.in"
     ],
     "channels": [
       "form"
@@ -26107,7 +26193,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "pg.com"
+      "pg.com",
+      "gillette.co.in"
     ],
     "channels": [
       "email",
@@ -33567,6 +33654,44 @@
     }
   },
   {
+    "id": "global-telcoin",
+    "name": "Telcoin",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://telco.in/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@telco.in",
+    "securitytxt_url": "https://www.telco.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "telco.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global digital banking and remittance company. Only a security.txt contact is published. No testing permission is stated; report findings only.",
+      "id": "Perusahaan perbankan digital dan remitansi global. Hanya kontak security.txt yang terpublikasi. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja."
+    }
+  },
+  {
     "id": "global-telef-nica",
     "name": "Telefónica",
     "country_code": "GLOBAL",
@@ -38787,7 +38912,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.zoho.com"
+      "bugbounty.zoho.com",
+      "arattai.in",
+      "zoho.in"
     ],
     "channels": [
       "form"

@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Japan.md)
 
-**4 active VDPs/bounties** · **50 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (42)](#subnational-governments-42) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (5)](#universities--institutions-5)
+**4 active VDPs/bounties** · **51 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (42)](#subnational-governments-42) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (5)](#universities--institutions-5)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -76,18 +76,19 @@
 - [Urasoe City CSIRT](https://www.city.urasoe.lg.jp/doc/2025071500097) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Yatsushiro City CSIRT](https://www.city.yatsushiro.lg.jp/kiji00320449/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Yokosuka City CSIRT](https://www.city.yokosuka.kanagawa.jp/0835/security/poc.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (5)
+## Companies & platforms (6)
 
 - [Mercari Vulnerability Disclosure](https://about.mercari.com/en/security/vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Panasonic](https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html)
 - [The Pokémon Company](https://www.pokemon.com/us/vulnerability-disclosure-program/)
-### Passive reporting channels (2)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [SoftBank CSIRT Vulnerability Reporting](https://www.softbank.jp/corp/aboutus/governance/security/cooperation/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Tokyo Kyosai](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [WOVN](https://wovn.io/security/#vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (5)
 
 ### Passive reporting channels (5)
