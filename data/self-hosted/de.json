@@ -1761,7 +1761,11 @@
     "domains": [
       "makro.cz",
       "metroag.de",
-      "makro.es"
+      "makro.es",
+      "metro.ro",
+      "metro.hu",
+      "metro.sk",
+      "makro.pt"
     ],
     "channels": [
       "portal"

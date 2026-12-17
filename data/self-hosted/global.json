@@ -2557,7 +2557,9 @@
       "bdo.cz",
       "bdo.dk",
       "bdo.es",
-      "bdo.it"
+      "bdo.it",
+      "bdo.in",
+      "bdo.hu"
     ],
     "channels": [
       "email",
@@ -24959,7 +24961,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "essox.cz",
-      "societegenerale.com"
+      "societegenerale.com",
+      "brd.ro"
     ],
     "channels": [
       "email",

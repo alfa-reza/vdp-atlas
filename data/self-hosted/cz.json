@@ -570,7 +570,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "biano.cz"
+      "biano.cz",
+      "biano.sk"
     ],
     "channels": [
       "email",
@@ -1509,7 +1510,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "donio.cz"
+      "donio.cz",
+      "donio.sk"
     ],
     "channels": [
       "email",
@@ -1820,7 +1822,8 @@
     "pgp_key_url": "https://security.etnetera.cz/keys/security.etnetera-pubkey.asc",
     "hall_of_fame_url": null,
     "domains": [
-      "etnetera.cz"
+      "etnetera.cz",
+      "bux.sk"
     ],
     "channels": [
       "email",
@@ -2016,7 +2019,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "footshop.cz",
-      "queens.cz"
+      "queens.cz",
+      "footshop.sk"
     ],
     "channels": [
       "email",
@@ -2178,7 +2182,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "glami.cz"
+      "glami.cz",
+      "glami.ro",
+      "glami.sk"
     ],
     "channels": [
       "email",
@@ -2334,7 +2340,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "herni-kupony.cz"
+      "herni-kupony.cz",
+      "herne-kupony.sk"
     ],
     "channels": [
       "email",
@@ -2411,7 +2418,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "ifortuna.cz"
+      "ifortuna.cz",
+      "ifortuna.sk"
     ],
     "channels": [
       "email",
@@ -4653,7 +4661,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "pilulka.cz"
+      "pilulka.cz",
+      "pilulka.sk"
     ],
     "channels": [
       "email",
@@ -5020,7 +5029,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "rohlik.cz"
+      "rohlik.cz",
+      "sezamo.ro",
+      "kifli.hu"
     ],
     "channels": [
       "email",
@@ -5539,7 +5550,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "synottip.cz"
+      "synottip.cz",
+      "synottip.sk"
     ],
     "channels": [
       "email",
@@ -6245,7 +6257,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "webareal.cz"
+      "webareal.cz",
+      "webareal.sk"
     ],
     "channels": [
       "email",
@@ -6517,7 +6530,9 @@
       "inpage.cz",
       "regzone.cz",
       "zoner.com",
-      "zonercloud.cz"
+      "zonercloud.cz",
+      "slovaknet.sk",
+      "zonercloud.sk"
     ],
     "channels": [
       "email",
