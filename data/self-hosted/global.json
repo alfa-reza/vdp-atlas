@@ -603,6 +603,48 @@
     }
   },
   {
+    "id": "global-adevinta",
+    "name": "Adevinta",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://adevinta.com/security-vulnerability/",
+    "policy_url": "https://adevinta.com/security-vulnerability/",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure+marktplaats@adevinta.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "marktplaats.nl",
+      "adevinta.com",
+      "fotocasa.es",
+      "automobile.it",
+      "subito.it"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Adevinta will not initiate legal action against security researchers for assessing vulnerabilities as long as they adhere to this policy",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports under stated rules via email, portal.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, portal."
+    }
+  },
+  {
     "id": "global-adobe",
     "name": "Adobe",
     "country_code": "GLOBAL",
@@ -7462,6 +7504,45 @@
     }
   },
   {
+    "id": "global-easyfairs",
+    "name": "Easyfairs",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.evenementenhal.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@easyfairs.com",
+    "securitytxt_url": "https://www.evenementenhal.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.easyfairs.com/Easyfairs_pub.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "evenementenhal.nl",
+      "easyfairs.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-ebay",
     "name": "eBay",
     "country_code": "GLOBAL",
@@ -11306,6 +11387,45 @@
     "notes": {
       "en": "HQ: United States. Hiver is a customer support SaaS platform with a vulnerability disclosure policy.",
       "id": "Hiver adalah platform SaaS layanan pelanggan dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "global-holland-and-barrett",
+    "name": "Holland & Barrett",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vdp.hollandandbarrett.com/",
+    "policy_url": "https://vdp.hollandandbarrett.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.hollandandbarrett.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hollandandbarrett.nl",
+      "hollandandbarrett.com"
+    ],
+    "channels": [
+      "security_txt",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure programme welcomes security research within scope; submissions go through a portal form.",
+      "id": "Program responsible disclosure menyambut penelitian keamanan dalam ruang lingkup; laporan dikirim melalui formulir portal."
     }
   },
   {
