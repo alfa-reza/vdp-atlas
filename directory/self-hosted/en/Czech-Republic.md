@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Czech-Republic.md)
 
-**9 active VDPs/bounties** · **11 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (4)](#universities--institutions-4)
+**10 active VDPs/bounties** · **11 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (14)](#companies--platforms-14) · [Universities & institutions (4)](#universities--institutions-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -37,12 +37,13 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [Statutární město Brno](https://www.brno.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (13)
+## Companies & platforms (14)
 
 - [Active24](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD)
 - [CSFD](https://www.csfd.cz/vyvojari/)
 - [Kiwi.com](https://www.kiwi.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [MONETA Money Bank](https://www.moneta.cz/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Notino](https://www.notino.com/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Raiffeisenbank a.s. (Czech Republic)](https://www.rb.cz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - Testing is limited to the bank's own mobile applications and their APIs; third-party and cloud systems are out of scope.
 - [Seznam.cz](https://www.seznam.cz/.well-known/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
