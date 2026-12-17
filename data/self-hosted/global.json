@@ -3128,7 +3128,9 @@
     "domains": [
       "brainly.pl",
       "brainly.com",
-      "brainly.com.br"
+      "brainly.com.br",
+      "brainly.ro",
+      "brainly.in"
     ],
     "channels": [
       "form"
@@ -19233,7 +19235,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "payu.pl"
+      "payu.pl",
+      "payu.ro"
     ],
     "channels": [
       "form"

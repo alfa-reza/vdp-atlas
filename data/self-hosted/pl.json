@@ -680,7 +680,8 @@
     "pgp_key_url": "https://www.esky.com/.well-known/publickey.txt",
     "hall_of_fame_url": "https://www.esky.com/.well-known/hall-of-fame.txt",
     "domains": [
-      "esky.pl"
+      "esky.pl",
+      "esky.ro"
     ],
     "channels": [
       "email",
