@@ -10,12 +10,12 @@
 |---|---:|---:|
 | [Afrika Selatan](South-Africa.md) | 15 | 10 |
 | [Aljazair](Algeria.md) | 1 | 5 |
-| [Amerika Serikat](United-States.md) | 325 | 72 |
+| [Amerika Serikat](United-States.md) | 325 | 73 |
 | [Andorra](Andorra.md) | 1 | 1 |
 | [Arab Saudi](Saudi-Arabia.md) | 10 | 10 |
 | [Argentina](Argentina.md) | 6 | 16 |
 | [Australia](Australia.md) | 39 | 23 |
-| [Austria](Austria.md) | 7 | 11 |
+| [Austria](Austria.md) | 7 | 12 |
 | [Azerbaijan](Azerbaijan.md) | 3 | 3 |
 | [Bahamas](Bahamas.md) | 1 | 1 |
 | [Bahrain](Bahrain.md) | 2 | 1 |
@@ -48,7 +48,7 @@
 | [Italia](Italy.md) | 11 | 23 |
 | [Jamaica](Jamaica.md) | 2 | 3 |
 | [Jepang](Japan.md) | 4 | 50 |
-| [Jerman](Germany.md) | 52 | 35 |
+| [Jerman](Germany.md) | 66 | 314 |
 | [Kamboja](Cambodia.md) | 1 | 1 |
 | [Kanada](Canada.md) | 19 | 8 |
 | [Kazakhstan](Kazakhstan.md) | 4 | 4 |
@@ -103,7 +103,7 @@
 | [Sudan](Sudan.md) | 1 | 4 |
 | [Suriah](Syria.md) | 1 | 1 |
 | [Swedia](Sweden.md) | 22 | 189 |
-| [Swiss](Switzerland.md) | 19 | 15 |
+| [Swiss](Switzerland.md) | 20 | 15 |
 | [Taiwan](Taiwan.md) | 9 | 7 |
 | [Tanzania](Tanzania.md) | 1 | 3 |
 | [Thailand](Thailand.md) | 4 | 17 |

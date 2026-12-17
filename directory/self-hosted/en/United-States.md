@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-States.md)
 
-**325 active VDPs/bounties** · **72 passive reporting channels** · [National government (74)](#national-government-74) · [Subnational governments (106)](#subnational-governments-106) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**325 active VDPs/bounties** · **73 passive reporting channels** · [National government (74)](#national-government-74) · [Subnational governments (106)](#subnational-governments-106) · [Companies & platforms (194)](#companies--platforms-194) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -213,7 +213,7 @@
 - [Washington Technology Solutions (WaTech) Office of Cybersecurity](https://watech.wa.gov/ocs-state-agency-resources) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Wisconsin Lottery](https://wilottery.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Zero Waste Sonoma](https://zerowastesonoma.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (193)
+## Companies & platforms (194)
 
 - [4leggedIT](https://www.4leggedit.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Abbott](https://www.cybersecurity.abbott/home/coordinated-disclosure-program.html)
@@ -406,11 +406,12 @@
 - [Western Digital](https://www.westerndigital.com/support/product-security/vulnerability-disclosure-policy)
 - [Xerox](https://www.xerox.com/perl-bin/formeng.pl?form=product_security_information_request_7285)
 - [Zelle](https://www.zelle.com/security)
-### Passive reporting channels (2)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [Capterra](https://www.capterra.com.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [CAVA](https://cava.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [ElementK12](https://www.elementk12.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (23)

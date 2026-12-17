@@ -12,7 +12,7 @@
 | [Andorra](Andorra.md) | 1 | 1 |
 | [Argentina](Argentina.md) | 6 | 16 |
 | [Australia](Australia.md) | 39 | 23 |
-| [Austria](Austria.md) | 7 | 11 |
+| [Austria](Austria.md) | 7 | 12 |
 | [Azerbaijan](Azerbaijan.md) | 3 | 3 |
 | [Bahamas](Bahamas.md) | 1 | 1 |
 | [Bahrain](Bahrain.md) | 2 | 1 |
@@ -41,7 +41,7 @@
 | [Finland](Finland.md) | 5 | 11 |
 | [France](France.md) | 13 | 31 |
 | [Georgia](Georgia.md) | 3 | 3 |
-| [Germany](Germany.md) | 52 | 35 |
+| [Germany](Germany.md) | 66 | 314 |
 | [Greece](Greece.md) | 1 | 4 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hungary](Hungary.md) | 1 | 1 |
@@ -103,7 +103,7 @@
 | [Sri Lanka](Sri-Lanka.md) | 9 | 10 |
 | [Sudan](Sudan.md) | 1 | 4 |
 | [Sweden](Sweden.md) | 22 | 189 |
-| [Switzerland](Switzerland.md) | 19 | 15 |
+| [Switzerland](Switzerland.md) | 20 | 15 |
 | [Syria](Syria.md) | 1 | 1 |
 | [Taiwan](Taiwan.md) | 9 | 7 |
 | [Tanzania](Tanzania.md) | 1 | 3 |
@@ -113,7 +113,7 @@
 | [Ukraine](Ukraine.md) | 4 | 1 |
 | [United Arab Emirates](United-Arab-Emirates.md) | 12 | 5 |
 | [United Kingdom](United-Kingdom.md) | 93 | 40 |
-| [United States](United-States.md) | 325 | 72 |
+| [United States](United-States.md) | 325 | 73 |
 | [Uruguay](Uruguay.md) | 4 | 3 |
 | [Uzbekistan](Uzbekistan.md) | 6 | 6 |
 | [Vietnam](Vietnam.md) | 5 | 7 |

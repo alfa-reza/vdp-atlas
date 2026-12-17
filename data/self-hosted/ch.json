@@ -648,6 +648,45 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "ch-galaxus",
+    "name": "Galaxus",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.galaxus.ch/security",
+    "policy_url": "https://www.galaxus.ch/security",
+    "contact_url": null,
+    "contact_email": "vulnerability@galaxus.ch",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "galaxus.de",
+      "galaxus.ch"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We at Galaxus consider security research and vulnerability disclosure activities conducted consistent with this policy to be 'authorized' conduct under the CFAA and other applicable computer crime laws.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "ch-kanton-freiburg-securitytxt",
     "name": "Kanton Freiburg / Canton de Fribourg",
     "country_code": "CH",
