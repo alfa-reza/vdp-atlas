@@ -8891,7 +8891,8 @@
     "pgp_key_url": "https://responsible-disclosure.security.flix.tech/pgp.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "global.flixbus.com"
+      "global.flixbus.com",
+      "flixbus.ro"
     ],
     "channels": [
       "email"
@@ -10510,7 +10511,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "group.renault.com"
+      "group.renault.com",
+      "dacia.ro"
     ],
     "channels": [
       "email"
@@ -14448,7 +14450,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.livesport.eu"
+      "bugbounty.livesport.eu",
+      "flashscore.ro"
     ],
     "channels": [
       "form"
