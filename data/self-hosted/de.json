@@ -1410,7 +1410,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "hornbach.se",
-      "hornbach.com"
+      "hornbach.com",
+      "hornbach.at"
     ],
     "channels": [
       "email",
@@ -2336,7 +2337,8 @@
       "spreadshirt.se",
       "spreadshirt.net",
       "spreadshirt.com",
-      "spreadshirt.no"
+      "spreadshirt.no",
+      "spreadshirt.at"
     ],
     "channels": [
       "email",
