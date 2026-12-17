@@ -931,7 +931,13 @@
       "vlt.se",
       "vn.se",
       "ystadsallehanda.se",
-      "idenyt.dk"
+      "idenyt.dk",
+      "bbl.fi",
+      "hbl.fi",
+      "historianet.fi",
+      "osterbottenstidning.fi",
+      "vasabladet.fi",
+      "vastranyland.fi"
     ],
     "channels": [
       "email",
@@ -1288,7 +1294,8 @@
       "dustinhome.se",
       "dustin.com",
       "dustin.dk",
-      "dustinhome.dk"
+      "dustinhome.dk",
+      "dustin.fi"
     ],
     "channels": [
       "email",
@@ -1597,7 +1604,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "forex.se"
+      "forex.se",
+      "forex.fi"
     ],
     "channels": [
       "email",
@@ -5855,7 +5863,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "advisa.se",
-      "samblagroup.com"
+      "samblagroup.com",
+      "omalaina.fi"
     ],
     "channels": [
       "email"
@@ -6713,7 +6722,8 @@
     "domains": [
       "strawberry.se",
       "nordicchoicehotels.se",
-      "strawberry.dk"
+      "strawberry.dk",
+      "strawberry.fi"
     ],
     "channels": [
       "email",
@@ -7654,7 +7664,10 @@
     "domains": [
       "tv4.se",
       "cmore.se",
-      "tv4play.se"
+      "tv4play.se",
+      "cmore.fi",
+      "katsomo.fi",
+      "mtv.fi"
     ],
     "channels": [
       "email",

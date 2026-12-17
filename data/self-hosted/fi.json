@@ -89,7 +89,8 @@
     "hall_of_fame_url": "https://fortum.com/.well-known/hall-of-fame.txt",
     "domains": [
       "fortum.se",
-      "fortum.com"
+      "fortum.com",
+      "fortum.fi"
     ],
     "channels": [
       "email",
@@ -206,7 +207,13 @@
     "domains": [
       "k-rauta.se",
       "k-bygg.se",
-      "kesko.fi"
+      "kesko.fi",
+      "intersport.fi",
+      "k-auto.fi",
+      "k-citymarket.fi",
+      "k-rauta.fi",
+      "k-ruoka.fi",
+      "onninen.fi"
     ],
     "channels": [
       "email",

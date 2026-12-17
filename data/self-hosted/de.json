@@ -917,7 +917,8 @@
     "domains": [
       "eventim.se",
       "eventim.de",
-      "billetlugen.dk"
+      "billetlugen.dk",
+      "lippu.fi"
     ],
     "channels": [
       "email",
@@ -1695,7 +1696,8 @@
     "domains": [
       "lidl.se",
       "lidl.com",
-      "lidl.dk"
+      "lidl.dk",
+      "lidl.fi"
     ],
     "channels": [
       "email",
@@ -2342,7 +2344,8 @@
       "spreadshirt.com",
       "spreadshirt.no",
       "spreadshirt.at",
-      "spreadshirt.dk"
+      "spreadshirt.dk",
+      "spreadshirt.fi"
     ],
     "channels": [
       "email",
