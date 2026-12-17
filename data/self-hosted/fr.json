@@ -1,5 +1,43 @@
 [
   {
+    "id": "fr-adam-et-eve",
+    "name": "Adam et Eve",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.adameteve.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "privacy@eqom.com",
+    "securitytxt_url": "https://www.adameteve.fr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "adameteve.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Brand-specific security.txt invites reports of found issues to the EQOM group contacts; separate brand from Pabo and EasyToys. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt khusus brand ini mengundang laporan temuan masalah ke kontak grup EQOM; brand terpisah dari Pabo dan EasyToys. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-aegirex",
     "name": "Aegirex",
     "country_code": "FR",
@@ -34,6 +72,85 @@
     "notes": {
       "en": "public HoF (no names yet); AGPL; audit locally",
       "id": "HoF publik (belum ada nama); AGPL; audit lokal"
+    }
+  },
+  {
+    "id": "fr-ag2r-la-mondiale",
+    "name": "AG2R LA MONDIALE",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ag2rlamondiale.fr/",
+    "policy_url": null,
+    "contact_url": "https://www.ag2rlamondiale.fr/rfc2350-cert-ag2r-la-mondiale",
+    "contact_email": "cert@ag2rlamondiale.fr",
+    "securitytxt_url": "https://www.aidonslesnotres.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ag2rlamondiale.fr"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT contact published in security.txt with an RFC 2350 acknowledgments link. Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak CERT diterbitkan di security.txt dengan tautan acknowledgments RFC 2350. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-agefi",
+    "name": "L'Agefi",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.agefi.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@beymedias.fr",
+    "securitytxt_url": "https://www.agefi.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "agefi.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact at publisher Bey Medias published in security.txt. Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak keamanan di penerbit Bey Medias diterbitkan di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -115,6 +232,43 @@
     }
   },
   {
+    "id": "fr-alternative-sante",
+    "name": "Alternative Santé",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.alternativesante.fr/",
+    "policy_url": null,
+    "contact_url": "https://vdp.editions-biosante.com",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alternativesante.fr"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Publication of BioSanté Éditions; candidate contact is the publisher group VDP portal and the homepage is live, while the security.txt fetch returned 500. Reporting contact only; no testing authorization is stated.",
+      "id": "Publikasi BioSanté Éditions; kontak kandidat adalah portal VDP grup penerbit dan homepage aktif, sedangkan fetch security.txt menghasilkan 500. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-alwaysdata",
     "name": "alwaysdata",
     "country_code": "FR",
@@ -150,6 +304,44 @@
     "notes": {
       "en": "Bug bounty program documented in the help centre; reporting via the security site.",
       "id": "Program bug bounty terdokumentasi di pusat bantuan; pelaporan melalui situs keamanan."
+    }
+  },
+  {
+    "id": "fr-annuaire-mairie",
+    "name": "Annuaire Mairie",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.annuaire-mairie.fr/",
+    "policy_url": null,
+    "contact_url": "https://www.annuaire-mairie.fr/contact.html",
+    "contact_email": null,
+    "securitytxt_url": "https://www.annuaire-mairie.fr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "annuaire-mairie.fr"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt verified via gap evidence points reports to the site contact form. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt terverifikasi lewat evidence gap mengarahkan laporan ke formulir kontak situs. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -191,6 +383,45 @@
     }
   },
   {
+    "id": "fr-auchan",
+    "name": "Auchan",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.auchan.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersecurity@auchan.com",
+    "securitytxt_url": "https://www.auchan.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "auchan.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt verified via gap evidence gives a cybersecurity contact email. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak cybersecurity. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-breizh-cyber",
     "name": "Breizh Cyber",
     "country_code": "FR",
@@ -225,6 +456,122 @@
     "notes": {
       "en": "no recognition promised; Brittany territorial CSIRT whose RFC 2350 lists external attack-surface vulnerability scanning; the most explicit alerting culture in metropolitan France; contact@breizhcyber.bzh; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Bretagne yang RFC 2350-nya mencantumkan pemindaian kerentanan permukaan serangan eksternal; budaya alerting paling eksplisit di Prancis métropole; contact@breizhcyber.bzh; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-brgm",
+    "name": "BRGM",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.brgm.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "incident-ssi@brgm.fr",
+    "securitytxt_url": "https://www.brgm.fr/.well-known/security.txt",
+    "pgp_key_url": "https://www.brgm.fr/.well-known/incident-ssi_pgpkey.txt",
+    "hall_of_fame_url": "https://www.brgm.fr/.well-known/hall-of-fame.txt",
+    "domains": [
+      "brgm.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PGP-signed security.txt verified via gap evidence gives an incident contact, PGP key and acknowledgments page. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt bertanda tangan PGP terverifikasi lewat evidence gap memberi kontak insiden, kunci PGP dan halaman acknowledgments. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-bureau-veritas",
+    "name": "Bureau Veritas",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bureauveritas.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bureauveritas.com",
+    "securitytxt_url": "https://www.bureauveritas.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bureauveritas.fr",
+      "bureauveritas.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-butagaz",
+    "name": "Butagaz",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.butagaz.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securite.web@butagaz.com",
+    "securitytxt_url": "https://www.butagaz.fr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "butagaz.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -266,6 +613,90 @@
     "notes": {
       "en": "\"nous autorisons expressément les tests\"; a practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward.",
       "id": "\"nous autorisons expressément les tests\"; arena latihan untuk mahasiswa, dengan aturan jelas (tanpa akses data pihak ketiga, tanpa DoS, tanpa social engineering, tanpa persistensi). Kredit Hall of Fame publik dengan persetujuan; tanpa hadiah uang."
+    }
+  },
+  {
+    "policy_url": "https://carrefour.com/disclosure",
+    "contact_url": null,
+    "contact_email": "voc@carrefour.com",
+    "securitytxt_url": "https://www.carrefour.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.carrefour.com/.well-known/security-carrefour-pubkey.txt",
+    "hall_of_fame_url": "https://www.carrefour.com/.well-known/hall-of-fame.txt",
+    "domains": [
+      "carrefour.be",
+      "carrefour.com",
+      "carrefour.es",
+      "carrefour.it",
+      "carrefour.ro",
+      "cora.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "fr-carrefour",
+    "name": "Carrefour",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://carrefour.com/disclosure",
+    "notes": {
+      "en": "Group vulnerability disclosure policy asks researchers to notify Carrefour of found vulnerabilities, with no reward program and no testing authorization stated.",
+      "id": "Kebijakan vulnerability disclosure grup meminta peneliti memberi tahu Carrefour tentang kerentanan yang ditemukan, tanpa program reward dan tanpa izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-cea",
+    "name": "CEA (Commissariat à l'énergie atomique et aux énergies alternatives)",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.cea.fr/cert",
+    "policy_url": "https://www.cea.fr/cert",
+    "contact_url": null,
+    "contact_email": "cert@cea.fr",
+    "securitytxt_url": "https://www.cea.fr/security.txt",
+    "pgp_key_url": "https://www.cea.fr/Documents/cert/cert-cea_0xd1df1c6c_public.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cea.fr"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT-CEA page covers incident coordination and notification by email; it does not invite good-faith testing in the evidence. Reporting contact only; no testing authorization is stated.",
+      "id": "Halaman CERT-CEA mencakup koordinasi insiden dan notifikasi lewat email; halaman itu tidak mengundang pengujian good-faith dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -377,6 +808,166 @@
     "notes": {
       "en": "Open to international researchers. explicitly no bug bounty; ack within 2 weeks; ⚠️ health data; contact email in security.txt (verify live)",
       "id": "Terbuka untuk peneliti internasional. eksplisit bukan bug bounty; ack dalam 2 minggu; ⚠️ data kesehatan; email kontak di security.txt (verifikasi live)"
+    }
+  },
+  {
+    "id": "fr-coface",
+    "name": "Coface",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.coface.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-txt@coface.com",
+    "securitytxt_url": "https://coface.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coface.fr",
+      "coface.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "Security.txt states Coface does not currently have a bug bounty program and cannot transfer money without a formal contract.",
+      "id": "Security.txt menyatakan Coface saat ini tidak memiliki program bug bounty dan tidak dapat mentransfer uang tanpa kontrak formal."
+    },
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt explicitly states there is no bug bounty program and thanks reporters. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt secara eksplisit menyatakan tidak ada program bug bounty dan berterima kasih kepada pelapor. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-courroie-distribution",
+    "name": "Courroie-distribution.fr",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://courroie-distribution.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@vroomly.com",
+    "securitytxt_url": "https://courroie-distribution.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "courroie-distribution.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-credit-mutuel-de-bretagne",
+    "name": "Crédit Mutuel de Bretagne",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.cmb.fr/",
+    "policy_url": null,
+    "contact_url": "https://cert.arkea.com/#contact",
+    "contact_email": null,
+    "securitytxt_url": "https://www.cmb.fr/.well-known/security.txt",
+    "pgp_key_url": "https://cert.arkea.com/static/img/CERT_Arkea_public.pgp",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cmb.fr"
+    ],
+    "channels": [
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt points to the Arkéa group CERT contact page. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt menunjuk halaman kontak CERT grup Arkéa. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-cryptoast",
+    "name": "Cryptoast",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cryptoast.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tech@group-dis.com",
+    "securitytxt_url": "https://cryptoast.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cryptoast.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only, expired in 2023; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt, kedaluwarsa pada 2023; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -718,6 +1309,89 @@
     }
   },
   {
+    "id": "fr-dcode",
+    "name": "dCode",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dcode.fr/",
+    "policy_url": null,
+    "contact_url": "https://www.dcode.fr/about",
+    "contact_email": null,
+    "securitytxt_url": "https://www.dcode.fr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dcode.fr"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt points to a general contact page; no testing authorization is stated.",
+      "id": "Security.txt mengarah ke halaman kontak umum; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-decathlon",
+    "name": "Decathlon",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vdp.decathlon.net",
+    "policy_url": "https://vdp.decathlon.net",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "decathlon.nl",
+      "decathlon.es",
+      "decathlon.it",
+      "decathlon.ro",
+      "decathlon.hu",
+      "decathlon.sk",
+      "decathlon.com.tr"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Decathlon won't take legal action if you followed the rules of engagement as listed above.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-dept-bouches-seines-vdp",
     "name": "Département des Bouches-du-Rhône - Politique de Divulgation de Vulnérabilités",
     "country_code": "FR",
@@ -753,6 +1427,161 @@
     "notes": {
       "en": "The Département des Bouches-du-Rhône (departmental council, subnational government) publishes a Vulnerability Disclosure Policy page inviting responsible disclosure. It provides an explicit safe harbor commitment for good-faith researchers. Evidence was captured verbatim from the VDP page. Contact via security@bouchesseines.fr.",
       "id": "Département des Bouches-du-Rhône (dewan departmental, pemerintah subnasional) mempublikasikan halaman Kebijakan Divulgasi Kerentanan yang mengundang pengungkapan bertanggung jawab. Menyediakan komitmen safe harbor eksplisit untuk peneliti yang berniat baik. Bukti ditangkap secara kata demi kata dari halaman VDP. Kontak via security@bouchesseines.fr."
+    }
+  },
+  {
+    "id": "fr-devinci",
+    "name": "Pôle Léonard de Vinci",
+    "country_code": "FR",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.devinci.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sec@devinci.fr",
+    "securitytxt_url": "https://devinci.fr/.well-known/security.txt",
+    "pgp_key_url": "https://www.devinci.fr/.well-known/public_key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "devinci.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt encourages reporting discovered vulnerabilities to the IT department; no testing authorization is stated.",
+      "id": "Security.txt mendorong pelaporan kerentanan yang ditemukan ke departemen TI; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-ekwateur",
+    "name": "Ekwateur",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ekwateur.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ekwateur.fr",
+    "securitytxt_url": "https://ekwateur.fr/.well-known/security.txt",
+    "pgp_key_url": "https://ekwateur.fr/pgp-key.txt",
+    "hall_of_fame_url": "https://ekwateur.fr/credits/",
+    "domains": [
+      "ekwateur.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt email contact with an acknowledgments page; no testing authorization is stated.",
+      "id": "Kontak email security.txt dengan halaman pengakuan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-ensicaen",
+    "name": "ENSICAEN",
+    "country_code": "FR",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.ensicaen.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "rssi@ensicaen.fr",
+    "securitytxt_url": "https://ensicaen.fr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ensicaen.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt verified via gap evidence gives the school RSSI contact email. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak RSSI sekolah. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-entrevue",
+    "name": "Entrevue.fr",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://entrevue.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "redaction@entrevue.fr",
+    "securitytxt_url": "https://entrevue.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "entrevue.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -793,6 +1622,202 @@
     }
   },
   {
+    "id": "fr-evaneos",
+    "name": "Evaneos",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vdp.evaneos.com/",
+    "policy_url": "https://vdp.evaneos.com/",
+    "contact_url": null,
+    "contact_email": "security@evaneos.com",
+    "securitytxt_url": "https://www.evaneos.fr/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/AACE4E09E738BB0985A8C684EB23FEA822676521",
+    "hall_of_fame_url": null,
+    "domains": [
+      "evaneos.com",
+      "evaneos.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy welcomes researcher feedback with scope and testing rules; no bounty or rewards.",
+      "id": "Policy disclosure kerentanan menyambut masukan peneliti dengan cakupan dan aturan pengujian; tanpa bounty atau hadiah."
+    }
+  },
+  {
+    "id": "fr-ffvl",
+    "name": "Fédération Française de Vol Libre",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ffvl.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informatique@ffvl.fr",
+    "securitytxt_url": "https://ffvl.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ffvl.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt verified via gap evidence gives a federation IT contact email. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak IT federasi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-fichier-pdf",
+    "name": "Fichier PDF",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.fichier-pdf.fr/securite/#divulgation",
+    "policy_url": "https://www.fichier-pdf.fr/securite/#divulgation",
+    "contact_url": "https://www.fichier-pdf.fr/contact/",
+    "contact_email": "security@fichier-pdf.fr",
+    "securitytxt_url": "https://www.fichier-pdf.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fichier-pdf.fr"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "L'éditeur ne vous reprochera jamais une recherche menée dans ce cadre.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official policy verified via gap evidence invites searching for flaws on fichier-pdf.fr addresses within stated rules, with no financial reward and name citation on request.",
+      "id": "Policy resmi terverifikasi lewat evidence gap mengundang pencarian celah di alamat fichier-pdf.fr dalam aturan yang dinyatakan, tanpa hadiah finansial dan nama dicantumkan atas permintaan."
+    }
+  },
+  {
+    "id": "fr-fnac-darty",
+    "name": "Fnac Darty",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fr.fnac.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dl-violationdonnees@fnacdarty.com",
+    "securitytxt_url": "https://www.fr.fnac.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fnac.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "fr-fortuneo",
+    "name": "Fortuneo",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fortuneo.fr/",
+    "policy_url": null,
+    "contact_url": "https://cert.arkea.com/#contact",
+    "contact_email": null,
+    "securitytxt_url": "https://www.fortuneo.fr/.well-known/security.txt",
+    "pgp_key_url": "https://cert.arkea.com/static/img/CERT_Arkea_public.pgp",
+    "hall_of_fame_url": null,
+    "domains": [
+      "fortuneo.fr"
+    ],
+    "channels": [
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt directs reports to the parent group CERT Arkéa; no testing authorization is stated.",
+      "id": "Security.txt mengarahkan laporan ke CERT Arkéa grup induk; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-france-anssi-cert-fr",
     "name": "France; ANSSI/CERT-FR",
     "country_code": "FR",
@@ -827,6 +1852,86 @@
     "notes": {
       "en": "National coordination channel for vulnerability reports to ANSSI; passive-findings channel, not a general testing authorization.",
       "id": "Kanal koordinasi nasional untuk laporan kerentanan ke ANSSI; kanal temuan pasif, bukan otorisasi pengujian umum."
+    }
+  },
+  {
+    "id": "fr-france-travail",
+    "name": "France Travail",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.francetravail.fr/",
+    "policy_url": null,
+    "contact_url": "https://vdp.pole-emploi.fr",
+    "contact_email": null,
+    "securitytxt_url": "https://www.francetravail.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "anpe.fr",
+      "francetravail.fr",
+      "pole-emploi.fr"
+    ],
+    "channels": [
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt on francetravail.fr points to the former Pôle emploi VDP portal; no policy text inviting testing is in evidence. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt di francetravail.fr menunjuk portal VDP bekas Pôle emploi; tidak ada teks policy yang mengundang pengujian dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-free",
+    "name": "Free",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.free.fr/",
+    "policy_url": null,
+    "contact_url": "https://vdp.iliad-free.fr/p/Policy",
+    "contact_email": null,
+    "securitytxt_url": "https://free.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "free.fr"
+    ],
+    "channels": [
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PGP-signed security.txt points to the Iliad/Free VDP policy portal; no policy text inviting testing is in evidence. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt bertanda tangan PGP menunjuk portal policy VDP Iliad/Free; tidak ada teks policy yang mengundang pengujian dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -905,6 +2010,172 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "fr-groupe-bpce",
+    "name": "Groupe BPCE",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.groupebpce.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@bpce.fr",
+    "securitytxt_url": "https://www.groupebpce.com/.well-known/security.txt",
+    "pgp_key_url": "https://openpgp.circl.lu/pks/lookup?search=0x4FBDF286&fingerprint=on&op=index",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bpce.fr",
+      "groupebpce.com",
+      "groupebpce.fr"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT Groupe BPCE contact published in security.txt. Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak CERT Groupe BPCE diterbitkan di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-groupe-la-poste",
+    "name": "Groupe La Poste (Colissimo)",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vdp.laposte.fr/p/Security-Information",
+    "policy_url": "https://vdp.laposte.fr/p/Security-Information",
+    "contact_url": "https://www.lapostegroupe.com/fr/le-cert-du-groupe-la-poste",
+    "contact_email": "cert@laposte.fr",
+    "securitytxt_url": "https://colissimo.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "colissimo.fr",
+      "labanquepostale.fr",
+      "laposte.fr",
+      "vdp.laposte.fr"
+    ],
+    "channels": [
+      "email",
+      "cert",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "Security.txt states the sites generally have no specific bug bounty program.",
+      "id": "Security.txt menyatakan situs-situsnya secara umum tidak memiliki program bug bounty khusus."
+    },
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Colissimo security.txt directs reports to CERT La Poste and states there is generally no bug bounty program; the linked VDP page text in evidence does not invite testing. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt Colissimo mengarahkan laporan ke CERT La Poste dan menyatakan secara umum tidak ada program bug bounty; teks halaman VDP tertaut dalam bukti tidak mengundang pengujian. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-hello-watt",
+    "name": "Hello Watt",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hellowatt.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securite@hellowatt.fr",
+    "securitytxt_url": "https://www.hellowatt.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hellowatt.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-kiln",
+    "name": "Kiln",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.kiln.fi/vulnerability-disclosure-policy",
+    "policy_url": "https://www.kiln.fi/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@kiln.fi",
+    "securitytxt_url": "https://www.kiln.fi/.well-known/security.txt",
+    "pgp_key_url": "https://www.kiln.fi/.well-known/key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "kiln.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Kiln will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-published vulnerability disclosure policy authorizing good faith security research within its scope and guidelines; a subset of systems has separate bounty arrangements. Check the official policy for current scope and rules.",
+      "id": "Policy vulnerability disclosure yang diterbitkan sendiri dan mengizinkan riset keamanan good faith dalam cakupan dan pedomannya; sebagian sistem memiliki pengaturan bounty terpisah. Periksa policy resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "fr-kreezalid",
     "name": "Kreezalid",
     "country_code": "FR",
@@ -980,6 +2251,515 @@
     }
   },
   {
+    "id": "fr-la-fabrique-du-net",
+    "name": "La Fabrique du Net",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lafabriquedunet.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "hello@lafabriquedunet.fr",
+    "securitytxt_url": "https://www.lafabriquedunet.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lafabriquedunet.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-la-france-insoumise",
+    "name": "La France insoumise",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://lafranceinsoumise.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "site@lafranceinsoumise.fr",
+    "securitytxt_url": "https://lafranceinsoumise.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lafranceinsoumise.fr",
+      "melenchon.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only, expired 2022-04-30 but still published. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt, kedaluwarsa 2022-04-30 tetapi masih diterbitkan. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-laas-cnrs",
+    "name": "LAAS-CNRS",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://laas.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "seclaas@laas.fr",
+    "securitytxt_url": "https://laas.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "laas.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-le-figaro",
+    "name": "Le Figaro",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lefigaro.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-nm@lefigaro.fr",
+    "securitytxt_url": "https://www.lefigaro.fr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lefigaro.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt verified via gap evidence gives a security contact email. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak keamanan. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-le-livre-scolaire",
+    "name": "Le Livre scolaire",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lelivrescolaire.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@lelivrescolaire.fr",
+    "securitytxt_url": "https://lelivrescolaire.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lelivrescolaire.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only, expired 2025-12-31 but still published. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt, kedaluwarsa 2025-12-31 tetapi masih diterbitkan. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-ledenicheur",
+    "name": "leDénicheur",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ledenicheur.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ledenicheur.fr",
+    "securitytxt_url": "https://ledenicheur.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ledenicheur.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-lemagit",
+    "name": "LeMagIT",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lemagit.fr/",
+    "policy_url": null,
+    "contact_url": "https://www.lemagit.fr/a-propos/contact",
+    "contact_email": "security@techtarget.com",
+    "securitytxt_url": "https://www.lemagit.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lemagit.fr"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact via Informa TechTarget; linked policy is a privacy policy, not a testing policy. No testing authorization is stated.",
+      "id": "Kontak pelaporan security.txt melalui Informa TechTarget; policy yang ditautkan adalah kebijakan privasi, bukan policy pengujian. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-leroy-merlin",
+    "name": "Leroy Merlin",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://leroymerlin.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@leroymerlin.fr",
+    "securitytxt_url": "https://www.leroymerlin.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "leroymerlin.pl",
+      "leroymerlin.fr",
+      "leroymerlin.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "French group CSIRT reporting contact published in security.txt on the Polish domain, canonical on the French domain. No permission to test is stated.",
+      "id": "Kontak pelaporan CSIRT grup Prancis diterbitkan di security.txt pada domain Polandia, kanonis pada domain Prancis. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-lopinion",
+    "name": "l'Opinion",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lopinion.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@beymedias.fr",
+    "securitytxt_url": "https://www.lopinion.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lopinion.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-m6",
+    "name": "M6 (6play)",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.m6.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "website-security@bedrockstreaming.com",
+    "securitytxt_url": "https://www.m6.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "6play.fr",
+      "m6.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt on m6.fr asks reports to the Bedrock Streaming security contact of Groupe M6. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt di m6.fr meminta laporan ke kontak keamanan Bedrock Streaming milik Groupe M6. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-matmut",
+    "name": "Matmut",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.matmut.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersoc.matmut@matmut.fr",
+    "securitytxt_url": "https://matmut.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "matmut.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt read via gap evidence gives a cyber SOC contact email; the file expiry date has passed. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt terbaca lewat evidence gap memberi email kontak cyber SOC; tanggal kedaluwarsa berkas sudah lewat. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-mines-saint-etienne",
+    "name": "École des Mines de Saint-Étienne",
+    "country_code": "FR",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://emse.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "rssi@emse.fr",
+    "securitytxt_url": "https://emse.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "emse.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-msa",
+    "name": "MSA (Mutualité Sociale Agricole)",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.msa.fr/lfp",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@msa.fr",
+    "securitytxt_url": "https://www.msa.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "msa.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists abuse@msa.fr and the social-sector CERT cert@cert-social.fr as reporting contacts only; no testing permission is stated.",
+      "id": "security.txt mencantumkan abuse@msa.fr dan CERT sektor sosial cert@cert-social.fr sebagai kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-mus-e-du-louvre",
     "name": "Musée du Louvre",
     "country_code": "FR",
@@ -1015,6 +2795,45 @@
     "notes": {
       "en": "Official security.txt is stale (Expires: 2024-01-01) but still published. Guidelines request reasonable remediation time and forbid DoS/DDoS, physical testing and social engineering. Passive channel; treat as low-reliability contact.",
       "id": "security.txt resmi sudah kedaluwarsa (Expires: 2024-01-01) tetapi masih dipublikasikan. Pedoman meminta waktu remediasi wajar dan melarang DoS/DDoS, pengujian fisik, dan social engineering. Kanal pasif; keandalan kontak rendah."
+    }
+  },
+  {
+    "id": "fr-musee-picasso-paris",
+    "name": "Musée national Picasso-Paris",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.museepicassoparis.fr/",
+    "policy_url": null,
+    "contact_url": "https://museepicassoparis.fr/fr/contact",
+    "contact_email": null,
+    "securitytxt_url": "https://www.museepicassoparis.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "museepicassoparis.fr"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1058,6 +2877,124 @@
     "notes": {
       "en": "Regional cyber emergency centre (CSIRT) for Normandie, operated by AD Normandie with the Région Normandie and ANSSI. It offers an incident hotline and first-level assistance to regional SMEs, mid-caps and local authorities. The page does not publish testing rules or safe harbor.",
       "id": "Pusat darurat siber regional (CSIRT) untuk Normandie, dijalankan oleh AD Normandie bersama Région Normandie dan ANSSI. Menyediakan hotline insiden dan bantuan tingkat pertama bagi UKM, perusahaan menengah, dan pemerintah daerah setempat. Halaman tidak memuat aturan pengujian atau safe harbor."
+    }
+  },
+  {
+    "id": "fr-oney",
+    "name": "Oney",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.oney.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@bpce.fr",
+    "securitytxt_url": "https://saprdoney.blob.core.windows.net/prod/Repository/documents/security/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oney.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt directs security reports to CERT Groupe BPCE at cert@bpce.fr only; no testing permission is stated.",
+      "id": "security.txt mengarahkan laporan keamanan ke CERT Groupe BPCE di cert@bpce.fr saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-operis",
+    "name": "OPERIS",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://web.operis.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@operis.fr",
+    "securitytxt_url": "https://operis.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "operis.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-orange",
+    "name": "Orange France",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.orange.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security.fr@orange.com",
+    "securitytxt_url": "https://www.orange.fr/.well-known/security.txt",
+    "pgp_key_url": "https://www.orange.fr/.well-known/securityfr-pubkey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "orange.fr",
+      "wanadoo.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1186,6 +3123,328 @@
     }
   },
   {
+    "id": "fr-radio-france",
+    "name": "Radio France",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.radiofrance.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact_securite_informatique@radiofrance.com",
+    "securitytxt_url": "https://www.radiofrance.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fip.fr",
+      "francebleu.fr",
+      "franceculture.fr",
+      "franceinter.fr",
+      "francemusique.fr",
+      "ici.fr",
+      "maisondelaradio.fr",
+      "maisondelaradioetdelamusique.fr",
+      "mouv.fr",
+      "radiofrance.com",
+      "radiofrance.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group security.txt reporting contact covering Radio France station sites; no testing authorization is stated.",
+      "id": "Kontak pelaporan security.txt grup untuk situs stasiun Radio France; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-registre-numerique",
+    "name": "Registre numérique (Publilegal)",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://registre-numerique.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securite@publilegal.fr",
+    "securitytxt_url": "https://registre-numerique.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "registre-numerique.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists operator contact securite@publilegal.fr for reporting only; no testing permission is stated.",
+      "id": "security.txt mencantumkan kontak operator securite@publilegal.fr untuk pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-sante",
+    "name": "Santé.fr",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.sante.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@esante.gouv.fr",
+    "securitytxt_url": "https://www.sante.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sante.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists security@esante.gouv.fr as reporting contact only and expired 2024-01-01; no testing permission is stated.",
+      "id": "security.txt mencantumkan security@esante.gouv.fr sebagai kontak pelaporan saja dan kedaluwarsa 2024-01-01; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-selectra",
+    "name": "Selectra",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://selectra.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@selectra.info",
+    "securitytxt_url": "https://selectra.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "selectra.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel: the security.txt on the Spanish Selectra site lists the group security contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated.",
+      "id": "Kanal pelaporan passive: security.txt di situs Selectra Spanyol mencantumkan kontak keamanan grup. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-sengager",
+    "name": "S'engager dans l'armée de Terre",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.sengager.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "digital@sengager.fr",
+    "securitytxt_url": "https://www.sengager.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sengager.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-service-public",
+    "name": "Service-public.fr",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.service-public.fr/",
+    "policy_url": null,
+    "contact_url": "https://www.service-public.fr/contact/difficulte?type=bug",
+    "contact_email": null,
+    "securitytxt_url": "https://www.service-public.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "service-public.fr",
+      "lannuaire.service-public.gouv.fr"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt verified via gap evidence points reports to the official bug contact form; the annuaire subdomain shares the same contact. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt terverifikasi lewat evidence gap mengarahkan laporan ke formulir kontak bug resmi; subdomain annuaire memakai kontak yang sama. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-sfr",
+    "name": "SFR",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sfr.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "psirt-ct@sfr.com",
+    "securitytxt_url": "https://www.sfr.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "red-by-sfr.fr",
+      "sfr.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-silae",
+    "name": "Silae",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.silae.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@silae.fr",
+    "securitytxt_url": "https://www.silae.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "silae.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-sipf-dsi-polyn-sie-fran-aise",
     "name": "SIPF / DSI Polynésie française",
     "country_code": "FR",
@@ -1220,6 +3479,165 @@
     "notes": {
       "en": "no recognition promised; territorial IT service with a dedicated security team; a CRC/CSIRT (Clusir Tahiti) is being set up ahead of the 2027 Pacific Games; early-mover window; report .pf passive findings politely in French; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; layanan TI teritorial dengan tim keamanan khusus; CRC/CSIRT (Clusir Tahiti) sedang dibentuk menjelang Jeux du Pacifique 2027; jendela early-mover; laporkan temuan pasif .pf dengan sopan dalam bahasa Prancis; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-slate",
+    "name": "Slate.fr",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.slate.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tech@slate.fr",
+    "securitytxt_url": "https://www.slate.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "slate.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-societe-des-grands-projets",
+    "name": "Société des Grands Projets",
+    "country_code": "FR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.grandparisexpress.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@sgp.fr",
+    "securitytxt_url": "https://www.grandparisexpress.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "grandparisexpress.fr",
+      "sgp.fr",
+      "societedesgrandsprojets.fr",
+      "societedugrandparis.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-symetrie",
+    "name": "SYMETRIE",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://symetrie.fr/en/coordinated-vulnerability-disclosure-policy/",
+    "policy_url": "https://symetrie.fr/en/coordinated-vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@symetrie.fr",
+    "securitytxt_url": "https://symetrie.fr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "symetrie.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy welcomes responsible disclosure reports by email; no invitation or permission for security testing is stated in the evidence.",
+      "id": "Kebijakan coordinated vulnerability disclosure menyambut laporan responsible disclosure melalui email; tidak ada undangan atau izin pengujian keamanan yang dinyatakan dalam evidence."
+    }
+  },
+  {
+    "id": "fr-tribune-de-lyon",
+    "name": "Tribune de Lyon",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tribunedelyon.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tgrim@rosebud.press",
+    "securitytxt_url": "https://tribunedelyon.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tribunedelyon.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt verified via gap evidence gives a publisher group security contact email. Reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak keamanan grup penerbit. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1482,6 +3900,44 @@
     }
   },
   {
+    "id": "fr-universite-rennes-2",
+    "name": "Université Rennes 2",
+    "country_code": "FR",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://univ-rennes2.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "yann.richard@univ-rennes2.fr",
+    "securitytxt_url": "https://univ-rennes2.fr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://github.com/DSI-Universite-Rennes2/security-acknowledgements/blob/main/README.md",
+    "domains": [
+      "univ-rennes2.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt with a public acknowledgements page; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt dengan halaman acknowledgements publik; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-urgence-cyber-le-de-france",
     "name": "Urgence Cyber Île-de-France",
     "country_code": "FR",
@@ -1630,6 +4086,86 @@
     "notes": {
       "en": "Ville de Bourges IT security reporting channel intended for passive findings without safe harbor.",
       "id": "Saluran pelaporan keamanan IT Ville de Bourges yang ditujukan untuk temuan pasif tanpa safe harbor."
+    }
+  },
+  {
+    "id": "fr-ville-de-marseille",
+    "name": "Ville de Marseille",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.marseille.fr/",
+    "policy_url": null,
+    "contact_url": "https://vdp.mairie-marseille.fr/",
+    "contact_email": "security-report@marseille.fr",
+    "securitytxt_url": "https://www.marseille.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.marseille.fr/.well-known/security-hall-of-fame.txt",
+    "domains": [
+      "marseille.fr",
+      "vdp.mairie-marseille.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal VDP portal and security reporting email with a hall of fame. No testing authorization is stated in the evidence.",
+      "id": "Portal VDP kota dan email pelaporan keamanan dengan hall of fame. Tidak ada izin pengujian yang dinyatakan dalam evidence."
+    }
+  },
+  {
+    "id": "fr-ville-de-villejuif",
+    "name": "Ville de Villejuif",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.villejuif.fr/accueil",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ssi@villejuif.fr",
+    "securitytxt_url": "https://villejuif.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "villejuif.fr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for the Villejuif city government; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk pemerintah kota Villejuif; tidak ada izin pengujian yang dinyatakan."
     }
   }
 ]

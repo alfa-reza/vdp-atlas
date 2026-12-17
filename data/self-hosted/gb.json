@@ -1581,6 +1581,48 @@
     }
   },
   {
+    "id": "gb-fyxer",
+    "name": "Fyxer",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.fyxer.com/vulnerability-disclosure-policy",
+    "policy_url": "https://www.fyxer.com/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@fyxer.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fyxer.ai",
+      "fyxer.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who discover and report vulnerabilities in good faith, in accordance with this policy.",
+    "recognition": [
+      "swag",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Severity based rewards from $100 to $10,000; low impact issues may receive swag or thanks. Amounts are discretionary.",
+      "id": "Imbalan berbasis severity dari $100 sampai $10.000; temuan berdampak rendah dapat menerima swag atau ucapan terima kasih. Jumlah bersifat diskresioner."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "In scope: fyxer.com and app.fyxer.com. AI generated unvalidated reports may receive no response.",
+      "id": "Dalam cakupan: fyxer.com dan app.fyxer.com. Laporan hasil AI yang belum divalidasi dapat tidak ditanggapi."
+    }
+  },
+  {
     "id": "gb-gamechanger360",
     "name": "GameChanger360",
     "country_code": "GB",
@@ -1652,6 +1694,46 @@
     "notes": {
       "en": "Open to international researchers. acknowledgement page on request; UK-wide route that reports to other government system owners on the researcher's behalf; the official path for parish/town council and small public-body findings; response ≤5 workdays, triage ≤10 workdays",
       "id": "Terbuka untuk peneliti internasional. halaman acknowledgement atas permintaan; jalur se-UK yang meneruskan laporan ke pemilik sistem pemerintah lain atas nama peneliti; jalur resmi untuk temuan situs parish/town council dan badan publik kecil; respons ≤5 hari kerja, triase ≤10 hari kerja; layanan pelaporan murni; temuan pasif saja, tanpa otorisasi pengujian"
+    }
+  },
+  {
+    "id": "gb-gear4music",
+    "name": "Gear4music",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://gear4music.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@gear4music.com",
+    "securitytxt_url": "https://gear4music.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gear4music.se",
+      "gear4music.com",
+      "gear4music.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Gear4music; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Gear4music; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -3225,6 +3307,43 @@
     }
   },
   {
+    "id": "gb-pagegroup",
+    "name": "PageGroup",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.michaelpage.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.michaelpage.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "michaelpage.ch"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only, with the mailbox obfuscated in the file and expired 2024-10-09; no testing permission is stated.",
+      "id": "Kontak pelaporan security.txt saja, dengan mailbox diobfuskasi di berkas dan kedaluwarsa 2024-10-09; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "gb-peak-district-national-park-authority",
     "name": "Peak District National Park Authority",
     "country_code": "GB",
@@ -3823,6 +3942,44 @@
     "notes": {
       "en": "UK-based small business insurance provider with a responsible disclosure page.",
       "id": "Penyedia asuransi usaha kecil yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-sky",
+    "name": "Sky",
+    "country_code": "GB",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sky.ch/",
+    "policy_url": null,
+    "contact_url": "https://www.sky.com/help/articles/responsible-disclosure",
+    "contact_email": null,
+    "securitytxt_url": "https://www.sky.ch/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sky.ch"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sky.ch security.txt points to the Sky responsible disclosure contact page; reporting only, no testing permission stated in evidence.",
+      "id": "security.txt Sky.ch mengarah ke halaman kontak responsible disclosure Sky; hanya pelaporan, tidak ada izin pengujian yang dinyatakan dalam bukti."
     }
   },
   {
