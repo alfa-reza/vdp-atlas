@@ -8152,7 +8152,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "synoptik.se",
-      "essilorluxottica.com"
+      "essilorluxottica.com",
+      "synoptik.dk"
     ],
     "channels": [
       "email",
@@ -10216,7 +10217,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "gettyimages.se",
-      "gettyimages.com"
+      "gettyimages.com",
+      "gettyimages.dk"
     ],
     "channels": [
       "email",
@@ -23371,7 +23373,8 @@
     "domains": [
       "optimera.se",
       "saint-gobain.com",
-      "dahl.se"
+      "dahl.se",
+      "saint-gobain.dk"
     ],
     "channels": [
       "email",

@@ -169,7 +169,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "gjensidige.se",
-      "gjensidige.no"
+      "gjensidige.no",
+      "gjensidige.dk"
     ],
     "channels": [
       "email",
@@ -363,7 +364,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "komplett.se",
-      "komplett.com"
+      "komplett.com",
+      "komplett.dk"
     ],
     "channels": [
       "email",
@@ -710,7 +712,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "bring.se",
-      "posten.no"
+      "posten.no",
+      "bring.dk"
     ],
     "channels": [
       "email",

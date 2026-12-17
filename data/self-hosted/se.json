@@ -930,7 +930,8 @@
       "vf.se",
       "vlt.se",
       "vn.se",
-      "ystadsallehanda.se"
+      "ystadsallehanda.se",
+      "idenyt.dk"
     ],
     "channels": [
       "email",
@@ -1126,7 +1127,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "coolstuff.se",
-      "coolstuff.com"
+      "coolstuff.com",
+      "coolstuff.dk"
     ],
     "channels": [
       "email",
@@ -1284,7 +1286,9 @@
     "domains": [
       "dustin.se",
       "dustinhome.se",
-      "dustin.com"
+      "dustin.com",
+      "dustin.dk",
+      "dustinhome.dk"
     ],
     "channels": [
       "email",
@@ -6708,7 +6712,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "strawberry.se",
-      "nordicchoicehotels.se"
+      "nordicchoicehotels.se",
+      "strawberry.dk"
     ],
     "channels": [
       "email",

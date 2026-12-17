@@ -875,7 +875,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "eon.se",
-      "eon.com"
+      "eon.com",
+      "eon.dk"
     ],
     "channels": [
       "email",
@@ -915,7 +916,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "eventim.se",
-      "eventim.de"
+      "eventim.de",
+      "billetlugen.dk"
     ],
     "channels": [
       "email",
@@ -1692,7 +1694,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "lidl.se",
-      "lidl.com"
+      "lidl.com",
+      "lidl.dk"
     ],
     "channels": [
       "email",
@@ -2338,7 +2341,8 @@
       "spreadshirt.net",
       "spreadshirt.com",
       "spreadshirt.no",
-      "spreadshirt.at"
+      "spreadshirt.at",
+      "spreadshirt.dk"
     ],
     "channels": [
       "email",
