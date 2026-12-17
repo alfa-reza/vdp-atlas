@@ -861,6 +861,98 @@
     }
   },
   {
+    "id": "de-eon",
+    "name": "E.ON",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.eon.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@eon.com",
+    "securitytxt_url": "https://www.eon.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eon.se",
+      "eon.com",
+      "eon.dk",
+      "eon.ro",
+      "eon.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for E.ON; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk E.ON; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-eventim",
+    "name": "Eventim",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://eventim.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsecurity@eventim.de",
+    "securitytxt_url": "https://eventim.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eventim.se",
+      "eventim.de",
+      "billetlugen.dk",
+      "lippu.fi",
+      "eventim.com.br",
+      "livepass.com.br",
+      "ticketone.it",
+      "eventim.ro",
+      "eventim.hu",
+      "eventim.sk",
+      "eventim.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-fh-aachen",
     "name": "FH Aachen",
     "country_code": "DE",
@@ -1316,6 +1408,49 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "de-hornbach",
+    "name": "HORNBACH",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hornbach.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec@hornbach.com",
+    "securitytxt_url": "https://www.hornbach.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hornbach.se",
+      "hornbach.com",
+      "hornbach.at",
+      "hornbach.ro",
+      "hornbach.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "category": "university",
     "channels": [
       "email",
@@ -1554,6 +1689,57 @@
     "notes": {
       "en": "Medical device and pathology company headquartered in Nussloch, Germany, with a product security page.",
       "id": "Perusahaan alat medis dan patologi yang berkantor pusat di Nussloch, Jerman, dengan halaman keamanan produk."
+    }
+  },
+  {
+    "id": "de-lidl",
+    "name": "Lidl",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lidl.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@lidl.com",
+    "securitytxt_url": "https://www.lidl.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lidl.se",
+      "lidl.com",
+      "lidl.dk",
+      "lidl.fi",
+      "lidl.es",
+      "lidl.it",
+      "lidl.ro",
+      "lidl.hu",
+      "lidl.sk",
+      "lidl.pt",
+      "lidl.lt",
+      "lidl.si",
+      "lidl-hellas.gr",
+      "lidl.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Lidl; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Lidl; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2161,6 +2347,52 @@
     }
   },
   {
+    "id": "de-spreadshirt",
+    "name": "Spreadshirt",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.spreadshirt.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@spreadshirt.net",
+    "securitytxt_url": "https://spreadshirt.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "spreadshirt.se",
+      "spreadshirt.net",
+      "spreadshirt.com",
+      "spreadshirt.no",
+      "spreadshirt.at",
+      "spreadshirt.dk",
+      "spreadshirt.fi",
+      "spreadshirt.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-stadt-aachen-securitytxt",
     "name": "Stadt Aachen",
     "country_code": "DE",
@@ -2654,6 +2886,46 @@
     "notes": {
       "en": "White Hat Heroes list (no pseudonyms); 7 entries in 2025",
       "id": "daftar White Hat Heroes (pseudonim ditolak); 7 entri 2025"
+    }
+  },
+  {
+    "id": "de-truma",
+    "name": "Truma",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.truma.com/responsible-disclosure-policy/",
+    "policy_url": "https://www.truma.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@truma.com",
+    "securitytxt_url": "https://alde.se/.well-known/security.txt",
+    "pgp_key_url": "https://www.truma.com/.well-known/truma-pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "alde.se",
+      "truma.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Where reporting persons act in good faith, comply with this Policy, do not cause harm, do not infringe third-party rights and do not disclose information before coordinated disclosure, Truma will generally not pursue claims against them in relation to the report and the associated policy-compliant security testing.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Active responsible disclosure policy for Truma products and digital services, covering the Alde brand domain, with reporting by email and rules for responsible testing.",
+      "id": "Kebijakan responsible disclosure aktif untuk produk dan layanan digital Truma, mencakup domain merek Alde, dengan pelaporan melalui email dan aturan pengujian yang bertanggung jawab."
     }
   },
   {
