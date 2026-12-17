@@ -2054,45 +2054,6 @@
     }
   },
   {
-    "id": "be-parship",
-    "name": "Parship",
-    "country_code": "BE",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.parship.be/",
-    "policy_url": null,
-    "contact_url": null,
-    "contact_email": "security@parshipgroup.com",
-    "securitytxt_url": "https://www.parship.be/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "parship.be"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "DE"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The security.txt lists the Parship Group security contact. Reporting channel only; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan kontak keamanan Parship Group. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
-  },
-  {
     "policy_url": "https://www.plopsa.com/en/responsible-disclosure-policy",
     "contact_url": "https://form.asana.com/?k=gHXP5I7zZFWS2grF2ZHvig&d=555288610668866",
     "contact_email": null,
