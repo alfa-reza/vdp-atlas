@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/README.md)
 
-- [Program Global & Lintas Negara](global.md) · 771 aktif · 90 pasif
+- [Program Global & Lintas Negara](global.md) · 772 aktif · 91 pasif
 
 ## Negara dengan program aktif (111)
 
@@ -34,7 +34,7 @@
 | [Ekuador](Ecuador.md) | 3 | 4 |
 | [Estonia](Estonia.md) | 2 | 4 |
 | [Filipina](Philippines.md) | 3 | 11 |
-| [Finlandia](Finland.md) | 5 | 11 |
+| [Finlandia](Finland.md) | 7 | 58 |
 | [Georgia](Georgia.md) | 3 | 3 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hongaria](Hungary.md) | 1 | 1 |
@@ -48,7 +48,7 @@
 | [Italia](Italy.md) | 11 | 23 |
 | [Jamaica](Jamaica.md) | 2 | 3 |
 | [Jepang](Japan.md) | 4 | 50 |
-| [Jerman](Germany.md) | 68 | 320 |
+| [Jerman](Germany.md) | 68 | 321 |
 | [Kamboja](Cambodia.md) | 1 | 1 |
 | [Kanada](Canada.md) | 19 | 8 |
 | [Kazakhstan](Kazakhstan.md) | 4 | 4 |
@@ -85,7 +85,7 @@
 | [Peru](Peru.md) | 5 | 3 |
 | [Polandia](Poland.md) | 7 | 54 |
 | [Portugal](Portugal.md) | 5 | 9 |
-| [Prancis](France.md) | 15 | 90 |
+| [Prancis](France.md) | 16 | 90 |
 | [Qatar](Qatar.md) | 2 | 1 |
 | [Republik Dominika](Dominican-Republic.md) | 5 | 0 |
 | [Romania](Romania.md) | 4 | 4 |

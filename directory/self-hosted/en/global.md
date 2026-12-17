@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global.md)
 
-**771 active VDPs/bounties** · **90 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (773)](#companies--platforms-773) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (85)](#open-source--infrastructure-85)
+**772 active VDPs/bounties** · **91 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (775)](#companies--platforms-775) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (85)](#open-source--infrastructure-85)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -33,11 +33,12 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [European Central Bank](https://www.ecb.europa.eu/services/using-our-site/responsible-disclosure/html/index.en.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (773)
+## Companies & platforms (775)
 
 - [0DIN](https://0din.ai/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [123FormBuilder](https://security.123formbuilder.com) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
+- [1xBet](https://1xbet.fi/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [23andme](https://www.23andme.com/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [4chan](https://www.4chan.org/security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [84codes](https://www.84codes.com/security/)
@@ -730,7 +731,7 @@
 - [Zscaler](https://www.zscaler.com/company/vulnerability-disclosure-program)
 - [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Zynga](https://www.zynga.com/security/whitehats/)
-### Passive reporting channels (81)
+### Passive reporting channels (82)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -754,6 +755,7 @@
 - [CodeWeavers](https://www.codeweavers.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Convex](https://www.convex.dev/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Cursor](https://cursor.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Curve Finance](https://www.curve.finance/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [DENSO WAVE](https://www.denso-wave.com/en/psirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Deps](https://www.deps.co/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
