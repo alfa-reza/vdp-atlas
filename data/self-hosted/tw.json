@@ -373,6 +373,44 @@
     "program_type": "passive"
   },
   {
+    "id": "tw-super-8-studio",
+    "name": "SUPER 8 Studio",
+    "country_code": "TW",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://no8.io/zh-tw/",
+    "policy_url": null,
+    "contact_url": "https://no8.io/zh-tw/contact",
+    "contact_email": "mkt@no8.io",
+    "securitytxt_url": "https://no8.io/hubfs/Web_SAGEO_Data/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "no8.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SUPER 8 Studio is an enterprise AI platform whose security.txt lists reporting contacts. Reporting channel only; no permission to test is stated.",
+      "id": "SUPER 8 Studio adalah platform AI enterprise yang security.txt-nya mencantumkan kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "tw-synology",
     "name": "Synology",
     "country_code": "TW",

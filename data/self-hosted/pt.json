@@ -552,5 +552,48 @@
       "en": "CSIRT vulnerability disclosure policy with explicit safe harbor and official recommendation letters.",
       "id": "Kebijakan pengungkapan kerentanan CSIRT dengan safe harbor eksplisit dan surat rekomendasi resmi."
     }
+  },
+  {
+    "id": "pt-worten",
+    "name": "Worten",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.worten.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "rvd@worten.pt",
+    "securitytxt_url": "https://worten.es/.well-known/security.txt",
+    "pgp_key_url": "https://institucional.worten.pt/pgp-key/",
+    "hall_of_fame_url": "https://institucional.worten.pt/divulgacao-responsavel-de-vulnerabilidades/",
+    "domains": [
+      "worten.es",
+      "zaask.es",
+      "iservices.pt",
+      "worten.pt",
+      "zaask.pt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The worten.es and zaask.es security.txt files share the Worten group contact rvd@worten.pt, the group acknowledgments page and PGP key, so they are recorded as one group entry. No testing permission is stated; treat this as a reporting channel only.",
+      "id": "Berkas security.txt worten.es dan zaask.es berbagi kontak grup Worten rvd@worten.pt, halaman pengakuan grup, dan kunci PGP, jadi keduanya dicatat sebagai satu entri grup. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    }
   }
 ]

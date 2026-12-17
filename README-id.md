@@ -1,10 +1,10 @@
 # VDP Atlas
 
-Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pelaporan keamanan di 173 negara serta platform global.
+Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pelaporan keamanan di 174 negara serta platform global.
 
 [English](README.md) · **Bahasa Indonesia**
 
-![Records](https://img.shields.io/badge/records-10778-2563eb) ![Countries](https://img.shields.io/badge/countries-173-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
+![Records](https://img.shields.io/badge/records-12909-2563eb) ![Countries](https://img.shields.io/badge/countries-174-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
 
 <a id="browse-directory"></a>
 
@@ -12,11 +12,11 @@ Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pel
 
 | Dataset | Record |
 |---|---:|
-| Program aktif self-hosted | 2.092 |
-| Kanal pelaporan pasif | 1.226 |
+| Program aktif self-hosted | 2.419 |
+| Kanal pelaporan pasif | 3.030 |
 | Program platform-hosted | 1.877 |
 | Referensi eksternal | 5.583 |
-| **Total** | **10.778** |
+| **Total** | **12.909** |
 
 [Indeks Negara](directory/self-hosted/id/README.md) · [Program Global](directory/self-hosted/id/global.md) · [Platform Hosted](directory/platforms/README.md) · [Referensi Eksternal](directory/platforms/README.md#external-directories-unverified-references)
 
