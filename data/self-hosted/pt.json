@@ -568,7 +568,10 @@
     "hall_of_fame_url": "https://institucional.worten.pt/divulgacao-responsavel-de-vulnerabilidades/",
     "domains": [
       "worten.es",
-      "zaask.es"
+      "zaask.es",
+      "iservices.pt",
+      "worten.pt",
+      "zaask.pt"
     ],
     "channels": [
       "email",
