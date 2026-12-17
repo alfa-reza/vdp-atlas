@@ -37,6 +37,40 @@
     }
   },
   {
+    "id": "de-allianz-direct",
+    "name": "Allianz Direct",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.allianzdirect.nl/",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "languages": [
+      "EN",
+      "DE",
+      "ES"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "contact_email": "informationsecurity@allianzdirect.de",
+    "securitytxt_url": "https://www.allianzdirect.nl/.well-known/security.txt",
+    "pgp_key_url": "https://allianzdirect.com/dam/documents/public-key.asc",
+    "domains": [
+      "allianzdirect.nl"
+    ],
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-audi",
     "name": "Audi",
     "country_code": "DE",
@@ -2926,6 +2960,45 @@
     "notes": {
       "en": "Active responsible disclosure policy for Truma products and digital services, covering the Alde brand domain, with reporting by email and rules for responsible testing.",
       "id": "Kebijakan responsible disclosure aktif untuk produk dan layanan digital Truma, mencakup domain merek Alde, dengan pelaporan melalui email dan aturan pengujian yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "de-trusted-shops",
+    "name": "Trusted Shops",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.trustedshops.de/.well-known/responsible-disclosure.txt",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "discretionary",
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "policy_url": "https://www.trustedshops.de/.well-known/responsible-disclosure.txt",
+    "contact_email": "security@trustedshops.com",
+    "securitytxt_url": "https://www.trustedshops.nl/.well-known/security.txt",
+    "domains": [
+      "trustedshops.nl",
+      "trustedshops.es"
+    ],
+    "safe_harbor_evidence": "We will not pursue legal action against good-faith research conducted within these guidelines.",
+    "reward_details": {
+      "en": "Recognition or reward may be provided at Trusted Shops discretion for particularly valuable reports.",
+      "id": "Pengakuan atau imbalan dapat diberikan atas kebijakan Trusted Shops untuk laporan yang sangat bernilai."
+    },
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports via email; check the policy for scope and rules.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
     }
   },
   {

@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/README.md)
 
-- [Global & Multi-Country Programs](global.md) · 764 active · 72 passive
+- [Global & Multi-Country Programs](global.md) · 766 active · 73 passive
 
 ## Countries with active programs (111)
 
@@ -39,9 +39,9 @@
 | [Egypt](Egypt.md) | 7 | 5 |
 | [Estonia](Estonia.md) | 2 | 4 |
 | [Finland](Finland.md) | 5 | 11 |
-| [France](France.md) | 12 | 31 |
+| [France](France.md) | 13 | 31 |
 | [Georgia](Georgia.md) | 3 | 3 |
-| [Germany](Germany.md) | 51 | 34 |
+| [Germany](Germany.md) | 52 | 35 |
 | [Greece](Greece.md) | 1 | 4 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hungary](Hungary.md) | 1 | 1 |
@@ -74,7 +74,7 @@
 | [Myanmar](Myanmar.md) | 1 | 3 |
 | [Namibia](Namibia.md) | 1 | 2 |
 | [Nepal](Nepal.md) | 9 | 5 |
-| [Netherlands](Netherlands.md) | 180 | 19 |
+| [Netherlands](Netherlands.md) | 283 | 190 |
 | [New Zealand](New-Zealand.md) | 13 | 10 |
 | [Nigeria](Nigeria.md) | 5 | 8 |
 | [North Macedonia](North-Macedonia.md) | 1 | 1 |

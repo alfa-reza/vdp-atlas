@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Germany.md)
 
-**51 active VDPs/bounties** · **34 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (30)](#subnational-governments-30) · [Companies & platforms (43)](#companies--platforms-43) · [Universities & institutions (10)](#universities--institutions-10)
+**52 active VDPs/bounties** · **35 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (30)](#subnational-governments-30) · [Companies & platforms (45)](#companies--platforms-45) · [Universities & institutions (10)](#universities--institutions-10)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -63,7 +63,7 @@
 - [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (43)
+## Companies & platforms (45)
 
 - [Audi](https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html)
 - [Avira](https://www.avira.com/en/support-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -97,14 +97,16 @@
 - [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [STRATO](https://www.strato.de/sicherheit/#content-area-5)
 - [Truma](https://www.truma.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
+- [Trusted Shops](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [XING](https://www.xing.com/rfc-2350.txt)
-### Passive reporting channels (9)
+### Passive reporting channels (10)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [AKDB](https://www.akdb.de/service/schwachstelle-melden/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Allianz Direct](https://www.allianzdirect.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [E.ON](https://www.eon.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Eventim](https://eventim.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
