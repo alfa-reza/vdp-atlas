@@ -7832,45 +7832,6 @@
     }
   },
   {
-    "id": "global-engoo",
-    "name": "Engoo",
-    "country_code": "GLOBAL",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://engoo.com/",
-    "policy_url": null,
-    "contact_url": null,
-    "contact_email": "security@engoo.com",
-    "securitytxt_url": "https://engoo.com.tr/.well-known/security.txt",
-    "pgp_key_url": "https://engoo.com/gpg/engoo-security-pubkey.txt",
-    "hall_of_fame_url": null,
-    "domains": [
-      "engoo.com",
-      "engoo.com.tr"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Global security.txt across country sites; bug bounty discontinued and no rewards offered, genuine reports still welcomed; no testing authorization stated, reporting only.",
-      "id": "Security.txt global di situs berbagai negara; bug bounty dihentikan dan tidak ada reward, laporan asli tetap diterima; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
-    }
-  },
-  {
     "id": "global-enjin-io",
     "name": "enjin.io",
     "country_code": "GLOBAL",
