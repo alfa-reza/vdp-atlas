@@ -3249,6 +3249,46 @@
     }
   },
   {
+    "id": "fr-selectra",
+    "name": "Selectra",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://selectra.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@selectra.info",
+    "securitytxt_url": "https://selectra.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "selectra.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel: the security.txt on the Spanish Selectra site lists the group security contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated.",
+      "id": "Kanal pelaporan passive: security.txt di situs Selectra Spanyol mencantumkan kontak keamanan grup. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-sengager",
     "name": "S'engager dans l'armée de Terre",
     "country_code": "FR",
