@@ -38,6 +38,794 @@
     }
   },
   {
+    "id": "pl-android-com-pl",
+    "name": "ANDROID.COM.PL",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://android.com.pl/.well-known/security-policy.txt",
+    "policy_url": "https://android.com.pl/.well-known/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "security@android.com.pl",
+    "securitytxt_url": "https://android.com.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "android.com.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No financial rewards; recognition at the operator's discretion.",
+      "id": "Tidak ada hadiah finansial; pengakuan atas kebijakan operator."
+    },
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy welcomes vulnerability reports with proof of concept but does not authorize testing and offers no financial rewards.",
+      "id": "Kebijakan menerima laporan kerentanan dengan proof of concept tetapi tidak memberi izin pengujian dan tidak menawarkan hadiah finansial."
+    }
+  },
+  {
+    "id": "pl-atomstore",
+    "name": "AtomStore",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.atomstore.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@atomstore.pl",
+    "securitytxt_url": "https://www.atomstore.pl/.well-known/security.txt",
+    "pgp_key_url": "https://www.atomstore.pl/.well-known/security-pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "atomstore.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact only; no testing authorization is stated.",
+      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-avlab",
+    "name": "Fundacja AVLab dla Cyberbezpieczeństwa",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://avlab.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kontakt@avlab.pl",
+    "securitytxt_url": "https://avlab.pl/security.txt",
+    "pgp_key_url": "https://avlab.pl/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "avlab.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact only; no testing authorization is stated.",
+      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-bielsko-biala",
+    "name": "bielsko.biala.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bielsko.biala.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@bielsko.biala.pl",
+    "securitytxt_url": "https://bielsko.biala.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bielsko.biala.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional portal for Bielsko-Biala. Security.txt contact only; no testing authorization is stated.",
+      "id": "Portal regional Bielsko-Biala. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-bitcoin-pl",
+    "name": "Bitcoin.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bitcoin.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "redakcja@bitcoin.pl",
+    "securitytxt_url": "https://bitcoin.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bitcoin.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact only; no testing authorization is stated.",
+      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-bookero",
+    "name": "Bookero (SAFI STUDIO)",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.bookero.pl/polityka-zglaszania-podatnosci",
+    "policy_url": "https://www.bookero.pl/polityka-zglaszania-podatnosci",
+    "contact_url": null,
+    "contact_email": "security@bookero.pl",
+    "securitytxt_url": "https://bookero.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bookero.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "SAFI STUDIO nie skieruje wobec osoby, która zgłosiła podatność zgodnie z niniejszą polityką, roszczeń związanych z jej znalezieniem i zgłoszeniem ani nie zainicjuje wobec niej postępowań, w tym nie złoży zawiadomienia o możliwości popełnienia przestępstwa.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary reward program; reporters may be named in the fixed-vulnerability notice on request.",
+      "id": "Tidak ada program hadiah uang; pelapor dapat disebutkan dalam pemberitahuan perbaikan atas permintaan."
+    },
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated disclosure policy invites safe searching on the public plugin code, own installation or own account, with a no-claims assurance limited to SAFI STUDIO.",
+      "id": "Kebijakan coordinated disclosure mengundang pencarian aman pada kode plugin publik, instalasi sendiri, atau akun sendiri, dengan jaminan tanpa tuntutan yang terbatas pada SAFI STUDIO."
+    }
+  },
+  {
+    "id": "pl-bricoman",
+    "name": "Bricoman",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bricoman.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bricoman.pl",
+    "securitytxt_url": "https://www.bricoman.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bricoman.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact only; no testing authorization is stated.",
+      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-bugbug",
+    "name": "BugBug",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bugbug.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@bugbug.io",
+    "securitytxt_url": "https://bugbug.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbug.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Info inbox listed in security.txt. Reporting contact only; no testing permission is stated.",
+      "id": "Inbox info tercantum di security.txt. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-busko-zdroj",
+    "name": "Urząd Miasta i Gminy Busko-Zdrój",
+    "country_code": "PL",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.busko.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@umig.busko.pl",
+    "securitytxt_url": "https://www.busko.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "busko.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact only; no testing authorization is stated.",
+      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-cdrinfo",
+    "name": "CDRinfo.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cdrinfo.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "redakcja@cdrinfo.pl",
+    "securitytxt_url": "https://cdrinfo.pl/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cdrinfo.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact only; no testing authorization is stated.",
+      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-ceneo",
+    "name": "Ceneo",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ceneo.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ceneo.pl",
+    "securitytxt_url": "https://www.ceneo.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ceneo.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Published security.txt expired in 2023 but the contacts remain listed. Security.txt contact only; no testing authorization is stated.",
+      "id": "Security.txt yang diterbitkan kedaluwarsa pada 2023 tetapi kontaknya tetap tercantum. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-ceo-com-pl",
+    "name": "CEO.com.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ceo.com.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "press@ceo.com.pl",
+    "securitytxt_url": "https://ceo.com.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ceo.com.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact only; no testing authorization is stated.",
+      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-certum",
+    "name": "Certum",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.certum.pl/.well-known/vdp.pdf",
+    "policy_url": "https://www.certum.pl/.well-known/vdp.pdf",
+    "contact_url": "https://www.certum.pl/pl/bezpieczenstwo-podatnosci-kontakt/",
+    "contact_email": null,
+    "securitytxt_url": "https://www.certum.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "certum.pl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Jeśli podczas prowadzenia badań i analiz nad bezpieczeństwem dołożysz starań w dobrej wierze, aby przestrzegać niniejszych wytycznych, uznamy Twoje badania za autoryzowane, będziemy współpracować z Tobą w celu szybkiego zrozumienia i rozwiązania problemu, a Certum nie będzie zalecać ani podejmować działań prawnych związanych z Twoimi badaniami.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy authorizes good-faith security research on listed SimplySign and SmartSign systems, with explicit safe harbor and form reporting.",
+      "id": "Kebijakan pengungkapan kerentanan mengizinkan riset keamanan beritikad baik pada sistem SimplySign dan SmartSign yang tercantum, dengan safe harbor eksplisit dan pelaporan via formulir."
+    }
+  },
+  {
+    "id": "pl-chata-zagadek",
+    "name": "Chata Zagadek",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://chatazagadek.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "faktury@hoplandia.pl",
+    "securitytxt_url": "https://chatazagadek.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "chatazagadek.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact only; no testing authorization is stated.",
+      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-columbus-energy",
+    "name": "Columbus Energy",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://columbusenergy.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@columbusenergy.pl",
+    "securitytxt_url": "https://columbusenergy.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "columbusenergy.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact only; no testing authorization is stated.",
+      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-empik",
+    "name": "Empik",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://empikbilety.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it_security@empik.com",
+    "securitytxt_url": "https://empikbilety.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "empikbilety.pl",
+      "empikfoto.pl",
+      "goingapp.pl",
+      "virtualo.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Empik group IT security contact on Empik Bilety. Security.txt contact only; no testing authorization is stated.",
+      "id": "Kontak keamanan TI grup Empik di Empik Bilety. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-enp",
+    "name": "ENP",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://avans.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "disclosure@enp.pl",
+    "securitytxt_url": "https://avans.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avans.pl",
+      "electro.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Shared disclosure contact for Avans and Electro.pl. Security.txt contact only; no testing authorization is stated.",
+      "id": "Kontak disclosure bersama untuk Avans dan Electro.pl. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-esky",
+    "name": "eSky",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://esky.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@esky.com",
+    "securitytxt_url": "https://esky.pl/.well-known/security.txt",
+    "pgp_key_url": "https://www.esky.com/.well-known/publickey.txt",
+    "hall_of_fame_url": "https://www.esky.com/.well-known/hall-of-fame.txt",
+    "domains": [
+      "esky.pl",
+      "esky.ro",
+      "esky.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "eSky publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "eSky menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-forbes-polska",
+    "name": "Forbes Polska (Ringier Axel Springer Polska)",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://forbes.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@ringieraxelspringer.pl",
+    "securitytxt_url": "https://www.forbes.pl/.well-known/security.txt",
+    "pgp_key_url": "https://www.ringieraxelspringer.pl/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "forbes.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Forbes Polska security.txt lists the Ringier Axel Springer Polska abuse contact. No policy inviting security testing was found, so no testing authorization is stated.",
+      "id": "security.txt Forbes Polska mencantumkan kontak abuse Ringier Axel Springer Polska. Tidak ditemukan kebijakan yang mengundang pengujian keamanan, sehingga tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-fundigic",
+    "name": "Fundigic",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://fundigic.com/#polityka-komunikacji",
+    "policy_url": "https://fundigic.com/#polityka-komunikacji",
+    "contact_url": null,
+    "contact_email": "security@fundigic.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://fundigic.com/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ratujemyzwierzaki.pl",
+      "siepomaga.pl",
+      "fundigic.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Fundigic, a managed security provider, asks external teams and researchers to report threats or vulnerabilities affecting its clients to security@fundigic.com. Reporting channel only; no testing authorization is stated.",
+      "id": "Fundigic, penyedia keamanan terkelola, meminta tim eksternal dan peneliti melaporkan ancaman atau kerentanan yang memengaruhi kliennya ke security@fundigic.com. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pl-gmina-w-adys-awowo-via-cert-polska",
     "name": "Gmina Władysławowo via CERT Polska",
     "country_code": "PL",
@@ -84,6 +872,250 @@
     }
   },
   {
+    "id": "pl-grupa-wp",
+    "name": "Grupa WP",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://holding.wp.pl/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@grupawp.pl",
+    "securitytxt_url": "https://holding.wp.pl/.well-known/security.txt",
+    "pgp_key_url": "https://holding.wp.pl/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "holding.wp.pl",
+      "hotel.cz",
+      "hotely.cz",
+      "penzion.cz",
+      "turistik.cz",
+      "litoralulromanesc.ro",
+      "travelminit.ro",
+      "szallas.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Grupa WP security.txt reporting contact only, reached via penzion.cz; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt Grupa WP, dicapai melalui penzion.cz; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-gust",
+    "name": "GUST (Polska Grupa Użytkowników Systemu TeX)",
+    "country_code": "PL",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://gust.org.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@gust.org.pl",
+    "securitytxt_url": "https://gust.org.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gust.org.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Polish TeX Users Group security.txt contact; the file expiry date 2026-03-31 has passed. No policy inviting security testing was found, so no testing authorization is stated.",
+      "id": "Kontak security.txt Polska Grupa Użytkowników Systemu TeX; tanggal kedaluwarsa berkas 2026-03-31 telah lewat. Tidak ditemukan kebijakan yang mengundang pengujian keamanan, sehingga tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-helion",
+    "name": "Helion",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://helion.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@helion.pl",
+    "securitytxt_url": "https://bezdroza.pl/.well-known/security.txt",
+    "pgp_key_url": "https://helion.pl/security-helion-pubkey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bezdroza.pl",
+      "ebookpoint.pl",
+      "helion.pl",
+      "onepress.pl",
+      "sensus.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Shared Helion security contact on Bezdroza and Ebookpoint. Security.txt contact only; no testing authorization is stated.",
+      "id": "Kontak keamanan bersama Helion di Bezdroza dan Ebookpoint. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-home-pl",
+    "name": "home.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://home.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@home.pl",
+    "securitytxt_url": "https://home.pl/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/search?q=security%40home.pl",
+    "hall_of_fame_url": null,
+    "domains": [
+      "home.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "home.pl hosting provider security.txt contact. No policy inviting security testing was found, so no testing authorization is stated.",
+      "id": "Kontak security.txt penyedia hosting home.pl. Tidak ditemukan kebijakan yang mengundang pengujian keamanan, sehingga tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-jakdojade",
+    "name": "Jakdojade",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://jakdojade.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@jakdojade.pl",
+    "securitytxt_url": "https://jakdojade.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jakdojade.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Jakdojade publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "Jakdojade menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-kalbi",
+    "name": "Kalbi.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kalbi.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kontakt@kalbi.pl",
+    "securitytxt_url": "https://www.kalbi.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kalbi.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
+      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pl-kn-white-hats-wroc-aw-university-of-science-and-technology",
     "name": "KN White Hats, Wrocław University of Science and Technology",
     "country_code": "PL",
@@ -118,6 +1150,590 @@
     "notes": {
       "en": "Student security group reporting channel (kn.whitehats@pwr.edu.pl). Asks for affected URL, discovery time, evidence and PoC; can forward anonymously; the reporter may be named to the responsible portal if they wish. No testing authorization or safe-harbor statement.",
       "id": "Saluran pelaporan grup keamanan mahasiswa (kn.whitehats@pwr.edu.pl). Meminta URL terdampak, waktu penemuan, bukti dan PoC; dapat diteruskan anonim; pelapor boleh disebutkan ke portal terkait jika mau. Tidak ada izin pengujian atau pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "pl-koleo",
+    "name": "KOLEO",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://koleo.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admins@koleo.pl",
+    "securitytxt_url": "https://koleo.pl/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "koleo.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "KOLEO publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "KOLEO menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-kostbet",
+    "name": "KOST-BET",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kostbet.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ds@dawidsobieraj.pl",
+    "securitytxt_url": "https://kostbet.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kostbet.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
+      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-kupbilecik",
+    "name": "KupBilecik.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kupbilecik.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@kupbilecik.pl",
+    "securitytxt_url": "https://kupbilecik.pl/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/3E0B12E3C283A42506BE4EAA6ECB0C8AF2AB0C2C",
+    "hall_of_fame_url": null,
+    "domains": [
+      "kupbilecik.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
+      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-mapa-turystyczna",
+    "name": "mapa-turystyczna.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mapa-turystyczna.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@mapa-turystyczna.pl",
+    "securitytxt_url": "https://mapa-turystyczna.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mapa-turystyczna.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
+      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-mbank",
+    "name": "mBank",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mbank.pl/pdf/inne/cert-mbank-rfc2350.pdf",
+    "policy_url": "https://www.mbank.pl/pdf/inne/cert-mbank-rfc2350.pdf",
+    "contact_url": null,
+    "contact_email": "cert@mbank.pl",
+    "securitytxt_url": "https://www.mbank.pl/.well-known/security.txt",
+    "pgp_key_url": "https://www.mbank.pl/pomoc/info/certyfikat/cert-mbank.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "mbank.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT mBank reporting contact published in security.txt with an RFC 2350 profile. No permission to test is stated in the readable evidence.",
+      "id": "Kontak pelaporan CERT mBank diterbitkan di security.txt dengan profil RFC 2350. Tidak ada izin pengujian yang dinyatakan dalam evidence yang terbaca."
+    }
+  },
+  {
+    "id": "pl-media-expert",
+    "name": "Media Expert",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mediaexpert.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "disclosure@enp.pl",
+    "securitytxt_url": "https://mediaexpert.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mediaexpert.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
+      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-muzeum-historii-polski",
+    "name": "Muzeum Historii Polski",
+    "country_code": "PL",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://muzhp.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@muzhp.pl",
+    "securitytxt_url": "https://muzhp.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "muzhp.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
+      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-najlepsi-bukmacherzy",
+    "name": "Najlepsi Bukmacherzy",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://najlepsibukmacherzy.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@netpositive.pl",
+    "securitytxt_url": "https://najlepsibukmacherzy.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "najlepsibukmacherzy.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
+      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-nask",
+    "name": "NASK",
+    "country_code": "PL",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://dns.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securitytxt@nask.pl",
+    "securitytxt_url": "https://www.nask.pl/.well-known/security.txt",
+    "pgp_key_url": "https://www.nask.pl/pgp_securitytxt.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "dns.pl",
+      "nask.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NASK operates the .pl domain registry at dns.pl. Security.txt contact only; no testing authorization is stated.",
+      "id": "NASK mengoperasikan registry domain .pl di dns.pl. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-neonet",
+    "name": "NEONET",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://neonet.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@x-kom.pl",
+    "securitytxt_url": "https://www.neonet.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "neonet.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact at parent x-kom published in security.txt. No permission to test is stated.",
+      "id": "Kontak pelaporan di induk x-kom diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-niebezpiecznik",
+    "name": "Niebezpiecznik.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://niebezpiecznik.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@niebezpiecznik.pl",
+    "securitytxt_url": "https://niebezpiecznik.pl/.well-known/security.txt",
+    "pgp_key_url": "https://niebezpiecznik.pl/niebezpiecznik.gpg",
+    "hall_of_fame_url": null,
+    "domains": [
+      "niebezpiecznik.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Niebezpiecznik.pl publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "Niebezpiecznik.pl menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-nodea",
+    "name": "Nodea",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://nodea.io/en/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bok@nodea.pl",
+    "securitytxt_url": "https://nodea.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nodea.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nodea is a Polish cloud provider whose security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
+      "id": "Nodea adalah penyedia cloud Polandia yang security.txt-nya mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-opi-pib",
+    "name": "Ośrodek Przetwarzania Informacji – Państwowy Instytut Badawczy",
+    "country_code": "PL",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://opi.org.pl/czym-sie-zajmujemy/oprogramowanie/bezpieczenstwo-w-systemach/",
+    "policy_url": "https://opi.org.pl/czym-sie-zajmujemy/oprogramowanie/bezpieczenstwo-w-systemach/",
+    "contact_url": null,
+    "contact_email": "security@opi.org.pl",
+    "securitytxt_url": "https://opi.org.pl/.well-known/security.txt",
+    "pgp_key_url": "https://opi.org.pl/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "opi.org.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "State research institute page asking anyone who noticed a vulnerability in its systems to email the security team. No testing permission is stated.",
+      "id": "Halaman institut riset negara yang meminta siapa pun yang menemukan kerentanan di sistemnya untuk mengirim email ke tim keamanan. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-pcpm",
+    "name": "Fundacja Polskie Centrum Pomocy Międzynarodowej",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://pcpm.org.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@pcpm.org.pl",
+    "securitytxt_url": "https://pcpm.org.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pcpm.org.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact for the Polish Center for International Aid foundation. No testing permission is stated.",
+      "id": "Kontak pelaporan security.txt untuk yayasan Polish Center for International Aid. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-pesa",
+    "name": "PESA",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://pesa.pl/en/pesa-vulnerability-disclosure-programme/",
+    "policy_url": "https://pesa.pl/en/pesa-vulnerability-disclosure-programme/",
+    "contact_url": null,
+    "contact_email": "csirt@pesa.pl",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://pesa.pl/.well-known/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "pesa.pl"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure programme encourages researchers to report vulnerabilities in PESA products, with security testing authorized only for products explicitly in the policy scope.",
+      "id": "Program pengungkapan kerentanan mendorong peneliti melaporkan kerentanan produk PESA, dengan pengujian keamanan hanya diizinkan untuk produk yang eksplisit dalam scope kebijakan."
     }
   },
   {
@@ -160,6 +1776,79 @@
     }
   },
   {
+    "id": "pl-polska-press",
+    "name": "Polska Press",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://dziennikbaltycki.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "secvul@polskapress.pl",
+    "securitytxt_url": "https://dziennikbaltycki.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dziennikbaltycki.pl",
+      "dzienniklodzki.pl",
+      "dziennikpolski24.pl",
+      "dziennikzachodni.pl",
+      "e-budownictwo.pl",
+      "ppstatic.pl",
+      "sportowy24.pl",
+      "strefabiznesu.pl",
+      "strefaedukacji.pl",
+      "stronazdrowia.pl",
+      "telemagazyn.pl",
+      "to.com.pl",
+      "wiadomosci24.pl",
+      "wroclaw.naszemiasto.pl",
+      "wspolczesna.pl",
+      "expressbydgoski.pl",
+      "expressilustrowany.pl",
+      "gazetakrakowska.pl",
+      "gazetalubuska.pl",
+      "gazetawroclawska.pl",
+      "gk24.pl",
+      "gloswielkopolski.pl",
+      "gol24.pl",
+      "gp24.pl",
+      "gs24.pl",
+      "i.pl",
+      "kurierlubelski.pl",
+      "motofakty.pl",
+      "naszemiasto.pl",
+      "nowiny24.pl",
+      "nowosci.com.pl",
+      "nto.pl",
+      "pomorska.pl",
+      "poranny.pl",
+      "regiodom.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Shared Polska Press security contact across its regional news sites; published security.txt expired at the end of 2025. Security.txt contact only; no testing authorization is stated.",
+      "id": "Kontak keamanan bersama Polska Press di situs berita regionalnya; security.txt yang diterbitkan kedaluwarsa pada akhir 2025. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "pl-pozna-university-of-technology-hackpp",
     "name": "Poznań University of Technology: hackPP",
     "country_code": "PL",
@@ -194,6 +1883,451 @@
     "notes": {
       "en": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Rewards are risk-based; a 3-month internship is offered to PUT students for serious bugs. First reporter only; testing limited to PUT systems/domains; DoS, social engineering, brute force and data extraction prohibited; no public disclosure without approval. Reports to hackpp@put.poznan.pl (24/7).",
       "id": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Hadiah berdasarkan risiko; mahasiswa PUT dapat magang 3 bulan untuk bug serius. Hanya pelapor pertama; pengujian terbatas pada sistem/domain PUT; DoS, social engineering, brute force dan ekstraksi data dilarang; tidak boleh mengungkap publik tanpa persetujuan. Laporan ke hackpp@put.poznan.pl (24/7)."
+    }
+  },
+  {
+    "id": "pl-radio-wroclaw",
+    "name": "Radio Wrocław",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.radiowroclaw.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@radiowroclaw.pl",
+    "securitytxt_url": "https://radiowroclaw.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "radiowroclaw.pl",
+      "prw.pl",
+      "radioram.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact for Radio Wrocław and Radio RAM. No testing permission is stated.",
+      "id": "Kontak pelaporan security.txt untuk Radio Wrocław dan Radio RAM. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-rankomat",
+    "name": "Rankomat.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://rankomat.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@rankomat.pl",
+    "securitytxt_url": "https://rankomat.pl/.well-known/security.txt",
+    "pgp_key_url": "https://rankomat.pl/.well-known/security-pgp.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "rankomat.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Rankomat.pl publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "Rankomat.pl menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-ringier-axel-springer-polska",
+    "name": "Ringier Axel Springer Polska",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ringieraxelspringer.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@ringieraxelspringer.pl",
+    "securitytxt_url": "https://www.auto-swiat.pl/.well-known/security.txt",
+    "pgp_key_url": "https://www.ringieraxelspringer.pl/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "auto-swiat.pl",
+      "businessinsider.com.pl",
+      "komputerswiat.pl",
+      "medonet.pl",
+      "noizz.pl",
+      "ringieraxelspringer.pl",
+      "ofeminin.pl",
+      "onet.pl",
+      "opineo.pl",
+      "plejada.pl",
+      "przegladsportowy.pl",
+      "newsweek.pl",
+      "skapiec.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Shared group security contact for Auto Swiat and Business Insider Polska. Security.txt contact only; no testing authorization is stated.",
+      "id": "Kontak keamanan bersama grup untuk Auto Swiat dan Business Insider Polska. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-rmf",
+    "name": "RMF",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rmf.fm/security-policy.txt",
+    "policy_url": "https://www.rmf.fm/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "issue@rmf.fm",
+    "securitytxt_url": "https://rmf24.pl/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rmf24.pl",
+      "rmfclassic.pl",
+      "rmfmaxx.pl",
+      "rmfmaxxx.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RMF security policy text gives contacts for technical issues and states that no bug bounty or vulnerability disclosure policy is offered. No testing permission is stated.",
+      "id": "Teks kebijakan keamanan RMF memberikan kontak untuk masalah teknis dan menyatakan tidak ada bug bounty atau kebijakan pengungkapan kerentanan yang ditawarkan. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-saascity",
+    "name": "SaaSCity",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://saascity.io/security",
+    "policy_url": "https://saascity.io/security",
+    "contact_url": null,
+    "contact_email": "support@saascity.io",
+    "securitytxt_url": "https://saascity.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "saascity.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against research done in good faith that follows these rules:",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SaaSCity is a SaaS directory with a vulnerability reporting policy, safe harbor for good faith research, and credit; no paid bounty.",
+      "id": "SaaSCity adalah direktori SaaS dengan kebijakan pelaporan kerentanan, safe harbor untuk riset good faith, dan kredit; tanpa bounty berbayar."
+    }
+  },
+  {
+    "id": "pl-skupszop",
+    "name": "SkupSzop.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://skupszop.pl/",
+    "policy_url": null,
+    "contact_url": "https://skupszop.pl/informacje-o-firmie-s-1",
+    "contact_email": "incydenty@skupszop.pl",
+    "securitytxt_url": "https://skupszop.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skupszop.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt incident reporting contact for the SkupSzop.pl bookshop. No testing permission is stated.",
+      "id": "Kontak pelaporan insiden security.txt untuk toko buku SkupSzop.pl. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-swiat-czytnikow",
+    "name": "Świat Czytników",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://swiatczytnikow.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "rd@webaudit.pl",
+    "securitytxt_url": "https://swiatczytnikow.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "swiatczytnikow.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-syskonf",
+    "name": "Syskonf",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.syskonf.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@netventure.pl",
+    "securitytxt_url": "https://www.syskonf.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "syskonf.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt invites vulnerability reports for Syskonf services and applications by email; no testing authorization is stated.",
+      "id": "Security.txt mengundang laporan kerentanan untuk layanan dan aplikasi Syskonf melalui email; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-tatara",
+    "name": "Tatara",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tatara.com.pl/",
+    "policy_url": null,
+    "contact_url": "https://tatara.com.pl/kontakt/",
+    "contact_email": null,
+    "securitytxt_url": "https://tatara.com.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tatara.com.pl"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tatara publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "Tatara menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-the-software-house",
+    "name": "The Software House",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tsh.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webtesting@tsh.io",
+    "securitytxt_url": "https://tsh.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tsh.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. A web testing contact is published in security.txt.",
+      "id": "Kontak web testing diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    }
+  },
+  {
+    "id": "pl-tim",
+    "name": "TIM",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.tim.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sklep.pomoc@tim.pl",
+    "securitytxt_url": "https://www.tim.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tim.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TIM publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "TIM menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -232,6 +2366,279 @@
     "notes": {
       "en": "acknowledgment publishable with consent; very new institution",
       "id": "acknowledgment dapat diterbitkan dengan persetujuan; institusi sangat baru"
+    }
+  },
+  {
+    "id": "pl-uokik",
+    "name": "Urząd Ochrony Konkurencji i Konsumentów",
+    "country_code": "PL",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://uokik.gov.pl/",
+    "policy_url": "https://csirt.gov.pl/cee/cyber-security-incident-report/978,Cyber-security-incident-reporting.html",
+    "contact_url": null,
+    "contact_email": "webmaster@uokik.gov.pl",
+    "securitytxt_url": "https://uokik.gov.pl/.well-known/security.txt",
+    "pgp_key_url": "https://csirt.gov.pl/cee/pgp-public-key/75,PGP-PUBLIC-KEY.html",
+    "hall_of_fame_url": null,
+    "domains": [
+      "uokik.gov.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UOKiK security.txt lists a general webmaster contact and directs IT incidents to CSIRT GOV (incydent@csirt.gov.pl); no testing authorization is stated.",
+      "id": "Security.txt UOKiK mencantumkan kontak webmaster umum dan mengarahkan insiden IT ke CSIRT GOV (incydent@csirt.gov.pl); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-urbanity",
+    "name": "Urbanity.pl",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.urbanity.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@urbanity.pl",
+    "securitytxt_url": "https://www.urbanity.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "urbanity.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Urbanity.pl publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "Urbanity.pl menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-verseo",
+    "name": "Verseo",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://verseo.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@verseo.pl",
+    "securitytxt_url": "https://verseo.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "verseo.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-webdisk",
+    "name": "WebDisk",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://webdisk.io/vdp",
+    "policy_url": "https://webdisk.io/vdp",
+    "contact_url": null,
+    "contact_email": "security@webdisk.io",
+    "securitytxt_url": "https://webdisk.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "webdisk.io",
+      "webdisk.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in accordance with this policy, in good faith and without intent to cause harm, we will not bring civil claims against you or initiate criminal proceedings in relation to the research itself.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope covers webdisk.pl, webdisk.io, panels and applications; customer data and services are out of scope and no monetary rewards are paid.",
+      "id": "Scope mencakup webdisk.pl, webdisk.io, panel dan aplikasi; data dan layanan pelanggan di luar scope dan tidak ada hadiah uang."
+    }
+  },
+  {
+    "id": "pl-x-kom",
+    "name": "x-kom",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.x-kom.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@x-kom.pl",
+    "securitytxt_url": "https://www.x-kom.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "x-kom.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "x-kom publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "x-kom menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-zaufana-trzecia-strona",
+    "name": "Zaufana Trzecia Strona",
+    "country_code": "PL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://zaufanatrzeciastrona.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "adam@zaufanatrzeciastrona.pl",
+    "securitytxt_url": "https://zaufanatrzeciastrona.pl/.well-known/security.txt",
+    "pgp_key_url": "https://zaufanatrzeciastrona.pl/pgp_adam.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "zaufanatrzeciastrona.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt with a PGP key; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kunci PGP; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "pl-zory",
+    "name": "Miasto Żory",
+    "country_code": "PL",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://zory.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "at@um.zory.pl",
+    "securitytxt_url": "https://zory.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zory.pl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Miasto Żory publishes a security.txt reporting contact. No testing authorization is stated.",
+      "id": "Miasto Żory menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
     }
   }
 ]
