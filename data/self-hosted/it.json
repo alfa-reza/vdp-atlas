@@ -1091,6 +1091,46 @@
     }
   },
   {
+    "id": "it-riello-ups",
+    "name": "Riello UPS (RPS)",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.riello-ups.com/pages/177-vulnerability-and-incident-disclosure",
+    "policy_url": "https://www.riello-ups.com/pages/177-vulnerability-and-incident-disclosure",
+    "contact_url": null,
+    "contact_email": "security-incident@riello-ups.com",
+    "securitytxt_url": "https://riello-ups.hu/.well-known/security.txt",
+    "pgp_key_url": "https://www.riello-ups.com/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "riello-ups.com",
+      "riello-ups.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian UPS maker Riello UPS (RPS), part of the Riello Elettronica group, supports coordinated vulnerability disclosure and encourages responsible vulnerability testing, with reports by PGP encrypted email.",
+      "id": "Produsen UPS Italia Riello UPS (RPS), bagian dari grup Riello Elettronica, mendukung pengungkapan kerentanan terkoordinasi dan mendorong pengujian kerentanan yang bertanggung jawab, dengan laporan lewat email terenkripsi PGP."
+    }
+  },
+  {
     "id": "it-roma-capitale-ufficio-minacce-vulnerabilita",
     "name": "Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità",
     "country_code": "IT",
