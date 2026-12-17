@@ -153,6 +153,43 @@
     }
   },
   {
+    "id": "in-audienceconnect",
+    "name": "AudienceConnect",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://audienceconnect.ai/security/",
+    "policy_url": "https://audienceconnect.ai/security/",
+    "contact_url": null,
+    "contact_email": "security@audienceconnect.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "audienceconnect.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian operator Datalogy Digital Pvt. Ltd. invites vulnerability reports by email with acknowledgement within 2 business days; the policy grants no testing permission.",
+      "id": "Operator India Datalogy Digital Pvt. Ltd. menerima laporan kerentanan lewat email dengan konfirmasi dalam 2 hari kerja; kebijakan ini tidak memberi izin pengujian."
+    }
+  },
+  {
     "id": "in-axis-bank",
     "name": "Axis Bank",
     "country_code": "IN",
@@ -738,6 +775,44 @@
     }
   },
   {
+    "id": "in-d-card",
+    "name": "D-Card",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://d-card.io/security",
+    "policy_url": "https://d-card.io/security",
+    "contact_url": "https://d-card.io/contact",
+    "contact_email": "security@d-card.io",
+    "securitytxt_url": "https://d-card.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "d-card.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated. Policy describes reporting by email and states no paid bug bounty.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan. Policy menjelaskan pelaporan via email dan menyatakan tidak ada bug bounty berbayar."
+    }
+  },
+  {
     "id": "in-devi-prime-care",
     "name": "Devi Prime Care",
     "country_code": "IN",
@@ -846,6 +921,44 @@
     "notes": {
       "en": "Indian used-car marketplace Droom bug bounty page.",
       "id": "Halaman bug bounty pasar mobil bekas India Droom."
+    }
+  },
+  {
+    "id": "in-euredas",
+    "name": "Euredas",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.euredas.ai/security#disclosure",
+    "policy_url": "https://www.euredas.ai/security#disclosure",
+    "contact_url": null,
+    "contact_email": "security@euredas.ai",
+    "securitytxt_url": "https://www.euredas.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "euredas.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue or support legal action against researchers who act in good faith",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure for the marketing site, with credit after a fix ships if desired.",
+      "id": "Pengungkapan bertanggung jawab untuk situs pemasaran, dengan kredit setelah perbaikan dirilis bila diinginkan."
     }
   },
   {
@@ -3694,6 +3807,45 @@
     "notes": {
       "en": "Upstox's bug bounty page lists severity categories from Critical+ to Informational+, in-scope subdomains including smallcases and streak, requires a Gmail account to submit via its form, decides monetary rewards case by case, and contains no safe harbor statement.",
       "id": "Halaman bug bounty Upstox mencantumkan kategori keparahan dari Critical+ hingga Informational+, subdomain dalam cakupan termasuk smallcases dan streak, mewajibkan akun Gmail untuk mengirim lewat formulirnya, menentukan hadiah uang kasus per kasus, dan tidak memuat pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "in-vakilat",
+    "name": "Vakilat",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vakilat.io/security",
+    "policy_url": "https://www.vakilat.io/security",
+    "contact_url": null,
+    "contact_email": "security@vakilat.io",
+    "securitytxt_url": "https://www.vakilat.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vakilat.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. Report privately by email; do not run denial-of-service or automated volume testing.",
+      "id": "Laporkan secara privat lewat email; jangan jalankan denial-of-service atau pengujian volume otomatis. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
     }
   },
   {
