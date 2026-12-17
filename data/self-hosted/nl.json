@@ -15356,7 +15356,8 @@
     "contact_url": "https://www.triodos.com/en/security-contact",
     "securitytxt_url": "https://www.triodos.nl/.well-known/security.txt",
     "domains": [
-      "triodos.nl"
+      "triodos.nl",
+      "triodos.es"
     ],
     "notes": {
       "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
