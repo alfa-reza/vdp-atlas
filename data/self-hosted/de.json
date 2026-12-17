@@ -876,7 +876,9 @@
     "domains": [
       "eon.se",
       "eon.com",
-      "eon.dk"
+      "eon.dk",
+      "eon.ro",
+      "eon.hu"
     ],
     "channels": [
       "email",
@@ -921,7 +923,10 @@
       "lippu.fi",
       "eventim.com.br",
       "livepass.com.br",
-      "ticketone.it"
+      "ticketone.it",
+      "eventim.ro",
+      "eventim.hu",
+      "eventim.sk"
     ],
     "channels": [
       "email",
@@ -1417,7 +1422,9 @@
     "domains": [
       "hornbach.se",
       "hornbach.com",
-      "hornbach.at"
+      "hornbach.at",
+      "hornbach.ro",
+      "hornbach.sk"
     ],
     "channels": [
       "email",
@@ -1702,7 +1709,11 @@
       "lidl.dk",
       "lidl.fi",
       "lidl.es",
-      "lidl.it"
+      "lidl.it",
+      "lidl.ro",
+      "lidl.hu",
+      "lidl.sk",
+      "lidl.pt"
     ],
     "channels": [
       "email",

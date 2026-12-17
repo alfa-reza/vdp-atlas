@@ -408,7 +408,11 @@
       "notino.dk",
       "notino.fi",
       "notino.es",
-      "notino.it"
+      "notino.it",
+      "notino.ro",
+      "notino.hu",
+      "notino.sk",
+      "notino.pt"
     ],
     "channels": [
       "email",
