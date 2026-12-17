@@ -893,6 +893,44 @@
     }
   },
   {
+    "id": "us-authentik",
+    "name": "authentik",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://goauthentik.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@goauthentik.io",
+    "securitytxt_url": "https://goauthentik.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "goauthentik.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "us-automox",
     "name": "Automox",
     "country_code": "US",
@@ -3364,6 +3402,43 @@
     }
   },
   {
+    "id": "us-clazar",
+    "name": "Clazar",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://clazar.io/vulnerability-disclosure-policy",
+    "policy_url": "https://clazar.io/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@clazar.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clazar.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Safe Harbor Clazar is committed to working with security researchers who:",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "In scope *.clazar.io; valid reports recognized in Security Hall of Fame; automated scanning without coordination out of scope.",
+      "id": "In scope *.clazar.io; laporan valid diakui di Security Hall of Fame; scanning otomatis tanpa koordinasi di luar scope."
+    }
+  },
+  {
     "id": "us-clean-email",
     "name": "Clean Email",
     "country_code": "US",
@@ -4037,6 +4112,44 @@
     }
   },
   {
+    "id": "us-courtyard",
+    "name": "Courtyard",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://courtyard.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@courtyard.io",
+    "securitytxt_url": "https://courtyard.io/.well-known/security.txt",
+    "pgp_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x50A5510F9ABA0A5A94E97FF47DA69122D0AB9C62",
+    "hall_of_fame_url": null,
+    "domains": [
+      "courtyard.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Collectibles marketplace with vaulted physical cards. Reporting contact only; no testing permission is stated.",
+      "id": "Marketplace koleksi dengan kartu fisik tersimpan di vault. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "us-covermymeds",
     "name": "CoverMyMeds",
     "country_code": "US",
@@ -4111,6 +4224,44 @@
     }
   },
   {
+    "id": "us-craftquest",
+    "name": "CraftQuest",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://craftquest.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ryan@mijingo.com",
+    "securitytxt_url": "https://craftquest.io/.well-known/security.txt",
+    "pgp_key_url": "https://craftquest.io/pgp-key.txt",
+    "hall_of_fame_url": "https://craftquest.io/hall-of-fame",
+    "domains": [
+      "craftquest.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy page returned 404 and security.txt expired 2026-12-16; verify channel first. Reporting contact only; no testing permission is stated.",
+      "id": "Halaman policy 404 dan security.txt kedaluwarsa 2026-12-16; verifikasi kanal dulu. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "us-crestline-federal-credit-union",
     "name": "Crestline Federal Credit Union",
     "country_code": "US",
@@ -4148,6 +4299,45 @@
     }
   },
   {
+    "id": "us-crossell",
+    "name": "Crossell",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.crossell.io/security#responsible-disclosure",
+    "policy_url": "https://www.crossell.io/security#responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@crossell.io",
+    "securitytxt_url": "https://www.crossell.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "crossell.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We acknowledge good-faith reports and will not pursue legal action against researchers who follow these guidelines.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure section on security page; early-stage product without ISO 27001 or SOC 2 yet.",
+      "id": "Bagian responsible disclosure di halaman security; produk tahap awal belum ISO 27001 atau SOC 2."
+    }
+  },
+  {
     "id": "us-cruise",
     "name": "Cruise",
     "country_code": "US",
@@ -4182,6 +4372,45 @@
     "notes": {
       "en": "Cruise is a US autonomous vehicle company with a security page. Listed in diodb as full safe harbor (unverified).",
       "id": "Cruise adalah perusahaan kendaraan otonom Amerika Serikat dengan halaman keamanan."
+    }
+  },
+  {
+    "id": "us-ctfd",
+    "name": "CTFd",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ctfd.io/",
+    "policy_url": null,
+    "contact_url": "https://ctfd.io/contact/",
+    "contact_email": "support@ctfd.io",
+    "securitytxt_url": "https://ctfd.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ctfd.io"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -5112,6 +5341,46 @@
     }
   },
   {
+    "id": "us-disclose-io",
+    "name": "disclose.io",
+    "country_code": "US",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://disclose.io/security/",
+    "policy_url": "https://disclose.io/security/",
+    "contact_url": "https://disclose.io/security/#report",
+    "contact_email": "security@disclose.io",
+    "securitytxt_url": "https://disclose.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "disclose.io",
+      "disclosecon.com"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Authorized concerning any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP with in-scope assets, report form and email; no Hall of Fame or financial compensation.",
+      "id": "VDP dengan aset dalam scope, formulir laporan dan email; tanpa Hall of Fame atau kompensasi finansial."
+    }
+  },
+  {
     "id": "us-douglas-county",
     "name": "Douglas County",
     "country_code": "US",
@@ -6005,6 +6274,44 @@
     }
   },
   {
+    "id": "us-everflow",
+    "name": "Everflow",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.everflow.io/legal/vulnerability-disclosure",
+    "policy_url": "https://www.everflow.io/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@everflow.io",
+    "securitytxt_url": "https://www.everflow.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "everflow.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy stating what may be tested, with safe harbor and rewards sections.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang menyatakan apa yang boleh diuji, dengan bagian safe harbor dan hadiah."
+    }
+  },
+  {
     "id": "us-exabeam-com",
     "name": "exabeam.com",
     "country_code": "US",
@@ -6039,6 +6346,45 @@
     "notes": {
       "en": "US security analytics vendor Exabeam exposes a security.txt channel for vulnerability reports.",
       "id": "Vendor analitik keamanan asal AS, Exabeam, menyediakan kanal security.txt untuk laporan kerentanan."
+    }
+  },
+  {
+    "id": "us-expo",
+    "name": "Expo",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://expo.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vulnerability-disclosures@expo.dev",
+    "securitytxt_url": "https://expo.dev/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "expo.io",
+      "expo.dev"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -6750,6 +7096,45 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "us-fluxx",
+    "name": "Fluxx",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.fluxx.io/security",
+    "policy_url": "https://www.fluxx.io/security",
+    "contact_url": null,
+    "contact_email": "security@fluxxlabs.com",
+    "securitytxt_url": "https://www.fluxx.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fluxx.io",
+      "fluxxlabs.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP inviting researchers, covering Fluxx grant management application endpoints.",
+      "id": "VDP yang mengundang peneliti, mencakup endpoint aplikasi manajemen hibah Fluxx."
+    }
+  },
+  {
     "id": "us-follow-up-boss",
     "name": "Follow Up Boss",
     "country_code": "US",
@@ -7080,6 +7465,44 @@
     "notes": {
       "en": "US medical technology company publishing a coordinated vulnerability disclosure process.",
       "id": "Perusahaan teknologi medis Amerika Serikat yang menerbitkan proses pengungkapan kerentanan terkoordinasi."
+    }
+  },
+  {
+    "id": "us-geocodio",
+    "name": "Geocodio",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.geocod.io/responsible-disclosure-policy/",
+    "policy_url": "https://www.geocod.io/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@geocod.io",
+    "securitytxt_url": "https://www.geocod.io/security.txt",
+    "pgp_key_url": "https://www.geocod.io/pgp-key.txt",
+    "hall_of_fame_url": "https://www.geocod.io/responsible-disclosure-policy/",
+    "domains": [
+      "geocod.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue any legal action against you if you obey the rules above.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy with rules for researchers and Hall of Fame; no cash compensation.",
+      "id": "Kebijakan responsible disclosure dengan aturan bagi peneliti dan Hall of Fame; tanpa kompensasi tunai."
     }
   },
   {
@@ -7500,6 +7923,45 @@
     "notes": {
       "en": "The security.txt file states Testing-Consent: None and says its existence does not imply consent to perform security tests against www.gwinnettcounty.com.",
       "id": "Berkas security.txt menyatakan Testing-Consent: None dan bahwa keberadaannya tidak berarti persetujuan untuk melakukan pengujian keamanan terhadap www.gwinnettcounty.com."
+    }
+  },
+  {
+    "id": "us-hackhq",
+    "name": "HackHQ",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://hackhq.io/security",
+    "policy_url": "https://hackhq.io/security",
+    "contact_url": null,
+    "contact_email": "security@hackhq.io",
+    "securitytxt_url": "https://hackhq.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hackhq.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Acting in good faith under this policy means we will not pursue legal action related to your research.",
+    "recognition": [
+      "thanks",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy with scope; no paid bug bounty or monetary rewards, thanks and written acknowledgment where appropriate.",
+      "id": "Kebijakan responsible disclosure dengan scope; tanpa bug bounty berbayar atau hadiah uang, terima kasih dan pengakuan tertulis bila sesuai."
     }
   },
   {
@@ -8327,6 +8789,44 @@
     }
   },
   {
+    "id": "us-interviewing",
+    "name": "Interviewing.io",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://interviewing.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@interviewing.io",
+    "securitytxt_url": "https://interviewing.io/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/84BF02CF9E6829545625B58C4C569752A29A74CE",
+    "hall_of_fame_url": null,
+    "domains": [
+      "interviewing.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting instructions and in-scope issue types are published inside security.txt. Reporting channel only. No permission for security testing is stated.",
+      "id": "Instruksi pelaporan dan jenis isu dalam scope diterbitkan di dalam security.txt. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
     "category": "subnational_government",
     "channels": [
       "security_txt",
@@ -8967,6 +9467,43 @@
     }
   },
   {
+    "id": "us-kpa",
+    "name": "KPA",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://kpa.io/responsible-disclosure-policy",
+    "policy_url": "https://kpa.io/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "disclosure@kpa.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kpa.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "KPA Services, LLC will not initiate a lawsuit or law enforcement investigation against any researcher",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy with safe harbor commitment and no financial reward programme.",
+      "id": "Kebijakan responsible disclosure dengan komitmen safe harbor dan tanpa program hadiah finansial."
+    }
+  },
+  {
     "id": "us-kroger",
     "name": "Kroger",
     "country_code": "US",
@@ -9377,6 +9914,44 @@
     "notes": {
       "en": "Open to international researchers. Explicit public credit after validation/fix; response within 5 workdays.",
       "id": "Terbuka untuk peneliti internasional. Kredit publik eksplisit setelah validasi/perbaikan; respons dalam 5 hari kerja."
+    }
+  },
+  {
+    "id": "us-mediaura",
+    "name": "Mediaura",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://mediaura.io/security/disclosure",
+    "policy_url": "https://mediaura.io/security/disclosure",
+    "contact_url": null,
+    "contact_email": "security@mediaura.com",
+    "securitytxt_url": "https://mediaura.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mediaura.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good-faith effort to follow this policy, we will work with you to understand and fix the issue quickly, and we will not pursue legal action against you for your research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy with scope, safe harbor, public credit and no monetary rewards.",
+      "id": "Kebijakan vulnerability disclosure dengan scope, safe harbor, kredit publik, dan tanpa hadiah moneter."
     }
   },
   {
@@ -10721,6 +11296,44 @@
     }
   },
   {
+    "id": "us-nexflow",
+    "name": "NexFlow",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.nex-flow.io/security/policy",
+    "policy_url": "https://www.nex-flow.io/security/policy",
+    "contact_url": "https://www.nex-flow.io/#contact",
+    "contact_email": "security@nex-flow.io",
+    "securitytxt_url": "https://www.nex-flow.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.nex-flow.io/security/credits",
+    "domains": [
+      "nex-flow.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who follow the responsible disclosure guidelines above",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NexFlow is an automation services firm operated by Bridge Base LLC with a security policy and safe harbour.",
+      "id": "NexFlow adalah firma layanan otomasi yang dioperasikan Bridge Base LLC dengan kebijakan keamanan dan safe harbour."
+    }
+  },
+  {
     "id": "us-nike",
     "name": "Nike",
     "country_code": "US",
@@ -12062,6 +12675,44 @@
     "notes": {
       "en": "Regional transmission organization for the bulk power system. Scope: publicly accessible PJM systems, including www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Explicit safe harbor stated in policy for good-faith research. 180-day disclosure embargo; acknowledgement within five business days; researchers can be publicly recognized on request. No payment.",
       "id": "Organisasi transmisi regional sistem tenaga listrik. Cakupan: sistem PJM yang dapat diakses publik, termasuk www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Safe harbor eksplisit tertulis di kebijakan untuk riset iktikad baik. Embargo 180 hari; konfirmasi lima hari kerja; peneliti dapat diakui publik atas permintaan. Tidak ada pembayaran."
+    }
+  },
+  {
+    "id": "us-playcode",
+    "name": "Playcode",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://playcode.io/terms#section-24",
+    "policy_url": "https://playcode.io/terms#section-24",
+    "contact_url": null,
+    "contact_email": "security@playcode.io",
+    "securitytxt_url": "https://playcode.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "playcode.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Playcode is an AI app builder. It does not authorize security testing of its systems and does not pay for vulnerability reports; the contact is for reporting only.",
+      "id": "Playcode adalah pembangun aplikasi AI. Playcode tidak mengotorisasi pengujian keamanan sistemnya dan tidak membayar laporan kerentanan; kontak ini hanya untuk pelaporan."
     }
   },
   {
@@ -13492,6 +14143,45 @@
     }
   },
   {
+    "id": "us-sproutvideo",
+    "name": "SproutVideo",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://sproutvideo.com/vulnerability-disclosure-program.html",
+    "policy_url": "https://sproutvideo.com/vulnerability-disclosure-program.html",
+    "contact_url": null,
+    "contact_email": "support@sproutvideo.com",
+    "securitytxt_url": "https://vids.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://sproutvideo.com/security-acknowledgements.html",
+    "domains": [
+      "vids.io",
+      "sproutvideo.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "If you follow this policy and act in good faith, we will not pursue legal action related to your report.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. Unsolicited testing, scanning or probing is explicitly not authorized; no monetary rewards, optional public credit.",
+      "id": "Pengujian, pemindaian atau probing tanpa diminta secara eksplisit tidak diizinkan; tidak ada hadiah uang, ada kredit publik opsional. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    }
+  },
+  {
     "id": "us-standard",
     "name": "Standard",
     "country_code": "US",
@@ -14131,6 +14821,44 @@
     "notes": {
       "en": "US magazine publisher with a responsible disclosure policy.",
       "id": "Penerbit majalah asal AS dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "us-the-librarian",
+    "name": "The Librarian",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://thelibrarian.io/vulnerability-disclosure-policy",
+    "policy_url": "https://thelibrarian.io/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@thelibrarian.io",
+    "securitytxt_url": "https://thelibrarian.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thelibrarian.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who report vulnerabilities in good faith, comply with this policy, and avoid harm to our users or services.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope covers thelibrarian.io, mobile apps, browser extensions and backend APIs; no paid bounty, reporters are acknowledged in release notes.",
+      "id": "Scope mencakup thelibrarian.io, aplikasi mobile, ekstensi browser dan API backend; tidak ada bounty berbayar, pelapor diakui di release notes."
     }
   },
   {
@@ -15820,6 +16548,49 @@
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; zerowastesonoma.gov security.txt; check scope overlap with the existing Sonoma County entry",
       "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt zerowastesonoma.gov; periksa tumpang tindih scope dengan entri Sonoma County eksisting"
+    }
+  },
+  {
+    "id": "us-ziprecruiter",
+    "name": "ZipRecruiter",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.ziprecruiter.global/en/security",
+    "policy_url": "https://www.ziprecruiter.global/en/security",
+    "contact_url": null,
+    "contact_email": "security@ziprecruiter.com",
+    "securitytxt_url": "https://jobboard.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jobboard.io",
+      "ziprecruiter.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "invite_only",
+      "en": "Private bug bounty programme; email security@ziprecruiter.com to be invited.",
+      "id": "Program bug bounty privat; kirim email ke security@ziprecruiter.com untuk diundang."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Private invite-only bug bounty programme run by ZipRecruiter, covering JobBoard.io.",
+      "id": "Program bug bounty privat khusus undangan yang dijalankan ZipRecruiter, mencakup JobBoard.io."
     }
   }
 ]

@@ -138,6 +138,12 @@
     "name_id": "Botswana"
   },
   {
+    "country_code": "BY",
+    "slug": "Belarus",
+    "name_en": "Belarus",
+    "name_id": "Belarus"
+  },
+  {
     "country_code": "BZ",
     "slug": "Belize",
     "name_en": "Belize",

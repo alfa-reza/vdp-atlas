@@ -849,6 +849,45 @@
     }
   },
   {
+    "id": "es-flanks",
+    "name": "Flanks",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://flanks.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@flanks.io",
+    "securitytxt_url": "https://flanks.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flanks.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "es-illes-balears-ib-digital-consell-de-mallorca",
     "name": "Illes Balears; IB Digital / Consell de Mallorca",
     "country_code": "ES",
@@ -1676,6 +1715,43 @@
     "notes": {
       "en": "Spanish streaming guide site. Its security.txt lists service@werstreamt.es as the contact. Reporting channel only; no testing authorization is stated.",
       "id": "Situs panduan streaming Spanyol. security.txt-nya mencantumkan service@werstreamt.es sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "es-xygeni",
+    "name": "Xygeni",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://xygeni.io/security/",
+    "policy_url": "https://xygeni.io/security/",
+    "contact_url": null,
+    "contact_email": "security@xygeni.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "xygeni.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Application security company headquartered in Spain. Its security page asks vulnerabilities to be reported privately by email with reproduction details. Reporting contact only, with no testing authorization stated.",
+      "id": "Perusahaan keamanan aplikasi yang berkantor pusat di Spanyol. Halaman keamanannya meminta kerentanan dilaporkan secara privat lewat email beserta detail reproduksi. Hanya kontak pelaporan, tanpa izin pengujian yang dinyatakan."
     }
   }
 ]

@@ -1,5 +1,45 @@
 [
   {
+    "id": "hk-allswap",
+    "name": "AllSwap",
+    "country_code": "HK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://allswap.io/disclosure",
+    "policy_url": "https://allswap.io/disclosure",
+    "contact_url": null,
+    "contact_email": "service@allswap.io",
+    "securitytxt_url": "https://allswap.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://allswap.io/disclosure#thanks",
+    "domains": [
+      "allswap.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who comply with this policy and act in good faith",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope covers allswap.io web apps and APIs; public credit after fix with consent; Telegram contact also listed.",
+      "id": "Scope mencakup web app dan API allswap.io; kredit publik setelah perbaikan dengan persetujuan; kontak Telegram juga tercantum."
+    }
+  },
+  {
     "id": "hk-cuhk-itsc",
     "name": "CUHK ITSC",
     "country_code": "HK",
@@ -34,6 +74,46 @@
     "notes": {
       "en": "no recognition promised; incident-report policy (INM 001), internal-framed but public address infosec@cuhk.edu.hk; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; kebijakan pelaporan insiden (INM 001), berbingkai internal tetapi alamat publik infosec@cuhk.edu.hk; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "hk-dotwee",
+    "name": "DotWee",
+    "country_code": "HK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://dotwee.io/",
+    "policy_url": null,
+    "contact_url": "https://dotwee.com/contact",
+    "contact_email": "support@dotwee.com",
+    "securitytxt_url": "https://dotwee.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dotwee.io",
+      "dotwee.com"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {

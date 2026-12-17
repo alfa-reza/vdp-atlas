@@ -397,6 +397,45 @@
     "program_type": "passive"
   },
   {
+    "id": "kr-wiznet",
+    "name": "WIZnet",
+    "country_code": "KR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://wiznet.io/security",
+    "policy_url": "https://wiznet.io/security",
+    "contact_url": null,
+    "contact_email": "security@wiznet.io",
+    "securitytxt_url": "https://wiznet.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wiznet.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "KO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope covers WIZnet silicon, modules, official firmware and libraries and wiznet.io; no bug bounty, credit with permission.",
+      "id": "Scope mencakup silikon, modul, firmware dan library resmi WIZnet serta wiznet.io; tidak ada bug bounty, kredit dengan izin."
+    }
+  },
+  {
     "id": "kr-yonsei-university-security-team",
     "name": "Yonsei University Information Security Team",
     "country_code": "KR",

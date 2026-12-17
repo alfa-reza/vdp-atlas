@@ -564,6 +564,44 @@
     }
   },
   {
+    "id": "ae-pwned-labs",
+    "name": "Pwned Labs",
+    "country_code": "AE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://pwnedlabs.io/security-policy",
+    "policy_url": "https://pwnedlabs.io/security-policy",
+    "contact_url": "https://pwnedlabs.io/contact",
+    "contact_email": "security@pwnedlabs.io",
+    "securitytxt_url": "https://app.pwnedlabs.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pwnedlabs.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Research conducted in good faith and in line with this policy is authorized.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pwned Labs is a cloud security training platform with a disclosure policy, safe harbor, and credit for findings; no paid bounty.",
+      "id": "Pwned Labs adalah platform pelatihan keamanan cloud dengan kebijakan pengungkapan, safe harbor, dan kredit temuan; tanpa bounty berbayar."
+    }
+  },
+  {
     "id": "ae-tdra-aecert-incident",
     "name": "aeCERT / TDRA",
     "country_code": "AE",

@@ -5567,6 +5567,48 @@
     }
   },
   {
+    "id": "de-giant-swarm",
+    "name": "Giant Swarm",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.giantswarm.io/responsible-disclosure",
+    "policy_url": "https://www.giantswarm.io/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@giantswarm.io",
+    "securitytxt_url": "https://www.giantswarm.io/.well-known/security.txt",
+    "pgp_key_url": "https://www.giantswarm.io/.well_known/giantswarm-publickey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "giantswarm.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No monetary bounty; public credit and swag for new findings.",
+      "id": "Tanpa bounty uang; kredit publik dan swag untuk temuan baru."
+    },
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure statement focused on the platform; public credit and swag, no monetary bounty.",
+      "id": "Pernyataan responsible disclosure berfokus pada platform; kredit publik dan swag, tanpa bounty uang."
+    }
+  },
+  {
     "id": "de-giessen",
     "name": "Stadt Gießen",
     "country_code": "DE",
@@ -7051,6 +7093,46 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://www.hu-berlin.de/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "de-hybridclaw",
+    "name": "HybridClaw",
+    "country_code": "DE",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://hybridclaw.io/security",
+    "policy_url": "https://hybridclaw.io/security",
+    "contact_url": null,
+    "contact_email": "security@hybridai.one",
+    "securitytxt_url": "https://hybridclaw.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hybridclaw.io"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wer sich in gutem Glauben an diese Richtlinie hält, muss keine rechtlichen Schritte von unserer Seite befürchten.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy in German and English with safe harbor and optional hall of fame naming.",
+      "id": "Kebijakan responsible disclosure berbahasa Jerman dan Inggris dengan safe harbor dan pencantuman hall of fame opsional."
+    }
   },
   {
     "id": "de-hzdr",
@@ -9068,6 +9150,45 @@
     "notes": {
       "en": "German web hosting provider; PGP key is embedded in the security.txt. Reporting channel only; no testing authorization is stated.",
       "id": "Kanal pelaporan mittwald di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-moia",
+    "name": "MOIA",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.moia.io/en",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@moia.io",
+    "securitytxt_url": "https://www.moia.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moia.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "MOIA is a mobility company whose security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
+      "id": "MOIA adalah perusahaan mobilitas yang security.txt-nya mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -14573,6 +14694,45 @@
     }
   },
   {
+    "id": "de-vikunja",
+    "name": "Vikunja",
+    "country_code": "DE",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://vikunja.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@vikunja.io",
+    "securitytxt_url": "https://vikunja.io/security.txt",
+    "pgp_key_url": "https://vikunja.io/contact/security.pub",
+    "hall_of_fame_url": null,
+    "domains": [
+      "vikunja.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. Open source task manager; security contact published in security.txt.",
+      "id": "Manajer tugas open source; kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    }
+  },
+  {
     "id": "de-vogel-communications-group",
     "name": "Vogel Communications Group",
     "country_code": "DE",
@@ -15040,6 +15200,45 @@
     "notes": {
       "en": "German business magazine; security contact is the Handelsblatt Media Group address. Reporting channel only; no testing authorization is stated.",
       "id": "Kanal pelaporan WirtschaftsWoche di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-workwise",
+    "name": "Workwise",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.workwise.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@workwise.io",
+    "securitytxt_url": "https://workwise.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "workwise.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No testing authorization is stated; report only findings you already have. Security contact published in security.txt.",
+      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
     }
   },
   {

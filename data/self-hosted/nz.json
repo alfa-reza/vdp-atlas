@@ -344,6 +344,46 @@
     }
   },
   {
+    "id": "nz-iso-mate",
+    "name": "ISO Mate",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://isomate.io/en/security-hall-of-fame-2/",
+    "policy_url": "https://isomate.io/en/security-hall-of-fame-2/",
+    "contact_url": null,
+    "contact_email": "security@isomate.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://isomate.io/en/security-hall-of-fame-2/",
+    "domains": [
+      "isomate.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow our disclosure policy, we consider your research authorized and will not pursue legal action against you.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "No guaranteed paid bounty; discretionary retroactive rewards may be issued as the company grows.",
+      "id": "Tidak ada bounty berbayar yang dijamin; hadiah retroaktif diskresioner dapat diberikan seiring pertumbuhan perusahaan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security hall of fame with safe harbor for authorized good-faith research and possible discretionary retroactive rewards.",
+      "id": "Security hall of fame dengan safe harbor untuk riset good-faith yang diizinkan dan kemungkinan hadiah retroaktif diskresioner."
+    }
+  },
+  {
     "id": "nz-kiwibank",
     "name": "Kiwibank Responsible Disclosure Programme",
     "country_code": "NZ",
