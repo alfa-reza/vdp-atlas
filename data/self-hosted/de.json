@@ -1332,7 +1332,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "nivea.de",
-      "beiersdorf.com"
+      "beiersdorf.com",
+      "nivea.com.br"
     ],
     "channels": [
       "email",
@@ -7232,7 +7233,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "jameda.de"
+      "jameda.de",
+      "doctoralia.com.br"
     ],
     "channels": [
       "email",
