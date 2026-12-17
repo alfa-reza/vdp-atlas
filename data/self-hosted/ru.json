@@ -1,5 +1,274 @@
 [
   {
+    "id": "ru-1c-bitrix",
+    "name": "1C-Bitrix",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.1c-bitrix.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@bitrix.ru",
+    "securitytxt_url": "https://1c-bitrix.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "1c-bitrix.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian business software company. Its security.txt lists bugbounty@bitrix.ru. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Perusahaan perangkat lunak bisnis Rusia. security.txt-nya mencantumkan bugbounty@bitrix.ru. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "ru-1sept",
+    "name": "Pervoe Sentyabrya",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://1sept.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@1sept.ru",
+    "securitytxt_url": "https://1sept.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "1sept.ru",
+      "1september.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian education publisher. Its security.txt lists webmaster@1sept.ru and expired on 2025-12-31, while the site remains live. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Penerbit pendidikan Rusia. security.txt-nya mencantumkan webmaster@1sept.ru dan kedaluwarsa pada 2025-12-31, sementara situsnya tetap aktif. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "ru-b17",
+    "name": "B17",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.b17.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@b17.ru",
+    "securitytxt_url": "https://www.b17.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "b17.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-baltika",
+    "name": "Baltika Brewing Company",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://corporate.baltika.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsecurity@baltika.com",
+    "securitytxt_url": "http://www.baltika.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "baltika.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian brewing company. Its security.txt lists itsecurity@baltika.com. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Perusahaan bir Rusia. security.txt-nya mencantumkan itsecurity@baltika.com. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "ru-beeline",
+    "name": "Beeline Russia",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://beeline.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securitytxt@beeline.ru",
+    "securitytxt_url": "https://beeline.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "beeline.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian mobile and internet operator. Its security.txt lists securitytxt@beeline.ru. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Operator seluler dan internet Rusia. security.txt-nya mencantumkan securitytxt@beeline.ru. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "ru-cian",
+    "name": "Cian",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.cian.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@cian.ru",
+    "securitytxt_url": "https://www.cian.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cian.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian real estate marketplace. Its security.txt says security issues affecting Cian can be reported to security@cian.ru, in English or Russian. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Marketplace properti Rusia. security.txt-nya menyatakan masalah keamanan yang memengaruhi Cian dapat dilaporkan ke security@cian.ru, dalam bahasa Inggris atau Rusia. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "ru-cloud-ru",
+    "name": "Cloud.ru",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cloud.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@cloud.ru",
+    "securitytxt_url": "https://cloud.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cloud.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian cloud provider. Its security.txt lists security@cloud.ru as its security address and points its bug bounty programs to external platforms; this entry records only the company's own reporting contact. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Penyedia cloud Rusia. security.txt-nya mencantumkan security@cloud.ru sebagai alamat keamanan dan mengarahkan program bug bounty-nya ke platform eksternal; entri ini hanya mencatat kontak pelaporan milik perusahaan sendiri. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
     "id": "ru-discours",
     "name": "Discours",
     "country_code": "RU",
@@ -39,6 +308,870 @@
     }
   },
   {
+    "id": "ru-dr-web",
+    "name": "Dr.Web (Doctor Web)",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.drweb.ru/",
+    "policy_url": null,
+    "contact_url": "https://support.drweb.ru/new/security/",
+    "contact_email": "admin-msk-unix@drweb.com",
+    "securitytxt_url": "https://www.drweb.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "drweb.ru"
+    ],
+    "channels": [
+      "other",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian antivirus company Doctor Web. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Perusahaan antivirus Rusia Doctor Web. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-drevo",
+    "name": "Drevo",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://drevo-info.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kalugaman@gmail.com",
+    "securitytxt_url": "https://drevo-info.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "drevo-info.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian Orthodox encyclopedia project. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Proyek ensiklopedia Ortodoks Rusia. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-drive2",
+    "name": "DRIVE2",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.drive2.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@drive2.ru",
+    "securitytxt_url": "https://www.drive2.ru/.well-known/security.txt",
+    "pgp_key_url": "https://www.drive2.ru/assets/dynamic/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "drive2.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian automotive community platform. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Platform komunitas otomotif Rusia. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-farpost",
+    "name": "FarPost",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.farpost.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@farpost.com",
+    "securitytxt_url": "https://farpost.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "farpost.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian classifieds platform. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Platform iklan baris Rusia. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-gid-kaliningrad",
+    "name": "Гид в Калининграде",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mykaliningradgid.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cool_raven@rambler.ru",
+    "securitytxt_url": "https://mykaliningradgid.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mykaliningradgid.ru",
+      "gid-kaliningrad.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists cool_raven@rambler.ru as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan cool_raven@rambler.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-gosuslugi",
+    "name": "Gosuslugi",
+    "country_code": "RU",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.gosuslugi.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec@gosuslugi.ru",
+    "securitytxt_url": "https://www.gosuslugi.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gosuslugi.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-government-of-moscow",
+    "name": "Government of Moscow",
+    "country_code": "RU",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.mos.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec@mos.ru",
+    "securitytxt_url": "https://www.mos.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mos.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists infosec@mos.ru as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan infosec@mos.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-hse-university",
+    "name": "HSE University",
+    "country_code": "RU",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.hse.ru/en/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "underground@hse.ru",
+    "securitytxt_url": "https://www.hse.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hse.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "security.txt states no monetary rewards are offered.",
+      "id": "security.txt menyatakan tidak ada imbalan uang yang ditawarkan."
+    },
+    "languages": [
+      "RU",
+      "EN",
+      "ES",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian university (HSE University). Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Universitas Rusia (HSE University). Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-ivi",
+    "name": "Иви (Ivi)",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ivi.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ivi.ru",
+    "securitytxt_url": "https://www.ivi.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ivi.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists security@ivi.ru as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan security@ivi.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-kontur",
+    "name": "Kontur",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://security.kontur.ru",
+    "policy_url": "https://security.kontur.ru",
+    "contact_url": null,
+    "contact_email": "security@kontur.ru",
+    "securitytxt_url": "https://kontur.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kontur.ru"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official vulnerability program welcomes public research and offers its own report form alongside an external platform.",
+      "id": "Program kerentanan resmi menyambut riset publik dan menyediakan form laporan sendiri di samping platform eksternal."
+    }
+  },
+  {
+    "id": "ru-kupibilet",
+    "name": "Купибилет (Kupibilet)",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kupibilet.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "iib@kupibilet.ru",
+    "securitytxt_url": "https://www.kupibilet.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kupibilet.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists iib@kupibilet.ru as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan iib@kupibilet.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-moysklad",
+    "name": "МойСклад (MoySklad)",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bugbounty.moysklad.ru",
+    "policy_url": "https://bugbounty.moysklad.ru",
+    "contact_url": "https://bugbounty.moysklad.ru",
+    "contact_email": "security@moysklad.ru",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moysklad.ru"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Up to 900,000 RUB for critical vulnerabilities (RCE), up to 270,000 RUB for high-risk vulnerabilities, and up to 90,000 RUB for serious vulnerabilities, as stated on the program page.",
+      "id": "Hingga 900.000 RUB untuk kerentanan kritis (RCE), hingga 270.000 RUB untuk kerentanan berisiko tinggi, dan hingga 90.000 RUB untuk kerentanan serius, sebagaimana dinyatakan pada halaman program."
+    },
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Do not test at night or on weekends, do not stress-test systems, and do not disclose found vulnerabilities to third parties or public resources.",
+      "id": "Jangan menguji pada malam hari atau akhir pekan, jangan melakukan stress testing, dan jangan mengungkapkan kerentanan yang ditemukan kepada pihak ketiga atau sumber publik."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty page invites finding vulnerabilities in MoySklad services for a monetary reward and accepts reports through its form; no safe harbor statement was found in the evidence.",
+      "id": "Halaman bug bounty mengundang pencarian kerentanan pada layanan MoySklad dengan imbalan uang dan menerima laporan melalui formulirnya; tidak ada pernyataan safe harbor dalam evidence."
+    }
+  },
+  {
+    "id": "ru-nstarikov",
+    "name": "Николай Стариков",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://nstarikov.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@nstarikov.ru",
+    "securitytxt_url": "https://nstarikov.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nstarikov.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists security@nstarikov.ru as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan security@nstarikov.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-ozon",
+    "name": "Ozon",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ozon.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-report@ozon.ru",
+    "securitytxt_url": "https://www.ozon.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ozon.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Payments are made only through external bug bounty platform programs, not for email reports.",
+      "id": "Pembayaran hanya dilakukan melalui program platform bug bounty eksternal, bukan untuk laporan lewat email."
+    },
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists an email contact as an alternative reporting channel, while paid bounty reporting runs through external bug bounty platforms. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Security.txt mencantumkan kontak email sebagai saluran pelaporan alternatif, sedangkan pelaporan bounty berbayar berjalan melalui platform bug bounty eksternal. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ru-photographer",
+    "name": "Photographer.ru",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.photographer.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vadim@photographer.ru",
+    "securitytxt_url": "https://www.photographer.ru/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "photographer.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Photography journal and archive; security.txt lists a direct email contact. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Jurnal dan arsip fotografi; security.txt mencantumkan kontak email langsung. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ru-privet-mir",
+    "name": "Privet Mir",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://privetmir.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sec_alert@nspk.ru",
+    "securitytxt_url": "https://privetmir.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "privetmir.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via NSPK; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja melalui NSPK; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-rosgosstrakh",
+    "name": "Rosgosstrakh",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rgs.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@rgs.ru",
+    "securitytxt_url": "https://www.rgs.ru/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rgs.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian insurer; security.txt lists a bug bounty email contact, with no published policy found in the evidence. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Perusahaan asuransi Rusia; security.txt mencantumkan kontak email bug bounty, tanpa kebijakan terpublikasi yang ditemukan dalam bukti. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ru-saby",
+    "name": "Saby (Tensor)",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://saby.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tensor.ru",
+    "securitytxt_url": "https://saby.ru/.well-known/security.txt",
+    "pgp_key_url": "https://saby.ru/.well-known/tensor_security_public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "saby.ru",
+      "sbis.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Business management platform by Tensor, formerly SBIS; security.txt says the bug bounty program is still in development and lists a security email. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Platform manajemen bisnis dari Tensor, sebelumnya SBIS; security.txt menyatakan program bug bounty masih dalam pengembangan dan mencantumkan email keamanan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ru-tsniioiz",
+    "name": "ФГБУ «ЦНИИОИЗ» Минздрава России",
+    "country_code": "RU",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://mednet.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cniioiz@mednet.ru",
+    "securitytxt_url": "https://mednet.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mednet.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists cniioiz@mednet.ru as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan cniioiz@mednet.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-tutu",
+    "name": "Tutu.ru",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.tutu.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tutu.ru",
+    "securitytxt_url": "https://www.tutu.ru/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tutu.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Russian travel booking service; security.txt lists a security email contact. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Layanan pemesanan perjalanan Rusia; security.txt mencantumkan kontak email keamanan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ru-vl-ru",
+    "name": "VL.ru",
+    "country_code": "RU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vl.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@vl.ru",
+    "securitytxt_url": "https://www.vl.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vl.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists security@vl.ru for security reports; no testing authorization is stated.",
+      "id": "Security.txt mencantumkan security@vl.ru untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ru-volgograd-state-university",
+    "name": "Volgograd State University",
+    "country_code": "RU",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://volsu.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "oib@volsu.ru",
+    "securitytxt_url": "https://volsu.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "volsu.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists oib@volsu.ru for security reports; no testing authorization is stated.",
+      "id": "Security.txt mencantumkan oib@volsu.ru untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ru-wamba",
     "name": "Wamba",
     "country_code": "RU",
@@ -73,6 +1206,45 @@
     "notes": {
       "en": "Cross-border dating platform with a developer security disclosure form.",
       "id": "Platform kencan lintas negara dengan formulir pengungkapan keamanan untuk pengembang."
+    }
+  },
+  {
+    "id": "ru-wikiznanie",
+    "name": "WikiZnanie",
+    "country_code": "RU",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://wikiznanie.ru/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "wzadm@yandex.ru",
+    "securitytxt_url": "https://wikiznanie.ru/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wikiznanie.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   }
 ]

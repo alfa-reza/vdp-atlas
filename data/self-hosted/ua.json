@@ -1,5 +1,198 @@
 [
   {
+    "id": "ua-agrocenter",
+    "name": "AGROCENTER",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.agro-center.com.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "rman10@agro-center.com.ua",
+    "securitytxt_url": "https://www.agro-center.com.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "agro-center.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian agricultural machinery parts retailer. Its security.txt lists rman10@agro-center.com.ua with Ukrainian, Russian, and English preferred. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Pengecer suku cadang mesin pertanian Ukraina. security.txt-nya mencantumkan rman10@agro-center.com.ua dengan bahasa Ukraina, Rusia, dan Inggris. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "ua-arma",
+    "name": "ARMA (National Agency of Ukraine for Finding, Tracing and Management of Assets Derived from Corruption and Other Crimes)",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://arma.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@arma.gov.ua",
+    "securitytxt_url": "https://arma.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "arma.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian national agency for tracing and managing assets derived from corruption and other crimes. Its security.txt lists security@arma.gov.ua. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Lembaga nasional Ukraina untuk penelusuran dan pengelolaan aset hasil korupsi dan kejahatan lain. security.txt-nya mencantumkan security@arma.gov.ua. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "ua-autoline",
+    "name": "Autoline",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://autoline.com.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@linemedia.com",
+    "securitytxt_url": "https://autoline.com.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "autoline.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via parent Linemedia; the security.txt states no testing is authorized.",
+      "id": "Kontak pelaporan saja melalui induk Linemedia; security.txt menyatakan tidak ada pengujian yang diizinkan."
+    }
+  },
+  {
+    "id": "ua-avrora",
+    "name": "Avrora",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://avrora.ua/vulnerability-disclosure-policy.html",
+    "policy_url": "https://avrora.ua/vulnerability-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": "infbez@avrora.ua",
+    "securitytxt_url": "https://avrora.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avrora.ua"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take law enforcement action against those who investigate in good faith and act in accordance with this policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official policy invites vulnerability reporting within avrora.ua scope with good faith protection.",
+      "id": "Policy resmi mengundang pelaporan kerentanan dalam scope avrora.ua dengan perlindungan itikad baik."
+    }
+  },
+  {
+    "id": "ua-biotus",
+    "name": "Biotus",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://biotus.ua/security-policy",
+    "policy_url": "https://biotus.ua/security-policy",
+    "contact_url": null,
+    "contact_email": "security@biotus.ua",
+    "securitytxt_url": "https://biotus.ua/.well-known/security.txt",
+    "pgp_key_url": "https://biotus.ua/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "biotus.ua"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Will not be subject to legal action or claims by Biotus or third parties in connection with conducting security research under the scope of this policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official policy permits testing Biotus web apps, domains, and mobile apps within scope.",
+      "id": "Policy resmi mengizinkan pengujian aplikasi web, domain, dan aplikasi mobile Biotus dalam scope."
+    }
+  },
+  {
     "id": "ua-cert-ua",
     "name": "CERT-UA (Computer Emergency Response Team of Ukraine)",
     "country_code": "UA",
@@ -39,6 +232,825 @@
     "program_type": "passive"
   },
   {
+    "id": "ua-cityhost",
+    "name": "Cityhost",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cityhost.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@cityhost.net.ua",
+    "securitytxt_url": "https://cityhost.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cityhost.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian web hosting provider. Its security.txt lists security@cityhost.net.ua. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Penyedia web hosting Ukraina. security.txt-nya mencantumkan security@cityhost.net.ua. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "ua-comfy",
+    "name": "Comfy",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://comfy.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "siem@comfy.ua",
+    "securitytxt_url": "https://comfy.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "comfy.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-cvk",
+    "name": "Central Election Commission of Ukraine",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://cvk.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@cvk.gov.ua",
+    "securitytxt_url": "https://cvk.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cvk.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukraine's central election commission. Its security.txt lists bugbounty@cvk.gov.ua with English and Ukrainian preferred. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
+      "id": "Komisi pemilihan umum pusat Ukraina. security.txt-nya mencantumkan bugbounty@cvk.gov.ua dengan bahasa Inggris dan Ukraina. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "ua-czo",
+    "name": "Central Certification Authority (ЦЗО)",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://czo.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support.its@czo.gov.ua",
+    "securitytxt_url": "https://czo.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "czo.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian central certification authority under the Ministry of Digital Transformation. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Otoritas sertifikasi pusat Ukraina di bawah Kementerian Transformasi Digital. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-de-novo",
+    "name": "De Novo",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://denovo.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsec@denovo.ua",
+    "securitytxt_url": "https://denovo.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "denovo.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian cloud services provider. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Penyedia layanan cloud Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-deltahost",
+    "name": "DeltaHost",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://deltahost.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@deltahost.com.ua",
+    "securitytxt_url": "https://deltahost.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "deltahost.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian hosting provider. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Penyedia hosting Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-deposit-guarantee-fund",
+    "name": "Deposit Guarantee Fund of Ukraine",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.fg.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@fg.gov.ua",
+    "securitytxt_url": "https://www.fg.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fg.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; the security.txt expired in December 2025 and no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; security.txt kedaluwarsa Desember 2025 dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-diia",
+    "name": "Diia",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://diia.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@diia.gov.ua",
+    "securitytxt_url": "https://diia.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "diia.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-dpsu",
+    "name": "State Border Guard Service of Ukraine",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://dpsu.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cyber@dpsu.gov.ua",
+    "securitytxt_url": "https://dpsu.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dpsu.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-drv",
+    "name": "State Register of Voters (Державний реєстр виборців)",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.drv.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@cvk.gov.ua",
+    "securitytxt_url": "https://www.drv.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "drv.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian state register of voters, contact via the Central Election Commission. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Register pemilih negara Ukraina, kontak melalui Komisi Pemilihan Umum Pusat. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-endorphone",
+    "name": "Endorphone",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://endorphone.com.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "alternati.tm@gmail.com",
+    "securitytxt_url": "https://endorphone.com.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "endorphone.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-eridon",
+    "name": "Eridon",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.eridon.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@eridon.ua",
+    "securitytxt_url": "https://eridon.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eridon.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian agricultural distributor. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Distributor pertanian Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-fozzyshop",
+    "name": "FozzyShop (Fozzy Group)",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://fozzyshop.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "appsec@fozzy.ua",
+    "securitytxt_url": "https://fozzyshop.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fozzyshop.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian online shop of the Fozzy Group. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Toko daring Ukraina dari Fozzy Group. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-gas-ua",
+    "name": "Gas.ua",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://gas.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@gas.ua",
+    "securitytxt_url": "https://gas.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gas.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian gas services site gas.ua. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Situs layanan gas Ukraina gas.ua. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-grmu",
+    "name": "Gas Distribution Networks of Ukraine (Газорозподільні мережі України)",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://grmu.com.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ib@grmu.com.ua",
+    "securitytxt_url": "https://grmu.com.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "grmu.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian gas distribution networks company. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Perusahaan jaringan distribusi gas Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-hosting-ukraine",
+    "name": "Hosting Ukraine",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.ukraine.com.ua/info/bug-bounty/",
+    "policy_url": "https://www.ukraine.com.ua/info/bug-bounty/",
+    "contact_url": null,
+    "contact_email": "bugbounty@ukraine.com.ua",
+    "securitytxt_url": "https://www.ukraine.com.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ukraine.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Rewards from 50 to 1000 USD depending on severity.",
+      "id": "Imbalan 50 sampai 1000 USD tergantung tingkat keparahan."
+    },
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Email first to ask about submitting a report and test exploitability only after consent is given.",
+      "id": "Kirim email terlebih dahulu untuk menanyakan pengajuan laporan dan uji eksploitasi hanya setelah persetujuan diberikan."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty program for vulnerabilities such as unauthorized access and privilege escalation; email first and test only after consent.",
+      "id": "Program bug bounty untuk kerentanan seperti akses tidak sah dan eskalasi hak istimewa; kirim email terlebih dahulu dan uji hanya setelah persetujuan."
+    }
+  },
+  {
+    "id": "ua-id-gov-ua",
+    "name": "ID.GOV.UA (Integrated Electronic Identification System)",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://id.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contract@id.gov.ua",
+    "securitytxt_url": "https://id.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "id.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian integrated electronic identification system. Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Sistem identifikasi elektronik terpadu Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-irbis-nbuv",
+    "name": "LibNAS / Vernadsky National Library of Ukraine",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://irbis-nbuv.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "shilo65alex@gmail.com",
+    "securitytxt_url": "https://irbis-nbuv.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "irbis-nbuv.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Library portal of the National Academy of Sciences of Ukraine (Vernadsky National Library). Only a security.txt reporting contact is published; no testing authorization is stated.",
+      "id": "Portal perpustakaan Akademi Ilmu Pengetahuan Nasional Ukraina (Perpustakaan Nasional Vernadsky). Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-japan-cars",
+    "name": "Japan Cars",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://japan-cars.com.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@japan-cars.com.ua",
+    "securitytxt_url": "https://japan-cars.com.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "japan-cars.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-jetsetter",
+    "name": "JetSetter",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://jetsetter.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "hawkandroid@gmail.com",
+    "securitytxt_url": "https://jetsetter.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jetsetter.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists hawkandroid@gmail.com as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan hawkandroid@gmail.com sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-kg",
+    "name": "kg.ua",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://kg.ua/sc_txt/security-policy.html",
+    "policy_url": "https://kg.ua/sc_txt/security-policy.html",
+    "contact_url": null,
+    "contact_email": "kgua-security@proton.me",
+    "securitytxt_url": "https://kg.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kg.ua"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow these guidelines, we provide a \"Safe Harbor\": we will not initiate legal action or complaints to law enforcement regarding your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official policy permits technical security testing, with no monetary bounty.",
+      "id": "Policy resmi mengizinkan pengujian keamanan teknis, tanpa bounty uang."
+    }
+  },
+  {
     "category": "university",
     "channels": [
       "email",
@@ -76,6 +1088,121 @@
     "safe_harbor_evidence": "Якщо ви дієте в межах цієї політики, повідомляєте про знахідку нам і не завдаєте шкоди даним чи роботі сервісів, Університет не ініціюватиме проти вас дій через таке дослідження.",
     "securitytxt_url": "https://kspu.edu/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "ua-kontramarka",
+    "name": "Kontramarka",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kontramarka.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin.odessa@gmail.com",
+    "securitytxt_url": "https://kontramarka.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kontramarka.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists admin.odessa@gmail.com as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan admin.odessa@gmail.com sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-land-gov-ua",
+    "name": "State Service of Ukraine for Geodesy, Cartography and Cadastre",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://land.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "adyrkhaev@land.gov.ua",
+    "securitytxt_url": "https://land.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "land.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists adyrkhaev@land.gov.ua as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan adyrkhaev@land.gov.ua sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-lifecell",
+    "name": "lifecell",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://lifecell.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bounty@lifecell.com.ua",
+    "securitytxt_url": "https://lifecell.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lifecell.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "ua-macpaw",
@@ -123,6 +1250,200 @@
     "program_type": "active"
   },
   {
+    "id": "ua-medoc",
+    "name": "M.E.Doc",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://medoc.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@medoc.ua",
+    "securitytxt_url": "https://medoc.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "medoc.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-mfa",
+    "name": "Ministry of Foreign Affairs of Ukraine",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://mfa.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-security@mfa.gov.ua",
+    "securitytxt_url": "https://mfa.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mfa.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists it-security@mfa.gov.ua as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan it-security@mfa.gov.ua sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-minregion",
+    "name": "Міністерство у справах громад, територій та внутрішньо переміщених осіб України",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://minregion.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "doc@minregion.gov.ua",
+    "securitytxt_url": "https://minregion.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "minregion.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists doc@minregion.gov.ua as a reporting contact only; no testing authorization is stated.",
+      "id": "Security.txt hanya mencantumkan doc@minregion.gov.ua sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-national-university-zaporizhzhia-polytechnic",
+    "name": "National University Zaporizhzhia Polytechnic",
+    "country_code": "UA",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://zp.edu.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "nuzpcontact@gmail.com",
+    "securitytxt_url": "https://zp.edu.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zp.edu.ua",
+      "zntu.edu.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists nuzpcontact@gmail.com for security reports; no testing authorization is stated.",
+      "id": "Security.txt mencantumkan nuzpcontact@gmail.com untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-okko",
+    "name": "OKKO",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.okko.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "firstsecurity@gng.com.ua",
+    "securitytxt_url": "https://www.okko.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "okko.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via the group security address; the security.txt expired in August 2024 and no testing authorization is stated.",
+      "id": "Kontak pelaporan saja melalui alamat keamanan grup; security.txt kedaluwarsa Agustus 2024 dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ua-overblock",
     "name": "OverBlock",
     "country_code": "UA",
@@ -159,6 +1480,83 @@
     "notes": {
       "en": "OverBlock provides managed blockchain data apps and a vulnerability reporting policy with advisory credit. Reporting channel only; no permission to test is stated.",
       "id": "OverBlock menyediakan aplikasi data blockchain terkelola dan kebijakan pelaporan kerentanan dengan kredit advisory. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-pethouse",
+    "name": "Pethouse",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://pethouse.ua/ua/security-policy/",
+    "policy_url": "https://pethouse.ua/ua/security-policy/",
+    "contact_url": null,
+    "contact_email": "security@pethouse.ua",
+    "securitytxt_url": "https://pethouse.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pethouse.ua"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Якщо дослідник діє добросовісно, виключно з метою повідомлення про потенційну вразливість та відповідно до цієї Політики, Pethouse, як правило, не ініціюватиме претензій щодо таких дій.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official policy invites research on the site, apps, and public APIs, with thanks recognition and no reward duty.",
+      "id": "Policy resmi mengundang riset pada situs, aplikasi, dan API publik, dengan pengakuan thanks dan tanpa kewajiban reward."
+    }
+  },
+  {
+    "id": "ua-podushka",
+    "name": "Podushka",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://podushka.com.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@podushka.com.ua",
+    "securitytxt_url": "https://podushka.com.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "podushka.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian home goods store; security.txt lists a security email but its expiry date was 2026-12-01, so verify the contact before reporting. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Toko perlengkapan rumah Ukraina; security.txt mencantumkan email keamanan tetapi tanggal kedaluwarsanya 2026-12-01, jadi verifikasi kontaknya sebelum melapor. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
     }
   },
   {
@@ -208,6 +1606,124 @@
     "program_type": "active"
   },
   {
+    "id": "ua-pulse",
+    "name": "Pulse (Made in Ukraine)",
+    "country_code": "UA",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://pulse.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@prozorro.sale",
+    "securitytxt_url": "https://pulse.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pulse.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian government platform for business feedback; security.txt points to the operator security email. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Platform pemerintah Ukraina untuk masukan dari dunia usaha; security.txt mengarah ke email keamanan operatornya. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ua-redo",
+    "name": "REDO",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://redo.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@redo.ua",
+    "securitytxt_url": "https://redo.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "redo.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian hosting and domain registrar; security.txt lists a support email contact. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Penyedia hosting dan registrar domain Ukraina; security.txt mencantumkan kontak email dukungan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ua-rivne-city-council",
+    "name": "Rivne City Council",
+    "country_code": "UA",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://rivnerada.gov.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@rivnerada.gov.ua",
+    "securitytxt_url": "https://rivnerada.gov.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rivnerada.gov.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Rivne city council website; security.txt lists an admin email contact. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Situs dewan kota Rivne; security.txt mencantumkan kontak email admin. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
     "id": "ua-s-pro",
     "name": "S-PRO",
     "country_code": "UA",
@@ -247,6 +1763,240 @@
     }
   },
   {
+    "id": "ua-sendpulse",
+    "name": "SendPulse",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://sendpulse.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@sendpulse.com",
+    "securitytxt_url": "https://sendpulse.ua/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sendpulse.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Email marketing and chatbot platform; security.txt lists a support email contact. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Platform email marketing dan chatbot; security.txt mencantumkan kontak email dukungan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ua-silpo-voyage",
+    "name": "Silpo Voyage",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://silpovoyage.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "appsec@fozzy.ua",
+    "securitytxt_url": "https://silpovoyage.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "silpovoyage.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Travel service of the Fozzy Group; security.txt points to the group application security email. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Layanan perjalanan Fozzy Group; security.txt mengarah ke email keamanan aplikasi grup tersebut. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ua-the-capital",
+    "name": "T.H.E. Capital",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://thecapital.com.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dev@thecapital.com.ua",
+    "securitytxt_url": "https://thecapital.com.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thecapital.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kyiv real estate agency; security.txt lists a developer email contact. No testing authorization is stated, so report findings only and do not test without permission.",
+      "id": "Agensi properti di Kyiv; security.txt mencantumkan kontak email pengembang. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ua-udpu",
+    "name": "Pavlo Tychyna Uman State Pedagogical University",
+    "country_code": "UA",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://udpu.edu.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ioc@udpu.edu.ua",
+    "securitytxt_url": "https://udpu.edu.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "udpu.edu.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists ioc@udpu.edu.ua for security reports (the security.txt expiry date has passed); no testing authorization is stated.",
+      "id": "Security.txt mencantumkan ioc@udpu.edu.ua untuk laporan keamanan (tanggal kedaluwarsa security.txt sudah lewat); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-usainua",
+    "name": "USAinUA",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://usain.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@usain.ua",
+    "securitytxt_url": "https://usain.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "usain.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists info@usain.ua for security reports; no testing authorization is stated.",
+      "id": "Security.txt mencantumkan info@usain.ua untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "ua-vchasno",
+    "name": "Vchasno",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vchasno.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@vchasno.ua",
+    "securitytxt_url": "https://vchasno.ua/.well-known/security.txt",
+    "pgp_key_url": "https://vchasno.ua/files/vchasno-ua-pub.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "vchasno.ua",
+      "vchasno.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists security@vchasno.ua for security reports; no testing authorization is stated.",
+      "id": "Security.txt mencantumkan security@vchasno.ua untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ua-vkksu",
     "name": "High Qualification Commission of Judges of Ukraine",
     "country_code": "UA",
@@ -281,6 +2031,125 @@
     "notes": {
       "en": "Ukrainian judicial qualification commission publishes an official security policy for vulnerability reports.",
       "id": "Komisi kualifikasi hakim Ukraina menerbitkan kebijakan keamanan resmi untuk laporan kerentanan."
+    }
+  },
+  {
+    "id": "ua-vntu",
+    "name": "Vinnytsia National Technical University",
+    "country_code": "UA",
+    "category": "university",
+    "program_type": "active",
+    "official_url": "https://vntu.edu.ua/files/security.html",
+    "policy_url": "https://vntu.edu.ua/files/security.html",
+    "contact_url": null,
+    "contact_email": "security@vntu.edu.ua",
+    "securitytxt_url": "https://vntu.edu.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vntu.edu.ua"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "Only VNTU staff and students may be admitted to the bug bounty program.",
+      "id": "Hanya staf dan mahasiswa VNTU yang dapat diterima dalam program bug bounty."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty admission is limited to VNTU staff and students; everyone may report harmful content.",
+      "id": "Penerimaan bug bounty terbatas untuk staf dan mahasiswa VNTU; semua orang boleh melaporkan konten berbahaya."
+    }
+  },
+  {
+    "id": "ua-work",
+    "name": "Work.ua",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.work.ua/bounty.txt",
+    "policy_url": "https://www.work.ua/bounty.txt",
+    "contact_url": null,
+    "contact_email": "security@work.ua",
+    "securitytxt_url": "https://www.work.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "work.ua"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "не ініціювати юридичних дій проти дослідників, які діяли сумлінно й дотримувалися цих правил",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official rules invite responsible research in scope; no paid bounty, donations are made for confirmed reports.",
+      "id": "Aturan resmi mengundang riset bertanggung jawab dalam scope; tanpa bounty berbayar, donasi diberikan untuk laporan terkonfirmasi."
+    }
+  },
+  {
+    "id": "ua-yaware",
+    "name": "Yaware",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://yaware.com.ua/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@yaware.com",
+    "securitytxt_url": "https://yaware.com.ua/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "yaware.com.ua"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists security@yaware.com for security reports; no testing authorization is stated.",
+      "id": "Security.txt mencantumkan security@yaware.com untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
     }
   }
 ]
