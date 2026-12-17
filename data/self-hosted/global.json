@@ -8443,7 +8443,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "expedia.com"
+      "expedia.com",
+      "expedia.com.br"
     ],
     "channels": [
       "email",
@@ -14448,7 +14449,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.livesport.eu"
+      "bugbounty.livesport.eu",
+      "flashscore.com.br"
     ],
     "channels": [
       "form"
@@ -15738,6 +15740,44 @@
     "notes": {
       "en": "Covers Facebook, Instagram, WhatsApp, Messenger, Quest/Reality Labs and more; $8M+ paid to date per program page. High competition. HQ: United States.",
       "id": "Program bug bounty Meta untuk Facebook, Instagram, WhatsApp, dan produk Meta lain; hadiah berdasarkan dampak. Kompetisi sangat tinggi. Kantor pusat: Amerika Serikat."
+    }
+  },
+  {
+    "id": "global-michael-page",
+    "name": "Michael Page",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.michaelpage.com.br/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.michaelpage.com.br/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "michaelpage.com.br",
+      "page.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt on the Brazilian site lists an obfuscated SOC address at page.com, and its expiry date of 2024-10-09 has passed. No testing authorization is stated, so treat this as a passive reporting channel only.",
+      "id": "Security.txt di situs Brasil mencantumkan alamat SOC yang disamarkan di page.com, dan tanggal kedaluwarsanya pada 2024-10-09 sudah lewat. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
     }
   },
   {
