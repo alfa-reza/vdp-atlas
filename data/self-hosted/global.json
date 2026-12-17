@@ -2827,7 +2827,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bitrix24.fr"
+      "bitrix24.fr",
+      "bitrix24.com.br"
     ],
     "channels": [
       "email",
