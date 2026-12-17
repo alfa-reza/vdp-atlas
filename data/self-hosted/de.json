@@ -2686,7 +2686,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "creditreform.de"
+      "creditreform.de",
+      "creditreform.at"
     ],
     "channels": [
       "email",
@@ -5854,7 +5855,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "hagebau.de",
-      "hagebau.com"
+      "hagebau.com",
+      "hagebau.at"
     ],
     "channels": [
       "email",
@@ -6208,7 +6210,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "henkel.de"
+      "henkel.de",
+      "henkel.at"
     ],
     "channels": [
       "form",
@@ -9308,7 +9311,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "parship.de",
-      "parship.be"
+      "parship.be",
+      "parship.at"
     ],
     "channels": [
       "email",
@@ -10691,7 +10695,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "sevdesk.de"
+      "sevdesk.de",
+      "sevdesk.at"
     ],
     "channels": [
       "email",
