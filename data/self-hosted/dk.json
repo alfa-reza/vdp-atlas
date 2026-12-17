@@ -317,7 +317,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "imusic.no"
+      "imusic.no",
+      "imusic.dk"
     ],
     "channels": [
       "email",

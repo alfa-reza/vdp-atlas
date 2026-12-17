@@ -2487,7 +2487,13 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bgnett.no"
+      "bgnett.no",
+      "dk-online.dk",
+      "get2net.dk",
+      "image.dk",
+      "jubii.dk",
+      "sol.dk",
+      "worldonline.dk"
     ],
     "channels": [
       "email",
