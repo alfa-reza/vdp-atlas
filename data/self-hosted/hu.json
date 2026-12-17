@@ -1,5 +1,703 @@
 [
   {
+    "id": "hu-balmazujvaros",
+    "name": "Balmazújváros",
+    "country_code": "HU",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://balmazujvaros.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bcsaba@balmazujvaros.hu",
+    "securitytxt_url": "https://balmazujvaros.hu/.well-known/security.txt",
+    "pgp_key_url": "https://balmazujvaros.hu/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "balmazujvaros.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipality of Balmazújváros in Hungary. Its signed security.txt publishes a reporting contact and PGP key; no testing invitation was found, so no testing permission is granted.",
+      "id": "Pemerintah kota Balmazújváros di Hungaria. security.txt bertanda tangannya memuat kontak pelaporan dan kunci PGP; tidak ditemukan undangan pengujian, jadi tidak ada izin pengujian."
+    }
+  },
+  {
+    "id": "hu-crysys-lab",
+    "name": "CrySyS Lab",
+    "country_code": "HU",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://crysys.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@crysys.hu",
+    "securitytxt_url": "https://crysys.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "crysys.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hungarian security research lab. Its security.txt publishes a reporting contact; no testing invitation was found, so no testing permission is granted.",
+      "id": "Laboratorium riset keamanan Hungaria. security.txt-nya memuat kontak pelaporan; tidak ditemukan undangan pengujian, jadi tidak ada izin pengujian."
+    }
+  },
+  {
+    "id": "hu-digital-hungary",
+    "name": "Digital Hungary",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.digitalhungary.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "varga.balazs@eneopt.hu",
+    "securitytxt_url": "https://www.digitalhungary.hu/.well-known/security.txt",
+    "domains": [
+      "digitalhungary.hu"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": {
+      "en": "Reporting contact only via a named partner; the security.txt expired in August 2026 and no testing authorization is stated.",
+      "id": "Kontak pelaporan saja melalui mitra bernama; security.txt kedaluwarsa Agustus 2026 dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "channels": [
+      "email"
+    ],
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "featured_beginner": false
+  },
+  {
+    "id": "hu-galco",
+    "name": "GALCO Kötélgyártó és Forgalmazó Kft.",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://galco.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "galmariann@galco.hu",
+    "securitytxt_url": "https://galco.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "galco.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "hu-heim-pal-orszagos-gyermekgyogyaszati-intezet",
+    "name": "Heim Pál Országos Gyermekgyógyászati Intézet",
+    "country_code": "HU",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://heimpalkorhaz.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "adatvedelem@heimpalkorhaz.hu",
+    "securitytxt_url": "https://heimpalkorhaz.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "heimpalkorhaz.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists data protection and secretariat contacts; the linked page is a privacy page. No testing authorization is stated.",
+      "id": "Security.txt mencantumkan kontak perlindungan data dan sekretariat; halaman yang ditautkan adalah halaman privasi. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "hu-hetkoznapi-hosok",
+    "name": "Hétköznapi hősök",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://hetkoznapi.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "st3v3fx@gmail.com",
+    "securitytxt_url": "https://hetkoznapi.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hetkoznapi.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "hu-hup",
+    "name": "HUP",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://hup.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "trey@hup.hu",
+    "securitytxt_url": "https://hup.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hup.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "hu-jofogas",
+    "name": "Jófogás",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://jofogas.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@jofogas.hu",
+    "securitytxt_url": "https://www.jofogas.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "expressz.hu",
+      "jofogas.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact for Jófogás, also covering expressz.hu which redirects to jofogas.hu. No testing authorization is stated.",
+      "id": "Kontak pelaporan security.txt untuk Jófogás, juga mencakup expressz.hu yang mengarah ke jofogas.hu. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "hu-k-monitor",
+    "name": "K-Monitor",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://k-monitor.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@k-monitor.hu",
+    "securitytxt_url": "https://k-monitor.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "k-monitor.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "hu-konyves-magazin",
+    "name": "Könyves Magazin",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://konyvesmagazin.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "valuska.laszlo@konyvesmagazin.hu",
+    "securitytxt_url": "https://konyvesmagazin.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "konyvesmagazin.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "hu-lfze",
+    "name": "Liszt Ferenc Zeneművészeti Egyetem",
+    "country_code": "HU",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://lfze.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@netrix.hu",
+    "securitytxt_url": "https://lfze.hu/.well-known/security.txt",
+    "pgp_key_url": "https://koncert.zeneakademia.hu/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "lfze.hu",
+      "lisztacademy.hu",
+      "lisztmuseum.hu",
+      "zeneakademia.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt for the Liszt Academy domains; no testing invitation is stated, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt untuk domain-domain Akademi Liszt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "hu-mbvk",
+    "name": "Magyar Bírósági Végrehajtói Kar",
+    "country_code": "HU",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://mbvk.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "incidens@mbvk.hu",
+    "securitytxt_url": "https://mbvk.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mbvk.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Incident reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised.",
+      "id": "Kontak pelaporan insiden diterbitkan di security.txt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "hu-media1",
+    "name": "Media1",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://media1.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@media1.hu",
+    "securitytxt_url": "https://media1.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "media1.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hungarian media news site Media1 publishes a security.txt with a general contact address. No testing is authorized; this is a reporting contact only.",
+      "id": "Situs berita media Hungaria Media1 menerbitkan security.txt dengan alamat kontak umum. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "policy_url": "https://www.mountex.hu/security-policy",
+    "contact_url": null,
+    "contact_email": "hello@become.hu",
+    "securitytxt_url": "https://mountex.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "hu-mountex",
+    "name": "Mountex Kft.",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mountex.hu/",
+    "domains": [
+      "mountex.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "languages": [
+      "EN",
+      "HU"
+    ],
+    "notes": {
+      "en": "Hungarian outdoor retailer Mountex. Its published vulnerability disclosure policy states validity until 31 December 2025, so no current testing authorization is claimed; the security.txt reporting contact remains current.",
+      "id": "Peritel perlengkapan luar ruang Hungaria Mountex. Kebijakan pengungkapan kerentanan yang diterbitkannya menyatakan berlaku hingga 31 Desember 2025, jadi tidak ada izin pengujian saat ini yang diklaim; kontak pelaporan security.txt-nya masih berlaku."
+    }
+  },
+  {
+    "id": "hu-mozibp",
+    "name": "MoziBP",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mozibp.hu/",
+    "policy_url": null,
+    "contact_url": "https://mozibp.hu/adatvedelem#impresszum",
+    "contact_email": null,
+    "securitytxt_url": "https://mozibp.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mozibp.hu"
+    ],
+    "channels": [
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "HU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Budapest cinema listings site MoziBP, operated by Gráfium Kft., publishes a security.txt pointing to its imprint page. No testing is authorized; this is a reporting contact only.",
+      "id": "Situs jadwal bioskop Budapest MoziBP, dioperasikan Gráfium Kft., menerbitkan security.txt yang menunjuk ke halaman impressum. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "hu-mszp",
+    "name": "Magyar Szocialista Párt (MSZP)",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mszp.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "adatvedelem@mszp.hu",
+    "securitytxt_url": "https://mszp.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mszp.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hungarian Socialist Party (MSZP) publishes a security.txt with its data protection contact address. No testing is authorized; this is a reporting contact only.",
+      "id": "Partai Sosialis Hungaria (MSZP) menerbitkan security.txt dengan alamat kontak perlindungan data. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "st3v3fx@gmail.com",
+    "securitytxt_url": "https://muosz.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "hu-muosz",
+    "name": "MÚOSZ",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://muosz.hu/",
+    "domains": [
+      "muosz.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "languages": [
+      "unknown"
+    ],
+    "notes": {
+      "en": "Hungarian journalists association MÚOSZ. Its security.txt publishes a reporting contact; no testing invitation was found, so no testing permission is granted.",
+      "id": "Asosiasi jurnalis Hungaria MÚOSZ. security.txt-nya memuat kontak pelaporan; tidak ditemukan undangan pengujian, jadi tidak ada izin pengujian."
+    }
+  },
+  {
+    "id": "hu-naih",
+    "name": "Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH)",
+    "country_code": "HU",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://naih.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "website@naih.hu",
+    "securitytxt_url": "https://naih.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "naih.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hungary's National Authority for Data Protection and Freedom of Information publishes a security.txt with a website contact address. No testing is authorized; this is a reporting contact only.",
+      "id": "Otoritas Nasional Hungaria untuk Perlindungan Data dan Kebebasan Informasi menerbitkan security.txt dengan alamat kontak situs web. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    }
+  },
+  {
     "id": "hu-nki-csirt",
     "name": "NBSZ-NKI / Nemzeti Kiberbiztonsági Intézet (National Cyber Security Centre, Hungary)",
     "country_code": "HU",
@@ -39,6 +737,161 @@
     "program_type": "passive"
   },
   {
+    "id": "hu-renyi-institute",
+    "name": "HUN-REN Rényi Alfréd Matematikai Kutatóintézet",
+    "country_code": "HU",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.renyi.hu/",
+    "policy_url": null,
+    "contact_url": "https://www.renyi.hu/en/contact/kapcsolat-es-megkozelites",
+    "contact_email": "security@renyi.hu",
+    "securitytxt_url": "https://www.renyi.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "renyi.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The HUN-REN Alfred Renyi Institute of Mathematics in Budapest publishes a security.txt with a security contact address. No testing is authorized; this is a reporting contact only.",
+      "id": "Institut Matematika Alfred Renyi HUN-REN di Budapest menerbitkan security.txt dengan alamat kontak keamanan. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "hu-rtlplus",
+    "name": "RTL+",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rtlplusz.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "website-security@bedrockstreaming.com",
+    "securitytxt_url": "https://www.rtlplusz.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rtlplusz.hu",
+      "rtlmost.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RTL+ Hungary publishes a security.txt contact for reporting security issues. This is a reporting channel only and does not authorize security testing.",
+      "id": "RTL+ Hungaria menerbitkan kontak security.txt untuk melaporkan masalah keamanan. Ini hanya saluran pelaporan dan tidak memberi izin pengujian keamanan."
+    }
+  },
+  {
+    "id": "hu-szeged365",
+    "name": "Szeged365",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://szeged365.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@sootsoft.hu",
+    "securitytxt_url": "https://szeged365.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "szeged365.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Szeged365 publishes a security.txt contact for security reports in English. This is a reporting channel only and does not authorize security testing.",
+      "id": "Szeged365 menerbitkan kontak security.txt untuk laporan keamanan dalam bahasa Inggris. Ini hanya saluran pelaporan dan tidak memberi izin pengujian keamanan."
+    }
+  },
+  {
+    "id": "hu-terebess",
+    "name": "Terebess Online",
+    "country_code": "HU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://terebess.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@terebess.hu",
+    "securitytxt_url": "https://terebess.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "terebess.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Terebess Online publishes a security.txt contact for security reports. This is a reporting channel only and does not authorize security testing.",
+      "id": "Terebess Online menerbitkan kontak security.txt untuk laporan keamanan. Ini hanya saluran pelaporan dan tidak memberi izin pengujian keamanan."
+    }
+  },
+  {
     "id": "hu-webonic",
     "name": "webonic.hu",
     "country_code": "HU",
@@ -52,7 +905,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "websupport.sk"
+      "websupport.sk",
+      "websupport.hu"
     ],
     "channels": [
       "email"

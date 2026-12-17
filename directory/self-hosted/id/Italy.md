@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Italy.md)
 
-**19 VDP & bounty aktif** · **43 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (32)](#perusahaan--platform-32) · [Universitas & institusi (7)](#universitas--institusi-7)
+**20 VDP & bounty aktif** · **43 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (33)](#perusahaan--platform-33) · [Universitas & institusi (7)](#universitas--institusi-7)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -55,7 +55,7 @@
 - [Meteo Trentino](https://meteotrentino.it/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità](https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Sardegna Servizio SicurezzaIT / Settore CERT](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (32)
+## Perusahaan & platform (33)
 
 - [AIMAG](https://www.aimag.it/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Arduino](https://www.arduino.cc/en/Main/Security)
@@ -72,6 +72,7 @@
 - [Prima](https://www.helloprima.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Retano](https://retano.ai/coordinated-vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Riello Solartech](https://www.riello-solartech.com/insight/vulnerability-and-incident-disclosure)
+- [Riello UPS (RPS)](https://www.riello-ups.com/pages/177-vulnerability-and-incident-disclosure)
 - [SandenVendo](https://www.sandenvendo.it/)
 - [TIM](https://www.gruppotim.it/en/footer/responsible-disclosure.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 ### Kontak pelaporan pasif (16)

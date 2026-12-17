@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Czech-Republic.md)
 
-**16 VDP & bounty aktif** · **151 kontak pelaporan pasif** · [Pemerintah pusat (16)](#pemerintah-pusat-16) · [Pemerintah daerah (8)](#pemerintah-daerah-8) · [Perusahaan & platform (131)](#perusahaan--platform-131) · [Universitas & institusi (9)](#universitas--institusi-9) · [Open-source & infrastruktur (3)](#open-source--infrastruktur-3)
+**17 VDP & bounty aktif** · **151 kontak pelaporan pasif** · [Pemerintah pusat (16)](#pemerintah-pusat-16) · [Pemerintah daerah (8)](#pemerintah-daerah-8) · [Perusahaan & platform (132)](#perusahaan--platform-132) · [Universitas & institusi (9)](#universitas--institusi-9) · [Open-source & infrastruktur (3)](#open-source--infrastruktur-3)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -60,10 +60,11 @@
 - [Statutární město Brno](https://www.brno.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [SVČ Lužánky](https://www.luzanky.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Velké Meziříčí](https://velkemezirici.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (131)
+## Perusahaan & platform (132)
 
 - [Active24](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD)
 - [CSFD](https://www.csfd.cz/vyvojari/)
+- [EASIT](https://www.easit.cz/well-known/EASIT_Responsible_Disclosure_Policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [innogy](https://innogy.cz/nahlaseni-zranitelnosti/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [Kiwi.com](https://www.kiwi.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Livesport](https://bugbounty.livesport.eu/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">

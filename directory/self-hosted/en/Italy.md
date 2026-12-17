@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Italy.md)
 
-**19 active VDPs/bounties** · **43 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (21)](#subnational-governments-21) · [Companies & platforms (32)](#companies--platforms-32) · [Universities & institutions (7)](#universities--institutions-7)
+**20 active VDPs/bounties** · **43 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (21)](#subnational-governments-21) · [Companies & platforms (33)](#companies--platforms-33) · [Universities & institutions (7)](#universities--institutions-7)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -55,7 +55,7 @@
 - [Meteo Trentino](https://meteotrentino.it/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità](https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Sardegna Servizio SicurezzaIT / Settore CERT](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (32)
+## Companies & platforms (33)
 
 - [AIMAG](https://www.aimag.it/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Arduino](https://www.arduino.cc/en/Main/Security)
@@ -72,6 +72,7 @@
 - [Prima](https://www.helloprima.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Retano](https://retano.ai/coordinated-vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Riello Solartech](https://www.riello-solartech.com/insight/vulnerability-and-incident-disclosure)
+- [Riello UPS (RPS)](https://www.riello-ups.com/pages/177-vulnerability-and-incident-disclosure)
 - [SandenVendo](https://www.sandenvendo.it/)
 - [TIM](https://www.gruppotim.it/en/footer/responsible-disclosure.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 ### Passive reporting channels (16)
