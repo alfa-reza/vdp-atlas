@@ -1,6 +1,6 @@
 {
   "platform": "bugcrowd",
-  "synced_at": "2026-12-16",
+  "synced_at": "2026-12-17",
   "programs": [
     {
       "id": "bc-abinbev-vdp",
@@ -587,7 +587,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 4,
+      "scope_out_count": 6,
       "submission_state": "open",
       "managed": true
     },
@@ -1099,7 +1099,7 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 3,
+      "scope_in_count": 5,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": true
@@ -5317,7 +5317,7 @@
       "reward_max": 7500,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 48,
+      "scope_in_count": 73,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": true
@@ -5572,7 +5572,7 @@
     {
       "id": "bc-nemetschek",
       "platform": "bugcrowd",
-      "name": "Nemetschek",
+      "name": "Nemetschek Bulgaria",
       "program_url": "https://bugcrowd.com/engagements/nemetschek",
       "website": null,
       "country_code": "GLOBAL",

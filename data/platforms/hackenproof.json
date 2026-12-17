@@ -1,6 +1,6 @@
 {
   "platform": "hackenproof",
-  "synced_at": "2026-12-15",
+  "synced_at": "2026-12-17",
   "programs": [
     {
       "id": "hp-1inch-aqua",
@@ -855,25 +855,6 @@
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": true
-    },
-    {
-      "id": "hp-calyx-smart-contract",
-      "platform": "hackenproof",
-      "name": "Calyx Smart Contract",
-      "program_url": "https://hackenproof.com/programs/calyx-smart-contract",
-      "website": "https://calyx.xyz",
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 100,
-      "reward_max": 100000,
-      "reward_currency": "USD",
-      "safe_harbor": "unknown",
-      "scope_in_count": 1,
-      "scope_out_count": 0,
-      "submission_state": "paused",
       "managed": true
     },
     {
@@ -2144,7 +2125,7 @@
       "reward_max": 10000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 1,
+      "scope_in_count": 2,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": true
@@ -2241,7 +2222,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 1,
       "scope_out_count": 0,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": true
     },
     {

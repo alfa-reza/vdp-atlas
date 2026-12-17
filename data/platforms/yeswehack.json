@@ -1,6 +1,6 @@
 {
   "platform": "yeswehack",
-  "synced_at": "2026-12-16",
+  "synced_at": "2026-12-17",
   "programs": [
     {
       "id": "ywh-atg-public-bug-bounty-program",
@@ -431,7 +431,7 @@
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
-      "reward_max": 5000,
+      "reward_max": 3000,
       "reward_currency": "EUR",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
