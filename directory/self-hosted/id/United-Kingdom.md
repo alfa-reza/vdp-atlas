@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/United-Kingdom.md)
 
-**93 VDP & bounty aktif** · **40 kontak pelaporan pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (55)](#pemerintah-daerah-55) · [Perusahaan & platform (63)](#perusahaan--platform-63) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**93 VDP & bounty aktif** · **42 kontak pelaporan pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (55)](#pemerintah-daerah-55) · [Perusahaan & platform (65)](#perusahaan--platform-65) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -98,7 +98,7 @@
 - [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (63)
+## Perusahaan & platform (65)
 
 - [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [Arm](https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities)
@@ -157,7 +157,7 @@
 - [The National Lottery](https://www.national-lottery.co.uk/security)
 - [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [Tribepad](https://tribepad.b-cdn.net/app/uploads/2025/09/Vulnerability-Disclosure-Program.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
-### Kontak pelaporan pasif (6)
+### Kontak pelaporan pasif (8)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -167,7 +167,9 @@
 - [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Gear4music](https://gear4music.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
+- [PageGroup](https://www.michaelpage.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Redgate](https://www.red-gate.com/trust/privacy-notice/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> (pasif)
+- [Sky](https://www.sky.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Universitas & institusi (6)
 
 - [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">

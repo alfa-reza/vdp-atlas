@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Germany.md)
 
-**66 active VDPs/bounties** · **314 passive reporting channels** · [National government (23)](#national-government-23) · [Subnational governments (65)](#subnational-governments-65) · [Companies & platforms (223)](#companies--platforms-223) · [Universities & institutions (62)](#universities--institutions-62) · [Open-source & infrastructure (7)](#open-source--infrastructure-7)
+**68 active VDPs/bounties** · **317 passive reporting channels** · [National government (23)](#national-government-23) · [Subnational governments (65)](#subnational-governments-65) · [Companies & platforms (228)](#companies--platforms-228) · [Universities & institutions (62)](#universities--institutions-62) · [Open-source & infrastructure (7)](#open-source--infrastructure-7)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -124,7 +124,7 @@
 - [Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD)](https://www.datenschutzzentrum.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (223)
+## Companies & platforms (228)
 
 - [activeMind AG](https://www.activemind.de/security-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Audi](https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html)
@@ -144,6 +144,7 @@
 - [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [fairEXA Institut gGmbH](https://www.fairexa.de/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Filmmakers Europe](https://www.filmmakers.eu/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Finanzen.net](https://www.finanzen.net/.well-known/bugbounty.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Forgejo](https://forgejo.org/faq/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> (partial)
 - [Fosbury Tech GmbH](https://fosbury-tech.de/sicherheit.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [G Data](https://www.gdata-software.com/vulnerability-disclosure)
@@ -155,6 +156,7 @@
 - [Leica Biosystems](https://www.leicabiosystems.com/about/product-security/)
 - [mail.com](https://www.mail.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Mercedes-Benz](https://www.mercedes-benz.com/en/whitehat/?owda=misc#coordinated-disclosure-guidlines)
+- [METRO AG](https://www.metroag.de/en/vdp-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [neoshare](https://www.neoshare.com/responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Norddeutscher Rundfunk (NDR)](https://www.ndr.de/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [NoSpamProxy](https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/)
@@ -173,7 +175,7 @@
 - [Trusted Shops](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [XING](https://www.xing.com/rfc-2350.txt)
-### Passive reporting channels (176)
+### Passive reporting channels (179)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -282,6 +284,7 @@
 - [JPBerlin](https://jpberlin.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [JTL-Software](https://www.jtl-software.com/de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [juris](https://www.juris.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Kaiserkraft Europa](https://www.kaiserkraft.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [KKH](https://www.kkh.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [komoot](https://www.komoot.com/security/bug-bounty) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Korrektur.de](https://korrektur.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
@@ -292,6 +295,7 @@
 - [Lidl](https://www.lidl.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [medatixx](https://medatixx.de/security-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [medpex](https://www.medpex.de/ueber-uns/cyber-sicherheit) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Mensch und Maschine (MuM)](https://www.mum.de/unternehmen/mum-trust-center) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [MG Bayern](https://www.donaukurier.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Mindfactory](https://www.mindfactory.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Mister Spex](https://www.misterspex.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
@@ -337,6 +341,7 @@
 - [Testberichte.de](https://www.testberichte.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [TITANIC Magazin](https://www.titanic-magazin.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [toom Baumarkt](https://toom.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [TUI Group](https://vdp.tui.com/p/Policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial) (passive)
 - [TÜV NORD](https://www.tuev-nord.de/de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Ulrich Brunner GmbH](https://www.brunner.de/cra-security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [united-domains](https://www.united-domains.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
