@@ -4001,6 +4001,48 @@
     }
   },
   {
+    "id": "ch-iudexnc",
+    "name": "iudexnc",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://iudexnc.ai/security/vulnerability-disclosure",
+    "policy_url": "https://iudexnc.ai/security/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security-notifications@iudexnc.ai",
+    "securitytxt_url": "https://iudexnc.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iudexnc.ai",
+      "app.iudexnc.ai",
+      "api.iudexnc.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you conduct security research in good faith and in accordance with this policy, we consider it authorised. We will not initiate or support legal action against you for accessing our systems within the scope and rules above",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Decision-support software for legal-protection insurers; policy references Swiss law. Explicit safe harbour, 90-day coordinated disclosure window, no bounty, public credit on request. Test only own accounts and data; no test accounts provided.",
+      "id": "Perangkat lunak pendukung keputusan untuk asuransi perlindungan hukum; kebijakan merujuk hukum Swiss. Safe harbour eksplisit, jendela pengungkapan terkoordinasi 90 hari, tanpa bounty, kredit publik atas permintaan. Uji hanya akun dan data sendiri; akun uji tidak disediakan."
+    }
+  },
+  {
     "id": "ch-iway",
     "name": "iWay AG",
     "country_code": "CH",
