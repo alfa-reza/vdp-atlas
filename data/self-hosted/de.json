@@ -129,7 +129,10 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "aboutyou.de"
+      "aboutyou.de",
+      "aboutyou.ro",
+      "aboutyou.hu",
+      "aboutyou.sk"
     ],
     "channels": [
       "email",
@@ -406,7 +409,8 @@
     "pgp_key_url": "https://www.ahk.de/.well-known/pgp-key.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "ahk.de"
+      "ahk.de",
+      "ahkrumaenien.ro"
     ],
     "channels": [
       "email",
@@ -2770,7 +2774,8 @@
     "domains": [
       "daad.de",
       "erasmusplus.de",
-      "study-in-germany.de"
+      "study-in-germany.de",
+      "daad.in"
     ],
     "channels": [
       "email",
@@ -3747,7 +3752,10 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "dm.de"
+      "dm.de",
+      "dm.ro",
+      "dm.hu",
+      "mojadm.sk"
     ],
     "channels": [
       "email",
@@ -12067,7 +12075,9 @@
     "hall_of_fame_url": null,
     "domains": [
       "tchibo.de",
-      "tchibo.ch"
+      "tchibo.ch",
+      "tchibo.hu",
+      "tchibo.sk"
     ],
     "channels": [
       "email",
