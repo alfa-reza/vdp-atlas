@@ -73,5 +73,42 @@
       "en": "responsible-disclosure@ichec.ie. Explicitly \"not an invitation to actively scan our network\"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired.",
       "id": "responsible-disclosure@ichec.ie. Secara eksplisit \"not an invitation to actively scan our network\"; tanpa pengujian keamanan fisik, pihak ketiga, social engineering, DoS, malware atau spam. Target respons 1 dan 5 hari kerja; laporan dijaga anonim dan data pribadi tidak diteruskan tanpa izin. Pelapor boleh disebutkan di laporan kelemahan jika mau."
     }
+  },
+  {
+    "id": "ie-tophost",
+    "name": "Tophost",
+    "country_code": "IE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tophost.ie/",
+    "policy_url": "https://tophost.ie/policies",
+    "contact_url": null,
+    "contact_email": "security@tophost.ie",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tophost.ie"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; the linked responsible disclosure policy text could not be read, so no testing authorization is claimed.",
+      "id": "Kontak pelaporan saja; teks policy responsible disclosure yang ditautkan tidak terbaca, jadi tidak ada izin pengujian yang diklaim."
+    }
   }
 ]

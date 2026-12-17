@@ -1444,6 +1444,45 @@
     }
   },
   {
+    "id": "ua-overblock",
+    "name": "OverBlock",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://overblock.io/security/",
+    "policy_url": "https://overblock.io/security/",
+    "contact_url": null,
+    "contact_email": "security@overblock.io",
+    "securitytxt_url": "https://overblock.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "overblock.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "OverBlock provides managed blockchain data apps and a vulnerability reporting policy with advisory credit. Reporting channel only; no permission to test is stated.",
+      "id": "OverBlock menyediakan aplikasi data blockchain terkelola dan kebijakan pelaporan kerentanan dengan kredit advisory. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ua-pethouse",
     "name": "Pethouse",
     "country_code": "UA",
@@ -1682,6 +1721,45 @@
     "notes": {
       "en": "Rivne city council website; security.txt lists an admin email contact. No testing authorization is stated, so report findings only and do not test without permission.",
       "id": "Situs dewan kota Rivne; security.txt mencantumkan kontak email admin. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "ua-s-pro",
+    "name": "S-PRO",
+    "country_code": "UA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://s-pro.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "devops@s-pro.io",
+    "securitytxt_url": "https://s-pro.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "s-pro.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "S-PRO builds AI agents and software for banks; its security.txt lists a devops contact. Reporting channel only; no permission to test is stated.",
+      "id": "S-PRO membangun agen AI dan perangkat lunak untuk bank; security.txt-nya mencantumkan kontak devops. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
