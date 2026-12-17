@@ -52,7 +52,12 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "au.dk"
+      "au.dk",
+      "aktuelnaturvidenskab.dk",
+      "asb.dk",
+      "byhistorie.dk",
+      "dpu.dk",
+      "sciencemuseerne.dk"
     ],
     "channels": [
       "email",
@@ -75,6 +80,481 @@
     "notes": {
       "en": "Contact security@au.dk and the @aarhusunicyber X account; expires 2027-11-24. Contact channel only; the university's \"Report security breach\" page is incident guidance, not a testing program.",
       "id": "Kontak security@au.dk dan akun X @aarhusunicyber; berlaku hingga 2027-11-24. Hanya saluran kontak; halaman \"Report security breach\" universitas adalah panduan insiden, bukan program pengujian."
+    }
+  },
+  {
+    "id": "dk-aller-media",
+    "name": "Aller Media",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.billedbladet.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersec@aller.com",
+    "securitytxt_url": "https://www.billedbladet.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "billedbladet.dk",
+      "familiejournal.dk",
+      "femina.dk",
+      "seoghoer.dk",
+      "udeoghjemme.dk",
+      "vielskerserier.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish magazine in the Aller media group. Reporting contact only via security.txt. No authorization for security testing is stated. Reports go to the Aller cyber security address listed in security.txt.",
+      "id": "Majalah Denmark dalam grup media Aller. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Laporan dikirim ke alamat keamanan siber Aller yang tercantum di security.txt."
+    }
+  },
+  {
+    "id": "dk-ao",
+    "name": "AO",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ao.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ao.dk",
+    "securitytxt_url": "https://ao.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ao.dk",
+      "billigvvs.dk",
+      "greenline.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt. No authorization for security testing is stated. The same AO security contact and template also appear on billigvvs.dk, grouped here under AO.",
+      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Kontak dan template keamanan AO yang sama juga muncul di billigvvs.dk, digrupkan di sini di bawah AO."
+    }
+  },
+  {
+    "id": "dk-apoteka",
+    "name": "Apoteka ApS",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://apoteka.dk/security/vulnerability-disclosure",
+    "policy_url": "https://apoteka.dk/security/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@apoteka.dk",
+    "securitytxt_url": "https://apopro.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "apopro.dk",
+      "apoteka.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow this policy, we will treat your research as authorised.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish pharmacy platform operator behind Mit Apopro. Its coordinated vulnerability disclosure policy sets scope and testing rules, offers no payment, and states a safe harbour for good faith research that follows the policy.",
+      "id": "Operator platform farmasi Denmark di balik Mit Apopro. Kebijakan coordinated vulnerability disclosure-nya menetapkan cakupan dan aturan pengujian, tidak menawarkan pembayaran, dan menyatakan safe harbour untuk riset beritikad baik yang mengikuti kebijakan."
+    }
+  },
+  {
+    "id": "dk-arbejdernes-landsbank",
+    "name": "Arbejdernes Landsbank",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.al-bank.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsb@al-bank.dk",
+    "securitytxt_url": "https://www.al-bank.dk/.well-known/security.txt",
+    "pgp_key_url": "https://www.al-bank.dk/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "al-bank.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish bank. Reporting contact only via security.txt. No authorization for security testing is stated. The security.txt policy link redirects to the general homepage, so no disclosure policy text was verified.",
+      "id": "Bank Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Tautan policy di security.txt mengalihkan ke halaman utama umum, jadi tidak ada teks kebijakan disclosure yang terverifikasi."
+    }
+  },
+  {
+    "id": "dk-arbejdsmarkedets-erhvervssikring",
+    "name": "Arbejdsmarkedets Erhvervssikring (AES)",
+    "country_code": "DK",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.aes.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "Sikkerhedsnotifikationer@atp.dk",
+    "securitytxt_url": "https://www.aes.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aes.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish labour market insurance agency. Reporting contact only via security.txt. No authorization for security testing is stated. Reports go to the ATP security notification address listed in security.txt.",
+      "id": "Lembaga asuransi pasar tenaga kerja Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Laporan dikirim ke alamat notifikasi keamanan ATP yang tercantum di security.txt."
+    }
+  },
+  {
+    "id": "dk-billetsalg",
+    "name": "Billetsalg.dk ApS",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.billetsalg.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@smll.dk",
+    "securitytxt_url": "https://billetsalg.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "billetsalg.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish ticketing company. Reporting contact only via security.txt. No authorization for security testing is stated. The listed contact is at smll.dk.",
+      "id": "Perusahaan tiket Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Kontak yang tercantum berada di smll.dk."
+    }
+  },
+  {
+    "id": "dk-bold",
+    "name": "Bold",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bold.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@bold.dk",
+    "securitytxt_url": "https://bold.dk/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bold.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish football news site. Reporting contact only via security.txt. No authorization for security testing is stated.",
+      "id": "Situs berita sepak bola Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-boligsiden",
+    "name": "Boligsiden",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.boligsiden.dk/",
+    "policy_url": null,
+    "contact_url": "https://boligsiden.dk/information/kontakt-boligsiden",
+    "contact_email": "support@boligsiden.dk",
+    "securitytxt_url": "https://www.boligsiden.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boligsiden.dk"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish housing portal. Reporting contact only via security.txt. No authorization for security testing is stated.",
+      "id": "Portal perumahan Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-bornholms-regionskommune",
+    "name": "Bornholms Regionskommune",
+    "country_code": "DK",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://brk.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "teknikalarm@brk.dk",
+    "securitytxt_url": "https://brk.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brk.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional municipality of Bornholm. Reporting contact only via security.txt. No authorization for security testing is stated.",
+      "id": "Kotamadya regional Bornholm. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-cochrane-denmark",
+    "name": "Cochrane Denmark",
+    "country_code": "DK",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://cochrane.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "secops@sdu.dk",
+    "securitytxt_url": "https://cochrane.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cochrane.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish Cochrane centre hosted at the University of Southern Denmark. Reporting contact only via security.txt. No authorization for security testing is stated. Reports go to the SDU security operations address listed in security.txt.",
+      "id": "Pusat Cochrane Denmark yang dihosting di University of Southern Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Laporan dikirim ke alamat operasi keamanan SDU yang tercantum di security.txt."
+    }
+  },
+  {
+    "id": "dk-conference-manager",
+    "name": "Conference Manager",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://conferencemanager.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "secissues@conferencemanager.dk",
+    "securitytxt_url": "https://conferencemanager.dk/.well-known/security.txt",
+    "pgp_key_url": "https://conferencemanager.dk/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "conferencemanager.dk",
+      "tilmeld.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish event planning software company. Reporting contact only via security.txt. No authorization for security testing is stated.",
+      "id": "Perusahaan perangkat lunak perencanaan acara Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-cykelpartner",
+    "name": "Cykelpartner.dk",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.cykelpartner.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dennis@chainbox.dk",
+    "securitytxt_url": "https://chainbox.dk/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "chainbox.dk",
+      "cykelpartner.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish bicycle retailer. Reporting contact only via security.txt. No authorization for security testing is stated. Its security.txt, served from chainbox.dk, states there is no official bug bounty or rewards program.",
+      "id": "Pengecer sepeda Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Security.txt-nya, yang disajikan dari chainbox.dk, menyatakan tidak ada program bug bounty atau imbalan resmi."
     }
   },
   {
@@ -116,6 +596,44 @@
     }
   },
   {
+    "id": "dk-danish-agro",
+    "name": "Danish Agro",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://danishagro.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@danishagro.com",
+    "securitytxt_url": "https://danishagro.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "danishagro.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish agricultural group. Reporting contact only via security.txt. No authorization for security testing is stated. The security.txt asks for vulnerability details by email; no testing invitation was verified in the evidence.",
+      "id": "Grup pertanian Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Security.txt meminta detail kerentanan lewat email; tidak ada undangan pengujian yang terverifikasi dalam bukti."
+    }
+  },
+  {
     "id": "dk-danske-bank",
     "name": "Danske Bank",
     "country_code": "DK",
@@ -153,6 +671,45 @@
     }
   },
   {
+    "id": "dk-danske-spil",
+    "name": "Danske Spil",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://danskespil.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@danskespil.dk",
+    "securitytxt_url": "https://danskespil.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "danskespil.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish state lottery and gaming operator. Reporting contact only via security.txt, with a PGP fingerprint listed. No authorization for security testing is stated.",
+      "id": "Operator lotere dan permainan negara Denmark. Hanya kontak pelaporan melalui security.txt, dengan sidik jari PGP tercantum. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
     "id": "dk-dfds",
     "name": "DFDS",
     "country_code": "DK",
@@ -187,6 +744,325 @@
     "notes": {
       "en": "no HoF promised; request written credit; coordinated disclosure welcomed; response ≤5 workdays, triage ≤15; ask permission before active testing; high-intensity scanning banned",
       "id": "tanpa HoF terjanji; minta kredit tertulis; disclosure terkoordinasi disambut; respons ≤5 hari kerja, triase ≤15; minta izin sebelum uji aktif; scanning intensitas tinggi dilarang"
+    }
+  },
+  {
+    "id": "dk-djurslandsbank",
+    "name": "Djurslands Bank",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.djurslandsbank.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsikkerhed@djurslandsbank.dk",
+    "securitytxt_url": "https://www.djurslandsbank.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "djurslandsbank.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published via security.txt only. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "dk-dknyt",
+    "name": "DK Nyt",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dknyt.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dknyt.dk",
+    "securitytxt_url": "https://dknyt.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dknyt.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published via security.txt only. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "dk-dmi",
+    "name": "DMI",
+    "country_code": "DK",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.dmi.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dmi.dk",
+    "securitytxt_url": "https://dmi.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dmi.dk",
+      "polarportal.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published via security.txt only. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "dk-dr",
+    "name": "DR",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dr.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sikkerhed@dr.dk",
+    "securitytxt_url": "https://www.dr.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dr.dk",
+      "drkoncerthuset.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DR publishes a security disclosure contact in security.txt, covering dr.dk and drkoncerthuset.dk, plus a SecureDrop onion address for confidential material. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "DR menerbitkan kontak pengungkapan keamanan di security.txt, mencakup dr.dk dan drkoncerthuset.dk, ditambah alamat onion SecureDrop untuk materi rahasia. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "dk-dsb",
+    "name": "DSB",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dsb.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dsb.dk",
+    "securitytxt_url": "https://www.dsb.dk/.well-known/security.txt",
+    "pgp_key_url": "https://www.dsb.dk/pgp-key.txt",
+    "hall_of_fame_url": "https://www.dsb.dk/hall-of-fame.html",
+    "domains": [
+      "dsb.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No paid bug bounty; DSB may offer a token of appreciation. Reports should include a CVSS rating above 3.9 and a sterilized proof of concept.",
+      "id": "Tidak ada bug bounty berbayar; DSB dapat menawarkan tanda terima kasih. Laporan sebaiknya menyertakan rating CVSS di atas 3,9 dan bukti konsep yang disterilkan."
+    },
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The linked disclosure policy page returned 404 in the evidence, so this is recorded as a reporting channel only. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "Halaman kebijakan pengungkapan yang ditautkan mengembalikan 404 pada bukti, sehingga ini dicatat hanya sebagai saluran pelaporan. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "dk-ejner-hessel",
+    "name": "Ejner Hessel",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hessel.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "digital@hessel.dk",
+    "securitytxt_url": "https://www.hessel.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hessel.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ejner Hessel publishes a security.txt listing digital@hessel.dk as the security contact. It does not state permission to test.",
+      "id": "Ejner Hessel menerbitkan security.txt yang mencantumkan digital@hessel.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-emri",
+    "name": "EMRI",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.emri.dk/security/",
+    "policy_url": "https://www.emri.dk/security/",
+    "contact_url": "https://www.emri.dk/security/report-vulnerability/",
+    "contact_email": "security@emri.dk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "emri.dk"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "For research that follows these rules, EMRI will not initiate legal action against you or refer you to law enforcement, and considers the research authorised to the extent it is within EMRI’s power to authorise.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish maker of ship control and navigation equipment. Its security policy invites good-faith research on products in their support period and the website, forbids testing equipment installed on a vessel in service, offers public credit with consent and no monetary reward, and states an explicit safe harbour.",
+      "id": "Pembuat peralatan kontrol dan navigasi kapal Denmark. Kebijakan keamanannya mengundang riset beritikad baik pada produk dalam masa dukungan dan situs web, melarang pengujian peralatan yang terpasang di kapal yang beroperasi, menawarkan kredit publik dengan persetujuan tanpa imbalan uang, dan menyatakan safe harbour eksplisit."
+    }
+  },
+  {
+    "id": "dk-enavn",
+    "name": "enavn.dk",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://enavn.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@fioniait.dk",
+    "securitytxt_url": "https://fioniait.dk/.well-known/security.txt",
+    "pgp_key_url": "https://fioniait.dk/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "enavn.dk",
+      "fioniait.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published via security.txt only. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
     }
   },
   {
@@ -228,6 +1104,126 @@
     }
   },
   {
+    "id": "dk-eroguide",
+    "name": "Eroguide.dk",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.eroguide.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kenni@det-hele.dk",
+    "securitytxt_url": "https://www.eroguide.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eroguide.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published via security.txt only. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "dk-evermart",
+    "name": "Evermart",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.evermart.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cs@evermart.dk",
+    "securitytxt_url": "https://evermart.dk/.well-known/security.txt",
+    "pgp_key_url": "https://www.evermart.dk/.well-known/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "evermart.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published via security.txt only. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "dk-fe-ddis",
+    "name": "FE / DDIS",
+    "country_code": "DK",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.fe-ddis.dk/vulnerability-disclosure.txt",
+    "policy_url": "https://www.fe-ddis.dk/vulnerability-disclosure.txt",
+    "contact_url": null,
+    "contact_email": "fe-myn@fe-ddis.dk",
+    "securitytxt_url": "https://www.fe-ddis.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.fe-ddis.dk/hall-of-fame.txt",
+    "domains": [
+      "fe-ddis.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No paid bug bounty; DDIS may offer a token of appreciation. Reports should include a CVSS rating above 3.9 and a sterilized proof of concept.",
+      "id": "Tidak ada bug bounty berbayar; DDIS dapat menawarkan tanda terima kasih. Laporan sebaiknya menyertakan rating CVSS di atas 3,9 dan bukti konsep yang disterilkan."
+    },
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy allows exploits only to the extent necessary to confirm a vulnerability, requires stopping once a vulnerability or sensitive data is found, a 90 day grace period, and bans DoS, physical testing and social engineering. Put Att. SOC at the start of the email subject. Safe harbor is not stated.",
+      "id": "Kebijakan mengizinkan eksploitasi hanya sejauh yang diperlukan untuk mengonfirmasi kerentanan, mewajibkan berhenti setelah kerentanan atau data sensitif ditemukan, masa tenggang 90 hari, dan melarang DoS, pengujian fisik, serta rekayasa sosial. Cantumkan Att. SOC di awal subjek email. Safe harbor tidak dinyatakan."
+    }
+  },
+  {
     "id": "dk-flatpay",
     "name": "Flatpay",
     "country_code": "DK",
@@ -262,6 +1258,45 @@
     "notes": {
       "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "dk-gigahost",
+    "name": "Gigahost",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://gigahost.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@gigahost.dk",
+    "securitytxt_url": "https://gigahost.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gigahost.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published via security.txt only. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
     }
   },
   {
@@ -304,6 +1339,204 @@
     }
   },
   {
+    "id": "dk-haandvaerker",
+    "name": "Håndværker.dk",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.haandvaerker.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ool@haandvaerker.dk",
+    "securitytxt_url": "https://www.haandvaerker.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "haandvaerker.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Håndværker.dk publishes a security.txt listing ool@haandvaerker.dk as the security contact. It does not state permission to test.",
+      "id": "Håndværker.dk menerbitkan security.txt yang mencantumkan ool@haandvaerker.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-hoje-taastrup-kommune",
+    "name": "Høje-Taastrup Kommune",
+    "country_code": "DK",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://htk.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itarkitektur@htk.dk",
+    "securitytxt_url": "https://htk.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "htk.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No cash payouts are offered; the municipality offers gratitude and respect to reporters.",
+      "id": "Tidak ada pembayaran tunai yang ditawarkan; pemerintah kota menawarkan terima kasih dan rasa hormat kepada pelapor."
+    },
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Høje-Taastrup Kommune publishes a security.txt listing itarkitektur@htk.dk as the security contact. It does not state permission to test.",
+      "id": "Høje-Taastrup Kommune menerbitkan security.txt yang mencantumkan itarkitektur@htk.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-imusic",
+    "name": "iMusic",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://imusic.no/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@imusic.dk",
+    "securitytxt_url": "https://imusic.no/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "imusic.no",
+      "imusic.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt on the Norwegian storefront lists the Danish parent contact security@imusic.dk; no testing authorization is stated.",
+      "id": "Security.txt di etalase Norwegia mencantumkan kontak induk Denmark security@imusic.dk; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-io-interactive",
+    "name": "IO Interactive",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ioi.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@ioi.dk",
+    "securitytxt_url": "https://ioi.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ioi.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "IO Interactive publishes a security.txt listing support@ioi.dk as the security contact. It does not state permission to test.",
+      "id": "IO Interactive menerbitkan security.txt yang mencantumkan support@ioi.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-isabellas",
+    "name": "ISABELLAS",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.isabellas.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sd@aller.com",
+    "securitytxt_url": "https://www.isabellas.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "isabellas.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ISABELLAS publishes a security.txt listing sd@aller.com as the security contact. It does not state permission to test. The file expiry date has passed but the file was still served when checked.",
+      "id": "ISABELLAS menerbitkan security.txt yang mencantumkan sd@aller.com sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian. Tanggal kedaluwarsa file telah lewat tetapi file masih disajikan saat diperiksa."
+    }
+  },
+  {
     "category": "university",
     "channels": [
       "email",
@@ -343,6 +1576,143 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "dk-jfm",
+    "name": "JFM",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://jfm.dk/sikkerhed/",
+    "policy_url": "https://jfm.dk/sikkerhed/",
+    "contact_url": null,
+    "contact_email": "security@jfm.dk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "amagerliv.dk",
+      "amtsavisen.dk",
+      "avisendanmark.dk",
+      "dagbladet-holstebro-struer.dk",
+      "dbrs.dk",
+      "erhvervplus.dk",
+      "faa.dk",
+      "folkebladetlemvig.dk",
+      "frdb.dk",
+      "frederiksbergliv.dk",
+      "fyens.dk",
+      "guloggratis.dk",
+      "helsingordagblad.dk",
+      "jv.dk",
+      "kobenhavnliv.dk",
+      "stiften.dk",
+      "ugeavisen.dk",
+      "vafo.dk",
+      "viborg-folkeblad.dk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish media group. Its vulnerability disclosure policy covers group websites that publish a security.txt file, defines out of scope testing, and asks researchers to report by email. No bug bounty or monetary reward is offered and no safe harbor promise is stated.",
+      "id": "Grup media Denmark. Kebijakan vulnerability disclosure-nya mencakup situs grup yang menerbitkan file security.txt, menetapkan pengujian di luar cakupan, dan meminta peneliti melapor lewat email. Tidak ada bug bounty atau imbalan uang dan tidak ada janji safe harbor yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-jobnet",
+    "name": "Jobnet",
+    "country_code": "DK",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://jobnet.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "systemforvaltning@star.dk",
+    "securitytxt_url": "https://jobnet.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jobnet.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Jobnet publishes a security.txt listing systemforvaltning@star.dk as the security contact. It does not state permission to test.",
+      "id": "Jobnet menerbitkan security.txt yang mencantumkan systemforvaltning@star.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-jp-politikens-hus",
+    "name": "JP/Politikens Hus",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://jppol.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@jppol.dk",
+    "securitytxt_url": "https://jppol.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jppol.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No paid rewards are offered; a token of appreciation may be offered.",
+      "id": "Tidak ada imbalan berbayar yang ditawarkan; tanda apresiasi dapat diberikan."
+    },
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "JP/Politikens Hus publishes a security.txt listing security@jppol.dk as the security contact. It does not state permission to test.",
+      "id": "JP/Politikens Hus menerbitkan security.txt yang mencantumkan security@jppol.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
     "id": "dk-k-benhavns-kommune",
     "name": "Københavns Kommune",
     "country_code": "DK",
@@ -378,6 +1748,125 @@
     "notes": {
       "en": "City of Copenhagen publishes security@kk.dk and a borger.dk reporting form. An independent scan (2026-11-26) found no coordinated vulnerability disclosure policy on the domain; treat as a contact channel only.",
       "id": "Kota Kopenhagen mempublikasikan security@kk.dk dan formulir pelaporan borger.dk. Pemindaian independen (2026-11-26) tidak menemukan kebijakan coordinated vulnerability disclosure di domain tersebut; anggap hanya saluran kontak."
+    }
+  },
+  {
+    "id": "dk-kyedns",
+    "name": "KyedNS",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kyedns.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@kyedns.com",
+    "securitytxt_url": "https://kyedns.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dyndns.dk",
+      "kyedns.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published via security.txt only. No testing authorization is stated; report findings only and do not test without permission.",
+      "id": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    }
+  },
+  {
+    "id": "dk-landbobanken",
+    "name": "Landbobanken",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rlb.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersecurity@bankdata.dk",
+    "securitytxt_url": "https://www.rlb.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "landbobanken.dk",
+      "rlb.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Landbobanken publishes a security.txt at rlb.dk listing cybersecurity@bankdata.dk as the security contact. It does not state permission to test.",
+      "id": "Landbobanken menerbitkan security.txt di rlb.dk yang mencantumkan cybersecurity@bankdata.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-lex",
+    "name": "Lex.dk",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://lex.dk/",
+    "policy_url": null,
+    "contact_url": "https://om.lex.dk/Kontakt_redaktionen",
+    "contact_email": null,
+    "securitytxt_url": "https://lex.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "denstoredanske.lex.dk",
+      "lex.dk"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish online encyclopedia including Den Store Danske. The security.txt is expired (2024) and points only to the editorial contact page. No authorization for security testing is stated.",
+      "id": "Ensiklopedia daring Denmark termasuk Den Store Danske. Security.txt-nya kedaluwarsa (2024) dan hanya menunjuk halaman kontak redaksi. Tidak ada izin pengujian keamanan yang dinyatakan."
     }
   },
   {
@@ -457,6 +1946,126 @@
     }
   },
   {
+    "id": "dk-luxplus",
+    "name": "Luxplus",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.luxplus.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ulrik.hjarnaa@luxplus.com",
+    "securitytxt_url": "https://www.luxplus.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "luxplus.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Luxplus publishes a security.txt listing ulrik.hjarnaa@luxplus.com as the security contact. It does not state permission to test.",
+      "id": "Luxplus menerbitkan security.txt yang mencantumkan ulrik.hjarnaa@luxplus.com sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-mascot-international",
+    "name": "Mascot International",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mascot.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@mascot.dk",
+    "securitytxt_url": "https://mascot.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mascot.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No paid rewards are offered; a token of appreciation may be offered.",
+      "id": "Tidak ada imbalan berbayar yang ditawarkan; tanda apresiasi dapat diberikan."
+    },
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Mascot International publishes a security.txt listing security@mascot.dk as the security contact. It does not state permission to test.",
+      "id": "Mascot International menerbitkan security.txt yang mencantumkan security@mascot.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-mensa-danmark",
+    "name": "Mensa Danmark",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mensa.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@mensa.dk",
+    "securitytxt_url": "https://mensa.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mensa.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Mensa Danmark publishes a security.txt listing webmaster@mensa.dk as the security contact. It does not state permission to test.",
+      "id": "Mensa Danmark menerbitkan security.txt yang mencantumkan webmaster@mensa.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
     "id": "dk-netcompany",
     "name": "Netcompany",
     "country_code": "DK",
@@ -492,6 +2101,203 @@
     "notes": {
       "en": "Acknowledgement target 15 days. Check the official policy for current scope and rules.",
       "id": "Target konfirmasi 15 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "dk-netsite",
+    "name": "Netsite",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.netsite.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "netsite@netsite.dk",
+    "securitytxt_url": "https://www.netsite.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "netsite.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Netsite publishes a security.txt listing netsite@netsite.dk as the security contact. It does not state permission to test.",
+      "id": "Netsite menerbitkan security.txt yang mencantumkan netsite@netsite.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-nhl-data",
+    "name": "NHL Data",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nhl-data.dk/",
+    "policy_url": null,
+    "contact_url": "https://www.nhl-data.dk/kontakt",
+    "contact_email": null,
+    "securitytxt_url": "https://nhl-data.dk/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nhl-data.dk"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-norlys",
+    "name": "Norlys",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://norlys.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@norlys.dk",
+    "securitytxt_url": "https://norlys.dk/.well-known/security.txt",
+    "pgp_key_url": "https://norlys.dk/FE5635CE4C968B9FBAA1FECDF79164F1F7BF34A5.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "norlys.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only, with Permission: none; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt, dengan Permission: none; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-northside",
+    "name": "NorthSide",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.northside.dk/da/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@digital.superstruct.com",
+    "securitytxt_url": "https://northside.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "northside.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact at the operator only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt di operator; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-nykredit",
+    "name": "Nykredit",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nykredit.dk/dit-liv/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sikkerhed@nykredit.dk",
+    "securitytxt_url": "https://www.nykredit.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nykredit.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No official bug bounty or paid reward programme; a non-monetary token of appreciation may be offered at discretion.",
+      "id": "Tidak ada program bug bounty resmi atau imbalan berbayar; token apresiasi non-moneter dapat diberikan atas kebijakan mereka."
+    },
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact reserved for responsible disclosure reports; no testing authorization is stated.",
+      "id": "Kontak security.txt khusus untuk laporan responsible disclosure; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -534,6 +2340,44 @@
     }
   },
   {
+    "id": "dk-optagelse",
+    "name": "Optagelse.dk",
+    "country_code": "DK",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.optagelse.dk/",
+    "policy_url": null,
+    "contact_url": "https://www.stil.dk/",
+    "contact_email": null,
+    "securitytxt_url": "https://www.optagelse.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "optagelse.dk"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt points to STIL as the reporting contact; no testing authorization is stated.",
+      "id": "Security.txt menunjuk STIL sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "dk-orsted",
     "name": "Ørsted",
     "country_code": "DK",
@@ -571,6 +2415,197 @@
     }
   },
   {
+    "id": "dk-permin",
+    "name": "Carl J. Permin A/S",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://permin.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@raymeon.com",
+    "securitytxt_url": "https://permin.dk/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "permin.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-piefed-dk",
+    "name": "PieFed DK",
+    "country_code": "DK",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://piefed.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@piefed.social",
+    "securitytxt_url": "https://piefed.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "piefed.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-pka",
+    "name": "PKA",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://pka.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "forca@forca.dk",
+    "securitytxt_url": "https://pka.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pka.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact at Forca only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt di Forca; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-powerhosting",
+    "name": "Powerhosting",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://powerhosting.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@powerhosting.dk",
+    "securitytxt_url": "https://powerhosting.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "powerhosting.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-prisjagt",
+    "name": "Prisjagt",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://prisjagt.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@prisjagt.dk",
+    "securitytxt_url": "https://prisjagt.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prisjagt.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "dk-punktum-dk-dk-registry",
     "name": "Punktum dk; .dk registry",
     "country_code": "DK",
@@ -584,7 +2619,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "punktum.dk"
+      "punktum.dk",
+      "dk-hostmaster.dk"
     ],
     "channels": [
       "email"
@@ -605,6 +2641,125 @@
     "notes": {
       "en": "name credit on request in an agreed publication; reply ≤1 workday, investigation result ≤5 workdays, fix always ≤3 months; disclosure@punktum.dk (PGP); page is Danish only; English acceptance not stated in writing",
       "id": "kredit nama atas permintaan pada publikasi yang disepakati; SLA tercepat saat pengecekan: balasan ≤1 hari kerja, hasil investigasi ≤5 hari kerja, perbaikan selalu ≤3 bulan; disclosure@punktum.dk (PGP); halaman hanya bahasa Denmark; penerimaan bahasa Inggris tidak dinyatakan tertulis"
+    }
+  },
+  {
+    "id": "dk-region-syddanmark",
+    "name": "Region Syddanmark",
+    "country_code": "DK",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regionsyddanmark.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vim-secops@rsyd.dk",
+    "securitytxt_url": "https://regionsyddanmark.dk/media/532gbfoh/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ouh.dk",
+      "regionsyddanmark.dk",
+      "rsyd.dk",
+      "sygehuslillebaelt.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact for Region Syddanmark, also served for OUH and rsyd.dk; no testing authorization is stated.",
+      "id": "Kontak pelaporan security.txt untuk Region Syddanmark, juga berlaku untuk OUH dan rsyd.dk; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-rema-1000",
+    "name": "REMA 1000 Danmark",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rema1000.dk/",
+    "policy_url": null,
+    "contact_url": "https://www.rema1000.dk/kontakt/andet",
+    "contact_email": null,
+    "securitytxt_url": "https://rema1000.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rema1000.dk"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish grocery chain. Reporting contact only via security.txt pointing to the general contact page. No authorization for security testing is stated.",
+      "id": "Jaringan toko kelontong Denmark. Hanya kontak pelaporan melalui security.txt yang menunjuk halaman kontak umum. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-rtx",
+    "name": "RTX",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.rtx.dk/support/non-disclosure-reporting/",
+    "policy_url": "https://www.rtx.dk/support/non-disclosure-reporting/",
+    "contact_url": "https://www.rtx.dk/support/non-disclosure-reporting/",
+    "contact_email": "security@rtx.dk",
+    "securitytxt_url": "https://rtx.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rtx.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Non-disclosure reporting page for reporting product vulnerabilities to the RTX PSIRT; no testing authorization is stated.",
+      "id": "Halaman non-disclosure reporting untuk melaporkan kerentanan produk ke PSIRT RTX; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -682,6 +2837,369 @@
     "notes": {
       "en": "Hall of Fame for first reporter triggering a fix; confirmation ≤72h, patch target ≤90 days; Simulation SaxoInvestor/Trader/OpenAPI in scope; test trading/API flows without real funds; scanner results not accepted",
       "id": "Hall of Fame untuk pelapor pertama pemicu perbaikan; konfirmasi ≤72 jam, target patch ≤90 hari; Simulation SaxoInvestor/Trader/OpenAPI in-scope; uji alur trading/API tanpa dana riil; hasil scanner tidak diterima"
+    }
+  },
+  {
+    "id": "dk-scannet",
+    "name": "ScanNet",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.scannet.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@scannet.dk",
+    "securitytxt_url": "https://www.scannet.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "scannet.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-sjf-bank",
+    "name": "SJF Bank",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sjfbank.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@sjfbank.dk",
+    "securitytxt_url": "https://www.sjfbank.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sjfbank.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact channel only; no testing authorization is stated.",
+      "id": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-spilnu",
+    "name": "Spilnu",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.spilnu.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "secops@cego.dk",
+    "securitytxt_url": "https://www.spilnu.dk/.well-known/security.txt",
+    "pgp_key_url": "https://www.spilnu.dk/gpg/secops-public-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "spilnu.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Signed security.txt lists the operator security contact secops@cego.dk; no testing authorization is stated.",
+      "id": "Security.txt bertanda tangan mencantumkan kontak keamanan operator secops@cego.dk; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-spot-festival",
+    "name": "SPOT Festival",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://spotfestival.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@spotfestival.dk",
+    "securitytxt_url": "https://spotfestival.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "spotfestival.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact channel only; no testing authorization is stated.",
+      "id": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-sydbank",
+    "name": "Sydbank",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sydbank.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securitycontact@sydbank.dk",
+    "securitytxt_url": "https://www.sydbank.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sydbank.dk",
+      "sydinvest.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact channel for Sydbank and Sydinvest; Sydbank states it has no bug bounty or reward program and no testing authorization is stated.",
+      "id": "Saluran kontak security.txt untuk Sydbank dan Sydinvest; Sydbank menyatakan tidak memiliki program bug bounty atau imbalan dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-teknologiens-mediehus",
+    "name": "Teknologiens Mediehus A/S",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ing.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ing.dk",
+    "securitytxt_url": "https://ing.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ing.dk",
+      "radar.dk",
+      "version2.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No paid bug bounty or security rewards are offered; appreciation may be offered.",
+      "id": "Tidak ada imbalan bug bounty atau keamanan berbayar yang ditawarkan; apresiasi dapat diberikan."
+    },
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Teknologiens Mediehus A/S publishes a security.txt listing security@ing.dk as the security contact. It does not state permission to test.",
+      "id": "Teknologiens Mediehus A/S menerbitkan security.txt yang mencantumkan security@ing.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    }
+  },
+  {
+    "id": "dk-telenor",
+    "name": "Telenor",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.telenor.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security_disclosure@telenor.dk",
+    "securitytxt_url": "https://www.telenor.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "telenor.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact channel only; no testing authorization is stated.",
+      "id": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-trustpilot",
+    "name": "Trustpilot",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://dk.trustpilot.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@trustpilot.com",
+    "securitytxt_url": "https://dk.trustpilot.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trustpilot.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact channel only; no testing authorization is stated.",
+      "id": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-tryg",
+    "name": "Tryg",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tryg.com/en/responsible-disclosure",
+    "policy_url": "https://tryg.com/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "irt@tryg.com",
+    "securitytxt_url": "https://www.modernaforsakringar.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "modernaforsakringar.se",
+      "tryg.com",
+      "tjm-forsikring.dk",
+      "tryg.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA",
+      "NB",
+      "NN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive group responsible disclosure channel for Tryg, including its Swedish Moderna Försäkringar brand; policy states testing Tryg systems may be illegal and asks finders to report instead.",
+      "id": "Saluran responsible disclosure grup pasif untuk Tryg, termasuk brand Swedia Moderna Försäkringar; kebijakan menyatakan pengujian sistem Tryg dapat melanggar hukum dan meminta penemu melapor sebagai gantinya."
     }
   },
   {
@@ -798,6 +3316,83 @@
     "notes": {
       "en": "",
       "id": ""
+    }
+  },
+  {
+    "id": "dk-wannafind",
+    "name": "Wannafind",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://wannafind.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@wannafind.dk",
+    "securitytxt_url": "https://wannafind.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wannafind.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact channel only; no testing authorization is stated.",
+      "id": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-williamdam",
+    "name": "WilliamDam.dk",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.williamdam.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@williamdam.dk",
+    "securitytxt_url": "https://www.williamdam.dk/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "williamdam.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish bookshop. Reporting contact only via security.txt to the webmaster address. No authorization for security testing is stated.",
+      "id": "Toko buku Denmark. Hanya kontak pelaporan melalui security.txt ke alamat webmaster. Tidak ada izin pengujian keamanan yang dinyatakan."
     }
   }
 ]
