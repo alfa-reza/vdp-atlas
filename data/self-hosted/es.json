@@ -341,6 +341,51 @@
     }
   },
   {
+    "id": "es-didit",
+    "name": "Didit",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://didit.me/trust/vulnerability-disclosure/",
+    "policy_url": "https://didit.me/trust/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@didit.me",
+    "securitytxt_url": "https://didit.me/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "didit.me",
+      "business.didit.me",
+      "verify.didit.me",
+      "demos.didit.me"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We take no legal action against good-faith research that follows these rules.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Didit may offer a reward at its discretion based on impact and report quality.",
+      "id": "Didit dapat menawarkan imbalan atas kebijakannya berdasarkan dampak dan kualitas laporan."
+    },
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Placed in Spain based on the Barcelona founders and English or Spanish reporting, despite the .me domain. Test only with accounts and data you created.",
+      "id": "Ditempatkan di Spanyol berdasarkan pendiri dari Barcelona dan pelaporan Inggris atau Spanyol, meski memakai domain .me. Uji hanya dengan akun dan data yang dibuat sendiri."
+    }
+  },
+  {
     "id": "es-educamadrid-007",
     "name": "EducaMadrid \"007\"",
     "country_code": "ES",

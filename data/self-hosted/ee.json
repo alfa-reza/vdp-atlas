@@ -38,6 +38,44 @@
     }
   },
   {
+    "id": "ee-breeze",
+    "name": "Breeze",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.breeze.pm/vulnerability-disclosure",
+    "policy_url": "https://www.breeze.pm/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@breeze.pm",
+    "securitytxt_url": "https://breeze.pm/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "breeze.pm"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow this policy in good faith, we will treat your research as authorised, we will not pursue legal action against you for it, and we will not support action brought by others on our behalf.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Operated by Template OU in Tallinn, Estonia, despite the .pm domain. No bounty, fee, or swag. Automated scanner output is ignored.",
+      "id": "Dioperasikan Template OU di Tallinn, Estonia, meski memakai domain .pm. Tanpa bounty, fee, atau swag. Keluaran scanner otomatis diabaikan."
+    }
+  },
+  {
     "id": "ee-cert-ee-ria",
     "name": "CERT-EE / RIA",
     "country_code": "EE",

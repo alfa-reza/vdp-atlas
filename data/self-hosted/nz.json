@@ -150,6 +150,45 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "nz-fenko",
+    "name": "Fenko Limited",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://fenko.nz/security/",
+    "policy_url": "https://fenko.nz/security/",
+    "contact_url": null,
+    "contact_email": "security@fenko.nz",
+    "securitytxt_url": "https://fenko.nz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fenko.nz",
+      "riskyplugins.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow this policy in good faith, we will treat your research as authorised. We will not pursue legal action against you, and we will not report you to law enforcement over the research itself.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy covering fenko.nz, riskyplugins.com, and Fenko products; no paid bug bounty, credit on request. Reports are encrypted with an age or SSH key, not PGP.",
+      "id": "Kebijakan pengungkapan kerentanan yang mencakup fenko.nz, riskyplugins.com, dan produk Fenko; tanpa bug bounty berbayar, kredit atas permintaan. Laporan dienkripsi dengan kunci age atau SSH, bukan PGP."
+    }
+  },
+  {
     "id": "nz-fisher-paykel",
     "name": "Fisher & Paykel Appliances",
     "country_code": "NZ",
@@ -226,6 +265,44 @@
     "notes": {
       "en": "Responsible Disclosure Guidelines for NZIC websites including gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz and protectivesecurity.govt.nz. Reports in English by email; acknowledgement within seven days. Third-party hosted services and other agencies are out of scope.",
       "id": "Pedoman Pengungkapan Bertanggung Jawab untuk situs NZIC termasuk gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz dan protectivesecurity.govt.nz. Laporan dalam bahasa Inggris melalui email; konfirmasi dalam tujuh hari. Layanan pihak ketiga dan instansi lain di luar cakupan."
+    }
+  },
+  {
+    "id": "nz-geekzone",
+    "name": "Geekzone",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.geekzone.co.nz/content.asp?contentid=105",
+    "policy_url": "https://www.geekzone.co.nz/content.asp?contentid=105",
+    "contact_url": null,
+    "contact_email": "security@geekzone.co.nz",
+    "securitytxt_url": "https://www.geekzone.co.nz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "geekzone.co.nz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {

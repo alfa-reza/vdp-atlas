@@ -13279,6 +13279,43 @@
     }
   },
   {
+    "id": "us-timeoff-manager",
+    "name": "TimeOff Manager",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://timeoffmanager.us/security",
+    "policy_url": "https://timeoffmanager.us/security",
+    "contact_url": null,
+    "contact_email": "security@timeoffmanager.us",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "timeoffmanager.us"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security page asks anyone who finds a vulnerability or incident to email the security contact. This listing does not grant permission to test.",
+      "id": "Halaman security meminta siapa pun yang menemukan kerentanan atau insiden menghubungi kontak keamanan lewat email. Pencatatan ini tidak memberi izin pengujian."
+    }
+  },
+  {
     "id": "us-tjhsst",
     "name": "TJHSST",
     "country_code": "US",

@@ -112,6 +112,85 @@
     }
   },
   {
+    "id": "ca-bluink",
+    "name": "Bluink",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bluink.ca/disclosure-policy",
+    "policy_url": "https://bluink.ca/disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@bluink.ca",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bluink.ca"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Bluink will not engage in legal action against individuals who submit vulnerability reports through our security@bluink.ca email alias.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure for eID-Me, based in Ottawa, Canada. No monetary rewards. Test only within scope and without affecting customers.",
+      "id": "Pengungkapan bertanggung jawab untuk eID-Me, berbasis di Ottawa, Kanada. Tanpa imbalan uang. Uji hanya dalam cakupan dan tanpa memengaruhi pelanggan."
+    }
+  },
+  {
+    "id": "ca-boompay",
+    "name": "BoomPay",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://boompay.ca/security",
+    "policy_url": "https://boompay.ca/security",
+    "contact_url": null,
+    "contact_email": "security@boompay.ca",
+    "securitytxt_url": "https://boompay.ca/.well-known/security.txt",
+    "pgp_key_url": "https://boompay.ca/.well-known/pgp-key.txt",
+    "hall_of_fame_url": "https://boompay.ca/security#hall-of-fame",
+    "domains": [
+      "boompay.ca"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good-faith effort to comply with this policy during your security research, BoomPay considers that research authorized.",
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No cash bounties. Valid reports may receive company swag and Hall of Fame recognition with permission.",
+      "id": "Tanpa bounty tunai. Laporan valid dapat menerima swag perusahaan dan pengakuan Hall of Fame dengan izin."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP for boompay.ca and BoomPay operated subdomains in Ontario, Canada. Use only your own accounts and data.",
+      "id": "VDP untuk boompay.ca dan subdomain yang dioperasikan BoomPay di Ontario, Kanada. Gunakan hanya akun dan data sendiri."
+    }
+  },
+  {
     "category": "subnational_government",
     "channels": [
       "email"
@@ -411,6 +490,47 @@
     }
   },
   {
+    "id": "ca-exposia",
+    "name": "Exposia",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://app.exposia.ca/security-policy",
+    "policy_url": "https://app.exposia.ca/security-policy",
+    "contact_url": null,
+    "contact_email": "security@certi360.com",
+    "securitytxt_url": "https://exposia.ca/.well-known/security.txt",
+    "pgp_key_url": "https://app.exposia.ca/.well-known/pgp-key.txt",
+    "hall_of_fame_url": "https://app.exposia.ca/security-thanks",
+    "domains": [
+      "exposia.ca",
+      "app.exposia.ca"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks",
+      "discretionary"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy by Certi360 for the Exposia service; public recognition may be offered and no remuneration is guaranteed. Reporting channel only; no testing authorization is stated.",
+      "id": "Kebijakan pengungkapan bertanggung jawab dari Certi360 untuk layanan Exposia; pengakuan publik dapat ditawarkan dan tidak ada imbalan yang dijamin. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "ca-macewan-university-security-txt",
     "name": "MacEwan University: security.txt",
     "country_code": "CA",
@@ -484,6 +604,45 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://mississauga.ca/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "ca-open-stack-forge",
+    "name": "Open Stack Forge",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://openstackforge.ca/security/",
+    "policy_url": "https://openstackforge.ca/security/",
+    "contact_url": null,
+    "contact_email": "security@openstackforge.ca",
+    "securitytxt_url": "https://openstackforge.ca/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "openstackforge.ca"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good-faith effort to comply with this policy during your security research, we will consider your research to be authorised",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy authorizing good faith research on assets the company owns and operates, with an explicit safe harbour.",
+      "id": "Kebijakan pengungkapan kerentanan yang mengizinkan riset beritikad baik pada aset yang dimiliki dan dioperasikan perusahaan, dengan safe harbour eksplisit."
+    }
   },
   {
     "id": "ca-qu-bec",
@@ -928,6 +1087,46 @@
     "notes": {
       "en": "Acknowledgment for every report; request written credit; explicit safe harbor stated in policy; declarationresponsable@videotron.com, PGP requested but key not listed.",
       "id": "Konfirmasi untuk tiap laporan; minta kredit tertulis; safe harbor eksplisit tertulis di kebijakan; declarationresponsable@videotron.com, PGP diminta tetapi kunci belum tercantum."
+    }
+  },
+  {
+    "id": "ca-vinclo",
+    "name": "Vinclo",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vinclo.ca/vulnerability-disclosure/",
+    "policy_url": "https://vinclo.ca/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@vinclo.ca",
+    "securitytxt_url": "https://vinclo.ca/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vinclo.ca",
+      "app.vinclo.ca",
+      "staging.vinclo.ca"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good-faith effort to follow this policy, we consider your research authorized.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy with in-scope testing on own accounts, explicit safe harbour, and credit with permission instead of a paid bounty.",
+      "id": "Kebijakan pengungkapan kerentanan dengan pengujian dalam scope memakai akun sendiri, safe harbour eksplisit, dan kredit dengan izin sebagai pengganti bounty berbayar."
     }
   },
   {

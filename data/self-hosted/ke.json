@@ -300,6 +300,46 @@
     }
   },
   {
+    "id": "ke-neurobyte-technologies",
+    "name": "Neurobyte Technologies Ltd",
+    "country_code": "KE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.neurobyte.co.ke/security",
+    "policy_url": "https://www.neurobyte.co.ke/security",
+    "contact_url": "https://www.neurobyte.co.ke/contact",
+    "contact_email": "security@neurobyte.co.ke",
+    "securitytxt_url": "https://www.neurobyte.co.ke/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.neurobyte.co.ke/security",
+    "domains": [
+      "neurobyte.co.ke"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Research conducted in good faith under this policy is welcome: we will not pursue legal action against researchers who follow it, and we are happy to credit you for valid reports.",
+    "recognition": [
+      "thanks",
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SW"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure section welcomes good faith research, offers credit for valid reports, and lists researcher acknowledgements.",
+      "id": "Bagian pengungkapan bertanggung jawab menyambut riset beritikad baik, menawarkan kredit untuk laporan valid, dan mencantumkan penghargaan peneliti."
+    }
+  },
+  {
     "id": "ke-ng-cdf-likoni",
     "name": "NG-CDF Likoni",
     "country_code": "KE",

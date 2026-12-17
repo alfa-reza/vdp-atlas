@@ -75,6 +75,47 @@
     }
   },
   {
+    "id": "tw-britemed",
+    "name": "BriteMED",
+    "country_code": "TW",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.britemed.com.tw/en/support/con_show.php?op=showone&cid=7",
+    "policy_url": "https://www.britemed.com.tw/en/support/con_show.php?op=showone&cid=7",
+    "contact_url": null,
+    "contact_email": "security@britemed.com.tw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "britemed.com.tw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Reward amount is set by the BriteMED reward committee based on complexity, severity, and affected users.",
+      "id": "Jumlah imbalan ditetapkan komite imbalan BriteMED berdasarkan kompleksitas, tingkat keparahan, dan pengguna terdampak."
+    },
+    "languages": [
+      "EN",
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security bounty for BriteMED products and system software. Encrypt reports with the PGP key on the official page. Safe harbor is not stated.",
+      "id": "Bounty keamanan untuk produk dan perangkat lunak sistem BriteMED. Enkripsi laporan dengan kunci PGP di halaman resmi. Safe harbor tidak dinyatakan."
+    }
+  },
+  {
     "id": "tw-d-link-security",
     "name": "D-Link Security",
     "country_code": "TW",
@@ -371,6 +412,45 @@
       "id": "Pusat Keamanan Informasi Universitas Nasional Taiwan mencantumkan security@ntu.edu.tw dan abuse@ntu.edu.tw beserta nomor telepon untuk pelaporan insiden keamanan. Halaman isms.ntu.edu.tw menjelaskan prosedur pelaporan melalui scyteam@ntu.edu.tw. Tidak ditemukan kebijakan VDP maupun pernyataan safe harbor."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "tw-starnum",
+    "name": "starnum.com.tw",
+    "country_code": "TW",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://starnum.com.tw/security-policy/zh-TW",
+    "policy_url": "https://starnum.com.tw/security-policy/zh-TW",
+    "contact_url": "https://www.instagram.com/mychenan/",
+    "contact_email": null,
+    "securitytxt_url": "https://starnum.com.tw/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "starnum.com.tw"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "不對善意回報的研究人員採取法律行動",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ZH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy with a defined testing scope for the main domain and subdomains; reports go through Instagram DM. No reward is stated.",
+      "id": "Kebijakan responsible disclosure dengan scope pengujian untuk domain utama dan subdomain; laporan melalui DM Instagram. Imbalan tidak dinyatakan."
+    }
   },
   {
     "id": "tw-synology",
