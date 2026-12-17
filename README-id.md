@@ -4,7 +4,7 @@ Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pel
 
 [English](README.md) · **Bahasa Indonesia**
 
-![Records](https://img.shields.io/badge/records-10775-2563eb) ![Countries](https://img.shields.io/badge/countries-173-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
+![Records](https://img.shields.io/badge/records-11556-2563eb) ![Countries](https://img.shields.io/badge/countries-173-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
 
 <a id="browse-directory"></a>
 
@@ -12,11 +12,11 @@ Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pel
 
 | Dataset | Record |
 |---|---:|
-| Program aktif self-hosted | 2.092 |
-| Kanal pelaporan pasif | 1.226 |
-| Program platform-hosted | 1.874 |
+| Program aktif self-hosted | 2.227 |
+| Kanal pelaporan pasif | 1.869 |
+| Program platform-hosted | 1.877 |
 | Referensi eksternal | 5.583 |
-| **Total** | **10.775** |
+| **Total** | **11.556** |
 
 [Indeks Negara](directory/self-hosted/id/README.md) · [Program Global](directory/self-hosted/id/global.md) · [Platform Hosted](directory/platforms/README.md) · [Referensi Eksternal](directory/platforms/README.md#external-directories-unverified-references)
 
@@ -28,7 +28,7 @@ Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yan
 
 [Data JSON](data/) · [Skema](schema/) · [Dokumentasi ekspor](data/README.md)
 
-Sinkronisasi platform terakhir: `2026-12-15`
+Sinkronisasi platform terakhir: `2026-12-16`
 
 ## Sumber Daya
 
