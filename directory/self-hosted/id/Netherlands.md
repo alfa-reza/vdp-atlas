@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Netherlands.md)
 
-**283 VDP & bounty aktif** · **190 kontak pelaporan pasif** · [Pemerintah pusat (96)](#pemerintah-pusat-96) · [Pemerintah daerah (81)](#pemerintah-daerah-81) · [Perusahaan & platform (255)](#perusahaan--platform-255) · [Universitas & institusi (36)](#universitas--institusi-36) · [Open-source & infrastruktur (5)](#open-source--infrastruktur-5)
+**283 VDP & bounty aktif** · **192 kontak pelaporan pasif** · [Pemerintah pusat (96)](#pemerintah-pusat-96) · [Pemerintah daerah (81)](#pemerintah-daerah-81) · [Perusahaan & platform (257)](#perusahaan--platform-257) · [Universitas & institusi (36)](#universitas--institusi-36) · [Open-source & infrastruktur (5)](#open-source--infrastruktur-5)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -213,7 +213,7 @@
 - [Waterschap Hollandse Delta](https://www.wshd.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Waterschap Rijn en IJssel](https://www.wrij.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token"> (pasif)
 - [Zwemwater.nl](https://www.zwemwater.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (255)
+## Perusahaan & platform (257)
 
 - [Abn Amro](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Achmea](https://www.achmea.nl/en/responsibledisclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
@@ -326,7 +326,7 @@
 - [Wefact](https://www.wefact.nl/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Z-Cert](https://www.z-cert.nl/en/responsible-disclosure-z-cert)
 - [Zenya](https://zenya-software.com/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
-### Kontak pelaporan pasif (145)
+### Kontak pelaporan pasif (147)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -335,6 +335,7 @@
 - [013 Poppodium Tilburg](https://www.013.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [123inkt](https://123inkt.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [a.s.r.](https://www.asrnederland.nl/meldpunt-digitale-kwetsbaarheden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Admeen B.V. (1001hry.cz)](https://www.1001hry.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Aedes](https://aedes.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [AFC Ajax](https://www.ajax.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Allianz](https://www.allianz.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
@@ -382,6 +383,7 @@
 - [Fletcher Hotels](https://www.fletcher.nl/nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Follow the Money](https://www.ftm.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Geldersch Landschap & Kasteelen](https://www.glk.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Gomibo (MobielWerkt BV)](https://www.gomibo.ch/de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Groningen Seaports](https://www.groningen-seaports.com/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [HCC](https://hcc.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Hosting2GO](https://www.hosting2go.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
