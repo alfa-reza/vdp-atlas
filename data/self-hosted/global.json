@@ -10221,7 +10221,8 @@
       "gettyimages.se",
       "gettyimages.com",
       "gettyimages.dk",
-      "gettyimages.fi"
+      "gettyimages.fi",
+      "gettyimages.com.br"
     ],
     "channels": [
       "email",
@@ -16041,7 +16042,8 @@
     "hall_of_fame_url": "https://cert.michelin.com/halloffame",
     "domains": [
       "michelin.se",
-      "michelin.com"
+      "michelin.com",
+      "michelin.com.br"
     ],
     "channels": [
       "email",
