@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Finland.md)
 
-**7 VDP & bounty aktif** · **58 kontak pelaporan pasif** · [Pemerintah pusat (9)](#pemerintah-pusat-9) · [Pemerintah daerah (5)](#pemerintah-daerah-5) · [Perusahaan & platform (47)](#perusahaan--platform-47) · [Universitas & institusi (4)](#universitas--institusi-4)
+**8 VDP & bounty aktif** · **58 kontak pelaporan pasif** · [Pemerintah pusat (9)](#pemerintah-pusat-9) · [Pemerintah daerah (5)](#pemerintah-daerah-5) · [Perusahaan & platform (48)](#perusahaan--platform-48) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -46,10 +46,11 @@
 - [HUS-yhtymä (Helsinki University Hospital)](https://www.hus.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Porin kaupunki](https://www.pori.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Visit Pori](https://www.visitpori.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (47)
+## Perusahaan & platform (48)
 
 - [Aktia Bank](https://www.aktia.fi/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [Aves Netsec](https://www.avesnetsec.com/security)
+- [Casambi](https://casambi.us/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [KONE Corporation](https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [MNX](https://docs.mnx.fi/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Sanoma](https://www.sanoma.com/en/responsible-disclosure-statement/)

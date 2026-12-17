@@ -204,6 +204,49 @@
     }
   },
   {
+    "id": "ae-dabs-security",
+    "name": "DABS Security",
+    "country_code": "AE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://dabssecurity.ae/terms/#responsible-disclosure",
+    "policy_url": "https://dabssecurity.ae/terms/#responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@dabssecurity.ae",
+    "securitytxt_url": "https://dabssecurity.ae/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dabssecurity.ae"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Vulnerability scans and penetration tests require prior written permission.",
+      "id": "Pemindaian kerentanan dan uji penetrasi memerlukan izin tertulis terlebih dahulu."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact in Ajman, United Arab Emirates. This is not permission to test; scans and penetration tests need prior written permission.",
+      "id": "Kontak pelaporan di Ajman, Uni Emirat Arab. Ini bukan izin pengujian; pemindaian dan uji penetrasi memerlukan izin tertulis terlebih dahulu."
+    }
+  },
+  {
     "id": "ae-dubai-desc-incident-reporting",
     "name": "Dubai Electronic Security Center (DESC) - Incident Reporting",
     "country_code": "AE",
@@ -363,6 +406,49 @@
     "notes": {
       "en": "The UAE General Commercial Gaming Regulatory Authority publishes a security.txt on one of its application hosts naming security@gcgra.gov.ae and a PGP key at gcgra.gov.ae. The listed policy is only the authority's privacy policy. No safe harbor, recognition or reward is stated.",
       "id": "Otoritas Regulasi Perjudian Komersial Umum UEA menerbitkan security.txt di salah satu host aplikasinya yang mencantumkan security@gcgra.gov.ae dan kunci PGP di gcgra.gov.ae. Kebijakan yang dicantumkan hanyalah kebijakan privasi otoritas tersebut. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan."
+    }
+  },
+  {
+    "id": "ae-kerah",
+    "name": "Kerah",
+    "country_code": "AE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kerah.ae/acceptable-use#aup-security-testing",
+    "policy_url": "https://kerah.ae/acceptable-use#aup-security-testing",
+    "contact_url": null,
+    "contact_email": "security@kerah.ae",
+    "securitytxt_url": "https://kerah.ae/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kerah.ae"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Active testing needs Kerah's prior written authorisation; publishing a finding needs a separate written agreement.",
+      "id": "Pengujian aktif memerlukan otorisasi tertulis Kerah sebelumnya; publikasi temuan memerlukan perjanjian tertulis terpisah."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UAE software engineering firm. Its acceptable use policy welcomes private good-faith vulnerability reports by email but states reporting does not authorise testing. No testing authorization is granted; obtain prior written authorisation first.",
+      "id": "Perusahaan rekayasa perangkat lunak UEA. Kebijakan penggunaan wajarnya menerima laporan kerentanan privat beritikad baik lewat email, tetapi menyatakan pelaporan tidak mengizinkan pengujian. Tidak ada izin pengujian; minta otorisasi tertulis terlebih dahulu."
     }
   },
   {

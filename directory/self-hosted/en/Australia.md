@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Australia.md)
 
-**40 active VDPs/bounties** · **23 passive reporting channels** · [National government (6)](#national-government-6) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (35)](#companies--platforms-35) · [Universities & institutions (6)](#universities--institutions-6)
+**42 active VDPs/bounties** · **25 passive reporting channels** · [National government (6)](#national-government-6) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (39)](#companies--platforms-39) · [Universities & institutions (6)](#universities--institutions-6)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -58,7 +58,7 @@
 
 - [City of Bendigo (Greater Bendigo City Council)](https://www.bendigo.vic.gov.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Lake Macquarie City Council](https://security.lakemac.com.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (35)
+## Companies & platforms (39)
 
 - [Airwallex](https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules)
 - [Alcova](https://alcova.ai/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -70,11 +70,13 @@
 - [Bupa Australia](https://www.bupa.com.au/help/privacy-and-security-trust-centre) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Commonwealth Bank of Australia (CommBank)](https://www.commbank.com.au/support/security/vulnerability-disclosure-program.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Digital Surge](https://www.digitalsurge.com.au/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [DopeTech](https://dopetech.au/trust/security.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Finder](https://www.finder.com.au/vulnerability-disclosure-policy)
 - [Flatmates](https://www.rea-group.com/security)
 - [Frollo](https://frollo.com.au/vulnerability-disclosures/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Grok Learning](https://groklearning.com/policies/security/)
 - [Heidi Health](https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Lectrum](https://www.lectrum.com.au/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Myob](https://www.myob.com/au/about/security/report-security-vulnerability)
 - [OpenBook Clinical](https://www.openbookclinical.com.au/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Oz Lotteries](https://jumbointeractive.com/security-reporting)
@@ -82,7 +84,7 @@
 - [St. George](https://www.stgeorge.com.au/online-services/security-centre/responsible-disclosure)
 - [Victorian Chamber of Commerce and Industry / VCCI](https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Volkis](https://www.volkis.com.au/vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
-### Passive reporting channels (13)
+### Passive reporting channels (15)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -95,8 +97,11 @@
 - [Halaxy](https://www.halaxy.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [HealthEngine](https://www.healthengine.com.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Megaport](https://www.megaport.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Member Hub](https://www.memberhub.com.au/responsible_disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
+  - Obtain written approval defining scope and limits before active security testing.
 - [Prospa](https://www.prospa.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [ServiceM8](https://www.servicem8.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [The Card Network](https://thecardnetwork.com.au/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [TPG Telecom](https://www.tpgtelecom.com.au/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Westpac](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [WiseTech Global](https://www.wisetechglobal.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)

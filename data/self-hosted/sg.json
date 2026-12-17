@@ -415,6 +415,44 @@
     "program_type": "active"
   },
   {
+    "id": "sg-opensource-pte-ltd",
+    "name": "Opensource Pte Ltd",
+    "country_code": "SG",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.opensource.com.sg/vulnerability-disclosure/",
+    "policy_url": "https://www.opensource.com.sg/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@opensource.com.sg",
+    "securitytxt_url": "https://opensource.com.sg/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "opensource.com.sg"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Not pursue legal action against researchers who act in good faith and follow this policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy for systems operated by Opensource Pte Ltd, with credit offered and no paid bug bounty.",
+      "id": "Kebijakan pengungkapan kerentanan untuk sistem yang dioperasikan Opensource Pte Ltd, dengan kredit yang ditawarkan dan tanpa bug bounty berbayar."
+    }
+  },
+  {
     "id": "sg-payboy",
     "name": "Payboy",
     "country_code": "SG",

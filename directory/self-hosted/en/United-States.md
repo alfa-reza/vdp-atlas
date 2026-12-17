@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-States.md)
 
-**353 active VDPs/bounties** · **90 passive reporting channels** · [National government (74)](#national-government-74) · [Subnational governments (106)](#subnational-governments-106) · [Companies & platforms (238)](#companies--platforms-238) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
+**354 active VDPs/bounties** · **92 passive reporting channels** · [National government (74)](#national-government-74) · [Subnational governments (106)](#subnational-governments-106) · [Companies & platforms (241)](#companies--platforms-241) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -213,7 +213,7 @@
 - [Washington Technology Solutions (WaTech) Office of Cybersecurity](https://watech.wa.gov/ocs-state-agency-resources) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Wisconsin Lottery](https://wilottery.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Zero Waste Sonoma](https://zerowastesonoma.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (238)
+## Companies & platforms (241)
 
 - [4leggedIT](https://www.4leggedit.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Abbott](https://www.cybersecurity.abbott/home/coordinated-disclosure-program.html)
@@ -303,6 +303,7 @@
 - [Democracy Live](https://democracylive.com/disclosure-policy/)
 - [Dennis Babkin](https://dennisbabkin.com/security/)
 - [Dentrix](https://www.dentrix.com/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Doulado](https://doulado.co/security-vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Early Warning](https://www.earlywarning.com/responsible-disclosure-program)
 - [EasyAudit](https://www.easyaudit.ai/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
 - [EC-Council](https://www.eccouncil.org/bug-bounty/)
@@ -434,7 +435,7 @@
 - [Zelle](https://www.zelle.com/security)
 - [ZipRecruiter](https://www.ziprecruiter.global/en/security) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - Private bug bounty programme; email security@ziprecruiter.com to be invited.
-### Passive reporting channels (20)
+### Passive reporting channels (22)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -458,8 +459,10 @@
 - [OverTheRoad.AI](https://overtheroad.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
   - Security testing is not allowed without written permission from OverTheRoad.AI.
 - [Playcode](https://playcode.io/terms#section-24) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [S.EE](https://s.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [SproutVideo](https://sproutvideo.com/vulnerability-disclosure-program.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial) (passive)
 - [Storehouses](https://storehouses.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [TimeOff Manager](https://timeoffmanager.us/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (23)
 
 - [CHRR at The Ohio State University](https://chrr.osu.edu/software/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)

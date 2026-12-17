@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-Arab-Emirates.md)
 
-**13 active VDPs/bounties** · **5 passive reporting channels** · [National government (5)](#national-government-5) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (11)](#companies--platforms-11)
+**13 active VDPs/bounties** · **7 passive reporting channels** · [National government (5)](#national-government-5) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (13)](#companies--platforms-13)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -44,7 +44,7 @@
 
 - [Abu Dhabi Police - Aman Service](https://www.adpolice.gov.ae/en/ContactUs) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Dubai Electronic Security Center (DESC) - Incident Reporting](https://www.desc.gov.ae/incident-reporting/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (11)
+## Companies & platforms (13)
 
 - [ALAbrish Technologies](https://www.alabrishtechnologies.ae/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Careem](https://security.careem.com/guidelines) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
@@ -62,6 +62,15 @@
   - No public disclosure until a fix has been made available and communicated to affected customers.
 - [Zand Bank](https://www.zand.ae/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - No public disclosure without explicit written authorization from ZAND Bank and an agreed coordinated disclosure timeline.
+### Passive reporting channels (2)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [DABS Security](https://dabssecurity.ae/terms/#responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
+  - Vulnerability scans and penetration tests require prior written permission.
+- [Kerah](https://kerah.ae/acceptable-use#aup-security-testing) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
+  - Active testing needs Kerah's prior written authorisation; publishing a finding needs a separate written agreement.
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ae.json`](../../../data/self-hosted/ae.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

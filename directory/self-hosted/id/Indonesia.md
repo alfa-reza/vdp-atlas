@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Indonesia.md)
 
-**89 VDP & bounty aktif** · **239 kontak pelaporan pasif** · [Pemerintah pusat (44)](#pemerintah-pusat-44) · [Pemerintah daerah (123)](#pemerintah-daerah-123) · [Perusahaan & platform (98)](#perusahaan--platform-98) · [Universitas & institusi (63)](#universitas--institusi-63)
+**90 VDP & bounty aktif** · **239 kontak pelaporan pasif** · [Pemerintah pusat (44)](#pemerintah-pusat-44) · [Pemerintah daerah (123)](#pemerintah-daerah-123) · [Perusahaan & platform (99)](#perusahaan--platform-99) · [Universitas & institusi (63)](#universitas--institusi-63)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -228,7 +228,7 @@
 - [Tulungagung-CSIRT (Pemerintah Kabupaten Tulungagung)](https://csirt.tulungagung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (pasif)
   - Penanganan kerawanan hanya berlaku apabila pelapor adalah pemilik sistem elektronik; laporan dari bukan pemilik sistem tidak dapat ditangani.
 - [Wonogiri-CSIRT (Pemerintah Kabupaten Wonogiri)](https://csirt.wonogirikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (98)
+## Perusahaan & platform (99)
 
 - [AIFI (Asosiasi Ilmu Forensik Indonesia)](https://www.aifi.or.id/report-a-bug) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Amartha](https://amartha.com/en/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -267,6 +267,7 @@
 - [MIFX Bug Bounty](https://mifx.com/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Modalku](https://modalku.co.id/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
 - [MoneFin](https://www.monefin.web.id/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [MyInternship](https://myinternship.id/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [OpiniJob Security Disclosure](https://opinijob.com/docs/security-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [Pintu Bug Bounty](https://bugbounty.pintu.co.id/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Poltek SCI](https://csirt.polteksci.ac.id/leaderboard) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">

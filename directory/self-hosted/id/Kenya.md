@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Kenya.md)
 
-**5 VDP & bounty aktif** · **8 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (2)](#universitas--institusi-2)
+**6 VDP & bounty aktif** · **8 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -35,9 +35,10 @@
 
 - [Kwale County](https://kwale.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [NG-CDF Likoni](https://likoni.cdf.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (6)
+## Perusahaan & platform (7)
 
 - [KVUC](https://kvuc.ac.ke/security/report) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
+- [Neurobyte Technologies Ltd](https://www.neurobyte.co.ke/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Safaricom Responsible Disclosure](https://www.safaricom.co.ke/responsible-disclosure/)
 - [Workpay](https://www.myworkpay.com/workpay-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 ### Kontak pelaporan pasif (3)

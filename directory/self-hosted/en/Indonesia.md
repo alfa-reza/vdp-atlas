@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Indonesia.md)
 
-**89 active VDPs/bounties** · **239 passive reporting channels** · [National government (44)](#national-government-44) · [Subnational governments (123)](#subnational-governments-123) · [Companies & platforms (98)](#companies--platforms-98) · [Universities & institutions (63)](#universities--institutions-63)
+**90 active VDPs/bounties** · **239 passive reporting channels** · [National government (44)](#national-government-44) · [Subnational governments (123)](#subnational-governments-123) · [Companies & platforms (99)](#companies--platforms-99) · [Universities & institutions (63)](#universities--institutions-63)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -228,7 +228,7 @@
 - [Tulungagung-CSIRT (Pemerintah Kabupaten Tulungagung)](https://csirt.tulungagung.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
   - Vulnerability handling is limited to reports from the electronic system owner; reports from non-owners cannot be handled.
 - [Wonogiri-CSIRT (Pemerintah Kabupaten Wonogiri)](https://csirt.wonogirikab.go.id/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (98)
+## Companies & platforms (99)
 
 - [AIFI (Asosiasi Ilmu Forensik Indonesia)](https://www.aifi.or.id/report-a-bug) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Amartha](https://amartha.com/en/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -267,6 +267,7 @@
 - [MIFX Bug Bounty](https://mifx.com/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Modalku](https://modalku.co.id/vdp) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [MoneFin](https://www.monefin.web.id/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [MyInternship](https://myinternship.id/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [OpiniJob Security Disclosure](https://opinijob.com/docs/security-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Pintu Bug Bounty](https://bugbounty.pintu.co.id/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Poltek SCI](https://csirt.polteksci.ac.id/leaderboard) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard">

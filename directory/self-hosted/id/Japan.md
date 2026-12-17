@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Japan.md)
 
-**4 VDP & bounty aktif** · **51 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (42)](#pemerintah-daerah-42) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (5)](#universitas--institusi-5)
+**6 VDP & bounty aktif** · **61 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (42)](#pemerintah-daerah-42) · [Perusahaan & platform (18)](#perusahaan--platform-18) · [Universitas & institusi (5)](#universitas--institusi-5)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -76,19 +76,31 @@
 - [Urasoe City CSIRT](https://www.city.urasoe.lg.jp/doc/2025071500097) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Yatsushiro City CSIRT](https://www.city.yatsushiro.lg.jp/kiji00320449/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Yokosuka City CSIRT](https://www.city.yokosuka.kanagawa.jp/0835/security/poc.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (6)
+## Perusahaan & platform (18)
 
+- [GMO Pepabo, Inc.](https://pepabo.com/contact/vulnerability-reporting/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [LY Corporation](https://www.lycorp.co.jp/en/privacy-security/security/vulnerability-report/)
 - [Mercari Vulnerability Disclosure](https://about.mercari.com/en/security/vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [Panasonic](https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html)
 - [The Pokémon Company](https://www.pokemon.com/us/vulnerability-disclosure-program/)
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (13)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [G123](https://g123.jp/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [GMOインターネットグループ株式会社](https://group.gmo/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Hulu Japan (HJ Holdings, Inc.)](https://www.hulu.jp/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Kuruma News](https://kuruma-news.jp/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Locondo](https://www.locondo.jp/shop/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Mitsubishi Electric](https://www.mitsubishielectric.co.jp/psirt/policy/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Sakura Internet](https://www.sakura.ad.jp/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Six Apart Japan](https://www.sixapart.jp/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [SmartHR](https://smarthr.jp/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [SoftBank CSIRT Vulnerability Reporting](https://www.softbank.jp/corp/aboutus/governance/security/cooperation/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Tokyo Kyosai](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [WOVN](https://wovn.io/security/#vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [乗りものニュース](https://trafficnews.jp/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Universitas & institusi (5)
 
 ### Kontak pelaporan pasif (5)

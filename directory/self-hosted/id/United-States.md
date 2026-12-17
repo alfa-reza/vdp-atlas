@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/United-States.md)
 
-**353 VDP & bounty aktif** · **90 kontak pelaporan pasif** · [Pemerintah pusat (74)](#pemerintah-pusat-74) · [Pemerintah daerah (106)](#pemerintah-daerah-106) · [Perusahaan & platform (238)](#perusahaan--platform-238) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
+**354 VDP & bounty aktif** · **92 kontak pelaporan pasif** · [Pemerintah pusat (74)](#pemerintah-pusat-74) · [Pemerintah daerah (106)](#pemerintah-daerah-106) · [Perusahaan & platform (241)](#perusahaan--platform-241) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -213,7 +213,7 @@
 - [Washington Technology Solutions (WaTech) Office of Cybersecurity](https://watech.wa.gov/ocs-state-agency-resources) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Wisconsin Lottery](https://wilottery.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Zero Waste Sonoma](https://zerowastesonoma.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (238)
+## Perusahaan & platform (241)
 
 - [4leggedIT](https://www.4leggedit.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Abbott](https://www.cybersecurity.abbott/home/coordinated-disclosure-program.html)
@@ -303,6 +303,7 @@
 - [Democracy Live](https://democracylive.com/disclosure-policy/)
 - [Dennis Babkin](https://dennisbabkin.com/security/)
 - [Dentrix](https://www.dentrix.com/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
+- [Doulado](https://doulado.co/security-vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Early Warning](https://www.earlywarning.com/responsible-disclosure-program)
 - [EasyAudit](https://www.easyaudit.ai/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
 - [EC-Council](https://www.eccouncil.org/bug-bounty/)
@@ -434,7 +435,7 @@
 - [Zelle](https://www.zelle.com/security)
 - [ZipRecruiter](https://www.ziprecruiter.global/en/security) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
   - Program bug bounty privat; kirim email ke security@ziprecruiter.com untuk diundang.
-### Kontak pelaporan pasif (20)
+### Kontak pelaporan pasif (22)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -458,8 +459,10 @@
 - [OverTheRoad.AI](https://overtheroad.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (pasif)
   - Pengujian keamanan tidak diizinkan tanpa izin tertulis dari OverTheRoad.AI.
 - [Playcode](https://playcode.io/terms#section-24) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [S.EE](https://s.ee/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [SproutVideo](https://sproutvideo.com/vulnerability-disclosure-program.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial) (pasif)
 - [Storehouses](https://storehouses.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [TimeOff Manager](https://timeoffmanager.us/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Universitas & institusi (23)
 
 - [CHRR at The Ohio State University](https://chrr.osu.edu/software/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)

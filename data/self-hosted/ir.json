@@ -1,5 +1,53 @@
 [
   {
+    "id": "ir-divar",
+    "name": "Divar",
+    "country_code": "IR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://divar.ir/bugbounty-en",
+    "policy_url": "https://divar.ir/bugbounty-en",
+    "contact_url": null,
+    "contact_email": "bugbounty@divar.ir",
+    "securitytxt_url": "https://divar.ir/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "divar.ir",
+      "api.divar.ir",
+      "grpc-api.divar.ir"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "No legal action will be taken against you if your approach is benevolent and complies with the following conditions :",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "International program pays only High and Critical findings, up to USD 7,500, in cryptocurrency after passport KYC.",
+      "id": "Program internasional hanya membayar temuan High dan Critical, hingga USD 7.500, dalam mata uang kripto setelah KYC paspor."
+    },
+    "languages": [
+      "EN",
+      "FA"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "Passport identity verification is required before payment.",
+      "id": "Verifikasi identitas paspor diperlukan sebelum pembayaran."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty with a defined testing scope on Divar assets. Check asset priority and severity tables on the official page before testing.",
+      "id": "Bug bounty dengan cakupan pengujian terdefinisi pada aset Divar. Periksa tabel prioritas aset dan tingkat keparahan di halaman resmi sebelum menguji."
+    }
+  },
+  {
     "id": "ir-maher-iran-national-cert",
     "name": "MAHER (Iran National CERT)",
     "country_code": "IR",
