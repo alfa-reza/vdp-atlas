@@ -1,6 +1,6 @@
 {
   "platform": "yeswehack",
-  "synced_at": "2026-12-15",
+  "synced_at": "2026-12-16",
   "programs": [
     {
       "id": "ywh-atg-public-bug-bounty-program",
@@ -260,11 +260,30 @@
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 1,
-      "reward_max": 420,
+      "reward_max": 1000,
       "reward_currency": "EUR",
       "safe_harbor": "unknown",
-      "scope_in_count": 13,
+      "scope_in_count": 21,
       "scope_out_count": 3,
+      "submission_state": "open",
+      "managed": false
+    },
+    {
+      "id": "ywh-fdj-united-online-betting-gaming-bug-bounty-program",
+      "platform": "yeswehack",
+      "name": "FDJ United (Online Betting and Gaming) - Bug Bounty program",
+      "program_url": "https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 50,
+      "reward_max": 15000,
+      "reward_currency": "EUR",
+      "safe_harbor": "unknown",
+      "scope_in_count": 33,
+      "scope_out_count": 1,
       "submission_state": "open",
       "managed": false
     },
