@@ -14620,6 +14620,46 @@
     }
   },
   {
+    "id": "global-loreal",
+    "name": "L'Oréal",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lorealparis.no/",
+    "policy_url": null,
+    "contact_url": "https://vdp.loreal.com",
+    "contact_email": "bugbounty@loreal.com",
+    "securitytxt_url": "https://www.lorealparis.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lorealparis.no",
+      "loreal.com"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated. The Norwegian storefront security.txt points to the group VDP at vdp.loreal.com and its Rules of Engagement, which were not in the evidence, so no testing invitation is recorded here.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Security.txt toko Norwegia mengarah ke VDP grup di vdp.loreal.com dan Rules of Engagement-nya, yang tidak ada dalam evidence, jadi tidak ada undangan pengujian yang dicatat di sini."
+    }
+  },
+  {
     "id": "global-lufthansa-group-cert",
     "name": "Lufthansa Group CERT",
     "country_code": "GLOBAL",
@@ -17351,6 +17391,46 @@
     "notes": {
       "en": "Port operator spanning Terneuzen (NL) and Ghent (BE); 7-business-day response promise; no participant limit or country restriction stated; no AI rules mentioned. Low-competition infrastructure target.",
       "id": "Operator pelabuhan di Terneuzen (NL) dan Ghent (BE); janji respons 7 hari kerja; tidak ada batas peserta atau negara; tidak disebut aturan AI. Target infrastruktur dengan kompetisi rendah."
+    }
+  },
+  {
+    "id": "global-norvato",
+    "name": "NORVATO",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://norvato.com/responsible-disclosure",
+    "policy_url": "https://norvato.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@norvato.com",
+    "securitytxt_url": "https://www.mystore.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://norvato.com/responsible-disclosure/hall-of-fame",
+    "domains": [
+      "mystore.no",
+      "norvato.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Provide safe harbour for research activities performed in line with this policy.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group responsible disclosure policy covering all Norvato Group services, products and web properties, published via the Mystore.no security.txt. No monetary rewards; Security Hall of Fame recognition for valid reports.",
+      "id": "Kebijakan pengungkapan bertanggung jawab grup yang mencakup semua layanan, produk, dan properti web Norvato Group, diterbitkan melalui security.txt Mystore.no. Tanpa imbalan uang; pengakuan di Security Hall of Fame untuk laporan yang valid."
     }
   },
   {
@@ -26896,6 +26976,45 @@
     "notes": {
       "en": "Check the official policy for current scope and rules.",
       "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-tidal",
+    "name": "TIDAL",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tidal.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tidal.com",
+    "securitytxt_url": "https://tidal.com/.well-known/security.txt",
+    "pgp_key_url": "https://tidal.com/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "tidal.com",
+      "wimp.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; wimp.no redirects to TIDAL and no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; wimp.no mengalihkan ke TIDAL dan tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
