@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Germany.md)
 
-**68 VDP & bounty aktif** · **320 kontak pelaporan pasif** · [Pemerintah pusat (23)](#pemerintah-pusat-23) · [Pemerintah daerah (65)](#pemerintah-daerah-65) · [Perusahaan & platform (231)](#perusahaan--platform-231) · [Universitas & institusi (62)](#universitas--institusi-62) · [Open-source & infrastruktur (7)](#open-source--infrastruktur-7)
+**68 VDP & bounty aktif** · **321 kontak pelaporan pasif** · [Pemerintah pusat (23)](#pemerintah-pusat-23) · [Pemerintah daerah (65)](#pemerintah-daerah-65) · [Perusahaan & platform (232)](#perusahaan--platform-232) · [Universitas & institusi (62)](#universitas--institusi-62) · [Open-source & infrastruktur (7)](#open-source--infrastruktur-7)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -124,7 +124,7 @@
 - [Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD)](https://www.datenschutzzentrum.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
 - [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (231)
+## Perusahaan & platform (232)
 
 - [activeMind AG](https://www.activemind.de/security-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Audi](https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html)
@@ -175,7 +175,7 @@
 - [Trusted Shops](https://www.trustedshops.de/.well-known/responsible-disclosure.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [XING](https://www.xing.com/rfc-2350.txt)
-### Kontak pelaporan pasif (182)
+### Kontak pelaporan pasif (183)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -206,6 +206,7 @@
 - [BG Kliniken](https://www.bg-kliniken.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [billiger-mietwagen.de](https://www.billiger-mietwagen.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [billiger.de](https://www.billiger.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Briefing (Holtwick)](https://brie.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Bund Freier evangelischer Gemeinden (FeG Deutschland)](https://feg.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [CEWE](https://www.cewe.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Chaos Computer Club (CCC)](https://www.ccc.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)

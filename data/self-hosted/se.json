@@ -4891,7 +4891,8 @@
     "hall_of_fame_url": "https://www.nordnet.se/security-disclosure/hall-of-fame",
     "domains": [
       "nordnet.se",
-      "nordnet.dk"
+      "nordnet.dk",
+      "nordnet.fi"
     ],
     "channels": [
       "email"
