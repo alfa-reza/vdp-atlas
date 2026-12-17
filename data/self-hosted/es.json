@@ -1,5 +1,44 @@
 [
   {
+    "id": "es-albastar",
+    "name": "AlbaStar",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://albastar.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsecurity@albastar.es",
+    "securitytxt_url": "https://albastar.es/.well-known/security.txt",
+    "pgp_key_url": "https://albastar.es/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "albastar.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists itsecurity@albastar.es with a PGP key. Reporting channel only; no testing authorization is stated.",
+      "id": "security.txt mencantumkan itsecurity@albastar.es dengan kunci PGP. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "es-andaluc-a-soc-andaluc-acert",
     "name": "Andalucía SOC / AndalucíaCERT",
     "country_code": "ES",
@@ -34,6 +73,45 @@
     "notes": {
       "en": "no recognition promised; regional SOC for Junta systems; incidentes.soc@juntadeandalucia.es; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; SOC regional untuk sistem Junta; incidentes.soc@juntadeandalucia.es; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-arsys",
+    "name": "Arsys",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.arsys.es/it-security",
+    "policy_url": "https://www.arsys.es/it-security",
+    "contact_url": null,
+    "contact_email": "security@arsys.es",
+    "securitytxt_url": "https://www.arsys.es/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/search?q=security%40arsys.es",
+    "hall_of_fame_url": "https://www.ionos.com/it-security/hall-of-fame",
+    "domains": [
+      "arsys.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Arsys no perseguirá a ningún investigador de seguridad que informe, de buena fe y de acuerdo con esta política, de cualquier vulnerabilidad de seguridad en un servicio de Arsys.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish hosting provider in the IONOS group. Its responsible disclosure policy defines scope, encourages ethical researchers to report in-scope findings to security@arsys.es, and recognises relevant findings in the IONOS hall of fame. It states there is no official bug bounty reward program, and that Arsys will not pursue security researchers who report in good faith under the policy.",
+      "id": "Penyedia hosting Spanyol dalam grup IONOS. Kebijakan divulgación responsable-nya menetapkan scope, mendorong peneliti etis melaporkan temuan dalam scope ke security@arsys.es, dan mengakui temuan relevan di hall of fame IONOS. Dinyatakan tidak ada program hadiah bug bounty resmi, dan Arsys tidak akan menuntut peneliti keamanan yang melapor dengan itikad baik sesuai kebijakan."
     }
   },
   {
@@ -74,6 +152,124 @@
     }
   },
   {
+    "id": "es-ayuntamiento-de-adeje",
+    "name": "Ayuntamiento de Adeje",
+    "country_code": "ES",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.adeje.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@externos.adeje.es",
+    "securitytxt_url": "https://adeje.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "adeje.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal security.txt lists it@externos.adeje.es as the contact. Reporting channel only; no testing authorization is stated.",
+      "id": "security.txt pemerintah kota mencantumkan it@externos.adeje.es sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "es-banco-de-espana-csirt",
+    "name": "Banco de España CSIRT",
+    "country_code": "ES",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html",
+    "policy_url": "https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html",
+    "contact_url": "https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/",
+    "contact_email": "csirt@bde.es",
+    "securitytxt_url": "https://www.sepaesp.es/.well-known/security.txt",
+    "pgp_key_url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/CSIRT/Public_BDE-CSIRT.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "sepaesp.es",
+      "bde.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel: the signed security.txt on sepaesp.es points to the Banco de España CSIRT and its coordinated vulnerability disclosure page. No invitation to test was found in the evidence reviewed, so no testing authorization is stated.",
+      "id": "Kanal pelaporan passive: security.txt bertanda tangan di sepaesp.es menunjuk CSIRT Banco de España dan halaman pengungkapan kerentanan terkoordinasinya. Tidak ada undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "es-bigmat",
+    "name": "BigMat",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bigmat.es/",
+    "policy_url": null,
+    "contact_url": "https://www.bigmat.es/es/contact",
+    "contact_email": null,
+    "securitytxt_url": "https://bigmat.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bigmat.es"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists the Spanish contact page as the reporting channel, preferred languages Spanish and Portuguese. no testing authorization is stated.",
+      "id": "security.txt mencantumkan halaman kontak Spanyol sebagai kanal pelaporan, bahasa pilihan Spanyol dan Portugis. tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "es-canarias-csirt-can-cibercentro",
     "name": "Canarias CSIRT-CAN / CiberCentro",
     "country_code": "ES",
@@ -111,6 +307,46 @@
     }
   },
   {
+    "id": "es-casa-asia",
+    "name": "Casa Asia",
+    "country_code": "ES",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.casaasia.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://casaasia.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "casaasia.es"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CA",
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public consortium; security.txt lists only the telephone number +34 93 368 08 36 and links the privacy policy, not a security policy. The file expired 2025-11-05 but is still served. no testing authorization is stated.",
+      "id": "Konsorsium publik; security.txt hanya mencantumkan nomor telepon +34 93 368 08 36 dan menautkan kebijakan privasi, bukan kebijakan keamanan. Berkas kedaluwarsa 2025-11-05 tetapi masih disajikan. tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "es-catalonia-cert",
     "name": "CATALONIA-CERT",
     "country_code": "ES",
@@ -145,6 +381,46 @@
     "notes": {
       "en": "no recognition promised; Generalitat CSIRT (FIRST member); cert@ciberseguretat.cat; separate controlled-access bug bounty in PAID; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; CSIRT Generalitat (anggota FIRST); cert@ciberseguretat.cat; bug bounty akses terkontrol terpisah di PAID; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-catalunyapress",
+    "name": "CatalunyaPress",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.catalunyapress.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soporte@bigpress.net",
+    "securitytxt_url": "http://www.catalunyapress.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "catalunyapress.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES",
+      "GL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists the operator support address soporte@bigpress.net as the contact. Reporting channel only; no testing authorization is stated.",
+      "id": "security.txt mencantumkan alamat dukungan operator soporte@bigpress.net sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -266,6 +542,85 @@
     }
   },
   {
+    "id": "es-consell-insular-de-formentera",
+    "name": "Consell Insular de Formentera",
+    "country_code": "ES",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.formentera.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "marianomayans@formentera.es",
+    "securitytxt_url": "https://www.formentera.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "formentera.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "CA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Consell Insular de Formentera tourism platform security.txt asks anyone who found a security flaw on its sites to write in. There is no testing permission stated, so this is a reporting contact only.",
+      "id": "Security.txt platform pariwisata Consell Insular de Formentera meminta siapa pun yang menemukan celah keamanan di situsnya untuk menulis. Tidak ada izin pengujian yang dinyatakan, jadi ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "es-crazytime",
+    "name": "Crazy Time Casino España",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.crazytime.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@crazytime.es",
+    "securitytxt_url": "https://www.crazytime.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "crazytime.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists info@crazytime.es for security reports. No vulnerability disclosure policy was found and there is no testing permission, so this is a reporting contact only.",
+      "id": "Security.txt mencantumkan info@crazytime.es untuk laporan keamanan. Tidak ditemukan kebijakan pengungkapan kerentanan dan tidak ada izin pengujian, jadi ini hanya kontak pelaporan."
+    }
+  },
+  {
     "id": "es-csirt-gal-amtega",
     "name": "CSIRT.gal / Amtega",
     "country_code": "ES",
@@ -341,6 +696,122 @@
     }
   },
   {
+    "id": "es-dacoruna",
+    "name": "Deputación da Coruña",
+    "country_code": "ES",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://dicoruna.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "seguridade@dacoruna.gal",
+    "securitytxt_url": "https://dicoruna.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dicoruna.es",
+      "dacoruna.gal"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt lists seguridade@dacoruna.gal and sistemas@dacoruna.gal as security contacts. No disclosure policy was found and there is no testing permission, so this is a reporting contact only.",
+      "id": "Security.txt mencantumkan seguridade@dacoruna.gal dan sistemas@dacoruna.gal sebagai kontak keamanan. Tidak ditemukan kebijakan pengungkapan dan tidak ada izin pengujian, jadi ini hanya kontak pelaporan."
+    }
+  },
+  {
+    "id": "es-devuego",
+    "name": "DeVuego",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://devuego.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@devuego.es",
+    "securitytxt_url": "https://devuego.es/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "devuego.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish video game database. Its security.txt lists admin@devuego.es as the contact. Reporting channel only; no testing authorization is stated.",
+      "id": "Basis data video game Spanyol. security.txt-nya mencantumkan admin@devuego.es sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "es-ecam",
+    "name": "ECAM",
+    "country_code": "ES",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://ecam.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informatica@ecam.es",
+    "securitytxt_url": "https://ecam.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ecam.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Film school security.txt lists informatica@ecam.es for security reports. No disclosure policy was found and there is no testing permission, so this is a reporting contact only.",
+      "id": "Security.txt sekolah film ini mencantumkan informatica@ecam.es untuk laporan keamanan. Tidak ditemukan kebijakan pengungkapan dan tidak ada izin pengujian, jadi ini hanya kontak pelaporan."
+    }
+  },
+  {
     "id": "es-educamadrid-007",
     "name": "EducaMadrid \"007\"",
     "country_code": "ES",
@@ -375,6 +846,45 @@
     "notes": {
       "en": "Educational platform vulnerability reporting with hall of fame.",
       "id": "Pelaporan kerentanan platform pendidikan dengan hall of fame."
+    }
+  },
+  {
+    "id": "es-flanks",
+    "name": "Flanks",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://flanks.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@flanks.io",
+    "securitytxt_url": "https://flanks.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flanks.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -413,6 +923,84 @@
     "notes": {
       "en": "no recognition promised; new Balearic cybersecurity strategy (€20.5M, Jun 2026); phase 2 extends services to local administrations; no researcher contact yet, watch 2027; Consell de Mallorca hosts 37 municipal sites; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; strategi keamanan siber Balearic baru (€20,5 jt, Jun 2026); tahap 2 memperluas layanan ke administrasi lokal; belum ada kontak peneliti, pantau 2027; Consell de Mallorca mengelola 37 situs municipio; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-im-medico",
+    "name": "IM Médico (Publimas Digital)",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.immedicohospitalario.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "oscar@publimasdigital.com",
+    "securitytxt_url": "https://immedicohospitalario.es/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "immedicohospitalario.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Publimas Digital publishes a security.txt reporting contact for IM Médico; the linked policy page covers data protection only. No testing authorization is stated.",
+      "id": "Publimas Digital menerbitkan kontak pelaporan security.txt untuk IM Médico; halaman policy yang ditautkan hanya membahas perlindungan data. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "es-laliga",
+    "name": "LALIGA",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.laliga.com/informacion-legal/laliga-cvd",
+    "policy_url": "https://www.laliga.com/informacion-legal/laliga-cvd",
+    "contact_url": "https://www.laliga.com/informacion-legal/laliga-cvd",
+    "contact_email": null,
+    "securitytxt_url": "https://www.laliga.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "laliga.es",
+      "laliga.com"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "LALIGA publishes a vulnerability reporting policy for its web and mobile applications and appreciates responsible notification by security researchers; no testing authorization is stated in the policy text read.",
+      "id": "LALIGA menerbitkan policy pelaporan kerentanan untuk aplikasi web dan selulernya dan menghargai pemberitahuan bertanggung jawab oleh peneliti keamanan; tidak ada izin pengujian yang dinyatakan dalam teks policy yang terbaca."
     }
   },
   {
@@ -491,6 +1079,44 @@
     }
   },
   {
+    "id": "es-objetivo-castilla-la-mancha",
+    "name": "Objetivo Castilla-La Mancha",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://objetivocastillalamancha.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@compacmedia.net",
+    "securitytxt_url": "https://objetivocastillalamancha.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "objetivocastillalamancha.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel: the security.txt of this Castilla-La Mancha news site lists a webmaster contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated.",
+      "id": "Kanal pelaporan passive: security.txt situs berita Castilla-La Mancha ini mencantumkan kontak webmaster. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "es-pccomponentes",
     "name": "PcComponentes",
     "country_code": "ES",
@@ -530,6 +1156,128 @@
     }
   },
   {
+    "id": "es-plexicus",
+    "name": "Plexicus",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.plexicus.ai/legal/vulnerability-disclosure/",
+    "policy_url": "https://www.plexicus.ai/legal/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@plexicus.ai",
+    "securitytxt_url": "https://www.plexicus.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "plexicus.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Staging may be tested only with prior written permission from security@plexicus.ai; production is never authorised for testing. Self-installed copies may be tested.",
+      "id": "Staging hanya boleh diuji dengan izin tertulis sebelumnya dari security@plexicus.ai; produksi tidak pernah diizinkan untuk pengujian. Salinan yang dipasang sendiri boleh diuji."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated disclosure policy for installable software under the EU Cyber Resilience Act; staging requires written permission and production testing is never authorised.",
+      "id": "Kebijakan pengungkapan terkoordinasi untuk perangkat lunak yang dapat dipasang menurut EU Cyber Resilience Act; staging memerlukan izin tertulis dan pengujian produksi tidak pernah diizinkan."
+    }
+  },
+  {
+    "id": "es-pressdigital",
+    "name": "PressDigital",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.pressdigital.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soporte@bigpress.net",
+    "securitytxt_url": "http://www.pressdigital.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pressdigital.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES",
+      "GL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish digital newspaper. Its security.txt lists the operator support address soporte@bigpress.net as the contact, the same operator contact as CatalunyaPress. Reporting channel only; no testing authorization is stated.",
+      "id": "Surat kabar digital Spanyol. security.txt-nya mencantumkan alamat dukungan operator soporte@bigpress.net sebagai kontak, kontak operator yang sama dengan CatalunyaPress. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "es-real-academia-espanola",
+    "name": "Real Academia Española",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://rae.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "seguridad@rae.es",
+    "securitytxt_url": "https://rae.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rae.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel: the security.txt of the Spanish language academy lists a security contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated.",
+      "id": "Kanal pelaporan passive: security.txt akademi bahasa Spanyol ini mencantumkan kontak keamanan. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "es-spain-incibe-cert-cvd",
     "name": "Spain; INCIBE-CERT CVD",
     "country_code": "ES",
@@ -543,7 +1291,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "incibe.es"
+      "incibe.es",
+      "incibe-cert.es"
     ],
     "channels": [
       "email"
@@ -604,6 +1353,201 @@
     "notes": {
       "en": "no recognition promised; Valencian regional CSIRT; csirtcv@gva.es; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; CSIRT regional Valencia; csirtcv@gva.es; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "es-teatro-real",
+    "name": "Teatro Real",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.teatroreal.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "seguridad@teatroreal.es",
+    "securitytxt_url": "https://www.teatroreal.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "teatroreal.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel: the security.txt of the Madrid opera house lists a security contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated.",
+      "id": "Kanal pelaporan passive: security.txt gedung opera Madrid ini mencantumkan kontak keamanan. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "es-tombola",
+    "name": "tombola",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.tombola.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tombola.com",
+    "securitytxt_url": "https://tombola.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tombola.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The tombola.es security.txt lists security@tombola.com as the contact, with English as the preferred language. No testing permission is stated; treat this as a reporting channel only.",
+      "id": "security.txt tombola.es mencantumkan security@tombola.com sebagai kontak, dengan bahasa Inggris sebagai bahasa pilihan. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "es-trovit",
+    "name": "Trovit",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.trovit.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@lifullconnect.com",
+    "securitytxt_url": "https://www.trovit.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trovit.es",
+      "trovit.pt",
+      "trovit.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The trovit.es security.txt lists bugbounty@lifullconnect.com, the parent company contact, for reports. No policy text was published in the evidence. No testing permission is stated; treat this as a reporting channel only.",
+      "id": "security.txt trovit.es mencantumkan bugbounty@lifullconnect.com, kontak perusahaan induk, untuk pelaporan. Tidak ada teks kebijakan yang diterbitkan dalam bukti. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "es-ultima-hora",
+    "name": "Última Hora",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ultimahora.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tomeu@ultimahora.es",
+    "securitytxt_url": "https://www.ultimahora.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ultimahora.es",
+      "periodicodeibiza.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Balearic newspaper group covering Última Hora and Periódico de Ibiza; both domains publish identical security.txt files listing tomeu@ultimahora.es and a Gmail address. Reporting channel only; no testing authorization is stated.",
+      "id": "Grup surat kabar Balearik yang mencakup Última Hora dan Periódico de Ibiza; kedua domain menerbitkan security.txt identik yang mencantumkan tomeu@ultimahora.es dan sebuah alamat Gmail. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "es-universidad-san-jorge",
+    "name": "Universidad San Jorge",
+    "country_code": "ES",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.usj.es/",
+    "policy_url": null,
+    "contact_url": "https://www.usj.es/conocenos/calidad/buzon-sugerencias",
+    "contact_email": null,
+    "securitytxt_url": "https://usj.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "usj.es"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The usj.es security.txt points to the university suggestion box form; the file expiry date was 2025-08-31, so confirm the channel before reporting. No testing permission is stated; treat this as a reporting channel only.",
+      "id": "security.txt usj.es mengarah ke formulir kotak saran universitas; tanggal kedaluwarsa berkas adalah 2025-08-31, jadi pastikan salurannya sebelum melapor. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
     }
   },
   {
@@ -694,5 +1638,159 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": null,
     "source": "vdp-atlas"
+  },
+  {
+    "id": "es-vademecum",
+    "name": "Vademecum",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vademecum.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soporte@vademecum.com",
+    "securitytxt_url": "https://www.vademecum.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vademecum.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The vademecum.es security.txt lists soporte@vademecum.com as the contact, with Spanish, English and French as preferred languages. No testing permission is stated; treat this as a reporting channel only.",
+      "id": "security.txt vademecum.es mencantumkan soporte@vademecum.com sebagai kontak, dengan bahasa Spanyol, Inggris, dan Prancis sebagai bahasa pilihan. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "es-vila-viniteca",
+    "name": "Vila Viniteca",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vilaviniteca.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "stecnic@vilaviniteca.es",
+    "securitytxt_url": "https://vilaviniteca.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vilaviniteca.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The vilaviniteca.es security.txt lists stecnic@vilaviniteca.es as the contact, with Spanish as the preferred language. No testing permission is stated; treat this as a reporting channel only.",
+      "id": "security.txt vilaviniteca.es mencantumkan stecnic@vilaviniteca.es sebagai kontak, dengan bahasa Spanyol sebagai bahasa pilihan. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "es-werstreamt",
+    "name": "WerStreamt.es",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.werstreamt.es/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "service@werstreamt.es",
+    "securitytxt_url": "https://www.werstreamt.es/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "werstreamt.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish streaming guide site. Its security.txt lists service@werstreamt.es as the contact. Reporting channel only; no testing authorization is stated.",
+      "id": "Situs panduan streaming Spanyol. security.txt-nya mencantumkan service@werstreamt.es sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "es-xygeni",
+    "name": "Xygeni",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://xygeni.io/security/",
+    "policy_url": "https://xygeni.io/security/",
+    "contact_url": null,
+    "contact_email": "security@xygeni.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "xygeni.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Application security company headquartered in Spain. Its security page asks vulnerabilities to be reported privately by email with reproduction details. Reporting contact only, with no testing authorization stated.",
+      "id": "Perusahaan keamanan aplikasi yang berkantor pusat di Spanyol. Halaman keamanannya meminta kerentanan dilaporkan secara privat lewat email beserta detail reproduksi. Hanya kontak pelaporan, tanpa izin pengujian yang dinyatakan."
+    }
   }
 ]

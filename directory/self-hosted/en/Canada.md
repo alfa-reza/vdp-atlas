@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Canada.md)
 
-**19 active VDPs/bounties** · **8 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (7)](#subnational-governments-7) · [Companies & platforms (12)](#companies--platforms-12) · [Universities & institutions (5)](#universities--institutions-5) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**20 active VDPs/bounties** · **10 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (7)](#subnational-governments-7) · [Companies & platforms (15)](#companies--platforms-15) · [Universities & institutions (5)](#universities--institutions-5) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -41,7 +41,7 @@
 
 - [British Columbia Vulnerability and Risk Management (VRM)](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [City of Mississauga, Ontario](https://mississauga.ca/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (12)
+## Companies & platforms (15)
 
 - [AIOrouter](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [ATB Financial](https://www.atb.com/company/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
@@ -49,12 +49,20 @@
 - [Clinical Support Systems - cab.md/mend.md](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [D2L Brightspace](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Desjardins](https://www.desjardins.com/en/security/report-potential-vulnerability.html)
+- [Pingram](https://www.pingram.io/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Shakepay](https://legal.shakepay.com/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Silvergoldbull](https://silvergoldbull.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [SkilledHub](https://skilledhub.com/responsible-disclosure-policy/)
 - [Tealyra](https://www.tealyra.com/.well-known/policy.txt)
 - [Vidéotron](https://corpo.videotron.com/securite/vulnerabilite-web) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Whatbox](https://whatbox.ca/policies/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+### Passive reporting channels (2)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [Flare](https://flare.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Vention](https://vention.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (5)
 
 ### Passive reporting channels (5)
