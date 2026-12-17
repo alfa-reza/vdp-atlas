@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global.md)
 
-**767 active VDPs/bounties** · **84 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (763)](#companies--platforms-763) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (85)](#open-source--infrastructure-85)
+**770 active VDPs/bounties** · **88 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (770)](#companies--platforms-770) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (85)](#open-source--infrastructure-85)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -33,7 +33,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [European Central Bank](https://www.ecb.europa.eu/services/using-our-site/responsible-disclosure/html/index.en.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (763)
+## Companies & platforms (770)
 
 - [0DIN](https://0din.ai/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -101,6 +101,7 @@
 - [bluesnap](https://www.bluesnap.com/legal/security-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Borealis](https://www.borealisgroup.com/legal/responsible-disclosure)
 - [Box](https://www.box.com/about-us/security/)
+- [Brainly](https://brainly.com/responsible-disclosure-program)
 - [Brandcast](https://support.timesites.com/en/articles/990526-security-disclosure)
 - [BringYour](https://bringyour.com/vdp) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Buddy](https://buddy.works/disclosure-policy)
@@ -412,6 +413,7 @@
 - [Nitro](https://www.gonitro.com/nps/security/updates)
 - [Nokia](https://www.nokia.com/responsible-disclosure/)
 - [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [NORVATO](https://norvato.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Novocure](https://www.novocure.com/novocure-vulnerability-disclosure-process/)
 - [NOWPayments](https://nowpayments.io/help/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -454,6 +456,7 @@
 - [Particle](https://www.particle.io/legal/responsible-disclosure/)
 - [patchstack.com](https://patchstack.com/vulnerability-disclosure-policy)
 - [Payhawk](https://payhawk.com/security/disclosure)
+- [PayU](https://corporate.payu.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Pega](https://www.pega.com/responsible-disclosure-policy)
 - [People.ai](https://people.ai/security/reporting/)
 - [Pexip](https://www.pexip.com/vulnerability-disclosure)
@@ -726,7 +729,7 @@
 - [Zscaler](https://www.zscaler.com/company/vulnerability-disclosure-program)
 - [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Zynga](https://www.zynga.com/security/whitehats/)
-### Passive reporting channels (75)
+### Passive reporting channels (79)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -741,6 +744,7 @@
 - [Back Market](https://www.backmarket.be/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Barclays](https://www.barclays.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [BDO](https://www.bdo.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Bitrix24](https://www.bitrix24.fr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [BlazePhoenix](https://blazephoenix.xyz/bounty) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [BookStack](https://codeberg.org/bookstack/bookstack/releases) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Checkly](https://www.checklyhq.com/security-response/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
@@ -772,6 +776,7 @@
 - [Infinitas Learning](https://www.infinitaslearning.com/security-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [IONOS](https://www.ionos.com/it-security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [Kia](https://kia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [L'Oréal](https://www.lorealparis.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Legrand](https://www.legrand.com/cybersecurity/en/cvd-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Maersk](https://www.maersk.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
@@ -790,9 +795,11 @@
 - [ShieldFive](https://shieldfive.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Singapore Airlines](https://www.singaporeair.com/feedback-form/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial) (passive)
 - [Société Générale](https://vdp.societegenerale.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Somfy Group](https://vdp.somfy-group.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Sunweb Group](https://www.sunweb.be/nl) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [SuperSaaS](https://www.supersaas.com/info/disclosure_policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [TIDAL](https://tidal.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Tidal Cyber](https://www.tidalcyber.com/vulnerability-reporting-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Too Good To Go](https://www.toogoodtogo.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [TotalEnergies CERT](https://vdp.totalenergies.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> (passive)

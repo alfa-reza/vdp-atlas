@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/README.md)
 
-- [Program Global & Lintas Negara](global.md) · 767 aktif · 84 pasif
+- [Program Global & Lintas Negara](global.md) · 770 aktif · 88 pasif
 
 ## Negara dengan program aktif (111)
 
@@ -30,7 +30,7 @@
 | [Bulgaria](Bulgaria.md) | 2 | 1 |
 | [Ceko](Czech-Republic.md) | 16 | 151 |
 | [Chili](Chile.md) | 3 | 6 |
-| [Denmark](Denmark.md) | 11 | 10 |
+| [Denmark](Denmark.md) | 11 | 11 |
 | [Ekuador](Ecuador.md) | 3 | 4 |
 | [Estonia](Estonia.md) | 2 | 4 |
 | [Filipina](Philippines.md) | 3 | 11 |
@@ -48,7 +48,7 @@
 | [Italia](Italy.md) | 11 | 23 |
 | [Jamaica](Jamaica.md) | 2 | 3 |
 | [Jepang](Japan.md) | 4 | 50 |
-| [Jerman](Germany.md) | 68 | 317 |
+| [Jerman](Germany.md) | 68 | 318 |
 | [Kamboja](Cambodia.md) | 1 | 1 |
 | [Kanada](Canada.md) | 19 | 8 |
 | [Kazakhstan](Kazakhstan.md) | 4 | 4 |
@@ -76,16 +76,16 @@
 | [Namibia](Namibia.md) | 1 | 2 |
 | [Nepal](Nepal.md) | 9 | 5 |
 | [Nigeria](Nigeria.md) | 5 | 8 |
-| [Norwegia](Norway.md) | 12 | 17 |
+| [Norwegia](Norway.md) | 21 | 128 |
 | [Oman](Oman.md) | 4 | 2 |
 | [Pakistan](Pakistan.md) | 8 | 2 |
 | [Palestina](Palestine.md) | 1 | 1 |
 | [Panama](Panama.md) | 1 | 1 |
 | [Pantai Gading](Cote-d-Ivoire.md) | 2 | 3 |
 | [Peru](Peru.md) | 5 | 3 |
-| [Polandia](Poland.md) | 4 | 3 |
+| [Polandia](Poland.md) | 7 | 54 |
 | [Portugal](Portugal.md) | 5 | 9 |
-| [Prancis](France.md) | 13 | 33 |
+| [Prancis](France.md) | 15 | 90 |
 | [Qatar](Qatar.md) | 2 | 1 |
 | [Republik Dominika](Dominican-Republic.md) | 5 | 0 |
 | [Romania](Romania.md) | 4 | 4 |

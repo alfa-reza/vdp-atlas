@@ -2716,6 +2716,48 @@
     }
   },
   {
+    "id": "de-conrad",
+    "name": "Conrad Electronic",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.conrad.de/de/ueber-conrad/vulnerability-disclosure-program.html",
+    "policy_url": "https://www.conrad.de/de/ueber-conrad/vulnerability-disclosure-program.html",
+    "contact_url": null,
+    "contact_email": "ecom-sec@conrad.de",
+    "securitytxt_url": "https://www.conrad.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "conrad.de",
+      "conrad.fr",
+      "conrad.hu"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German parent policy verified via gap evidence accepts vulnerability reports for Conrad Electronic digital assets through a web form; the policy text does not explicitly invite testing. Reporting contact only; no testing authorization is stated.",
+      "id": "Policy induk Jerman terverifikasi lewat evidence gap menerima laporan kerentanan aset digital Conrad Electronic lewat formulir web; teks policy tidak secara eksplisit mengundang pengujian. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-creditreform",
     "name": "Creditreform",
     "country_code": "DE",
