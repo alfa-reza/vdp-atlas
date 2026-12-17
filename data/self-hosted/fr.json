@@ -762,6 +762,51 @@
     }
   },
   {
+    "id": "fr-decathlon",
+    "name": "Decathlon",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vdp.decathlon.net",
+    "policy_url": "https://vdp.decathlon.net",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "decathlon.nl",
+      "decathlon.es",
+      "decathlon.it",
+      "decathlon.ro",
+      "decathlon.hu",
+      "decathlon.sk",
+      "decathlon.com.tr"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Decathlon won't take legal action if you followed the rules of engagement as listed above.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-dept-bouches-seines-vdp",
     "name": "Département des Bouches-du-Rhône - Politique de Divulgation de Vulnérabilités",
     "country_code": "FR",
@@ -834,6 +879,45 @@
     "notes": {
       "en": "European standards institute headquartered in France with a coordinated vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified).",
       "id": "Lembaga standar Eropa yang berbasis di Prancis dengan kebijakan pengungkapan kerentanan terkoordinasi. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "fr-fnac-darty",
+    "name": "Fnac Darty",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fr.fnac.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dl-violationdonnees@fnacdarty.com",
+    "securitytxt_url": "https://www.fr.fnac.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fnac.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
     }
   },
   {
