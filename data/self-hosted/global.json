@@ -13676,7 +13676,8 @@
       "renault.es",
       "dacia.ro",
       "renault.co.in",
-      "renault.pt"
+      "renault.pt",
+      "renault.ua"
     ],
     "channels": [
       "email"
@@ -18837,7 +18838,9 @@
       "flashscore.in",
       "livescore.in",
       "flashscore.sk",
-      "flashscore.pt"
+      "flashscore.pt",
+      "flashscore.com.ua",
+      "flashscore.ua"
     ],
     "channels": [
       "form"
@@ -38469,7 +38472,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "yandex.com"
+      "yandex.com",
+      "ya.ru",
+      "yandex.ru"
     ],
     "channels": [
       "form"
