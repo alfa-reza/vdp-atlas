@@ -511,7 +511,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bureauveritas.fr"
+      "bureauveritas.fr",
+      "bureauveritas.es"
     ],
     "channels": [
       "email",
@@ -779,7 +780,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "coface.fr"
+      "coface.fr",
+      "coface.es"
     ],
     "channels": [
       "email",
