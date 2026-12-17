@@ -2829,7 +2829,9 @@
     "domains": [
       "bitrix24.fr",
       "bitrix24.com.br",
-      "bitrix24.es"
+      "bitrix24.es",
+      "bitrix24.ru",
+      "bitrix24site.ru"
     ],
     "channels": [
       "email",
