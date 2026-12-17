@@ -1420,6 +1420,45 @@
     }
   },
   {
+    "id": "dk-imusic",
+    "name": "iMusic",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://imusic.no/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@imusic.dk",
+    "securitytxt_url": "https://imusic.no/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "imusic.no",
+      "imusic.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt on the Norwegian storefront lists the Danish parent contact security@imusic.dk; no testing authorization is stated.",
+      "id": "Security.txt di etalase Norwegia mencantumkan kontak induk Denmark security@imusic.dk; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "dk-io-interactive",
     "name": "IO Interactive",
     "country_code": "DK",
@@ -3077,6 +3116,51 @@
     "notes": {
       "en": "Security.txt contact channel only; no testing authorization is stated.",
       "id": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "dk-tryg",
+    "name": "Tryg",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tryg.com/en/responsible-disclosure",
+    "policy_url": "https://tryg.com/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "irt@tryg.com",
+    "securitytxt_url": "https://www.modernaforsakringar.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "modernaforsakringar.se",
+      "tryg.com",
+      "tjm-forsikring.dk",
+      "tryg.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA",
+      "NB",
+      "NN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive group responsible disclosure channel for Tryg, including its Swedish Moderna Försäkringar brand; policy states testing Tryg systems may be illegal and asks finders to report instead.",
+      "id": "Saluran responsible disclosure grup pasif untuk Tryg, termasuk brand Swedia Moderna Försäkringar; kebijakan menyatakan pengujian sistem Tryg dapat melanggar hukum dan meminta penemu melapor sebagai gantinya."
     }
   },
   {
