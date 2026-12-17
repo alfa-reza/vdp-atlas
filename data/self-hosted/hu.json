@@ -776,45 +776,6 @@
     }
   },
   {
-    "policy_url": null,
-    "contact_url": null,
-    "contact_email": "it.security@rossmann.hu",
-    "securitytxt_url": "https://www.rossmann.hu/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "id": "hu-rossmann",
-    "name": "Rossmann Drogéria Parfüméria",
-    "country_code": "HU",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://shop.rossmann.hu/",
-    "domains": [
-      "rossmann.hu"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "languages": [
-      "HU",
-      "EN"
-    ],
-    "notes": {
-      "en": "Rossmann drugstore chain in Hungary. Its security.txt lists a Hungarian IT security reporting contact and expired on 31 January 2025; no testing authorization is stated.",
-      "id": "Jaringan toko obat Rossmann di Hungaria. security.txt-nya memuat kontak pelaporan keamanan TI Hungaria dan kedaluwarsa pada 31 Januari 2025; tidak ada izin pengujian yang dinyatakan."
-    }
-  },
-  {
     "id": "hu-rtlplus",
     "name": "RTL+",
     "country_code": "HU",
