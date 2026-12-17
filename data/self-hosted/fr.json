@@ -731,7 +731,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "decathlon.nl"
+      "decathlon.nl",
+      "decathlon.es"
     ],
     "channels": [
       "form",

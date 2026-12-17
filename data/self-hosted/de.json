@@ -2716,7 +2716,8 @@
     "contact_email": "security@trustedshops.com",
     "securitytxt_url": "https://www.trustedshops.nl/.well-known/security.txt",
     "domains": [
-      "trustedshops.nl"
+      "trustedshops.nl",
+      "trustedshops.es"
     ],
     "safe_harbor_evidence": "We will not pursue legal action against good-faith research conducted within these guidelines.",
     "reward_details": {
