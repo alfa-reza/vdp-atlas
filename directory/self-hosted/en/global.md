@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global.md)
 
-**764 active VDPs/bounties** · **72 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (748)](#companies--platforms-748) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (85)](#open-source--infrastructure-85)
+**766 active VDPs/bounties** · **73 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (751)](#companies--platforms-751) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (85)](#open-source--infrastructure-85)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -33,7 +33,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [European Central Bank](https://www.ecb.europa.eu/services/using-our-site/responsible-disclosure/html/index.en.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (748)
+## Companies & platforms (751)
 
 - [0DIN](https://0din.ai/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -50,6 +50,7 @@
 - [Across Protocol](https://docs.across.to/introduction/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [ActiveProspect](https://activeprospect.com/security/)
 - [Ada Health](https://ada.com/security-vulnerability-disclosure-policy/)
+- [Adevinta](https://adevinta.com/security-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [ADP](https://www.adp.com/about-adp/data-security/vulnerability-disclosure)
 - [Adyen](https://www.adyen.com/policies-and-disclaimer/responsible-disclosure)
@@ -275,6 +276,7 @@
 - [HiddenLayer](https://hiddenlayer.com/vulnerability-disclosure-policy/)
 - [HitBTC](https://hitbtc.com/bug-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Hiver](https://hiverhq.com/disclosure)
+- [Holland & Barrett](https://vdp.hollandandbarrett.com/)
 - [Home Assistant](https://www.home-assistant.io/security)
 - [Honeycomb.io](https://www.honeycomb.io/bugbountyprogram/)
 - [Hootsuite](https://hootsuite.com/security/response)
@@ -723,7 +725,7 @@
 - [Zscaler](https://www.zscaler.com/company/vulnerability-disclosure-program)
 - [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Zynga](https://www.zynga.com/security/whitehats/)
-### Passive reporting channels (63)
+### Passive reporting channels (64)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -746,6 +748,7 @@
 - [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [DENSO WAVE](https://www.denso-wave.com/en/psirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Deps](https://www.deps.co/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Easyfairs](https://www.evenementenhal.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial) (passive)
 - [Epassi](https://www.epassi.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Epic Systems](https://www.epic.com/epic/page/reporting-potential-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
