@@ -1,5 +1,396 @@
 [
   {
+    "id": "at-a-trust",
+    "name": "A-Trust",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://a-trust.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "technik@a-trust.at",
+    "securitytxt_url": "https://a-trust.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "a-trust.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "A-Trust publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "A-Trust hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-adsimple",
+    "name": "adsimple",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://adsimple.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "office@adsimple.at",
+    "securitytxt_url": "https://adsimple.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "adsimple.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "adsimple publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "adsimple hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-aerztekammer-kaernten",
+    "name": "Kammer der Kärntner Ärztinnen und Ärzte",
+    "country_code": "AT",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://www.aekktn.at/security-policy/",
+    "policy_url": "https://www.aekktn.at/security-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.aekktn.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aekktn.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "You are welcome to perform ethical (non-destructive, and to the best of your abilities, non-disruptive) work to probe for security issues, without having to worry about repercussions from us.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Carinthian medical chamber welcomes ethical, non-destructive probing for security issues and states it has no bug bounty program; the reporting address is listed in its security.txt.",
+      "id": "Kamar dokter Kärnten menyambut probing etis yang tidak destruktif untuk masalah keamanan dan menyatakan tidak memiliki program bug bounty; alamat pelaporan tercantum di security.txt."
+    }
+  },
+  {
+    "id": "at-ait",
+    "name": "AIT",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ait.ac.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@ait.ac.at",
+    "securitytxt_url": "https://ait.ac.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ait.ac.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "AIT publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "AIT hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-ankoe",
+    "name": "ANKÖ",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ankoe.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informationssicherheit@ankoe.at",
+    "securitytxt_url": "https://www.ankoe.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ankoe.at",
+      "vergabeportal.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ANKÖ publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "ANKÖ hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-anton-bruckner-privatuniversitaet",
+    "name": "Anton Bruckner Privatuniversität",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.bruckneruni.ac.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@bruckneruni.at",
+    "securitytxt_url": "https://www.bruckneruni.ac.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bruckneruni.ac.at",
+      "bruckneruni.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Anton Bruckner Privatuniversität publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Anton Bruckner Privatuniversität hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-ara",
+    "name": "ARA",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ara.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-service@ara.at",
+    "securitytxt_url": "https://www.ara.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ara.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ARA publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "ARA hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-asylkoordination-oesterreich",
+    "name": "asylkoordination österreich",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://asyl.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@bugtrace.net",
+    "securitytxt_url": "https://asyl.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "asyl.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "asylkoordination österreich publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "asylkoordination österreich hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-austrian-power-grid",
+    "name": "Austrian Power Grid",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.apg.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securitytxt-atri@apg.at",
+    "securitytxt_url": "https://www.apg.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "apg.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian Power Grid publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Austrian Power Grid hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-bank99",
+    "name": "bank99",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bank99.at/responsible-disclosure-policy",
+    "policy_url": "https://bank99.at/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@bank99.at",
+    "securitytxt_url": "https://bank99.at/.well-known/security.txt",
+    "pgp_key_url": "https://bank99.at/pgp/bank99-responsible-disclosure.asc",
+    "hall_of_fame_url": "https://bank99.at/acknowledgments",
+    "domains": [
+      "bank99.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "bank99 promotes responsible security research and publishes rules for testing and reporting vulnerabilities, with an acknowledgments page and PGP key.",
+      "id": "bank99 mendorong riset keamanan yang bertanggung jawab dan menerbitkan aturan pengujian serta pelaporan kerentanan, dengan halaman pengakuan dan kunci PGP."
+    }
+  },
+  {
     "id": "at-bb-group",
     "name": "ÖBB Group",
     "country_code": "AT",
@@ -38,6 +429,286 @@
     }
   },
   {
+    "id": "at-bdo",
+    "name": "BDO",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bdo.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bdo.at",
+    "securitytxt_url": "https://www.bdo.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bdo.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BDO publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "BDO hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-bellaflora",
+    "name": "bellaflora",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bellaflora.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@green-solutions.com",
+    "securitytxt_url": "https://bellaflora.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bellaflora.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "bellaflora publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "bellaflora hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-bfi-ooe",
+    "name": "BFI OÖ",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bfi-ooe.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ciso@expertis.at",
+    "securitytxt_url": "https://www.bfi-ooe.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bfi-ooe.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BFI OÖ publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "BFI OÖ hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-bks-bank",
+    "name": "BKS Bank",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bks.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bks@bks.at",
+    "securitytxt_url": "https://www.bks.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bks.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BKS Bank publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "BKS Bank hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-bundeskanzleramt",
+    "name": "Bundeskanzleramt Österreich",
+    "country_code": "AT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.bundeskanzleramt.gv.at/themen/cybersicherheit/ansprechstellen.html",
+    "policy_url": "https://www.bundeskanzleramt.gv.at/themen/cybersicherheit/ansprechstellen.html",
+    "contact_url": null,
+    "contact_email": "cybersicherheit@bka.gv.at",
+    "securitytxt_url": "https://www.bundeskanzleramt.gv.at/.well-known/security.txt",
+    "pgp_key_url": "https://bka.gv.at/.well-known/keys/Cybersicherheit_bka_gv_at_public_key.cer",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bundeskanzleramt.at",
+      "bundeskanzleramt.gv.at",
+      "bka.gv.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Austrian Federal Chancellery page lists cybersecurity contact points including GovCERT Austria; no testing authorization is stated.",
+      "id": "Halaman Bundeskanzleramt Austria mencantumkan titik kontak keamanan siber termasuk GovCERT Austria; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-bundesministerium-inneres",
+    "name": "Bundesministerium für Inneres",
+    "country_code": "AT",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.bmi.gv.at/security-policy/",
+    "policy_url": "https://www.bmi.gv.at/security-policy/",
+    "contact_url": null,
+    "contact_email": "cert@dsn.gv.at",
+    "securitytxt_url": "https://www.bundeskriminalamt.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bundeskriminalamt.at",
+      "bmi.gv.at",
+      "dsn.gv.at",
+      "polizei.gv.at",
+      "bak.gv.at",
+      "bfa.gv.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Das Bundesministerium für Inneres wird gegen ethische Hacker, die sich strikt an diese Vereinbarungen halten, keine rechtlichen Schritte (Zivil- oder Strafrecht) einleiten und keine Anzeige erstatten.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austria's Federal Ministry of the Interior runs a CVD policy allowing vulnerability research on listed in-scope domains with explicit safe harbor and no financial rewards.",
+      "id": "Bundesministerium für Inneres Austria menjalankan policy CVD yang mengizinkan penelitian kerentanan pada domain in-scope yang tercantum, dengan safe harbor eksplisit dan tanpa hadiah finansial."
+    }
+  },
+  {
+    "id": "at-cal-group",
+    "name": "Casinos Austria & Österreichische Lotterien Gruppe",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.glueckimjob.cal-group.at/responsible-disclosure",
+    "policy_url": "https://www.glueckimjob.cal-group.at/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "disclosure@cal.at",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cal-group.at",
+      "cal.at"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The group responsible disclosure policy invites reports of discovered vulnerabilities and explicitly is not an invitation to actively test its network; no testing authorization is stated.",
+      "id": "Policy responsible disclosure grup mengundang laporan kerentanan yang ditemukan dan secara eksplisit bukan undangan untuk aktif menguji jaringannya; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "at-cert-at",
     "name": "CERT.at",
     "country_code": "AT",
@@ -72,6 +743,123 @@
     "notes": {
       "en": "CERT.at is Austria's national computer emergency response team and its RFC 2350 page explains how to report incidents.",
       "id": "CERT.at adalah tim tanggap darurat komputer nasional Austria dan halaman RFC 2350-nya menjelaskan cara melaporkan insiden."
+    }
+  },
+  {
+    "id": "at-delugan-meissl-associated-architects",
+    "name": "Delugan Meissl Associated Architects",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dmaa.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tb@szenario.design",
+    "securitytxt_url": "https://www.dmaa.at/.well-known/security.txt",
+    "pgp_key_url": "https://www.dmaa.at/pgp-key.txt",
+    "hall_of_fame_url": "https://www.dmaa.at/hall-of-fame",
+    "domains": [
+      "dmaa.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vienna architecture firm. security.txt lists a contact, PGP key and hall of fame; the linked security policy returned 404. Reporting channel only; no authorization to test is stated.",
+      "id": "Firma arsitektur Wina. security.txt mencantumkan kontak, kunci PGP, dan hall of fame; kebijakan keamanan yang ditautkan mengembalikan 404. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-elda",
+    "name": "ELDA",
+    "country_code": "AT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.elda.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "reports-svcert@sozialversicherung.at",
+    "securitytxt_url": "https://www.elda.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "elda.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian social insurance electronic data exchange service; security.txt routes reports to SV-CERT. Reporting channel only; no authorization to test is stated.",
+      "id": "Layanan pertukaran data elektronik asuransi sosial Austria; security.txt mengarahkan laporan ke SV-CERT. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-energiedirect",
+    "name": "EnergieDirect",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.energiedirect.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@gesagt-getan.at",
+    "securitytxt_url": "https://energiedirect.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "energiedirect.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian energy supplier with a security.txt contact. Reporting channel only; no authorization to test is stated.",
+      "id": "Pemasok energi Austria dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -114,6 +902,84 @@
     }
   },
   {
+    "id": "at-exxpress",
+    "name": "eXXpress",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://exxpress.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@exxpress.at",
+    "securitytxt_url": "https://exxpress.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "exxpress.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "eXXpress publishes a security.txt responsible disclosure contact with a listed scope; the linked policy page currently returns 404 and no testing authorization or safe harbor is stated.",
+      "id": "eXXpress menerbitkan kontak responsible disclosure security.txt dengan scope tercantum; halaman policy yang ditautkan saat ini 404 dan tidak ada izin pengujian atau safe harbor yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-fhv",
+    "name": "Fachhochschule Vorarlberg",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.fhv.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@fhv.at",
+    "securitytxt_url": "https://www.fhv.at/security.txt",
+    "pgp_key_url": "https://pgp.mit.edu/pks/lookup?search=sysadmins%40fhv.at",
+    "hall_of_fame_url": null,
+    "domains": [
+      "fhv.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University of applied sciences in Vorarlberg with a security.txt contact and PGP key link. Reporting channel only; no authorization to test is stated.",
+      "id": "Universitas ilmu terapan di Vorarlberg dengan kontak security.txt dan tautan kunci PGP. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "at-fluxiom",
     "name": "Fluxiom",
     "country_code": "AT",
@@ -148,6 +1014,631 @@
     "notes": {
       "en": "Fluxiom is a Vienna-based digital asset management SaaS by Wollzelle with a security contact page.",
       "id": "Fluxiom adalah SaaS manajemen aset digital milik Wollzelle yang berbasis di Wina, Austria, dengan halaman kontak keamanan."
+    }
+  },
+  {
+    "id": "at-funkfeuer",
+    "name": "FunkFeuer",
+    "country_code": "AT",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://funkfeuer.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@funkfeuer.at",
+    "securitytxt_url": "https://funkfeuer.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "funkfeuer.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Non-commercial community network initiative with a security.txt contact. Reporting channel only; no authorization to test is stated.",
+      "id": "Inisiatif jaringan komunitas nirlaba dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-futureweb",
+    "name": "Futureweb",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.futureweb.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "helpdesk@futureweb.at",
+    "securitytxt_url": "https://futureweb.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "futureweb.at",
+      "ortsinfo.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian web hosting provider with security.txt contacts. Reporting channel only; no authorization to test is stated.",
+      "id": "Penyedia web hosting Austria dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-gaijin",
+    "name": "Gaijin.at",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.gaijin.at/en/vulnerability-disclosure-policy",
+    "policy_url": "https://www.gaijin.at/en/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "web@gaijin.at",
+    "securitytxt_url": "https://gaijin.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gaijin.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "No legal action will be taken against the person reporting a vulnerability, provided this policy is followed.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy for confidential email reports, with prohibited actions and no compensation. Reporting channel only; no authorization to test is stated.",
+      "id": "Kebijakan pengungkapan kerentanan untuk laporan email rahasia, dengan tindakan terlarang dan tanpa kompensasi. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-hargassner",
+    "name": "Hargassner",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hargassner.com/at-de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "product_security@hargassner.at",
+    "securitytxt_url": "https://www.hargassner.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hargassner.at",
+      "hargassner.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian heating technology company; security.txt gives a product security contact, while the linked policy URL is the terms page. Reporting channel only; no authorization to test is stated.",
+      "id": "Perusahaan teknologi pemanas Austria; security.txt memberikan kontak keamanan produk, sedangkan URL kebijakan yang ditautkan adalah halaman syarat. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-heute",
+    "name": "Heute.at",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.heute.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@heute.at",
+    "securitytxt_url": "https://www.heute.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "heute.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian news outlet with a security.txt contact. Reporting channel only; no authorization to test is stated.",
+      "id": "Media berita Austria dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-hot-telekom",
+    "name": "HoT Telekom",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hot.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@hot.at",
+    "securitytxt_url": "https://www.hot.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hot.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian mobile provider HoT with a security.txt contact. Reporting channel only; no authorization to test is stated.",
+      "id": "Penyedia seluler Austria HoT dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-htu-wien",
+    "name": "HTU Wien",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://htu.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@htu.at",
+    "securitytxt_url": "https://htu.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "htu.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Student union at TU Wien with a security.txt contact. Reporting channel only; no authorization to test is stated.",
+      "id": "Serikat mahasiswa TU Wien dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-idm-energiesysteme",
+    "name": "iDM Energiesysteme GmbH",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.idm-energie.at/sicherheitsluecken-melden/",
+    "policy_url": "https://www.idm-energie.at/sicherheitsluecken-melden/",
+    "contact_url": null,
+    "contact_email": "team@idm-energie.at",
+    "securitytxt_url": "https://idm-energie.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "idm-energie.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wenn Sie eine Schwachstelle in gutem Glauben und im Rahmen dieser Policy melden, leiten wir deswegen keine rechtlichen Schritte gegen Sie ein.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy for iDM products and digital systems, with a stated safe harbor for good faith reports within the policy. Reporting channel only; no authorization to test is stated.",
+      "id": "Kebijakan pengungkapan kerentanan terkoordinasi untuk produk dan sistem digital iDM, dengan safe harbor yang dinyatakan untuk laporan beritikad baik dalam kebijakan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-iqoqi",
+    "name": "Institute for Quantum Optics and Quantum Information (IQOQI)",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://iqoqi.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@iqoqi.at",
+    "securitytxt_url": "https://iqoqi.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iqoqi.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-jobs-at",
+    "name": "jobs.at",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.jobs.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@jobs.at",
+    "securitytxt_url": "https://www.jobs.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jobs.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-johannes-kepler-universitaet-linz",
+    "name": "Johannes Kepler Universität Linz",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.jku.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@jku.at",
+    "securitytxt_url": "https://www.jku.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jku.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-karl-voit",
+    "name": "Karl Voit",
+    "country_code": "AT",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://karl-voit.at/",
+    "policy_url": null,
+    "contact_url": "http://karl-voit.at/about/",
+    "contact_email": null,
+    "securitytxt_url": "https://karl-voit.at/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "karl-voit.at"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-karriere-at",
+    "name": "karriere.at",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.karriere.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@karriere.at",
+    "securitytxt_url": "https://www.karriere.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "karriere.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-kleine-zeitung",
+    "name": "Kleine Zeitung",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kleinezeitung.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@kleinezeitung.at",
+    "securitytxt_url": "https://www.kleinezeitung.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kleinezeitung.at",
+      "kleine.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-kletterzentrum-innsbruck",
+    "name": "Kletterzentrum Innsbruck",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kletterzentrum-innsbruck.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "flo@kletterzentrum-innsbruck.at",
+    "securitytxt_url": "https://kletterzentrum-innsbruck.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kletterzentrum-innsbruck.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-kunstuniversitaet-graz",
+    "name": "Kunstuniversität Graz",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.kug.ac.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "helpdesk@kug.ac.at",
+    "securitytxt_url": "https://www.kug.ac.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kug.ac.at",
+      "iem.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -264,6 +1755,358 @@
     }
   },
   {
+    "id": "at-latini",
+    "name": "latini",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.latini.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "office@latini.at",
+    "securitytxt_url": "https://www.latini.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "latini.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "latini publishes a security.txt reporting contact only; no testing authorization is stated.",
+      "id": "latini hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-linuxtage",
+    "name": "Linuxtage",
+    "country_code": "AT",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://www.linuxtage.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@linuxtage.at",
+    "securitytxt_url": "https://www.linuxtage.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "linuxtage.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. The file states no rewards or compensation are offered. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. File menyatakan tidak ada hadiah atau kompensasi yang ditawarkan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-linz-ag",
+    "name": "LINZ AG",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://linzag.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securityalerts@linzag.at",
+    "securitytxt_url": "https://linzag.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "linzag.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-montanuniversitaet-leoben",
+    "name": "Montanuniversität Leoben",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.unileoben.ac.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sicherheit@unileoben.ac.at",
+    "securitytxt_url": "https://unileoben.ac.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unileoben.ac.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University IT security contact in security.txt. Reporting contact only; no authorization for security testing is stated.",
+      "id": "Kontak keamanan TI universitas di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-nessus",
+    "name": "Nessus GmbH",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nessus.at/",
+    "policy_url": null,
+    "contact_url": "https://www.nessus.at/en/contact/",
+    "contact_email": "support@nessus.at",
+    "securitytxt_url": "https://nessus.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nessus.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-netzwerk-bgf",
+    "name": "Österreichisches Netzwerk für Betriebliche Gesundheitsförderung",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.netzwerk-bgf.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "reports-svcert@sozialversicherung.at",
+    "securitytxt_url": "https://www.netzwerk-bgf.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "netzwerk-bgf.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-newsflix",
+    "name": "NewsFlix",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.newsflix.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "app@heute.at",
+    "securitytxt_url": "https://www.newsflix.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "newsflix.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact only. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-noe-landesgesundheitsagentur",
+    "name": "NÖ Landesgesundheitsagentur",
+    "country_code": "AT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.landesgesundheitsagentur.at/fileadmin/media_data/Dateien/NOELGA/rfc2350_noelga_v2.txt",
+    "policy_url": "https://www.landesgesundheitsagentur.at/fileadmin/media_data/Dateien/NOELGA/rfc2350_noelga_v2.txt",
+    "contact_url": null,
+    "contact_email": "cybersecurity@noe-lga.at",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lknoe.at"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Lower Austria health agency SOC publishes an RFC 2350 description and takes incident reports by email; no testing authorization is stated.",
+      "id": "SOC badan kesehatan Austria Bawah menerbitkan deskripsi RFC 2350 dan menerima laporan insiden lewat email; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-objective-development",
+    "name": "Objective Development",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://obdev.at/cve/vulnerability-disclosure-policy.html",
+    "policy_url": "https://obdev.at/cve/vulnerability-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": "security@obdev.at",
+    "securitytxt_url": "https://obdev.at/.well-known/security.txt",
+    "pgp_key_url": "https://obdev.at/.well-known/security-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "obdev.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "When conducting vulnerability research according to this policy, we consider this research to be: Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar national or state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy",
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy encouraging responsible research on obdev.at and downloadable software, with explicit safe harbor, CVE assignment as CNA for its own products, and recognition in release notes. Keep details confidential for at least 90 days or until fixed.",
+      "id": "Kebijakan pengungkapan kerentanan yang mendorong riset bertanggung jawab pada obdev.at dan perangkat lunak yang dapat diunduh, dengan safe harbor eksplisit, pemberian nomor CVE sebagai CNA untuk produknya sendiri, dan pengakuan di catatan rilis. Rahasiakan detail setidaknya 90 hari atau sampai diperbaiki."
+    }
+  },
+  {
     "id": "at-oesd-sterreichische-staatsdruckerei",
     "name": "OeSD; Österreichische Staatsdruckerei",
     "country_code": "AT",
@@ -298,6 +2141,206 @@
     "notes": {
       "en": "recognition + symbolic gifts for qualified reports, no financial bounty; state printing house (identity documents); online services with a security.txt only, physical ID products out of scope; csirt@staatsdruckerei.at; first email must not include reproduction details; a secure channel is set up after",
       "id": "pengakuan + hadiah simbolis untuk laporan berkualitas, tanpa bounty finansial; percetakan negara (dokumen identitas); hanya layanan online ber-security.txt, produk ID fisik di luar cakupan; csirt@staatsdruckerei.at; email pertama tidak boleh memuat detail reproduksi; kanal aman dibangun setelahnya"
+    }
+  },
+  {
+    "id": "at-oesterreichische-gesundheitskasse",
+    "name": "Österreichische Gesundheitskasse",
+    "country_code": "AT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.oegk.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "reports-svcert@sozialversicherung.at",
+    "securitytxt_url": "https://www.oegk.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gesundheitskasse.at",
+      "oegk.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian health insurance fund; security.txt routes reports to SV-CERT. Reporting channel only; no authorization to test is stated.",
+      "id": "Dana asuransi kesehatan Austria; security.txt mengarahkan laporan ke SV-CERT. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-oesterreichische-lotterien",
+    "name": "Österreichische Lotterien",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lotterien.at/responsible-disclosure-1-1",
+    "policy_url": "https://www.lotterien.at/responsible-disclosure-1-1",
+    "contact_url": null,
+    "contact_email": "disclosure@cal.at",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lotterien.at",
+      "tipp3.at",
+      "win2day.at"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure page for reporting discovered weaknesses. It states the policy is not an invitation to actively scan the corporate network, so no testing authorization is given.",
+      "id": "Halaman responsible disclosure untuk melaporkan kelemahan yang ditemukan. Halaman itu menyatakan kebijakannya bukan undangan untuk memindai jaringan perusahaan secara aktif, jadi tidak ada izin pengujian yang diberikan."
+    }
+  },
+  {
+    "id": "at-oesterreichische-nationalbank",
+    "name": "Österreichische Nationalbank",
+    "country_code": "AT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.oenb.at/en/serviceportal/responsible-disclosure.html",
+    "policy_url": "https://www.oenb.at/en/serviceportal/responsible-disclosure.html",
+    "contact_url": null,
+    "contact_email": "Disclosure@oenb.at",
+    "securitytxt_url": "https://www.oenb.at/docroot/security.txt",
+    "pgp_key_url": "https://www.oenb.at/disclosure_pgp_key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "oenb.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austria's central bank. Its signed security.txt lists a disclosure mailbox and links a responsible disclosure policy; the policy text was not in the evidence, so no testing authorization is claimed. Reporting channel only; no testing authorization is stated.",
+      "id": "Bank sentral Austria. Security.txt bertanda tangannya mencantumkan kotak disclosure dan menautkan kebijakan responsible disclosure; teks kebijakan tidak ada dalam evidence, jadi tidak ada izin pengujian yang diklaim. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-oesterreichische-post",
+    "name": "Österreichische Post AG",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.post.at/",
+    "policy_url": null,
+    "contact_url": "https://www.post.at/en/p/c/csirt-rfc-2350",
+    "contact_email": null,
+    "securitytxt_url": "https://www.post.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "post.at"
+    ],
+    "channels": [
+      "cert",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian postal and logistics company. Security.txt points to its CSIRT RFC 2350 page as the contact. Reporting channel only; no testing authorization is stated.",
+      "id": "Perusahaan pos dan logistik Austria. Security.txt menunjuk halaman CSIRT RFC 2350 sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-omv-oesterreich",
+    "name": "OMV Österreich",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.omv.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@omv.com",
+    "securitytxt_url": "https://www.omv.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "omv.at",
+      "omv.ro",
+      "petrom.ro",
+      "omv.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian site of OMV. Security.txt lists only a security mailbox, with no policy or preferred languages. Reporting channel only; no testing authorization is stated.",
+      "id": "Situs Austria OMV. Security.txt hanya mencantumkan kotak keamanan, tanpa kebijakan atau bahasa pilihan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -339,6 +2382,162 @@
     }
   },
   {
+    "id": "at-paedagogische-hochschule-steiermark",
+    "name": "Pädagogische Hochschule Steiermark",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.phst.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@phst.at",
+    "securitytxt_url": "https://www.phst.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "phst.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University college of teacher education in Styria. Security.txt lists security and office mailboxes, with no policy page. Reporting channel only; no testing authorization is stated.",
+      "id": "Perguruan tinggi pendidikan guru di Steiermark. Security.txt mencantumkan kotak security dan office, tanpa halaman kebijakan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-playlists",
+    "name": "Playlists.at",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://playlists.at/",
+    "policy_url": null,
+    "contact_url": "https://playlists.at/youtube/imprint/",
+    "contact_email": null,
+    "securitytxt_url": "https://playlists.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "playlists.at"
+    ],
+    "channels": [
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Small YouTube playlist tool. Security.txt invites security reports via the imprint contact page and lists no mailbox or policy. Reporting channel only; no testing authorization is stated.",
+      "id": "Alat playlist YouTube kecil. Security.txt mengundang laporan keamanan lewat halaman kontak imprint dan tidak mencantumkan kotak email atau kebijakan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-porsche-informatik",
+    "name": "Porsche Informatik",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://security-report.porscheinformatik.com/security-reporting-policy/",
+    "policy_url": "https://security-report.porscheinformatik.com/security-reporting-policy/",
+    "contact_url": null,
+    "contact_email": "security-report@porscheinformatik.com",
+    "securitytxt_url": "https://security-report.porscheinformatik.com/security.txt",
+    "pgp_key_url": "https://security-report.porscheinformatik.com/public-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "porsche.at",
+      "porschebank.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Porsche Holding Salzburg IT unit serving Porsche Austria and Porsche Bank domains. Its reporting policy welcomes vulnerability reports by email and sets reporting guidelines, but does not invite testing. Reporting channel only; no testing authorization is stated.",
+      "id": "Unit TI Porsche Holding Salzburg yang melayani domain Porsche Austria dan Porsche Bank. Kebijakan pelaporannya menyambut laporan kerentanan lewat email dan menetapkan panduan pelaporan, tetapi tidak mengundang pengujian. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-promomasters",
+    "name": "PromoMasters",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.promomasters.at/",
+    "policy_url": null,
+    "contact_url": "https://www.promomasters.at/kontakt/",
+    "contact_email": "michael.kohlfuerst@promomasters.at",
+    "securitytxt_url": "https://www.promomasters.at/.well-known/security.txt",
+    "pgp_key_url": "https://www.promomasters.at/.well-known/promomasters-pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "promomasters.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian SEO agency in Salzburg, Villach and Vienna. Signed security.txt lists a named mailbox, contact page and PGP key. Reporting channel only; no testing authorization is stated.",
+      "id": "Agensi SEO Austria di Salzburg, Villach, dan Wien. Security.txt bertanda tangan mencantumkan kotak email bernama, halaman kontak, dan kunci PGP. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "at-proxmox",
     "name": "Proxmox",
     "country_code": "AT",
@@ -377,6 +2576,127 @@
     }
   },
   {
+    "id": "at-shopping-nord",
+    "name": "Shopping Nord",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://shoppingnord.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "shopping-nord@kovac-management.at",
+    "securitytxt_url": "https://shoppingnord.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shoppingnord.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Shopping centre in Graz operated by EKZ Shopping Nord GmbH with Kovac Management. Security.txt lists a management mailbox; its policy link leads to a legal notices page, not a security policy. Reporting channel only; no testing authorization is stated.",
+      "id": "Pusat perbelanjaan di Graz yang dioperasikan EKZ Shopping Nord GmbH bersama Kovac Management. Security.txt mencantumkan kotak manajemen; tautan policy-nya menuju halaman pemberitahuan hukum, bukan kebijakan keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-sozialversicherung",
+    "name": "Österreichische Sozialversicherung",
+    "country_code": "AT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.sozialversicherung.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "reports-svcert@sozialversicherung.at",
+    "securitytxt_url": "https://www.sozialversicherung.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sozialversicherung.at",
+      "pensionsversicherung.at",
+      "pv.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian social insurance portal and carriers (including the health insurance fund and pension insurance) share one SV-CERT reporting mailbox in identical security.txt files; grouped as one entry. Reporting channel only; no testing authorization is stated.",
+      "id": "Portal dan lembaga asuransi sosial Austria (termasuk dana asuransi kesehatan dan asuransi pensiun) berbagi satu kotak pelaporan SV-CERT dalam security.txt identik; digrupkan sebagai satu entri. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-sozialversicherung-cert",
+    "name": "Sozialversicherung CERT",
+    "country_code": "AT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://auva.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "reports-svcert@sozialversicherung.at",
+    "securitytxt_url": "https://auva.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "auva.at",
+      "bvaeb.at",
+      "chipkarte.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sozialversicherung CERT publishes a security.txt reporting contact only; no testing authorization is stated. The same contact covers AUVA, BVAEB, and chipkarte.at.",
+      "id": "Sozialversicherung CERT hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan. Kontak yang sama mencakup AUVA, BVAEB, dan chipkarte.at."
+    }
+  },
+  {
     "id": "at-sparkasse-austria",
     "name": "Sparkasse Austria",
     "country_code": "AT",
@@ -412,6 +2732,83 @@
     "notes": {
       "en": "Sparkasse Austria responsible disclosure policy with explicit safe harbor assurance.",
       "id": "Kebijakan pengungkapan bertanggung jawab Sparkasse Austria dengan jaminan safe harbor eksplisit."
+    }
+  },
+  {
+    "id": "at-spusu",
+    "name": "spusu",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.spusu.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@massresponse.com",
+    "securitytxt_url": "https://www.spusu.at/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "spusu.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian mobile operator spusu. Security.txt lists the operator abuse mailbox at Mass Response as the contact. Reporting channel only; no testing authorization is stated.",
+      "id": "Operator seluler Austria spusu. Security.txt mencantumkan kotak abuse operator di Mass Response sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-stadt-hall-in-tirol",
+    "name": "Stadt Hall in Tirol",
+    "country_code": "AT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.hall-in-tirol.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "stadtamt@stadthall.at",
+    "securitytxt_url": "https://www.hall-in-tirol.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hall-in-tirol.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipality of Hall in Tirol with a security.txt contact at the city office. Reporting channel only; no authorization to test is stated.",
+      "id": "Kota Hall in Tirol dengan kontak security.txt di kantor kota. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -454,6 +2851,45 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "at-stoppt-die-rechten",
+    "name": "Stoppt die Rechten",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.stopptdierechten.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@stopptdierechten.at",
+    "securitytxt_url": "https://stopptdierechten.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stopptdierechten.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian antifascist documentation website. Security.txt lists only the webmaster mailbox. Reporting channel only; no testing authorization is stated.",
+      "id": "Situs dokumentasi antifasis Austria. Security.txt hanya mencantumkan kotak webmaster. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "at-studo",
     "name": "Studo",
     "country_code": "AT",
@@ -488,6 +2924,85 @@
     "notes": {
       "en": "Austrian student app maker with a security page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Pembuat aplikasi mahasiswa asal Austria dengan halaman keamanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "at-svs",
+    "name": "Sozialversicherung der Selbständigen (SVS)",
+    "country_code": "AT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.svs.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "reports-svcert@sozialversicherung.at",
+    "securitytxt_url": "https://www.svs.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "svs.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian social insurance institution for the self-employed; SV-CERT reporting contact in security.txt. Reporting contact only; no authorization for security testing is stated.",
+      "id": "Lembaga asuransi sosial Austria untuk pekerja mandiri; kontak pelaporan SV-CERT di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-treatsoft",
+    "name": "treatsoft",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.treatsoft.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@treatsoft.at",
+    "securitytxt_url": "https://www.treatsoft.at/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "treatsoft.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian practice software for therapists; support contact in security.txt. Reporting contact only; no authorization for security testing is stated.",
+      "id": "Perangkat lunak praktik Austria untuk terapis; kontak dukungan di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
     }
   },
   {
@@ -567,6 +3082,85 @@
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://www.tuwien.at/.well-known/security.txt",
     "source": "vdp-atlas"
+  },
+  {
+    "id": "at-universitaet-innsbruck",
+    "name": "Universität Innsbruck",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.uibk.ac.at/de/",
+    "policy_url": null,
+    "contact_url": "https://www.uibk.ac.at/de/zid/informationssicherheit/",
+    "contact_email": "informationsecurity@uibk.ac.at",
+    "securitytxt_url": "https://uibk.ac.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uibk.ac.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University information security contact in security.txt. Reporting contact only; no authorization for security testing is stated.",
+      "id": "Kontak keamanan informasi universitas di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-universitaet-salzburg",
+    "name": "Universität Salzburg",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.plus.ac.at/",
+    "policy_url": null,
+    "contact_url": "https://www.plus.ac.at/security",
+    "contact_email": null,
+    "securitytxt_url": "https://www.plus.ac.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "plus.ac.at",
+      "uni-salzburg.at"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt points to the university security contact page. Reporting contact only; no authorization for security testing is stated.",
+      "id": "security.txt menunjuk ke halaman kontak keamanan universitas. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    }
   },
   {
     "category": "university",
@@ -658,7 +3252,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "digitales.wien.gv.at"
+      "digitales.wien.gv.at",
+      "basemap.at",
+      "gesundheitsverbund.at"
     ],
     "channels": [
       "unknown"
@@ -680,6 +3276,202 @@
     "notes": {
       "en": "city CERT contact (PGP published); no policy text",
       "id": "kontak CERT kota (PGP diterbitkan); tanpa teks kebijakan"
+    }
+  },
+  {
+    "id": "at-vobs",
+    "name": "VOBS (Vorarlberger Bildungsservice)",
+    "country_code": "AT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://vobs.at/home",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@vobs.at",
+    "securitytxt_url": "https://vobs.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vobs.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vorarlberg education service; webmaster contact in security.txt. Reporting contact only; no authorization for security testing is stated.",
+      "id": "Layanan pendidikan Vorarlberg; kontak webmaster di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-volkspartei-niederoesterreich",
+    "name": "Volkspartei Niederösterreich",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vpnoe.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vp.direkt@vpnoe.at",
+    "securitytxt_url": "https://vpnoe.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vpnoe.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Lower Austria People's Party; office contact in security.txt. Reporting contact only; no authorization for security testing is stated.",
+      "id": "Partai Rakyat Austria Bawah; kontak kantor di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-wiener-stadtwerke",
+    "name": "Wiener Stadtwerke",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.wienerstadtwerke.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-security@wienerstadtwerke.at",
+    "securitytxt_url": "https://www.wienerstadtwerke.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wienerstadtwerke.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vienna municipal utility group; IT security contact in security.txt, linked policy URL is the privacy notice. Reporting contact only; no authorization for security testing is stated.",
+      "id": "Grup utilitas kota Wina; kontak keamanan TI di security.txt, URL kebijakan yang ditautkan adalah pemberitahuan privasi. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-wiener-staedtische",
+    "name": "Wiener Städtische Versicherung",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.wienerstaedtische.at/online-sicherheit/responsible-disclosure.html",
+    "policy_url": "https://www.wienerstaedtische.at/online-sicherheit/responsible-disclosure.html",
+    "contact_url": null,
+    "contact_email": "security2026@wienerstaedtische.at",
+    "securitytxt_url": "https://www.wienerstaedtische.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wienerstaedtische.at"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Wenn Sie nach bestem Wissen und Gewissen handeln, die in dieser Responsible-Disclosure-Richtlinie beschriebenen Grundsätze einhalten und ausschließlich in dem Umfang testen, der zur Identifikation und Dokumentation einer Schwachstelle erforderlich ist, beabsichtigen wir grundsätzlich keine rechtlichen Schritte gegen Sie aufgrund Ihrer Sicherheitsforschung.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy for reporting discovered vulnerabilities; automated or extensive testing is barred and no reward is offered. Reporting contact only; no authorization for security testing is stated.",
+      "id": "Kebijakan responsible disclosure untuk melaporkan kerentanan yang ditemukan; pengujian otomatis atau ekstensif dilarang dan tidak ada imbalan. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "at-wiiw",
+    "name": "Vienna Institute for International Economic Studies (wiiw)",
+    "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://wiiw.ac.at/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-security@wiiw.ac.at",
+    "securitytxt_url": "https://wiiw.ac.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wiiw.ac.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vienna economic research institute; IT security contact in security.txt. Reporting contact only; no authorization for security testing is stated.",
+      "id": "Institut riset ekonomi Wina; kontak keamanan TI di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
     }
   },
   {
