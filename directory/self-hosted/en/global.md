@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global.md)
 
-**764 active VDPs/bounties** · **62 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (738)](#companies--platforms-738) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (85)](#open-source--infrastructure-85)
+**831 active VDPs/bounties** · **202 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (921)](#companies--platforms-921) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (109)](#open-source--infrastructure-109)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -33,11 +33,12 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [European Central Bank](https://www.ecb.europa.eu/services/using-our-site/responsible-disclosure/html/index.en.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (738)
+## Companies & platforms (921)
 
 - [0DIN](https://0din.ai/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [123FormBuilder](https://security.123formbuilder.com) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
+- [1xBet](https://1xbet.fi/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [23andme](https://www.23andme.com/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [4chan](https://www.4chan.org/security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [84codes](https://www.84codes.com/security/)
@@ -50,6 +51,7 @@
 - [Across Protocol](https://docs.across.to/introduction/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [ActiveProspect](https://activeprospect.com/security/)
 - [Ada Health](https://ada.com/security-vulnerability-disclosure-policy/)
+- [Adevinta](https://adevinta.com/security-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [ADP](https://www.adp.com/about-adp/data-security/vulnerability-disclosure)
 - [Adyen](https://www.adyen.com/policies-and-disclaimer/responsible-disclosure)
@@ -61,9 +63,11 @@
 - [Alcatel Lucent](https://www.al-enterprise.com/en/support/security-advisories)
 - [Alibaba Security Response Center (ASRC)](https://asrc.alibaba.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [Aliter Technologies](https://www.aliter.com/vulnerability-disclosure-policy/)
+- [Alma Career](https://www.almacareer.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Amazon Web Services (AWS VDP)](https://aws.amazon.com/security/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Amp](https://ampcode.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [AOL](https://legal.aol.com/responsible-disclosure.html)
+- [APIs.io](https://apis.io/developer/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [APNIC](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Apple (Apple Security Bounty)](https://security.apple.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -82,6 +86,7 @@
 - [Auvik](https://www.auvik.com/vulnerability-disclosure-program/)
 - [Avast!](https://www.avast.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [AVG](https://www.avg.com/en-ww/security)
+- [Axoniq](https://www.axoniq.io/legal/responsible-disclosure-disclaimer) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Baidu Security Response Center (BSRC)](https://bsrc.baidu.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [Bambu Lab](https://bambulab.com/en/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Barco](https://www.barco.com/en/about-barco/legal/responsible-disclosure)
@@ -94,11 +99,15 @@
 - [Bitdefender](https://www.bitdefender.com/bitdefender_vulnerability_disclosure_program.html)
 - [Bitfinex](https://www.bitfinex.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [BitMEX](https://www.bitmex.com/app/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Black Box Timing](https://bbtiming.com/page/vulnerability-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Blackbaud](https://www.blackbaud.com/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Blackberry](https://www.blackberry.com/us/en/services/blackberry-product-security-incident-response)
+- [Bluefin](https://bluefin.io/reporting-security-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
+  - Platform is not available to United States residents
 - [bluesnap](https://www.bluesnap.com/legal/security-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Borealis](https://www.borealisgroup.com/legal/responsible-disclosure)
 - [Box](https://www.box.com/about-us/security/)
+- [Brainly](https://brainly.com/responsible-disclosure-program)
 - [Brandcast](https://support.timesites.com/en/articles/990526-security-disclosure)
 - [BringYour](https://bringyour.com/vdp) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Buddy](https://buddy.works/disclosure-policy)
@@ -124,6 +133,7 @@
 - [Cisco](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Citrix](https://www.citrix.com/about/trust-center/vulnerability-process.html)
 - [Classdojo](https://www.classdojo.com/securitydisclosureprogram/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [ClawSecure](https://www.clawsecure.ai/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [CleanShot](https://cleanshot.com/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Clerk](https://clerk.com/docs/guides/how-clerk-works/security/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [clever-cloud.com](https://www.clever.cloud/security/)
@@ -135,9 +145,13 @@
 - [Cloudbees](https://www.cloudbees.com/security-policy)
 - [CloudCannon](https://cloudcannon.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Cloudera](https://www.cloudera.com/contact-us/security.html)
+- [CloudFiles](https://www.cloudfiles.io/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Cloudron](https://www.cloudron.io/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
+  - Research only on your own self-hosted, isolated Cloudron installation; public demo instance testing is prohibited
 - [Cockroach Labs](https://www.cockroachlabs.com/security/responsible-disclosure-policy/)
 - [Code Climate](https://codeclimate.com/security)
 - [CodeChef](https://www.codechef.com/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [CodeMonster](https://codemonster.ai/security/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Coder](https://www.coder.com/security/policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [CodeRabbit](https://www.coderabbit.ai/vulnerability-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [CoderPad](https://coderpad.io/vulnerability-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
@@ -150,6 +164,7 @@
 - [Commerzbank](https://www.commerzbank.de/konzern/sec/security.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [conferencebadge.com](https://www.conferencebadge.com/security)
 - [ConnectWise](https://www.connectwise.com/company/trust/security/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Consensys](https://github.com/Consensys-Incorporated/.github/blob/main/SECURITY.md) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Contentful](https://www.contentful.com/security/)
 - [Contrast Security](https://www.contrastsecurity.com/disclosure-policy)
 - [Coupa](https://success.coupa.com/Trust/Security_Policies/02_Vulnerability_Reporting_Policy)
@@ -157,6 +172,7 @@
 - [cPanel](https://support.cpanel.net/hc/en-us/articles/1500003739801-cPanel-Security-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Craigslist](https://www.craigslist.org/contact?step=form&reqType=security)
 - [Cribl](https://cribl.io/vulnerability-disclosure-program/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Crowdcast](https://www.crowdcast.io/security-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Crowdin](https://support.crowdin.com/vulnerability-policy/)
 - [CrowdStrike](https://www.crowdstrike.com/en-us/report-a-security-bug/)
 - [crunchbase.com](https://www.crunchbase.com/.well-known/security-policy.html)
@@ -177,6 +193,7 @@
 - [DeskPro](https://www.deskpro.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Detectify](https://detectify.com/responsible-disclosure)
 - [Deutsche Telekom Bug Bounty](https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
+- [Devin](https://docs.devin.ai/desktop/security/reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Devo](https://www.devo.com/responsible-vulnerability-disclosure-program/)
 - [DHIS2](https://dhis2.org/trust/vulnerability-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [DiDi Chuxing](https://sec.didichuxing.com) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
@@ -201,10 +218,12 @@
 - [Duo](https://duo.com/support/security-and-reliability/security-response)
 - [eBay](https://pages.ebay.com/securitycenter/security_researchers.html)
 - [Efficy](https://www.apsis.com/bug-bounty) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Eightfold](https://eightfold.ai/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Einride](https://www.einride.tech/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Element](https://element.io/security/security-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Ellucian](https://www.ellucian.com/responsible-disclosure)
 - [elmah.io](https://docs.elmah.io/vulnerability-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
+- [EMCD](https://emcd.io/security-issues-response-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Emma](https://myemma.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [enjin.io](https://enjin.io/.well-known/security.txt)
 - [Entrust IDV (Onfido)](https://documentation.onfido.com/guide/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -215,12 +234,16 @@
 - [Eurid](https://eurid.eu/en/eurid-responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [European Broadcasting Union / EBU (Europe)](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Eventbrite](http://www.eventbrite.com/security/)
+- [Eventcube](https://www.eventcube.io/trust-security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Eventify](https://eventify.io/bug-bounty-and-responsible-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Evernote](https://evernote.com/security/report-issue)
+- [Evolving Edge](https://www.evolvingedge.ai/security/#disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Exception Security](https://exceptionsecurity.com/disclose/?p=exception-security)
 - [Expatistan](https://www.expatistan.com/security)
 - [F Secure](https://www.f-secure.com/en/support/vulnerability-reward-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [F5 Networks](https://support.f5.com/csp/article/K4602)
 - [Facebook](https://www.facebook.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Fastio](https://policies.fast.io/responsible-disclosure/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Fastly](https://www.fastly.com/security/report-security-issue) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Fastmail](https://www.fastmail.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Fireeye](https://support.trellix.com/s/article/KB95563)
@@ -231,11 +254,13 @@
 - [Flow](https://developers.flow.com/ecosystem/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Fluxer](https://fluxer.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Forage](https://www.theforage.com/security/disclosure)
+- [Foresight](https://www.foresight.ai/policy/disclosure-policy) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Forex Factory](https://www.forexfactory.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Fortiguard](https://www.fortiguard.com/psirt_policy)
 - [Foundation](https://foundation.xyz/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Foursquare](https://foursquare.com/about/security)
 - [Foxit](https://www.foxitsoftware.com/support/report-security-vulnerabilities.html)
+- [Foxy](https://www.foxy.io/security-contact) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Frappe / ERPNext](https://frappe.io/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Frax Finance](https://docs.frax.finance/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Freelancer](https://www.freelancer.com/about/security)
@@ -263,6 +288,7 @@
 - [Google](https://bughunters.google.com/about/rules/google-friends/google-and-alphabet-vulnerability-reward-program-vrp-rules) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Leaderboard" title="Leaderboard">
 - [Google (Bug Hunters / VRP)](https://bughunters.google.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Group Renault](https://group.renault.com/en/vulnerability-disclosure-policy/)
+- [GRVT](https://help.grvt.io/en/articles/12310634-grvt-bug-bounty-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [GSMA](https://www.gsma.com/security/gsma-coordinated-vulnerability-disclosure-programme/)
 - [H&M Group](https://www2.hm.com/security.txt)
 - [HackerRank](https://www.hackerrank.com/trust/security/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
@@ -275,6 +301,7 @@
 - [HiddenLayer](https://hiddenlayer.com/vulnerability-disclosure-policy/)
 - [HitBTC](https://hitbtc.com/bug-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Hiver](https://hiverhq.com/disclosure)
+- [Holland & Barrett](https://vdp.hollandandbarrett.com/)
 - [Home Assistant](https://www.home-assistant.io/security)
 - [Honeycomb.io](https://www.honeycomb.io/bugbountyprogram/)
 - [Hootsuite](https://hootsuite.com/security/response)
@@ -291,15 +318,22 @@
 - [IMDb](https://help.imdb.com/article/imdb/general-information/how-to-report-security-issues-and-vulnerabilities/G99J5YVB8SBBMJ73)
 - [Immich](https://github.com/immich-app/immich/security/advisories/new) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Imperva](https://www.imperva.com/legal/responsible-disclosure-policy/)
+- [Import.io](https://www.import.io/legal/reporting-security-findings) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Improvado](https://improvado.io/company-legal/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [incident.io](https://incident.io/legal/vulnerability-disclosure)
+- [IncidentFox](https://www.incidentfox.ai/vulnerability.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [IndyKite](https://www.indykite.ai/privacy-and-security/responsible-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Infisical](https://infisical.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Inflectra](https://www.inflectra.com/company/responsible-disclosure.aspx)
 - [infoblox](https://www.infoblox.com/company/legal/vulnerability-responsible-disclosure-policy/)
+- [InfoPeak](https://infopeak.io/en/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Infoplus Commerce](https://www.infopluscommerce.com/legal/responsible-disclosure-policy)
 - [InfStones](https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Insight Health](https://www.insighthealth.ai/security) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Instant Gaming](https://www.instant-gaming.com/en/docs/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Intel](https://www.intel.com/content/www/us/en/security-center/vulnerability-handling-guidelines.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Intermedia](https://www.intermedia.net/about-us/vulnerability-disclosure)
+- [IoTeX](https://github.com/iotexproject/security/blob/main/SECURITY.md) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [iPaidThat](https://ipaidthat.io/en/faq/safety/vulnerability-disclosure-program/)
 - [IronCore Labs](https://ironcorelabs.com/trust-center/responsible-disclosure-program)
 - [Issuu](https://issuu.com/responsible-disclosure)
@@ -318,8 +352,10 @@
 - [Karbon](https://karbonhq.com/security/vulnerability-disclosure)
 - [Kaseya](https://www.kaseya.com/legal/vulnerability-disclosure-policy/)
 - [Kaspersky](https://support.kaspersky.com/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Kavion](https://www.kavion.ai/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Kayak](https://www.kayak.co.in/security)
 - [KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)](https://kurds.global/legal/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Keenable](https://app.keenable.ai/security.md) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Keming Labs](https://keminglabs.com/security_disclosure/)
 - [Kinde](https://kinde.com/docs/important-information/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Kindo](https://www.kindo.ai/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
@@ -338,6 +374,7 @@
 - [Leap Event Technology](https://leapevent.tech/legal/rdp/)
 - [Leaseweb](https://www.leaseweb.com/security-certifications/responsible-disclosure)
 - [Ledger DonJon](https://donjon.ledger.com/bounty/)
+- [LedgerGuard](https://ledgerguard.io/security/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Leetcode](https://leetcode.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Lego](https://www.lego.com/en-nl/legal/notices-and-policies/responsible-disclosure-policy/)
 - [Lenovo (PSIRT Vulnerability Disclosure Policy)](https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
@@ -347,6 +384,7 @@
 - [LimeSurvey](https://bugs.limesurvey.org) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> (partial)
 - [LINE](https://bugbounty.linecorp.com/en/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Linear](https://linear.app/security/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Lioness](https://lioness.io/pages/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Lisk](https://lisk.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [LiveKit](https://livekit.com/security/policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -381,6 +419,7 @@
 - [Mention Me](https://mention-me.com/vulnerability-disclosure)
 - [Meta (Meta Bug Bounty)](https://bugbounty.meta.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Micro Focus](https://www.microfocus.com/support-and-services/report-security/)
+- [Microlink](https://microlink.io/security#responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Microsoft (MSRC Bounty)](https://www.microsoft.com/en-us/msrc/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [MicroStrategy](https://share.microstrategy.com/filedrop/vulnerabilityreporting) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [MIDAS](https://security.midas.network/reporting)
@@ -388,6 +427,8 @@
 - [Mindbody](https://www.mindbodyonline.com/company/security/responsible-disclosure)
 - [Mine](https://docs.mineos.ai/knowledge/reporting-vulnerability)
 - [Mintlify](https://www.mintlify.com/security/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [mod.io](https://mod.io/bugbounty) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
+  - Test only on test.mod.io with accounts, games and content you created; no automated scanning without written approval.
 - [Mollie](https://www.mollie.com/en/responsible-disclosure)
 - [Monarx](https://monarx.zendesk.com/hc/en-us/articles/360040111711-Responsible-Disclosure)
 - [MongoDB](https://www.mongodb.com/security)
@@ -401,6 +442,7 @@
 - [NBX](https://nbxsupport.zendesk.com/hc/en-us/articles/360044264592-NBX-Responsible-Disclosure-Policy)
 - [Nelko](https://nelko.com/pages/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Neo4j](https://neo4j.com/trust-center/responsible-disclosure/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Neogenic](https://neogenic.ai/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Netguru](https://www.netguru.com/report-a-vulnerability) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [Netskope](https://www.netskope.com/vulnerability-disclosure-policy)
 - [Nexthink](https://www.nexthink.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
@@ -409,6 +451,8 @@
 - [Nitro](https://www.gonitro.com/nps/security/updates)
 - [Nokia](https://www.nokia.com/responsible-disclosure/)
 - [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Northern.tech](https://northern.tech/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [NORVATO](https://norvato.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Novocure](https://www.novocure.com/novocure-vulnerability-disclosure-process/)
 - [NOWPayments](https://nowpayments.io/help/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -451,8 +495,10 @@
 - [Particle](https://www.particle.io/legal/responsible-disclosure/)
 - [patchstack.com](https://patchstack.com/vulnerability-disclosure-policy)
 - [Payhawk](https://payhawk.com/security/disclosure)
+- [PayU](https://corporate.payu.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Pega](https://www.pega.com/responsible-disclosure-policy)
 - [People.ai](https://people.ai/security/reporting/)
+- [Persistent Compute](https://persistentcompute.ai/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Pexip](https://www.pexip.com/vulnerability-disclosure)
 - [Picky Assist](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Pine AI](https://www.19pine.ai/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
@@ -465,14 +511,18 @@
 - [Pokee AI](https://pokee.ai/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Poki](https://poki.com/en/c/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Polestar](https://www.polestar.com/global/vulnerability-disclosure/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Polymail](https://help.polymail.io/help/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Porkbun](https://porkbun.com/products/bug_bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Postman](https://www.postman.com/security/vulnerability-reporting/)
 - [Postmark](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 - [PowerSchool](https://www.powerschool.com/security/responsible-disclosure-program/)
+- [Praesidia](https://praesidia.ai/security/vulnerability-disclosure)
 - [Precisely](https://support.precisely.com/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Prezi](https://bugbounty.prezi.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Primer](https://primer.io/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Printful](https://developers.printful.com/docs/#tag/Other-resources/Bug-reporting)
 - [Privacy.com](https://www.privacy.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Pro5](https://www.pro5.ai/pro5-vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Procter & Gamble (P&G)](https://vdp.pg.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Productboard](https://www.productboard.com/product/security/#application-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Profound](https://www.tryprofound.com/vulnerability-reporting) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
@@ -494,12 +544,14 @@
 - [Qantas Group VDP](https://www.qantas.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [QNAP](https://www.qnap.com/en/security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Qoria](https://www.qoria.com/vulnerability-disclosure-policy)
+- [Qt Group](https://www.qt.io/terms-conditions/coordinated-vulnerability-disclosure-policy-2026-09) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> (partial)
 - [Qualtrics](https://www.qualtrics.com/platform/security/vulnerability-disclosure/)
 - [Qualys](https://www.qualys.com/docs/responsible-disclosure-policy.pdf)
 - [QuantStamp](https://quantstamp.com/legal/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Quest](https://support.quest.com/contact-us/report-security-vulnerability)
 - [Rackspace](http://www.rackspace.com/information/legal/rsdp)
 - [Radiometer](https://www.radiometer.com/en/about-radiometer/legal/coordinated-vulnerability-disclosure)
+- [Raider.IO](https://raiderio.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Rainfocus](https://www.rainfocus.com/vulnerability-disclosure)
 - [Range](https://www.range.co/security/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Range Security](https://docs.range.org/resources/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
@@ -580,9 +632,12 @@
 - [SiteGround](https://www.siteground.com/term/92.htm)
 - [Sketch](https://www.sketch.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Skuid](https://www.nintex.com/legal/skuid-security-overview/)
+- [Smackdab](https://smackdab.com/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Smartling](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [SmartMemory](https://www.smartmemory.ai/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Smokescreen](https://www.smokescreen.io/responsible-disclosure-policy/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [SnapDeploy](https://snapdeploy.dev/blog/bug-bounty-rewards-report-issues) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Snowplow](https://snowplow.io/vulnerability-disclosure-program) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Snyk](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Sociality](https://sociality.io/security/#responsible-disclosure)
 - [Socket](https://socket.dev/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -592,6 +647,7 @@
 - [Sonatype](http://www.sonatype.com/contact/report-a-security-issue)
 - [Speakeasy](https://www.speakeasy.com/legal/security-policy)
 - [Spendesk](https://www.spendesk.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [SpicyChat](https://docs.spicychat.ai/security-and-vulnerability-reporting) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Splashtop](https://www.splashtop.com/responsible-disclosure)
 - [Splitwise](https://blog.splitwise.com/about/responsible-disclosure-special-thanks/)
 - [Splunk](https://www.splunk.com/en_us/product-security.html)
@@ -603,6 +659,7 @@
 - [Stormrake](https://www.stormrake.com/offering/stormrake-bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Stremio](https://www.stremio.com/security-policy.txt)
 - [Stripe](https://docs.stripe.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Subimage](https://www.subimage.io/trust/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Substack](https://substack.com/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [SugarCRM](https://support.sugarcrm.com/Resources/Security/Bug_Bounty_Program/)
 - [support.code42.com](https://www.code42.com/legal/responsible-disclosure/)
@@ -614,6 +671,7 @@
 - [szns](https://docs.szns.io/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [T-Mobile US Bug Bounty](https://www.t-mobile.com/privacy-center/education/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [Tailscale](https://tailscale.com/security)
+- [Takt](https://www.takt.io/legal/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Tapatalk](https://tapatalk.com/security.php)
 - [Tarsnap](https://www.tarsnap.com/bugbounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [TCL Security Response Center](https://src.tcl.com/)
@@ -634,6 +692,7 @@
 - [Tidelift](https://tidelift.com/docs/security)
 - [Tidio](https://www.tidio.com/security-policy/)
 - [Tiger Data](https://www.tigerdata.com/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Tightknit](https://tightknit.ai/legal/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Tinder](https://www.gotinder.com/security)
 - [Tiqets](https://www.tiqets.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [TMG Security](https://tmgsec.com/bug-bounty/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -642,6 +701,8 @@
 - [TopDesk](https://www.topdesk.com/us/responsible-disclosure/)
 - [TopX](https://topx.one/security/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [TradingView](https://www.tradingview.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Transglot](https://transglot.ai/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit">
+- [Transjt](https://transjt.ai/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Transloadit](https://transloadit.com/security/)
 - [Traveloka VDP](https://www.traveloka.com/en-en/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Trend Micro](https://success.trendmicro.com/vulnerability-response)
@@ -671,10 +732,15 @@
 - [Ushahidi](https://www.ushahidi.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - Do not search for vulnerabilities on ushahidi.com or other Ushahidi properties; test your own installed copy or arrange staging-server access with Ushahidi first
 - [UXCam](https://uxcam.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Vacation Tracker](https://vacationtracker.io/vulnerability-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Vade](https://www.vadesecure.com/en/disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
+- [validateemail.io](https://validateemail.io/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Vals AI](https://www.vals.ai/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Vanta](https://www.vanta.com/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
+- [Veesion](https://veesion.io/en/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Veracode](https://www.veracode.com/legal-privacy/responsible-disclosure-policy)
 - [Veriff](https://www.veriff.com/responsible-disclosure)
+- [vikingQA](https://vikingqa.io/security/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Virtru](https://www.virtru.com/responsible-disclosure/)
 - [Visa Vulnerability Disclosure Program](https://www.visa.com/en-us/company/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Visier](https://trust.visier.com/responsible-disclosure/)
@@ -694,6 +760,7 @@
 - [Walmart](https://corporate.walmart.com/article/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Wandera](https://www.wandera.com/responsible-disclosure/)
 - [WeKan](https://github.com/wekan/wekan/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="CVE credit" title="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Whalebone](https://www.whalebone.io/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [WhatRuns](https://www.whatruns.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Whirlpool](https://www.whirlpool.com/productsecurity.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [WHO](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -707,6 +774,7 @@
 - [WorkOS](https://workos.com/security/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [WorkoutGen](https://workoutgen.app/security/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Worldline](https://worldline.com/en/home/responsible-disclosure-program.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Xolo](https://www.xolo.io/.well-known/disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Xoxoday](https://www.empuls.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Yandex](https://yandex.com/bugbounty/report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Yellow.ai](https://yellow.ai/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
@@ -723,58 +791,177 @@
 - [Zscaler](https://www.zscaler.com/company/vulnerability-disclosure-program)
 - [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Zynga](https://www.zynga.com/security/whitehats/)
-### Passive reporting channels (53)
+### Passive reporting channels (171)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [addy.io](https://addy.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Aimo Park](https://www.aimopark.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Airtel Africa (pan-African)](https://www.airtel.co.tz/tz/personal/online-safety) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [amazee.io](https://www.amazee.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Amazon](https://www.amazon.com/gp/help/customer/display.html?nodeId=201182150) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Ancestry](https://www.ancestry.com/c/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Appetize.io](https://appetize.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [AppMaster](https://appmaster.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [ArcBlock](https://www.arcblock.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Arcjet](https://docs.arcjet.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Arrival](https://arrival.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [ASML](https://asml.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [AUREXARA AI](https://www.aurexara.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [AuthorityTech](https://authoritytech.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Automedha](https://automedha.ai/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Back Market](https://www.backmarket.be/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Barclays](https://www.barclays.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [BDO](https://www.bdo.cz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Beancount.io](https://beancount.io/security#report-a-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Bitrix24](https://www.bitrix24.fr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [BlazePhoenix](https://blazephoenix.xyz/bounty) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
+- [Boehringer Ingelheim](https://www.boehringer-ingelheim.com/es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [BookStack](https://codeberg.org/bookstack/bookstack/releases) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [Brimble](https://www.brimble.io/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [BuildPulse](https://buildpulse.io/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [BuzzFeed](https://www.huffpost.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Calculatio](https://calculat.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Cexplorer](https://cexplorer.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Checkly](https://www.checklyhq.com/security-response/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [Cheffelo](https://www.linasmatkasse.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Cimpress](https://cimpress.com/privacy-security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Codecov](https://about.codecov.io/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [CodeWeavers](https://www.codeweavers.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [CoinLaw](https://coinlaw.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Common Room](https://www.commonroom.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Conduktor](https://www.conduktor.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Confluent](https://www.confluent.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Convex](https://www.convex.dev/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [crewkit](https://crewkit.io/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Cursor](https://cursor.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Curve Finance](https://www.curve.finance/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Cyfrin](https://www.cyfrin.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [DENSO WAVE](https://www.denso-wave.com/en/psirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Deps](https://www.deps.co/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [DesignCrowd](https://www.designcrowd.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Dyspatch](https://dyspatch.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Easyfairs](https://www.evenementenhal.nl/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [ElevenLabs](https://elevenlabs.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial) (passive)
+- [Emisora.org.es](https://emisora.org.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Entire](https://entire.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Epassi](https://www.epassi.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Epic Systems](https://www.epic.com/epic/page/reporting-potential-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Equans](https://www.equans.com/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [Equinor CSIRT](https://www.equinor.com/about-us/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> (passive)
+- [EssilorLuxottica](https://www.synoptik.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Euromaster](https://www.euromaster-neumaticos.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Expedia Group](https://www.expedia.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Expedia Group](https://www.expedia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [F5](https://www.f5.com/support/report-a-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Figment](https://figment.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Filestage](https://filestage.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [flatexDEGIRO](https://flatexdegiro.com/English/vulnerability-disclosure/default.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [FusionAuth](https://fusionauth.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Getty Images](https://www.gettyimages.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [GoLinks](https://golinks.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
+- [Graphite](https://graphite.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Hackaday.io](https://hackaday.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Hayden James](https://haydenjames.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [HeadSpin](https://www.headspin.io/cvd-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Heidelberg Materials](https://www.heidelbergmaterials.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Hetzner](https://www.hetzner.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Hitachi](https://www.hitachi.com/en/hirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [HP](https://support.hp.com/us-en/document/c06144280) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [HSBC](https://www.hsbc.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [IMPT](https://impt.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Infineon PSIRT](https://infineon.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Infinitas Learning](https://www.infinitaslearning.com/security-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Infodeck](https://www.infodeck.io/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Input Output](https://www.iog.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Intelligence X](https://intelx.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Intruder](https://www.intruder.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [IONOS](https://www.ionos.com/it-security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
+- [IPinfo](https://ipinfo.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [iVerify](https://www.iverify.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Juicer.io](https://www.juicer.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Kestra](https://kestra.io/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Kia](https://kia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [L'Oréal](https://www.lorealparis.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Legrand](https://www.legrand.com/cybersecurity/en/cvd-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
+- [LTK](https://www.shopltk.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Maersk](https://www.maersk.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Membership.io](https://membership.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [MetaMask](https://metamask.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Metana](https://metana.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Michael Page](https://www.michaelpage.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Michelin](https://www.michelin.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
+- [Minter.io](https://minter.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Mitsubishi Electric PSIRT](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [MoneyKit](https://moneykit.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Morasel](https://morasel.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Morgan Stanley](https://www.morganstanley.com/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Motatos](https://www.matsmart.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [MSV](https://www.msv.com/privacy-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [MultiHub](https://www.multihub.io/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Naitra](https://naitra.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [NashOS](https://nashos.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Neodyme](https://neodyme.io/en/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Netcore](https://netcore.ai/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [NetRisk](https://www.netrisk.io/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
+  - Written authorization from the security contact is required before deliberate security testing.
+- [NewReleases](https://newreleases.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Normative](https://normative.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Occludra](https://occludra.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Orange CERT-CC (pan-African)](https://www.orange.com/en/cert-orange) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Orbit CRM](https://useorbitcrm.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [OutSystems](https://outsystems.com/security/report-a-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Paessler](https://www.paessler.com/trust-center#Vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Pastes](https://pastes.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Patch](https://www.patch.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Pfizer](https://www.pfizer.com/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Pixartprinting](https://www.pixartprinting.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [ProofCore](https://proofcore.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [ProxyEmpire](https://proxyempire.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Pulumi](https://www.pulumi.com/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Puzzle](https://puzzle.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [RegWatch](https://www.regwatch.io/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Relume](https://www.relume.ai/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Rize](https://rize.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Runpod](https://trust.runpod.io) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Sage](https://www.sage.com/en-gb/trust-security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Saint-Gobain](https://www.optimera.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Savee](https://savee.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [SentinelOne](https://www.sentinelone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Seqera](https://seqera.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [ShieldFive](https://shieldfive.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [Singapore Airlines](https://www.singaporeair.com/feedback-form/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial) (passive)
+- [SkyGlass](https://skyglass.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Slides](https://slides.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Social Champ](https://www.socialchamp.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Société Générale](https://vdp.societegenerale.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [SOCRadar](https://socradar.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
+- [Somfy Group](https://vdp.somfy-group.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Stobox](https://www.stobox.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [StoreRocket](https://storerocket.io/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Sunweb Group](https://www.sunweb.be/nl) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [SuperSaaS](https://www.supersaas.com/info/disclosure_policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Tactiq](https://tactiq.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [Telcoin](https://telco.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Tessl](https://tessl.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Tibly](https://tibly.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [TIDAL](https://tidal.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Tidal Cyber](https://www.tidalcyber.com/vulnerability-reporting-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [TinaCMS](https://tina.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Tomba](https://tomba.io/security-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Too Good To Go](https://www.toogoodtogo.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [TotalEnergies CERT](https://vdp.totalenergies.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> (passive)
+- [Transcend](https://transcend.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Treatwell](https://www.treatwell.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Veolia](https://www.veolia.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Verance](https://www.verance.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Verizon](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [VistaPrint](https://www.vistaprint.be/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [voibly.app](https://voibly.app/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (passive)
 - [Volkswagen Group](https://www.volkswagen-group.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Volvo](https://www.volvocars.com/intl/l/legal/vulnerability-reporting/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
@@ -789,7 +976,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [UWI Cave Hill (Caribbean)](https://www.cavehill.uwi.edu/cits/information-security/home/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Open-source & infrastructure (85)
+## Open-source & infrastructure (109)
 
 - [3GPP](https://www.3gpp.org/delegates-corner/coordinated-vulnerability-disclosure)
 - [Aircrack-ng](https://aircrack-ng.org/security.html)
@@ -827,6 +1014,7 @@
 - [Kusama](https://w3f.github.io/polkadot-wiki-mkdocs/kusama/kusama-bug-bounty/)
 - [Leantime.io](https://leantime.io/responsible-disclosure-policy/)
 - [Lichess](https://lichess.org/contact#help-security)
+- [LinuxServer.io](https://github.com/linuxserver/.github/blob/main/SECURITY.md) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [MariaDB](https://mariadb.com/security)
 - [Matrix.org Foundation](https://matrix.org/security-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Mattermost](https://mattermost.com/company/responsible-disclosure/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
@@ -844,6 +1032,7 @@
 - [OpenSSL](https://www.openssl.org/community/#securityreports) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [OpenStack](https://security.openstack.org/#how-to-report-security-issues-to-openstack)
 - [Perl](http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [PhishDestroy](https://phishdestroy.io/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [PHP](https://bugs.php.net/report.php?bug_type=Security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [phpMyAdmin](https://www.phpmyadmin.net/security/)
 - [Piwik](http://piwik.org/security/)
@@ -869,18 +1058,40 @@
 - [Xen Project](https://www.xenproject.org/security-policy.html)
 - [Zilliqa](https://www.zilliqa.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Zimbra](https://wiki.zimbra.com/wiki/Zimbra_Responsible_Disclosure_Policy)
-### Passive reporting channels (7)
+### Passive reporting channels (29)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [Andrew Nesbitt](https://nesbitt.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Appwrite](https://github.com/appwrite/appwrite/security/policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [CLA assistant](https://cla-assistant.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [crates.io](https://crates.io/policies/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [deSEC](https://desec.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Eclipse Vert.x](https://vertx.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [etcd](https://github.com/etcd-io/etcd/blob/main/security/README.md) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Fiber](https://gofiber.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Flux](https://github.com/fluxcd/.github/blob/main/SECURITY.md) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [foojay.io](https://foojay.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Globalping](https://globalping.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [GNOME](https://security.gnome.org/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [KDE](https://kde.org/info/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Kirby CMS](https://getkirby.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [Kubernetes](https://github.com/kubernetes/website/blob/main/SECURITY.md) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Laravel.io](https://github.com/laravelio/laravel.io/security/policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Liferay](https://www.liferay.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [LLM Gateway](https://github.com/theopenco/llmgateway/blob/main/SECURITY.md) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Model Context Protocol](https://modelcontextprotocol.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Moodle](https://docs.moodle.org/dev/Moodle_security_procedures) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [NetBSD](https://www.netbsd.org/support/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [PostgreSQL](https://www.postgresql.org/support/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [Prisma](https://github.com/prisma/orm/security/policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [Project Reactor](https://projectreactor.io/security-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [sitespeed.io](https://www.sitespeed.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Spring](https://spring.io/security-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Tabler](https://tabler.io/admin-template) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Traefik](https://doc.traefik.io/traefik/contributing/submitting-security-issues/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Wagtail](https://github.com/wagtail/wagtail/security/policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/global.json`](../../../data/self-hosted/global.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

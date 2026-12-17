@@ -439,6 +439,44 @@
     }
   },
   {
+    "id": "sa-rekaz",
+    "name": "Rekaz",
+    "country_code": "SA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://rekaz.io/home/en/vulnerability-disclosure/",
+    "policy_url": "https://rekaz.io/home/en/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@rekaz.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rekaz.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Rekaz is a Saudi service-business platform. Its disclosure page provides a reporting channel only and does not grant authorization to access or test any system.",
+      "id": "Rekaz adalah platform bisnis jasa Arab Saudi. Halaman pengungkapannya hanya menyediakan kanal pelaporan dan tidak memberi otorisasi untuk mengakses atau menguji sistem apa pun."
+    }
+  },
+  {
     "id": "sa-rewhats",
     "name": "ReWhats",
     "country_code": "SA",

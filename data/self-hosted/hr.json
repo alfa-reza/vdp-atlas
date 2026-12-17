@@ -1,5 +1,42 @@
 [
   {
+    "id": "hr-aprovex",
+    "name": "APROVEX",
+    "country_code": "HR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.aprovex.ai/responsible-disclosure/",
+    "policy_url": "https://www.aprovex.ai/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@aprovex.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aprovex.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Norvexis does not intend to initiate legal action against a researcher for good-faith security research that is conducted strictly within this policy",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Norvexis Technologies d.o.o. of Rijeka, Croatia runs this responsible disclosure policy for APROVEX web properties; no bug bounty or payment entitlement.",
+      "id": "Norvexis Technologies d.o.o. dari Rijeka, Kroasia menjalankan kebijakan responsible disclosure ini untuk properti web APROVEX; tanpa bug bounty atau hak pembayaran."
+    }
+  },
+  {
     "id": "hr-infobip",
     "name": "Infobip",
     "country_code": "HR",
