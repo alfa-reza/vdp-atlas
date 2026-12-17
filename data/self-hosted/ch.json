@@ -564,7 +564,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bauhaus.ch"
+      "bauhaus.ch",
+      "bauhaus.at"
     ],
     "channels": [
       "email",
