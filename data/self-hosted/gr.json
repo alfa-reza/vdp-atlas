@@ -39,6 +39,123 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "gr-bestprice",
+    "name": "BestPrice.gr",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bestprice.gr/",
+    "policy_url": null,
+    "contact_url": "https://www.bestprice.gr/contact",
+    "contact_email": null,
+    "securitytxt_url": "https://www.bestprice.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bestprice.gr"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "gr-epikaira",
+    "name": "Epikaira",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.epikaira.gr/",
+    "policy_url": null,
+    "contact_url": "https://epikaira.gr",
+    "contact_email": null,
+    "securitytxt_url": "https://epikaira.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "epikaira.gr"
+    ],
+    "channels": [
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact points to the site homepage; no testing authorization stated, reporting only.",
+      "id": "Kontak security.txt mengarah ke homepage situs; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    }
+  },
+  {
+    "id": "gr-galinos",
+    "name": "Galinos",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.galinos.gr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "gnikolaidis@ergobyte.gr",
+    "securitytxt_url": "https://www.galinos.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "galinos.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR",
+      "EL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "gr-grnet-cert-cert-gr",
     "name": "GRNET CERT (CERT-GR)",
     "country_code": "GR",
@@ -76,6 +193,84 @@
       "id": "CERT nasional untuk jaringan riset dan pendidikan Yunani (GRNET). Halaman pelaporan insiden publik dengan kontak email cert@grnet.gr dan sidik jari kunci PGP AB282D0F01688D2938E5470AEF9BCF8F79CD0710. Tidak ada pernyataan safe harbor di halaman tersebut."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "gr-masoutis",
+    "name": "Masoutis",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://masoutis.gr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@masoutis.gr",
+    "securitytxt_url": "https://masoutis.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "masoutis.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "EL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a security contact email only (its expiry date has passed but the file is still served); no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan email kontak keamanan (tanggal kedaluwarsanya sudah lewat tetapi berkasnya masih disajikan); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "gr-metakomiseis-24",
+    "name": "Metakomiseis 24",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://metakomiseis24.gr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "nikolastocila@gmail.com",
+    "securitytxt_url": "https://metakomiseis24.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "metakomiseis24.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a contact email only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan email kontak; tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "gr-municipality-of-athens",
@@ -155,6 +350,207 @@
     }
   },
   {
+    "id": "gr-opeka",
+    "name": "OPEKA (ΟΠΕΚΑ)",
+    "country_code": "GR",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://opeka.gov.gr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ope6753@opeka.gr",
+    "securitytxt_url": "https://opeka.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "opeka.gr",
+      "opeka.gov.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Greek national welfare benefits organization. Security contact published via security.txt only; no testing authorization is stated, report findings only.",
+      "id": "Organisasi tunjangan kesejahteraan nasional Yunani. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    }
+  },
+  {
+    "id": "gr-phantec",
+    "name": "PhanTec",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://phantec.gr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "phantec@phantec.gr",
+    "securitytxt_url": "https://phantec.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "phantec.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PhanTec Aircraft Solutions; site under maintenance when checked. Security contact published via security.txt only; no testing authorization is stated, report findings only.",
+      "id": "PhanTec Aircraft Solutions; situs dalam pemeliharaan saat dicek. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    }
+  },
+  {
+    "id": "gr-secnews",
+    "name": "SecNews.gr",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://report.secnews.gr",
+    "policy_url": "https://report.secnews.gr",
+    "contact_url": "https://report.secnews.gr",
+    "contact_email": "contact@secnews.gr",
+    "securitytxt_url": "https://www.secnews.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "secnews.gr"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Anonymous incident and vulnerability reporting portal; no testing authorization is stated.",
+      "id": "Portal pelaporan insiden dan kerentanan anonim; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "gr-skywalker",
+    "name": "Skywalker.gr",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://skywalker.gr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@skywalker.gr",
+    "securitytxt_url": "https://skywalker.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skywalker.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published via security.txt only; no testing authorization is stated, report findings only.",
+      "id": "Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    }
+  },
+  {
+    "id": "gr-ticket-services",
+    "name": "Ticket Services",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ticketservices.gr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@ticketservices.gr",
+    "securitytxt_url": "https://ticketservices.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ticketservices.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary rewards for unsolicited or low-impact reports.",
+      "id": "Tidak ada hadiah uang untuk laporan yang tidak diminta atau berdampak rendah."
+    },
+    "languages": [
+      "EN",
+      "EL"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Do not run any tests against the infrastructure without prior permission.",
+      "id": "Jangan menjalankan pengujian apa pun terhadap infrastruktur tanpa izin sebelumnya."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel via security.txt; testing without prior permission is not authorized.",
+      "id": "Saluran laporan pasif melalui security.txt; pengujian tanpa izin sebelumnya tidak diizinkan."
+    }
+  },
+  {
     "id": "gr-viva-com",
     "name": "Viva.com",
     "country_code": "GR",
@@ -190,5 +586,44 @@
       "id": "Perusahaan teknologi pembayaran Yunani (Athena). Program Responsible Vulnerability Disclosure dengan formulir pengiriman di halaman tersebut. Kebijakan meminta peneliti bertindak dengan itikad baik, meminta waktu 60-90 hari sebelum pengungkapan publik, dan menyatakan viva.com tidak akan menuntut atas laporan yang dikirim. Tidak disebutkan adanya hadiah."
     },
     "program_type": "active"
+  },
+  {
+    "id": "gr-xiaomi-miui",
+    "name": "Xiaomi-MIUI.gr",
+    "country_code": "GR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://xiaomi-miui.gr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@xiaomi-miui.gr",
+    "securitytxt_url": "https://xiaomi-miui.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "xiaomi-miui.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting contact via security.txt, which had expired in the evidence; no testing authorization stated.",
+      "id": "Kontak laporan pasif melalui security.txt, yang sudah kedaluwarsa dalam bukti; tidak ada izin pengujian yang dinyatakan."
+    }
   }
 ]
