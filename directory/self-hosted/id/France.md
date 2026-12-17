@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/France.md)
 
-**16 VDP & bounty aktif** · **90 kontak pelaporan pasif** · [Pemerintah pusat (13)](#pemerintah-pusat-13) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (59)](#perusahaan--platform-59) · [Universitas & institusi (13)](#universitas--institusi-13)
+**16 VDP & bounty aktif** · **91 kontak pelaporan pasif** · [Pemerintah pusat (13)](#pemerintah-pusat-13) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (60)](#perusahaan--platform-60) · [Universitas & institusi (13)](#universitas--institusi-13)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -71,7 +71,7 @@
 - [Ville de Bourges](https://www.ville-bourges.fr/site/securite-informatique?accessibilite=0) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Ville de Marseille](https://www.marseille.fr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
 - [Ville de Villejuif](https://www.villejuif.fr/accueil) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (59)
+## Perusahaan & platform (60)
 
 - [Aegirex](https://www.aegirex.eu/en-gb/securite) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [alwaysdata](https://help.alwaysdata.com/en/security/bug-bounty/)
@@ -83,7 +83,7 @@
 - [La Fabrique de la Cite](https://www.vinci.com/publi/vinci/cert/index-en.html)
 - [OUTSCALE](https://en.outscale.com/reporting-vulnerabilities/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Pathé](https://www.pathe.com/wp-content/uploads/2023/12/Pathe-Politique-CVD.1.2.EN_.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
-### Kontak pelaporan pasif (49)
+### Kontak pelaporan pasif (50)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -132,6 +132,7 @@
 - [Orange France](https://www.orange.fr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Radio France](https://www.radiofrance.fr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Registre numérique (Publilegal)](https://registre-numerique.fr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Selectra](https://selectra.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [SFR](https://www.sfr.fr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Silae](https://www.silae.fr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Slate.fr](https://www.slate.fr/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
