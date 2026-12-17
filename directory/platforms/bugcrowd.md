@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **516 public programs** synced from Bugcrowd (last synced `2026-12-16`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **516 public programs** synced from Bugcrowd (last synced `2026-12-17`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -332,7 +332,7 @@
 - [Navan](https://bugcrowd.com/engagements/navan) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Navarambh](https://bugcrowd.com/engagements/navarambh) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NBN Co Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nbn-vdp)
-- [Nemetschek](https://bugcrowd.com/engagements/nemetschek) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Nemetschek Bulgaria](https://bugcrowd.com/engagements/nemetschek) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NEOGOV Public Assets](https://bugcrowd.com/engagements/neohrms) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [New Balance VDP](https://bugcrowd.com/engagements/newbalance-vdppro)
 - [New Blue Website (NBW) - VWFS Bug Bounty Program](https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">

@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **192 public programs** synced from HackenProof (last synced `2026-12-15`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **191 public programs** synced from HackenProof (last synced `2026-12-17`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -69,7 +69,6 @@
 - [Bucket Protocol Smart Contracts](https://hackenproof.com/programs/bucket-protocol-smart-contracts) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-c"></a>
 
-- [Calyx Smart Contract](https://hackenproof.com/programs/calyx-smart-contract) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Celestia](https://hackenproof.com/programs/celestia) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Cetus Smart Contracts](https://hackenproof.com/programs/cetus-smart-contracts) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Cetus Web](https://hackenproof.com/programs/cetus-web) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -161,7 +160,7 @@
 - [NEAR Intents: Bridges](https://hackenproof.com/programs/near-intents-bridges) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NEAR Intents: SDK](https://hackenproof.com/programs/near-intents-sdk) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NEAR Intents: Smart Contracts](https://hackenproof.com/programs/near-intents-smart-contracts) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [NEAR Protocol](https://hackenproof.com/programs/near-protocol) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [NEAR Protocol](https://hackenproof.com/programs/near-protocol) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [NEAR Smart Contracts](https://hackenproof.com/programs/near-smart-contracts-1) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NEAR Web](https://hackenproof.com/programs/near-web) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NiceHash Mining platform](https://hackenproof.com/programs/nicehash-mining-platform) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
