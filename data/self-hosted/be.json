@@ -3067,7 +3067,10 @@
       "discretionary"
     ],
     "reward": "discretionary",
-    "reward_details": "Websites EUR 50-500; applications, portals and APIs EUR 100-1,000; infrastructure and servers EUR 100-5,000, at Vanbreda discretion, generally for the first reporter.",
+    "reward_details": {
+      "en": "Websites EUR 50-500; applications, portals and APIs EUR 100-1,000; infrastructure and servers EUR 100-5,000, at Vanbreda discretion, generally for the first reporter.",
+      "id": "Website EUR 50-500; aplikasi, portal dan API EUR 100-1.000; infrastruktur dan server EUR 100-5.000, atas diskresi Vanbreda, umumnya untuk pelapor pertama."
+    },
     "languages": [
       "EN",
       "NL"
