@@ -3463,7 +3463,8 @@
     "domains": [
       "huffingtonpost.in",
       "huffpost.com",
-      "buzzfeed.com"
+      "buzzfeed.com",
+      "huffingtonpost.jp"
     ],
     "channels": [
       "portal",
@@ -12169,7 +12170,8 @@
     "hall_of_fame_url": null,
     "domains": [
       "intel.in",
-      "intel.com"
+      "intel.com",
+      "intel.ru"
     ],
     "channels": [
       "email",
