@@ -1091,6 +1091,43 @@
     }
   },
   {
+    "id": "it-retano",
+    "name": "Retano",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://retano.ai/coordinated-vulnerability-disclosure-policy/",
+    "policy_url": "https://retano.ai/coordinated-vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@retano.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "retano.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and within the terms of this policy, Retano will not initiate legal proceedings against you and regards such research as authorised.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope is the Retano Shelfplan product within its support period; coordinated disclosure target is 90 days and no compensation is offered.",
+      "id": "Cakupannya produk Retano Shelfplan dalam masa dukungannya; target pengungkapan terkoordinasi 90 hari dan tidak ada kompensasi yang ditawarkan."
+    }
+  },
+  {
     "id": "it-roma-capitale-ufficio-minacce-vulnerabilita",
     "name": "Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità",
     "country_code": "IT",

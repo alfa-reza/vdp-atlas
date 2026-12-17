@@ -1078,6 +1078,49 @@
     }
   },
   {
+    "id": "es-plexicus",
+    "name": "Plexicus",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.plexicus.ai/legal/vulnerability-disclosure/",
+    "policy_url": "https://www.plexicus.ai/legal/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@plexicus.ai",
+    "securitytxt_url": "https://www.plexicus.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "plexicus.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Staging may be tested only with prior written permission from security@plexicus.ai; production is never authorised for testing. Self-installed copies may be tested.",
+      "id": "Staging hanya boleh diuji dengan izin tertulis sebelumnya dari security@plexicus.ai; produksi tidak pernah diizinkan untuk pengujian. Salinan yang dipasang sendiri boleh diuji."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated disclosure policy for installable software under the EU Cyber Resilience Act; staging requires written permission and production testing is never authorised.",
+      "id": "Kebijakan pengungkapan terkoordinasi untuk perangkat lunak yang dapat dipasang menurut EU Cyber Resilience Act; staging memerlukan izin tertulis dan pengujian produksi tidak pernah diizinkan."
+    }
+  },
+  {
     "id": "es-pressdigital",
     "name": "PressDigital",
     "country_code": "ES",

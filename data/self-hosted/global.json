@@ -13,7 +13,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "0din.ai"
+      "0din.ai",
+      "odin.ai"
     ],
     "channels": [
       "other"
@@ -2252,6 +2253,43 @@
     }
   },
   {
+    "id": "global-aurexara-ai",
+    "name": "AUREXARA AI",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.aurexara.ai/security",
+    "policy_url": "https://www.aurexara.ai/security",
+    "contact_url": null,
+    "contact_email": "security@aurexara.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aurexara.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security page asks anyone who found a vulnerability to contact the security team and delay public disclosure; it grants no testing permission.",
+      "id": "Halaman keamanan meminta siapa pun yang menemukan kerentanan menghubungi tim keamanan dan menunda pengungkapan publik; halaman ini tidak memberi izin pengujian."
+    }
+  },
+  {
     "id": "global-auth0",
     "name": "Auth0",
     "country_code": "GLOBAL",
@@ -2360,6 +2398,43 @@
     "notes": {
       "en": "Automata Network's original bug bounty URL is gone, but its official blog announces a paid program for its product stack with reports to security@ata.network and rewards in USDT or ATA.",
       "id": "URL bug bounty asli Automata Network sudah hilang, tetapi blog resminya mengumumkan program berbayar untuk tumpukan produknya dengan laporan ke security@ata.network dan imbalan dalam USDT atau ATA."
+    }
+  },
+  {
+    "id": "global-automedha",
+    "name": "Automedha",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://automedha.ai/security/",
+    "policy_url": "https://automedha.ai/security/",
+    "contact_url": null,
+    "contact_email": "security@automedha.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "automedha.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Report channel by email with research boundaries and no paid bug bounty; the boundaries do not authorize testing, so no testing permission is granted.",
+      "id": "Kanal laporan lewat email dengan batasan riset dan tanpa bug bounty berbayar; batasan tersebut tidak mengizinkan pengujian, jadi tidak ada izin pengujian."
     }
   },
   {
@@ -4621,6 +4696,44 @@
     }
   },
   {
+    "id": "global-clawsecure",
+    "name": "ClawSecure",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.clawsecure.ai/vulnerability-disclosure",
+    "policy_url": "https://www.clawsecure.ai/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@clawsecure.ai",
+    "securitytxt_url": "https://www.clawsecure.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clawsecure.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow these guidelines, we consider your research to be authorized. We will not initiate legal action against you related to your research activities conducted under this policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy welcomes responsible security research on the clawsecure.ai website, subdomains and API endpoints, with reports by email.",
+      "id": "Kebijakan menyambut riset keamanan yang bertanggung jawab pada situs clawsecure.ai, subdomain dan endpoint API, dengan laporan lewat email."
+    }
+  },
+  {
     "id": "global-cleanshot",
     "name": "CleanShot",
     "country_code": "GLOBAL",
@@ -5140,6 +5253,44 @@
     "notes": {
       "en": "CodeChef runs a paid bug bounty with severity-based rewards at its discretion for critical and high bugs and acknowledgement for other bugs, with reports to bugs@codechef.com.",
       "id": "CodeChef menjalankan bug bounty berbayar dengan imbalan berbasis tingkat keparahan menurut kebijaksanaannya untuk bug kritis dan tinggi serta pengakuan untuk bug lainnya, dengan laporan ke bugs@codechef.com."
+    }
+  },
+  {
+    "id": "global-codemonster",
+    "name": "CodeMonster",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://codemonster.ai/security/vulnerability-disclosure",
+    "policy_url": "https://codemonster.ai/security/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@codemonster.ai",
+    "securitytxt_url": "https://codemonster.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "codemonster.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "If you conduct security research in good faith, within the scope above and in line with this policy, we consider it authorized. We will not pursue or support legal action against you for that research",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope is codemonster.ai, its subdomains, the desktop app and own-account platform endpoints; no paid bounty today and the safe harbor statement is still a draft pending counsel.",
+      "id": "Cakupan meliputi codemonster.ai, subdomainnya, aplikasi desktop dan endpoint platform akun sendiri; belum ada bounty berbayar dan pernyataan safe harbor masih draf menunggu peninjauan hukum."
     }
   },
   {
@@ -7132,6 +7283,43 @@
     }
   },
   {
+    "id": "global-devin",
+    "name": "Devin",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://docs.devin.ai/desktop/security/reporting",
+    "policy_url": "https://docs.devin.ai/desktop/security/reporting",
+    "contact_url": null,
+    "contact_email": "security@windsurf.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "devin.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Devin Desktop supports safe harbor for security researchers who:",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated disclosure for Devin Desktop services; report by email, not public GitHub issues. Check the official policy for current scope and rules.",
+      "id": "Pengungkapan terkoordinasi untuk layanan Devin Desktop; laporkan lewat email, bukan issue GitHub publik. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-devo",
     "name": "Devo",
     "country_code": "GLOBAL",
@@ -8104,6 +8292,43 @@
     "notes": {
       "en": "The Apsis bug bounty URL now shows the Efficy Security Hub, which invites vulnerability reports to security@efficy.com and offers public hall-of-fame acknowledgment.",
       "id": "URL bug bounty Apsis kini menampilkan Security Hub Efficy, yang mengundang laporan kerentanan ke security@efficy.com dan menawarkan pengakuan publik di hall of fame."
+    }
+  },
+  {
+    "id": "global-eightfold",
+    "name": "Eightfold",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://eightfold.ai/vulnerability-disclosure-program/",
+    "policy_url": "https://eightfold.ai/vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": "security@eightfold.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eightfold.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We consider activities conducted consistent with this policy to be authorized conduct, and you have our permission to perform good-faith security research and vulnerability disclosure.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure program addressed to the global security community, so placed in GLOBAL. Testing scope is narrow, only volkscience.eightfold.ai/careers, with the corporate site and other subdomains out of scope. Explicit safe harbor for good-faith research within the policy.",
+      "id": "Program vulnerability disclosure yang ditujukan ke komunitas keamanan global, jadi ditempatkan di GLOBAL. Scope pengujian sempit, hanya volkscience.eightfold.ai/careers, situs korporat dan subdomain lain di luar scope. Safe harbor eksplisit untuk riset beritikad baik sesuai kebijakan."
     }
   },
   {
@@ -9171,6 +9396,44 @@
     }
   },
   {
+    "id": "global-evolving-edge",
+    "name": "Evolving Edge",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.evolvingedge.ai/security/#disclosure",
+    "policy_url": "https://www.evolvingedge.ai/security/#disclosure",
+    "contact_url": null,
+    "contact_email": "security@evolvingedge.ai",
+    "securitytxt_url": "https://www.evolvingedge.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "evolvingedge.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We won’t pursue legal action over good-faith research that follows this policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No paid bug bounty; credit with permission when the fix ships.",
+      "id": "Tidak ada bug bounty berbayar; kredit dengan izin saat perbaikan dirilis."
+    }
+  },
+  {
     "id": "global-exception-security",
     "name": "Exception Security",
     "country_code": "GLOBAL",
@@ -10005,6 +10268,43 @@
     "notes": {
       "en": "Forage is a global edtech platform with a dedicated security disclosure page.",
       "id": "Forage adalah platform edtech global dengan halaman pengungkapan keamanan khusus."
+    }
+  },
+  {
+    "id": "global-foresight",
+    "name": "Foresight",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.foresight.ai/policy/disclosure-policy",
+    "policy_url": "https://www.foresight.ai/policy/disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@foresight.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "foresight.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Test only in a trial or test tenant you control; credit is available on request.",
+      "id": "Uji hanya di tenant trial atau uji yang Anda kendalikan; kredit tersedia atas permintaan."
     }
   },
   {
@@ -12801,6 +13101,84 @@
     }
   },
   {
+    "id": "global-incidentfox",
+    "name": "IncidentFox",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.incidentfox.ai/vulnerability.html",
+    "policy_url": "https://www.incidentfox.ai/vulnerability.html",
+    "contact_url": null,
+    "contact_email": "security@incidentfox.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "incidentfox.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action if you follow responsible disclosure practices.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Credit in security acknowledgments if desired; only test accounts you own or have permission to test.",
+      "id": "Kredit di pengakuan keamanan bila diinginkan; uji hanya akun milik sendiri atau yang diizinkan."
+    }
+  },
+  {
+    "id": "global-indykite",
+    "name": "IndyKite",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.indykite.ai/privacy-and-security/responsible-disclosure-policy",
+    "policy_url": "https://www.indykite.ai/privacy-and-security/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@indykite.com",
+    "securitytxt_url": "https://cdn.prod.website-files.com/68fb67105f097330f30d2c9e/6a672bbcc41687f1ff41487b_security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://indykite.com/responsible-disclosure-policy/#hall-of-fame",
+    "domains": [
+      "indykite.ai",
+      "indykite.com",
+      "indykite.id",
+      "indykite.one"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy encourages good-faith vulnerability research across IndyKite domains, excluding third-party hosted services; first reporters of unique vulnerabilities are recognized. No safe harbor wording was present in the captured policy text.",
+      "id": "Kebijakan mendorong riset kerentanan dengan itikad baik di domain IndyKite, di luar layanan pihak ketiga; pelapor pertama kerentanan unik diakui. Tidak ada rumusan safe harbor dalam teks kebijakan yang tertangkap."
+    }
+  },
+  {
     "id": "global-infineon-psirt",
     "name": "Infineon PSIRT",
     "country_code": "GLOBAL",
@@ -13083,7 +13461,8 @@
       "nsighthealth.ai",
       "auth.insighthealth.ai",
       "app.insighthealth.ai",
-      "api.insighthealth.ai"
+      "api.insighthealth.ai",
+      "insighthealth.ai"
     ],
     "channels": [
       "email"
@@ -13999,6 +14378,43 @@
     }
   },
   {
+    "id": "global-kavion",
+    "name": "Kavion",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.kavion.ai/responsible-disclosure-policy",
+    "policy_url": "https://www.kavion.ai/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "disclosure@kavion.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kavion.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Kavion will not pursue legal action against security researchers or ethical hackers who report potential security vulnerabilities in accordance with this policy.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy addressed to all security researchers with no country restriction in the evidence, so placed in GLOBAL. Scope covers all Kavion products and systems, discretionary public acknowledgement, explicit safe harbor.",
+      "id": "Kebijakan responsible disclosure ditujukan ke semua peneliti keamanan tanpa batasan negara dalam evidence, jadi ditempatkan di GLOBAL. Scope mencakup semua produk dan sistem Kavion, pengakuan publik diskresioner, safe harbor eksplisit."
+    }
+  },
+  {
     "id": "global-kayak",
     "name": "Kayak",
     "country_code": "GLOBAL",
@@ -14107,6 +14523,47 @@
     "notes": {
       "en": "Check the official policy for current scope and rules.",
       "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-keenable",
+    "name": "Keenable",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://app.keenable.ai/security.md",
+    "policy_url": "https://app.keenable.ai/security.md",
+    "contact_url": null,
+    "contact_email": "security@keenable.ai",
+    "securitytxt_url": "https://keenable.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "keenable.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not initiate legal action against researchers who discover and report vulnerabilities in accordance with this policy, make a good-faith effort to avoid privacy violations and service disruption, and do not exploit findings beyond what is needed to demonstrate them.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "No formal bug bounty program and no guaranteed payment; impactful, previously unknown vulnerabilities may be rewarded at Keenable discretion, with public credit if wished.",
+      "id": "Tidak ada program bug bounty formal dan pembayaran tidak dijamin; kerentanan berdampak yang belum diketahui dapat diberi reward atas diskresi Keenable, dengan kredit publik bila diinginkan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Web search API disclosure policy welcoming good-faith researchers, scope keenable.ai and subdomains, explicit safe harbor and coordinated disclosure (30 days by default). Discretionary rewards only.",
+      "id": "Kebijakan pengungkapan API pencarian web yang menyambut peneliti beritikad baik, cakupan keenable.ai dan subdomainnya, safe harbor eksplisit dan pengungkapan terkoordinasi (bawaan 30 hari). Reward hanya diskresioner."
     }
   },
   {
@@ -17524,6 +17981,43 @@
     }
   },
   {
+    "id": "global-morasel",
+    "name": "Morasel",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://morasel.ai/security",
+    "policy_url": "https://morasel.ai/security",
+    "contact_url": null,
+    "contact_email": "security@morasel.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "morasel.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "WhatsApp-native customer operations platform; security page invites good-faith vulnerability reports by email only. No testing authorization, scope, safe harbor, reward or recognition is stated; do not test without separate permission.",
+      "id": "Platform operasi pelanggan berbasis WhatsApp; halaman keamanan hanya mengundang laporan kerentanan beritikad baik lewat email. Tidak ada izin pengujian, cakupan, safe harbor, reward atau pengakuan yang dinyatakan; jangan menguji tanpa izin terpisah."
+    }
+  },
+  {
     "id": "global-morgan-stanley-responsible-disclosure",
     "name": "Morgan Stanley",
     "country_code": "GLOBAL",
@@ -18011,6 +18505,43 @@
     }
   },
   {
+    "id": "global-naitra",
+    "name": "Naitra",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://naitra.ai/security",
+    "policy_url": "https://naitra.ai/security",
+    "contact_url": null,
+    "contact_email": "security@naitra.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "naitra.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Internal audit platform; security page invites vulnerability reports by email with a reasonable response window before public disclosure. No testing authorization, scope, safe harbor, reward or recognition is stated; do not test without separate permission.",
+      "id": "Platform audit internal; halaman keamanan mengundang laporan kerentanan lewat email dengan jendela respons wajar sebelum pengungkapan publik. Tidak ada izin pengujian, cakupan, safe harbor, reward atau pengakuan yang dinyatakan; jangan menguji tanpa izin terpisah."
+    }
+  },
+  {
     "id": "global-namazu",
     "name": "Namazu",
     "country_code": "GLOBAL",
@@ -18045,6 +18576,45 @@
     "notes": {
       "en": "Namazu is an open-source full-text search engine that publishes a security reporting page.",
       "id": "Namazu adalah mesin pencari teks lengkap sumber terbuka yang menerbitkan halaman pelaporan keamanan."
+    }
+  },
+  {
+    "id": "global-nashos",
+    "name": "NashOS",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://nashos.ai/security",
+    "policy_url": "https://nashos.ai/security",
+    "contact_url": null,
+    "contact_email": "security@nashos.ai",
+    "securitytxt_url": "https://nashos.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nashos.ai",
+      "app.nashos.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finance automation platform; captured security page and security.txt verify a vulnerability reporting contact, but no testing invitation, scope or safe harbor wording was present in the captured text. Treat as reporting only; no testing authorization is stated.",
+      "id": "Platform otomasi keuangan; halaman keamanan dan security.txt yang tertangkap memverifikasi kontak pelaporan kerentanan, tetapi tidak ada undangan pengujian, cakupan atau rumusan safe harbor dalam teks tertangkap. Perlakukan sebagai pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -18197,6 +18767,44 @@
     }
   },
   {
+    "id": "global-neogenic",
+    "name": "Neogenic",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://neogenic.ai/security/",
+    "policy_url": "https://neogenic.ai/security/",
+    "contact_url": null,
+    "contact_email": "security@neogenic.ai",
+    "securitytxt_url": "https://neogenic.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "neogenic.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow these rules, report the vulnerability to us promptly and keep it confidential until we have fixed it, Scality Limited will not pursue legal action against you for your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Clinic management software operated by Scality Limited, EU-focused (GDPR, EU AI Act, records stored in the EU). Testing rules limit research to own or authorised clinic accounts; explicit good-faith legal protection. No paid bug bounty programme.",
+      "id": "Perangkat lunak manajemen klinik yang dioperasikan Scality Limited, berfokus Uni Eropa (GDPR, EU AI Act, catatan disimpan di Uni Eropa). Aturan pengujian membatasi riset ke akun sendiri atau akun klinik yang diizinkan; perlindungan hukum itikad baik eksplisit. Tidak ada program bug bounty berbayar."
+    }
+  },
+  {
     "id": "global-netbsd",
     "name": "NetBSD",
     "country_code": "GLOBAL",
@@ -18234,6 +18842,43 @@
     "notes": {
       "en": "Check the official policy for current scope and rules.",
       "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-netcore",
+    "name": "Netcore",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://netcore.ai/responsible-disclosure/",
+    "policy_url": "https://netcore.ai/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@netcorecloud.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "netcore.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Worldwide marketing platform with a responsible disclosure page and no country restriction in the evidence, so placed in GLOBAL. It invites reports to security@netcorecloud.com and offers public acknowledgement, but warns automated testing tools will be treated as an attack, so this is a reporting contact only with no testing authorization.",
+      "id": "Platform marketing worldwide dengan halaman responsible disclosure dan tanpa batasan negara dalam evidence, jadi ditempatkan di GLOBAL. Laporan diundang ke security@netcorecloud.com dengan pengakuan publik, tetapi alat pengujian otomatis diperingatkan akan dianggap serangan, jadi ini hanya kontak pelaporan tanpa izin pengujian."
     }
   },
   {
@@ -19060,6 +19705,44 @@
     "notes": {
       "en": "Streaming/recording software. 72-hour initial confirmation commitment; 120 days before public disclosure. No participant limit.",
       "id": "Perangkat lunak streaming/rekaman. Komitmen konfirmasi awal 72 jam; pengungkapan publik setelah 120 hari. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-occludra",
+    "name": "Occludra",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://occludra.ai/security",
+    "policy_url": "https://occludra.ai/security",
+    "contact_url": "https://occludra.ai/security",
+    "contact_email": "security@occludra.ai",
+    "securitytxt_url": "https://occludra.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "occludra.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only: the security page welcomes responsible disclosure reports but states no testing authorization, scope, or safe harbor. Do not test without permission.",
+      "id": "Hanya kontak pelaporan: halaman keamanan menerima laporan pengungkapan bertanggung jawab tetapi tidak menyatakan izin pengujian, cakupan, atau safe harbor. Jangan menguji tanpa izin."
     }
   },
   {
@@ -19996,6 +20679,45 @@
     }
   },
   {
+    "id": "global-orbit-crm",
+    "name": "Orbit CRM",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://useorbitcrm.ai/security",
+    "policy_url": "https://useorbitcrm.ai/security",
+    "contact_url": null,
+    "contact_email": "security@orbitforms.ai",
+    "securitytxt_url": "https://orbitforms.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "orbitforms.ai",
+      "useorbitcrm.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only: security.txt points to a security overview page with no stated testing authorization, scope, or safe harbor in the captured evidence. Do not test without permission.",
+      "id": "Hanya kontak pelaporan: security.txt menunjuk halaman gambaran keamanan tanpa izin pengujian, cakupan, atau safe harbor yang dinyatakan dalam evidence. Jangan menguji tanpa izin."
+    }
+  },
+  {
     "id": "global-orion-health",
     "name": "Orion Health",
     "country_code": "GLOBAL",
@@ -20625,6 +21347,44 @@
     "notes": {
       "en": "Perl is an open-source programming language project with a security contact page.",
       "id": "Perl adalah proyek bahasa pemrograman open-source dengan halaman kontak keamanan."
+    }
+  },
+  {
+    "id": "global-persistent-compute",
+    "name": "Persistent Compute",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://persistentcompute.ai/security/vulnerability-disclosure",
+    "policy_url": "https://persistentcompute.ai/security/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@persistentcompute.ai",
+    "securitytxt_url": "https://persistentcompute.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "persistentcompute.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you research and report in good faith and follow this policy, we'll consider your research authorized.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Test only accounts and cloud computers you own or have permission to test; 90 days requested before public disclosure; no bug bounty payment.",
+      "id": "Uji hanya akun dan komputer cloud milik sendiri atau yang diizinkan pemiliknya; diminta 90 hari sebelum pengungkapan publik; tidak ada pembayaran bug bounty."
     }
   },
   {
@@ -21485,6 +22245,44 @@
     }
   },
   {
+    "id": "global-praesidia",
+    "name": "Praesidia",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://praesidia.ai/security/vulnerability-disclosure",
+    "policy_url": "https://praesidia.ai/security/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@praesidia.ai",
+    "securitytxt_url": "https://praesidia.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "praesidia.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Test only accounts, tenants, systems, and data you own and stop after confirming the issue; no paid bug bounty and no safe harbor stated.",
+      "id": "Uji hanya akun, tenant, sistem, dan data milik sendiri dan berhenti setelah mengonfirmasi masalah; tidak ada bug bounty berbayar dan safe harbor tidak dinyatakan."
+    }
+  },
+  {
     "id": "global-precisely",
     "name": "Precisely",
     "country_code": "GLOBAL",
@@ -21631,6 +22429,44 @@
     "notes": {
       "en": "Privacy.com’s public vulnerability disclosure policy accepts reports through its official vdp@privacy.com channel, defines in-scope resources, and extends explicit safe harbor to research under the policy.",
       "id": "Kebijakan pengungkapan kerentanan publik Privacy.com menerima laporan melalui kanal resmi vdp@privacy.com, menetapkan sumber daya dalam cakupan, dan memberikan safe harbor eksplisit untuk riset sesuai kebijakan."
+    }
+  },
+  {
+    "id": "global-pro5",
+    "name": "Pro5",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.pro5.ai/pro5-vulnerability-disclosure-program",
+    "policy_url": "https://www.pro5.ai/pro5-vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": "security@pro5.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pro5.ai"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with the guidelines of this program, Pro5 will not pursue legal action against you for any activities that fall under the scope of this program.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Researchers are invited to report vulnerabilities across Pro5 websites, apps, and APIs via the program form; program information must be kept confidential.",
+      "id": "Peneliti diundang melaporkan kerentanan di situs, aplikasi, dan API Pro5 melalui formulir program; informasi program harus dijaga kerahasiaannya."
     }
   },
   {
@@ -26171,6 +27007,46 @@
     }
   },
   {
+    "id": "global-smackdab",
+    "name": "Smackdab",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://smackdab.com/legal/responsible-disclosure-policy/",
+    "policy_url": "https://smackdab.com/legal/responsible-disclosure-policy/",
+    "contact_url": "https://bounty.smackdab.ai/",
+    "contact_email": "security@smackdab.ai",
+    "securitytxt_url": "https://smackdab.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://bounty.smackdab.ai/hall-of-fame",
+    "domains": [
+      "smackdab.ai",
+      "smackdab.com"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Smackdab Inc. responsible disclosure policy with a self-hosted bounty scope page and hall of fame, no country restriction in the evidence, so placed in GLOBAL. Testing authorization requires a legitimate account and testing only against your own account; safe harbor wording was beyond the evidence read, so safe harbor is unknown.",
+      "id": "Kebijakan responsible disclosure Smackdab Inc. dengan halaman scope bounty self-hosted dan hall of fame, tanpa batasan negara dalam evidence, jadi ditempatkan di GLOBAL. Izin pengujian mensyaratkan akun sah dan hanya menguji akun sendiri; kalimat safe harbor berada di luar evidence yang terbaca, jadi safe harbor unknown."
+    }
+  },
+  {
     "id": "global-smartling",
     "name": "Smartling",
     "country_code": "GLOBAL",
@@ -26205,6 +27081,44 @@
     "notes": {
       "en": "HQ: United States. Translation management SaaS with a published bug bounty policy.",
       "id": "Perusahaan SaaS manajemen terjemahan asal Amerika Serikat dengan kebijakan bug bounty yang dipublikasikan."
+    }
+  },
+  {
+    "id": "global-smartmemory",
+    "name": "SmartMemory",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.smartmemory.ai/security",
+    "policy_url": "https://www.smartmemory.ai/security",
+    "contact_url": null,
+    "contact_email": "security@smartmemory.ai",
+    "securitytxt_url": "https://smartmemory.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "smartmemory.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow this policy, we will not pursue legal action against you for your research and we will treat it as authorized.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Report by email; test only accounts and data you own. No paid bug bounty; credit with permission.",
+      "id": "Lapor lewat email; uji hanya akun dan data milik sendiri. Tidak ada bug bounty berbayar; kredit dengan izin."
     }
   },
   {
@@ -26738,6 +27652,46 @@
     "notes": {
       "en": "Published payouts up to EUR 2,000. Check the official policy for current scope and rules.",
       "id": "Pembayaran terpublikasi hingga EUR 2.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-spicychat",
+    "name": "SpicyChat",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://docs.spicychat.ai/security-and-vulnerability-reporting",
+    "policy_url": "https://docs.spicychat.ai/security-and-vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": "security@nextday.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "spicychat.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bug bounty rewards are based on severity and real-world impact, on a first valid report basis; amounts are not stated in the available evidence.",
+      "id": "Imbalan bug bounty berdasarkan tingkat keparahan dan dampak nyata, untuk laporan valid pertama; nominal tidak dinyatakan dalam evidence yang tersedia."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty for web, API, account, payment and Android app security issues in the listed scope. AI output and content reports are out of scope.",
+      "id": "Bug bounty untuk isu keamanan web, API, akun, pembayaran, dan aplikasi Android dalam cakupan yang tercantum. Laporan output AI dan konten di luar cakupan."
     }
   },
   {
@@ -28477,6 +29431,43 @@
     }
   },
   {
+    "id": "global-tibly",
+    "name": "Tibly",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tibly.ai/security",
+    "policy_url": "https://tibly.ai/security",
+    "contact_url": null,
+    "contact_email": "security@tibly.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tibly.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security page describes how to report a security issue and lists a responsible disclosure section; the available evidence does not show an invitation to test, so no testing authorization is assumed.",
+      "id": "Halaman keamanan menjelaskan cara melaporkan isu keamanan dan mencantumkan bagian responsible disclosure; evidence yang tersedia tidak menunjukkan undangan menguji, jadi tidak ada izin pengujian yang diasumsikan."
+    }
+  },
+  {
     "id": "global-ticketdaddy",
     "name": "TicketDaddy",
     "country_code": "GLOBAL",
@@ -28738,6 +29729,47 @@
     "notes": {
       "en": "Check the official policy for current scope and rules.",
       "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-tightknit",
+    "name": "Tightknit",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://tightknit.ai/legal/responsible-disclosure/",
+    "policy_url": "https://tightknit.ai/legal/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@tightknit.ai",
+    "securitytxt_url": "https://tightknit.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tightknit.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against you for your security research",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "The policy has a Recognition and Bounties section; amounts are not stated in the available evidence.",
+      "id": "Kebijakan memiliki bagian Recognition and Bounties; nominal tidak dinyatakan dalam evidence yang tersedia."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure for tightknit.ai, its web apps and APIs; test only accounts and data you own or may use.",
+      "id": "Responsible disclosure untuk tightknit.ai, aplikasi web, dan API-nya; uji hanya akun dan data milik sendiri atau yang diizinkan."
     }
   },
   {
@@ -29116,6 +30148,84 @@
     "notes": {
       "en": "HQ: United States. Global charting and trading platform running a paid bug bounty program.",
       "id": "HQ: Amerika Serikat. Platform charting dan trading global yang menjalankan program bug bounty berbayar."
+    }
+  },
+  {
+    "id": "global-transglot",
+    "name": "Transglot",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://transglot.ai/legal/vulnerability-disclosure",
+    "policy_url": "https://transglot.ai/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@transglot.ai",
+    "securitytxt_url": "https://transglot.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "transglot.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "credit you if you want to be credited, and not pursue or support legal action against you for the research.",
+    "recognition": [
+      "thanks",
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Report by email in English if possible; no paid bounty today, credit and a CVE request are offered where appropriate. Give 90 days before publishing.",
+      "id": "Lapor lewat email dalam bahasa Inggris bila bisa; belum ada bounty berbayar, kredit dan permintaan CVE ditawarkan bila sesuai. Beri waktu 90 hari sebelum publikasi."
+    }
+  },
+  {
+    "id": "global-transjt",
+    "name": "Transjt",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://transjt.ai/security",
+    "policy_url": "https://transjt.ai/security",
+    "contact_url": null,
+    "contact_email": "security@transjt.ai",
+    "securitytxt_url": "https://transjt.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "transjt.ai",
+      "transjt.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We will not pursue or support legal action against researchers wh",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Good-faith reports welcome for the plugin, web app and APIs; test only accounts and projects you own or may test. No monetary rewards, swag or other compensation.",
+      "id": "Laporan beritikad baik diterima untuk plugin, aplikasi web, dan API; uji hanya akun dan proyek milik sendiri atau yang diizinkan. Tidak ada imbalan uang, swag, atau kompensasi lain."
     }
   },
   {
@@ -30392,6 +31502,44 @@
     "notes": {
       "en": "90-day disclosure window. Check the official policy for current scope and rules.",
       "id": "Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-vals-ai",
+    "name": "Vals AI",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.vals.ai/vulnerability-disclosure-program",
+    "policy_url": "https://www.vals.ai/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": "security@vals.ai",
+    "securitytxt_url": "https://www.vals.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vals.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good-faith effort to comply with this policy during your security research, we will consider your research to be authorized, work with you to understand and resolve the issue, and Vals AI will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Authorized research on internet-accessible vals.ai systems owned and operated by Vals AI; use your own accounts and stop if you encounter sensitive data.",
+      "id": "Riset terotorisasi pada sistem vals.ai yang dapat diakses internet dan dimiliki serta dioperasikan Vals AI; gunakan akun sendiri dan berhenti bila menemukan data sensitif."
     }
   },
   {
@@ -32219,7 +33367,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "cloud.yellow.ai"
+      "cloud.yellow.ai",
+      "yellow.ai"
     ],
     "channels": [
       "email",

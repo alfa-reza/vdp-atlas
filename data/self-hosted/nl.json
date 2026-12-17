@@ -16688,6 +16688,43 @@
     }
   },
   {
+    "id": "nl-viktor",
+    "name": "VIKTOR",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.viktor.ai/responsible-disclosure",
+    "policy_url": "https://www.viktor.ai/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@viktor.ai",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "viktor.ai"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in regard to the report;",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting channel only: email discovered vulnerabilities and do not exploit them; the policy does not invite testing, so no testing authorization is given. Discoverer name is published unless declined.",
+      "id": "Hanya kanal pelaporan: emailkan kerentanan yang ditemukan dan jangan mengeksploitasinya; kebijakan tidak mengundang pengujian, jadi tidak ada izin pengujian. Nama penemu diterbitkan kecuali ditolak."
+    }
+  },
+  {
     "id": "nl-vimexx",
     "name": "Vimexx",
     "country_code": "NL",
@@ -17413,6 +17450,45 @@
     "notes": {
       "en": "Reporting channel of the water board: \"Bij iedere melding verrassen we je graag met een leuke beloning!\" The page does not invite active scanning and states no testing authorization or no-action guarantee.",
       "id": "Saluran pelaporan dewan air: \"Bij iedere melding verrassen we je graag met een leuke beloning!\" Halaman tidak mengajak pemindaian aktif dan tidak menyatakan izin pengujian atau jaminan tanpa tindakan hukum."
+    }
+  },
+  {
+    "id": "nl-wbso-aanvraag",
+    "name": "WBSO Aanvraag",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://wbsoaanvraag.ai/nl/responsible-disclosure/",
+    "policy_url": "https://wbsoaanvraag.ai/nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@wbsoaanvraag.ai",
+    "securitytxt_url": "https://wbsoaanvraag.ai/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wbsoaanvraag.ai"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Handelt u te goeder trouw en binnen de regels op deze pagina, dan doen wij geen aangifte en ondernemen wij geen juridische stappen tegen u.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated disclosure for the website, portal and API under Dutch NCSC guidance; no bug bounty, discoverer credit on request.",
+      "id": "Pengungkapan terkoordinasi untuk situs, portal, dan API mengikuti panduan NCSC Belanda; tidak ada bug bounty, kredit penemu atas permintaan."
     }
   },
   {
