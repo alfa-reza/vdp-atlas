@@ -2828,7 +2828,9 @@
     "hall_of_fame_url": null,
     "domains": [
       "time2win.at",
-      "bbtiming.com"
+      "bbtiming.com",
+      "aarhusmotion.dk",
+      "sportstiming.dk"
     ],
     "channels": [
       "email"
