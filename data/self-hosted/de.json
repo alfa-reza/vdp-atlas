@@ -926,7 +926,8 @@
       "ticketone.it",
       "eventim.ro",
       "eventim.hu",
-      "eventim.sk"
+      "eventim.sk",
+      "eventim.si"
     ],
     "channels": [
       "email",
@@ -1713,7 +1714,11 @@
       "lidl.ro",
       "lidl.hu",
       "lidl.sk",
-      "lidl.pt"
+      "lidl.pt",
+      "lidl.lt",
+      "lidl.si",
+      "lidl-hellas.gr",
+      "lidl.gr"
     ],
     "channels": [
       "email",

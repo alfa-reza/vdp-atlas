@@ -10226,7 +10226,8 @@
       "gettyimages.es",
       "gettyimages.it",
       "gettyimages.in",
-      "gettyimages.pt"
+      "gettyimages.pt",
+      "gettyimages.co.jp"
     ],
     "channels": [
       "email",
@@ -16051,7 +16052,10 @@
       "michelin.es",
       "michelin.it",
       "michelin.ro",
-      "michelin.in"
+      "michelin.in",
+      "michelin.com.tr",
+      "michelin.co.jp",
+      "michelin.co.kr"
     ],
     "channels": [
       "email",
