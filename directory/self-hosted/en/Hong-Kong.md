@@ -2,11 +2,13 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Hong-Kong.md)
 
-**0 active VDPs/bounties** · **5 passive reporting channels** · [National government (2)](#national-government-2) · [Universities & institutions (3)](#universities--institutions-3)
+**1 active VDPs/bounties** · **6 passive reporting channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (3)](#universities--institutions-3)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> Safe harbor: explicit (verified)
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
 - <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
@@ -22,6 +24,15 @@
 
 - [GovCERT.HK](https://www.govcert.gov.hk/en/rfc2350_profile.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [HKCERT](https://www.hkcert.org/zh/incident-reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+## Companies & platforms (2)
+
+- [AllSwap](https://allswap.io/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [DotWee](https://dotwee.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (3)
 
 ### Passive reporting channels (3)

@@ -1,5 +1,286 @@
 [
   {
+    "id": "sk-agel-sk",
+    "name": "AGEL SK",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.agel.sk/index.html",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bezpecnost@agel.sk",
+    "securitytxt_url": "https://www.agel.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "agel.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN",
+      "RU",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak healthcare provider publishing a security.txt contact only; the file expired on 2023-12-31. No testing authorization is stated.",
+      "id": "Penyedia layanan kesehatan Slovakia yang hanya menerbitkan kontak security.txt; berkasnya kedaluwarsa pada 2023-12-31. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-amaterky",
+    "name": "Amaterky.sk",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://amaterky.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@amaterky.sk",
+    "securitytxt_url": "https://amaterky.sk/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "amaterky.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak online classifieds site publishing a security.txt contact only. No testing authorization is stated.",
+      "id": "Situs iklan baris daring Slovakia yang hanya menerbitkan kontak security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-asbis-sk",
+    "name": "ASBIS SK",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://online.asbis.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@asbis.sk",
+    "securitytxt_url": "https://asbis.sk/.well-known/security.txt",
+    "pgp_key_url": "https://online.asbis.sk/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "asbis.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak IT distributor publishing a security.txt contact with a PGP key only. No testing authorization is stated.",
+      "id": "Distributor TI Slovakia yang hanya menerbitkan kontak security.txt dengan kunci PGP. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-bart",
+    "name": "bart.sk",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bart.sk/",
+    "policy_url": null,
+    "contact_url": "https://www.bart.sk/nahlasenie-problemu",
+    "contact_email": "abuse@bart.sk",
+    "securitytxt_url": "https://www.bart.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bart.sk"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak digital product studio publishing a problem report form and an abuse contact in security.txt. No testing authorization is stated.",
+      "id": "Studio produk digital Slovakia yang menerbitkan formulir laporan masalah dan kontak abuse di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-bezkecov",
+    "name": "Bezkecov.sk",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bezkecov.sk/",
+    "policy_url": null,
+    "contact_url": "https://bezkecov.sk/kontakt/",
+    "contact_email": null,
+    "securitytxt_url": "https://bezkecov.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bezkecov.sk",
+      "vlastnatvorba.sk"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact page published in security.txt for reporting issues to Bezkecov.sk; no invitation or permission for security testing is stated.",
+      "id": "Halaman kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Bezkecov.sk; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-biznisweb",
+    "name": "BiznisWeb.sk",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.biznisweb.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@floxcloud.net",
+    "securitytxt_url": "https://www.biznisweb.sk/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "biznisweb.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "CS",
+      "EN",
+      "DE",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak e-shop platform publishing a security.txt contact at floxcloud.net only. No testing authorization is stated.",
+      "id": "Platform e-shop Slovakia yang hanya menerbitkan kontak security.txt di floxcloud.net. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-cottoncloud",
+    "name": "CottonCloud",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cottoncloud.sk/",
+    "policy_url": null,
+    "contact_url": "https://cottoncloud.sk/kontakt/",
+    "contact_email": "ahoj@cottoncloud.sk",
+    "securitytxt_url": "https://cottoncloud.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cottoncloud.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CottonCloud publishes a security.txt responsible disclosure contact at ahoj@cottoncloud.sk; no testing authorization is stated.",
+      "id": "CottonCloud menerbitkan kontak responsible disclosure security.txt di ahoj@cottoncloud.sk; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "sk-csirt-sk",
     "name": "CSIRT.SK",
     "country_code": "SK",
@@ -42,6 +323,283 @@
       "id": "CSIRT pemerintah untuk administrasi publik Slovakia. Kerentanan dilaporkan lewat email ke incident@csirt.sk dengan subjek 'Nahlásenie zraniteľnosti v systéme ITVS' berdasarkan UU 95/2019 (Pasal 23a). Enkripsi PGP didukung."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "sk-dennik-n",
+    "name": "Denník N",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://dennikn.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dennikn.sk",
+    "securitytxt_url": "https://dennikn.sk/.well-known/security.txt",
+    "pgp_key_url": "https://dennikn.sk/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "dennikn.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SK",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-euro-financie",
+    "name": "euro-financie.sk",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://euro-financie.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "raska@euro-financie.sk",
+    "securitytxt_url": "https://euro-financie.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "euro-financie.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-fest-anca",
+    "name": "Fest Anča",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.festanca.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@studiotem.com",
+    "securitytxt_url": "https://www.festanca.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "festanca.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Fest Anca festival site publishes a security.txt reporting contact at its developer Studio TEM (security@studiotem.com); no testing authorization is stated.",
+      "id": "Situs festival Fest Anca menerbitkan kontak pelaporan security.txt di pengembangnya Studio TEM (security@studiotem.com); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-martinus",
+    "name": "Martinus",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.martinus.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@martinus.sk",
+    "securitytxt_url": "https://www.martinus.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "martinus.cz",
+      "martinus.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak operator Martinus; Czech storefront domain included. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Operator Slovakia Martinus; domain toko Ceko ikut tercakup. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-okay",
+    "name": "okay.sk",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://okay.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ahoj@okay.sk",
+    "securitytxt_url": "https://okay.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "okay.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak cashback service operated by vratko s.r.o.; its security.txt lists ahoj@okay.sk for security reports. This is a reporting channel only and no testing authorization is stated.",
+      "id": "Layanan cashback Slovakia yang dioperasikan vratko s.r.o.; security.txt-nya mencantumkan ahoj@okay.sk untuk laporan keamanan. Ini hanya saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-portalvs",
+    "name": "PortalVS",
+    "country_code": "SK",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.portalvs.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@portalvs.sk",
+    "securitytxt_url": "https://www.portalvs.sk/.well-known/security.txt",
+    "pgp_key_url": "https://www.portalvs.sk/security-at-portalvs.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "portalvs.sk",
+      "vladnestipendia.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SK",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-postova-banka",
+    "name": "Poštová banka",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.postovabanka.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@pabk.sk",
+    "securitytxt_url": "https://www.postovabanka.sk/.well-known/security.txt",
+    "pgp_key_url": "https://www.postovabanka.sk/security/gpg-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "postovabanka.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak bank; its security.txt lists security@pabk.sk and a PGP key for security reports. This is a reporting channel only and no testing authorization is stated.",
+      "id": "Bank Slovakia; security.txt-nya mencantumkan security@pabk.sk dan kunci PGP untuk laporan keamanan. Ini hanya saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "sk-sk-cert",
@@ -125,5 +683,125 @@
       "id": "Program bug bounty publik milik Slovak Telekom untuk portal www.telekom.sk. Laporan dikirim lewat email ke bugbounty@telekom.sk dengan PoC; peneliti yang berhasil dicantumkan di Hall of Fame program. Aturan yang dipublikasikan tidak memuat klausul safe harbor hukum yang formal."
     },
     "program_type": "active"
+  },
+  {
+    "id": "sk-slovenska-sporitelna",
+    "name": "Slovenská sporiteľňa",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.slsp.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@slsp.sk",
+    "securitytxt_url": "https://www.slsp.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "slsp.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak bank; its security.txt lists the general contact info@slsp.sk, although the file expired on 2024-01-31. This is a reporting channel only and no testing authorization is stated.",
+      "id": "Bank Slovakia; security.txt-nya mencantumkan kontak umum info@slsp.sk, meskipun file tersebut kedaluwarsa pada 2024-01-31. Ini hanya saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-worki",
+    "name": "Worki.sk",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.worki.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@worki.sk",
+    "securitytxt_url": "https://www.worki.sk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "worki.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt (expired 2024-10-16) for reporting issues to Worki.sk; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt (kedaluwarsa 2024-10-16) untuk melaporkan masalah ke Worki.sk; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "sk-zsdis",
+    "name": "Západoslovenská distribučná, a. s.",
+    "country_code": "SK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.zsdis.sk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cyber-security@zsdis.sk",
+    "securitytxt_url": "https://www.zsdis.sk/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/A7CB0983078007EFEACA163AE8594BFE930052B4",
+    "hall_of_fame_url": null,
+    "domains": [
+      "zsdis.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in a signed security.txt for reporting issues to Západoslovenská distribučná; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt bertanda tangan untuk melaporkan masalah ke Západoslovenská distribučná; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
   }
 ]

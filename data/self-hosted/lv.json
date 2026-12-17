@@ -240,6 +240,44 @@
     }
   },
   {
+    "id": "lv-healthchecks",
+    "name": "Healthchecks.io",
+    "country_code": "LV",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://healthchecks.io/faq/#bug-bounty",
+    "policy_url": "https://healthchecks.io/faq/#bug-bounty",
+    "contact_url": null,
+    "contact_email": "contact@healthchecks.io",
+    "securitytxt_url": "https://healthchecks.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "healthchecks.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt with FAQ policy link. Reporting channel only. No permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt dengan tautan kebijakan FAQ. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
     "id": "lv-j-rmala-city-administration-jkarte",
     "name": "Jūrmala City Administration (JKARTE)",
     "country_code": "LV",
