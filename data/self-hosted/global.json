@@ -2308,6 +2308,45 @@
     }
   },
   {
+    "id": "global-back-market",
+    "name": "Back Market",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.backmarket.be/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@backmarket.com",
+    "securitytxt_url": "https://www.backmarket.be/.well-known/security.txt",
+    "pgp_key_url": "https://www.backmarket.com/.well-known/security-pubkey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "backmarket.be"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group security.txt invites vulnerability reports with reproduction steps by encrypted email; no testing invitation or safe harbor is stated, so no testing is authorized.",
+      "id": "Security.txt grup mengundang laporan kerentanan dengan langkah reproduksi melalui email terenkripsi; tidak ada undangan pengujian atau safe harbor yang dinyatakan, jadi tidak ada izin pengujian."
+    }
+  },
+  {
     "id": "global-baidu-security-response-center-bsrc",
     "name": "Baidu Security Response Center (BSRC)",
     "country_code": "GLOBAL",
@@ -7938,6 +7977,46 @@
     "notes": {
       "en": "Check the official policy for current scope and rules.",
       "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-equans",
+    "name": "Equans",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.equans.com/csirt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@equans.com",
+    "securitytxt_url": "https://equans.be/.well-known/security.txt",
+    "pgp_key_url": "https://www.equans.com/sites/g/files/tkmtob111/files/2024-10/CSIRT-Equans_B8E11DE0_public.asc",
+    "hall_of_fame_url": "https://www.equans.com/csirt",
+    "domains": [
+      "equans.be",
+      "equans.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group CSIRT security.txt contact for reporting security issues. Reporting channel only. No testing authorization is stated.",
+      "id": "Kontak security.txt CSIRT grup untuk melaporkan masalah keamanan. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -13974,6 +14053,45 @@
     "notes": {
       "en": "Danish toy company with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified).",
       "id": "Perusahaan mainan asal Denmark dengan kebijakan pengungkapan kerentanan; terdaftar di diodb sebagai partial safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "policy_url": "https://www.legrand.com/cybersecurity/en/cvd-policy",
+    "contact_url": null,
+    "contact_email": "psirt@legrand.com",
+    "securitytxt_url": "https://www.legrand.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.legrand.com/.well-known/psirt-pgpkey.txt",
+    "hall_of_fame_url": "https://www.legrand.com/cybersecurity/en/wall-of-thanks",
+    "domains": [
+      "legrand.be",
+      "legrand.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "global-legrand",
+    "name": "Legrand",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.legrand.com/cybersecurity/en/cvd-policy",
+    "notes": {
+      "en": "Passive security reporting channel via security.txt with a linked CVD policy and wall of thanks; the policy page was not readable in the collected evidence, so no testing authorization is stated here.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kebijakan CVD tertaut dan wall of thanks; halaman kebijakan tidak terbaca dalam evidence yang terkumpul, jadi tidak ada izin pengujian yang dinyatakan di sini."
     }
   },
   {
@@ -25730,6 +25848,44 @@
     }
   },
   {
+    "id": "global-sunweb-group",
+    "name": "Sunweb Group",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sunweb.be/nl",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-reports@sunwebgroup.com",
+    "securitytxt_url": "https://www.sunweb.be/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sunweb.be"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-supabase",
     "name": "Supabase",
     "country_code": "GLOBAL",
@@ -28989,6 +29145,44 @@
     "notes": {
       "en": "HQ: New Zealand. Cinema management software vendor with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Perusahaan perangkat lunak manajemen bioskop asal Selandia Baru dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "global-vistaprint",
+    "name": "VistaPrint",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vistaprint.be/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@cimpress.com",
+    "securitytxt_url": "https://www.vistaprint.be/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vistaprint.be"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {

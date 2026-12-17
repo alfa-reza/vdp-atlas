@@ -269,6 +269,46 @@
     }
   },
   {
+    "policy_url": "https://carrefour.com/disclosure",
+    "contact_url": null,
+    "contact_email": "voc@carrefour.com",
+    "securitytxt_url": "https://www.carrefour.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.carrefour.com/.well-known/security-carrefour-pubkey.txt",
+    "hall_of_fame_url": "https://www.carrefour.com/.well-known/hall-of-fame.txt",
+    "domains": [
+      "carrefour.be",
+      "carrefour.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "fr-carrefour",
+    "name": "Carrefour",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://carrefour.com/disclosure",
+    "notes": {
+      "en": "Group vulnerability disclosure policy asks researchers to notify Carrefour of found vulnerabilities, with no reward program and no testing authorization stated.",
+      "id": "Kebijakan vulnerability disclosure grup meminta peneliti memberi tahu Carrefour tentang kerentanan yang ditemukan, tanpa program reward dan tanpa izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-centre-cyber-du-pacifique",
     "name": "Centre Cyber du Pacifique",
     "country_code": "FR",

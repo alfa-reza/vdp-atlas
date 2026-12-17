@@ -615,6 +615,45 @@
     }
   },
   {
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@wereldvakantiehuis.nl",
+    "securitytxt_url": "https://www.belgie-vakantiehuis.be/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "belgie-vakantiehuis.be"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "nl-belgie-vakantiehuis",
+    "name": "Belgie Vakantiehuis",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.belgie-vakantiehuis.be/",
+    "notes": {
+      "en": "Security.txt reporting contact at the Dutch operator; no testing authorization is stated.",
+      "id": "Kontak pelaporan security.txt di operator Belanda; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "nl-beverwijk",
     "name": "Beverwijk",
     "country_code": "NL",
@@ -724,6 +763,47 @@
     "notes": {
       "en": "bol.com is the leading Dutch e-commerce retailer with a vulnerability reporting page.",
       "id": "bol.com adalah pengecer e-commerce terkemuka Belanda dengan halaman pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "nl-booking-experts",
+    "name": "Booking Experts",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bookingexperts.com/trust-center",
+    "policy_url": "https://www.bookingexperts.com/trust-center",
+    "contact_url": null,
+    "contact_email": "security@bookingexperts.com",
+    "securitytxt_url": "https://www.bookingexperts.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bookingexperts.com",
+      "florealgroup.be",
+      "holidaysuites.be"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Operator trust center and security.txt contact serving holiday park client sites. Reporting channel only. No testing authorization is stated.",
+      "id": "Trust center dan kontak security.txt operator yang melayani situs klien taman liburan. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1322,6 +1402,49 @@
     }
   },
   {
+    "id": "nl-dovendi",
+    "name": "Dovendi",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://dovendi.com/en/security-policy",
+    "policy_url": "https://dovendi.com/en/security-policy",
+    "contact_url": null,
+    "contact_email": "security@dovendi.com",
+    "securitytxt_url": "https://tvd.be/.well-known/security.txt",
+    "pgp_key_url": "https://dovendi.com/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "tvd.be",
+      "dovendi.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against you",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "Depending on the contribution, a cake and permission for an online reference.",
+      "id": "Bergantung pada kontribusinya, kue dan izin untuk referensi online."
+    },
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure reporting channel; the policy invites reports of found vulnerabilities and does not invite active testing.",
+      "id": "Saluran laporan coordinated vulnerability disclosure; kebijakannya mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    }
+  },
+  {
     "id": "nl-drenthe-province",
     "name": "Drenthe Province",
     "country_code": "NL",
@@ -1356,6 +1479,45 @@
     "notes": {
       "en": "Passive reporting channel: the province asks reporters not to search further at the slightest suspicion of a weakness (\"bij het geringste vermoeden niet verder te zoeken\") and to report incidental findings via the general contact form or anonymously via NCSC. Its legal sentence is defective as published (it states legal consequences will in principle attach to a report), so no safe harbor is recorded; do not test. A fitting token of appreciation may be offered.",
       "id": "Kanal pelaporan pasif: provinsi meminta pelapor tidak mencari lebih jauh pada kecurigaan sekecil apa pun (\"bij het geringste vermoeden niet verder te zoeken\") dan melaporkan temuan insidental lewat formulir kontak umum atau secara anonim via NCSC. Kalimat hukumnya cacat sebagaimana diterbitkan (menyatakan konsekuensi hukum pada prinsipnya akan melekat pada laporan), sehingga tidak ada safe harbor yang dicatat; jangan melakukan pengujian. Tanda terima kasih yang layak dapat diberikan."
+    }
+  },
+  {
+    "id": "nl-easytoys",
+    "name": "EasyToys",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.easytoys.be/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "privacy@eqom.com",
+    "securitytxt_url": "https://www.easytoys.be/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "easytoys.be"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt invites reports of found issues to the EQOM group contacts. Reporting channel only. No testing authorization is stated.",
+      "id": "Security.txt mengundang laporan temuan masalah ke kontak grup EQOM. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1582,6 +1744,47 @@
     "notes": {
       "en": "Official responsible-disclosure page: explicit safe harbor stated in policy; gift rewards; contributor naming; assessment ≤3 days.",
       "id": "Halaman responsible disclosure resmi: safe harbor eksplisit tertulis di kebijakan; imbalan hadiah; penyebutan kontributor; penilaian ≤3 hari."
+    }
+  },
+  {
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@fixpart.com",
+    "securitytxt_url": "https://fixpart.be/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fixpart.be"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL",
+      "DE",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "nl-fixpart",
+    "name": "FixPart",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://fixpart.be/",
+    "notes": {
+      "en": "Security.txt reporting contact for the Dutch FixPart group; no testing authorization is stated.",
+      "id": "Kontak pelaporan security.txt untuk grup FixPart Belanda; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -5355,6 +5558,46 @@
     }
   },
   {
+    "id": "nl-secudoc",
+    "name": "SecuDoc",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.secudoc.nl/security-policy-for-secudoc",
+    "policy_url": "https://www.secudoc.nl/security-policy-for-secudoc",
+    "contact_url": "https://www.secudoc.nl/contact",
+    "contact_email": "security@secudoc.nl",
+    "securitytxt_url": "https://www.secudoc.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.secudoc.nl/public/pgp-key.txt",
+    "hall_of_fame_url": "https://www.secudoc.nl/hall-of-fame",
+    "domains": [
+      "secudoc.nl",
+      "secudoc.app"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch company whose security policy welcomes responsible security testing within a scope limited to secudoc.nl, www.secudoc.nl, and secudoc.app; the Belgian storefront secudoc.be is not in scope.",
+      "id": "Perusahaan Belanda yang policy keamanannya menyambut pengujian keamanan yang bertanggung jawab dalam scope terbatas pada secudoc.nl, www.secudoc.nl, dan secudoc.app; etalase Belgia secudoc.be tidak termasuk scope."
+    }
+  },
+  {
     "id": "nl-secura",
     "name": "Secura",
     "country_code": "NL",
@@ -5615,6 +5858,45 @@
     "notes": {
       "en": "public resolved-vulns list with finder names + LinkedIn/X (60+ entries since 2017; more competitive); response ≤5 workdays; submit via Zerocopter (check platform terms live)",
       "id": "daftar publik kerentanan teratasi dengan nama penemu + LinkedIn/X (60+ entri sejak 2017; lebih kompetitif); respons ≤5 hari kerja; kirim via Zerocopter (cek syarat platform live)"
+    }
+  },
+  {
+    "id": "nl-steunactie",
+    "name": "Steunactie",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://steunactie.be/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "niels@steunactie.nl",
+    "securitytxt_url": "https://steunactie.be/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "steunactie.be"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch donation platform with a Belgian site; the security.txt expired on 2025-12-25 while the site remains live. Reporting channel only; no testing authorization is stated.",
+      "id": "Platform donasi Belanda dengan situs Belgia; security.txt kedaluwarsa pada 2025-12-25 sedangkan situsnya masih hidup. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -7157,6 +7439,86 @@
     "notes": {
       "en": "official responsible-disclosure policy; no legal steps for compliant reports; finder named on request; anonymous/pseudonymous reporting possible; response ≤5 workdays; security.txt contact security@windesheim.nl (expires 2027-02-07)",
       "id": "kebijakan responsible disclosure resmi; tidak ada langkah hukum untuk laporan yang patuh; penemu disebut atas permintaan; pelaporan anonim/pseudonim bisa; respons ≤5 hari kerja; kontak security.txt security@windesheim.nl (kedaluwarsa 2027-02-07)"
+    }
+  },
+  {
+    "id": "nl-wintersport",
+    "name": "Wintersport.nl",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.wintersport.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@wintersport.nl",
+    "securitytxt_url": "https://www.wintersport.be/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wintersport.be",
+      "wintersport.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "policy_url": "https://www.youngcapital.nl/over-yc/security",
+    "contact_url": null,
+    "contact_email": "security@youngcapital.nl",
+    "securitytxt_url": "https://www.studentjob.be/.well-known/security.txt",
+    "pgp_key_url": "https://youngcapital-uploads-production.s3.amazonaws.com/nl/public/Files/youngcapital-gpg.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "studentjob.be",
+      "youngcapital.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We commit to not pursue any legal action against researchers acting in good faith, following the guidelines outlined in this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "nl-youngcapital",
+    "name": "YoungCapital",
+    "country_code": "NL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.youngcapital.nl/over-yc/security",
+    "notes": {
+      "en": "Dutch YoungCapital responsible disclosure policy appreciates ethical research under its guidelines, offers no rewards, and states explicit safe harbor.",
+      "id": "Kebijakan responsible disclosure YoungCapital Belanda menghargai riset etis sesuai pedomannya, tidak menawarkan reward, dan menyatakan safe harbor eksplisit."
     }
   },
   {
