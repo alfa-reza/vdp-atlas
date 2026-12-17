@@ -794,6 +794,44 @@
     }
   },
   {
+    "id": "au-dopetech",
+    "name": "DopeTech",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://dopetech.au/trust/security.html",
+    "policy_url": "https://dopetech.au/trust/security.html",
+    "contact_url": null,
+    "contact_email": "security@dopetech.au",
+    "securitytxt_url": "https://dopetech.au/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dopetech.au"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a genuine effort to follow this policy, avoid privacy and operational harm, and promptly report what you find, DopeTech’s policy is to treat that work as authorised for purposes of our own access controls and not initiate legal action over the research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated disclosure for the DopeTech production website in Australia. No cash reward program is advertised. Use only your own test accounts.",
+      "id": "Pengungkapan terkoordinasi untuk situs produksi DopeTech di Australia. Tidak ada program imbalan tunai yang diiklankan. Gunakan hanya akun uji sendiri."
+    }
+  },
+  {
     "id": "au-education-services-australia",
     "name": "Education Services Australia",
     "country_code": "AU",
@@ -1130,6 +1168,44 @@
     }
   },
   {
+    "id": "au-lectrum",
+    "name": "Lectrum",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.lectrum.com.au/vulnerability-disclosure-policy",
+    "policy_url": "https://www.lectrum.com.au/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@opiegroup.com.au",
+    "securitytxt_url": "https://www.lectrum.com.au/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lectrum.com.au"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against security researchers who: act in good faith; comply with this policy; avoid causing harm; do not access or disclose personal information unnecessarily; provide us with a reasonable opportunity to resolve the issue before public disclosure.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Australian manufacturer in the OPIE Manufacturing Group. The OPIE Platform policy welcomes responsible disclosure for publicly accessible websites and services, asks researchers to stop once a vulnerability is confirmed, and excludes customer, third-party and supplier systems.",
+      "id": "Produsen Australia dalam OPIE Manufacturing Group. Kebijakan OPIE Platform menerima pengungkapan bertanggung jawab untuk situs dan layanan yang dapat diakses publik, meminta peneliti berhenti setelah kerentanan terkonfirmasi, dan mengecualikan sistem pelanggan, pihak ketiga, dan pemasok."
+    }
+  },
+  {
     "id": "au-macquarie-university",
     "name": "Macquarie University",
     "country_code": "AU",
@@ -1202,6 +1278,47 @@
     "notes": {
       "en": "security.txt provides a vulnerability disclosure email address and PGP key.",
       "id": "security.txt menyediakan alamat email pengungkapan kerentanan dan kunci PGP."
+    }
+  },
+  {
+    "id": "au-member-hub",
+    "name": "Member Hub",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.memberhub.com.au/responsible_disclosure",
+    "policy_url": "https://www.memberhub.com.au/responsible_disclosure",
+    "contact_url": null,
+    "contact_email": "security@memberhub.com.au",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "memberhub.com.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Obtain written approval defining scope and limits before active security testing.",
+      "id": "Minta persetujuan tertulis yang menetapkan cakupan dan batas sebelum pengujian keamanan aktif."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Australian platform for emergency response teams. Its responsible disclosure policy welcomes good-faith reports by email but states it is not an open invitation to scan or attack its systems. No testing authorization is granted without prior written approval.",
+      "id": "Platform Australia untuk tim tanggap darurat. Kebijakan pengungkapan bertanggung jawabnya menerima laporan beritikad baik lewat email, tetapi menyatakan bukan undangan terbuka untuk memindai atau menyerang sistemnya. Tidak ada izin pengujian tanpa persetujuan tertulis sebelumnya."
     }
   },
   {
@@ -1888,6 +2005,43 @@
     "notes": {
       "en": "Tasmania DoE responsible disclosure policy offering safe harbor protection against legal action.",
       "id": "Kebijakan pengungkapan bertanggung jawab Tasmania DoE yang menawarkan perlindungan safe harbor dari tindakan hukum."
+    }
+  },
+  {
+    "id": "au-the-card-network",
+    "name": "The Card Network",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://thecardnetwork.com.au/",
+    "policy_url": "https://www.incomm.com/policies/security-responsible-disclosure",
+    "contact_url": "https://www.incomm.com/policies/security-responsible-disclosure",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thecardnetwork.com.au"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting channel only through the linked InComm responsible disclosure policy. This listing does not grant permission to test.",
+      "id": "Hanya kanal pelaporan melalui tautan kebijakan responsible disclosure InComm. Pencatatan ini tidak memberi izin pengujian."
     }
   },
   {

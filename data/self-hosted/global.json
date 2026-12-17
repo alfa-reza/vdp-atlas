@@ -9552,6 +9552,45 @@
     }
   },
   {
+    "id": "global-eaton",
+    "name": "Eaton",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.eaton.com.cn/cn/zh-cn/forms/cybersecurity/report-an-issue.html",
+    "policy_url": "https://www.eaton.com.cn/cn/zh-cn/forms/cybersecurity/report-an-issue.html",
+    "contact_url": "https://www.eaton.com.cn/cn/zh-cn/forms/cybersecurity/report-an-issue.html",
+    "contact_email": "PSIRT@Eaton.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.eaton.com.cn/content/dam/eaton/company/news-insights/cybersecurity/pgp-public-key.pdf",
+    "hall_of_fame_url": null,
+    "domains": [
+      "eaton.com.cn"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Product vulnerability reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan kerentanan produk saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-ebay",
     "name": "eBay",
     "country_code": "GLOBAL",
@@ -10157,6 +10196,57 @@
     "notes": {
       "en": "HQ: United States. Emma is a Nashville-based email marketing SaaS with a dedicated vulnerability reporting page.",
       "id": "Emma adalah layanan SaaS pemasaran email yang berbasis di Nashville, Amerika Serikat, dengan halaman pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "global-engoo",
+    "name": "Engoo",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://engoo.co.kr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@engoo.com",
+    "securitytxt_url": "https://engoo.co.kr/.well-known/security.txt",
+    "pgp_key_url": "https://engoo.com/gpg/engoo-security-pubkey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "engoo.com",
+      "engoo.co.kr",
+      "engoo.co.th",
+      "engoo.com.br",
+      "engoo.com.tw",
+      "engoo.com.vn",
+      "engoo.es",
+      "engoo.id",
+      "engoo.io",
+      "engoo.it",
+      "engoo.mx",
+      "engoo.ru",
+      "engoo.com.tr",
+      "engoo.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global reporting contact across many Engoo country domains. The bug bounty is discontinued and rewards are no longer offered. This is not permission to test.",
+      "id": "Kontak pelaporan global di banyak domain negara Engoo. Bug bounty dihentikan dan imbalan tidak lagi ditawarkan. Ini bukan izin pengujian."
     }
   },
   {
@@ -11251,7 +11341,9 @@
       "expedia.es",
       "homeaway.es",
       "expedia.it",
-      "expedia.co.in"
+      "expedia.co.in",
+      "expedia.co.jp",
+      "expedia.co.kr"
     ],
     "channels": [
       "email",
@@ -14131,6 +14223,46 @@
     "notes": {
       "en": "Hall of Fame empty (\"No honourees listed\"); ack ≤7 workdays; narrow surface (own site + Blogger blog config only; Blogger platform flaws go to Google); low prestige, easy first credit; take exact emails from live page",
       "id": "Hall of Fame kosong (\"No honourees listed\"); ack ≤7 hari kerja; permukaan sempit (situs sendiri + konfigurasi blog Blogger saja; celah platform Blogger ke Google); prestise rendah, kredit pertama mudah; ambil email persis dari halaman live"
+    }
+  },
+  {
+    "id": "global-haven",
+    "name": "Haven",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://haven.rs/docs/coordinated-disclosure/",
+    "policy_url": "https://haven.rs/docs/coordinated-disclosure/",
+    "contact_url": "https://haven.rs/cvd",
+    "contact_email": "security@vleue.com",
+    "securitytxt_url": "https://haven.rs/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "haven.rs"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated disclosure channel by Vleue for crates hosted or mirrored on Haven, including malicious crate reports; credit on request. Reporting channel only; no testing authorization is stated.",
+      "id": "Kanal pengungkapan terkoordinasi dari Vleue untuk crate yang dihosting atau dicerminkan di Haven, termasuk laporan crate berbahaya; kredit atas permintaan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -19048,7 +19180,8 @@
       "flashscore.ua",
       "flashscore.si",
       "flashscore.com.tr",
-      "flashscore.gr"
+      "flashscore.gr",
+      "flashscore.co.kr"
     ],
     "channels": [
       "form"
@@ -37120,6 +37253,47 @@
     "notes": {
       "en": "Passive channel: reports welcomed but testing is not authorized; CVE page and unsupported-device list provided. HQ: United States (New York / Basking Ridge).",
       "id": "kanal pasif: laporan diterima tetapi pengujian tidak diizinkan; ada halaman CVE; HQ AS (New York/Basking Ridge)."
+    }
+  },
+  {
+    "id": "global-vesync",
+    "name": "VeSync",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://levoit.au/pages/vesync-security",
+    "policy_url": "https://levoit.au/pages/vesync-security",
+    "contact_url": null,
+    "contact_email": "datasecurity@vesync.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "levoit.au",
+      "vesync.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "VeSync operates a bug bounty program and eligible reports may receive a reward; see the official policy for scope and terms.",
+      "id": "VeSync menjalankan program bug bounty dan laporan yang memenuhi syarat dapat menerima imbalan; lihat kebijakan resmi untuk cakupan dan ketentuannya."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Worldwide coordinated disclosure policy for VeSync consumer IoT appliances, apps, cloud services, firmware and APIs, published on the Levoit Australia storefront. Reports go to datasecurity@vesync.com and anonymous reports are accepted.",
+      "id": "Kebijakan pengungkapan terkoordinasi global untuk perangkat IoT konsumen, aplikasi, layanan cloud, firmware, dan API VeSync, diterbitkan di etalase Levoit Australia. Laporan dikirim ke datasecurity@vesync.com dan laporan anonim diterima."
     }
   },
   {

@@ -229,6 +229,132 @@
     }
   },
   {
+    "id": "jp-g123",
+    "name": "G123",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://g123.jp/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ctw.inc",
+    "securitytxt_url": "https://g123.jp/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "g123.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN",
+      "ZH",
+      "KO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting email at the operator domain ctw.inc. Reporting channel only; no testing authorization is stated.",
+      "id": "Email pelaporan security.txt di domain operator ctw.inc. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "jp-gmo-internet-group",
+    "name": "GMOインターネットグループ株式会社",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://group.gmo/",
+    "policy_url": null,
+    "contact_url": "https://group.gmo/contact/vulnerability/",
+    "contact_email": null,
+    "securitytxt_url": "https://group.gmo/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gmo.jp",
+      "group.gmo"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt points to a vulnerability contact form and states Disclosure: None. Reporting channel only; no testing authorization is stated.",
+      "id": "Security.txt mengarah ke formulir kontak kerentanan dan menyatakan Disclosure: None. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "jp-gmo-pepabo",
+    "name": "GMO Pepabo, Inc.",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://pepabo.com/contact/vulnerability-reporting/",
+    "policy_url": "https://pepabo.com/contact/vulnerability-reporting/",
+    "contact_url": null,
+    "contact_email": "security@pepabo.com",
+    "securitytxt_url": "https://lolipop.jp/.well-known/security.txt",
+    "pgp_key_url": "https://pepabo.com/assets/vulnerability-reporting/keyinfo-pepabo.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "lolipop.jp",
+      "pepabo.com",
+      "shop-pro.jp",
+      "suzuri.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "当社システムへの侵入または侵入の試みが以下に示す条件を守る限りにおいて、セキュリティ研究者に対して、法的措置をとらない方針です",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No reward system is currently in place.",
+      "id": "Saat ini tidak ada sistem imbalan."
+    },
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Japanese hosting provider behind the Lolipop rental server service. Its vulnerability reporting window accepts reports by email with PGP available, prohibits DoS verification and access to other accounts, and states no reward system is currently in place.",
+      "id": "Penyedia hosting Jepang di balik layanan server sewa Lolipop. Jendela pelaporan kerentanannya menerima laporan lewat email dengan PGP tersedia, melarang verifikasi DoS dan akses ke akun lain, serta menyatakan saat ini tidak ada sistem imbalan."
+    }
+  },
+  {
     "id": "jp-hachinohe-city-poc",
     "name": "Hachinohe City PoC",
     "country_code": "JP",
@@ -415,6 +541,44 @@
     "notes": {
       "en": "wide-area municipal union; passive findings only",
       "id": "union municipal wilayah luas; temuan pasif saja"
+    }
+  },
+  {
+    "id": "jp-hulu",
+    "name": "Hulu Japan (HJ Holdings, Inc.)",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hulu.jp/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@hjholdings.jp",
+    "securitytxt_url": "https://www.hulu.jp/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hulu.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting email at HJ Holdings, the operator of Hulu in Japan. Reporting channel only; no testing authorization is stated.",
+      "id": "Email pelaporan security.txt di HJ Holdings, operator Hulu di Jepang. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -872,6 +1036,45 @@
     }
   },
   {
+    "id": "jp-kuruma-news",
+    "name": "Kuruma News",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kuruma-news.jp/",
+    "policy_url": null,
+    "contact_url": "https://mediavague.co.jp/contact/",
+    "contact_email": null,
+    "securitytxt_url": "https://kuruma-news.jp/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kuruma-news.jp"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Japanese automotive news site. Its security.txt routes reports to the operator contact form at mediavague.co.jp and lists Japanese and English; the file shows an expiry of 2026-06-30. No policy inviting testing was found and no testing authorization is granted.",
+      "id": "Situs berita otomotif Jepang. security.txt-nya mengarahkan laporan ke formulir kontak operator di mediavague.co.jp dan mencantumkan bahasa Jepang dan Inggris; berkas itu menunjukkan kedaluwarsa 2026-06-30. Tidak ditemukan kebijakan yang mengundang pengujian dan tidak ada izin pengujian."
+    }
+  },
+  {
     "id": "jp-kyoto-university-iimc-security-txt",
     "name": "Kyoto University Information Security (IIMC)",
     "country_code": "JP",
@@ -910,6 +1113,92 @@
       "id": "Organisasi Lingkungan Informasi Universitas Kyoto menerbitkan security.txt (kedaluwarsa 2027-03-31, bahasa pilihan ja, en) yang Contact-nya berupa formulir pertanyaan untuk urusan keamanan informasi. Halaman keamanan dikelola Institut Manajemen dan Komunikasi Informasi (IIMC). Tidak ada pernyataan perlindungan hukum atau hadiah."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "jp-locondo",
+    "name": "Locondo",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.locondo.jp/shop/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@jade-group.jp",
+    "securitytxt_url": "https://www.locondo.jp/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "locondo.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Rewards are discretionary and are considered only for new, high-impact findings.",
+      "id": "Imbalan bersifat diskresioner dan hanya dipertimbangkan untuk temuan baru berdampak tinggi."
+    },
+    "languages": [
+      "EN",
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Japanese shoe and fashion retailer operated by Jade Group. Only a security.txt contact is published, noting discretionary rewards for high-impact findings. No policy inviting testing was found and no testing authorization is granted.",
+      "id": "Peritel sepatu dan fesyen Jepang yang dioperasikan Jade Group. Hanya kontak security.txt yang diterbitkan, dengan catatan imbalan diskresioner untuk temuan berdampak tinggi. Tidak ditemukan kebijakan yang mengundang pengujian dan tidak ada izin pengujian."
+    }
+  },
+  {
+    "id": "jp-ly-corporation",
+    "name": "LY Corporation",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.lycorp.co.jp/en/privacy-security/security/vulnerability-report/",
+    "policy_url": "https://www.lycorp.co.jp/en/privacy-security/security/vulnerability-report/",
+    "contact_url": null,
+    "contact_email": "ml-bug-report@lycorp.co.jp",
+    "securitytxt_url": "https://line.me/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lycorp.co.jp",
+      "line.me",
+      "line.naver.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary rewards, gifts, or other compensation will be provided.",
+      "id": "Tidak ada imbalan uang, hadiah, atau kompensasi lain yang diberikan."
+    },
+    "languages": [
+      "EN",
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Japanese operator of LINE and Yahoo! JAPAN services. Its unified vulnerability disclosure program accepts email reports for LY Corporation services, limits vulnerability testing to ports 80 and 443, and excludes payment, financial and insurance services from scope.",
+      "id": "Operator Jepang untuk layanan LINE dan Yahoo! JAPAN. Program pengungkapan kerentanannya yang terpadu menerima laporan email untuk layanan LY Corporation, membatasi pengujian kerentanan pada port 80 dan 443, dan mengecualikan layanan pembayaran, keuangan, dan asuransi dari cakupan."
+    }
   },
   {
     "id": "jp-memuro-town-poc",
@@ -991,6 +1280,45 @@
       "id": "Kebijakan pengungkapan yang dikelola sendiri, dengan formulir laporan dan email (kunci PGP tertanam). Kebijakan memuat aturan program dan daftar di luar cakupan, meminta pelapor tidak mengungkapkan temuan sebelum perbaikan, dan menyatakan Mercari tidak akan menempuh tindakan hukum atas riset yang mengikuti pedoman. jp.mercari.com juga menerbitkan security.txt yang mengarah ke security@mercari.com dan kebijakan ini."
     },
     "program_type": "active"
+  },
+  {
+    "id": "jp-mitsubishi-electric",
+    "name": "Mitsubishi Electric",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mitsubishielectric.co.jp/psirt/policy/index.html",
+    "policy_url": "https://www.mitsubishielectric.co.jp/psirt/policy/index.html",
+    "contact_url": "https://www.mitsubishielectric.co.jp/psirt/disclosurepolicy/index.html",
+    "contact_email": null,
+    "securitytxt_url": "https://www.mitsubishielectric.co.jp/.well-known/security.txt",
+    "pgp_key_url": "https://www.mitsubishielectric.co.jp/psirt/pgp/",
+    "hall_of_fame_url": null,
+    "domains": [
+      "mitsubishielectric.co.jp"
+    ],
+    "channels": [
+      "security_txt",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PSIRT product security policy and disclosure contact published via security.txt. Reporting channel only; no testing authorization is stated.",
+      "id": "Kebijakan keamanan produk PSIRT dan kontak pengungkapan diterbitkan melalui security.txt. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "jp-mobara-city-poc",
@@ -1445,6 +1773,45 @@
     }
   },
   {
+    "id": "jp-sakura-internet",
+    "name": "Sakura Internet",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sakura.ad.jp/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "psirt-ml@sakura.ad.jp",
+    "securitytxt_url": "https://www.sakura.ad.jp/.well-known/security.txt",
+    "pgp_key_url": "https://www.sakura.ad.jp/psirt-ml@sakura.ad.jp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "sakura.ad.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt welcomes responsible vulnerability reports and states there is no bug bounty or monetary reward. Reporting channel only; no testing authorization is stated.",
+      "id": "security.txt menyambut laporan kerentanan yang bertanggung jawab dan menyatakan tidak ada bug bounty atau imbalan uang. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "jp-shinshinotsu-village-poc",
     "name": "Shinshinotsu Village CSIRT",
     "country_code": "JP",
@@ -1518,6 +1885,84 @@
     "notes": {
       "en": "PoC in the Administrative Management Division of Shirakawa City for serious incidents involving city systems and data; contact by phone, fax or the inquiry form.",
       "id": "PoC di Divisi Manajemen Administrasi Pemerintah Kota Shirakawa untuk insiden serius pada sistem dan data kota; kontak melalui telepon, faks, atau formulir pertanyaan."
+    }
+  },
+  {
+    "id": "jp-six-apart-japan",
+    "name": "Six Apart Japan",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sixapart.jp/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "mt-security@sixapart.jp",
+    "securitytxt_url": "https://www.sixapart.jp/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sixapart.jp",
+      "movabletype.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt contact for Six Apart Japan and Movable Type. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak security.txt untuk Six Apart Japan dan Movable Type. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "jp-smarthr",
+    "name": "SmartHR",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://smarthr.jp/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@smarthr.co.jp",
+    "securitytxt_url": "https://smarthr.jp/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://smarthr.jp/security/",
+    "domains": [
+      "smarthr.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt reporting contact with an acknowledgements page. Reporting channel only; no testing authorization is stated.",
+      "id": "Kontak pelaporan security.txt dengan halaman penghargaan. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1897,6 +2342,45 @@
     "notes": {
       "en": "last updated Apr 2023",
       "id": "terakhir diperbarui Apr 2023"
+    }
+  },
+  {
+    "id": "jp-traffic-news",
+    "name": "乗りものニュース",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://trafficnews.jp/",
+    "policy_url": null,
+    "contact_url": "https://mediavague.co.jp/contact/",
+    "contact_email": null,
+    "securitytxt_url": "https://trafficnews.jp/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trafficnews.jp"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via the operator contact form named in security.txt, which expired on 2026-06-30. This listing does not grant permission to test.",
+      "id": "Hanya kontak pelaporan melalui formulir operator yang disebut di security.txt, yang kedaluwarsa pada 2026-06-30. Pencatatan ini tidak memberi izin pengujian."
     }
   },
   {

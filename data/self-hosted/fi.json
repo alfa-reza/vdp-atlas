@@ -119,6 +119,44 @@
     }
   },
   {
+    "id": "fi-casambi",
+    "name": "Casambi",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://casambi.us/vulnerability-disclosure-policy/",
+    "policy_url": "https://casambi.us/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "casambisecurity@us.casambi-e6.seravo.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "casambi.com",
+      "casambi.us"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy of Casambi Technologies Oy, placed in Finland rather than the United States. Scope covers listed casambi.com services and apps, not the marketing or support sites.",
+      "id": "Kebijakan Casambi Technologies Oy, ditempatkan di Finlandia, bukan Amerika Serikat. Cakupan meliputi layanan casambi.com yang tercantum dan aplikasi, bukan situs pemasaran atau dukungan."
+    }
+  },
+  {
     "id": "fi-castren-snellman",
     "name": "Castrén & Snellman",
     "country_code": "FI",

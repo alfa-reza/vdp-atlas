@@ -7618,6 +7618,45 @@
     "source": "vdp-atlas"
   },
   {
+    "id": "id-myinternship",
+    "name": "MyInternship",
+    "country_code": "ID",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://myinternship.id/security-policy",
+    "policy_url": "https://myinternship.id/security-policy",
+    "contact_url": null,
+    "contact_email": "security@myinternship.id",
+    "securitytxt_url": "https://myinternship.id/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://myinternship.id/security-policy#acknowledgements",
+    "domains": [
+      "myinternship.id"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "MyInternship considers security research conducted in accordance with this policy to be authorized.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy with defined scope and safe harbor for research conducted under the policy.",
+      "id": "Kebijakan pengungkapan bertanggung jawab dengan cakupan yang jelas dan safe harbor untuk riset yang dilakukan sesuai kebijakan."
+    }
+  },
+  {
     "id": "id-nganjuk-csirt",
     "name": "Nganjuk-CSIRT",
     "country_code": "ID",
