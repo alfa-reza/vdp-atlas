@@ -1,5 +1,162 @@
 [
   {
+    "id": "si-acros",
+    "name": "ACROS",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://acrossecurity.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@acrossecurity.com",
+    "securitytxt_url": "https://acrossecurity.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.acrossecurity.com/pgpkey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "acros.si",
+      "acrossecurity.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovenian security company in Maribor. Its security.txt invites reports of security issues by email, promises public acknowledgement of valid contributions, and states there is no bug bounty. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Perusahaan keamanan Slovenia di Maribor. security.txt-nya mengundang laporan masalah keamanan lewat email, menjanjikan pengakuan publik atas kontribusi yang valid, dan menyatakan tidak ada bug bounty. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "si-adria-media",
+    "name": "Adria Media",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.metropolitan.si/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@adriadigital.si",
+    "securitytxt_url": "https://www.metropolitan.si/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "metropolitan.si",
+      "adriamedia.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group security contact for Adria Media brands such as Metropolitan, published in security.txt; reporting channel only, no testing permission is stated.",
+      "id": "Kontak keamanan grup untuk merek Adria Media seperti Metropolitan, diterbitkan di security.txt; hanya kanal pelaporan, tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "si-aero-print",
+    "name": "Aero Print",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://aeroprint.si/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "mag@mag.fyi",
+    "securitytxt_url": "https://aeroprint.si/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aeroprint.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Printing company in Ljubljana, Slovenia. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Perusahaan percetakan di Ljubljana, Slovenia. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "si-alter",
+    "name": "Alter.si",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://alter.si/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ziga@alter.si",
+    "securitytxt_url": "https://alter.si/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alter.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovenian online forum community. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Komunitas forum daring Slovenia. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "si-bankart",
     "name": "Bankart",
     "country_code": "SI",
@@ -42,6 +199,238 @@
     }
   },
   {
+    "id": "si-data",
+    "name": "Data d.o.o.",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://data.si/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ales.zevnik@data.si",
+    "securitytxt_url": "https://data.si/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "data.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovenian business services company publishing a security.txt with a named staff contact. Reporting contact only; no testing permission is stated.",
+      "id": "Perusahaan jasa bisnis Slovenia yang menerbitkan security.txt dengan kontak staf bernama. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "si-loterija-slovenije",
+    "name": "Loterija Slovenije",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.loterija.si/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@loterija.si",
+    "securitytxt_url": "https://www.loterija.si/security.txt",
+    "pgp_key_url": "https://ns-b.loterija.si/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "loterija.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Loterija Slovenije, with a PGP key; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Loterija Slovenije, dengan kunci PGP; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "si-podjetniski-sklad",
+    "name": "Slovenski podjetniški sklad",
+    "country_code": "SI",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.podjetniskisklad.si/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tilen.guzelj@podjetniskisklad.si",
+    "securitytxt_url": "https://www.podjetniskisklad.si/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "podjetniskisklad.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing permission is stated.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "si-primorske-novice",
+    "name": "Primorske novice",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://primorske.si/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "help@primorske.si",
+    "securitytxt_url": "https://primorske.si/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "primorske.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing permission is stated.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "si-rechazo",
+    "name": "Rechazo AI",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://rechazo.si/legal/security",
+    "policy_url": "https://rechazo.si/legal/security",
+    "contact_url": null,
+    "contact_email": "security@rechazo.si",
+    "securitytxt_url": "https://rechazo.si/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rechazo.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We won't take legal action against good-faith research that follows these rules",
+    "recognition": [
+      "thanks",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy for rechazo.si with explicit safe harbour for good faith research within its rules; credit in a thank-you list and a reference letter on request, no cash rewards.",
+      "id": "Policy vulnerability disclosure untuk rechazo.si dengan safe harbour eksplisit bagi riset good faith sesuai aturannya; kredit di daftar terima kasih dan surat referensi atas permintaan, tanpa imbalan tunai."
+    }
+  },
+  {
+    "id": "si-register-si",
+    "name": "Register.si",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.register.si/en/responsible-disclosure-policy/",
+    "policy_url": "https://www.register.si/en/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "dns@register.si",
+    "securitytxt_url": "https://www.register.si/.well-known/security.txt",
+    "pgp_key_url": "https://www.register.si/.well-known/pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "register.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will attach no legal consequences related to your research of that issue",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy of the .si registry stating what can be tested and promising no legal consequences for research following its rules; no rewards and no hall of fame.",
+      "id": "Policy responsible disclosure registry .si yang menyatakan apa yang boleh diuji dan menjanjikan tanpa konsekuensi hukum bagi riset yang mengikuti aturannya; tanpa imbalan dan tanpa hall of fame."
+    }
+  },
+  {
     "id": "si-si-cert",
     "name": "SI-CERT / Nacionalni odzivni center za kibernetsko varnost",
     "country_code": "SI",
@@ -80,5 +469,44 @@
       "id": "CSIRT nasional Slovenia sekaligus koordinator resmi pengungkapan kerentanan secara terkoordinasi menurut Undang-Undang Keamanan Informasi (ZinfV-1). Kerentanan dilaporkan lewat email ke cert@cert.si; SI-CERT bertindak sebagai perantara tepercaya dan menjaga anonimitas pelapor."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "si-tax-fin-lex",
+    "name": "Tax-Fin-Lex d.o.o.",
+    "country_code": "SI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.tax-fin-lex.si/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@tax-fin-lex.si",
+    "securitytxt_url": "https://tax-fin-lex.si/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tax-fin-lex.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting contact via security.txt for the Slovenian legal portal Tax-Fin-Lex; no testing permission stated.",
+      "id": "Kontak pelaporan keamanan pasif melalui security.txt untuk portal hukum Slovenia Tax-Fin-Lex; tidak ada izin pengujian yang dinyatakan."
+    }
   }
 ]
