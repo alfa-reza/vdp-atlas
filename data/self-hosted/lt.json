@@ -1,5 +1,281 @@
 [
   {
+    "id": "lt-auksciausia-pavara",
+    "name": "Aukščiausia pavara",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://auksciausiapavara.lt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@auksciausiapavara.lt",
+    "securitytxt_url": "https://auksciausiapavara.lt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "auksciausiapavara.lt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "LT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Auto service company in Kaunas, Lithuania. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Perusahaan servis mobil di Kaunas, Lituania. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "lt-autoaibe",
+    "name": "Autoaibe",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://autoaibe.lt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@autoaibe.lt",
+    "securitytxt_url": "https://autoaibe.lt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "autoaibe.lt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "LT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Lithuanian company domain. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Domain perusahaan Lituania. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "lt-barbora",
+    "name": "Barbora",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://barbora.lt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@barbora.lt",
+    "securitytxt_url": "https://barbora.lt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "barbora.lt",
+      "barbora.lv"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "LT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Lithuanian online grocery Barbora; the Lithuanian and Latvian domains share one security contact. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Toko bahan makanan daring Lituania Barbora; domain Lituania dan Latvia berbagi satu kontak keamanan. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "lt-bite",
+    "name": "Bite",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.bite.lt/atsakingas-atskleidimas",
+    "policy_url": "https://www.bite.lt/atsakingas-atskleidimas",
+    "contact_url": null,
+    "contact_email": "disclosure@bite.lt",
+    "securitytxt_url": "https://www.bite.lt/security.txt",
+    "pgp_key_url": "https://www.bite.lv/sites/default/files/sf_banners/09_2022/responsible-disclosure_0xb5a2cc4e_public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bite.lt",
+      "bite.lv"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Bitė nesiima teisinių veiksmų prieš asmenis, kurie atskleidžia saugumo spragas laikydamiesi pateiktų atsakingo atskleidimo programos sąlygų",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "LT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bite Group responsible disclosure program covering Lithuania and Latvia, with scoped vulnerability search and rewards.",
+      "id": "Program responsible disclosure Bite Group untuk Lithuania dan Latvia, dengan pencarian kerentanan dalam scope dan imbalan."
+    }
+  },
+  {
+    "id": "lt-ignitis-grupe",
+    "name": "Ignitis grupė",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ignitisgrupe.lt/kontaktai",
+    "policy_url": "https://ignitisgrupe.lt/kontaktai",
+    "contact_url": null,
+    "contact_email": "soc@ignitis.lt",
+    "securitytxt_url": "https://ignitis.lt/security.txt",
+    "pgp_key_url": "https://ignitisgrupe.lt/soc@ignitis.lt.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ignitis.lt",
+      "ignitisgrupe.lt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "LT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ignitis group contacts page asks that information security incidents be reported to soc@ignitis.lt (PGP available); no testing authorization is stated.",
+      "id": "Halaman kontak Ignitis grupė meminta insiden keamanan informasi dilaporkan ke soc@ignitis.lt (PGP tersedia); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "lt-maxima",
+    "name": "Maxima",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.maxima.lt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@franmax.eu",
+    "securitytxt_url": "https://www.maxima.lt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "maxima.lt",
+      "maxima.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "LT",
+      "ET",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for the Maxima group, covering maxima.lt and maxima.ee through the group SOC; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk grup Maxima, mencakup maxima.lt dan maxima.ee melalui SOC grup; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "lt-mes-darom",
+    "name": "Mes darom",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mesdarom.lt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "komunikacija@mesdarom.lt",
+    "securitytxt_url": "https://mesdarom.lt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mesdarom.lt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "LT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Mes darom; no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Mes darom; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "lt-nksc-cert-lt",
     "name": "NKSC / CERT-LT",
     "country_code": "LT",
@@ -36,6 +312,122 @@
     "notes": {
       "en": "Open to international researchers. National CVD channel: report vulnerabilities to NKSC and the affected organisation within 24 hours, public disclosure only after 90 days; report via the responsible-disclosure form or cert@nksc.lt (PGP); manual/passive methods preferred, stop once a flaw is confirmed.",
       "id": "Terbuka untuk peneliti internasional. Kanal CVD nasional: laporkan kerentanan ke NKSC dan organisasi terdampak dalam 24 jam, pengungkapan publik hanya setelah 90 hari; lapor via formulir atau cert@nksc.lt (PGP); utamakan metode manual/pasif, berhenti begitu celah terkonfirmasi."
+    }
+  },
+  {
+    "id": "lt-olybet",
+    "name": "Olybet",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.olybet.lt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ltroleheadofitdevelopment@oc.eu",
+    "securitytxt_url": "https://www.olybet.lt/.well-known/security.txt",
+    "pgp_key_url": "https://www.olybet.lt/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "olybet.lt",
+      "olybet.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "lt-pasvalys",
+    "name": "Pasvalys District Municipality",
+    "country_code": "LT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.pasvalys.lt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "emilis.trinskis@pasvalys.lt",
+    "securitytxt_url": "https://www.pasvalys.lt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pasvalys.lt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "LT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing permission is stated.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "lt-scoris",
+    "name": "Scoris",
+    "country_code": "LT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://scoris.lt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "antanas@scoris.lt",
+    "securitytxt_url": "https://scoris.lt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "scoris.lt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "LT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing permission is stated.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
