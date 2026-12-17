@@ -1,5 +1,43 @@
 [
   {
+    "id": "tr-a101",
+    "name": "A101",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://a101.com.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bilgiguvenligi@a101.com.tr",
+    "securitytxt_url": "https://a101.com.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "a101.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
+      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    }
+  },
+  {
     "id": "tr-ak-ansa",
     "name": "Akçansa",
     "country_code": "TR",
@@ -39,6 +77,123 @@
     }
   },
   {
+    "id": "tr-ak-yatirim",
+    "name": "Ak Yatırım",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.akyatirim.com.tr/tr",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@akyatirim.com.tr",
+    "securitytxt_url": "https://www.akyatirim.com.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "akyatirim.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
+      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    }
+  },
+  {
+    "id": "tr-ankara-film-festivali",
+    "name": "Ankara Film Festivali",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://filmfestankara.org.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ozangurbuz1@gmail.com",
+    "securitytxt_url": "https://filmfestankara.org.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "filmfestankara.org.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt; no testing authorization stated, reporting only.",
+      "id": "Kontak keamanan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    }
+  },
+  {
+    "id": "tr-bahcesehir-university",
+    "name": "Bahçeşehir University",
+    "country_code": "TR",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://bau.edu.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sistemyonetimi@cc.bau.edu.tr",
+    "securitytxt_url": "https://bahcesehir.edu.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bahcesehir.edu.tr",
+      "bau.edu.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
+      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    }
+  },
+  {
     "id": "tr-bildirim-io",
     "name": "Bildirim.io",
     "country_code": "TR",
@@ -73,6 +228,44 @@
     "notes": {
       "en": "thanks-list credit; SSRF/tenant-isolation/API-key surface",
       "id": "kredit thanks list; permukaan SSRF/isolasi tenant/API keys"
+    }
+  },
+  {
+    "id": "tr-boyner",
+    "name": "Boyner",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.boyner.com.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@boyner.com.tr",
+    "securitytxt_url": "https://www.boyner.com.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boyner.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
+      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
     }
   },
   {
@@ -115,6 +308,45 @@
     }
   },
   {
+    "id": "tr-cagalogluhamami",
+    "name": "Çağaloğlu Hamamı",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cagalogluhamami.com.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@cagalogluhamami.com.tr",
+    "securitytxt_url": "https://cagalogluhamami.com.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cagalogluhamami.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "tr-denizbank",
     "name": "DenizBank",
     "country_code": "TR",
@@ -150,6 +382,46 @@
     "notes": {
       "en": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap.",
       "id": "Bank Türkiye (grup Emirates NBD). Cakupan: aplikasi web/mobile, API, web/mobile Wina dan Moskwa, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Daftar di luar cakupan panjang. Tanpa SLA atau hadiah yang dipublikasikan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "tr-denktas",
+    "name": "Denktaş Hukuk Bürosu",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://denktas.av.tr/",
+    "policy_url": null,
+    "contact_url": "https://denktas.av.tr/iletisim-formu",
+    "contact_email": "info@denktas.av.tr",
+    "securitytxt_url": "https://denktas.av.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "denktas.av.tr"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
+      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
     }
   },
   {
@@ -192,6 +464,44 @@
     }
   },
   {
+    "id": "tr-elle",
+    "name": "ELLE",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.elle.com.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "hostmaster@doganburda.com",
+    "securitytxt_url": "https://www.elle.com.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "elle.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt; no testing authorization stated, reporting only.",
+      "id": "Kontak keamanan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    }
+  },
+  {
     "id": "tr-emko-elektronik",
     "name": "EMKO Elektronik",
     "country_code": "TR",
@@ -230,6 +540,125 @@
     }
   },
   {
+    "id": "tr-erdem-hastahanesi",
+    "name": "Erdem Hastahanesi",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://erdemhastahanesi.com.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "metin.temel@erdemhastahanesi.com.tr",
+    "securitytxt_url": "https://erdemhastahanesi.com.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "erdemhastahanesi.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt; no testing authorization stated, reporting only.",
+      "id": "Kontak keamanan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    }
+  },
+  {
+    "id": "tr-global-menkul-degerler",
+    "name": "Global Menkul Değerler",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.global.com.tr/",
+    "policy_url": null,
+    "contact_url": "https://srs.s4e.io/global.com.tr/report",
+    "contact_email": null,
+    "securitytxt_url": "https://www.global.com.tr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://srs.s4e.io/global.com.tr",
+    "domains": [
+      "global.com.tr"
+    ],
+    "channels": [
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt points to a disclosure report portal with an acknowledgments page; no testing authorization stated, reporting only.",
+      "id": "Security.txt mengarah ke portal laporan disclosure dengan halaman acknowledgments; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    }
+  },
+  {
+    "id": "tr-hopi",
+    "name": "Hopi",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://hopi.com.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@hopi.com.tr",
+    "securitytxt_url": "https://hopi.com.tr/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hopi.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Reports are rewarded as per Hopi's own reward policy; amounts are not stated in security.txt.",
+      "id": "Laporan diberi imbalan sesuai kebijakan imbalan Hopi sendiri; nominal tidak dinyatakan di security.txt."
+    },
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt invites bounty hunters to forward vulnerabilities found in Hopi systems and states reports are rewarded per its own reward policy; no safe harbor stated.",
+      "id": "security.txt mengundang bounty hunter meneruskan kerentanan yang ditemukan di sistem Hopi dan menyatakan laporan diberi imbalan sesuai kebijakan imbalannya; safe harbor tidak dinyatakan."
+    }
+  },
+  {
     "id": "tr-i-stanbul-b-y-k-ehir-belediyesi-i-bb",
     "name": "İstanbul Büyükşehir Belediyesi (İBB)",
     "country_code": "TR",
@@ -264,6 +693,123 @@
     "notes": {
       "en": "Checked IBB and major municipalities: none publishes a VDP or security.txt, only general information-security policies. Passive reporting via USOM only; do not test.",
       "id": "Pemeriksaan IBB dan sejumlah pemda besar tidak menemukan VDP maupun security.txt resmi, hanya kebijakan keamanan informasi umum. Pelaporan pasif lewat USOM saja; jangan menguji."
+    }
+  },
+  {
+    "id": "tr-ifade-ozgurlugu-dernegi",
+    "name": "İfade Özgürlüğü Derneği",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ifade.org.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "iletisim@ifade.org.tr",
+    "securitytxt_url": "https://ifade.org.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ifade.org.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a general contact email only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan email kontak umum; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "tr-ihlas-haber-ajansi",
+    "name": "İhlas Haber Ajansı",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.iha.com.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sysadminlist@iha.com.tr",
+    "securitytxt_url": "https://iha.com.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iha.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists sysadmin contacts (also serhat.umar@iha.com.tr); the linked security-policy page returned 404 and no testing permission is stated.",
+      "id": "security.txt mencantumkan kontak sysadmin (juga serhat.umar@iha.com.tr); halaman security-policy yang ditautkan mengembalikan 404 dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "tr-marka-studio",
+    "name": "Marka Studio",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://markastudio.com.tr/tr/guvenlik/",
+    "policy_url": "https://markastudio.com.tr/tr/guvenlik/",
+    "contact_url": null,
+    "contact_email": "marka@markastudio.com.tr",
+    "securitytxt_url": "https://markastudio.com.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "markastudio.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy asks reporters to email noticed vulnerabilities and states there is no paid bug bounty; no testing permission is stated.",
+      "id": "Kebijakan responsible disclosure meminta pelapor mengirim email tentang kerentanan yang disadari dan menyatakan tidak ada bug bounty berbayar; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -344,6 +890,44 @@
     }
   },
   {
+    "id": "tr-pistar-turkiye",
+    "name": "Pi-Star Türkiye & HOBE Dijital",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://pistar.com.tr/gizlilik",
+    "policy_url": "https://pistar.com.tr/gizlilik",
+    "contact_url": null,
+    "contact_email": "info@pistar.com.tr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pistar.com.tr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Privacy and security policy lists info@pistar.com.tr for security notifications; no testing authorization is stated, report findings only.",
+      "id": "Kebijakan privasi dan keamanan mencantumkan info@pistar.com.tr untuk notifikasi keamanan; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    }
+  },
+  {
     "id": "tr-pona-teknoloji",
     "name": "PONA Teknoloji",
     "country_code": "TR",
@@ -380,6 +964,84 @@
     "notes": {
       "en": "acknowledgments list (2026 empty) + written letter on request; confirm scope by email first",
       "id": "daftar pengakuan (2026 kosong) + surat terima kasih tertulis atas permintaan; konfirmasi scope via email dulu"
+    }
+  },
+  {
+    "id": "tr-rumeli-universitesi",
+    "name": "Rumeli Üniversitesi",
+    "country_code": "TR",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://rumeli.edu.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "mustafa.karagoz@rumeli.edu.tr",
+    "securitytxt_url": "https://rumeli.edu.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rumeli.edu.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Istanbul Rumeli University; security.txt expired 2025-12-01. Security contact published via security.txt only; no testing authorization is stated, report findings only.",
+      "id": "Universitas Rumeli Istanbul; security.txt kedaluwarsa 2025-12-01. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    }
+  },
+  {
+    "id": "tr-tekirdag-namik-kemal-university",
+    "name": "Tekirdağ Namık Kemal Üniversitesi",
+    "country_code": "TR",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.nku.edu.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bidb@nku.edu.tr",
+    "securitytxt_url": "https://www.nku.edu.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nku.edu.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists the university IT department contact only; no testing permission is stated.",
+      "id": "security.txt hanya mencantumkan kontak unit IT universitas; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -422,6 +1084,45 @@
     }
   },
   {
+    "id": "tr-togg",
+    "name": "Togg",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://togg.com.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@toggcare.com.tr",
+    "securitytxt_url": "https://togg.com.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "togg.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "tr-turkey",
     "name": "Turkey",
     "country_code": "TR",
@@ -456,6 +1157,123 @@
     "notes": {
       "en": "trcert@usom.gov.tr; report form https://www.usom.gov.tr/ihbar-bildir.html; USOM functions sit under Siber Guvenlik Baskanligi; passive findings only; TESKI/SASKI are vendor Nextcloud instances.",
       "id": "trcert@usom.gov.tr; formulir https://www.usom.gov.tr/ihbar-bildir.html; fungsi USOM berada di bawah Siber Guvenlik Baskanligi; hanya temuan pasif; TESKI/SASKI adalah instans vendor Nextcloud."
+    }
+  },
+  {
+    "id": "tr-turmob",
+    "name": "TÜRMOB",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.turmob.org.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@turmob.org.tr",
+    "securitytxt_url": "https://www.turmob.org.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "turmob.org.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "tr-ufuk-universitesi",
+    "name": "Ufuk Üniversitesi",
+    "country_code": "TR",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.ufuk.edu.tr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bilgiislem@ufuk.edu.tr",
+    "securitytxt_url": "https://www.ufuk.edu.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ufuk.edu.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif universitas melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "tr-urly",
+    "name": "URLy",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://urly.tr/security",
+    "policy_url": "https://urly.tr/security",
+    "contact_url": null,
+    "contact_email": "security@urly.tr",
+    "securitytxt_url": "https://urly.tr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "urly.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "To the extent permitted by law, URLy commits not to initiate legal action against researchers conducting good-faith security research in compliance with this Policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Link management platform with a disclosure policy permitting good-faith testing within limits and an explicit safe harbor.",
+      "id": "Platform manajemen tautan dengan kebijakan pengungkapan yang mengizinkan pengujian good faith dalam batas dan safe harbor eksplisit."
     }
   },
   {

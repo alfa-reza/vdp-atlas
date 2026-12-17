@@ -4571,6 +4571,46 @@
     }
   },
   {
+    "id": "global-coda-payments",
+    "name": "Coda Payments",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.coda.co/policy/coda-payments-vulnerability-disclosure-policy/",
+    "policy_url": "https://www.coda.co/policy/coda-payments-vulnerability-disclosure-policy/",
+    "contact_url": "https://docs.google.com/forms/d/e/1FAIpQLSeYhakiEbaPgcGl8fJFYsk-y_VbR4t292rXiN7JFY15nL8-Xg/viewform?usp=sf_link",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coda.co"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Rewards are offered for eligible vulnerabilities; amounts are not stated in the reviewed policy text.",
+      "id": "Imbalan ditawarkan untuk kerentanan yang memenuhi syarat; jumlahnya tidak dinyatakan dalam teks kebijakan yang ditinjau."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty policy with an in-scope domain list across Coda brands; reports only via the submission form, one vulnerability per submission. Check the official policy for current scope and rules.",
+      "id": "Kebijakan bug bounty dengan daftar domain dalam cakupan di berbagai merek Coda; laporan hanya melalui formulir pengiriman, satu kerentanan per pengiriman. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
     "id": "global-code-climate",
     "name": "Code Climate",
     "country_code": "GLOBAL",
@@ -7642,6 +7682,43 @@
     }
   },
   {
+    "id": "global-elogic",
+    "name": "Elogic",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://elogic.co/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@elogic.co",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "elogic.co"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in the risk register; no vulnerability disclosure policy or testing authorization was found, so no testing permission is granted.",
+      "id": "Kontak keamanan dimuat di risk register; tidak ditemukan policy disclosure atau izin pengujian, jadi tidak ada izin pengujian."
+    }
+  },
+  {
     "id": "global-ember-js",
     "name": "Ember.js",
     "country_code": "GLOBAL",
@@ -7752,6 +7829,45 @@
     "notes": {
       "en": "HQ: United States. Emma is a Nashville-based email marketing SaaS with a dedicated vulnerability reporting page.",
       "id": "Emma adalah layanan SaaS pemasaran email yang berbasis di Nashville, Amerika Serikat, dengan halaman pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "global-engoo",
+    "name": "Engoo",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://engoo.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@engoo.com",
+    "securitytxt_url": "https://engoo.com.tr/.well-known/security.txt",
+    "pgp_key_url": "https://engoo.com/gpg/engoo-security-pubkey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "engoo.com",
+      "engoo.com.tr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global security.txt across country sites; bug bounty discontinued and no rewards offered, genuine reports still welcomed; no testing authorization stated, reporting only.",
+      "id": "Security.txt global di situs berbagai negara; bug bounty dihentikan dan tidak ada reward, laporan asli tetap diterima; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
     }
   },
   {
@@ -8891,7 +9007,9 @@
     "pgp_key_url": "https://responsible-disclosure.security.flix.tech/pgp.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "global.flixbus.com"
+      "global.flixbus.com",
+      "flixbus.com.tr",
+      "kamilkoc.com.tr"
     ],
     "channels": [
       "email"
@@ -10510,7 +10628,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "group.renault.com"
+      "group.renault.com",
+      "dacia.com.tr",
+      "renault.com.tr"
     ],
     "channels": [
       "email"
@@ -10643,6 +10763,44 @@
     "notes": {
       "en": "HackerRank's trust page includes a Responsible Disclosure Policy directing reports to security@hackerrank.com and saying it will reward the first reporter, without stating amounts on the page read.",
       "id": "Halaman kepercayaan HackerRank memuat Kebijakan Pengungkapan Bertanggung Jawab yang mengarahkan laporan ke security@hackerrank.com dan menyatakan akan memberikan penghargaan kepada pelapor pertama, tanpa menyebut jumlah pada halaman yang dibaca."
+    }
+  },
+  {
+    "id": "global-halocard",
+    "name": "Halocard",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://halocard.co/security",
+    "policy_url": "https://halocard.co/security",
+    "contact_url": null,
+    "contact_email": "security@halocard.co",
+    "securitytxt_url": "https://halocard.co/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "halocard.co"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to follow this policy while researching and reporting a vulnerability, we will treat your research as authorised.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Worldwide service (customers in 120+ countries); coordinated disclosure policy with safe harbour for good faith research within scope; credit on request.",
+      "id": "Layanan worldwide (pelanggan di 120+ negara); policy coordinated disclosure dengan safe harbour untuk riset good faith dalam scope; kredit atas permintaan."
     }
   },
   {
@@ -14448,7 +14606,9 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.livesport.eu"
+      "bugbounty.livesport.eu",
+      "flashscore.com.tr",
+      "flashscore.gr"
     ],
     "channels": [
       "form"
@@ -19810,6 +19970,44 @@
     "notes": {
       "en": "HQ: United States. Plex runs a media streaming platform and publishes a support article on reporting security issues.",
       "id": "Plex mengoperasikan platform streaming media dan menerbitkan artikel dukungan tentang pelaporan masalah keamanan."
+    }
+  },
+  {
+    "id": "global-pointfive",
+    "name": "PointFive",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.pointfive.co/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@pointfive.co",
+    "securitytxt_url": "https://pointfive.co/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pointfive.co"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Enterprise FinOps platform; trust center linked but its disclosure text was not readable in evidence. Security contact published via security.txt only; no testing authorization is stated, report findings only.",
+      "id": "Platform FinOps enterprise; trust center tertaut tetapi teks disclosure-nya tidak terbaca di evidence. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
     }
   },
   {
@@ -26331,6 +26529,48 @@
     }
   },
   {
+    "id": "global-teamevo",
+    "name": "TeamEvo",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://teamevo.co/vulnerability-disclosure-policy",
+    "policy_url": "https://teamevo.co/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@teamevo.co",
+    "securitytxt_url": "https://teamevo.co/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "teamevo.co"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "When research is conducted in good faith and follows this policy, we consider it authorised within the scope described above and will not initiate legal or law-enforcement action for those activities.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No public bug bounty programme; submitting a report does not create an obligation to provide a reward.",
+      "id": "Tidak ada program bug bounty publik; mengirim laporan tidak menimbulkan kewajiban memberi hadiah."
+    },
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Employee platform with a vulnerability disclosure policy, testing rules, and an explicit safe harbour for good-faith research.",
+      "id": "Platform karyawan dengan kebijakan pengungkapan kerentanan, aturan pengujian, dan safe harbour eksplisit untuk riset good faith."
+    }
+  },
+  {
     "id": "global-techsmith",
     "name": "TechSmith",
     "country_code": "GLOBAL",
@@ -30328,7 +30568,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "yandex.com"
+      "yandex.com",
+      "yandex.com.tr"
     ],
     "channels": [
       "form"
@@ -30538,6 +30779,43 @@
     }
   },
   {
+    "id": "global-zelp",
+    "name": "ZELP",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.zelp.co/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.zelp.co/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@zelp.co",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zelp.co"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "ZELP will not initiate or support legal action in relation to your activities in identifying vulnerabilities, as long as you follow the guidelines in this policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Livestock technology company with a vulnerability disclosure policy covering its devices, platform, and website, with an explicit safe harbour.",
+      "id": "Perusahaan teknologi peternakan dengan kebijakan pengungkapan kerentanan yang mencakup perangkat, platform, dan situsnya, dengan safe harbour eksplisit."
+    }
+  },
+  {
     "id": "global-zeta",
     "name": "Zeta",
     "country_code": "GLOBAL",
@@ -30683,6 +30961,49 @@
     "notes": {
       "en": "Zimbra is an open-source email and collaboration platform that maintains a responsible disclosure policy.",
       "id": "Zimbra adalah platform email dan kolaborasi sumber terbuka yang memiliki kebijakan pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "global-zip",
+    "name": "Zip",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://zip.co/vulnerability-disclosure-program",
+    "policy_url": "https://zip.co/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": "cybersecurity@zip.co",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zip.co",
+      "quadpay.com",
+      "getpocketbook.com",
+      "zipmoney.com.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Remuneration or rewards are not obliged and remain at Zip's full discretion.",
+      "id": "Imbalan atau hadiah tidak wajib dan sepenuhnya berada pada diskresi Zip."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Buy now pay later provider with a vulnerability disclosure program covering Zip, QuadPay, Pocketbook, and Zip Money domains; no safe harbor stated.",
+      "id": "Penyedia buy now pay later dengan program pengungkapan kerentanan yang mencakup domain Zip, QuadPay, Pocketbook, dan Zip Money; safe harbor tidak dinyatakan."
     }
   },
   {

@@ -4837,6 +4837,43 @@
     }
   },
   {
+    "id": "us-doulado",
+    "name": "Doulado",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://doulado.co/security-vulnerability-disclosure-policy/",
+    "policy_url": "https://doulado.co/security-vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@doulado.co",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "doulado.co"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who: Make a good faith effort to comply with this policy",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy invites reports and directs testing to test.doulado.co, not the live application; public credit with permission.",
+      "id": "Policy mengundang laporan dan mengarahkan pengujian ke test.doulado.co, bukan aplikasi live; kredit publik dengan izin."
+    }
+  },
+  {
     "id": "us-drexel-university",
     "name": "Drexel University",
     "country_code": "US",
