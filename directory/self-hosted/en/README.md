@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/README.md)
 
-- [Global & Multi-Country Programs](global.md) · 764 active · 62 passive
+- [Global & Multi-Country Programs](global.md) · 764 active · 72 passive
 
 ## Countries with active programs (111)
 
@@ -31,17 +31,17 @@
 | [Colombia](Colombia.md) | 2 | 6 |
 | [Croatia](Croatia.md) | 2 | 2 |
 | [Cyprus](Cyprus.md) | 1 | 2 |
-| [Czech Republic](Czech-Republic.md) | 9 | 11 |
+| [Czech Republic](Czech-Republic.md) | 10 | 11 |
 | [Côte d'Ivoire](Cote-d-Ivoire.md) | 2 | 3 |
-| [Denmark](Denmark.md) | 11 | 9 |
+| [Denmark](Denmark.md) | 11 | 10 |
 | [Dominican Republic](Dominican-Republic.md) | 5 | 0 |
 | [Ecuador](Ecuador.md) | 3 | 4 |
 | [Egypt](Egypt.md) | 7 | 5 |
 | [Estonia](Estonia.md) | 2 | 4 |
-| [Finland](Finland.md) | 5 | 9 |
+| [Finland](Finland.md) | 5 | 11 |
 | [France](France.md) | 12 | 31 |
 | [Georgia](Georgia.md) | 3 | 3 |
-| [Germany](Germany.md) | 50 | 29 |
+| [Germany](Germany.md) | 51 | 34 |
 | [Greece](Greece.md) | 1 | 4 |
 | [Guinea](Guinea.md) | 1 | 1 |
 | [Hungary](Hungary.md) | 1 | 1 |
@@ -78,7 +78,7 @@
 | [New Zealand](New-Zealand.md) | 13 | 10 |
 | [Nigeria](Nigeria.md) | 5 | 8 |
 | [North Macedonia](North-Macedonia.md) | 1 | 1 |
-| [Norway](Norway.md) | 12 | 12 |
+| [Norway](Norway.md) | 12 | 17 |
 | [Oman](Oman.md) | 4 | 2 |
 | [Pakistan](Pakistan.md) | 8 | 2 |
 | [Palestine](Palestine.md) | 1 | 1 |
@@ -102,7 +102,7 @@
 | [Spain](Spain.md) | 6 | 11 |
 | [Sri Lanka](Sri-Lanka.md) | 9 | 10 |
 | [Sudan](Sudan.md) | 1 | 4 |
-| [Sweden](Sweden.md) | 11 | 24 |
+| [Sweden](Sweden.md) | 22 | 189 |
 | [Switzerland](Switzerland.md) | 19 | 15 |
 | [Syria](Syria.md) | 1 | 1 |
 | [Taiwan](Taiwan.md) | 9 | 7 |
@@ -112,7 +112,7 @@
 | [Turkey](Turkey.md) | 8 | 5 |
 | [Ukraine](Ukraine.md) | 4 | 1 |
 | [United Arab Emirates](United-Arab-Emirates.md) | 12 | 5 |
-| [United Kingdom](United-Kingdom.md) | 93 | 39 |
+| [United Kingdom](United-Kingdom.md) | 93 | 40 |
 | [United States](United-States.md) | 325 | 72 |
 | [Uruguay](Uruguay.md) | 4 | 3 |
 | [Uzbekistan](Uzbekistan.md) | 6 | 6 |
