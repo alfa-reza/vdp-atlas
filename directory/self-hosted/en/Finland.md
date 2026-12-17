@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Finland.md)
 
-**5 active VDPs/bounties** · **9 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (4)](#universities--institutions-4)
+**5 active VDPs/bounties** · **11 passive reporting channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (4)](#universities--institutions-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -35,18 +35,20 @@
 
 - **Helsinki** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [HUS-yhtymä (Helsinki University Hospital)](https://www.hus.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (6)
+## Companies & platforms (8)
 
 - [Aktia Bank](https://www.aktia.fi/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Aves Netsec](https://www.avesnetsec.com/security)
 - [KONE Corporation](https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Sanoma](https://www.sanoma.com/en/responsible-disclosure-statement/)
 - [Verisure](https://www.verisure.fi/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
-### Passive reporting channels (1)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [Fortum](https://www.fortum.com/se/el) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
+- [Kesko](https://k-bygg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Supercell](https://supercell.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (4)
 

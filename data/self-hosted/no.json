@@ -1023,6 +1023,45 @@
     }
   },
   {
+    "id": "no-dnb",
+    "name": "DNB",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dnb.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "irt@dnb.no",
+    "securitytxt_url": "https://dnb.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dnb.se",
+      "dnb.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "no-domeneshop",
     "name": "Domeneshop",
     "country_code": "NO",
@@ -1775,6 +1814,48 @@
     }
   },
   {
+    "id": "no-gjensidige",
+    "name": "Gjensidige",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.gjensidige.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sikkerhet@gjensidige.no",
+    "securitytxt_url": "https://www.gjensidige.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gjensidige.se",
+      "gjensidige.no",
+      "gjensidige.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NB",
+      "NN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "no-havforskningsinstituttet",
     "name": "Havforskningsinstituttet",
     "country_code": "NO",
@@ -2164,6 +2245,46 @@
     }
   },
   {
+    "id": "no-kid",
+    "name": "Kid",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.hemtex.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@kid.no",
+    "securitytxt_url": "https://www.hemtex.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hemtex.se",
+      "kid.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "no-klp",
     "name": "KLP",
     "country_code": "NO",
@@ -2238,6 +2359,49 @@
     "notes": {
       "en": "Passive security reporting channel via security.txt; no testing authorization stated. The security.txt expiry date has passed while the site remains live.",
       "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Tanggal kedaluwarsa security.txt telah lewat sementara situs tetap aktif."
+    }
+  },
+  {
+    "id": "no-komplett",
+    "name": "Komplett",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.komplett.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "secreport@komplett.com",
+    "securitytxt_url": "https://www.komplett.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "komplett.se",
+      "komplett.com",
+      "komplett.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NO",
+      "SV",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Komplett; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Komplett; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -3773,6 +3937,46 @@
     "notes": {
       "en": "The security.txt is past its Expires date (2025-12-31). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.",
       "id": "security.txt sudah melewati tanggal Expires (2025-12-31). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
+    }
+  },
+  {
+    "id": "no-posten-bring",
+    "name": "Posten Bring",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bring.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it.sikkerhet@posten.no",
+    "securitytxt_url": "https://bring.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bring.se",
+      "posten.no",
+      "bring.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {

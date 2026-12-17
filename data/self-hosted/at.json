@@ -75,6 +75,45 @@
     }
   },
   {
+    "id": "at-eversports",
+    "name": "Eversports",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.eversports.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@eversports.com",
+    "securitytxt_url": "https://eversports.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eversports.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel for Eversports via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif untuk Eversports melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "at-fluxiom",
     "name": "Fluxiom",
     "country_code": "AT",
