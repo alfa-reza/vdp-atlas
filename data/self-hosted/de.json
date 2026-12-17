@@ -4690,6 +4690,47 @@
     }
   },
   {
+    "id": "de-finanzen-net",
+    "name": "Finanzen.net",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.finanzen.net/.well-known/bugbounty.txt",
+    "policy_url": "https://www.finanzen.net/.well-known/bugbounty.txt",
+    "contact_url": null,
+    "contact_email": "contact-security@finanzen-zero.net",
+    "securitytxt_url": "https://www.finanzen.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "finanzen.ch",
+      "finanzen.net",
+      "finanzen.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and in compliance with this policy, we will not: initiate or support civil legal action against you in connection with your research activities; file a criminal complaint (“Strafanzeige”) against you; or voluntarily disclose your identity to law enforcement authorities,",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty policy expressly authorises in-scope research under its conditions, including finanzen.ch; check the official policy for scope, header and confidentiality rules.",
+      "id": "Kebijakan bug bounty secara tegas mengizinkan riset dalam cakupan dengan syaratnya, termasuk finanzen.ch; periksa kebijakan resmi untuk cakupan, header, dan aturan kerahasiaan."
+    }
+  },
+  {
     "id": "de-fischer",
     "name": "fischer",
     "country_code": "DE",
@@ -7605,6 +7646,45 @@
     }
   },
   {
+    "id": "de-kaiserkraft-europa",
+    "name": "Kaiserkraft Europa",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kaiserkraft.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it-sec@kaiserkraft-europa.de",
+    "securitytxt_url": "https://www.kaiserkraft.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kaiserkraft.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing permission is stated.",
+      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "de-kbb-berlin",
     "name": "Kulturveranstaltungen des Bundes in Berlin (KBB)",
     "country_code": "DE",
@@ -8861,6 +8941,47 @@
     "notes": {
       "en": "Passive vulnerability reporting channel for MTU Aero Engines under its published policy; no testing authorization stated in the reviewed evidence.",
       "id": "Saluran laporan kerentanan pasif untuk MTU Aero Engines menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    }
+  },
+  {
+    "id": "de-mum",
+    "name": "Mensch und Maschine (MuM)",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mum.de/unternehmen/mum-trust-center",
+    "policy_url": null,
+    "contact_url": "https://www.mum.de/unternehmen/mum-trust-center",
+    "contact_email": "psirt@mum.de",
+    "securitytxt_url": "https://www.mum.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mum.ch",
+      "mum.de"
+    ],
+    "channels": [
+      "email",
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German group security.txt lists PSIRT and compliance contacts for product vulnerability reports; reporting only, no testing permission stated.",
+      "id": "security.txt grup Jerman mencantumkan kontak PSIRT dan compliance untuk laporan kerentanan produk; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -13230,6 +13351,44 @@
     "notes": {
       "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
       "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "de-tui",
+    "name": "TUI Group",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vdp.tui.com/p/Policy",
+    "policy_url": "https://vdp.tui.com/p/Policy",
+    "contact_url": "https://vdp.tui.com/p/Send-a-report",
+    "contact_email": null,
+    "securitytxt_url": "https://www.tui.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tui.ch"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We will not seek prosecution of any security researcher who reports any security vulnerability on a TUI website, application, or service where the researcher has acted in good faith and in accordance with this disclosure policy",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TUI vulnerability disclosure policy encourages reporting through its form, with no reward expectation; it does not invite testing.",
+      "id": "Kebijakan pengungkapan kerentanan TUI mendorong pelaporan lewat formulirnya, tanpa harapan imbalan; kebijakan ini tidak mengundang pengujian."
     }
   },
   {

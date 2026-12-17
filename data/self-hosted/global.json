@@ -8677,6 +8677,44 @@
     }
   },
   {
+    "id": "global-expedia-group",
+    "name": "Expedia Group",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.expedia.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "RespDisc@expedia.com",
+    "securitytxt_url": "https://www.expedia.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "expedia.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
     "id": "global-expedia-securitytxt",
     "name": "Expedia Group",
     "country_code": "GLOBAL",
@@ -27736,6 +27774,45 @@
     }
   },
   {
+    "id": "global-too-good-to-go",
+    "name": "Too Good To Go",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.toogoodtogo.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@toogoodtogo.com",
+    "securitytxt_url": "https://www.toogoodtogo.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "toogoodtogo.ch",
+      "toogoodtogo.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Too Good To Go; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Too Good To Go; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
     "id": "global-toolglade",
     "name": "Toolglade",
     "country_code": "GLOBAL",
@@ -28000,6 +28077,47 @@
     "notes": {
       "en": "Travel platform VDP (policy last modified December 2023) accepting reports from all sources for any Traveloka digital asset, with monetary rewards via Bugcrowd. No safe harbor wording published.",
       "id": "VDP platform travel (kebijakan terakhir diubah Desember 2023) yang menerima laporan dari semua sumber untuk aset digital Traveloka mana pun, dengan imbalan uang via Bugcrowd. Tanpa rumusan safe harbor yang dipublikasikan."
+    }
+  },
+  {
+    "id": "global-treatwell",
+    "name": "Treatwell",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.treatwell.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@treatwell.com",
+    "securitytxt_url": "https://www.treatwell.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "treatwell.ch",
+      "treatwell.es",
+      "treatwell.it",
+      "treatwell.lt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt gives the Treatwell security team email and notes the disclosure policy page is not yet published; reporting only, no testing permission stated.",
+      "id": "security.txt memberi email tim keamanan Treatwell dan mencatat halaman kebijakan pengungkapan belum diterbitkan; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
