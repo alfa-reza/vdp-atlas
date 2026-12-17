@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-Kingdom.md)
 
-**97 active VDPs/bounties** · **46 passive reporting channels** · [National government (8)](#national-government-8) · [Subnational governments (55)](#subnational-governments-55) · [Companies & platforms (73)](#companies--platforms-73) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**103 active VDPs/bounties** · **48 passive reporting channels** · [National government (9)](#national-government-9) · [Subnational governments (55)](#subnational-governments-55) · [Companies & platforms (80)](#companies--platforms-80) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -20,13 +20,14 @@
 
 </details>
 
-## National government (8)
+## National government (9)
 
 - [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (partial)
 - [Ministry of Justice](https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/)
 - [NCSC](https://www.ncsc.gov.uk/vulnerability-reporting)
 - [Ofwat](https://www.ofwat.gov.uk/vulnerability-disclosure-policy)
+- [UK Hydrographic Office](https://www.admiralty.co.uk/vulnerability-reporting)
 - [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 ### Passive reporting channels (2)
 
@@ -98,7 +99,7 @@
 - [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (73)
+## Companies & platforms (80)
 
 - [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Arm](https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities)
@@ -106,6 +107,7 @@
 - [British Gas](https://www.britishgas.co.uk/global-maintenance/responsible-disclosure.html)
 - [British Library](https://www.bl.uk/.well-known/VDP-Policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [BT Group (incl. EE)](https://www.bt.com/about/contact-bt/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [CalProof](https://calproof.co.uk/legal/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [CCW - Consumer Council for Water](https://www.ccw.org.uk/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Centrica](https://www.centrica.com/site-tools/security/)
 - [childcare.co.uk](https://www.childcare.co.uk/responsible-disclosure-policy)
@@ -121,6 +123,7 @@
 - [Deltatre](https://www.deltatre.com/coordinated-vulnerability-disclosure)
 - [dssw.co.uk](https://www.dssw.co.uk/readme/security/)
 - [easyHotel](https://www.easyhotel.com/vulnerability-disclosure-policy)
+- [EfficientEther](https://legal.efficientether.co.uk/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Elive](https://elvie.com/pages/security)
 - [EMBL-EBI](https://www.ebi.ac.uk/security/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (partial)
 - [Fyxer](https://www.fyxer.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
@@ -142,6 +145,7 @@
 - [News UK](https://www.news.co.uk/vulnerability-disclosure/)
 - [Noctula Risk Intelligence](https://www.noctula.org/en/security/disclosure)
 - [Nothing](https://intl.nothing.tech/pages/vulnerability-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
+- [Ocean Bottle](https://your.oceanbottle.co/responsible-disclosure-policy)
 - [Oviva](https://oviva.com/uk/en/security/)
 - [Pentair](https://www.pentair.com/en-us/legal/responsible-disclosure.html)
 - [Pitchero](https://www.pitchero.com/security-policy)
@@ -149,6 +153,7 @@
 - [Ranktide](https://ranktide.io/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Recognise Bank](https://recognisebank.co.uk/responsible-disclosure-policy/)
 - [Royal Bank of Scotland](https://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html)
+- [ScopeKit](https://scopekit.co.uk/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Shell](https://www.shell.com/about-us/our-values/shell-global-helpline/responsible-disclosure-policy.html)
 - [Simply Business](https://www.simplybusiness.com/responsible-disclosure/)
 - [Smart Communications (SmartComms SC Limited)](https://www.smartcommunications.com/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
@@ -162,7 +167,8 @@
 - [The National Lottery](https://www.national-lottery.co.uk/security)
 - [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Tribepad](https://tribepad.b-cdn.net/app/uploads/2025/09/Vulnerability-Disclosure-Program.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-### Passive reporting channels (12)
+- [Utonomy](https://utonomy.co.uk/cvd-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+### Passive reporting channels (14)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -171,11 +177,13 @@
 - [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [CryptoGrab](https://cryptograb.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Elite Enterprise Software](https://elite-software.co.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 - [Gear4music](https://gear4music.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 - [OnSecurity](https://onsecurity.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [PageGroup](https://www.michaelpage.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Redgate](https://www.red-gate.com/trust/privacy-notice/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> (passive)
+- [RODMENA](https://rodmena.com/trust/#disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Sky](https://www.sky.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Synthesia](https://help.synthesia.io/en/articles/7182166-how-can-i-contact-synthesia) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [usecure](https://usecure.io/security/testing-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)

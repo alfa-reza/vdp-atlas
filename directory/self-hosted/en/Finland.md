@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Finland.md)
 
-**7 active VDPs/bounties** · **58 passive reporting channels** · [National government (9)](#national-government-9) · [Subnational governments (5)](#subnational-governments-5) · [Companies & platforms (47)](#companies--platforms-47) · [Universities & institutions (4)](#universities--institutions-4)
+**8 active VDPs/bounties** · **58 passive reporting channels** · [National government (9)](#national-government-9) · [Subnational governments (5)](#subnational-governments-5) · [Companies & platforms (48)](#companies--platforms-48) · [Universities & institutions (4)](#universities--institutions-4)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -46,10 +46,11 @@
 - [HUS-yhtymä (Helsinki University Hospital)](https://www.hus.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Porin kaupunki](https://www.pori.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Visit Pori](https://www.visitpori.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (47)
+## Companies & platforms (48)
 
 - [Aktia Bank](https://www.aktia.fi/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> (partial)
 - [Aves Netsec](https://www.avesnetsec.com/security)
+- [Casambi](https://casambi.us/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [KONE Corporation](https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [MNX](https://docs.mnx.fi/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Sanoma](https://www.sanoma.com/en/responsible-disclosure-statement/)

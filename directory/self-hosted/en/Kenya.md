@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Kenya.md)
 
-**5 active VDPs/bounties** · **8 passive reporting channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (2)](#universities--institutions-2)
+**6 active VDPs/bounties** · **8 passive reporting channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (2)](#universities--institutions-2)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -35,9 +35,10 @@
 
 - [Kwale County](https://kwale.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [NG-CDF Likoni](https://likoni.cdf.go.ke/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (6)
+## Companies & platforms (7)
 
 - [KVUC](https://kvuc.ac.ke/security/report) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Neurobyte Technologies Ltd](https://www.neurobyte.co.ke/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Safaricom Responsible Disclosure](https://www.safaricom.co.ke/responsible-disclosure/)
 - [Workpay](https://www.myworkpay.com/workpay-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 ### Passive reporting channels (3)
