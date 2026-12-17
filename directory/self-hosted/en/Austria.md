@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Austria.md)
 
-**7 active VDPs/bounties** · **11 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (3)](#universities--institutions-3)
+**7 active VDPs/bounties** · **12 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (3)](#universities--institutions-3)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -39,7 +39,7 @@
 - [Land Tirol](https://tirol.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Stadt Wels](https://www.wels.gv.at) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Vienna / WienCERT](https://digitales.wien.gv.at/en/wiencert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (8)
+## Companies & platforms (9)
 
 - [Fluxiom](https://www.fluxiom.com/security)
 - [OeSD - Österreichische Staatsdruckerei](https://www.staatsdruckerei.at/responsible-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
@@ -47,11 +47,12 @@
 - [Sparkasse Austria](https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [Studo](https://studo.com/at/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [World4You](https://www.world4you.com/unternehmen/it-sicherheit)
-### Passive reporting channels (2)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [Eversports](https://www.eversports.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Proxmox](https://pve.proxmox.com/wiki/Security_Reporting) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [ÖBB Group](https://konzern.oebb.at/en/contact/informationssicherheit) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (3)

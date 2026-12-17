@@ -616,6 +616,50 @@
     }
   },
   {
+    "policy_url": "https://carrefour.com/disclosure",
+    "contact_url": null,
+    "contact_email": "voc@carrefour.com",
+    "securitytxt_url": "https://www.carrefour.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.carrefour.com/.well-known/security-carrefour-pubkey.txt",
+    "hall_of_fame_url": "https://www.carrefour.com/.well-known/hall-of-fame.txt",
+    "domains": [
+      "carrefour.be",
+      "carrefour.com",
+      "carrefour.es",
+      "carrefour.it",
+      "carrefour.ro",
+      "cora.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "fr-carrefour",
+    "name": "Carrefour",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://carrefour.com/disclosure",
+    "notes": {
+      "en": "Group vulnerability disclosure policy asks researchers to notify Carrefour of found vulnerabilities, with no reward program and no testing authorization stated.",
+      "id": "Kebijakan vulnerability disclosure grup meminta peneliti memberi tahu Carrefour tentang kerentanan yang ditemukan, tanpa program reward dan tanpa izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-cea",
     "name": "CEA (Commissariat à l'énergie atomique et aux énergies alternatives)",
     "country_code": "FR",
@@ -1303,6 +1347,51 @@
     }
   },
   {
+    "id": "fr-decathlon",
+    "name": "Decathlon",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vdp.decathlon.net",
+    "policy_url": "https://vdp.decathlon.net",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "decathlon.nl",
+      "decathlon.es",
+      "decathlon.it",
+      "decathlon.ro",
+      "decathlon.hu",
+      "decathlon.sk",
+      "decathlon.com.tr"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Decathlon won't take legal action if you followed the rules of engagement as listed above.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
+      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    }
+  },
+  {
     "id": "fr-dept-bouches-seines-vdp",
     "name": "Département des Bouches-du-Rhône - Politique de Divulgation de Vulnérabilités",
     "country_code": "FR",
@@ -1648,6 +1737,45 @@
     "notes": {
       "en": "Official policy verified via gap evidence invites searching for flaws on fichier-pdf.fr addresses within stated rules, with no financial reward and name citation on request.",
       "id": "Policy resmi terverifikasi lewat evidence gap mengundang pencarian celah di alamat fichier-pdf.fr dalam aturan yang dinyatakan, tanpa hadiah finansial dan nama dicantumkan atas permintaan."
+    }
+  },
+  {
+    "id": "fr-fnac-darty",
+    "name": "Fnac Darty",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fr.fnac.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dl-violationdonnees@fnacdarty.com",
+    "securitytxt_url": "https://www.fr.fnac.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fnac.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
     }
   },
   {
@@ -2354,6 +2482,47 @@
     "notes": {
       "en": "Security.txt reporting contact via Informa TechTarget; linked policy is a privacy policy, not a testing policy. No testing authorization is stated.",
       "id": "Kontak pelaporan security.txt melalui Informa TechTarget; policy yang ditautkan adalah kebijakan privasi, bukan policy pengujian. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fr-leroy-merlin",
+    "name": "Leroy Merlin",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://leroymerlin.pl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@leroymerlin.fr",
+    "securitytxt_url": "https://www.leroymerlin.pl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "leroymerlin.pl",
+      "leroymerlin.fr",
+      "leroymerlin.it"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "French group CSIRT reporting contact published in security.txt on the Polish domain, canonical on the French domain. No permission to test is stated.",
+      "id": "Kontak pelaporan CSIRT grup Prancis diterbitkan di security.txt pada domain Polandia, kanonis pada domain Prancis. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
