@@ -114,6 +114,45 @@
     }
   },
   {
+    "id": "se-addrevenue",
+    "name": "Addrevenue",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://addrevenue.io/sv/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@addrevenue.io",
+    "securitytxt_url": "https://addrevenue.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://addrevenue.io/en/security/thanks",
+    "domains": [
+      "addrevenue.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No paid bounty; credit on acknowledgments page with permission. Reporting contact only; no testing permission is stated.",
+      "id": "Tidak ada bounty berbayar; kredit di halaman acknowledgments dengan izin. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "se-afa-forsakring",
     "name": "Afa Försäkring",
     "country_code": "SE",

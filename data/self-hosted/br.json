@@ -1271,6 +1271,47 @@
     }
   },
   {
+    "id": "br-gupy",
+    "name": "Gupy",
+    "country_code": "BR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://gupy.io/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securitymanager@gupy.com.br",
+    "securitytxt_url": "https://gupy.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gupy.io",
+      "gupy.com.br"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "br-hallbook",
     "name": "Hallbook",
     "country_code": "BR",
@@ -4046,7 +4087,9 @@
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "domains": [],
+    "domains": [
+      "cert.br"
+    ],
     "channels": [
       "email"
     ],

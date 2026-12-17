@@ -2055,6 +2055,44 @@
     }
   },
   {
+    "id": "be-phished",
+    "name": "Phished",
+    "country_code": "BE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://security.phished.io/en/#disclosure",
+    "policy_url": "https://security.phished.io/en/#disclosure",
+    "contact_url": null,
+    "contact_email": "security@phished.io",
+    "securitytxt_url": "https://phished.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "phished.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Belgian security awareness company (Phished BV). Its responsible disclosure policy encourages reporting, allows testing within your own account, and may offer hall of fame recognition; no safe harbor promise is stated.",
+      "id": "Perusahaan kesadaran keamanan Belgia (Phished BV). Kebijakan pengungkapan bertanggung jawabnya mendorong pelaporan, mengizinkan pengujian dalam akun sendiri, dan dapat memberi pengakuan hall of fame; tidak ada janji safe harbor yang dinyatakan."
+    }
+  },
+  {
     "policy_url": "https://www.plopsa.com/en/responsible-disclosure-policy",
     "contact_url": "https://form.asana.com/?k=gHXP5I7zZFWS2grF2ZHvig&d=555288610668866",
     "contact_email": null,
