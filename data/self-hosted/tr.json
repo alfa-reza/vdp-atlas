@@ -154,6 +154,45 @@
     }
   },
   {
+    "id": "tr-appcircle",
+    "name": "Appcircle",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://appcircle.io/bug-bounty",
+    "policy_url": "https://appcircle.io/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@appcircle.io",
+    "securitytxt_url": "https://appcircle.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://appcircle.io/bug-bounty#hall-of-fame",
+    "domains": [
+      "appcircle.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against researchers who follow these rules and act in good faith.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No monetary or merchandise rewards; Critical findings listed in Hall of Fame.",
+      "id": "Tidak ada reward uang atau merchandise; temuan Critical dicantumkan di Hall of Fame."
+    }
+  },
+  {
     "id": "tr-bahcesehir-university",
     "name": "Bahçeşehir University",
     "country_code": "TR",
@@ -266,6 +305,45 @@
     "notes": {
       "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
       "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    }
+  },
+  {
+    "id": "tr-brandefense",
+    "name": "Brandefense",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://brandefense.io/responsible-disclosure/",
+    "policy_url": "https://brandefense.io/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "info@brandefense.io",
+    "securitytxt_url": "https://brandefense.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brandefense.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope is Brandefense-owned systems; test only with own accounts and stop once confirmed.",
+      "id": "Scope sistem milik Brandefense; uji hanya dengan akun sendiri dan berhenti setelah terkonfirmasi."
     }
   },
   {

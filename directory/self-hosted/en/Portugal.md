@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Portugal.md)
 
-**5 active VDPs/bounties** · **9 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (5)](#universities--institutions-5)
+**5 active VDPs/bounties** · **10 passive reporting channels** · [National government (1)](#national-government-1) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (5)](#universities--institutions-5)
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -31,17 +31,18 @@
 - [Açores SOC - Governo Regional dos Açores](https://autarquias.azores.gov.pt/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Madeira GCPD / Direção Regional de Informática](https://www.madeira.gov.pt/gcpd/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Município de Braga - CISIC](https://form.jotform.com/231852291963361) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-## Companies & platforms (4)
+## Companies & platforms (5)
 
 - [Altice Labs](https://www.alticelabs.com/vdp/)
 - [MC (MCretail, SGPS, S.A. / Sonae MC)](https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
 - [NOS Comunicações S.A.](https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [TAP Air Portugal](https://www.flytap.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+- [Worten](https://www.worten.es/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (passive)
 ## Universities & institutions (5)
 
 ### Passive reporting channels (5)

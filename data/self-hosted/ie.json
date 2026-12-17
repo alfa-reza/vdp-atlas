@@ -114,5 +114,42 @@
       "en": "Irish company with a vulnerability disclosure policy inviting good-faith research within scope and an explicit safe harbour.",
       "id": "Perusahaan Irlandia dengan kebijakan pengungkapan kerentanan yang mengundang riset good faith dalam scope dan safe harbour eksplisit."
     }
+  },
+  {
+    "id": "ie-tophost",
+    "name": "Tophost",
+    "country_code": "IE",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tophost.ie/",
+    "policy_url": "https://tophost.ie/policies",
+    "contact_url": null,
+    "contact_email": "security@tophost.ie",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tophost.ie"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only; the linked responsible disclosure policy text could not be read, so no testing authorization is claimed.",
+      "id": "Kontak pelaporan saja; teks policy responsible disclosure yang ditautkan tidak terbaca, jadi tidak ada izin pengujian yang diklaim."
+    }
   }
 ]
