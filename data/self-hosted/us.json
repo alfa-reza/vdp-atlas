@@ -2383,6 +2383,50 @@
     }
   },
   {
+    "id": "us-capterra",
+    "name": "Capterra",
+    "country_code": "US",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.capterra.com.de/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@g2.com",
+    "securitytxt_url": "https://www.capterra.com.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "capterra.com.de",
+      "capterra.com.br",
+      "capterra.es",
+      "getapp.es",
+      "capterra.it",
+      "capterra.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "us-card-com",
     "name": "CARD.com",
     "country_code": "US",
