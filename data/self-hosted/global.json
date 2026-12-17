@@ -2321,7 +2321,8 @@
     "pgp_key_url": "https://www.backmarket.com/.well-known/security-pubkey.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "backmarket.be"
+      "backmarket.be",
+      "backmarket.es"
     ],
     "channels": [
       "email",
@@ -14064,7 +14065,8 @@
     "hall_of_fame_url": "https://www.legrand.com/cybersecurity/en/wall-of-thanks",
     "domains": [
       "legrand.be",
-      "legrand.com"
+      "legrand.com",
+      "legrand.es"
     ],
     "channels": [
       "email",
@@ -29162,7 +29164,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "vistaprint.be"
+      "vistaprint.be",
+      "vistaprint.es"
     ],
     "channels": [
       "email",
