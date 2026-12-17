@@ -644,6 +644,48 @@
     }
   },
   {
+    "id": "global-adevinta",
+    "name": "Adevinta",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://adevinta.com/security-vulnerability/",
+    "policy_url": "https://adevinta.com/security-vulnerability/",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure+marktplaats@adevinta.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "marktplaats.nl",
+      "adevinta.com",
+      "fotocasa.es",
+      "automobile.it",
+      "subito.it"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Adevinta will not initiate legal action against security researchers for assessing vulnerabilities as long as they adhere to this policy",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy invites good-faith reports under stated rules via email, portal.",
+      "id": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, portal."
+    }
+  },
+  {
     "id": "global-adobe",
     "name": "Adobe",
     "country_code": "GLOBAL",
@@ -793,6 +835,46 @@
     "notes": {
       "en": "Agicap operates an active paid bug bounty for agicap.com and its subdomains, with reports sent to bugbounty@agicap.com and rewards paid by bank transfer.",
       "id": "Agicap menjalankan program bug bounty berbayar yang aktif untuk agicap.com dan subdomainnya, dengan laporan dikirim ke bugbounty@agicap.com dan imbalan dibayar melalui transfer bank."
+    }
+  },
+  {
+    "id": "global-aimo-park",
+    "name": "Aimo Park",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.aimopark.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it.servicedesk@aimopark.com",
+    "securitytxt_url": "https://www.aimopark.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aimopark.se",
+      "aimopark.com",
+      "aimopark.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -1128,6 +1210,49 @@
     "notes": {
       "en": "HQ: Slovakia. Slovak IT services company with a vulnerability disclosure policy.",
       "id": "Perusahaan layanan TI asal Slovakia dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "global-alma-career",
+    "name": "Alma Career",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.almacareer.com/vulnerability-disclosure",
+    "policy_url": "https://www.almacareer.com/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@almacareer.com",
+    "securitytxt_url": "https://www.jobs.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "almacareer.com",
+      "atmoskop.cz",
+      "jobs.cz",
+      "pracezarohem.cz",
+      "seduo.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with the rules of our program we will not bring any lawsuit against you or ask law enforcement to investigate you, unless we have reason to believe that you did not act in good faith.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group disclosure program of Alma Career covering its job market services including Jobs.cz; reports by email; no bug bounties or rewards are offered.",
+      "id": "Program disclosure grup Alma Career mencakup layanan pasar kerjanya termasuk Jobs.cz; laporan via email; tidak ada bug bounty atau reward yang ditawarkan."
     }
   },
   {
@@ -2349,6 +2474,46 @@
     }
   },
   {
+    "id": "global-back-market",
+    "name": "Back Market",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.backmarket.be/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@backmarket.com",
+    "securitytxt_url": "https://www.backmarket.be/.well-known/security.txt",
+    "pgp_key_url": "https://www.backmarket.com/.well-known/security-pubkey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "backmarket.be",
+      "backmarket.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group security.txt invites vulnerability reports with reproduction steps by encrypted email; no testing invitation or safe harbor is stated, so no testing is authorized.",
+      "id": "Security.txt grup mengundang laporan kerentanan dengan langkah reproduksi melalui email terenkripsi; tidak ada undangan pengujian atau safe harbor yang dinyatakan, jadi tidak ada izin pengujian."
+    }
+  },
+  {
     "id": "global-baidu-security-response-center-bsrc",
     "name": "Baidu Security Response Center (BSRC)",
     "country_code": "GLOBAL",
@@ -2536,6 +2701,50 @@
     "notes": {
       "en": "Finnish procurement and invoicing SaaS headquartered in Espoo.",
       "id": "SaaS pengadaan dan penagihan Finlandia yang berkantor pusat di Espoo."
+    }
+  },
+  {
+    "id": "global-bdo",
+    "name": "BDO",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bdo.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bdo.global",
+    "securitytxt_url": "https://www.bdo.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bdo.cz",
+      "bdo.dk",
+      "bdo.es",
+      "bdo.it",
+      "bdo.in",
+      "bdo.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global BDO security contact published in the Czech site security.txt; reporting contact only, no testing authorization is stated.",
+      "id": "Kontak keamanan global BDO diterbitkan di security.txt situs Ceko; hanya kontak pelaporan, tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -2855,6 +3064,92 @@
     }
   },
   {
+    "id": "global-bitrix24",
+    "name": "Bitrix24",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bitrix24.fr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@bitrixsoft.com",
+    "securitytxt_url": "https://www.bitrix24.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bitrix24.fr",
+      "bitrix24.com.br",
+      "bitrix24.es",
+      "bitrix24.ru",
+      "bitrix24site.ru"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global Bitrix contact published on the French site security.txt; no policy text is in evidence. Reporting contact only; no testing authorization is stated.",
+      "id": "Kontak global Bitrix diterbitkan di security.txt situs Prancis; tidak ada teks policy dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "global-black-box-timing",
+    "name": "Black Box Timing",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bbtiming.com/page/vulnerability-policy",
+    "policy_url": "https://bbtiming.com/page/vulnerability-policy",
+    "contact_url": null,
+    "contact_email": "info@blackboxtiming.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "time2win.at",
+      "bbtiming.com",
+      "aarhusmotion.dk",
+      "sportstiming.dk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow these guidelines, we will not pursue legal action against you for your security research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary rewards for now.",
+      "id": "Belum ada hadiah uang untuk saat ini."
+    },
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Black Box Timing / Sportstiming publishes a responsible disclosure policy covering its publicly accessible domains and services, with rules of engagement and explicit safe harbor; no monetary rewards.",
+      "id": "Black Box Timing / Sportstiming menerbitkan kebijakan responsible disclosure yang mencakup domain dan layanan publiknya, dengan aturan engagement dan safe harbor eksplisit; tanpa hadiah uang."
+    }
+  },
+  {
     "id": "global-blackbaud",
     "name": "Blackbaud",
     "country_code": "GLOBAL",
@@ -3151,6 +3446,47 @@
     "notes": {
       "en": "HQ: United States. Box is a cloud content management platform whose security page covers vulnerability reporting.",
       "id": "HQ: Amerika Serikat. Box adalah platform manajemen konten berbasis cloud yang menyediakan pelaporan kerentanan di halaman keamanannya."
+    }
+  },
+  {
+    "id": "global-brainly",
+    "name": "Brainly",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://brainly.com/responsible-disclosure-program",
+    "policy_url": "https://brainly.com/responsible-disclosure-program",
+    "contact_url": "https://forms.gle/w6XbkDB9NYyUj4QUA",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brainly.pl",
+      "brainly.com",
+      "brainly.com.br",
+      "brainly.ro",
+      "brainly.in"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure program welcomes vulnerability reports from researchers and sets rules for security testing, with recognition and possible appreciation but no bounty and no safe harbor stated.",
+      "id": "Program responsible disclosure menyambut laporan kerentanan dari peneliti dan menetapkan aturan pengujian keamanan, dengan pengakuan dan kemungkinan apresiasi tetapi tanpa bounty dan safe harbor tidak dinyatakan."
     }
   },
   {
@@ -3978,6 +4314,46 @@
     }
   },
   {
+    "id": "global-cheffelo",
+    "name": "Cheffelo",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.linasmatkasse.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@cheffelo.com",
+    "securitytxt_url": "https://www.linasmatkasse.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "linasmatkasse.se",
+      "cheffelo.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-chocolatey-org",
     "name": "chocolatey.org",
     "country_code": "GLOBAL",
@@ -4012,6 +4388,48 @@
     "notes": {
       "en": "Chocolatey is an open-source Windows package manager with a security disclosure page.",
       "id": "Chocolatey adalah manajer paket Windows sumber terbuka dengan halaman pengungkapan keamanan."
+    }
+  },
+  {
+    "id": "global-cimpress",
+    "name": "Cimpress",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cimpress.com/privacy-security/",
+    "policy_url": "https://cimpress.com/privacy-security/",
+    "contact_url": null,
+    "contact_email": "bugbounty@cimpress.com",
+    "securitytxt_url": "https://www.druck.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cimpress.com",
+      "druck.at",
+      "99designs.es"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cimpress group security reporting page linked from druck.at security.txt; researchers who believe they found an issue are asked to email details. Reporting channel only; no authorization to test is stated.",
+      "id": "Halaman pelaporan keamanan grup Cimpress yang ditautkan dari security.txt druck.at; peneliti yang meyakini menemukan masalah diminta mengirim detail lewat email. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -7462,6 +7880,45 @@
     }
   },
   {
+    "id": "global-easyfairs",
+    "name": "Easyfairs",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.evenementenhal.nl/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@easyfairs.com",
+    "securitytxt_url": "https://www.evenementenhal.nl/.well-known/security.txt",
+    "pgp_key_url": "https://www.easyfairs.com/Easyfairs_pub.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "evenementenhal.nl",
+      "easyfairs.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-ebay",
     "name": "eBay",
     "country_code": "GLOBAL",
@@ -7984,6 +8441,49 @@
     }
   },
   {
+    "id": "global-epassi",
+    "name": "Epassi",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.epassi.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@epassi.com",
+    "securitytxt_url": "https://epassi.se/.well-known/security.txt",
+    "pgp_key_url": "https://services.epassi.com/.well-known/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "epassi.se",
+      "epassi.com",
+      "epassi.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI",
+      "SV",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-epic-systems",
     "name": "Epic Systems",
     "country_code": "GLOBAL",
@@ -8018,6 +8518,46 @@
     "notes": {
       "en": "Check the official policy for current scope and rules.",
       "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  {
+    "id": "global-equans",
+    "name": "Equans",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.equans.com/csirt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@equans.com",
+    "securitytxt_url": "https://equans.be/.well-known/security.txt",
+    "pgp_key_url": "https://www.equans.com/sites/g/files/tkmtob111/files/2024-10/CSIRT-Equans_B8E11DE0_public.asc",
+    "hall_of_fame_url": "https://www.equans.com/csirt",
+    "domains": [
+      "equans.be",
+      "equans.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group CSIRT security.txt contact for reporting security issues. Reporting channel only. No testing authorization is stated.",
+      "id": "Kontak security.txt CSIRT grup untuk melaporkan masalah keamanan. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -8094,6 +8634,49 @@
     "notes": {
       "en": "HQ: Slovakia. ESET is a global cybersecurity vendor with a dedicated vulnerability reporting policy.",
       "id": "ESET adalah vendor keamanan siber global asal Slovakia dengan kebijakan pelaporan kerentanan khusus."
+    }
+  },
+  {
+    "id": "global-essilorluxottica",
+    "name": "EssilorLuxottica",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.synoptik.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@essilorluxottica.com",
+    "securitytxt_url": "https://www.synoptik.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "synoptik.se",
+      "essilorluxottica.com",
+      "synoptik.dk"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IT",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for EssilorLuxottica; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk EssilorLuxottica; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -8510,6 +9093,44 @@
     }
   },
   {
+    "id": "global-expedia-group",
+    "name": "Expedia Group",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.expedia.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "RespDisc@expedia.com",
+    "securitytxt_url": "https://www.expedia.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "expedia.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
     "id": "global-expedia-securitytxt",
     "name": "Expedia Group",
     "country_code": "GLOBAL",
@@ -8524,6 +9145,7 @@
     "hall_of_fame_url": null,
     "domains": [
       "expedia.com",
+      "expedia.dk",
       "ebookers.fi",
       "expedia.fi"
     ],
@@ -8973,7 +9595,8 @@
     "pgp_key_url": "https://responsible-disclosure.security.flix.tech/pgp.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "global.flixbus.com"
+      "global.flixbus.com",
+      "flixbus.dk"
     ],
     "channels": [
       "email"
@@ -10121,6 +10744,53 @@
     }
   },
   {
+    "id": "global-getty-images",
+    "name": "Getty Images",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.gettyimages.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@gettyimages.com",
+    "securitytxt_url": "https://www.gettyimages.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gettyimages.se",
+      "gettyimages.com",
+      "gettyimages.dk",
+      "gettyimages.fi",
+      "gettyimages.com.br",
+      "gettyimages.es",
+      "gettyimages.it",
+      "gettyimages.in",
+      "gettyimages.pt",
+      "gettyimages.co.jp"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive global security reporting channel via security@gettyimages.com, published for the Swedish Getty Images storefront; no testing authorization stated.",
+      "id": "Saluran laporan keamanan global pasif melalui security@gettyimages.com, diterbitkan untuk etalase Getty Images Swedia; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-getyourguide",
     "name": "GetYourGuide",
     "country_code": "GLOBAL",
@@ -10839,6 +11509,45 @@
     }
   },
   {
+    "id": "global-heidelberg-materials",
+    "name": "Heidelberg Materials",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.heidelbergmaterials.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security.info@heidelbergmaterials.com",
+    "securitytxt_url": "https://www.heidelbergmaterials.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "heidelbergmaterials.se",
+      "heidelbergmaterials.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-hellomatik",
     "name": "Hellomatik",
     "country_code": "GLOBAL",
@@ -11136,6 +11845,45 @@
     "notes": {
       "en": "HQ: United States. Hiver is a customer support SaaS platform with a vulnerability disclosure policy.",
       "id": "Hiver adalah platform SaaS layanan pelanggan dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "global-holland-and-barrett",
+    "name": "Holland & Barrett",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://vdp.hollandandbarrett.com/",
+    "policy_url": "https://vdp.hollandandbarrett.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.hollandandbarrett.nl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hollandandbarrett.nl",
+      "hollandandbarrett.com"
+    ],
+    "channels": [
+      "security_txt",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure programme welcomes security research within scope; submissions go through a portal form.",
+      "id": "Program responsible disclosure menyambut penelitian keamanan dalam ruang lingkup; laporan dikirim melalui formulir portal."
     }
   },
   {
@@ -11927,6 +12675,46 @@
     "notes": {
       "en": "PSIRT@infineon.com handles product issues; CERT@infineon.com handles internet-exposed systems, IT systems, network devices and HTTP endpoints.",
       "id": "PSIRT@infineon.com menangani masalah produk; CERT@infineon.com menangani sistem yang terpapar internet, sistem TI, perangkat jaringan dan endpoint HTTP."
+    }
+  },
+  {
+    "id": "global-infinitas-learning",
+    "name": "Infinitas Learning",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.infinitaslearning.com/security-policy/",
+    "policy_url": "https://www.infinitaslearning.com/security-policy/",
+    "contact_url": null,
+    "contact_email": "security@infinitaslearning.com",
+    "securitytxt_url": "https://www.liber.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "infinitaslearning.com",
+      "liber.se",
+      "noordhoff.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -14059,6 +14847,46 @@
     }
   },
   {
+    "policy_url": "https://www.legrand.com/cybersecurity/en/cvd-policy",
+    "contact_url": null,
+    "contact_email": "psirt@legrand.com",
+    "securitytxt_url": "https://www.legrand.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.legrand.com/.well-known/psirt-pgpkey.txt",
+    "hall_of_fame_url": "https://www.legrand.com/cybersecurity/en/wall-of-thanks",
+    "domains": [
+      "legrand.be",
+      "legrand.com",
+      "legrand.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "global-legrand",
+    "name": "Legrand",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.legrand.com/cybersecurity/en/cvd-policy",
+    "notes": {
+      "en": "Passive security reporting channel via security.txt with a linked CVD policy and wall of thanks; the policy page was not readable in the collected evidence, so no testing authorization is stated here.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kebijakan CVD tertaut dan wall of thanks; halaman kebijakan tidak terbaca dalam evidence yang terkumpul, jadi tidak ada izin pengujian yang dinyatakan di sini."
+    }
+  },
+  {
     "id": "global-lenovo-psirt-vulnerability-disclosure-policy",
     "name": "Lenovo (PSIRT Vulnerability Disclosure Policy)",
     "country_code": "GLOBAL",
@@ -14531,6 +15359,7 @@
     "hall_of_fame_url": null,
     "domains": [
       "bugbounty.livesport.eu",
+      "flashscore.dk",
       "flashscore.fi"
     ],
     "channels": [
@@ -14700,6 +15529,60 @@
     "notes": {
       "en": "HQ: United States. Lookout is a mobile security company with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified).",
       "id": "Lookout adalah perusahaan keamanan seluler asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "global-loreal",
+    "name": "L'Oréal",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lorealparis.no/",
+    "policy_url": null,
+    "contact_url": "https://vdp.loreal.com",
+    "contact_email": "bugbounty@loreal.com",
+    "securitytxt_url": "https://www.lorealparis.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lorealparis.no",
+      "loreal.com",
+      "dermaclub.com.br",
+      "loreal-paris.com.br",
+      "garnier.es",
+      "kiehls.es",
+      "laroche-posay.es",
+      "loreal-paris.es",
+      "loreal.es",
+      "maybelline.es",
+      "garnier.in",
+      "lorealparis.co.in",
+      "maybelline.co.in",
+      "loreal-paris.ua",
+      "larocheposay.gr",
+      "lorealparis.com.tr"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated. The Norwegian storefront security.txt points to the group VDP at vdp.loreal.com and its Rules of Engagement, which were not in the evidence, so no testing invitation is recorded here.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Security.txt toko Norwegia mengarah ke VDP grup di vdp.loreal.com dan Rules of Engagement-nya, yang tidak ada dalam evidence, jadi tidak ada undangan pengujian yang dicatat di sini."
     }
   },
   {
@@ -15824,6 +16707,53 @@
     }
   },
   {
+    "id": "global-michelin",
+    "name": "Michelin",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.michelin.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@michelin.com",
+    "securitytxt_url": "https://michelin.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://cert.michelin.com/halloffame",
+    "domains": [
+      "michelin.se",
+      "michelin.com",
+      "michelin.com.br",
+      "michelin.es",
+      "michelin.it",
+      "michelin.ro",
+      "michelin.in",
+      "michelin.com.tr",
+      "michelin.co.jp",
+      "michelin.co.kr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-micro-focus",
     "name": "Micro Focus",
     "country_code": "GLOBAL",
@@ -16422,6 +17352,45 @@
     "notes": {
       "en": "The responsible disclosure program is managed by a third-party vendor. Morgan Stanley does not waive any rights or claims for activities in violation of the law or that could be interpreted as such.",
       "id": "Program pengungkapan bertanggung jawab dikelola oleh vendor pihak ketiga. Morgan Stanley tidak melepaskan hak atau klaim apa pun atas aktivitas yang melanggar hukum atau dapat ditafsirkan demikian."
+    }
+  },
+  {
+    "id": "global-motatos",
+    "name": "Motatos",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.matsmart.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@motatos.com",
+    "securitytxt_url": "https://www.matsmart.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "matsmart.se",
+      "motatos.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -17434,6 +18403,46 @@
     "notes": {
       "en": "Port operator spanning Terneuzen (NL) and Ghent (BE); 7-business-day response promise; no participant limit or country restriction stated; no AI rules mentioned. Low-competition infrastructure target.",
       "id": "Operator pelabuhan di Terneuzen (NL) dan Ghent (BE); janji respons 7 hari kerja; tidak ada batas peserta atau negara; tidak disebut aturan AI. Target infrastruktur dengan kompetisi rendah."
+    }
+  },
+  {
+    "id": "global-norvato",
+    "name": "NORVATO",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://norvato.com/responsible-disclosure",
+    "policy_url": "https://norvato.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@norvato.com",
+    "securitytxt_url": "https://www.mystore.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://norvato.com/responsible-disclosure/hall-of-fame",
+    "domains": [
+      "mystore.no",
+      "norvato.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Provide safe harbour for research activities performed in line with this policy.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group responsible disclosure policy covering all Norvato Group services, products and web properties, published via the Mystore.no security.txt. No monetary rewards; Security Hall of Fame recognition for valid reports.",
+      "id": "Kebijakan pengungkapan bertanggung jawab grup yang mencakup semua layanan, produk, dan properti web Norvato Group, diterbitkan melalui security.txt Mystore.no. Tanpa imbalan uang; pengakuan di Security Hall of Fame untuk laporan yang valid."
     }
   },
   {
@@ -19261,6 +20270,44 @@
     "notes": {
       "en": "Payhawk is a Bulgarian spend-management fintech with a security disclosure page.",
       "id": "Payhawk adalah fintech manajemen pengeluaran asal Bulgaria dengan halaman pengungkapan keamanan."
+    }
+  },
+  {
+    "id": "global-payu",
+    "name": "PayU",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://corporate.payu.com/responsible-disclosure-policy/",
+    "policy_url": "https://corporate.payu.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "payu.pl",
+      "payu.ro"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Unless prescribed by law otherwise, not pursuing or take legal action against you or the person who reported such security vulnerabilities",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy invites external researchers to test PayU services in scope and report through the form, with explicit safe harbor for compliant reports.",
+      "id": "Kebijakan responsible disclosure mengundang peneliti luar menguji layanan PayU dalam scope dan melapor via formulir, dengan safe harbor eksplisit bagi laporan yang patuh."
     }
   },
   {
@@ -23043,6 +24090,45 @@
     }
   },
   {
+    "id": "global-sage",
+    "name": "Sage",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sage.com/en-gb/trust-security/",
+    "policy_url": "https://www.sage.com/en-gb/trust-security/",
+    "contact_url": null,
+    "contact_email": "security@sage.com",
+    "securitytxt_url": "https://sagedpw.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sagedpw.at",
+      "sage.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian Sage DPW cloud domain whose security.txt lists global Sage security mailboxes and the Sage trust policy; the policy page was blocked in the evidence, so no testing authorization is claimed. Reporting channel only; no testing authorization is stated.",
+      "id": "Domain cloud Sage DPW Austria yang security.txt-nya mencantumkan kotak keamanan global Sage dan kebijakan trust Sage; halaman kebijakan terblokir dalam evidence, jadi tidak ada izin pengujian yang diklaim. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-sails-js",
     "name": "Sails.js",
     "country_code": "GLOBAL",
@@ -23077,6 +24163,48 @@
     "notes": {
       "en": "Open-source Node.js framework with a dedicated security page for reporting vulnerabilities.",
       "id": "Kerangka kerja Node.js sumber terbuka dengan halaman keamanan khusus untuk melaporkan kerentanan."
+    }
+  },
+  {
+    "id": "global-saint-gobain",
+    "name": "Saint-Gobain",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.optimera.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@saint-gobain.com",
+    "securitytxt_url": "https://csirt.saint-gobain.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "optimera.se",
+      "saint-gobain.com",
+      "dahl.se",
+      "saint-gobain.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -23429,7 +24557,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "sasgroup.net"
+      "sasgroup.net",
+      "sas.dk"
     ],
     "channels": [
       "portal"
@@ -24943,6 +26072,49 @@
     }
   },
   {
+    "id": "global-societe-generale",
+    "name": "Société Générale",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vdp.societegenerale.com",
+    "policy_url": "https://vdp.societegenerale.com",
+    "contact_url": null,
+    "contact_email": "cert.sg@socgen.com",
+    "securitytxt_url": "https://www.essox.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "essox.cz",
+      "societegenerale.com",
+      "brd.ro"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Societe Generale group vulnerability disclosure portal and CERT contact, listed in the security.txt of Czech subsidiary ESSOX. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Portal pengungkapan kerentanan grup Societe Generale dan kontak CERT, tercantum di security.txt anak perusahaan Ceko ESSOX. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-socket",
     "name": "Socket",
     "country_code": "GLOBAL",
@@ -25054,6 +26226,44 @@
     "notes": {
       "en": "Soldera's disclosure-only VDP for its energy attribute certificate platform invites good-faith reports to security@soldera.org, aims to acknowledge within 7 working days, offers discretionary credit or hall-of-fame entry, and pays no monetary rewards.",
       "id": "VDP khusus disclosure Soldera untuk platform sertifikat atribut energi mengundang laporan beritikad baik ke security@soldera.org, menargetkan konfirmasi dalam 7 hari kerja, menawarkan kredit diskresioner atau entri hall of fame, dan tidak membayar hadiah uang."
+    }
+  },
+  {
+    "id": "global-somfy-group",
+    "name": "Somfy Group",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vdp.somfy-group.com/",
+    "policy_url": "https://vdp.somfy-group.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "somfy.pl",
+      "somfy.es"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Somfy Group vulnerability disclosure policy encourages reporting identified vulnerabilities through its form, without reward expectation. No testing authorization is stated.",
+      "id": "Kebijakan pengungkapan kerentanan Somfy Group mendorong pelaporan kerentanan yang ditemukan melalui formulirnya, tanpa ekspektasi reward. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -25813,6 +27023,45 @@
     }
   },
   {
+    "id": "global-sunweb-group",
+    "name": "Sunweb Group",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.sunweb.be/nl",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-reports@sunwebgroup.com",
+    "securitytxt_url": "https://www.sunweb.be/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sunweb.be",
+      "sunweb.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-supabase",
     "name": "Supabase",
     "country_code": "GLOBAL",
@@ -25849,6 +27098,45 @@
     "notes": {
       "en": "Vulnerability disclosure program run with HackerOne; automated scanning requires prior notice.",
       "id": "Program vulnerability disclosure bersama HackerOne; pemindaian otomatis memerlukan pemberitahuan sebelumnya."
+    }
+  },
+  {
+    "id": "global-supersaas",
+    "name": "SuperSaaS",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.supersaas.com/info/disclosure_policy",
+    "policy_url": "https://www.supersaas.com/info/disclosure_policy",
+    "contact_url": null,
+    "contact_email": "security@supersaas.com",
+    "securitytxt_url": "https://supersaas.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "supersaas.cz",
+      "supersaas.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Disclosure policy welcomes responsible disclosure by email, says the company does not want to encourage looking for vulnerabilities, and offers no reward; no permission for security testing is stated.",
+      "id": "Policy disclosure menerima pelaporan bertanggung jawab lewat email, menyatakan perusahaan tidak ingin mendorong pencarian kerentanan, dan tidak menawarkan reward; tidak ada izin pengujian keamanan yang dinyatakan."
     }
   },
   {
@@ -26982,6 +28270,45 @@
     }
   },
   {
+    "id": "global-tidal",
+    "name": "TIDAL",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tidal.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@tidal.com",
+    "securitytxt_url": "https://tidal.com/.well-known/security.txt",
+    "pgp_key_url": "https://tidal.com/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "tidal.com",
+      "wimp.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; wimp.no redirects to TIDAL and no testing authorization is stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; wimp.no mengalihkan ke TIDAL dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "global-tidal-cyber",
     "name": "Tidal Cyber",
     "country_code": "GLOBAL",
@@ -27279,6 +28606,45 @@
     }
   },
   {
+    "id": "global-too-good-to-go",
+    "name": "Too Good To Go",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.toogoodtogo.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@toogoodtogo.com",
+    "securitytxt_url": "https://www.toogoodtogo.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "toogoodtogo.ch",
+      "toogoodtogo.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Too Good To Go; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Too Good To Go; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
     "id": "global-toolglade",
     "name": "Toolglade",
     "country_code": "GLOBAL",
@@ -27543,6 +28909,47 @@
     "notes": {
       "en": "Travel platform VDP (policy last modified December 2023) accepting reports from all sources for any Traveloka digital asset, with monetary rewards via Bugcrowd. No safe harbor wording published.",
       "id": "VDP platform travel (kebijakan terakhir diubah Desember 2023) yang menerima laporan dari semua sumber untuk aset digital Traveloka mana pun, dengan imbalan uang via Bugcrowd. Tanpa rumusan safe harbor yang dipublikasikan."
+    }
+  },
+  {
+    "id": "global-treatwell",
+    "name": "Treatwell",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.treatwell.ch/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@treatwell.com",
+    "securitytxt_url": "https://www.treatwell.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "treatwell.ch",
+      "treatwell.es",
+      "treatwell.it",
+      "treatwell.lt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt gives the Treatwell security team email and notes the disclosure policy page is not yet published; reporting only, no testing permission stated.",
+      "id": "security.txt memberi email tim keamanan Treatwell dan mencatat halaman kebijakan pengungkapan belum diterbitkan; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -29014,7 +30421,8 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "visma.com"
+      "visma.com",
+      "dinero.dk"
     ],
     "channels": [
       "email"
@@ -29072,6 +30480,45 @@
     "notes": {
       "en": "HQ: New Zealand. Cinema management software vendor with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Perusahaan perangkat lunak manajemen bioskop asal Selandia Baru dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "global-vistaprint",
+    "name": "VistaPrint",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vistaprint.be/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@cimpress.com",
+    "securitytxt_url": "https://www.vistaprint.be/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vistaprint.be",
+      "vistaprint.es"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {

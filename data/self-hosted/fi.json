@@ -604,6 +604,47 @@
     }
   },
   {
+    "id": "fi-fortum",
+    "name": "Fortum",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fortum.com/se/el",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security.alert@fortum.com",
+    "securitytxt_url": "https://www.fortum.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://fortum.com/.well-known/hall-of-fame.txt",
+    "domains": [
+      "fortum.se",
+      "fortum.com",
+      "fortum.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt for Fortum; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Fortum; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "fi-helsinki",
     "name": "Helsinki",
     "country_code": "FI",
@@ -832,6 +873,52 @@
     "notes": {
       "en": "Kela situation centre contact covering kela.fi and the Kanta services domain kanta.fi. Reporting contact only; no testing authorization is stated.",
       "id": "Kontak pusat situasi Kela mencakup kela.fi dan domain layanan Kanta kanta.fi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "fi-kesko",
+    "name": "Kesko",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://k-bygg.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@kesko.fi",
+    "securitytxt_url": "https://k-bygg.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "k-rauta.se",
+      "k-bygg.se",
+      "kesko.fi",
+      "intersport.fi",
+      "k-auto.fi",
+      "k-citymarket.fi",
+      "k-rauta.fi",
+      "k-ruoka.fi",
+      "onninen.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
+      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
