@@ -1842,7 +1842,8 @@
     "domains": [
       "psirt.bosch.com",
       "bosch.com.br",
-      "grupo-bosch.es"
+      "grupo-bosch.es",
+      "bosch.it"
     ],
     "channels": [
       "form"

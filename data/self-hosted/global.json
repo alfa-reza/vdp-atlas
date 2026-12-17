@@ -9567,7 +9567,8 @@
       "expedia.fi",
       "expedia.com.br",
       "expedia.es",
-      "homeaway.es"
+      "homeaway.es",
+      "expedia.it"
     ],
     "channels": [
       "email",
@@ -10018,7 +10019,8 @@
     "domains": [
       "global.flixbus.com",
       "flixbus.dk",
-      "flixbus.es"
+      "flixbus.es",
+      "flixbus.it"
     ],
     "channels": [
       "email"
@@ -13575,7 +13577,8 @@
     "domains": [
       "ionos.com",
       "1and1.es",
-      "ionos.es"
+      "ionos.es",
+      "ionos.it"
     ],
     "channels": [
       "email"
@@ -16205,6 +16208,45 @@
     "notes": {
       "en": "Passive security reporting channel via security.txt; no testing authorization stated. The Norwegian storefront security.txt points to the group VDP at vdp.loreal.com and its Rules of Engagement, which were not in the evidence, so no testing invitation is recorded here.",
       "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Security.txt toko Norwegia mengarah ke VDP grup di vdp.loreal.com dan Rules of Engagement-nya, yang tidak ada dalam evidence, jadi tidak ada undangan pengujian yang dicatat di sini."
+    }
+  },
+  {
+    "id": "global-ltk",
+    "name": "LTK",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.shopltk.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@rewardstyle.com",
+    "securitytxt_url": "https://www.shopltk.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "liketoknow.it",
+      "shopltk.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global LTK site reached from liketoknow.it, with a security.txt reporting contact only. No testing authorization is stated.",
+      "id": "Situs global LTK yang dicapai dari liketoknow.it, dengan kontak pelaporan security.txt saja. Tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -25660,6 +25702,45 @@
     "notes": {
       "en": "Discretionary private recognition; automated scanner output out of scope.",
       "id": "Pengakuan pribadi diskresioner; output pemindai otomatis di luar cakupan."
+    }
+  },
+  {
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "hey@savee.com",
+    "securitytxt_url": "https://savee.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "savee.it",
+      "savee.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "id": "global-savee",
+    "name": "Savee",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://savee.com/",
+    "notes": {
+      "en": "Worldwide visual inspiration service for designers; savee.it resolves to savee.com. A verified security.txt lists a contact email; this is a reporting channel only with no permission to test.",
+      "id": "Layanan inspirasi visual worldwide untuk desainer; savee.it mengarah ke savee.com. Security.txt terverifikasi mencantumkan email kontak; ini hanya kanal pelaporan tanpa izin pengujian."
     }
   },
   {
