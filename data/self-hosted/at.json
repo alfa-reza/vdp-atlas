@@ -2277,7 +2277,10 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "omv.at"
+      "omv.at",
+      "omv.ro",
+      "petrom.ro",
+      "omv.hu"
     ],
     "channels": [
       "email",
