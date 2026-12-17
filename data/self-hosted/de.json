@@ -8747,6 +8747,50 @@
     }
   },
   {
+    "id": "de-metro-ag",
+    "name": "METRO AG",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.metroag.de/en/vdp-policy",
+    "policy_url": "https://www.metroag.de/en/vdp-policy",
+    "contact_url": null,
+    "contact_email": "soc@metro.de",
+    "securitytxt_url": "https://makro.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "makro.cz",
+      "metroag.de",
+      "makro.es",
+      "metro.ro",
+      "metro.hu",
+      "metro.sk",
+      "makro.pt",
+      "metro.ua"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "METRO will not initiate any legal action against security researchers for assessing vulnerabilities if they adhere to this policy",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "METRO vulnerability reporting policy invites testing within the allowed scope; reports go solely through the platform form named in the policy. Monetary awards may be granted for critical and high vulnerabilities.",
+      "id": "Kebijakan pelaporan kerentanan METRO mengundang pengujian dalam cakupan yang diizinkan; laporan hanya lewat formulir platform yang disebut dalam kebijakan. Imbalan uang dapat diberikan untuk kerentanan kritis dan tinggi."
+    }
+  },
+  {
     "id": "de-mg-bayern",
     "name": "MG Bayern",
     "country_code": "DE",

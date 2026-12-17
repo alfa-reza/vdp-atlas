@@ -1,5 +1,84 @@
 [
   {
+    "id": "cz-100mega",
+    "name": "100MEGA Distribution s.r.o.",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.100mega.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@100mega.cz",
+    "securitytxt_url": "https://100mega.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "100mega.cz",
+      "i4wifi.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-1url",
+    "name": "1url.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://1url.cz/.well-known/policy.txt",
+    "policy_url": "https://1url.cz/.well-known/policy.txt",
+    "contact_url": null,
+    "contact_email": "security@1url.cz",
+    "securitytxt_url": "https://1url.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "1url.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy asks for security advice and states no monetary compensation; no testing authorization is stated.",
+      "id": "Policy meminta masukan keamanan dan menyatakan tanpa kompensasi uang; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "cz-active24",
     "name": "Active24",
     "country_code": "CZ",
@@ -34,6 +113,726 @@
     "notes": {
       "en": "Czech hosting provider publishing a security vulnerability reporting FAQ.",
       "id": "Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan."
+    }
+  },
+  {
+    "id": "cz-affilbox",
+    "name": "AffilBox.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.affilbox.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@affilbox.cz",
+    "securitytxt_url": "https://affilbox.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "affilbox.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-agel",
+    "name": "AGEL a.s.",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.agel.cz/index.html",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bezpecnost@agel.sk",
+    "securitytxt_url": "https://www.agel.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "agel.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RU",
+      "SK",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only and expired in 2023; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt dan sudah kedaluwarsa pada 2023; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-aiken",
+    "name": "AIKEN",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.aiken.cz/section/hlavni-stranka",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@aiken.cz",
+    "securitytxt_url": "https://www.aiken.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.aiken.cz/download/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "aiken.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-airbank",
+    "name": "Air Bank",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.airbank.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "web@airbank.cz",
+    "securitytxt_url": "https://www.airbank.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "airbank.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-aktin",
+    "name": "Aktin",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://aktin.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@aktin.cz",
+    "securitytxt_url": "https://aktin.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aktin.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-allwyn",
+    "name": "Allwyn a.s.",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.allwyn.cz/.well-known/responsible_disclosure_policy.pdf",
+    "policy_url": "https://www.allwyn.cz/.well-known/responsible_disclosure_policy.pdf",
+    "contact_url": null,
+    "contact_email": "security@allwyn.cz",
+    "securitytxt_url": "https://www.allwyn.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "allwyn.cz",
+      "sazka.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy welcomes vulnerability reports by email with proof of concept; no testing invitation or safe harbor stated, and no rewards are offered.",
+      "id": "Kebijakan responsible disclosure menerima laporan kerentanan lewat email dengan proof of concept; tidak ada undangan pengujian atau safe harbor, dan tidak ada imbalan."
+    }
+  },
+  {
+    "id": "cz-atlaso",
+    "name": "Atlaso",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://atlaso.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@atlaso.cz",
+    "securitytxt_url": "https://atlaso.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "atlaso.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-autorevue",
+    "name": "Czech News Center",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.autorevue.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.cncenter.cz/kontakt",
+    "contact_email": "info@cncenter.cz",
+    "securitytxt_url": "https://www.autorevue.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "autorevue.cz",
+      "dama.cz",
+      "maminka.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-bellarose",
+    "name": "Bella Rose",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bellarose.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "web@foldina.cz",
+    "securitytxt_url": "https://www.bellarose.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bellarose.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-betano-kasino",
+    "name": "Betano Casino CZ",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://betano-kasino.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@betano-kasino.cz",
+    "securitytxt_url": "https://betano-kasino.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "betano-kasino.cz",
+      "betano-recenze.cz",
+      "chance-bonus.cz",
+      "chance-promo.cz",
+      "betano-bonus-cz.cz",
+      "betano-vstup.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-bezpecnyinternet",
+    "name": "Safer Internet Centrum",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://bezpecnyinternet.cz/cs/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@nic.cz",
+    "securitytxt_url": "https://bezpecnyinternet.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bezpecnyinternet.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-biano",
+    "name": "Biano",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://biano.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@biano.com",
+    "securitytxt_url": "https://www.biano.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "biano.cz",
+      "biano.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-byznysweb",
+    "name": "ByznysWeb.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.byznysweb.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@floxcloud.net",
+    "securitytxt_url": "https://www.byznysweb.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "byznysweb.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES",
+      "DE",
+      "CS",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-casd",
+    "name": "Církev adventistů sedmého dne",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.casd.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "adam@laita.cz",
+    "securitytxt_url": "https://www.casd.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "casd.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-casopisstavebnictvi",
+    "name": "Časopis Stavebnictví",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://casopisstavebnictvi.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@ic-ckait.cz",
+    "securitytxt_url": "https://www.casopisstavebnictvi.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "casopisstavebnictvi.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-cdv",
+    "name": "Centrum dopravního výzkumu",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://cdv.gov.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@cdv.gov.cz",
+    "securitytxt_url": "https://cdv.gov.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cdv.cz",
+      "cdv.gov.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-celnisprava",
+    "name": "Celní správa České republiky",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://celnisprava.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.alef.com/csirt",
+    "contact_email": "csirt@alef.com",
+    "securitytxt_url": "https://celnisprava.gov.cz/security.txt",
+    "pgp_key_url": "https://www.alef.com/en/csirt/key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "celnisprava.cz",
+      "celnisprava.gov.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-ceska-posta-postsignum",
+    "name": "Česká pošta / PostSignum",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.postsignum.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@cpost.cz",
+    "securitytxt_url": "https://www.postsignum.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "postsignum.cz",
+      "ceskaposta.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact for Česká pošta; linked policy page was blocked in evidence, so no testing authorization is verified.",
+      "id": "Kontak pelaporan security.txt untuk Česká pošta; halaman kebijakan terkait terblokir dalam evidence, jadi tidak ada izin pengujian yang terverifikasi."
     }
   },
   {
@@ -76,6 +875,125 @@
     "program_type": "passive"
   },
   {
+    "id": "cz-ceskatelevize",
+    "name": "Česká televize",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.ceskatelevize.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@ceskatelevize.cz",
+    "securitytxt_url": "https://www.ceskatelevize.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.ceskatelevize.cz/.well-known/csirt-ceskatelevize-cz-publickey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ceskatelevize.cz",
+      "czech-tv.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt appreciates responsible disclosure and states no financial compensation; no testing authorization is stated.",
+      "id": "Security.txt menghargai responsible disclosure dan menyatakan tanpa kompensasi finansial; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-ceskestavby",
+    "name": "ČESKÉSTAVBY.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ceskestavby.cz/",
+    "policy_url": null,
+    "contact_url": "https://twitter.com/ivostejskal",
+    "contact_email": "ivo.stejskal@ci.cz",
+    "securitytxt_url": "https://www.ceskestavby.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ceskestavby.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-cesky-rozhlas",
+    "name": "Český rozhlas",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://portal.rozhlas.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "internet@rozhlas.cz",
+    "securitytxt_url": "https://www.rozhlas.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "irozhlas.cz",
+      "mujrozhlas.cz",
+      "rozhlas.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "cz-cesnet",
     "name": "CESNET",
     "country_code": "CZ",
@@ -110,6 +1028,44 @@
     "notes": {
       "en": "CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure.",
       "id": "CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "cz-cestolino",
+    "name": "Cestolino.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.cestolino.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.cestolino.cz/kontakt/",
+    "contact_email": "security@cestolino.cz",
+    "securitytxt_url": "https://www.cestolino.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.cestolino.cz/.well-known/security-pub-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cestolino.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -149,6 +1105,83 @@
     "notes": {
       "en": "researcher recognition evidenced (security.txt program); passive-findings channel; ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; abuse@cuni.cz; official policy page unverified",
       "id": "pengakuan peneliti terbukti (program security.txt); kanal temuan pasif; ⚠️ SENSITIF: insiden SIS Nov 2026 dalam investigasi; jangan pengujian aktif; abuse@cuni.cz; halaman kebijakan resmi belum terverifikasi"
+    }
+  },
+  {
+    "id": "cz-comgate",
+    "name": "Comgate",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.comgate.eu/cs",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dohled@comgate.cz",
+    "securitytxt_url": "https://comgate.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "comgate.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-crew",
+    "name": "CREW",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://crew.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "petr@vavrik.com",
+    "securitytxt_url": "https://crew.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "crew.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -229,6 +1262,1660 @@
     "program_type": "passive"
   },
   {
+    "id": "cz-csob",
+    "name": "ČSOB",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.csob.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "websecurity@csob.cz",
+    "securitytxt_url": "https://www.csob.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csob.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-csob-hypotecni-banka",
+    "name": "ČSOB Hypoteční banka",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.csobhypotecni.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "websecurity@csobhypotecni.cz",
+    "securitytxt_url": "https://www.csobhypotecni.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hypotecnibanka.cz",
+      "csobhypotecni.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech mortgage bank ČSOB Hypoteční banka. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Bank hipotek Ceko ČSOB Hypoteční banka. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-csobpoj",
+    "name": "ČSOB Pojišťovna",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.csobpoj.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "websecurity@csobpoj.cz",
+    "securitytxt_url": "https://csobpoj.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csobpoj.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-czu",
+    "name": "Česká zemědělská univerzita v Praze",
+    "country_code": "CZ",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.czu.cz/cs",
+    "policy_url": null,
+    "contact_url": "https://www.oikt.czu.cz/cs/r-12085-kontakt",
+    "contact_email": "abuse@czu.cz",
+    "securitytxt_url": "https://www.czu.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "czu.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-datove-schranky",
+    "name": "Datové schránky (Datovka)",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.datovka.gov.cz/.well-known/security-policy.txt",
+    "policy_url": "https://www.datovka.gov.cz/.well-known/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "isds.soc@cpost.cz",
+    "securitytxt_url": "https://mojedatovaschranka.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "datovka.gov.cz",
+      "mojedatovaschranka.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will understand your effort as lawful, helpful to the overall security of the Internet, conducted in good faith, and authorized in view of any applicable laws. It means we will neither initiate nor support legal action against you, even for accidental, good-faith violations of this policy, nor bring a claim against you for circumvention of technology controls.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech data box information system, migrated from mojedatovaschranka.cz to datovka.gov.cz; reports by email to the address in security.txt, PGP encouraged.",
+      "id": "Sistem informasi kotak data Ceko, bermigrasi dari mojedatovaschranka.cz ke datovka.gov.cz; laporan via email ke alamat di security.txt, PGP dianjurkan."
+    }
+  },
+  {
+    "id": "cz-denikn",
+    "name": "Deník N",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://denikn.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dennikn.sk",
+    "securitytxt_url": "https://denikn.cz/.well-known/security.txt",
+    "pgp_key_url": "https://dennikn.sk/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "denikn.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SK",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-donio",
+    "name": "Donio",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://donio.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dev@donio.cz",
+    "securitytxt_url": "https://donio.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "donio.cz",
+      "donio.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech crowdfunding platform Donio. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Platform crowdfunding Ceko Donio. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-doubleshot",
+    "name": "doubleshot",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.doubleshot.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.doubleshot.cz/contact/",
+    "contact_email": null,
+    "securitytxt_url": "https://www.doubleshot.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "doubleshot.cz"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech specialty coffee roaster doubleshot; security.txt points to its contact pages. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Penyangrai kopi spesialti Ceko doubleshot; security.txt menunjuk ke halaman kontaknya. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-eberry",
+    "name": "eBerry.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://eberry.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@skymedia.cz",
+    "securitytxt_url": "https://www.eberry.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eberry.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-ecn",
+    "name": "ecn.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ecn.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@ecn.cz",
+    "securitytxt_url": "https://ecn.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ecn.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech site ecn.cz. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Situs Ceko ecn.cz. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-emkei",
+    "name": "Emkei",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://emkei.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "emkei@soom.cz",
+    "securitytxt_url": "https://emkei.cz/.well-known/security.txt",
+    "pgp_key_url": "https://emkei.cz/.well-known/key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "emkei.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Emkei fake mailer site. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Situs fake mailer Emkei. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-energozrouti",
+    "name": "EnergoZrouti.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://energozrouti.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "jsme@energozrouti.cz",
+    "securitytxt_url": "https://energozrouti.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "energozrouti.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech energy, mobility, and technology site EnergoZrouti.cz. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Situs energi, mobilitas, dan teknologi Ceko EnergoZrouti.cz. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-eshop-rychle",
+    "name": "Eshop-rychle.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://eshop-rychle.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@eshop-rychle.cz",
+    "securitytxt_url": "https://www.eshop-rychle.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eshop-rychle.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-eta",
+    "name": "ETA a.s.",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.eta.cz/product-security/",
+    "policy_url": "https://www.eta.cz/product-security/",
+    "contact_url": null,
+    "contact_email": "psirt@eta.cz",
+    "securitytxt_url": "https://www.eta.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eta.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ETA coordinated vulnerability disclosure policy covers its products with digital elements, firmware, apps, and connected cloud services, with reporting timelines and coordinated disclosure; it is a reporting channel and no testing authorization is stated.",
+      "id": "Kebijakan pengungkapan kerentanan terkoordinasi ETA mencakup produknya dengan elemen digital, firmware, aplikasi, dan layanan cloud terhubung, dengan linimasa pelaporan dan pengungkapan terkoordinasi; ini saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-etnetera",
+    "name": "Etnetera",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.etnetera.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@etnetera.cz",
+    "securitytxt_url": "https://security.etnetera.cz/.well-known/security.txt",
+    "pgp_key_url": "https://security.etnetera.cz/keys/security.etnetera-pubkey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "etnetera.cz",
+      "bux.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech software company Etnetera. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Perusahaan perangkat lunak Ceko Etnetera. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-faceup",
+    "name": "FaceUp",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.faceup.com/cs",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@faceup.com",
+    "securitytxt_url": "https://nntb.cz/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/AD969FA6E8AEDA878B40729A73903BE76264C2E9",
+    "hall_of_fame_url": null,
+    "domains": [
+      "nntb.cz",
+      "faceup.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only (file expired 2026-09-01); no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt (file kedaluwarsa 2026-09-01); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-farmarske-trziste",
+    "name": "Farmářské tržiště",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://farmarsketrziste.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "petr@bydzovsky.cz",
+    "securitytxt_url": "https://farmarsketrziste.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "farmarsketrziste.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech farmers market site Farmářské tržiště. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Situs pasar petani Ceko Farmářské tržiště. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-fg-forrest",
+    "name": "FG Forrest",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fg.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@fg.cz",
+    "securitytxt_url": "https://www.fg.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.fg.cz/.well-known/pgp_encryption_key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "fg.cz",
+      "forrest.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech digital agency FG Forrest. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Agensi digital Ceko FG Forrest. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-fnusa",
+    "name": "Fakultní nemocnice u sv. Anny v Brně",
+    "country_code": "CZ",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.fnusa.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@fnusa.cz",
+    "securitytxt_url": "https://www.fnusa.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fnusa.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "St. Anne's University Hospital in Brno. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Rumah Sakit Universitas St. Anne di Brno. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-footshop",
+    "name": "Footshop",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://footshop.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@footshop.cz",
+    "securitytxt_url": "https://www.footshop.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "footshop.cz",
+      "queens.cz",
+      "footshop.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-forendors",
+    "name": "Forendors",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.forendors.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "david@forendors.cz",
+    "securitytxt_url": "https://www.forendors.cz/.well-known/security.txt",
+    "pgp_key_url": "https://keybase.io/pickeyapp/pgp_keys.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "forendors.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech creator platform Forendors. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Platform kreator Ceko Forendors. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-fortuna-prehledove-weby",
+    "name": "Fortuna Casino přehledové weby",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://fortuna-bonus.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@fortuna-bonus.cz",
+    "securitytxt_url": "https://fortuna-bonus.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fortuna-bonus.cz",
+      "fortuna-hra.cz",
+      "fortuna-promo.cz",
+      "fortuna-recenze.cz",
+      "fortuna-vstup.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Independent Czech review sites about Fortuna Casino sharing one operator and security.txt template; not operated by Fortuna Game. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Situs ulasan independen Ceko tentang Fortuna Casino yang berbagi satu operator dan templat security.txt; tidak dioperasikan Fortuna Game. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-freelo",
+    "name": "Freelo",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.freelo.io/en",
+    "policy_url": null,
+    "contact_url": "https://www.freelo.io/en/contact",
+    "contact_email": null,
+    "securitytxt_url": "https://www.freelo.io/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "freelo.cz",
+      "freelo.io"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech task management app Freelo; security.txt points to its contact page. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Aplikasi manajemen tugas Ceko Freelo; security.txt menunjuk ke halaman kontaknya. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-glami",
+    "name": "Glami",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://glami.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "devel@glami.cz",
+    "securitytxt_url": "https://www.glami.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "glami.cz",
+      "glami.ro",
+      "glami.sk",
+      "glami.gr"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-global-wines",
+    "name": "Global Wines",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://global-wines.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "janouch@g-w-s.cz",
+    "securitytxt_url": "https://www.global-wines.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "global-wines.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech wine merchant Global Wines; security.txt also lists its web agency. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Pedagang anggur Ceko Global Wines; security.txt juga mencantumkan agensi webnya. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-gov",
+    "name": "gov.cz",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://portal.gov.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@gov.cz",
+    "securitytxt_url": "https://gov.cz/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/AA4BAAAAD9ECA56AA816BC83803E5CA08BAE8857",
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.cz",
+      "portal.gov.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech public administration portal gov.cz. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Portal administrasi publik Ceko gov.cz. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-grizly",
+    "name": "Grizly.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://grizly.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "servery@programia.cz",
+    "securitytxt_url": "https://www.grizly.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "grizly.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-herni-kupony",
+    "name": "Herní-kupony.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.herni-kupony.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@egit.cz",
+    "securitytxt_url": "https://www.herni-kupony.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "herni-kupony.cz",
+      "herne-kupony.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech game voucher shop Herní-kupony.cz. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Toko voucer gim Ceko Herní-kupony.cz. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-hudy",
+    "name": "Hudy.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://hudy.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@peckadesign.cz",
+    "securitytxt_url": "https://www.hudy.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hudy.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-ifortuna",
+    "name": "iFortuna",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://ifortuna.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "fegpubsec@feg.eu",
+    "securitytxt_url": "https://ifortuna.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ifortuna.cz",
+      "ifortuna.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-iir",
+    "name": "iir.cz",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://iir.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@blueghost.cz",
+    "securitytxt_url": "https://www.iir.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iir.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-imago",
+    "name": "imago",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.imago.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@imago.cz",
+    "securitytxt_url": "https://www.imago.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "imago.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech fantasy and sci-fi shop imago. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Toko fantasi dan fiksi ilmiah Ceko imago. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-indian-tv",
+    "name": "INDIAN",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://indian-tv.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kontakt@fiolasoft.cz",
+    "securitytxt_url": "https://indian-tv.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "indian-tv.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech games magazine INDIAN, operated by FiolaSoft. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Majalah gim Ceko INDIAN, dioperasikan FiolaSoft. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-innogy",
+    "name": "innogy",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://innogy.cz/nahlaseni-zranitelnosti/",
+    "policy_url": "https://innogy.cz/nahlaseni-zranitelnosti/",
+    "contact_url": null,
+    "contact_email": "vulnerability@innogy.cz",
+    "securitytxt_url": "https://innogy.cz/.well-known/security.txt",
+    "pgp_key_url": "https://innogy.cz/-/media/Files/security/vulnerability_pubkey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "innogy.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Pokud dodržíte výše uvedené zásady, zavazujeme se, že proti vám nebudeme podnikat žádné právní kroky.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "innogy Czech reporting page asks researchers to respect user privacy, avoid accessing user data and disrupting services, and allow time to verify and fix before disclosure; if those rules are followed it promises no legal steps.",
+      "id": "Halaman pelaporan innogy Ceko meminta peneliti menghormati privasi pengguna, menghindari akses data pengguna dan gangguan layanan, serta memberi waktu verifikasi dan perbaikan sebelum pengungkapan; bila aturan itu diikuti, innogy berjanji tidak mengambil langkah hukum."
+    }
+  },
+  {
+    "id": "cz-internet-info",
+    "name": "Internet Info (Lupa.cz, Měšec.cz)",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.lupa.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@iinfo.cz",
+    "securitytxt_url": "https://www.lupa.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "digizone.cz",
+      "lupa.cz",
+      "mesec.cz",
+      "podnikatel.cz",
+      "root.cz",
+      "slunecnice.cz",
+      "vitalia.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Operator Internet Info; one entry covers Lupa.cz and Měšec.cz. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Operator Internet Info; satu entri mencakup Lupa.cz dan Měšec.cz. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-iprima",
+    "name": "Prima",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.iprima.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "podpora@iprima.cz",
+    "securitytxt_url": "https://www.iprima.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iprima.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech broadcaster Prima streaming site. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Situs streaming penyiar Ceko Prima. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-it-trade",
+    "name": "IT TRADE.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.ittrade.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "servisit@ittrade.cz",
+    "securitytxt_url": "https://ittrade.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ittrade.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-jablonec-nad-nisou",
+    "name": "Jablonec nad Nisou",
+    "country_code": "CZ",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.mestojablonec.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "programatori@giant.cz",
+    "securitytxt_url": "https://www.mestojablonec.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mestojablonec.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "City website; contact mailbox is at the site vendor. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Situs resmi kota; mailbox kontak berada di vendor situs. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-jenprace",
+    "name": "JenPráce.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://jenprace.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cto@coweo.cz",
+    "securitytxt_url": "https://www.jenprace.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jenprace.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-karlovarsky-kraj",
+    "name": "Karlovarský kraj",
+    "country_code": "CZ",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.kr-karlovarsky.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.kr-karlovarsky.cz/",
+    "contact_email": "security@kr-karlovarsky.cz",
+    "securitytxt_url": "https://www.kr-karlovarsky.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kr-karlovarsky.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional authority website. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Situs resmi pemerintah region. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-karlovy-vary",
+    "name": "Karlovy Vary",
+    "country_code": "CZ",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.karlovyvary.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@proofreason.com",
+    "securitytxt_url": "https://www.karlovyvary.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "karlovyvary.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "City website; homepage was bot-blocked in evidence. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Situs resmi kota; homepage terblokir bot pada evidence. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-kasarnakarlin",
+    "name": "Kasárna Karlín",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://kasarnakarlin.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@krutihlav.cz",
+    "securitytxt_url": "https://kasarnakarlin.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kasarnakarlin.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
     "id": "cz-kiwi-com",
     "name": "Kiwi.com",
     "country_code": "CZ",
@@ -266,6 +2953,44 @@
     "notes": {
       "en": "Czech online travel agency. Secondary paid target; HackerOne payout requires account and tax/payment data (payout abroad may apply). No participant limit stated. Additional official link: (policy link: https://www.kiwi.com/us/pages/security)",
       "id": "Agen travel online Ceko. Target berbayar sekunder; pembayaran HackerOne butuh akun dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "cz-knihy-dobrovsky",
+    "name": "Knihy Dobrovský",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.knihydobrovsky.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dobrovsky@rtsoft.cz",
+    "securitytxt_url": "https://www.knihydobrovsky.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "knihydobrovsky.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dedicated mailbox at the site vendor. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Mailbox khusus di vendor situs. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -308,6 +3033,442 @@
     "program_type": "passive"
   },
   {
+    "id": "cz-konverzky",
+    "name": "Konverzky",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.konverzky.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dev@konverzky.cz",
+    "securitytxt_url": "https://konverzky.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "konverzky.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-korado",
+    "name": "KORADO",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.korado.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.blueghost.cz/kontakty/?preFill=Objevil%20jsem%20bezpe%C4%8Dnostn%C3%AD%20chybu%20na%20webu%20",
+    "contact_email": "security@blueghost.cz",
+    "securitytxt_url": "https://www.korado.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "korado.cz"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vendor contact form is prefilled for reporting a website security bug. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Form kontak vendor terisi awal untuk melaporkan bug keamanan situs. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-kosik",
+    "name": "Košík.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.kosik.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ict@kosik.cz",
+    "securitytxt_url": "https://www.kosik.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kosik.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Policy field in security.txt points to a privacy page, not a security policy. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Field Policy di security.txt menunjuk halaman privasi, bukan policy keamanan. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-kralupy-nad-vltavou",
+    "name": "Kralupy nad Vltavou",
+    "country_code": "CZ",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.mestokralupy.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.mestokralupy.cz/mestsky-urad/kontakty/2-david-korinek/",
+    "contact_email": "david.korinek@mestokralupy.cz",
+    "securitytxt_url": "https://www.mestokralupy.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.mestokralupy.cz/spravce-webu/",
+    "domains": [
+      "mestokralupy.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "City website with an acknowledgments page linked from security.txt. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Situs resmi kota dengan halaman acknowledgments yang ditautkan dari security.txt. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-krimi-plzen",
+    "name": "Krimi Plzeň",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://krimi-plzen.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dev.inpojisteni@gmail.com",
+    "securitytxt_url": "https://krimi-plzen.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "krimi-plzen.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact is the site developer mailbox. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Kontak adalah mailbox pengembang situs. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-letakomat",
+    "name": "Letákomat.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://letakomat.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@hyperia.sk",
+    "securitytxt_url": "https://www.letakomat.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "letakomat.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-letuska",
+    "name": "Letuška.cz (Asiana)",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.letuska.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.letuska.cz/kontakty",
+    "contact_email": "security@asiana.cz",
+    "securitytxt_url": "https://www.letuska.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "letuska.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Operator Asiana; the policy page linked from security.txt returned 404 in evidence. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Operator Asiana; halaman policy yang ditautkan dari security.txt mengembalikan 404 pada evidence. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-livesport",
+    "name": "Livesport",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bugbounty.livesport.eu/",
+    "policy_url": "https://bugbounty.livesport.eu/",
+    "contact_url": "https://www.livesport.eu/en/contacts",
+    "contact_email": null,
+    "securitytxt_url": "https://www.efotbal.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "efotbal.cz",
+      "flashscore.com",
+      "livesport.cz",
+      "livesport.eu",
+      "diretta.it"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "leaderboard"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Up to $2,000 for critical, $1,000 for high, $500 for moderate, and $200 for low severity findings, plus points.",
+      "id": "Hingga $2.000 untuk temuan kritis, $1.000 untuk tinggi, $500 untuk sedang, dan $200 untuk rendah, plus poin."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Livesport bug bounty rules cover Flashscore and local sites such as eFotbal.cz, specialized projects, the 24 Sport network, and mobile apps, with points, cash rewards, and a hall of fame. Check the official rules for scope and exclusions.",
+      "id": "Aturan bug bounty Livesport mencakup Flashscore dan situs lokal seperti eFotbal.cz, proyek khusus, jaringan 24 Sport, dan aplikasi seluler, dengan poin, imbalan uang, dan hall of fame. Periksa aturan resmi untuk cakupan dan pengecualian."
+    }
+  },
+  {
+    "id": "cz-luzanky",
+    "name": "SVČ Lužánky",
+    "country_code": "CZ",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.luzanky.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@luzanky.cz",
+    "securitytxt_url": "https://www.luzanky.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "luzanky.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal leisure centre in Brno. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Pusat kegiatan waktu luang kota di Brno. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-magistra",
+    "name": "Magistra.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.magistra.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dmpublishing.cz",
+    "securitytxt_url": "https://magistra.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "magistra.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-manboxeo",
+    "name": "Manboxeo.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://manboxeo.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@rewild.cz",
+    "securitytxt_url": "https://manboxeo.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "manboxeo.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "cz-masaryk-university",
     "name": "Masaryk University",
     "country_code": "CZ",
@@ -344,6 +3505,359 @@
     "notes": {
       "en": "practically community-limited; confirm foreign eligibility",
       "id": "praktis terbatas komunitas; konfirmasi kelayakan asing"
+    }
+  },
+  {
+    "id": "cz-meditorial-prolekare",
+    "name": "Meditorial / proLékaře.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.prolekare.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@meditorial.cz",
+    "securitytxt_url": "https://www.prolekare.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prolekare.cz",
+      "meditorial.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-megapixel",
+    "name": "Megapixel.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://megapixel.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@peckadesign.cz",
+    "securitytxt_url": "https://www.megapixel.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "megapixel.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-metroweb",
+    "name": "Metroweb.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://metroweb.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "danny@danysek.cz",
+    "securitytxt_url": "https://metroweb.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "metroweb.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Prague metro enthusiast site. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Situs penggemar metro Praha. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-ministerstvo-pro-mistni-rozvoj",
+    "name": "Ministerstvo pro místní rozvoj ČR",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://dotaceeu.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "mkb@mmr.gov.cz",
+    "securitytxt_url": "https://dotaceeu.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dotaceeu.cz",
+      "hatefree.cz",
+      "irop.gov.cz",
+      "mmr.cz",
+      "mmr.gov.cz",
+      "mssf.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech Ministry of Regional Development portals share one security contact; security.txt also links a reporting form. security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Portal Kementerian Pembangunan Daerah Ceko berbagi satu kontak keamanan; security.txt juga menautkan formulir pelaporan. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-mioweb",
+    "name": "MioWeb",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mioweb.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dev@mioweb.cz",
+    "securitytxt_url": "https://mioweb.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mioweb.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-mironet",
+    "name": "Mironet",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mironet.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vyvoj@mironet.cz",
+    "securitytxt_url": "https://www.mironet.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mironet.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt expired on 2025-12-31 but was still readable in evidence. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "security.txt kedaluwarsa pada 2025-12-31 tetapi masih terbaca pada evidence. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-mobil-pohotovost",
+    "name": "Mobil Pohotovost (MP.cz)",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mp.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "petr.prikryl@olc.cz",
+    "securitytxt_url": "https://www.mp.cz/static/security.0bd17b136660.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mp.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Operator contacts at olc.cz are listed in security.txt. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Kontak operator di olc.cz tercantum di security.txt. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-modio",
+    "name": "Modio.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://modio.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tech@modio.cz",
+    "securitytxt_url": "http://www.modio.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "modio.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-mojeid",
+    "name": "MojeID (CZ.NIC)",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mojeid.cz/cs/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@nic.cz",
+    "securitytxt_url": "https://mojeid.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mojeid.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Operator CZ.NIC. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Operator CZ.NIC. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
     }
   },
   {
@@ -387,6 +3901,284 @@
     "notes": {
       "en": "Published payouts up to EUR 2,000. Policy page returned bot protection during checks; verify current rules on the official page.",
       "id": "Pembayaran terpublikasi hingga EUR 2.000. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    }
+  },
+  {
+    "id": "cz-mozilla-cz",
+    "name": "Mozilla.cz (OpenAlt)",
+    "country_code": "CZ",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://mozilla.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@openalt.org",
+    "securitytxt_url": "https://mozilla.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mozilla.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-msmt",
+    "name": "Ministerstvo školství, mládeže a tělovýchovy",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://msmt.gov.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@msmt.cz",
+    "securitytxt_url": "https://archiv.msmt.gov.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "msmt.gov.cz",
+      "msmt.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ministry entry covering msmt.gov.cz and msmt.cz. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Entri kementerian mencakup msmt.gov.cz dan msmt.cz. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-mydreams",
+    "name": "MyDreams",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.mydreams.cz/cz/",
+    "policy_url": null,
+    "contact_url": "https://www.mydreams.cz/cz/kontakt.html",
+    "contact_email": "security@mydreams.cz",
+    "securitytxt_url": "https://www.mydreams.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mydreams.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-nakluky",
+    "name": "NaKluky.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.nakluky.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vecera@nakluky.cz",
+    "securitytxt_url": "https://www.nakluky.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nakluky.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-narodni-technicka-knihovna",
+    "name": "Národní technická knihovna",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://techlib.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "administrator@techlib.cz",
+    "securitytxt_url": "https://techlib.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "techlib.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Národní technická knihovna; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Národní technická knihovna; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-navolnenoze",
+    "name": "Na volné noze",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://navolnenoze.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "robert@vla.ch",
+    "securitytxt_url": "https://navolnenoze.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "navolnenoze.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Policy field in security.txt points to a privacy page, not a security policy. Reporting contact only via security.txt; no testing authorization is stated.",
+      "id": "Field Policy di security.txt menunjuk halaman privasi, bukan policy keamanan. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-nethost",
+    "name": "Nethost s.r.o.",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://nethost.cz/.well-known/security.txt",
+    "policy_url": "https://nethost.cz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@nethost.cz",
+    "securitytxt_url": "https://nethost.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.nethost.cz/.well-known/pgp-key.txt",
+    "hall_of_fame_url": "https://www.nethost.cz/credits/",
+    "domains": [
+      "nethost.cz",
+      "nlooud.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow the rules below, we will not take any legal action against you, now or in the future",
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Confirmed vulnerabilities are rewarded based on severity and impact (CVSS); bounty can be paid anonymously.",
+      "id": "Kerentanan terkonfirmasi diberi imbalan berdasarkan tingkat keparahan dan dampak (CVSS); bounty dapat dibayar secara anonim."
+    },
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt policy invites good-faith research on Nethost operated domains, states authorized research and no legal action, and offers bounty, public credit and a recommendation letter. Customer servers are out of scope.",
+      "id": "Kebijakan security.txt mengundang riset dengan itikad baik pada domain yang dioperasikan Nethost, menyatakan riset terotorisasi dan tidak ada tindakan hukum, serta menawarkan bounty, kredit publik, dan surat rekomendasi. Server pelanggan di luar ruang lingkup."
     }
   },
   {
@@ -480,6 +4272,44 @@
     }
   },
   {
+    "id": "cz-nppodyji",
+    "name": "Národní park Podyjí",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://nppodyji.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tech@qcm.cz",
+    "securitytxt_url": "https://nppodyji.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nppodyji.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
     "id": "cz-nukib",
     "name": "NÚKIB / Národní úřad pro kybernetickou a informační bezpečnost",
     "country_code": "CZ",
@@ -525,6 +4355,44 @@
     "program_type": "active"
   },
   {
+    "id": "cz-nuov",
+    "name": "Národní ústav pro vzdělávání",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://nuov.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tech@qcm.cz",
+    "securitytxt_url": "https://nuov.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nuov.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
     "id": "cz-o2-czech-republic-cert",
     "name": "O2 Czech Republic CERT",
     "country_code": "CZ",
@@ -562,6 +4430,392 @@
       "id": "CERT milik operator telekomunikasi yang terakreditasi Trusted Introducer sejak 2013. Laporan insiden dikirim ke abuse@o2.cz, masalah routing ke router@o2.cz, dan komunikasi keamanan lainnya ke cert@o2.cz (didukung PGP); deskripsi tim RFC 2350 tersedia. Program bug bounty O2 terpisah berjalan di HackerOne dan tidak dicantumkan di sini."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "cz-onlineshop",
+    "name": "Onlineshop.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://onlineshop.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "honza@onlineshop.cz",
+    "securitytxt_url": "https://www.onlineshop.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "onlineshop.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-osa",
+    "name": "OSA, z.s.",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.osa.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@osa.cz",
+    "securitytxt_url": "https://www.osa.cz/.well-known/security.txt",
+    "pgp_key_url": "https://security.osa.cz/pgp_pub.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "osa.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-ostravska-univerzita",
+    "name": "Ostravská univerzita",
+    "country_code": "CZ",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.osu.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@osu.cz",
+    "securitytxt_url": "https://osu.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "osu.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-paladix",
+    "name": "PALADIX.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.paladix.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.michalkrause.com/kontakt/",
+    "contact_email": null,
+    "securitytxt_url": "https://www.paladix.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "paladix.cz"
+    ],
+    "channels": [
+      "other",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-pamatkovykatalog",
+    "name": "Památkový katalog (Národní památkový ústav)",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://pamatkovykatalog.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@npu.cz",
+    "securitytxt_url": "https://iispp.npu.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pamatkovykatalog.cz",
+      "iispp.npu.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-patria",
+    "name": "Patria.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.patria.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "websecurity@patria.cz",
+    "securitytxt_url": "https://www.patria.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "patria.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-phoca",
+    "name": "Phoca",
+    "country_code": "CZ",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://github.com/PhocaCz/PhocaCz/blob/main/SECURITY.md",
+    "policy_url": "https://github.com/PhocaCz/PhocaCz/blob/main/SECURITY.md",
+    "contact_url": null,
+    "contact_email": "phoca.security@gmail.com",
+    "securitytxt_url": "https://www.phoca.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "phoca.cz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Volunteer FOSS project security policy asks for vulnerability reports by email; no testing authorization is stated.",
+      "id": "Kebijakan keamanan proyek FOSS sukarelawan meminta laporan kerentanan melalui email; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-pilulka",
+    "name": "Pilulka.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://pilulka.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vyvojari@pilulka.cz",
+    "securitytxt_url": "https://www.pilulka.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pilulka.cz",
+      "pilulka.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-prague-stock-exchange",
+    "name": "Prague Stock Exchange",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.pse.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@pse.cz",
+    "securitytxt_url": "https://pse.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pse.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-profimodel",
+    "name": "Profimodel.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://profimodel.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "petr@bydzovsky.cz",
+    "securitytxt_url": "https://profimodel.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "profimodel.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
   },
   {
     "id": "cz-raiffeisenbank",
@@ -610,6 +4864,331 @@
     "program_type": "active"
   },
   {
+    "id": "cz-railsformers",
+    "name": "Railsformers",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://security.rails.cz/vulnerability-disclosure.html",
+    "policy_url": "https://security.rails.cz/vulnerability-disclosure.html",
+    "contact_url": null,
+    "contact_email": "security@railsformers.com",
+    "securitytxt_url": "https://security.rails.cz/.well-known/security.txt",
+    "pgp_key_url": "https://security.rails.cz/.well-known/pgp-key.txt",
+    "hall_of_fame_url": "https://security.rails.cz/hall-of-fame.html",
+    "domains": [
+      "reservatic.com",
+      "hedurio.com",
+      "sucto.cz",
+      "per-rollam.com",
+      "rainbowtours.cz",
+      "rainbowtours.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action if you comply with this policy ( safe harbor ).",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Operator Railsformers policy reached via konstrukce.cz security.txt; scope lists Reservatic, Hedurio, Sucto, Per-rollam, and Rainbow Tours services; acknowledgment within 7 days, hall of fame credit, not a paid bug bounty.",
+      "id": "Policy operator Railsformers yang dicapai via security.txt konstrukce.cz; scope mencakup layanan Reservatic, Hedurio, Sucto, Per-rollam, dan Rainbow Tours; acknowledgment dalam 7 hari, kredit hall of fame, bukan bug bounty berbayar."
+    }
+  },
+  {
+    "id": "cz-raynet",
+    "name": "Raynet",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://raynet.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ops@raynet.cz",
+    "securitytxt_url": "https://raynet.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "raynet.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-recenzer",
+    "name": "Recenzer",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.recenzer.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@recenzer.cz",
+    "securitytxt_url": "https://www.recenzer.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "recenzer.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-redbit-simpleshop",
+    "name": "Redbit / SimpleShop.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.simpleshop.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@redbit.cz",
+    "securitytxt_url": "https://simpleshop.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "simpleshop.cz",
+      "redbit.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-rlp-ans",
+    "name": "Řízení letového provozu / Air Navigation Services",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://rlp.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersec@ans.cz",
+    "securitytxt_url": "https://rlp.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rlp.cz",
+      "ans.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-rohlik",
+    "name": "Rohlík.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://rohlik.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@rohlik.cz",
+    "securitytxt_url": "https://www.rohlik.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rohlik.cz",
+      "sezamo.ro",
+      "kifli.hu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-rosa-centrum",
+    "name": "ROSA centrum",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.stopnasili.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@rosacentrum.cz",
+    "securitytxt_url": "https://stopnasili.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stopnasili.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to ROSA centrum; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke ROSA centrum; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-sazka-promo",
+    "name": "sazka-promo.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://sazka-promo.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@sazka-promo.cz",
+    "securitytxt_url": "https://sazka-promo.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sazka-promo.cz",
+      "sazka-recenze.cz",
+      "scorespin.cz",
+      "scorewin.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Independent promo and review sites with a shared security.txt reporting contact template; no testing authorization is stated.",
+      "id": "Situs promo dan ulasan independen dengan templat kontak pelaporan security.txt bersama; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "id": "cz-seznam",
     "name": "Seznam.cz",
     "country_code": "CZ",
@@ -654,6 +5233,243 @@
     }
   },
   {
+    "id": "cz-shoptet",
+    "name": "Shoptet",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.shoptet.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@shoptet.cz",
+    "securitytxt_url": "https://www.shoptet.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shoptet.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-skip-pay",
+    "name": "Skip Pay",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://skippay.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "developers@skippay.cz",
+    "securitytxt_url": "https://skippay.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skippay.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only; no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-slevomat",
+    "name": "Slevomat.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://slevomat.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@slevomat.cz",
+    "securitytxt_url": "https://www.slevomat.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "slevomat.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-spa",
+    "name": "Spa.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.spa.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@spa.cz",
+    "securitytxt_url": "https://spa.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "spa.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Spa.cz; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Spa.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-spravazeleznic",
+    "name": "Správa železnic",
+    "country_code": "CZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.spravazeleznic.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@spravazeleznic.cz",
+    "securitytxt_url": "https://www.spravazeleznic.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.spravazeleznic.cz/soc/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "spravazeleznic.cz",
+      "szdc.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-srovnejto",
+    "name": "Srovnejto.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.srovnejto.cz/security-policy.txt",
+    "policy_url": "https://www.srovnejto.cz/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "security@srovnejto.cz",
+    "securitytxt_url": "https://www.srovnejto.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "epojisteni.cz",
+      "klik.cz",
+      "porovnej24.cz",
+      "srovnejto.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official policy says no bug bounty program or vulnerability disclosure policy is offered; reports may be sent to the security contact, with no permission for security testing.",
+      "id": "Policy resmi menyatakan tidak ada program bug bounty atau vulnerability disclosure policy; laporan dapat dikirim ke kontak keamanan, tanpa izin pengujian keamanan."
+    }
+  },
+  {
     "id": "cz-statut-rn-m-sto-brno",
     "name": "Statutární město Brno",
     "country_code": "CZ",
@@ -693,6 +5509,126 @@
     }
   },
   {
+    "id": "cz-stormware",
+    "name": "STORMWARE",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.stormware.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "TeamDEV-IntApp@stormware.cz",
+    "securitytxt_url": "https://www.stormware.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pohoda.cz",
+      "stormware.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to STORMWARE; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke STORMWARE; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-subreg",
+    "name": "Subreg.CZ",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://subreg.cz/cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dev@subreg.cz",
+    "securitytxt_url": "https://subreg.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "subreg.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Subreg.CZ; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Subreg.CZ; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-synot-interactive",
+    "name": "SYNOT Interactive",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.synotinteractive.com/well-known/SYNOT_INTERACTIVE_Responsible_Disclosure_Policy.pdf",
+    "policy_url": "https://www.synotinteractive.com/well-known/SYNOT_INTERACTIVE_Responsible_Disclosure_Policy.pdf",
+    "contact_url": null,
+    "contact_email": "vulnerability@easit.cz",
+    "securitytxt_url": "https://www.synottip.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "synottip.cz",
+      "synottip.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not take legal action against you nor ask law enforcement to investigate you provided you comply with the following Responsible Disclosure Guidelines",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SYNOT Interactive responsible disclosure policy actively encourages vulnerability reports with proof of concept and explicit safe harbor for compliant reporters.",
+      "id": "Kebijakan responsible disclosure SYNOT Interactive secara aktif mengundang laporan kerentanan dengan proof of concept dan safe harbor eksplisit bagi pelapor yang patuh."
+    }
+  },
+  {
     "id": "cz-t-mobile-czech-republic",
     "name": "T-Mobile Czech Republic",
     "country_code": "CZ",
@@ -727,6 +5663,44 @@
     "notes": {
       "en": "T-Mobile Czech Republic's Czech bug bounty covers www.t-mobile.cz and muj.t-mobile.cz, pays up to CZK 40,000 for exploitable SQL injection or RCE and up to CZK 20,000 for authenticated CSRF, with reports by email and a hall of fame.",
       "id": "Bug bounty T-Mobile Czech Republic berbahasa Ceko mencakup www.t-mobile.cz dan muj.t-mobile.cz, membayar hingga CZK 40.000 untuk SQL injection atau RCE yang dapat dieksploitasi dan hingga CZK 20.000 untuk CSRF terautentikasi, dengan laporan melalui email dan hall of fame."
+    }
+  },
+  {
+    "id": "cz-techmania",
+    "name": "Techmania",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://techmania.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@b-m.cz",
+    "securitytxt_url": "https://techmania.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "techmania.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
     }
   },
   {
@@ -769,6 +5743,248 @@
     }
   },
   {
+    "id": "cz-tipsport-bonus",
+    "name": "Tipsport-bonus.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://tipsport-bonus.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "contact@tipsport-bonus.cz",
+    "securitytxt_url": "https://tipsport-bonus.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tipsport-bonus.cz",
+      "tipsport-hra.cz",
+      "tipsport-promo.cz",
+      "tipsport-recenze.cz",
+      "tipsport-vstup.cz",
+      "vegasplay.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published across related independent gambling overview sites for reporting issues; these are not the gambling operator sites and no permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di situs-situs tinjauan perjudian independen terkait untuk melaporkan masalah; situs ini bukan situs operator perjudian dan tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-toprecepty",
+    "name": "Toprecepty.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.toprecepty.cz/",
+    "policy_url": null,
+    "contact_url": "https://www.toprecepty.cz/kontakt.php",
+    "contact_email": "security@toprecepty.cz",
+    "securitytxt_url": "https://www.toprecepty.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "toprecepty.cz"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Toprecepty.cz; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Toprecepty.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-turris",
+    "name": "Turris",
+    "country_code": "CZ",
+    "category": "open_source",
+    "program_type": "passive",
+    "official_url": "https://www.turris.cz/cs/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@turris.cz",
+    "securitytxt_url": "https://www.turris.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.turris.cz/security-gpg-key.pub",
+    "hall_of_fame_url": null,
+    "domains": [
+      "turris.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Turris; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Turris; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-ulekare",
+    "name": "uLékaře.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://app.ulekare.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@ulekare.cz",
+    "securitytxt_url": "https://www.ulekare.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.ulekare.cz/public-pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ulekare.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to uLékaře.cz; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke uLékaře.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-umprum",
+    "name": "Vysoká škola uměleckoprůmyslová v Praze",
+    "country_code": "CZ",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.umprum.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "helpdesk@umprum.cz",
+    "securitytxt_url": "https://www.umprum.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "umprum.cz",
+      "vsup.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Vysoká škola uměleckoprůmyslová v Praze; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Vysoká škola uměleckoprůmyslová v Praze; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-usetreno",
+    "name": "Ušetřeno.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.usetreno.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@usetreno.cz",
+    "securitytxt_url": "https://www.usetreno.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.usetreno.cz/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "elektrina.cz",
+      "top-pojisteni.cz",
+      "usetreno.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Ušetřeno.cz; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Ušetřeno.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
     "id": "cz-v-clav-havel-airport-prague-leti-t-praha",
     "name": "Václav Havel Airport Prague / Letiště Praha",
     "country_code": "CZ",
@@ -807,6 +6023,396 @@
     }
   },
   {
+    "id": "cz-vas-hosting",
+    "name": "Váš-Hosting",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.vas-hosting.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@vas-hosting.cz",
+    "securitytxt_url": "https://www.vas-hosting.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vas-hosting.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Váš-Hosting; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Váš-Hosting; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-vedos",
+    "name": "VEDOS",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vedos.cz/",
+    "policy_url": null,
+    "contact_url": "https://vedos.cz/kontakty/",
+    "contact_email": null,
+    "securitytxt_url": "https://vedos.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://vedos.cz/hall-of-fame",
+    "domains": [
+      "vedos.cz",
+      "wedos.cz"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to VEDOS; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke VEDOS; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-velke-mezirici",
+    "name": "Velké Meziříčí",
+    "country_code": "CZ",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://velkemezirici.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@xart.cz",
+    "securitytxt_url": "https://www.velkemezirici.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "velkemezirici.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-vse",
+    "name": "Vysoká škola ekonomická v Praze",
+    "country_code": "CZ",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.vse.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@vse.cz",
+    "securitytxt_url": "https://www.vse.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vse.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Vysoká škola ekonomická v Praze; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Vysoká škola ekonomická v Praze; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-vspj",
+    "name": "Vysoká škola polytechnická Jihlava",
+    "country_code": "CZ",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.vspj.cz/cs/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sit@vspj.cz",
+    "securitytxt_url": "https://www.vspj.cz/.well-known/security.txt",
+    "pgp_key_url": "https://vspj.cz/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "vspj.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Vysoká škola polytechnická Jihlava; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Vysoká škola polytechnická Jihlava; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-vyplnto",
+    "name": "Vyplňto.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://vyplnto.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "podpora@vyplnto.cz",
+    "securitytxt_url": "https://vyplnto.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vyplnto.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
+      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    }
+  },
+  {
+    "id": "cz-web4u",
+    "name": "Web4U",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.web4u.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@web4u.cz",
+    "securitytxt_url": "https://web4u.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "web4u.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Web4U; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Web4U; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-webareal",
+    "name": "Webareal",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.webareal.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "error@bohemiasoft.com",
+    "securitytxt_url": "https://www.webareal.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "webareal.cz",
+      "webareal.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Webareal; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Webareal; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-wikyhracky",
+    "name": "WikyHračky",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.wikyhracky.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "eshop@wikyhracky.cz",
+    "securitytxt_url": "https://www.wikyhracky.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wikyhracky.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to WikyHračky; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke WikyHračky; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-xzone",
+    "name": "Xzone.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.xzone.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@xzone.cz",
+    "securitytxt_url": "https://www.xzone.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "xzone.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Xzone.cz; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Xzone.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
     "id": "cz-zapadoceska-univerzita-v-plzni",
     "name": "Západočeská univerzita v Plzni",
     "country_code": "CZ",
@@ -842,6 +6448,165 @@
     "notes": {
       "en": "",
       "id": ""
+    }
+  },
+  {
+    "id": "cz-zdrojak",
+    "name": "Zdroják.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://zdrojak.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "redakce@zdrojak.cz",
+    "securitytxt_url": "https://zdrojak.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zdrojak.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Zdroják.cz; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Zdroják.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-zlataky",
+    "name": "Zlaťáky",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://zlataky.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ondrej.zalud@zlataky.cz",
+    "securitytxt_url": "https://zlataky.cz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zlataky.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Zlaťáky; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Zlaťáky; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-znamost",
+    "name": "Známost",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://znamost.cz/seznamka.php",
+    "policy_url": null,
+    "contact_url": "https://znamost.cz/seznamka.php?s=6",
+    "contact_email": null,
+    "securitytxt_url": "https://znamost.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "znamost.cz"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact published in security.txt for reporting issues to Známost; no invitation or permission for security testing is stated.",
+      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Známost; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  {
+    "id": "cz-zoner-regzone",
+    "name": "ZONER",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.regzone.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@zoner.com",
+    "securitytxt_url": "https://www.regzone.cz/.well-known/security.txt",
+    "pgp_key_url": "https://www.czechia.com/download/security/ZONER-Security-0xE073612C.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "inpage.cz",
+      "regzone.cz",
+      "zoner.com",
+      "zonercloud.cz",
+      "slovaknet.sk",
+      "zonercloud.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt reporting contact only (file expired 2025-03-30); no testing authorization is stated.",
+      "id": "Hanya kontak pelaporan security.txt (file kedaluwarsa 2025-03-30); tidak ada izin pengujian yang dinyatakan."
     }
   }
 ]
