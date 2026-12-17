@@ -304,6 +304,45 @@
     }
   },
   {
+    "id": "dk-imusic",
+    "name": "iMusic",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://imusic.no/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@imusic.dk",
+    "securitytxt_url": "https://imusic.no/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "imusic.no",
+      "imusic.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt on the Norwegian storefront lists the Danish parent contact security@imusic.dk; no testing authorization is stated.",
+      "id": "Security.txt di etalase Norwegia mencantumkan kontak induk Denmark security@imusic.dk; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  {
     "category": "university",
     "channels": [
       "email",
