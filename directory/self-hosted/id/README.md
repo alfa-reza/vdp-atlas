@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/README.md)
 
-- [Program Global & Lintas Negara](global.md) · 767 aktif · 79 pasif
+- [Program Global & Lintas Negara](global.md) · 767 aktif · 84 pasif
 
 ## Negara dengan program aktif (111)
 
@@ -20,8 +20,8 @@
 | [Bahamas](Bahamas.md) | 1 | 1 |
 | [Bahrain](Bahrain.md) | 2 | 1 |
 | [Bangladesh](Bangladesh.md) | 13 | 9 |
-| [Belanda](Netherlands.md) | 283 | 192 |
-| [Belgia](Belgium.md) | 14 | 5 |
+| [Belanda](Netherlands.md) | 285 | 199 |
+| [Belgia](Belgium.md) | 23 | 65 |
 | [Belize](Belize.md) | 1 | 0 |
 | [Bhutan](Bhutan.md) | 1 | 1 |
 | [Bolivia](Bolivia.md) | 2 | 1 |
@@ -85,7 +85,7 @@
 | [Peru](Peru.md) | 5 | 3 |
 | [Polandia](Poland.md) | 4 | 3 |
 | [Portugal](Portugal.md) | 5 | 9 |
-| [Prancis](France.md) | 13 | 32 |
+| [Prancis](France.md) | 13 | 33 |
 | [Qatar](Qatar.md) | 2 | 1 |
 | [Republik Dominika](Dominican-Republic.md) | 5 | 0 |
 | [Romania](Romania.md) | 4 | 4 |

@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/README.md)
 
-- [Global & Multi-Country Programs](global.md) · 767 active · 79 passive
+- [Global & Multi-Country Programs](global.md) · 767 active · 84 passive
 
 ## Countries with active programs (111)
 
@@ -17,7 +17,7 @@
 | [Bahamas](Bahamas.md) | 1 | 1 |
 | [Bahrain](Bahrain.md) | 2 | 1 |
 | [Bangladesh](Bangladesh.md) | 13 | 9 |
-| [Belgium](Belgium.md) | 14 | 5 |
+| [Belgium](Belgium.md) | 23 | 65 |
 | [Belize](Belize.md) | 1 | 0 |
 | [Bhutan](Bhutan.md) | 1 | 1 |
 | [Bolivia](Bolivia.md) | 2 | 1 |
@@ -39,7 +39,7 @@
 | [Egypt](Egypt.md) | 7 | 5 |
 | [Estonia](Estonia.md) | 2 | 4 |
 | [Finland](Finland.md) | 5 | 11 |
-| [France](France.md) | 13 | 32 |
+| [France](France.md) | 13 | 33 |
 | [Georgia](Georgia.md) | 3 | 3 |
 | [Germany](Germany.md) | 68 | 317 |
 | [Greece](Greece.md) | 1 | 4 |
@@ -74,7 +74,7 @@
 | [Myanmar](Myanmar.md) | 1 | 3 |
 | [Namibia](Namibia.md) | 1 | 2 |
 | [Nepal](Nepal.md) | 9 | 5 |
-| [Netherlands](Netherlands.md) | 283 | 192 |
+| [Netherlands](Netherlands.md) | 285 | 199 |
 | [New Zealand](New-Zealand.md) | 13 | 10 |
 | [Nigeria](Nigeria.md) | 5 | 8 |
 | [North Macedonia](North-Macedonia.md) | 1 | 1 |
