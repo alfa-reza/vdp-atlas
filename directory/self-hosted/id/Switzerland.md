@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Switzerland.md)
 
-**35 VDP & bounty aktif** · **209 kontak pelaporan pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (37)](#pemerintah-daerah-37) · [Perusahaan & platform (181)](#perusahaan--platform-181) · [Universitas & institusi (20)](#universitas--institusi-20)
+**36 VDP & bounty aktif** · **210 kontak pelaporan pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (37)](#pemerintah-daerah-37) · [Perusahaan & platform (183)](#perusahaan--platform-183) · [Universitas & institusi (20)](#universitas--institusi-20)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -78,7 +78,7 @@
 - [Ville de Genève](https://www.ville-geneve.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Ville de Lausanne](https://www.lausanne.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Ville de Meyrin](https://www.meyrin.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (181)
+## Perusahaan & platform (183)
 
 - [Aargau Verkehr AG](https://www.aargauverkehr.ch/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Abraxas Informatik AG](https://www.abraxas.ch/de/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -91,6 +91,7 @@
 - [Green Datacenter AG](https://www.green.ch/fileadmin/user_upload/Rechtliches/security/18_2024-10_Policy_External_Penetration_Testing-PUBLIC.pdf) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
   - Cakupan dan batasan penetration test harus ditetapkan lebih dulu bersama Green; kebijakan ini menyambut pelanggan menguji sebagian infrastrukturnya menurut aturan tersebut.
 - [Hostpoint AG](https://www.hostpoint.ch/bugbounty/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
+- [iudexnc](https://iudexnc.ai/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [iWay AG](https://www.iway.ch/)
 - [Liip](https://www.liip.ch/en/security-bug-bounty) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (parsial)
   - Daftar melalui email dan tunggu konfirmasi tertulis sebelum pengujian aktif apa pun; alat otomatis dan agen AI memerlukan persetujuan eksplisit.
@@ -106,7 +107,7 @@
 - [Viseca Payment Services SA](https://viseca-payment.ch/en/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [WWZ AG](https://github.com/wwz-ag/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Zürcher Kantonalbank](https://www.zkb.ch/reporting-security-vulnerabilities) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
-### Kontak pelaporan pasif (157)
+### Kontak pelaporan pasif (158)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -213,6 +214,7 @@
 - [Pomino](https://pomona.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [PostFinance](https://www.postfinance.ch/de/privat.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Powerpay (Riverty)](https://riverty.com/security-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Prem AI](https://trust.prem.io/resources?s=2zwuwfh6h7lpg8blrbbi4&name=vulnerability-disclosure-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Primeo Energie](https://www.primeo-energie.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [QoQa](https://www.qoqa.ch/fr) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Radio Télévision Suisse (RTS)](https://www.rts.ch/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)

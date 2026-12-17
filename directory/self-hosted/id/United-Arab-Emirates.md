@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/United-Arab-Emirates.md)
 
-**12 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (10)](#perusahaan--platform-10)
+**13 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (11)](#perusahaan--platform-11)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -44,7 +44,7 @@
 
 - [Abu Dhabi Police - Aman Service](https://www.adpolice.gov.ae/en/ContactUs) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Dubai Electronic Security Center (DESC) - Incident Reporting](https://www.desc.gov.ae/incident-reporting/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (10)
+## Perusahaan & platform (11)
 
 - [ALAbrish Technologies](https://www.alabrishtechnologies.ae/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Careem](https://security.careem.com/guidelines) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
@@ -57,6 +57,7 @@
 - [noon](https://www.noon.com/uae-en/security/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
   - Temuan harus tetap rahasia sampai noon memiliki waktu untuk menyelesaikannya, dan pengakuan publik hanya dilakukan dengan izin peneliti.
 - [NovaLink](https://novalink.technology) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
+- [Pwned Labs](https://pwnedlabs.io/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Wio Bank](https://wio.io/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
   - Tidak ada pengungkapan publik sampai perbaikan tersedia dan dikomunikasikan kepada pelanggan yang terdampak.
 - [Zand Bank](https://www.zand.ae/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">

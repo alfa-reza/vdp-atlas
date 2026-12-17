@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/United-States.md)
 
-**325 VDP & bounty aktif** · **73 kontak pelaporan pasif** · [Pemerintah pusat (74)](#pemerintah-pusat-74) · [Pemerintah daerah (106)](#pemerintah-daerah-106) · [Perusahaan & platform (194)](#perusahaan--platform-194) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**353 VDP & bounty aktif** · **90 kontak pelaporan pasif** · [Pemerintah pusat (74)](#pemerintah-pusat-74) · [Pemerintah daerah (106)](#pemerintah-daerah-106) · [Perusahaan & platform (238)](#perusahaan--platform-238) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -213,7 +213,7 @@
 - [Washington Technology Solutions (WaTech) Office of Cybersecurity](https://watech.wa.gov/ocs-state-agency-resources) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Wisconsin Lottery](https://wilottery.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Zero Waste Sonoma](https://zerowastesonoma.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (194)
+## Perusahaan & platform (238)
 
 - [4leggedIT](https://www.4leggedit.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Abbott](https://www.cybersecurity.abbott/home/coordinated-disclosure-program.html)
@@ -239,6 +239,7 @@
 - [Axon](https://www.axon.com/penetration-testing--vulnerability-disclosure)
 - [Backblaze](https://www.backblaze.com/security.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Baker Donelson](https://www.bakerdonelson.com/responsibledisclosure)
+- [Bankerly](https://bankerly.ai/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [Basecamp](https://basecamp.com/about/policies/security/response)
 - [Baxter](https://www.baxter.com/product-security)
 - [Bazaarvoice](https://www.bazaarvoice.com/legal/vulnerability-disclosure-policy/)
@@ -254,6 +255,7 @@
 - [Bitpay](https://support.bitpay.com/hc/en-us/articles/204229369-Does-BitPay-have-a-bug-bounty-program-) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Bizmerlin](https://www.bizmerlin.com/responsible-disclosure-policy/)
 - [Blackboard](https://www.blackboard.com/trust-center/submit-a-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Blackline](https://blackline.ai/resources/policies/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Blinkforhome](https://blinkforhome.com/pages/responsible-disclosure-policy?locale=en)
 - [Block Sender](https://blocksender.io/vulnerability-disclosure-policy/)
 - [Blockchain Technology Research Innovations Corporation](https://www.btric.org/legal/security/)
@@ -266,6 +268,7 @@
 - [Booksy](https://booksy.com/es-gb/p/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
 - [Bose](https://www.bose.com/legal/product-security-vulnerability-response) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Boston Scientific](https://www.bostonscientific.com/en-US/customer-service/product-security/responsible-disclosure.html)
+- [Burna AI](https://burna.ai/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [CARD.com](https://www.card.com/responsible-disclosure-policy)
 - [CareEvolution](https://careevolution.com/trust/security-research/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [CaresSource](https://www.caresource.com/about-us/legal/responsible-disclosure-statement/)
@@ -276,7 +279,9 @@
 - [Cigna Healthcare](https://www.cigna.com/legal/members/responsible-vulnerability-disclosure)
 - [Citigroup](https://online.citi.com/US/JRS/pands/detail.do?ID=ReportingVulnerability)
 - [City-Data.com](http://www.city-data.com/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
+- [Clazar](https://clazar.io/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (parsial)
 - [Clean Email](https://clean.email/vdp)
+- [Cleric](https://cleric.ai/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [ClubHouse](https://clubhouse.io/disclosure/)
 - [CNote](https://www.mycnote.com/vulnerability-disclosure-policy/)
 - [Coalfire](https://www.coalfire.com/vulnerability-disclosure-policy)
@@ -284,10 +289,12 @@
 - [Comcast](https://my.xfinity.com/vulnerabilityreport)
 - [CommonSpirit Health](https://www.commonspirit.org/legal-and-privacy-notices/responsible-disclosure-program-policy)
 - [Compass](https://www.compass.com/legal/responsible-disclosure/)
+- [Compliance Everywhere](https://complianceeverywhere.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [CourseWise](https://coursewise.pages.dev/legal/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [CoverMyMeds](https://www.covermymeds.com/main/about/privacy/responsible-disclosure-program/)
 - [Cox.com](https://www.cox.com/.well-known/security.txt)
 - [Crestline Federal Credit Union](https://www.crestlinefcun.com/report-a-vulnerability)
+- [Crossell](https://www.crossell.io/security#responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Cruise](https://www.gm.com/cybersecurity)
 - [CVS Health](https://www.cvshealth.com/vulnerability-disclosure-program) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [DEF CON](https://www.defcon.org/html/links/dc-policy.html)
@@ -297,6 +304,7 @@
 - [Dennis Babkin](https://dennisbabkin.com/security/)
 - [Dentrix](https://www.dentrix.com/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Early Warning](https://www.earlywarning.com/responsible-disclosure-program)
+- [EasyAudit](https://www.easyaudit.ai/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
 - [EC-Council](https://www.eccouncil.org/bug-bounty/)
 - [eClinicalWorks](https://www.eclinicalworks.com/responsible-disclosure-policy/)
 - [EDAS](https://www.edas.info/doc/disclosure.html)
@@ -308,11 +316,14 @@
 - [Electronic Frontier Foundation](https://www.eff.org/security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [Elektra Labs](https://www.elektralabs.com/security)
 - [Eligible](https://eligible.com/responsible_disclosure_program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
+- [Everflow](https://www.everflow.io/legal/vulnerability-disclosure)
 - [exabeam.com](https://www.exabeam.com/responsible-disclosure/)
 - [Fair](https://www.fair.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Fannie Mae](https://www.fanniemae.com/about-us/reporting-technology-vulnerability)
 - [Farmbot](https://developer.farm.bot/v11/Other-Resources/responsible-disclosure-of-security-vulnerabilities.html)
 - [Favor](https://favordelivery.com/security)
+- [finstory](https://finstory.ai/security#report) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [Fluxx](https://www.fluxx.io/security)
 - [Follow Up Boss](https://www.followupboss.com/vulnerability-disclosure-policy)
 - [Forcepoint](https://www.forcepoint.com/company/innovation/product-security-report-issue)
 - [FotoForensics](http://fotoforensics.com/faq.php?show=Security)
@@ -322,9 +333,12 @@
 - [Garofalo](https://garofalo.zendesk.com/hc/en-us/articles/360034129952-Report-Site-Vulnerabilities)
 - [General Electric](https://www.ge.com/security)
 - [General Electric Healthcare](https://www.gehealthcare.com/security/cvd)
+- [Geocodio](https://www.geocod.io/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Gigamon](https://www.gigamon.com/security-disclosure.html)
 - [GIVE→ALIGN](https://www.givealign.com/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+- [Groupize](https://groupize.ai/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Guardian Life](https://www.guardianlife.com/.well-known/security-vulnerability-reporting-process.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
+- [HackHQ](https://hackhq.io/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
 - [Hart InterCivic](https://www.hartintercivic.com/wp-content/uploads/2021/01/HartVulnerabilityDisclosurePolicy_82020.pdf)
 - [Hasbro](https://docs.hasbro.com/upload/legal/responsible_disclosure_2020.pdf)
 - [HCA Healthcare](https://hcahealthcare.com/legal/index.dot#responsible-disclosure)
@@ -335,6 +349,7 @@
 - [Icann](https://www.icann.org/vulnerabilities)
 - [iFixit](https://www.ifixit.com/Info/Responsible_Disclosure)
 - [Innovative Emergency Management](https://iem.com/privacy/responsible-vulnerability-disclosure-guidelines/)
+- [Inqura](https://inqura.ai/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Instructure / Canvas](https://www.instructure.com/trust-center/vulnerability-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Insulet](https://www.myomnipod.com/product-security)
 - [InterNACHI](https://www.nachi.org/bug-bounty)
@@ -343,11 +358,15 @@
 - [Jefferson Bank](https://www.jefferson-bank.com/personal/security/responsible-disclosure/)
 - [Johnson & Johnson](https://www.productsecurity.jnj.com/)
 - [Joyus](https://joyus.zendesk.com/hc/en-us/articles/115005402923-Responsible-Disclosure-of-Security-Vulnerabilities-)
+- [Juno Wealth](https://www.junowealth.ai/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [KISS Investments](https://kissinvestments.com/responsible-disclosure/)
+- [KPA](https://kpa.io/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [Kroger](https://www.kroger.com/.well-known/security.txt)
+- [Level Four](https://l4is.ai/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [LMCU - Lake Michigan Credit Union](https://www.lmcu.org/learn/security-center/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> (parsial)
 - [Lyft](https://www.lyft.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Mayo Clinic](https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
+- [Mediaura](https://mediaura.io/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [MedISAO](https://members.medisao.com/vulnerability_disclosure/)
 - [Meet Fabric](https://www.gerberlife.com/privacy-legal/fabric-security-policy)
 - [Merkle Inc.](https://www.merkleinc.com/responsible-disclosure-policy)
@@ -359,8 +378,10 @@
 - [Netgate](https://www.netgate.com/security/index.html)
 - [New York Times Company](https://nytimes.responsibledisclosure.com/hc/en-us)
 - [Nexcess](https://www.nexcess.com/policies/bug-bounty-program/)
+- [NexFlow](https://www.nex-flow.io/security/policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Nike](https://www.nike.com/help/a/responsible-disclosure)
 - [Northwestern Mutual](https://www.northwesternmutual.com/responsible-disclosure-policy/)
+- [Nullify](https://docs.nullify.ai/more-info/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Offensive Security](https://www.offensive-security.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Olympus](https://medical.olympusamerica.com/customer-resources/product-security)
 - [Optum](https://www.optum.com/vulnerability.html)
@@ -371,6 +392,7 @@
 - [PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy](https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [PJM Interconnection Vulnerability Disclosure Policy](https://www.pjm.com/VDP/securityVDP-policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [PNC](https://www.pnc.com/en/security-privacy/responsible-disclosure-program.html)
+- [Portal26](https://portal26.ai/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Qualcomm](https://www.qualcomm.com/company/product-security/report-a-bug) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Realtor](https://www.realtor.com/responsible-disclosure-policy/)
 - [Regions](https://www.regions.com/about-regions/privacy-security/vulnerability-disclosure-program)
@@ -380,6 +402,7 @@
 - [sciex](https://sciex.com/product-security/coordinated-vulnerabilities-disclosure-policy)
 - [Seenra](https://seenra.com/trust) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 - [Setpoint](https://www.setpointis.com/responsible-disclosure/)
+- [Silversight](https://silversight.ai/vulnerability-disclosure-policy) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Simmons Clinic](https://www.simmons-clinic.com/legal-responsibledisclosure.html)
 - [SkillMonster](https://skillmonster.us/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Skylight Digital](https://skylight.digital/company/policies/vulnerability-disclosure/)
@@ -395,25 +418,48 @@
 - [Target](https://security.target.com/vdp/)
 - [TD Ameritrade](https://www.schwab.com/schwabsafe/report-a-vulnerability)
 - [The Atlantic](https://www.theatlantic.com/responsible-disclosure-policy/)
+- [The Librarian](https://thelibrarian.io/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
 - [Thumbtack](https://help.thumbtack.com/article/responsible-disclosure-policy)
 - [Tidepool](https://www.tidepool.org/security/)
 - [Trevel](https://trevel.com/responsibledisclosure)
 - [Ubiquiti](https://ui.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Unisyn Voting Solutions](https://www.unisynvoting.com/_files/ugd/e8d308_92bf5f1edf6e48f4b8963cbd086723a0.pdf)
+- [Vantio](https://vantio.ai/security-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [VoiceThread](https://voicethread.com/howto/category/security-faq/)
 - [Wagwalking](https://wagwalking.com/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
+- [WasteVision](https://wastevision.ai/Website%20legal/responsible-disclosure.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Wells Fargo](https://www.wellsfargo.com/privacy-security/fraud/responsible-disclosure-program/)
 - [Western Digital](https://www.westerndigital.com/support/product-security/vulnerability-disclosure-policy)
 - [Xerox](https://www.xerox.com/perl-bin/formeng.pl?form=product_security_information_request_7285)
 - [Zelle](https://www.zelle.com/security)
-### Kontak pelaporan pasif (3)
+- [ZipRecruiter](https://www.ziprecruiter.global/en/security) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
+  - Program bug bounty privat; kirim email ke security@ziprecruiter.com untuk diundang.
+### Kontak pelaporan pasif (20)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [Abundera](https://abundera.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Amber](https://amber.ai/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [authentik](https://goauthentik.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Capterra](https://www.capterra.com.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [CAVA](https://cava.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Courtyard](https://courtyard.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [CraftQuest](https://craftquest.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
+- [CTFd](https://ctfd.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [ElementK12](https://www.elementk12.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Epistemic AI](https://epistemic.ai/trust.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Expo](https://expo.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Fido](https://fetchfido.ai/security/#disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Global AI](https://global.ai/de/sicherheit/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Interviewing.io](https://interviewing.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [KayIQ](https://kayiq.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [LayerV](https://layerv.ai/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [OverTheRoad.AI](https://overtheroad.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (pasif)
+  - Pengujian keamanan tidak diizinkan tanpa izin tertulis dari OverTheRoad.AI.
+- [Playcode](https://playcode.io/terms#section-24) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [SproutVideo](https://sproutvideo.com/vulnerability-disclosure-program.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial) (pasif)
+- [Storehouses](https://storehouses.ai/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Universitas & institusi (23)
 
 - [CHRR at The Ohio State University](https://chrr.osu.edu/software/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
@@ -447,8 +493,9 @@
 - [University of Pennsylvania](https://isc.upenn.edu/security/bounties) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [UNLV](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [UT Austin](https://security.utexas.edu/hall-of-fame) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
-## Open-source & infrastruktur (1)
+## Open-source & infrastruktur (2)
 
+- [disclose.io](https://disclose.io/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Ryan Finnie](https://www.finnie.org/vuln/)
 
 ---

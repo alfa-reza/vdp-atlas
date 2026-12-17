@@ -2,11 +2,12 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Croatia.md)
 
-**2 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3)
+**3 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (4)](#perusahaan--platform-4)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
 - <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
 - <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
 - <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> Terbatas atau khusus undangan (lihat teks)
@@ -24,8 +25,9 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [NCSC-HR via CERT.hr](https://cert.hr/en/prijava-incidenta/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (3)
+## Perusahaan & platform (4)
 
+- [APROVEX](https://www.aprovex.ai/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
 - [Infobip](https://www.infobip.com/security-trust-center/cvd-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
   - Peneliti harus meminta undangan ke platform Bugcrowd melalui email sebelum melapor.
 - [Resilix d.o.o.](https://www.resilix.hr/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">

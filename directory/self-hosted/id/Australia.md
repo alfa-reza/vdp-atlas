@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Australia.md)
 
-**39 VDP & bounty aktif** · **23 kontak pelaporan pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (16)](#pemerintah-daerah-16) · [Perusahaan & platform (34)](#perusahaan--platform-34) · [Universitas & institusi (6)](#universitas--institusi-6)
+**40 VDP & bounty aktif** · **23 kontak pelaporan pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (16)](#pemerintah-daerah-16) · [Perusahaan & platform (35)](#perusahaan--platform-35) · [Universitas & institusi (6)](#universitas--institusi-6)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -58,9 +58,10 @@
 
 - [City of Bendigo (Greater Bendigo City Council)](https://www.bendigo.vic.gov.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Lake Macquarie City Council](https://security.lakemac.com.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (34)
+## Perusahaan & platform (35)
 
 - [Airwallex](https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules)
+- [Alcova](https://alcova.ai/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Ausgrid](https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program)
 - [Aussie Broadband](https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Australia Post](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
