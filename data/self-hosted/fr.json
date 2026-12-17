@@ -733,7 +733,10 @@
     "domains": [
       "decathlon.nl",
       "decathlon.es",
-      "decathlon.it"
+      "decathlon.it",
+      "decathlon.ro",
+      "decathlon.hu",
+      "decathlon.sk"
     ],
     "channels": [
       "form",
