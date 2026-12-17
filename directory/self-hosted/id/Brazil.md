@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Brazil.md)
 
-**8 VDP & bounty aktif** · **39 kontak pelaporan pasif** · [Pemerintah pusat (9)](#pemerintah-pusat-9) · [Pemerintah daerah (9)](#pemerintah-daerah-9) · [Perusahaan & platform (14)](#perusahaan--platform-14) · [Universitas & institusi (15)](#universitas--institusi-15)
+**10 VDP & bounty aktif** · **101 kontak pelaporan pasif** · [Pemerintah pusat (13)](#pemerintah-pusat-13) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (67)](#perusahaan--platform-67) · [Universitas & institusi (20)](#universitas--institusi-20) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 <details>
 <summary><strong>Legenda ikon</strong></summary>
@@ -10,6 +10,7 @@
 - <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
 - <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
 - <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
 - <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
 - <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> Surat apresiasi
 - <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> Kredit CVE
@@ -19,62 +20,120 @@
 
 </details>
 
-## Pemerintah pusat (9)
+## Pemerintah pusat (13)
 
-### Kontak pelaporan pasif (9)
+### Kontak pelaporan pasif (13)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [Banco Central do Brasil](https://www.bcb.gov.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Centro Brasileiro de Pesquisas Físicas (CBPF)](https://www.gov.br/cbpf/pt-br) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [CERT.br](https://cert.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [CNJ / ETIR-CNJ](https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [CTIR Gov](https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Governo Digital (Secretaria de Governo Digital)](https://www.gov.br/governodigital/pt-br/estrategia-de-governanca-digital/do-eletronico-ao-digital) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [MAPA ETIR](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Marinha do Brasil](https://www.marinha.mil.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [MIDR ETIR](https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - **TRF1** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [TRF3 CLRI](https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [TRT16](https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - **TST** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Pemerintah daerah (9)
+## Pemerintah daerah (10)
 
 - [Afya](https://security.afya.com.br/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Network Education](https://network.education/seguranca) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 - [Santana de Parnaíba: Anna-IA Responsible Disclosure](https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> (parsial)
-### Kontak pelaporan pasif (6)
+### Kontak pelaporan pasif (7)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [ATI-PE](https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [CSIRT Sefaz-SP](https://www.sfp.sp.gov.br/sefaz/servicos/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Instituto de Gestão Estratégica de Saúde do Distrito Federal (IgesDF)](https://igesdf.org.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - **Itanhaém** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [TJDFT ETIR](https://www.tjdft.jus.br/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [TJGO](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [TJRJ DESEG](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-## Perusahaan & platform (14)
+## Perusahaan & platform (67)
 
 - [Lexxen](https://www.lexxen.com/pt-br/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi">
 - [Nuuvem](https://www.nuuvem.com/us-en/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [Planton / Planton Genius](https://planton.eco.br/es/seguridad) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [Reclame Aqui](https://reclameaqui.com.br/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 - [SentinelHub](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (parsial)
-### Kontak pelaporan pasif (9)
+- [Tecnofit](https://tecnofit.com.br/)
+- [Yampi](https://www.yampi.com.br/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
+### Kontak pelaporan pasif (60)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [Ademicon](https://ademicon.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Aegro](https://aegro.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [AMDB](https://costanorte.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [B3](https://b3.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Banco BS2](https://bancobs2.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [CAIS/RNP](https://plataforma.rnp.br/cais/rfc2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Cakto](https://www.cakto.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Claro Brasil CSIRT](https://www.claro.com.br/seguranca) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Control iD](https://www.controlid.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [CSIRT CAIXA (Caixa Econômica Federal)](https://ri.caixa.gov.br/aviso-de-privacidade/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - **CSIRT PRODESP** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [CSIRT Vivo (Telefônica Brasil)](https://www.telefonica.com.br/a-telefonica/centro-de-privacidade/seguranca) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Cuponeria](https://cuponeria.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [CV CRM](https://cvcrm.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Digital Gráfica Atibaia](https://digitalatibaia.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Fabapp](https://www.fabapp.ai/pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Free Fire Mania](https://www.freefiremania.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Fundação Dorina Nowill para Cegos](https://fundacaodorina.org.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [GeekHunter](https://www.geekhunter.com/pt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
+- [Gran Cursos Online](https://grancursosonline.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Granado Pharmácias](https://granado.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Guia do PC](https://guiadopc.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Hallbook](https://hallbook.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
+- [Hilab](https://hilab.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Hubsoft](https://hubsoft.io/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [iDinheiro](https://idinheiro.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [IOB](https://iob.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Itaipu Parquetec](https://www.itaipuparquetec.org.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Jornal A Verdade](https://averdade.org.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Jusbrasil](https://jusbrasil.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Kiwify](https://kiwify.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Loft](https://loft.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Maringá Post](https://maringapost.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Meio](https://www.canalmeio.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Meu Timão](https://www.meutimao.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [MST](https://mst.org.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Natal Luz de Gramado](https://natalluzdegramado.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Neon](https://neon.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Notícias Automotivas](https://noticiasautomotivas.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Novatec Editora](https://novatec.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Nubank](https://nubank.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Nuvemshop (Tiendanube)](https://nuvemshop.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [O Melhor do Pari](https://www.omelhordopari.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Ordem dos Advogados do Brasil - São Paulo](https://oabsp.org.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> (pasif)
+- [Premier Pet](https://premierpet.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Primeira Hora](https://primeirahora.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Printi](https://www.printi.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Procempa TRI Porto Alegre](https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Prodam-AM](https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Profix Digital](https://www.profixdigital.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [PSOL](https://psol50.org.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Registro.br](https://registro.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [SEO Services](https://seoservices.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [SESC PR](https://www.sescpr.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Sistema FIEP](https://fiepr.org.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Softplan](https://www.softplan.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [tche.br](https://tche.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Tesouro Direto](https://tesourodireto.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Viva (Banco Mercantil)](https://viva.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [VTEX](https://www.vtex.com/.well-known/security-disclosure-policy.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> (pasif)
-## Universitas & institusi (15)
+## Universitas & institusi (20)
 
-### Kontak pelaporan pasif (15)
+### Kontak pelaporan pasif (20)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -93,7 +152,20 @@
 - [UFSCar security.txt (Universidade Federal de São Carlos)](https://www.ufscar.br/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [UnB - Universidade de Brasília](https://etir.unb.br/quem-somos/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [Unifor](https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Universidade de Caxias do Sul (UCS)](https://www.ucs.br/site) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Universidade Estadual Paulista (UNESP)](https://unesp.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Universidade Federal de Alfenas (UNIFAL-MG)](https://www.unifal-mg.edu.br/portal/index/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Universidade Federal de Mato Grosso do Sul (UFMS)](https://www.ufms.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Unochapecó](https://unochapeco.edu.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [USP CSIRT](https://CERT.br/csirts/brazil/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+## Open-source & infrastruktur (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [W3C Capítulo São Paulo (NIC.br)](https://w3c.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/br.json`](../../../data/self-hosted/br.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

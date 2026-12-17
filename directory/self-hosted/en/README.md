@@ -2,7 +2,7 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/README.md)
 
-- [Global & Multi-Country Programs](global.md) · 772 active · 91 passive
+- [Global & Multi-Country Programs](global.md) · 772 active · 99 passive
 
 ## Countries with active programs (111)
 
@@ -21,7 +21,7 @@
 | [Belize](Belize.md) | 1 | 0 |
 | [Bhutan](Bhutan.md) | 1 | 1 |
 | [Bolivia](Bolivia.md) | 2 | 1 |
-| [Brazil](Brazil.md) | 8 | 39 |
+| [Brazil](Brazil.md) | 10 | 101 |
 | [Brunei](Brunei.md) | 1 | 1 |
 | [Bulgaria](Bulgaria.md) | 2 | 1 |
 | [Cambodia](Cambodia.md) | 1 | 1 |
@@ -39,7 +39,7 @@
 | [Egypt](Egypt.md) | 7 | 5 |
 | [Estonia](Estonia.md) | 2 | 4 |
 | [Finland](Finland.md) | 7 | 58 |
-| [France](France.md) | 16 | 90 |
+| [France](France.md) | 16 | 91 |
 | [Georgia](Georgia.md) | 3 | 3 |
 | [Germany](Germany.md) | 68 | 321 |
 | [Greece](Greece.md) | 1 | 4 |
@@ -86,7 +86,7 @@
 | [Peru](Peru.md) | 5 | 3 |
 | [Philippines](Philippines.md) | 3 | 11 |
 | [Poland](Poland.md) | 7 | 54 |
-| [Portugal](Portugal.md) | 5 | 9 |
+| [Portugal](Portugal.md) | 5 | 10 |
 | [Qatar](Qatar.md) | 2 | 1 |
 | [Romania](Romania.md) | 4 | 4 |
 | [Russia](Russia.md) | 1 | 0 |
@@ -99,7 +99,7 @@
 | [Slovenia](Slovenia.md) | 1 | 1 |
 | [South Africa](South-Africa.md) | 15 | 10 |
 | [South Korea](South-Korea.md) | 7 | 4 |
-| [Spain](Spain.md) | 6 | 11 |
+| [Spain](Spain.md) | 7 | 35 |
 | [Sri Lanka](Sri-Lanka.md) | 9 | 10 |
 | [Sudan](Sudan.md) | 1 | 4 |
 | [Sweden](Sweden.md) | 22 | 189 |

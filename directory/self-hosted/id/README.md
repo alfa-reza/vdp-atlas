@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/README.md)
 
-- [Program Global & Lintas Negara](global.md) · 772 aktif · 91 pasif
+- [Program Global & Lintas Negara](global.md) · 772 aktif · 99 pasif
 
 ## Negara dengan program aktif (111)
 
@@ -25,7 +25,7 @@
 | [Belize](Belize.md) | 1 | 0 |
 | [Bhutan](Bhutan.md) | 1 | 1 |
 | [Bolivia](Bolivia.md) | 2 | 1 |
-| [Brasil](Brazil.md) | 8 | 39 |
+| [Brasil](Brazil.md) | 10 | 101 |
 | [Brunei](Brunei.md) | 1 | 1 |
 | [Bulgaria](Bulgaria.md) | 2 | 1 |
 | [Ceko](Czech-Republic.md) | 16 | 151 |
@@ -84,8 +84,8 @@
 | [Pantai Gading](Cote-d-Ivoire.md) | 2 | 3 |
 | [Peru](Peru.md) | 5 | 3 |
 | [Polandia](Poland.md) | 7 | 54 |
-| [Portugal](Portugal.md) | 5 | 9 |
-| [Prancis](France.md) | 16 | 90 |
+| [Portugal](Portugal.md) | 5 | 10 |
+| [Prancis](France.md) | 16 | 91 |
 | [Qatar](Qatar.md) | 2 | 1 |
 | [Republik Dominika](Dominican-Republic.md) | 5 | 0 |
 | [Romania](Romania.md) | 4 | 4 |
@@ -98,7 +98,7 @@
 | [Siprus](Cyprus.md) | 1 | 2 |
 | [Slovenia](Slovenia.md) | 1 | 1 |
 | [Slowakia](Slovakia.md) | 1 | 3 |
-| [Spanyol](Spain.md) | 6 | 11 |
+| [Spanyol](Spain.md) | 7 | 35 |
 | [Sri Lanka](Sri-Lanka.md) | 9 | 10 |
 | [Sudan](Sudan.md) | 1 | 4 |
 | [Suriah](Syria.md) | 1 | 1 |
