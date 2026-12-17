@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/README.md)
 
-- [Program Global & Lintas Negara](global.md) · 770 aktif · 88 pasif
+- [Program Global & Lintas Negara](global.md) · 771 aktif · 90 pasif
 
 ## Negara dengan program aktif (111)
 
@@ -15,7 +15,7 @@
 | [Arab Saudi](Saudi-Arabia.md) | 10 | 10 |
 | [Argentina](Argentina.md) | 6 | 16 |
 | [Australia](Australia.md) | 39 | 23 |
-| [Austria](Austria.md) | 7 | 12 |
+| [Austria](Austria.md) | 11 | 79 |
 | [Azerbaijan](Azerbaijan.md) | 3 | 3 |
 | [Bahamas](Bahamas.md) | 1 | 1 |
 | [Bahrain](Bahrain.md) | 2 | 1 |
@@ -48,7 +48,7 @@
 | [Italia](Italy.md) | 11 | 23 |
 | [Jamaica](Jamaica.md) | 2 | 3 |
 | [Jepang](Japan.md) | 4 | 50 |
-| [Jerman](Germany.md) | 68 | 318 |
+| [Jerman](Germany.md) | 68 | 320 |
 | [Kamboja](Cambodia.md) | 1 | 1 |
 | [Kanada](Canada.md) | 19 | 8 |
 | [Kazakhstan](Kazakhstan.md) | 4 | 4 |
