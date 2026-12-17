@@ -1312,45 +1312,6 @@
     }
   },
   {
-    "id": "es-triodos-bank",
-    "name": "Triodos Bank",
-    "country_code": "ES",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.triodos.es/es",
-    "policy_url": null,
-    "contact_url": "https://www.triodos.com/en/security-contact",
-    "contact_email": null,
-    "securitytxt_url": "https://www.triodos.es/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "triodos.es"
-    ],
-    "channels": [
-      "form",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "ES",
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "The triodos.es security.txt points to the Triodos security contact page for reports. No testing permission is stated; treat this as a reporting channel only.",
-      "id": "security.txt triodos.es mengarah ke halaman kontak keamanan Triodos untuk pelaporan. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
-    }
-  },
-  {
     "id": "es-trovit",
     "name": "Trovit",
     "country_code": "ES",
