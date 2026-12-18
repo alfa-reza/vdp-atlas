@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"; not a testing authorization; policy page body needs live check",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\"; bukan izin pengujian; badan halaman policy perlu cek live"
-    }
+    "notes": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"; not a testing authorization; policy page body needs live check"
   },
   {
     "id": "bb-epd-environmental-protection-department",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\""
-    }
+    "notes": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\""
   },
   {
     "id": "bb-ministry-of-health",
@@ -105,10 +99,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"; linked policy page body could not be verified.",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\"; URL policy terhubung tidak ditemukan saat verifikasi"
-    }
+    "notes": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"; linked policy page body could not be verified."
   },
   {
     "id": "bb-tourism-portal",
@@ -142,9 +133,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\""
-    }
+    "notes": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\""
   }
 ]

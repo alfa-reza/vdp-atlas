@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "GH"
+  },
+  "entries": {
+    "gh-cert-gh-incident-reporting": {
+      "notes": "National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated."
+    },
+    "gh-garnet-csirt": {
+      "notes": "CSIRT jaringan riset dan pendidikan Ghana yang mengoordinasikan insiden keamanan di institusi anggota dan menerbitkan peringatan bertanda tangan. Laporan dikirim ke csirt@garnet.edu.gh; halaman kontak mencantumkan nomor telepon dan sidik jari PGP. Untuk cacat pada sistem GARNET sendiri, peneliti diminta tidak melangkah lebih jauh dari yang diperlukan untuk menunjukkan masalah. Tidak ada safe harbor atau hadiah yang dinyatakan."
+    },
+    "gh-knust-csirt": {
+      "notes": "tanpa pengakuan terjanji; kanal temuan pasif; csirt@knust.edu.gh terverifikasi; hanya sistem on-site; ⚠️ sektor Ghana sensitif pasca-serangan portal universitas Nov-Des 2026; pasif saja"
+    },
+    "gh-nca-cert": {
+      "notes": "CERT sektoral untuk industri komunikasi Ghana, didirikan oleh Otoritas Komunikasi Nasional (NCA) dan bagian dari ekosistem CERT-GH. Situsnya dapat diresolusi tetapi tidak dapat dijangkau dari lingkungan penelitian ini (tidak ada rute ke host); keberadaannya dikonfirmasi oleh halaman resmi NCA https://nca.org.gh/nca-cert/. Tidak ada teks safe harbor yang dapat dibaca."
+    },
+    "gh-nita": {
+      "notes": "Badan TIK pemerintah Ghana. security.txt (RFC 9116) miliknya mencantumkan info@nita.gov.gh sebagai kontak dan menunjuk ke Kebijakan Keamanan Informasi (ISMS yang selaras dengan ISO/IEC 27001). Halaman kebijakan tersebut tidak memuat pernyataan safe harbor."
+    }
+  },
+  "_hashes": {
+    "gh-cert-gh-incident-reporting": {
+      "notes": "a8be3df5"
+    },
+    "gh-garnet-csirt": {
+      "notes": "18ca750d"
+    },
+    "gh-knust-csirt": {
+      "notes": "695c627f"
+    },
+    "gh-nca-cert": {
+      "notes": "28a98b8a"
+    },
+    "gh-nita": {
+      "notes": "b8890704"
+    }
+  }
+}

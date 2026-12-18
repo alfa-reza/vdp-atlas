@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BW"
+  },
+  "entries": {
+    "bw-botswana-csirt": {
+      "notes": "tanpa pengakuan yang dijanjikan; anggota FIRST; layanan pemantauan kerentanan, security@cirt.org.bw; kanal temuan pasif"
+    },
+    "bw-expresscredit": {
+      "notes": "ExpressCredit, pemberi pinjaman cicilan di Botswana, menerbitkan halaman pengungkapan kerentanan yang bertanggung jawab dan security.txt yang mengarah ke security@expresscredit.co.bw. Laporan diakui, diminta langkah reproduksi dan bukti, dan dinyatakan tidak ada hadiah uang. Tidak ada safe harbour atau otorisasi pengujian."
+    },
+    "bw-kyc-me-co-bw": {
+      "notes": "tanpa pengakuan yang dijanjikan; platform KYC; ⚠️ data identitas sensitif; temuan pasif saja; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "bw-botswana-csirt": {
+      "notes": "cb208cfc"
+    },
+    "bw-expresscredit": {
+      "notes": "345d15d2"
+    },
+    "bw-kyc-me-co-bw": {
+      "notes": "089af563"
+    }
+  }
+}

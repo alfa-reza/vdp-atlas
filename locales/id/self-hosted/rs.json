@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "RS"
+  },
+  "entries": {
+    "rs-a1-srbija": {
+      "notes": "Operator seluler Serbia. Halaman pengungkapan bertanggung jawab dalam bahasa Serbia menyediakan kontak email dan sidik jari PGP yang dipakai bersama di grup A1 serta menyatakan tidak ada hadiah yang dijanjikan."
+    },
+    "rs-rnids": {
+      "notes": "Registri domain nasional .rs dan .срб. Menerbitkan security.txt RFC 9116 dan kebijakan pengungkapan terkoordinasi dengan bagian safe harbor hukum; laporan dikirim ke security@rnids.rs."
+    },
+    "rs-srb-cert-govcert-rs": {
+      "notes": "tanpa pengakuan yang dijanjikan; definisi \"sistem ICT berkepentingan khusus\" eksplisit mencakup unit pemerintahan lokal/provinsi otonom; formulir insiden 24/7 + info@cert.rs, GOVCERT.RS cert@gov.rs untuk sistem gov.rs; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "rs-a1-srbija": {
+      "notes": "2269affb"
+    },
+    "rs-rnids": {
+      "notes": "f4636639"
+    },
+    "rs-srb-cert-govcert-rs": {
+      "notes": "2caa4080"
+    }
+  }
+}

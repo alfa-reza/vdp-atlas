@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BG"
+  },
+  "entries": {
+    "bg-a1-bulgaria": {
+      "notes": "Bagian pengungkapan bertanggung jawab milik operator telekomunikasi ini dipublikasikan di halaman kontak resminya. Laporan dikirim ke responsible.disclosure@a1.group; A1 menyatakan tidak akan menempuh jalur hukum atas demonstrasi kerentanan jika syarat terpenuhi. ID kunci PGP C451 95B3 EB90 8ADB CDD2 982C 8F52 2AE8 1AE8 85B2.",
+      "restriction": "Hanya untuk demonstrasi: tanpa DoS, tanpa manipulasi atau kehilangan data, dan temuan tidak boleh dibagikan ke pihak ketiga; keamanan fisik, social engineering, DDoS, spam/phishing, dan sistem khusus pelanggan di luar cakupan."
+    },
+    "bg-cert-bulgaria": {
+      "notes": "Koordinator CVD nasional terdesignasi (daftar ENISA); layanan Vulnerability Management-nya menerima dan memproses laporan kerentanan hardware/software serta menyusun rekomendasi deteksi/mitigasi; tanpa izin pengujian atau safe harbor tertulis; prosedur pelaporan publik perlu verifikasi langsung; cert@govcert.bg."
+    },
+    "bg-university-of-economics-varna": {
+      "notes": "Halaman bug bounty yang dikelola universitas dengan formulir pelaporan sendiri; cakupannya meliputi ue-varna.bg, info.ue-varna.bg, dan ksp.ue-varna.bg.",
+      "reward_details": "Pilihan kaos, botol, atau cangkir keramik"
+    }
+  },
+  "_hashes": {
+    "bg-a1-bulgaria": {
+      "notes": "bace6730",
+      "restriction": "5513edab"
+    },
+    "bg-cert-bulgaria": {
+      "notes": "a572f526"
+    },
+    "bg-university-of-economics-varna": {
+      "notes": "e101230b",
+      "reward_details": "67ceab8a"
+    }
+  }
+}

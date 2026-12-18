@@ -33,10 +33,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. government-backed (OPMCM) VDP welcoming good-faith research from anyone, with explicit safe harbor (\"we will not initiate or recommend any legal action\" for policy-compliant efforts); public Hall of Fame + points leaderboard; scope limited to the pmdevcore.gov.np platform (+ API/agent/Gitea); ack ≤3 workdays, triage ≤7; verify anonymous reporting path live (policy allows anonymous, /report mentions sign-in)",
-      "id": "Terbuka untuk peneliti internasional. Hall of Fame publik + leaderboard poin; didukung pemerintah (OPMCM), ±50 submission tertriase Jul 2026; siapa pun (peneliti keamanan, ethical hacker, warga biasa) boleh melaporkan; target adalah aplikasi web pmdevcore.gov.np; safe harbor tertulis (tak ada tuntutan hukum atas riset beritikad baik dalam aturan); verifikasi jalur laporan anonim secara langsung"
-    }
+    "notes": "Open to international researchers. government-backed (OPMCM) VDP welcoming good-faith research from anyone, with explicit safe harbor (\"we will not initiate or recommend any legal action\" for policy-compliant efforts); public Hall of Fame + points leaderboard; scope limited to the pmdevcore.gov.np platform (+ API/agent/Gitea); ack ≤3 workdays, triage ≤7; verify anonymous reporting path live (policy allows anonymous, /report mentions sign-in)"
   },
   {
     "id": "np-ganga-offensive-ops-vdp",
@@ -63,20 +60,14 @@
       "leaderboard"
     ],
     "reward": "token",
-    "reward_details": {
-      "en": "Platform credit bounties (CR), up to 2,000 CR; no cash stated.",
-      "id": "Hadiah kredit platform (CR), hingga 2.000 CR; tidak disebutkan pembayaran tunai."
-    },
+    "reward_details": "Platform credit bounties (CR), up to 2,000 CR; no cash stated.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "22 in-scope assets; anonymous public intake without authentication; ISO/IEC 29147 aligned.",
-      "id": "22 aset dalam cakupan; pengiriman publik anonim tanpa autentikasi; selaras ISO/IEC 29147."
-    }
+    "notes": "22 in-scope assets; anonymous public intake without authentication; ISO/IEC 29147 aligned."
   },
   {
     "id": "np-ip-sewa",
@@ -110,10 +101,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "recognition unconfirmed; legal-tech platform, policy reviewed 20 Nov 2026; read the full page for safe harbor/recognition before active testing; client portal own-account only, payment gateways out of scope; info@ipsewa.com",
-      "id": "pengakuan belum terkonfirmasi; platform legal-tech, kebijakan ditinjau 20 Nov 2026; baca halaman penuh soal safe harbor/pengakuan sebelum pengujian aktif; portal klien hanya akun sendiri, gateway pembayaran di luar cakupan; info@ipsewa.com"
-    }
+    "notes": "recognition unconfirmed; legal-tech platform, policy reviewed 20 Nov 2026; read the full page for safe harbor/recognition before active testing; client portal own-account only, payment gateways out of scope; info@ipsewa.com"
   },
   {
     "id": "np-khepee",
@@ -146,10 +134,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Lending-infrastructure platform operated by Lacspace Corporation in Kathmandu, Nepal. Report to security@khepee.com; the policy states an explicit safe harbour, asks testers to use a test environment rather than production data, and says there is no paid bounty at present.",
-      "id": "Platform infrastruktur pinjaman yang dijalankan Lacspace Corporation di Kathmandu, Nepal. Laporkan ke security@khepee.com; kebijakan menyatakan safe harbour secara eksplisit, meminta penguji menggunakan lingkungan uji alih-alih data produksi, dan menyebut belum ada bounty berbayar saat ini."
-    },
+    "notes": "Lending-infrastructure platform operated by Lacspace Corporation in Kathmandu, Nepal. Report to security@khepee.com; the policy states an explicit safe harbour, asks testers to use a test environment rather than production data, and says there is no paid bounty at present.",
     "program_type": "active"
   },
   {
@@ -185,10 +170,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "only Nepali province with an official contact; passive findings only",
-      "id": "satu-satunya provinsi Nepal berkontak resmi; temuan pasif saja"
-    }
+    "notes": "only Nepali province with an official contact; passive findings only"
   },
   {
     "id": "np-nagarik-app-helpdesk",
@@ -223,10 +205,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; helpdesk@nagarikapp.gov.np via security.txt; helpdesk contact, not a VDP; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; helpdesk@nagarikapp.gov.np via security.txt; kontak bantuan, bukan VDP; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; helpdesk@nagarikapp.gov.np via security.txt; helpdesk contact, not a VDP; passive-findings channel"
   },
   {
     "id": "np-national-cyber-security-center-ncsc-contact-channel",
@@ -261,10 +240,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Government NCSC (Singha Durbar, Kathmandu) publishes info@ncsc.gov.np and +977-01-4211130. No public VDP, safe harbor, HoF or reward were found on the site; it is a general contact channel for cyber-security matters and advisories.",
-      "id": "NCSC pemerintah (Singha Durbar, Kathmandu) mencantumkan info@ncsc.gov.np dan +977-01-4211130. Tidak ditemukan VDP publik, safe harbor, Hall of Fame, atau hadiah di situs; ini kanal kontak umum untuk urusan keamanan siber dan advisory."
-    }
+    "notes": "Government NCSC (Singha Durbar, Kathmandu) publishes info@ncsc.gov.np and +977-01-4211130. No public VDP, safe harbor, HoF or reward were found on the site; it is a general contact channel for cyber-security matters and advisories."
   },
   {
     "id": "np-national-vigilance-centre",
@@ -300,10 +276,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security disclosure page and report form on the Government of Nepal's asset declaration portal, with a security.txt. The Nepali policy says no legal action will be taken against good-faith research, asks not to view or alter personal data, and not to disrupt the system. Email: security@nvc.gov.np.",
-      "id": "Halaman pengungkapan keamanan dan formulir laporan di portal deklarasi aset Pemerintah Nepal, dilengkapi security.txt. Kebijakan berbahasa Nepal menyatakan tidak ada tindakan hukum terhadap riset dengan niat baik, meminta agar data pribadi tidak dilihat atau diubah, dan sistem tidak diganggu. Email: security@nvc.gov.np."
-    },
+    "notes": "Security disclosure page and report form on the Government of Nepal's asset declaration portal, with a security.txt. The Nepali policy says no legal action will be taken against good-faith research, asks not to view or alter personal data, and not to disrupt the system. Email: security@nvc.gov.np.",
     "program_type": "active"
   },
   {
@@ -339,10 +312,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Non-profit CERT-style team; incident reports are filed through an osTicket support system.",
-      "id": "Tim bergaya CERT nirlaba; laporan insiden diajukan melalui sistem dukungan osTicket."
-    }
+    "notes": "Non-profit CERT-style team; incident reports are filed through an osTicket support system."
   },
   {
     "id": "np-stockyatra",
@@ -376,10 +346,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "recognition unconfirmed; policy v1.0 (Aug 2026) with a dedicated Safe Harbour chapter; paper-trading simulator; no real money at stake, safest practice target at check time; security@stockyatra.com",
-      "id": "pengakuan belum terkonfirmasi; kebijakan v1.0 (Agu 2026) dengan bab Safe Harbour tersendiri; simulator paper-trading; tanpa uang riil, target latihan paling aman saat pengecekan; security@stockyatra.com"
-    }
+    "notes": "recognition unconfirmed; policy v1.0 (Aug 2026) with a dedicated Safe Harbour chapter; paper-trading simulator; no real money at stake, safest practice target at check time; security@stockyatra.com"
   },
   {
     "id": "np-tech-integrators",
@@ -412,10 +379,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability reporting page of the Kathmandu IT services company. Reports go by email to security@tech-integrators.com with the subject 'Security Vulnerability Report'; receipt is acknowledged within 48 hours. No safe harbor statement and no reward; public acknowledgement is possible.",
-      "id": "Halaman pelaporan kerentanan dari perusahaan layanan TI di Kathmandu. Laporan dikirim lewat email ke security@tech-integrators.com dengan subjek 'Security Vulnerability Report'; tanda terima dikonfirmasi dalam 48 jam. Tidak ada pernyataan safe harbor dan tidak ada imbalan; pengakuan publik dimungkinkan."
-    },
+    "notes": "Vulnerability reporting page of the Kathmandu IT services company. Reports go by email to security@tech-integrators.com with the subject 'Security Vulnerability Report'; receipt is acknowledged within 48 hours. No safe harbor statement and no reward; public acknowledgement is possible.",
     "program_type": "active"
   },
   {
@@ -450,10 +414,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hall of Fame with only 3 names (2026); \"recognition, not bounty\"; scope: Android app com.techpsc.nepal + web; get written safe-harbor confirmation before active testing; official@techpsc.com",
-      "id": "Hall of Fame baru 3 nama (2026); \"recognition, not bounty\"; cakupan: aplikasi Android com.techpsc.nepal + web; minta konfirmasi safe harbor tertulis sebelum pengujian aktif; official@techpsc.com"
-    }
+    "notes": "Hall of Fame with only 3 names (2026); \"recognition, not bounty\"; scope: Android app com.techpsc.nepal + web; get written safe-harbor confirmation before active testing; official@techpsc.com"
   },
   {
     "id": "np-trinity-technology",
@@ -487,10 +448,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy of the Kathmandu cybersecurity consultancy, with email intake and a security.txt. Good-faith research that follows the policy is treated as authorized with no legal action. No monetary bounty; researchers may be thanked by name.",
-      "id": "Kebijakan pengungkapan kerentanan dari konsultan keamanan siber di Kathmandu, dengan pelaporan lewat email dan security.txt. Riset dengan niat baik yang mengikuti kebijakan dianggap sah dan tidak akan dituntut secara hukum. Tidak ada bounty uang; peneliti dapat dicantumkan namanya sebagai terima kasih."
-    },
+    "notes": "Vulnerability disclosure policy of the Kathmandu cybersecurity consultancy, with email intake and a security.txt. Good-faith research that follows the policy is treated as authorized with no legal action. No monetary bounty; researchers may be thanked by name.",
     "program_type": "active"
   },
   {
@@ -525,9 +483,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "recognition unconfirmed; ask for credit when reporting; safe harbour grounded in ISO 29147/30111; ack ≤24h, 24×7 inbox; security@yatraforfun.com",
-      "id": "pengakuan belum terkonfirmasi; minta kredit saat melapor; safe harbour berlandaskan ISO 29147/30111; akui ≤24 jam, inbox 24×7; security@yatraforfun.com"
-    }
+    "notes": "recognition unconfirmed; ask for credit when reporting; safe harbour grounded in ISO 29147/30111; ack ≤24h, 24×7 inbox; security@yatraforfun.com"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SB"
+  },
+  "entries": {
+    "sb-sicert": {
+      "notes": "tanpa pengakuan yang dijanjikan; diluncurkan 2 Apr 2025; kanal pasif early-mover, kontak lapor publik masih perlu konfirmasi; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "sb-sicert": {
+      "notes": "e2ffa645"
+    }
+  }
+}

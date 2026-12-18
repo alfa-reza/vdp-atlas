@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CI"
+  },
+  "entries": {
+    "ci-ci-cert-anssi": {
+      "notes": "tanpa pengakuan yang dijanjikan; anggota FIRST, alert aktif; cert.incidents@anssi.gouv.ci; portal pelaporan perlu diverifikasi langsung di browser; kanal temuan pasif"
+    },
+    "ci-clinik-africa-responsible-disclosure": {
+      "notes": "Health-tech company (ISOCELE SAS, RCCM Abidjan). Scope: clinik.africa and clinik.academy domains, public APIs, public pages, .well-known/security.txt, auth/KYC/payments/teleconsultation. 90-day maximum embargo before researcher may publish. PGP accepted. RFC 9116 compliant. No geographic restriction stated."
+    },
+    "ci-inopay-responsible-disclosure": {
+      "notes": "Fintech/payments group based in Abidjan (Cocody-Angré). Scope covers public domains and officially published client libraries; excludes partner SGI apps, regulator sites (BRVM, AMF-UMOA, BCEAO), cloud infrastructure and third-party SaaS. Agreed embargo, no DoS/social engineering/automated scans without exploitation attempt. Hall of Fame currently empty (\"program just opened\"). No geographic restriction stated."
+    },
+    "ci-jelogo": {
+      "notes": "Konfirmasi + pembaruan; kanal temuan pasif; tidak ada izin pengujian tertulis."
+    },
+    "ci-tabora": {
+      "notes": "Platform reservasi restoran Pantai Gading yang berbasis di Abidjan. Halaman keamanan dan security.txt sesuai RFC 9116 mengundang laporan kerentanan ke security@tabora.ci dan berjanji setiap laporan dibaca serta dijawab. Tidak ada pernyataan safe harbor, pengakuan, atau imbalan yang dipublikasikan."
+    }
+  },
+  "_hashes": {
+    "ci-ci-cert-anssi": {
+      "notes": "351ba04d"
+    },
+    "ci-clinik-africa-responsible-disclosure": {
+      "notes": "3e7a196f"
+    },
+    "ci-inopay-responsible-disclosure": {
+      "notes": "2889b0a8"
+    },
+    "ci-jelogo": {
+      "notes": "caa1d5ac"
+    },
+    "ci-tabora": {
+      "notes": "2be3e5e1"
+    }
+  }
+}

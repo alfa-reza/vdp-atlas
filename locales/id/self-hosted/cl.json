@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CL"
+  },
+  "entries": {
+    "cl-anci": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; portal pelaporan wajib Clave Única Chile, peneliti asing praktis terhambat; gunakan kanal kontingensi atau laporkan ke pemilik aset",
+      "restriction": "pembatasan kelayakan lokal (lihat catatan)"
+    },
+    "cl-astrum-company": {
+      "notes": "kredit publik dengan persetujuan peneliti; kebijakan 20 Jul 2026, perusahaan kecil; hola@astrum.company"
+    },
+    "cl-fintual": {
+      "notes": "Fintual, fintech investasi asal Chile, menjalankan bug bounty mandiri yang dijelaskan dalam kebijakan teks biasa di fintual.com. Laporan dikirim ke security@fintual.com dalam bahasa Inggris atau Spanyol, dan cakupannya meliputi fintual.cl, fintual.mx, fintual.com, serta domain terkait.",
+      "reward_details": "Rentang imbalan USD menurut kebijakan: rendah 100-249, sedang 250-999, tinggi 1.000-4.999, kritis 5.000-9.999, sangat kritis 10.000 ke atas."
+    },
+    "cl-ilustre-municipalidad-de-rancagua-ciberseguridad": {
+      "notes": "Kanal pelaporan pasif, bukan kebijakan pengungkapan terkoordinasi. Halaman meminta warga melaporkan dugaan insiden keamanan, upaya penipuan, atau penyalahgunaan nama kota ke ciberseguridad@rancagua.cl. Tidak ada cakupan, otorisasi pengujian, tenggat pengungkapan, atau pengakuan. Jangan menganggap ada otorisasi untuk menguji."
+    },
+    "cl-keeptap-sintelio": {
+      "notes": "pengakuan diskresioner dengan persetujuan peneliti; permission-first: analisis iktikad baik diizinkan dengan akun/data sendiri tetapi tanpa janji non-litigasi"
+    },
+    "cl-puc": {
+      "notes": "Pontificia Universidad Católica de Chile mendokumentasikan cara melaporkan insiden dan kerentanan keamanan yang memengaruhi sistem dan informasinya. Kanalnya adalah portal Mesa de Servicios yang dapat diakses lewat web atau telepon dan memerlukan akun UC. Tidak ada pernyataan otorisasi pengujian atau imbalan.",
+      "restriction": "Laporan diajukan melalui meja layanan UC dengan akun UC dan kanal ini ditujukan untuk komunitas universitas (mahasiswa, akademisi, staf, dan pihak ketiga)."
+    },
+    "cl-universidad-adolfo-ib-ez-ide-cit-security-txt": {
+      "notes": "Official security.txt of the university's geospatial data infrastructure (IDE CIT), valid until 2027-11-01. Policy and Acknowledgments point to https://ide.cit.uai.cl/guia-tecnica, which is a technical interoperability guide rather than a disclosure policy. Contact-only channel."
+    },
+    "cl-universidad-de-chile": {
+      "notes": "Terbuka untuk peneliti internasional. formulir laporan terbuka siapa pun; izin dulu"
+    },
+    "cl-universidad-san-sebastian": {
+      "notes": "security.txt institusional yang disajikan di /.well-known/ dari Universidad San Sebastián di Chili, dengan kotak surat insiden siber berbahasa Spanyol. Kolom canonical di berkas menyebut https://www.uss.cl/security.txt, yang saat ini mengembalikan 404. Tidak ada kebijakan yang ditautkan, sehingga ketentuan safe harbor dan imbalan tidak dipublikasikan."
+    }
+  },
+  "_hashes": {
+    "cl-anci": {
+      "notes": "1a4f6eb0",
+      "restriction": "7854ef3b"
+    },
+    "cl-astrum-company": {
+      "notes": "a6a4ba27"
+    },
+    "cl-fintual": {
+      "notes": "0d3e3134",
+      "reward_details": "115c69ba"
+    },
+    "cl-ilustre-municipalidad-de-rancagua-ciberseguridad": {
+      "notes": "e702c1d6"
+    },
+    "cl-keeptap-sintelio": {
+      "notes": "c9da23ae"
+    },
+    "cl-puc": {
+      "notes": "c90e6373",
+      "restriction": "0ea804ad"
+    },
+    "cl-universidad-adolfo-ib-ez-ide-cit-security-txt": {
+      "notes": "f4210390"
+    },
+    "cl-universidad-de-chile": {
+      "notes": "f82fd74c"
+    },
+    "cl-universidad-san-sebastian": {
+      "notes": "0fb985c9"
+    }
+  }
+}

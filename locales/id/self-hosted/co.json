@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CO"
+  },
+  "entries": {
+    "co-bogot-csirt-distrital": {
+      "notes": "struktur baru 2026; kanal izin-dulu; temuan pasif saja"
+    },
+    "co-colcert": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; contacto@colcert.gov.co, titik kontak nasional tunggal"
+    },
+    "co-lumacloud-csirt": {
+      "notes": "Penyedia keamanan siber dan cloud Kolombia di Bogota yang mengoperasikan CSIRT dengan kebijakan RFC 2350. Insiden atau kerentanan dapat dilaporkan melalui formulir Zoho publik atau csirt@lumacloud.co, 24/7; halaman menyebutkan tidak perlu menjadi pelanggan bila urgensinya menuntut. Tidak ada pernyataan safe harbor atau hadiah."
+    },
+    "co-skyfall-it-security": {
+      "notes": "⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. pengakuan hanya bila disepakati sebelumnya; permission-first murni: kebijakan eksplisit menyatakan BUKAN otorisasi pengujian; target ack ≤5 hari kerja"
+    },
+    "co-starkapital": {
+      "notes": "Fintech Kolombia (kredit kendaraan) di Bogota. Menerbitkan kebijakan pengungkapan kerentanan dan security.txt RFC 9116 yang mengarah ke security@starkapital.com. Halaman kebijakannya ditandai sebagai draf terstruktur yang menunggu tinjauan hukum, tetapi sudah tayang dan menyatakan bahwa riset dengan itikad baik sesuai aturan dianggap sah dan tidak akan diperlakukan sebagai akses menyalahi aturan. Tidak ada hadiah uang; ucapan terima kasih publik ditawarkan setelah perbaikan. Halaman kebijakannya saat ini menyebut dirinya draf terstruktur yang menunggu validasi hukum, jadi komitmen tanpa tindakan hukum dicatat sebagai partial."
+    },
+    "co-unad-csirt-acad-mico-universidad-nacional-abierta-y-a-distancia": {
+      "notes": "Panduan \"Gestión de Vulnerabilidades de Ciberseguridad\" v1.0 (17/06/2024). Menjelaskan deteksi/pelaporan oleh pengguna, pembuatan tiket, komunikasi ke pemilik aset, dan validasi perbaikan. Web: https://csirt.unad.edu.co. Tidak ada safe harbor, hadiah, atau pengakuan publik."
+    },
+    "co-universidad-mariana": {
+      "notes": "security.txt institusional dari Universidad Mariana di Popayán (Kolombia) dengan kotak surat keamanan khusus dan masa berlaku 2027. Berkas ini tidak menautkan kebijakan apa pun, sehingga tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan."
+    },
+    "co-zato-i-a-sas": {
+      "notes": "minta kredit tertulis; ack ≤2 hari kerja, update progres ≤15 hari kerja; verifikasi email pelaporan persis live"
+    }
+  },
+  "_hashes": {
+    "co-bogot-csirt-distrital": {
+      "notes": "a5714280"
+    },
+    "co-colcert": {
+      "notes": "1ab51163"
+    },
+    "co-lumacloud-csirt": {
+      "notes": "5e5d3ecf"
+    },
+    "co-skyfall-it-security": {
+      "notes": "f70f51b0"
+    },
+    "co-starkapital": {
+      "notes": "c29e6c5b"
+    },
+    "co-unad-csirt-acad-mico-universidad-nacional-abierta-y-a-distancia": {
+      "notes": "fa8ae818"
+    },
+    "co-universidad-mariana": {
+      "notes": "2dc8735e"
+    },
+    "co-zato-i-a-sas": {
+      "notes": "a0a08f76"
+    }
+  }
+}

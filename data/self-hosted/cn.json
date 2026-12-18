@@ -33,10 +33,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Alibaba Security Response Center; an account is required and the policy is not a licence to test.",
-      "id": "Alibaba Security Response Center; akun diperlukan dan kebijakan ini bukan lisensi pengujian."
-    }
+    "notes": "Alibaba Security Response Center; an account is required and the policy is not a licence to test."
   },
   {
     "id": "cn-bytedance",
@@ -64,10 +61,7 @@
       "leaderboard"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Up to CNY 200,000 per vulnerability.",
-      "id": "Hingga CNY 200.000 per kerentanan."
-    },
+    "reward_details": "Up to CNY 200,000 per vulnerability.",
     "languages": [
       "ZH",
       "EN"
@@ -75,10 +69,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "ByteDance Security Response Center for products in China; bounties up to CNY 200,000 per vulnerability.",
-      "id": "ByteDance Security Response Center untuk produk di Tiongkok; bounty hingga CNY 200.000 per kerentanan."
-    }
+    "notes": "ByteDance Security Response Center for products in China; bounties up to CNY 200,000 per vulnerability."
   },
   {
     "id": "cn-cncert-cc",
@@ -114,10 +105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CERT contact page with Chinese and English phone lines, fax and email for reporting cybersecurity incidents.",
-      "id": "Halaman kontak CERT nasional dengan saluran telepon Tiongkok dan Inggris, faks, dan email untuk melaporkan insiden keamanan siber."
-    }
+    "notes": "National CERT contact page with Chinese and English phone lines, fax and email for reporting cybersecurity incidents."
   },
   {
     "category": "university",
@@ -138,10 +126,7 @@
       "ZH"
     ],
     "name": "Fudan University",
-    "notes": {
-      "en": "Fudan's IT office notice accepts reports about Fudan information systems from teachers, students, or any organization or individual by phone (021-65643555) or email. It promises to verify reports, follow up remediation and thank/commend valid reporters. No testing authorization or safe harbour is stated.",
-      "id": "Pemberitahuan kantor TI Fudan menerima laporan tentang sistem informasi Fudan dari dosen, mahasiswa, atau pihak mana pun melalui telepon (021-65643555) atau email. Pihaknya berjanji memverifikasi laporan, menindaklanjuti perbaikan, serta berterima kasih dan memberi penghargaan kepada pelapor yang valid. Tidak ada pernyataan otorisasi pengujian maupun safe harbour."
-    },
+    "notes": "Fudan's IT office notice accepts reports about Fudan information systems from teachers, students, or any organization or individual by phone (021-65643555) or email. It promises to verify reports, follow up remediation and thank/commend valid reporters. No testing authorization or safe harbour is stated.",
     "official_url": "https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm",
     "pgp_key_url": null,
     "policy_url": "https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm",
@@ -188,10 +173,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Guangdong branch of CNCERT; phone 020-85651919, fax 020-85557770 and email published in the CNCERT branch contact directory.",
-      "id": "Cabang CNCERT Guangdong; telepon 020-85651919, faks 020-85557770, dan email dipublikasikan di direktori kontak cabang CNCERT."
-    }
+    "notes": "Guangdong branch of CNCERT; phone 020-85651919, fax 020-85557770 and email published in the CNCERT branch contact directory."
   },
   {
     "id": "cn-meituan",
@@ -226,10 +208,7 @@
     "restriction": null,
     "source": "public-bugbounty-programs",
     "featured_beginner": false,
-    "notes": {
-      "en": "Meituan Security Response Center accepts reports via its portal for meituan.com, dianping.com and related properties, pays cash/security-coin rewards and publishes a monthly honor board.",
-      "id": "Meituan Security Response Center menerima laporan lewat portalnya untuk meituan.com, dianping.com, dan properti terkait, membayar reward tunai/security-coin, serta menerbitkan papan kehormatan bulanan."
-    }
+    "notes": "Meituan Security Response Center accepts reports via its portal for meituan.com, dianping.com and related properties, pays cash/security-coin rewards and publishes a monthly honor board."
   },
   {
     "category": "university",
@@ -249,10 +228,7 @@
       "ZH"
     ],
     "name": "Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)",
-    "notes": {
-      "en": "NJUPT SRC is described as a vulnerability reporting platform serving the education sector. Submission requires an account; the published scoring policy ranks findings 0-15 and awards security coins for a gift exchange, with a public contribution leaderboard.",
-      "id": "NJUPT SRC digambarkan sebagai platform pelaporan kerentanan untuk sektor pendidikan. Pengiriman laporan memerlukan akun; kebijakan penilaian yang dipublikasikan memberi peringkat 0-15 dan koin keamanan untuk ditukar hadiah, dengan papan kontribusi publik."
-    },
+    "notes": "NJUPT SRC is described as a vulnerability reporting platform serving the education sector. Submission requires an account; the published scoring policy ranks findings 0-15 and awards security coins for a gift exchange, with a public contribution leaderboard.",
     "official_url": "https://src.njupt.edu.cn/",
     "pgp_key_url": null,
     "policy_url": "https://src.njupt.edu.cn/index.php?a=view&c=page&id=2&m=",
@@ -262,10 +238,7 @@
     ],
     "restriction": null,
     "reward": "token",
-    "reward_details": {
-      "en": "Reports earn security coins that can be exchanged for gifts in the gift center; no cash amounts are published.",
-      "id": "Laporan memperoleh koin keamanan yang dapat ditukar dengan hadiah di pusat hadiah; tidak ada nominal uang yang dipublikasikan."
-    },
+    "reward_details": "Reports earn security coins that can be exchanged for gifts in the gift center; no cash amounts are published.",
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "securitytxt_url": null,
@@ -303,10 +276,7 @@
     "restriction": null,
     "source": "public-bugbounty-programs",
     "featured_beginner": false,
-    "notes": {
-      "en": "OPPO Security Center (OSRC) is the portal for reporting OPPO product vulnerabilities across domains such as oppo.com and coloros.com, scores rewards in USD/points and publishes a monthly hall of fame.",
-      "id": "OPPO Security Center (OSRC) adalah portal untuk melaporkan kerentanan produk OPPO di domain seperti oppo.com dan coloros.com, memberi skor reward dalam USD/poin, dan menerbitkan hall of fame bulanan."
-    }
+    "notes": "OPPO Security Center (OSRC) is the portal for reporting OPPO product vulnerabilities across domains such as oppo.com and coloros.com, scores rewards in USD/points and publishes a monthly hall of fame."
   },
   {
     "id": "cn-tencent",
@@ -342,10 +312,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Tencent Security Response Center bounty; an account is required to submit.",
-      "id": "Bounty Tencent Security Response Center; akun diperlukan untuk mengirim laporan."
-    }
+    "notes": "Tencent Security Response Center bounty; an account is required to submit."
   },
   {
     "id": "cn-unionpay",
@@ -379,10 +346,7 @@
     "restriction": null,
     "source": "public-bugbounty-programs",
     "featured_beginner": false,
-    "notes": {
-      "en": "China UnionPay's USRC portal in Chinese announces time-limited high-risk challenges and reward campaigns, indicating a paid vulnerability reward program, though no safe harbor text was visible on the live home page.",
-      "id": "Portal USRC China UnionPay berbahasa Tionghoa mengumumkan tantangan risiko tinggi berbatas waktu dan kampanye hadiah, yang menunjukkan program hadiah kerentanan berbayar, meskipun teks safe harbor tidak terlihat di halaman utama yang aktif."
-    }
+    "notes": "China UnionPay's USRC portal in Chinese announces time-limited high-risk challenges and reward campaigns, indicating a paid vulnerability reward program, though no safe harbor text was visible on the live home page."
   },
   {
     "id": "cn-vivo",
@@ -416,10 +380,7 @@
     "restriction": null,
     "source": "public-bugbounty-programs",
     "featured_beginner": false,
-    "notes": {
-      "en": "vivo's Chinese SRC portal shows points and physical-gift rewards with monthly settlement, but its live notice says new vulnerability submissions are paused from 2026-09-11 during a platform upgrade while existing reports continue to be processed.",
-      "id": "Portal SRC vivo berbahasa Tionghoa menampilkan hadiah poin dan hadiah fisik dengan penyelesaian bulanan, tetapi pengumuman aktifnya menyatakan pengiriman kerentanan baru dihentikan sejak 2026-09-11 selama peningkatan platform sementara laporan yang sudah ada tetap diproses."
-    }
+    "notes": "vivo's Chinese SRC portal shows points and physical-gift rewards with monthly settlement, but its live notice says new vulnerability submissions are paused from 2026-09-11 during a platform upgrade while existing reports continue to be processed."
   },
   {
     "category": "university",
@@ -439,10 +400,7 @@
       "ZH"
     ],
     "name": "Xi'an University of Posts and Telecommunications (XUPT)",
-    "notes": {
-      "en": "XUPT's Information Network Center accepts vulnerability and risk reports from campus units, faculty and students by phone (029-88166121). It handles verification and remediation. The page is a service description, not a public VDP, and states no safe harbour.",
-      "id": "Pusat Jaringan Informasi XUPT menerima laporan kerentanan dan risiko dari unit kampus, dosen, dan mahasiswa melalui telepon (029-88166121). Mereka melakukan verifikasi dan perbaikan. Halaman ini merupakan deskripsi layanan, bukan VDP publik, dan tidak menyebut safe harbour."
-    },
+    "notes": "XUPT's Information Network Center accepts vulnerability and risk reports from campus units, faculty and students by phone (029-88166121). It handles verification and remediation. The page is a service description, not a public VDP, and states no safe harbour.",
     "official_url": "https://xxzx.xupt.edu.cn/info/1088/1827.htm",
     "pgp_key_url": null,
     "policy_url": "https://xxzx.xupt.edu.cn/info/1088/1827.htm",
@@ -452,8 +410,7 @@
     ],
     "restriction": {
       "type": "students_staff",
-      "en": "The service targets campus units, faculty and students only: \"服务对象：校内单位、教职工、学生\".",
-      "id": "Layanan ini hanya menyasar unit kampus, dosen, dan mahasiswa: \"服务对象：校内单位、教职工、学生\"."
+      "description": "The service targets campus units, faculty and students only: \"服务对象：校内单位、教职工、学生\"."
     },
     "reward": "none",
     "reward_details": null,
@@ -495,9 +452,6 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Acknowledgement target 1 days. Check the official policy for current scope and rules.",
-      "id": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Acknowledgement target 1 days. Check the official policy for current scope and rules."
   }
 ]

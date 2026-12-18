@@ -1,0 +1,128 @@
+# VDP Atlas Localization (`locales/`)
+
+VDP Atlas keeps canonical English data in [`data/`](../data/README.md) and stores translations in sharded JSON overlays under `locales/<lang>/`.
+
+This separation lets data contributors submit English-only PRs without blocking on translations, while translators work independently with automated staleness tracking. Whenever a translation is missing or empty, [`scripts/i18n.py`](../scripts/i18n.py) automatically falls back to the canonical English text in `data/` (and UI strings fall back to `locales/en/ui.json`). Empty canonical `notes` (`""`) and `null` `reward_details` / `restriction` fields remain empty or `null`.
+
+## Sharded Overlay Structure
+
+```text
+locales/
+  README.md
+  en/
+    ui.json                     # Canonical English UI labels and page copy
+  id/
+    ui.json                     # Indonesian UI labels and page copy
+    countries.json              # Localized country names, keyed by country_code
+    do-not-test.json            # Localized do-not-test summaries, keyed by entry id
+    self-hosted/
+      <country_code>.json       # Mirrors data/self-hosted/<country_code>.json, keyed by program id
+```
+
+Sharding `self-hosted/` by lowercase country code mirrors `data/self-hosted/` so translation PRs stay small, focused, and easy to review without merge conflicts.
+
+## Overlay Format & Schemas
+
+Each data overlay file has three top-level keys (`_meta`, `entries`, and `_hashes`), validated against its corresponding schema in [`schema/`](../schema/):
+
+- `locales/<lang>/self-hosted/<cc>.json` → `schema/locale-self-hosted.schema.json`
+- `locales/<lang>/countries.json` → `schema/locale-countries.schema.json`
+- `locales/<lang>/do-not-test.json` → `schema/locale-do-not-test.schema.json`
+- `locales/<lang>/ui.json` → `schema/locale-ui.schema.json`
+
+Example `locales/id/self-hosted/nl.json`:
+
+```json
+{
+  "_meta": {
+    "lang": "id",
+    "country_code": "NL"
+  },
+  "entries": {
+    "nl-example-city": {
+      "notes": "Konfirmasi dalam 5 hari kerja; jangka pengungkapan 90 hari.",
+      "reward_details": null,
+      "restriction": null
+    }
+  },
+  "_hashes": {
+    "nl-example-city": {
+      "notes": "a1b2c3d4"
+    }
+  }
+}
+```
+
+- In `self-hosted/<cc>.json`, each `entries[id]` object holds optional translated strings for `notes`, `reward_details`, and `restriction` (matching `restriction.description` in `data/`).
+- In `countries.json`, `entries[country_code]` maps each country code (e.g. `"NL"`) to its localized country name.
+- In `do-not-test.json`, `entries[id]` maps each do-not-test `id` to its localized summary.
+
+## Key Stability
+
+Overlays join to `data/` strictly by canonical key (`program.id`, `country_code`, or `do-not-test.id`):
+
+- Keep canonical IDs stable once published; renaming an ID orphans its translations across every locale.
+- If a program moves between country files in `data/self-hosted/` (for example, from `global.json` to `us.json`), run `python3 scripts/i18n_sync.py --lang <lang> --reconcile-moves` to move its translation and hashes to the new shard automatically.
+
+## Source Hash Tracking (`_hashes`)
+
+For every translated field, `_hashes` stores an 8-character SHA-256 prefix (`sha256[:8]`) computed from the whitespace- and CRLF-normalized canonical English string (`short_hash()` in `scripts/i18n.py`).
+
+- If the English text in `data/` is edited later, its current hash no longer matches `_hashes`, and `scripts/i18n_sync.py --check` flags that field as **stale**.
+- After updating the translation to match the new English text, run `scripts/i18n_sync.py --lang <lang> --update-hashes` so `_hashes` records the new source hash.
+
+## Translator Workflow (`scripts/i18n_sync.py`)
+
+`scripts/i18n_sync.py` uses only the Python 3 standard library.
+
+1. **Check translation status** (reports missing, stale, orphan, and same-as-English fields):
+   ```bash
+   python3 scripts/i18n_sync.py --lang id --check
+   ```
+2. **Extract untranslated or stale entries** to a worklist JSON for batch translation:
+   ```bash
+   python3 scripts/i18n_sync.py --lang id --extract /tmp/id-worklist.json
+   ```
+3. **Edit the overlay files** under `locales/id/` (only translate non-empty fields; avoid copying English verbatim unless it is a proper noun or technical term).
+4. **Refresh source hashes** after translating:
+   ```bash
+   python3 scripts/i18n_sync.py --lang id --update-hashes
+   ```
+5. **Reconcile shard moves or prune deleted entries** when needed:
+   ```bash
+   python3 scripts/i18n_sync.py --lang id --reconcile-moves
+   python3 scripts/i18n_sync.py --lang id --prune-orphans
+   ```
+6. **Generate a Markdown coverage table** (optional):
+   ```bash
+   python3 scripts/i18n_sync.py --lang id --coverage-md
+   ```
+7. **Validate before opening a PR**:
+   ```bash
+   python3 scripts/validate.py data
+   python3 scripts/i18n_sync.py --lang id --check
+   python3 scripts/build.py .
+   ```
+
+> [!NOTE]
+> Never commit hand-edited `README.md`, `README-id.md`, or `directory/` files in a PR — CI rebuilds and auto-commits generated Markdown outputs on merge to `main`.
+
+### Adding a New Locale
+
+Bootstrap the directory layout and starter files for a new language code (for example, `ja` or `de`):
+
+```bash
+python3 scripts/i18n_sync.py --init-locale <lang>
+```
+
+Then translate `locales/<lang>/ui.json`, `countries.json`, `do-not-test.json`, and `self-hosted/*.json`, update hashes, and open a PR.
+
+### CI Behavior
+
+In `.github/workflows/validate.yml`, CI runs:
+
+```bash
+python3 scripts/i18n_sync.py --lang id --check --github-summary
+```
+
+Missing, stale, and same-as-English entries emit GitHub Actions warnings/notices and exit `0` so English data PRs are never blocked. `--check` exits `1` only on structural errors (or when `--fail-on-orphan` is passed explicitly).

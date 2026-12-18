@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-akershus-fylkeskommune",
@@ -71,10 +68,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "County council reporting contact operated via FRID IKS. No testing permission or safe harbor is published.",
-      "id": "Kontak pelaporan fylkeskommune melalui FRID IKS. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "County council reporting contact operated via FRID IKS. No testing permission or safe harbor is published."
   },
   {
     "id": "no-akershus-universitetssykehus",
@@ -111,10 +105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists separate contacts for privacy, web vulnerabilities and other vulnerabilities via Sykehuspartner CERT. The linked responsible disclosure policy returned 404. No testing permission is published.",
-      "id": "security.txt mencantumkan kontak terpisah untuk privasi, kerentanan web dan kerentanan lain melalui CERT Sykehuspartner. Policy responsible disclosure tertaut mengembalikan 404. Tidak ada izin pengujian yang dipublikasikan."
-    }
+    "notes": "security.txt lists separate contacts for privacy, web vulnerabilities and other vulnerabilities via Sykehuspartner CERT. The linked responsible disclosure policy returned 404. No testing permission is published."
   },
   {
     "id": "no-andoya-space",
@@ -142,20 +133,14 @@
       "hall_of_fame"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No money or swag. A place in the Security Hall of Fame is offered.",
-      "id": "Tidak ada uang atau suvenir. Tempat di Security Hall of Fame ditawarkan."
-    },
+    "reward_details": "No money or swag. A place in the Security Hall of Fame is offered.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope is services on subdomains of andoyaspace.no, excluding third party hosted services. Check the official policy for out of scope issues and ground rules.",
-      "id": "Cakupannya layanan di subdomain andoyaspace.no, kecuali layanan pihak ketiga. Periksa policy resmi untuk isu di luar cakupan dan aturan dasar."
-    }
+    "notes": "Scope is services on subdomains of andoyaspace.no, excluding third party hosted services. Check the official policy for out of scope issues and ground rules."
   },
   {
     "id": "no-appfarm",
@@ -189,15 +174,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "Test appfarm.io and own sandbox environment only; customer solutions on appfarm.app are out of scope",
-      "id": "Uji hanya appfarm.io dan environment sandbox sendiri; solusi pelanggan di appfarm.app di luar scope"
+      "description": "Test appfarm.io and own sandbox environment only; customer solutions on appfarm.app are out of scope"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reward mentioned without amounts; AI tools allowed if findings are demonstrated with own accounts.",
-      "id": "Reward disebut tanpa nominal; alat AI boleh asal temuan dibuktikan dengan akun sendiri."
-    }
+    "notes": "Reward mentioned without amounts; AI tools allowed if findings are demonstrated with own accounts."
   },
   {
     "id": "no-arbeidstilsynet",
@@ -233,10 +214,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-askoy-kommune",
@@ -271,10 +249,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "no-avinor",
@@ -311,10 +286,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Information security page invites reports of breaches to the Avinor CSIRT. No testing permission or safe harbor is published.",
-      "id": "Halaman information security mengundang laporan pelanggaran ke CSIRT Avinor. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Information security page invites reports of breaches to the Avinor CSIRT. No testing permission or safe harbor is published."
   },
   {
     "id": "no-baerum-kommune",
@@ -350,10 +322,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The security.txt welcomes friendly bug reports and asks researchers to make contact in advance before using methods that can trigger warnings or denial of service. No safe-harbor statement is published.",
-      "id": "security.txt menyambut laporan bug yang baik dan meminta peneliti menghubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau denial of service. Tidak ada pernyataan safe harbor yang dipublikasikan."
-    }
+    "notes": "The security.txt welcomes friendly bug reports and asks researchers to make contact in advance before using methods that can trigger warnings or denial of service. No safe-harbor statement is published."
   },
   {
     "id": "no-bankid",
@@ -389,10 +358,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed security.txt with a responsible disclosure contact, PGP key and Hall of Fame. No testing permission or safe harbor is published.",
-      "id": "security.txt bertanda tangan dengan kontak responsible disclosure, kunci PGP dan Hall of Fame. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Signed security.txt with a responsible disclosure contact, PGP key and Hall of Fame. No testing permission or safe harbor is published."
   },
   {
     "id": "no-bare-bitcoin",
@@ -421,10 +387,7 @@
       "unknown"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "Financial rewards may be offered for reported and validated vulnerabilities, case by case.",
-      "id": "Reward finansial dapat ditawarkan untuk kerentanan yang dilaporkan dan tervalidasi, per kasus."
-    },
+    "reward_details": "Financial rewards may be offered for reported and validated vulnerabilities, case by case.",
     "languages": [
       "EN",
       "NO"
@@ -432,10 +395,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy covers domains under barebitcoin.no and bb.no, excluding third party hosted services. Social engineering is prohibited.",
-      "id": "Policy mencakup domain di bawah barebitcoin.no dan bb.no, kecuali layanan pihak ketiga. Social engineering dilarang."
-    }
+    "notes": "Policy covers domains under barebitcoin.no and bb.no, excluding third party hosted services. Social engineering is prohibited."
   },
   {
     "id": "no-barentswatch",
@@ -470,10 +430,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-berg-hansen",
@@ -509,10 +466,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-bergen-kommune",
@@ -548,10 +502,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. The official security.txt welcomes \"friendly bug reports\" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed",
-      "id": "Terbuka untuk peneliti internasional. Security.txt resmi menyambut \"friendly bug report\" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui"
-    }
+    "notes": "Open to international researchers. The official security.txt welcomes \"friendly bug reports\" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed"
   },
   {
     "id": "no-bertel-o-steen",
@@ -587,10 +538,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-bitfocus",
@@ -625,10 +573,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Support inbox listed in security.txt. Reporting contact only; no testing permission is stated.",
-      "id": "Inbox support tercantum di security.txt. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Support inbox listed in security.txt. Reporting contact only; no testing permission is stated."
   },
   {
     "id": "no-bn-bank",
@@ -663,10 +608,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-bouvet",
@@ -701,10 +643,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-bronnoysundregistrene",
@@ -742,10 +681,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-buskerud-fylkeskommune",
@@ -781,10 +717,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "County council reporting contact operated via FRID IKS. No testing permission or safe harbor is published.",
-      "id": "Kontak pelaporan fylkeskommune melalui FRID IKS. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "County council reporting contact operated via FRID IKS. No testing permission or safe harbor is published."
   },
   {
     "id": "no-buypass",
@@ -820,10 +753,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-coop-norge",
@@ -859,10 +789,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-datatilsynet",
@@ -897,10 +824,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-deichman",
@@ -936,10 +860,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-det-norske-teatret",
@@ -974,10 +895,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt links a Hall of Fame and PGP key. The linked security policy returned 404. No testing permission is published.",
-      "id": "security.txt menautkan Hall of Fame dan kunci PGP. Security policy tertaut mengembalikan 404. Tidak ada izin pengujian yang dipublikasikan."
-    }
+    "notes": "security.txt links a Hall of Fame and PGP key. The linked security policy returned 404. No testing permission is published."
   },
   {
     "id": "no-diakonhjemmet-sykehus",
@@ -1013,10 +931,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt contact via Norsk helsenett for the shared specialist health service web solution. No testing permission or safe harbor is published.",
-      "id": "Kontak security.txt melalui Norsk helsenett untuk solusi web bersama spesialisthelsetjenesten. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "security.txt contact via Norsk helsenett for the shared specialist health service web solution. No testing permission or safe harbor is published."
   },
   {
     "id": "no-digitaliseringsdirektoratet",
@@ -1047,10 +962,7 @@
       "thanks"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "Digitaliseringsdirektoratet does not offer rewards.",
-      "id": "Digitaliseringsdirektoratet tidak menawarkan reward."
-    },
+    "reward_details": "Digitaliseringsdirektoratet does not offer rewards.",
     "languages": [
       "NO",
       "EN"
@@ -1058,10 +970,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible Disclosure Policy with acknowledgments for reporters. Public discussion requires explicit permission after a fix.",
-      "id": "Responsible Disclosure Policy dengan acknowledgment untuk pelapor. Diskusi publik memerlukan izin eksplisit setelah perbaikan."
-    }
+    "notes": "Responsible Disclosure Policy with acknowledgments for reporters. Public discussion requires explicit permission after a fix."
   },
   {
     "id": "no-direktoratet-for-medisinske-produkter",
@@ -1097,10 +1006,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-dnb",
@@ -1136,10 +1042,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-domeneshop",
@@ -1176,10 +1079,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt Expires date is 2024-12-31, so the file is stale. No testing permission or safe harbor is published.",
-      "id": "Tanggal Expires security.txt adalah 2024-12-31 sehingga berkas sudah kedaluwarsa. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "security.txt Expires date is 2024-12-31, so the file is stale. No testing permission or safe harbor is published."
   },
   {
     "id": "no-dr-dropin",
@@ -1216,10 +1116,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-dsb",
@@ -1255,10 +1152,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing permission or safe harbor is published.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
     "id": "no-eidsiva",
@@ -1295,10 +1189,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shared abuse contact for Eidsiva and Elvia. The security.txt Expires date is 2026-01-19, so the file is stale. No testing permission or safe harbor is published.",
-      "id": "Kontak abuse bersama untuk Eidsiva dan Elvia. Tanggal Expires security.txt adalah 2026-01-19 sehingga berkas sudah kedaluwarsa. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Shared abuse contact for Eidsiva and Elvia. The security.txt Expires date is 2026-01-19, so the file is stale. No testing permission or safe harbor is published."
   },
   {
     "id": "no-eiendomsmegler-1",
@@ -1333,10 +1224,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt contact via SpareBank 1 group security. No testing permission or safe harbor is published.",
-      "id": "Kontak security.txt melalui keamanan grup SpareBank 1. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "security.txt contact via SpareBank 1 group security. No testing permission or safe harbor is published."
   },
   {
     "id": "no-elektroimportoren",
@@ -1371,10 +1259,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt asks for security incidents to be reported to the security officer by email or phone; no testing authorization is stated.",
-      "id": "Security.txt meminta insiden keamanan dilaporkan ke penanggung jawab keamanan lewat email atau telepon; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt asks for security incidents to be reported to the security officer by email or phone; no testing authorization is stated."
   },
   {
     "id": "no-eliteserien",
@@ -1410,10 +1295,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt with a Hall of Fame acknowledgments page. No testing permission or safe harbor is published.",
-      "id": "security.txt dengan halaman acknowledgment Hall of Fame. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "security.txt with a Hall of Fame acknowledgments page. No testing permission or safe harbor is published."
   },
   {
     "id": "no-enova",
@@ -1449,10 +1331,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact via security.txt (expired 2025-11-02); public acknowledgment is offered for higher severity reports. No testing authorization is stated.",
-      "id": "Kontak pelaporan melalui security.txt (kedaluwarsa 2025-11-02); pengakuan publik ditawarkan untuk laporan severity lebih tinggi. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact via security.txt (expired 2025-11-02); public acknowledgment is offered for higher severity reports. No testing authorization is stated."
   },
   {
     "id": "no-entur",
@@ -1489,10 +1368,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-fagforbundet",
@@ -1528,10 +1404,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-fargerike",
@@ -1566,10 +1439,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-fiken",
@@ -1605,10 +1475,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-fineart",
@@ -1643,10 +1510,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-fnsp",
@@ -1694,10 +1558,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shared security.txt reporting contact (security@nhn.no) for the specialist health service web platform across the listed health trust domains; no testing authorization is stated.",
-      "id": "Kontak pelaporan security.txt bersama (security@nhn.no) untuk platform web layanan kesehatan spesialis di domain-domain health trust yang terdaftar; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Shared security.txt reporting contact (security@nhn.no) for the specialist health service web platform across the listed health trust domains; no testing authorization is stated."
   },
   {
     "id": "no-forsvaret",
@@ -1733,10 +1594,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-forsvarshistorisk-museum",
@@ -1771,10 +1629,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-fremtind-forsikring",
@@ -1810,10 +1665,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-frende-forsikring",
@@ -1849,10 +1701,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-fretex",
@@ -1888,10 +1737,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-gjensidige",
@@ -1930,10 +1776,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-havforskningsinstituttet",
@@ -1970,10 +1813,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-help-forsikring",
@@ -2009,10 +1849,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-helse-sor-ost-rhf",
@@ -2048,10 +1885,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contacts for web page and other vulnerabilities; the linked responsible disclosure policy PDF returned 404 in the evidence. No testing authorization is stated.",
-      "id": "Kontak pelaporan security.txt untuk kerentanan halaman web dan kerentanan lain; PDF policy responsible disclosure yang ditautkan mengembalikan 404 dalam evidence. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contacts for web page and other vulnerabilities; the linked responsible disclosure policy PDF returned 404 in the evidence. No testing authorization is stated."
   },
   {
     "id": "no-ibexa",
@@ -2089,10 +1923,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Product security page and reporting contact only; no testing authorization is stated.",
-      "id": "Hanya halaman keamanan produk dan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Product security page and reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-ice",
@@ -2128,10 +1959,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-innlandet-fylkeskommune",
@@ -2167,10 +1995,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The security.txt is past its Expires date (2025-01-06). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.",
-      "id": "security.txt sudah melewati tanggal Expires (2025-01-06). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
-    }
+    "notes": "The security.txt is past its Expires date (2025-01-06). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service."
   },
   {
     "id": "no-itslearning",
@@ -2204,10 +2029,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "LMS web and mobile apps in scope; DoS, spam/social engineering and raw scanner reports excluded. Hall of Fame requires a new, exploitable, clearly explained first report. No participant limit.",
-      "id": "Aplikasi web dan mobile LMS masuk lingkup; DoS, spam/social engineering dan laporan scanner mentah dikecualikan. Hall of Fame mensyaratkan laporan pertama yang baru, dapat dieksploitasi, dan jelas. Tanpa batas peserta."
-    }
+    "notes": "LMS web and mobile apps in scope; DoS, spam/social engineering and raw scanner reports excluded. Hall of Fame requires a new, exploitable, clearly explained first report. No participant limit."
   },
   {
     "id": "no-justervesenet",
@@ -2242,10 +2064,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-kahoot",
@@ -2279,10 +2098,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Global learning platform. Only Kahoot-managed configurations are in scope; cloud-provider infrastructure excluded. PGP key published (security_public_key.txt). No participant limit.",
-      "id": "Platform pembelajaran global. Hanya konfigurasi yang dikelola Kahoot yang masuk lingkup; infrastruktur penyedia cloud dikecualikan. Kunci PGP tersedia (security_public_key.txt). Tanpa batas peserta."
-    }
+    "notes": "Global learning platform. Only Kahoot-managed configurations are in scope; cloud-provider infrastructure excluded. PGP key published (security_public_key.txt). No participant limit."
   },
   {
     "id": "no-kartverket",
@@ -2319,10 +2135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy encouraging good-faith vulnerability research on *.kartverket.no and *.geonorge.no, excluding third-party hosted services. No money or swag; Security Hall of Fame recognition.",
-      "id": "Kebijakan pengungkapan bertanggung jawab yang mendorong riset kerentanan dengan iktikad baik pada *.kartverket.no dan *.geonorge.no, tidak termasuk layanan pihak ketiga. Tanpa uang atau swag; pengakuan di Security Hall of Fame."
-    }
+    "notes": "Responsible disclosure policy encouraging good-faith vulnerability research on *.kartverket.no and *.geonorge.no, excluding third-party hosted services. No money or swag; Security Hall of Fame recognition."
   },
   {
     "id": "no-kid",
@@ -2359,10 +2172,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-klp",
@@ -2398,10 +2208,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-kode24",
@@ -2436,10 +2243,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated. The security.txt expiry date has passed while the site remains live.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Tanggal kedaluwarsa security.txt telah lewat sementara situs tetap aktif."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The security.txt expiry date has passed while the site remains live."
   },
   {
     "id": "no-komplett",
@@ -2479,10 +2283,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Komplett; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Komplett; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Komplett; no testing authorization stated."
   },
   {
     "id": "no-kondomeriet",
@@ -2519,10 +2320,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-kreftforeningen",
@@ -2558,10 +2356,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists post@kreftforeningen.no as the contact; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan post@kreftforeningen.no sebagai kontak; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists post@kreftforeningen.no as the contact; no testing authorization is stated."
   },
   {
     "category": "university",
@@ -2583,10 +2378,7 @@
       "EN"
     ],
     "name": "Kristiania University College",
-    "notes": {
-      "en": "Kristiania runs its own Responsible Disclosure Policy with a Security Hall of Fame; the policy says no money or swag is offered. It covers any service on kristiania.no except third-party hosted services. The published security.txt has an Expires date of 2024-08-31, so it is stale even though the policy page is live.",
-      "id": "Kristiania memiliki Responsible Disclosure Policy sendiri dengan Security Hall of Fame; kebijakan menyebut tidak ada uang atau suvenir yang diberikan. Cakupannya layanan di kristiania.no kecuali layanan pihak ketiga. security.txt yang dipublikasikan berisi Expires 2024-08-31 sehingga sudah kedaluwarsa walau halaman kebijakannya masih aktif."
-    },
+    "notes": "Kristiania runs its own Responsible Disclosure Policy with a Security Hall of Fame; the policy says no money or swag is offered. It covers any service on kristiania.no except third-party hosted services. The published security.txt has an Expires date of 2024-08-31, so it is stale even though the policy page is live.",
     "official_url": "https://www.kristiania.no/",
     "pgp_key_url": null,
     "policy_url": "https://www.kristiania.no/responsible-disclosure-policy/",
@@ -2636,10 +2428,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated. The service is operated by Riksantikvaren; the security.txt contact is the Miljødirektoratet CERT address and its expiry date has passed.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Layanan ini dioperasikan oleh Riksantikvaren; kontak security.txt adalah alamat CERT Miljødirektoratet dan tanggal kedaluwarsanya telah lewat."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The service is operated by Riksantikvaren; the security.txt contact is the Miljødirektoratet CERT address and its expiry date has passed."
   },
   {
     "id": "no-landbruksdirektoratet",
@@ -2674,10 +2463,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-lhl",
@@ -2712,10 +2498,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-mailia",
@@ -2759,10 +2542,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt on the Mailia domain lists post@corp.inbox.com for security contact; no testing authorization is stated.",
-      "id": "Security.txt di domain Mailia mencantumkan post@corp.inbox.com sebagai kontak keamanan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt on the Mailia domain lists post@corp.inbox.com for security contact; no testing authorization is stated."
   },
   {
     "id": "no-mattilsynet",
@@ -2797,10 +2577,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated. The security.txt expiry date has passed while the site remains live.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Tanggal kedaluwarsa security.txt telah lewat sementara situs tetap aktif."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The security.txt expiry date has passed while the site remains live."
   },
   {
     "id": "no-meteorologisk-institutt",
@@ -2836,10 +2613,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-mf-vitenskapelig-hoyskole",
@@ -2875,10 +2649,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-mnemonic",
@@ -2915,10 +2686,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-moller-mobility-group",
@@ -2955,10 +2723,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated. The same security.txt is published on mollerbil.no; its Policy and Acknowledgments fields point back to the security.txt itself.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Security.txt yang sama diterbitkan di mollerbil.no; field Policy dan Acknowledgments-nya mengarah kembali ke security.txt itu sendiri."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The same security.txt is published on mollerbil.no; its Policy and Acknowledgments fields point back to the security.txt itself."
   },
   {
     "id": "no-morrow-bank",
@@ -2996,10 +2761,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-nav",
@@ -3035,10 +2797,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-ndla",
@@ -3076,10 +2835,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-neat",
@@ -3113,10 +2869,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Acknowledgement target 2 days. 90-day disclosure window. Check the official policy for current scope and rules.",
-      "id": "Target konfirmasi 2 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Acknowledgement target 2 days. 90-day disclosure window. Check the official policy for current scope and rules."
   },
   {
     "id": "no-nina",
@@ -3152,10 +2905,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-nkom",
@@ -3191,10 +2941,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-norges-bank",
@@ -3229,10 +2976,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-norges-bank-investment-management",
@@ -3269,10 +3013,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy for *.nbim.no and *.generasjonsfondet.no inviting good-faith findings by email within scope; other Norges Bank entities are out of scope. No monetary rewards; contributors are recognised in a security hall of fame. No safe harbor statement was found in the evidence.",
-      "id": "Kebijakan pengungkapan bertanggung jawab untuk *.nbim.no dan *.generasjonsfondet.no yang mengundang temuan iktikad baik lewat email dalam cakupan; entitas Norges Bank lain di luar cakupan. Tanpa imbalan uang; kontributor diakui di security hall of fame. Tidak ada pernyataan safe harbor dalam evidence."
-    }
+    "notes": "Responsible disclosure policy for *.nbim.no and *.generasjonsfondet.no inviting good-faith findings by email within scope; other Norges Bank entities are out of scope. No monetary rewards; contributors are recognised in a security hall of fame. No safe harbor statement was found in the evidence."
   },
   {
     "id": "no-norid",
@@ -3308,10 +3049,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-norsar",
@@ -3348,10 +3086,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated. The jordskjelv.no earthquake service is operated by NORSAR.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Layanan gempa jordskjelv.no dioperasikan oleh NORSAR."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The jordskjelv.no earthquake service is operated by NORSAR."
   },
   {
     "id": "no-norsk-folkehjelp",
@@ -3386,10 +3121,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact via security.txt with a hall of fame; the linked policy page returned 404 in the evidence. No testing authorization is stated.",
-      "id": "Kontak pelaporan melalui security.txt dengan hall of fame; halaman policy yang ditautkan mengembalikan 404 dalam evidence. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact via security.txt with a hall of fame; the linked policy page returned 404 in the evidence. No testing authorization is stated."
   },
   {
     "id": "no-norsk-helsenett",
@@ -3428,10 +3160,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy values good-faith hackers, scopes *.helsenorge.no and *.nhn.no, and offers hall of fame recognition with no financial reward; no safe harbor statement is published.",
-      "id": "Policy disclosure kerentanan menghargai hacker beritikad baik, mencakup *.helsenorge.no dan *.nhn.no, serta menawarkan pengakuan hall of fame tanpa imbalan finansial; tidak ada pernyataan safe harbor yang dipublikasikan."
-    }
+    "notes": "Vulnerability disclosure policy values good-faith hackers, scopes *.helsenorge.no and *.nhn.no, and offers hall of fame recognition with no financial reward; no safe harbor statement is published."
   },
   {
     "id": "no-norsk-pasientskadeerstatning",
@@ -3466,10 +3195,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact via Norsk Helsenett published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan melalui Norsk Helsenett diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact via Norsk Helsenett published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-nrk",
@@ -3503,10 +3229,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Norwegian public broadcaster NRK. Listed in diodb as full safe harbor (unverified).",
-      "id": "Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
-    }
+    "notes": "Norwegian public broadcaster NRK. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "no-nsm-norcert",
@@ -3542,10 +3265,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "no-nte",
@@ -3581,10 +3301,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt invites reports of security issues by email. No testing authorization is stated.",
-      "id": "security.txt mengundang laporan masalah keamanan melalui email. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt invites reports of security issues by email. No testing authorization is stated."
   },
   {
     "id": "no-ntnu-norwegian-university-of-science-and-technology",
@@ -3619,10 +3336,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed file; Contact soc@ntnu.no; expires 2026-12-31. The NTNU SOC page describes monitoring and incident response, not an external VDP. Contact channel only.",
-      "id": "File ditandatangani; Kontak soc@ntnu.no; berlaku hingga 2026-12-31. Halaman NTNU SOC menjelaskan pemantauan dan respons insiden, bukan VDP eksternal. Hanya saluran kontak."
-    }
+    "notes": "Signed file; Contact soc@ntnu.no; expires 2026-12-31. The NTNU SOC page describes monitoring and incident response, not an external VDP. Contact channel only."
   },
   {
     "id": "no-nuug",
@@ -3658,10 +3372,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt, which expired on 2025-07-06. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt yang kedaluwarsa pada 2025-07-06. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt, which expired on 2025-07-06. No testing authorization is stated."
   },
   {
     "id": "no-nye-metoder",
@@ -3697,10 +3408,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact via Norsk Helsenett published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan melalui Norsk Helsenett diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact via Norsk Helsenett published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-obos",
@@ -3736,10 +3444,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-oslo",
@@ -3775,10 +3480,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public acknowledgment for higher severity (1 entry, Nov 2025)",
-      "id": "pengakuan publik severity tinggi (1 entri, Nov 2025)"
-    }
+    "notes": "public acknowledgment for higher severity (1 entry, Nov 2025)"
   },
   {
     "id": "no-oslo-bors",
@@ -3812,10 +3514,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Oslo Børs, the Norwegian stock exchange, publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Oslo Børs, bursa saham Norwegia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
+    "notes": "Oslo Børs, the Norwegian stock exchange, publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "no-oslo-universitetssykehus",
@@ -3852,10 +3551,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists Sykehuspartner CERT for vulnerabilities and Norsk Helsenett for web page vulnerabilities; the linked policy returned 404. No testing authorization is stated.",
-      "id": "security.txt mencantumkan CERT Sykehuspartner untuk kerentanan dan Norsk Helsenett untuk kerentanan halaman web; policy yang ditautkan mengembalikan 404. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists Sykehuspartner CERT for vulnerabilities and Norsk Helsenett for web page vulnerabilities; the linked policy returned 404. No testing authorization is stated."
   },
   {
     "id": "no-oslomet",
@@ -3883,10 +3579,7 @@
       "thanks"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No monetary rewards or compensation; valid reports may receive formal recognition, including public acknowledgment.",
-      "id": "Tidak ada imbalan uang atau kompensasi; laporan yang valid dapat menerima pengakuan formal, termasuk pengakuan publik."
-    },
+    "reward_details": "No monetary rewards or compensation; valid reports may receive formal recognition, including public acknowledgment.",
     "languages": [
       "EN",
       "NB",
@@ -3896,10 +3589,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CSIRT contact published in security.txt with recognition for responsibly disclosed valid vulnerabilities. No testing authorization is stated.",
-      "id": "Kontak CSIRT diterbitkan di security.txt dengan pengakuan untuk kerentanan valid yang dilaporkan secara bertanggung jawab. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "CSIRT contact published in security.txt with recognition for responsibly disclosed valid vulnerabilities. No testing authorization is stated."
   },
   {
     "id": "no-ostfold-fylkeskommune",
@@ -3935,10 +3625,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact via FRID IKS published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan melalui FRID IKS diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact via FRID IKS published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-politiet",
@@ -3975,10 +3662,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-porsgrunn-kommune",
@@ -4014,10 +3698,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The security.txt is past its Expires date (2025-12-31). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.",
-      "id": "security.txt sudah melewati tanggal Expires (2025-12-31). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
-    }
+    "notes": "The security.txt is past its Expires date (2025-12-31). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service."
   },
   {
     "id": "no-posten-bring",
@@ -4054,10 +3735,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-poweroffice",
@@ -4093,10 +3771,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-prisjakt",
@@ -4131,10 +3806,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-promon",
@@ -4171,10 +3843,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Promon provides runtime app protection and supports good faith security research under its disclosure policy.",
-      "id": "Promon menyediakan perlindungan aplikasi runtime dan mendukung riset keamanan good faith menurut kebijakan pengungkapannya."
-    }
+    "notes": "Promon provides runtime app protection and supports good faith security research under its disclosure policy."
   },
   {
     "id": "no-qbee",
@@ -4210,10 +3879,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Comprehensive VDP offering explicit safe harbor, advisory credits, swag, recommendation letters, and CVE IDs.",
-      "id": "VDP komprehensif yang menawarkan safe harbor eksplisit, kredit penasihat, swag, surat rekomendasi, dan ID CVE."
-    }
+    "notes": "Comprehensive VDP offering explicit safe harbor, advisory credits, swag, recommendation letters, and CVE IDs."
   },
   {
     "id": "no-riksantikvaren",
@@ -4251,10 +3917,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact via the Norwegian Environment Agency CERT published in security.txt, which expired on 2025-12-31. No testing authorization is stated.",
-      "id": "Kontak keamanan melalui CERT Miljødirektoratet diterbitkan di security.txt yang kedaluwarsa pada 2025-12-31. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact via the Norwegian Environment Agency CERT published in security.txt, which expired on 2025-12-31. No testing authorization is stated."
   },
   {
     "id": "no-riksteatret",
@@ -4289,10 +3952,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Dedicated security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan khusus diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Dedicated security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-ruter",
@@ -4329,10 +3989,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-schibsted",
@@ -4370,10 +4027,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Group security contact for Schibsted media brands including Stavanger Aftenblad, Aftenposten and Bergens Tidende. The linked policy is an internal security policy. No testing permission or safe harbor is published.",
-      "id": "Kontak keamanan grup untuk brand media Schibsted termasuk Stavanger Aftenblad, Aftenposten dan Bergens Tidende. Policy tertaut adalah policy keamanan internal. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "Group security contact for Schibsted media brands including Stavanger Aftenblad, Aftenposten and Bergens Tidende. The linked policy is an internal security policy. No testing permission or safe harbor is published."
   },
   {
     "id": "no-secure-practice",
@@ -4407,10 +4061,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Report security issues by email.",
-      "id": "Laporkan isu keamanan melalui email."
-    }
+    "notes": "Report security issues by email."
   },
   {
     "id": "no-sikt",
@@ -4449,10 +4100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security policy welcomes responsible disclosure for systems owned or operated by Sikt, with explicit safe harbor, no financial rewards, and Hall of Fame recognition.",
-      "id": "Kebijakan keamanan menyambut responsible disclosure untuk sistem milik atau yang dioperasikan Sikt, dengan safe harbor eksplisit, tanpa reward finansial, dan pengakuan Hall of Fame."
-    }
+    "notes": "Security policy welcomes responsible disclosure for systems owned or operated by Sikt, with explicit safe harbor, no financial rewards, and Hall of Fame recognition."
   },
   {
     "id": "no-sivilrettsforvaltningen",
@@ -4488,10 +4136,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-skatteetaten",
@@ -4527,10 +4172,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-sorlandet-sykehus-hf",
@@ -4567,10 +4209,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
     "id": "no-sparebanken-more",
@@ -4606,10 +4245,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-sparebanken-norge",
@@ -4646,10 +4282,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-statens-vegvesen",
@@ -4684,10 +4317,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-statistisk-sentralbyra",
@@ -4723,10 +4353,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "no-statkraft",
@@ -4761,10 +4388,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive incident reporting channel via security.txt pointing to the Statkraft IRT page; no testing authorization stated.",
-      "id": "Saluran laporan insiden pasif melalui security.txt yang menunjuk ke halaman IRT Statkraft; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive incident reporting channel via security.txt pointing to the Statkraft IRT page; no testing authorization stated."
   },
   {
     "id": "no-statnett",
@@ -4800,10 +4424,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-statsforvalteren",
@@ -4840,10 +4461,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt welcomes friendly bug reports and asks for contact in advance before methods that can trigger warnings or denial of service; no general testing authorization is stated.",
-      "id": "Security.txt menyambut laporan bug yang baik dan meminta kontak terlebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service; tidak ada izin pengujian umum yang dinyatakan."
-    }
+    "notes": "Security.txt welcomes friendly bug reports and asks for contact in advance before methods that can trigger warnings or denial of service; no general testing authorization is stated."
   },
   {
     "id": "no-stavanger-kommune",
@@ -4878,10 +4496,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "the security.txt contents (collected 2026-10-23) welcome \"friendly bug reports\" with public acknowledgment for high-severity findings, but the file expired 2024-01-01; ask first and check whether it has been renewed",
-      "id": "isi security.txt (dikoleksi 2026-10-23) menyambut \"friendly bug report\" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui"
-    }
+    "notes": "the security.txt contents (collected 2026-10-23) welcome \"friendly bug reports\" with public acknowledgment for high-severity findings, but the file expired 2024-01-01; ask first and check whether it has been renewed"
   },
   {
     "id": "no-store-norske-leksikon",
@@ -4916,10 +4531,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt points to the editorial contact page as the contact channel; no testing authorization is stated.",
-      "id": "Security.txt mengarah ke halaman kontak redaksi sebagai kanal kontak; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt points to the editorial contact page as the contact channel; no testing authorization is stated."
   },
   {
     "id": "no-stortinget",
@@ -4955,10 +4567,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-strim",
@@ -4993,10 +4602,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt to the RiksTV security contact; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt ke kontak keamanan RiksTV; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt to the RiksTV security contact; no testing authorization stated."
   },
   {
     "id": "no-sunnaas-sykehus-hf",
@@ -5033,10 +4639,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
     "id": "no-sykehuset-i-vestfold",
@@ -5072,10 +4675,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists Sykehuspartner CERT for vulnerabilities and Norsk Helsenett for web page vulnerabilities; the linked policy returned 404. No testing authorization is stated.",
-      "id": "security.txt mencantumkan CERT Sykehuspartner untuk kerentanan dan Norsk Helsenett untuk kerentanan halaman web; policy yang ditautkan mengembalikan 404. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists Sykehuspartner CERT for vulnerabilities and Norsk Helsenett for web page vulnerabilities; the linked policy returned 404. No testing authorization is stated."
   },
   {
     "id": "no-sykehuset-innlandet-hf",
@@ -5112,10 +4712,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
     "id": "no-sykehuset-ostfold-hf",
@@ -5152,10 +4749,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
     "id": "no-sykehuset-telemark-hf",
@@ -5192,10 +4786,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
     "id": "no-sysselmesteren-pa-svalbard",
@@ -5231,15 +4822,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Contact in advance before using methods that can trigger warnings or cause denial of service",
-      "id": "Hubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau menyebabkan denial of service"
+      "description": "Contact in advance before using methods that can trigger warnings or cause denial of service"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive reporting channel: friendly bug reports are welcome via security.txt, with advance contact required for methods that can trigger warnings or denial of service; no general testing authorization stated. sysselmannen.no is the former name domain for the same office.",
-      "id": "Saluran laporan pasif: laporan bug yang bersahabat diterima melalui security.txt, dengan kontak terlebih dahulu wajib untuk metode yang dapat memicu peringatan atau denial of service; tidak ada izin pengujian umum yang dinyatakan. sysselmannen.no adalah domain nama lama untuk kantor yang sama."
-    }
+    "notes": "Passive reporting channel: friendly bug reports are welcome via security.txt, with advance contact required for methods that can trigger warnings or denial of service; no general testing authorization stated. sysselmannen.no is the former name domain for the same office."
   },
   {
     "id": "no-tekna",
@@ -5274,10 +4861,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-telemark-fylkeskommune",
@@ -5312,15 +4896,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Contact in advance before using methods that can trigger warnings or cause denial of service.",
-      "id": "Hubungi terlebih dahulu sebelum memakai metode yang dapat memicu peringatan atau menyebabkan denial of service."
+      "description": "Contact in advance before using methods that can trigger warnings or cause denial of service."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt welcomes friendly bug reports and public acknowledgement for higher severity reports, asking reporters to contact in advance before methods that can trigger warnings or denial of service.",
-      "id": "Security.txt menyambut laporan bug yang bersahabat dan pengakuan publik untuk laporan severity tinggi, meminta pelapor menghubungi terlebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
-    }
+    "notes": "Security.txt welcomes friendly bug reports and public acknowledgement for higher severity reports, asking reporters to contact in advance before methods that can trigger warnings or denial of service."
   },
   {
     "id": "no-telenor-norge",
@@ -5357,10 +4937,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-thon-gruppen",
@@ -5395,10 +4972,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-thon-hotels",
@@ -5433,15 +5007,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Contact in advance before using methods that can trigger warnings or cause denial of service",
-      "id": "Hubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau menyebabkan denial of service"
+      "description": "Contact in advance before using methods that can trigger warnings or cause denial of service"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive reporting channel: friendly bug reports are welcome via security.txt, with advance contact required for methods that can trigger warnings or denial of service; no general testing authorization stated.",
-      "id": "Saluran laporan pasif: laporan bug yang bersahabat diterima melalui security.txt, dengan kontak terlebih dahulu wajib untuk metode yang dapat memicu peringatan atau denial of service; tidak ada izin pengujian umum yang dinyatakan."
-    }
+    "notes": "Passive reporting channel: friendly bug reports are welcome via security.txt, with advance contact required for methods that can trigger warnings or denial of service; no general testing authorization stated."
   },
   {
     "id": "no-tolletaten",
@@ -5476,10 +5046,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-tv-2-norway",
@@ -5514,10 +5081,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Check the official policy for current scope and rules."
   },
   {
     "id": "no-universitetet-i-innlandet",
@@ -5553,10 +5117,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "no-university-of-bergen",
@@ -5591,10 +5152,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "permission first",
-      "id": "izin dulu"
-    }
+    "notes": "permission first"
   },
   {
     "id": "no-university-of-oslo",
@@ -5630,10 +5188,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "appreciation letter and/or HoF; PoC required",
-      "id": "surat apresiasi dan/atau HoF; PoC wajib"
-    }
+    "notes": "appreciation letter and/or HoF; PoC required"
   },
   {
     "id": "no-utlendingsdirektoratet",
@@ -5669,10 +5224,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-valgdirektoratet",
@@ -5708,10 +5260,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-vestfold-fylkeskommune",
@@ -5746,15 +5295,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Contact in advance before using methods that can trigger warnings or cause denial of service.",
-      "id": "Hubungi terlebih dahulu sebelum memakai metode yang dapat memicu peringatan atau menyebabkan denial of service."
+      "description": "Contact in advance before using methods that can trigger warnings or cause denial of service."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt welcomes friendly bug reports and public acknowledgement for higher severity reports, asking reporters to contact in advance before methods that can trigger warnings or denial of service.",
-      "id": "Security.txt menyambut laporan bug yang bersahabat dan pengakuan publik untuk laporan severity tinggi, meminta pelapor menghubungi terlebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
-    }
+    "notes": "Security.txt welcomes friendly bug reports and public acknowledgement for higher severity reports, asking reporters to contact in advance before methods that can trigger warnings or denial of service."
   },
   {
     "id": "no-vestland-fylkeskommune",
@@ -5790,10 +5335,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The security.txt is past its Expires date (2025-12-13). The linked policy page is a contact channel only and asks for advance contact before methods that can cause denial of service; no safe-harbor statement is published.",
-      "id": "security.txt sudah melewati tanggal Expires (2025-12-13). Halaman kebijakan yang tertaut hanya merupakan saluran kontak dan meminta kontak lebih dahulu sebelum metode yang dapat menyebabkan denial of service; tidak ada pernyataan safe harbor yang dipublikasikan."
-    }
+    "notes": "The security.txt is past its Expires date (2025-12-13). The linked policy page is a contact channel only and asks for advance contact before methods that can cause denial of service; no safe-harbor statement is published."
   },
   {
     "id": "no-vestre-viken-hf",
@@ -5830,10 +5372,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
     "id": "no-veterinaerinstituttet",
@@ -5869,10 +5408,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "no-vipps-as",
@@ -5909,10 +5445,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vipps AS is a Norwegian payment app company with a responsible disclosure policy, hall of fame and PGP key. Listed in diodb as full safe harbor (unverified).",
-      "id": "Vipps AS adalah perusahaan aplikasi pembayaran Norwegia dengan kebijakan responsible disclosure, hall of fame, dan kunci PGP."
-    }
+    "notes": "Vipps AS is a Norwegian payment app company with a responsible disclosure policy, hall of fame and PGP key. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "no-vipps-mobilepay",
@@ -5949,10 +5482,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The Danish MobilePay domain publishes a security.txt listing responsible-disclosure@vippsmobilepay.com as the security contact for Vipps MobilePay. It does not state permission to test.",
-      "id": "Domain MobilePay Denmark menerbitkan security.txt yang mencantumkan responsible-disclosure@vippsmobilepay.com sebagai kontak keamanan Vipps MobilePay. File tersebut tidak menyatakan izin pengujian."
-    }
+    "notes": "The Danish MobilePay domain publishes a security.txt listing responsible-disclosure@vippsmobilepay.com as the security contact for Vipps MobilePay. It does not state permission to test."
   },
   {
     "id": "no-voss-herad",
@@ -5987,10 +5517,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The linked policy page is a short contact policy that welcomes bug reports and asks for advance contact before methods that can trigger warnings or denial of service. No testing scope or safe-harbor statement is published.",
-      "id": "Halaman kebijakan yang tertaut adalah kebijakan kontak singkat yang menyambut laporan bug dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service. Tidak ada cakupan pengujian atau pernyataan safe harbor yang dipublikasikan."
-    }
+    "notes": "The linked policy page is a short contact policy that welcomes bug reports and asks for advance contact before methods that can trigger warnings or denial of service. No testing scope or safe-harbor statement is published."
   },
   {
     "id": "no-vy",
@@ -6029,9 +5556,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "In scope: vy.no, vy.se, vylabs.io, digitalekanaler.vydev.io and the Vy app. The policy asks for at least 120 days before public disclosure.",
-      "id": "Dalam cakupan: vy.no, vy.se, vylabs.io, digitalekanaler.vydev.io dan aplikasi Vy. Kebijakan meminta setidaknya 120 hari sebelum pengungkapan publik."
-    }
+    "notes": "In scope: vy.no, vy.se, vylabs.io, digitalekanaler.vydev.io and the Vy app. The policy asks for at least 120 days before public disclosure."
   }
 ]

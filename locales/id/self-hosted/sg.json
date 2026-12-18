@@ -1,0 +1,121 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SG"
+  },
+  "entries": {
+    "sg-aztech": {
+      "notes": "Grup elektronik Singapura yang berkantor pusat di Singapura dengan halaman pengungkapan kerentanan Kyla Connect."
+    },
+    "sg-changi-airport-group": {
+      "notes": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi; tanpa jaminan respons; hanya kanal pelaporan pasif."
+    },
+    "sg-csa-singcert-responsible-vulnerability-disclosure": {
+      "notes": "Kanal koordinasi CSIRT nasional Singapura. SingCERT mengonfirmasi laporan dalam 5 hari kerja dan dapat memberikan ID CVE. Kebijakan ini tidak memberi imbalan dan menyatakan tidak memberikan perlindungan dari tanggung jawab hukum.",
+      "restriction": "Laporkan lebih dulu ke pemilik sistem; SingCERT hanya berkoordinasi bila pemilik tidak dapat dihubungi. Bila memungkinkan, minta izin pemilik sebelum melakukan pengujian."
+    },
+    "sg-dbs-bank": {
+      "notes": "DBS adalah bank yang berbasis di Singapura dan menjalankan program pengungkapan kerentanan khusus."
+    },
+    "sg-getblock": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "sg-ghost": {
+      "notes": "Kebijakan keamanan sumber terbuka dengan kredit untuk commit keamanan."
+    },
+    "sg-imda-csvr": {
+      "notes": "IMDA mengoordinasikan laporan kerentanan pada aplikasi dan jaringan publik milik penyedia layanan telekomunikasi, penyiaran, media cetak dan pos di Singapura. Laporan dikirim via email ke ISG_CERT@imda.gov.sg dengan awalan subjek [CSVR], opsional terenkripsi PGP dengan kunci di halaman. IMDA menyatakan tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata atau pidana."
+    },
+    "sg-m1-vulnerability-disclosure-policy": {
+      "notes": "Formulir pengungkapan yang dihosting sendiri di situs M1. Kebijakan secara tegas tidak mengizinkan tindakan yang melanggar hukum yang berlaku, dan tidak menawarkan imbalan maupun pengakuan."
+    },
+    "sg-mpa-oceans-x": {
+      "notes": "Halaman Report Vulnerability layanan data maritim OCEANS-X milik MPA. Halaman berterima kasih atas pengungkapan bertanggung jawab dan meminta kerentanan dikirim via email ke OCEANS-X@mpa.gov.sg. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
+    },
+    "sg-ntuc-enterprise": {
+      "notes": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice."
+    },
+    "sg-ocbc-vulnerability-disclosure-policy": {
+      "notes": "Terbuka untuk publik melalui formulir. Laporan dikirim tanpa mengharapkan imbalan, dan OCBC memperoleh hak atas laporan tersebut. Formulir dihosting di portal VDP bertenaga YesWeHack pada domain milik OCBC sendiri."
+    },
+    "sg-opensource-pte-ltd": {
+      "notes": "Kebijakan pengungkapan kerentanan untuk sistem yang dioperasikan Opensource Pte Ltd, dengan kredit yang ditawarkan dan tanpa bug bounty berbayar."
+    },
+    "sg-payboy": {
+      "notes": "Payboy adalah perusahaan perangkat lunak HR asal Singapura dengan halaman keamanan; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "sg-redstorm": {
+      "notes": "Perusahaan keamanan siber asal Indonesia dengan portal program peneliti dan bug bounty. Penyelenggara: Redstorm Information Security Pte. Ltd. (HQ Singapura, operasi Jakarta). Program mencakup platform web RedStorm sendiri; imbalan P1 IDR 2.000.000 sampai P5 poin menurut halaman program terindeks (pembacaan langsung menunggu bot-wall)."
+    },
+    "sg-singapore-govtech-vdp": {
+      "notes": "⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak."
+    },
+    "sg-trust-bank-vulnerability-disclosure-policy": {
+      "notes": "VDP bank digital. Pengujian terbatas pada akun dan layanan milik Anda sendiri, dan kebijakan menyatakan Trust Bank tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata maupun pidana serta tidak memberi imbalan."
+    },
+    "sg-uob-vulnerability-disclosure-programme": {
+      "notes": "VDP tingkat grup yang terbuka bagi nasabah, peneliti, dan mitra. Kebijakan melarang eksploitasi dan pengungkapan publik serta tidak menawarkan imbalan. Formulir laporan berjalan di portal VDP bertenaga YesWeHack pada domain milik UOB sendiri."
+    },
+    "sg-zinc": {
+      "notes": "scanner otomatis dilarang; akun sendiri saja"
+    }
+  },
+  "_hashes": {
+    "sg-aztech": {
+      "notes": "800c82d9"
+    },
+    "sg-changi-airport-group": {
+      "notes": "4eab7ec7"
+    },
+    "sg-csa-singcert-responsible-vulnerability-disclosure": {
+      "notes": "4addd89f",
+      "restriction": "590a5641"
+    },
+    "sg-dbs-bank": {
+      "notes": "8b4673c5"
+    },
+    "sg-getblock": {
+      "notes": "976a4329"
+    },
+    "sg-ghost": {
+      "notes": "ea20a39e"
+    },
+    "sg-imda-csvr": {
+      "notes": "b497a998"
+    },
+    "sg-m1-vulnerability-disclosure-policy": {
+      "notes": "57b23bd4"
+    },
+    "sg-mpa-oceans-x": {
+      "notes": "1be008e1"
+    },
+    "sg-ntuc-enterprise": {
+      "notes": "3c5c4de5"
+    },
+    "sg-ocbc-vulnerability-disclosure-policy": {
+      "notes": "fe2ecae7"
+    },
+    "sg-opensource-pte-ltd": {
+      "notes": "f2fe7783"
+    },
+    "sg-payboy": {
+      "notes": "64236820"
+    },
+    "sg-redstorm": {
+      "notes": "3b7d6960"
+    },
+    "sg-singapore-govtech-vdp": {
+      "notes": "1deb664c"
+    },
+    "sg-trust-bank-vulnerability-disclosure-policy": {
+      "notes": "feff2f9f"
+    },
+    "sg-uob-vulnerability-disclosure-programme": {
+      "notes": "d48d5c6c"
+    },
+    "sg-zinc": {
+      "notes": "3f515fec"
+    }
+  }
+}

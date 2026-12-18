@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Strict schema, enum, duplicate, URL, and EN/ID completeness validator."""
+"""Strict schema, enum, duplicate, URL, canonical EN, and locale overlay validator."""
+from __future__ import annotations
+
 import json
 import pathlib
 import re
@@ -7,12 +9,12 @@ import sys
 from collections import Counter
 
 # The validator is normally run as `python3 scripts/validate.py`, which puts
-# scripts/ on sys.path. Add it explicitly so `from platforms import ...` works
-# from any working directory.
+# scripts/ on sys.path. Add it explicitly so local imports work from any cwd.
 _SCRIPTS_DIR = str(pathlib.Path(__file__).resolve().parent)
 if _SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, _SCRIPTS_DIR)
 
+import i18n  # noqa: E402
 from platforms import PLATFORM_DOMAINS, host_of_url, is_platform_host  # noqa: E402
 
 _SCHEMA_PATH = pathlib.Path(__file__).resolve().parent.parent / "schema" / "self-hosted.schema.json"
@@ -51,6 +53,14 @@ URL_RE = re.compile(r"^https?://[^\s]+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID_RE = re.compile(r"^[a-z0-9-]+$")
 LANG_RE = re.compile(r"^([A-Z]{2,3}|unknown)$")
+CC_RE = re.compile(r"^([A-Z]{2}|GLOBAL)$")
+HASH_RE = re.compile(r"^[0-9a-f]{8}$")
+
+_OVERLAY_TOP_KEYS = frozenset({"_meta", "entries", "_hashes"})
+_META_KEYS_BASE = frozenset({"lang", "schema_version", "generated_at", "updated_at"})
+_META_KEYS_SH = _META_KEYS_BASE | {"country_code"}
+_META_KEYS_UI = _META_KEYS_BASE | {"native_name", "english_name"}
+_VALID_SH_LOCALE_FIELDS = frozenset(i18n.SELF_HOSTED_FIELDS)
 
 
 def has_dash_abuse(obj) -> bool:
@@ -58,6 +68,7 @@ def has_dash_abuse(obj) -> bool:
 
 
 def validate_all(data_dir: pathlib.Path) -> list[str]:
+    data_dir = pathlib.Path(data_dir)
     errors: list[str] = []
     programs = []
     for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
@@ -72,10 +83,19 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
     if has_dash_abuse(programs) or has_dash_abuse(countries) or has_dash_abuse(dnt):
         errors.append("Found forbidden em-dash character (—) in data/*.json")
 
-    country_codes = {c["country_code"] for c in countries}
+    country_codes = set()
     for idx, c in enumerate(countries):
-        if not re.match(r"^([A-Z]{2}|GLOBAL)$", c.get("country_code", "")):
-            errors.append(f"countries[{idx}]: invalid country_code {c.get('country_code')}")
+        cc = c.get("country_code", "")
+        if not CC_RE.match(cc):
+            errors.append(f"countries[{idx}]: invalid country_code {cc!r}")
+        else:
+            country_codes.add(cc)
+        if not isinstance(c.get("slug"), str) or not c["slug"].strip():
+            errors.append(f"countries[{cc or idx}]: missing slug")
+        if not isinstance(c.get("name"), str) or not c["name"].strip():
+            errors.append(f"countries[{cc or idx}]: missing canonical name")
+        if "name_en" in c or "name_id" in c:
+            errors.append(f"countries[{cc or idx}]: legacy name_en/name_id not allowed in canonical data/countries.json")
 
     seen_ids = set()
     seen_urls = set()
@@ -174,17 +194,24 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
             errors.append(f"programs[{pid}]: invalid recognition {p.get('recognition')}")
         if p.get("reward") not in VALID_REWARD:
             errors.append(f"programs[{pid}]: invalid reward {p.get('reward')}")
+        if "reward_details" in p and p["reward_details"] is not None and not isinstance(p["reward_details"], str):
+            errors.append(f"programs[{pid}]: reward_details must be a string or null")
         if not p.get("languages") or not all(LANG_RE.match(l) for l in p["languages"]):
             errors.append(f"programs[{pid}]: invalid languages {p.get('languages')}")
         restr = p.get("restriction")
         if restr is not None:
-            if restr.get("type") not in VALID_RESTRICTION or not restr.get("en") or not restr.get("id"):
+            if (
+                not isinstance(restr, dict)
+                or restr.get("type") not in VALID_RESTRICTION
+                or not isinstance(restr.get("description"), str)
+                or not restr["description"].strip()
+                or bool(set(restr.keys()) - {"type", "description"})
+            ):
                 errors.append(f"programs[{pid}]: invalid restriction")
         if p.get("source") not in VALID_SOURCES:
             errors.append(f"programs[{pid}]: invalid source {p.get('source')}")
-        notes = p.get("notes", {})
-        if not isinstance(notes.get("en"), str) or not isinstance(notes.get("id"), str):
-            errors.append(f"programs[{pid}]: notes must have en and id strings")
+        if not isinstance(p.get("notes"), str):
+            errors.append(f"programs[{pid}]: notes must be a canonical English string")
         if p.get("featured_beginner"):
             if p.get("safe_harbor") != "explicit":
                 errors.append(f"programs[{pid}]: featured_beginner must have explicit safe_harbor")
@@ -201,15 +228,330 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
             errors.append(f"do-not-test[{did}]: invalid source_url")
         if not DATE_RE.match(d.get("last_checked", "")):
             errors.append(f"do-not-test[{did}]: invalid last_checked")
-        if not d.get("summary_en") or not d.get("summary_id"):
-            errors.append(f"do-not-test[{did}]: missing en/id summary")
+        if not isinstance(d.get("summary"), str) or not d["summary"].strip():
+            errors.append(f"do-not-test[{did}]: missing canonical summary")
+        if "summary_en" in d or "summary_id" in d:
+            errors.append(f"do-not-test[{did}]: legacy summary_en/summary_id not allowed in canonical data/do-not-test.json")
+
+    return errors
+
+
+def _validate_meta(
+    meta: object,
+    expected_lang: str,
+    rel: str,
+    *,
+    allowed_keys: frozenset[str],
+    expected_cc: str | None = None,
+) -> list[str]:
+    errs: list[str] = []
+    if not isinstance(meta, dict):
+        return [f"{rel}: _meta must be an object"]
+    extra = set(meta.keys()) - allowed_keys
+    if extra:
+        errs.append(f"{rel}: _meta has unknown key(s) {sorted(extra)}")
+    if meta.get("lang") != expected_lang:
+        errs.append(f"{rel}: _meta.lang {meta.get('lang')!r} != expected {expected_lang!r}")
+    if meta.get("schema_version") != i18n.LOCALE_SCHEMA_VERSION:
+        errs.append(
+            f"{rel}: _meta.schema_version {meta.get('schema_version')!r} != {i18n.LOCALE_SCHEMA_VERSION!r}"
+        )
+    if expected_cc is not None and "country_code" in meta and meta.get("country_code") != expected_cc:
+        errs.append(f"{rel}: _meta.country_code {meta.get('country_code')!r} != shard {expected_cc!r}")
+    return errs
+
+
+def _validate_ui_tree(node: object, rel: str, prefix: str = "") -> tuple[list[str], dict[str, str]]:
+    """Validate ui.json node recursively and return (errors, {dot_path: 'str'|'dict'})."""
+    errs: list[str] = []
+    shape: dict[str, str] = {}
+    if not isinstance(node, dict):
+        return [f"{rel}: {prefix or 'root'} must be an object"], shape
+    for k, v in node.items():
+        if prefix == "" and k == "_meta":
+            continue
+        path = f"{prefix}.{k}" if prefix else k
+        if isinstance(v, str):
+            shape[path] = "str"
+            if v.strip() == "":
+                errs.append(f"{rel}: empty UI string at {path!r}")
+        elif isinstance(v, dict):
+            shape[path] = "dict"
+            sub_errs, sub_shape = _validate_ui_tree(v, rel, path)
+            errs.extend(sub_errs)
+            shape.update(sub_shape)
+        else:
+            errs.append(f"{rel}: UI value at {path!r} must be a string or object, got {type(v).__name__}")
+    return errs, shape
+
+
+def _canonical_field_present(prog: dict, field_name: str) -> bool:
+    if field_name == "notes":
+        val = prog.get("notes")
+        return isinstance(val, str) and val.strip() != ""
+    if field_name == "reward_details":
+        val = prog.get("reward_details")
+        return isinstance(val, str) and val.strip() != ""
+    if field_name == "restriction":
+        val = prog.get("restriction")
+        return isinstance(val, dict) and isinstance(val.get("description"), str) and val["description"].strip() != ""
+    return False
+
+
+def validate_locales(root: pathlib.Path) -> list[str]:
+    """Validate all locales/<lang>/ files against canonical data/ and locales/en/ui.json.
+
+    Structural errors, invalid _meta, shard country_code misalignment, empty
+    string values, orphan IDs/fields, forbidden em-dashes, and ui.json key
+    parity mismatches fail validation. Missing, stale, or same-as-en
+    translations are NOT errors here (handled by scripts/i18n_sync.py --check).
+    """
+    root = pathlib.Path(root)
+    locales_dir = root / "locales"
+    if not locales_dir.is_dir():
+        return []
+
+    data_dir = root / "data"
+    errors: list[str] = []
+
+    countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
+    country_codes = {c["country_code"] for c in countries if isinstance(c.get("country_code"), str)}
+
+    dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
+    dnt_ids = {d["id"] for d in dnt if isinstance(d.get("id"), str)}
+
+    programs_by_cc: dict[str, dict[str, dict]] = {}
+    program_cc_by_id: dict[str, str] = {}
+    for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
+        cc = pfile.stem.upper()
+        items = json.loads(pfile.read_text(encoding="utf-8"))
+        cc_map: dict[str, dict] = {}
+        for item in items:
+            pid = item.get("id")
+            if isinstance(pid, str):
+                cc_map[pid] = item
+                program_cc_by_id[pid] = cc
+        programs_by_cc[cc] = cc_map
+
+    # Load base EN ui.json shape for key parity comparison across non-base locales.
+    en_ui_shape: dict[str, str] | None = None
+    en_ui_path = locales_dir / i18n.BASE_LANG / "ui.json"
+    if en_ui_path.is_file():
+        try:
+            en_ui_doc = json.loads(en_ui_path.read_text(encoding="utf-8"))
+            en_rel = f"locales/{i18n.BASE_LANG}/ui.json"
+            if has_dash_abuse(en_ui_doc):
+                errors.append(f"{en_rel}: found forbidden em-dash character (—)")
+            errors.extend(_validate_meta(en_ui_doc.get("_meta"), i18n.BASE_LANG, en_rel, allowed_keys=_META_KEYS_UI))
+            ui_errs, en_ui_shape = _validate_ui_tree(en_ui_doc, en_rel)
+            errors.extend(ui_errs)
+        except Exception as exc:
+            errors.append(f"locales/{i18n.BASE_LANG}/ui.json: invalid JSON ({exc})")
+
+    for child in sorted(locales_dir.iterdir()):
+        if not child.is_dir():
+            continue
+        lang = child.name
+        if not i18n.LANG_RE.match(lang):
+            errors.append(f"locales/{lang}: invalid locale directory name")
+            continue
+
+        # Validate ui.json (non-base; base EN already validated above)
+        ui_path = child / "ui.json"
+        if lang != i18n.BASE_LANG and ui_path.is_file():
+            rel = f"locales/{lang}/ui.json"
+            try:
+                ui_doc = json.loads(ui_path.read_text(encoding="utf-8"))
+            except Exception as exc:
+                errors.append(f"{rel}: invalid JSON ({exc})")
+                ui_doc = None
+            if isinstance(ui_doc, dict):
+                if has_dash_abuse(ui_doc):
+                    errors.append(f"{rel}: found forbidden em-dash character (—)")
+                errors.extend(_validate_meta(ui_doc.get("_meta"), lang, rel, allowed_keys=_META_KEYS_UI))
+                ui_errs, lang_ui_shape = _validate_ui_tree(ui_doc, rel)
+                errors.extend(ui_errs)
+                if en_ui_shape is not None:
+                    missing_keys = sorted(set(en_ui_shape.keys()) - set(lang_ui_shape.keys()))
+                    extra_keys = sorted(set(lang_ui_shape.keys()) - set(en_ui_shape.keys()))
+                    if missing_keys:
+                        errors.append(f"{rel}: missing ui.json key(s) vs en: {missing_keys}")
+                    if extra_keys:
+                        errors.append(f"{rel}: extra ui.json key(s) not in en: {extra_keys}")
+                    for k in sorted(set(en_ui_shape.keys()) & set(lang_ui_shape.keys())):
+                        if en_ui_shape[k] != lang_ui_shape[k]:
+                            errors.append(
+                                f"{rel}: ui.json type mismatch at {k!r} "
+                                f"(expected {en_ui_shape[k]}, got {lang_ui_shape[k]})"
+                            )
+            elif ui_doc is not None:
+                errors.append(f"{rel}: root must be a JSON object")
+
+        if lang == i18n.BASE_LANG:
+            continue
+
+        # Validate countries.json overlay
+        c_path = child / "countries.json"
+        if c_path.is_file():
+            rel = f"locales/{lang}/countries.json"
+            try:
+                doc = json.loads(c_path.read_text(encoding="utf-8"))
+            except Exception as exc:
+                errors.append(f"{rel}: invalid JSON ({exc})")
+                doc = None
+            if isinstance(doc, dict):
+                if has_dash_abuse(doc):
+                    errors.append(f"{rel}: found forbidden em-dash character (—)")
+                if set(doc.keys()) != _OVERLAY_TOP_KEYS:
+                    errors.append(f"{rel}: top-level keys must be {sorted(_OVERLAY_TOP_KEYS)}, got {sorted(doc.keys())}")
+                errors.extend(_validate_meta(doc.get("_meta"), lang, rel, allowed_keys=_META_KEYS_BASE))
+                entries = doc.get("entries")
+                hashes = doc.get("_hashes")
+                if not isinstance(entries, dict):
+                    errors.append(f"{rel}: entries must be an object")
+                else:
+                    for cc, val in entries.items():
+                        if cc not in country_codes:
+                            errors.append(f"{rel}: orphan country_code {cc!r} in entries")
+                        if not isinstance(val, str) or val.strip() == "":
+                            errors.append(f"{rel}: entries[{cc!r}] must be a non-empty string")
+                if not isinstance(hashes, dict):
+                    errors.append(f"{rel}: _hashes must be an object")
+                else:
+                    for cc, hval in hashes.items():
+                        if cc not in country_codes:
+                            errors.append(f"{rel}: orphan country_code {cc!r} in _hashes")
+                        if not isinstance(hval, str) or not HASH_RE.match(hval):
+                            errors.append(f"{rel}: _hashes[{cc!r}] invalid hash {hval!r}")
+            elif doc is not None:
+                errors.append(f"{rel}: root must be a JSON object")
+
+        # Validate do-not-test.json overlay
+        d_path = child / "do-not-test.json"
+        if d_path.is_file():
+            rel = f"locales/{lang}/do-not-test.json"
+            try:
+                doc = json.loads(d_path.read_text(encoding="utf-8"))
+            except Exception as exc:
+                errors.append(f"{rel}: invalid JSON ({exc})")
+                doc = None
+            if isinstance(doc, dict):
+                if has_dash_abuse(doc):
+                    errors.append(f"{rel}: found forbidden em-dash character (—)")
+                if set(doc.keys()) != _OVERLAY_TOP_KEYS:
+                    errors.append(f"{rel}: top-level keys must be {sorted(_OVERLAY_TOP_KEYS)}, got {sorted(doc.keys())}")
+                errors.extend(_validate_meta(doc.get("_meta"), lang, rel, allowed_keys=_META_KEYS_BASE))
+                entries = doc.get("entries")
+                hashes = doc.get("_hashes")
+                if not isinstance(entries, dict):
+                    errors.append(f"{rel}: entries must be an object")
+                else:
+                    for did, val in entries.items():
+                        if did not in dnt_ids:
+                            errors.append(f"{rel}: orphan do-not-test id {did!r} in entries")
+                        if not isinstance(val, str) or val.strip() == "":
+                            errors.append(f"{rel}: entries[{did!r}] must be a non-empty string")
+                if not isinstance(hashes, dict):
+                    errors.append(f"{rel}: _hashes must be an object")
+                else:
+                    for did, hval in hashes.items():
+                        if did not in dnt_ids:
+                            errors.append(f"{rel}: orphan do-not-test id {did!r} in _hashes")
+                        if not isinstance(hval, str) or not HASH_RE.match(hval):
+                            errors.append(f"{rel}: _hashes[{did!r}] invalid hash {hval!r}")
+            elif doc is not None:
+                errors.append(f"{rel}: root must be a JSON object")
+
+        # Validate self-hosted/*.json shards
+        sh_dir = child / "self-hosted"
+        if sh_dir.is_dir():
+            for shard in sorted(sh_dir.glob("*.json")):
+                cc = shard.stem.upper()
+                rel = f"locales/{lang}/self-hosted/{shard.name}"
+                if not CC_RE.match(cc) or cc not in country_codes:
+                    errors.append(f"{rel}: shard filename country_code {cc!r} not in canonical data/countries.json")
+                    continue
+                try:
+                    doc = json.loads(shard.read_text(encoding="utf-8"))
+                except Exception as exc:
+                    errors.append(f"{rel}: invalid JSON ({exc})")
+                    continue
+                if not isinstance(doc, dict):
+                    errors.append(f"{rel}: root must be a JSON object")
+                    continue
+                if has_dash_abuse(doc):
+                    errors.append(f"{rel}: found forbidden em-dash character (—)")
+                if set(doc.keys()) != _OVERLAY_TOP_KEYS:
+                    errors.append(f"{rel}: top-level keys must be {sorted(_OVERLAY_TOP_KEYS)}, got {sorted(doc.keys())}")
+                errors.extend(
+                    _validate_meta(doc.get("_meta"), lang, rel, allowed_keys=_META_KEYS_SH, expected_cc=cc)
+                )
+                shard_progs = programs_by_cc.get(cc, {})
+                entries = doc.get("entries")
+                hashes = doc.get("_hashes")
+                if not isinstance(entries, dict):
+                    errors.append(f"{rel}: entries must be an object")
+                else:
+                    for pid, fields in entries.items():
+                        if pid not in shard_progs:
+                            actual_cc = program_cc_by_id.get(pid)
+                            if actual_cc:
+                                errors.append(
+                                    f"{rel}: entry {pid!r} belongs to country_code {actual_cc!r}, not {cc!r}"
+                                )
+                            else:
+                                errors.append(f"{rel}: orphan program id {pid!r} in entries")
+                            continue
+                        if not isinstance(fields, dict):
+                            errors.append(f"{rel}: entries[{pid!r}] must be an object")
+                            continue
+                        prog = shard_progs[pid]
+                        for fname, fval in fields.items():
+                            if fname not in _VALID_SH_LOCALE_FIELDS:
+                                errors.append(f"{rel}: entries[{pid!r}] has unknown field {fname!r}")
+                                continue
+                            if not isinstance(fval, str) or fval.strip() == "":
+                                errors.append(f"{rel}: entries[{pid!r}].{fname} must be a non-empty string")
+                            if not _canonical_field_present(prog, fname):
+                                errors.append(
+                                    f"{rel}: entries[{pid!r}].{fname} is orphan (canonical field is empty/null)"
+                                )
+                if not isinstance(hashes, dict):
+                    errors.append(f"{rel}: _hashes must be an object")
+                else:
+                    for pid, fhashes in hashes.items():
+                        if pid not in shard_progs:
+                            actual_cc = program_cc_by_id.get(pid)
+                            if actual_cc:
+                                errors.append(
+                                    f"{rel}: _hashes[{pid!r}] belongs to country_code {actual_cc!r}, not {cc!r}"
+                                )
+                            else:
+                                errors.append(f"{rel}: orphan program id {pid!r} in _hashes")
+                            continue
+                        if not isinstance(fhashes, dict):
+                            errors.append(f"{rel}: _hashes[{pid!r}] must be an object")
+                            continue
+                        prog = shard_progs[pid]
+                        for fname, hval in fhashes.items():
+                            if fname not in _VALID_SH_LOCALE_FIELDS:
+                                errors.append(f"{rel}: _hashes[{pid!r}] has unknown field {fname!r}")
+                                continue
+                            if not isinstance(hval, str) or not HASH_RE.match(hval):
+                                errors.append(f"{rel}: _hashes[{pid!r}].{fname} invalid hash {hval!r}")
+                            if not _canonical_field_present(prog, fname):
+                                errors.append(
+                                    f"{rel}: _hashes[{pid!r}].{fname} is orphan (canonical field is empty/null)"
+                                )
 
     return errors
 
 
 if __name__ == "__main__":
     data_dir = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path("data")
+    root = data_dir.resolve().parent
     errs = validate_all(data_dir)
+    errs.extend(validate_locales(root))
     if errs:
         print(f"FAILED with {len(errs)} error(s):")
         for e in errs[:30]:
@@ -219,6 +561,7 @@ if __name__ == "__main__":
     for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
         progs.extend(json.loads(pfile.read_text(encoding="utf-8")))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
+    locales = i18n.list_locales(root, include_base=True)
     print("OK! Zero validation errors.")
     print("  Total programs:", len(progs))
     print("  By program_type:", dict(Counter(p["program_type"] for p in progs)))
@@ -227,3 +570,4 @@ if __name__ == "__main__":
     print("  By safe_harbor:", dict(Counter(p["safe_harbor"] for p in progs)))
     print("  Featured beginner:", sum(1 for p in progs if p.get("featured_beginner")))
     print("  Do-not-test warnings:", len(dnt))
+    print("  Locales validated:", locales)

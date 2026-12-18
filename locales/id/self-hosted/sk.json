@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SK"
+  },
+  "entries": {
+    "sk-agel-sk": {
+      "notes": "Penyedia layanan kesehatan Slovakia yang hanya menerbitkan kontak security.txt; berkasnya kedaluwarsa pada 2023-12-31. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-amaterky": {
+      "notes": "Situs iklan baris daring Slovakia yang hanya menerbitkan kontak security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-asbis-sk": {
+      "notes": "Distributor TI Slovakia yang hanya menerbitkan kontak security.txt dengan kunci PGP. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-bart": {
+      "notes": "Studio produk digital Slovakia yang menerbitkan formulir laporan masalah dan kontak abuse di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-bezkecov": {
+      "notes": "Halaman kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Bezkecov.sk; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "sk-biznisweb": {
+      "notes": "Platform e-shop Slovakia yang hanya menerbitkan kontak security.txt di floxcloud.net. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-cottoncloud": {
+      "notes": "CottonCloud menerbitkan kontak responsible disclosure security.txt di ahoj@cottoncloud.sk; tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-csirt-sk": {
+      "notes": "CSIRT pemerintah untuk administrasi publik Slovakia. Kerentanan dilaporkan lewat email ke incident@csirt.sk dengan subjek 'Nahlásenie zraniteľnosti v systéme ITVS' berdasarkan UU 95/2019 (Pasal 23a). Enkripsi PGP didukung.",
+      "restriction": "Pelaporan ditujukan untuk sistem TI administrasi publik (ITVS) dan layanan CSIRT.SK."
+    },
+    "sk-dennik-n": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-euro-financie": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-fest-anca": {
+      "notes": "Situs festival Fest Anca menerbitkan kontak pelaporan security.txt di pengembangnya Studio TEM (security@studiotem.com); tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-martinus": {
+      "notes": "Operator Slovakia Martinus; domain toko Ceko ikut tercakup. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-okay": {
+      "notes": "Layanan cashback Slovakia yang dioperasikan vratko s.r.o.; security.txt-nya mencantumkan ahoj@okay.sk untuk laporan keamanan. Ini hanya saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-portalvs": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-postova-banka": {
+      "notes": "Bank Slovakia; security.txt-nya mencantumkan security@pabk.sk dan kunci PGP untuk laporan keamanan. Ini hanya saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-sk-cert": {
+      "notes": "SK-CERT berada di bawah Otoritas Keamanan Nasional dan menerbitkan Panduan Pengungkapan Kerentanan yang Bertanggung Jawab serta formulir pelaporan insiden."
+    },
+    "sk-slovak-telekom-bug-bounty": {
+      "notes": "Program bug bounty publik milik Slovak Telekom untuk portal www.telekom.sk. Laporan dikirim lewat email ke bugbounty@telekom.sk dengan PoC; peneliti yang berhasil dicantumkan di Hall of Fame program. Aturan yang dipublikasikan tidak memuat klausul safe harbor hukum yang formal.",
+      "reward_details": "Aturan program mencantumkan hadiah hingga 1 500 € untuk SQL Injection (exploitable) dan Remote Code Execution, hingga 750 € untuk CSRF (authenticated), dan hingga 300 € untuk LFI/RFI, dengan batas 4 000 € per peserta selama program berlangsung.",
+      "restriction": "Terbuka untuk siapa saja berusia 18 tahun ke atas kecuali karyawan Deutsche Telekom Group saat ini atau mantan karyawan dan kerabat mereka; cakupan adalah portal www.telekom.sk."
+    },
+    "sk-slovenska-sporitelna": {
+      "notes": "Bank Slovakia; security.txt-nya mencantumkan kontak umum info@slsp.sk, meskipun file tersebut kedaluwarsa pada 2024-01-31. Ini hanya saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "sk-worki": {
+      "notes": "Kontak keamanan diterbitkan di security.txt (kedaluwarsa 2024-10-16) untuk melaporkan masalah ke Worki.sk; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "sk-zsdis": {
+      "notes": "Kontak keamanan diterbitkan di security.txt bertanda tangan untuk melaporkan masalah ke Západoslovenská distribučná; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "sk-agel-sk": {
+      "notes": "04832406"
+    },
+    "sk-amaterky": {
+      "notes": "f4610743"
+    },
+    "sk-asbis-sk": {
+      "notes": "36360ca0"
+    },
+    "sk-bart": {
+      "notes": "8646d790"
+    },
+    "sk-bezkecov": {
+      "notes": "5df00a9f"
+    },
+    "sk-biznisweb": {
+      "notes": "4555d6fc"
+    },
+    "sk-cottoncloud": {
+      "notes": "d60f68db"
+    },
+    "sk-csirt-sk": {
+      "notes": "c234ab14",
+      "restriction": "307efcbc"
+    },
+    "sk-dennik-n": {
+      "notes": "976a4329"
+    },
+    "sk-euro-financie": {
+      "notes": "dd156717"
+    },
+    "sk-fest-anca": {
+      "notes": "bb44ff42"
+    },
+    "sk-martinus": {
+      "notes": "24098892"
+    },
+    "sk-okay": {
+      "notes": "bedd8d5d"
+    },
+    "sk-portalvs": {
+      "notes": "976a4329"
+    },
+    "sk-postova-banka": {
+      "notes": "32603014"
+    },
+    "sk-sk-cert": {
+      "notes": "d4c7999b"
+    },
+    "sk-slovak-telekom-bug-bounty": {
+      "notes": "a18faef7",
+      "reward_details": "347b817a",
+      "restriction": "502d4da9"
+    },
+    "sk-slovenska-sporitelna": {
+      "notes": "2b77dd34"
+    },
+    "sk-worki": {
+      "notes": "0bfd0257"
+    },
+    "sk-zsdis": {
+      "notes": "79c64c25"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "NI"
+  },
+  "entries": {
+    "ni-mific-ministerio-de-fomento-industria-y-comercio": {
+      "notes": "Kementerian pemerintah Nikaragua yang menerbitkan security.txt RFC 9116 dengan kontak keamanan langsung (email dan telepon). Tidak ada kebijakan pengungkapan atau pernyataan safe harbor yang dipublikasikan."
+    }
+  },
+  "_hashes": {
+    "ni-mific-ministerio-de-fomento-industria-y-comercio": {
+      "notes": "b906c638"
+    }
+  }
+}

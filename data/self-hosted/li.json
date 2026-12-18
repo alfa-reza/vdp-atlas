@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt published by LGT Group Foundation, a private bank headquartered in Vaduz, Liechtenstein. Contact is vulnerability-disclosure@lgt.com; no public policy page was found, so this is recorded as a passive channel only.",
-      "id": "security.txt diterbitkan oleh LGT Group Foundation, bank swasta yang berkantor pusat di Vaduz, Liechtenstein. Kontak: vulnerability-disclosure@lgt.com; tidak ditemukan halaman kebijakan publik, sehingga dicatat hanya sebagai saluran pasif."
-    },
+    "notes": "security.txt published by LGT Group Foundation, a private bank headquartered in Vaduz, Liechtenstein. Contact is vulnerability-disclosure@lgt.com; no public policy page was found, so this is recorded as a passive channel only.",
     "program_type": "passive"
   }
 ]

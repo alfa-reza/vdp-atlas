@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Cuba's national computer incident response team (CuCERT), operated by OSRI under the Ministry of Communications. The osri.gob.cu site could not be read from here (connection blocked; the domain resolves), so details come from official secondary sources: MINDUS cites the 18810 hotline, 18810@osri.gob.cu and www.osri.gob.cu, while other Cuban outlets cite reportes@osri.gob.cu and reporte@osri.gob.cu. Resolución 105/2021 of the Ministry of Communications assigns incident intake to CuCERT. No safe harbor text could be verified.",
-      "id": "Tim respons insiden komputer nasional Kuba (CuCERT) yang dioperasikan OSRI di bawah Kementerian Komunikasi. Situs osri.gob.cu tidak dapat dibaca dari sini (koneksi diblokir; domain tetap resolve), jadi detail berasal dari sumber sekunder resmi: MINDUS menyebut hotline 18810, 18810@osri.gob.cu dan www.osri.gob.cu, sementara media Kuba lain menyebut reportes@osri.gob.cu dan reporte@osri.gob.cu. Resolución 105/2021 dari Kementerian Komunikasi menetapkan CuCERT sebagai penerima laporan insiden. Tidak ada teks safe harbor yang bisa diverifikasi."
-    },
+    "notes": "Cuba's national computer incident response team (CuCERT), operated by OSRI under the Ministry of Communications. The osri.gob.cu site could not be read from here (connection blocked; the domain resolves), so details come from official secondary sources: MINDUS cites the 18810 hotline, 18810@osri.gob.cu and www.osri.gob.cu, while other Cuban outlets cite reportes@osri.gob.cu and reporte@osri.gob.cu. Resolución 105/2021 of the Ministry of Communications assigns incident intake to CuCERT. No safe harbor text could be verified.",
     "program_type": "passive"
   }
 ]

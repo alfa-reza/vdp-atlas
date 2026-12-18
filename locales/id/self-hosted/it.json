@@ -1,0 +1,393 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "IT"
+  },
+  "entries": {
+    "it-agid": {
+      "notes": "security.txt AgID mencantumkan kontak CERT-AgID info@cert-agid.gov.it untuk pelaporan; berkas dalam evidence kedaluwarsa pada 2026-07-11. Ini hanya kanal pelaporan dan tidak mengizinkan pengujian keamanan."
+    },
+    "it-aimag": {
+      "notes": "Perusahaan multi-utilitas Italia. Policy vulnerability disclosure-nya mengundang laporan atas sistem yang dapat diakses publik ke cybersecurity@aimag.it dalam coordinated disclosure, menyatakan tidak ada tindakan hukum terhadap peneliti etis yang mengikuti policy, dan menyatakan saat ini tidak ada hadiah bug bounty."
+    },
+    "it-aldolat": {
+      "notes": "Situs personal Italia. security.txt bertanda tangannya mencantumkan aldolat@gmail.com dengan kunci PGP, berlaku sampai 2030-12-31. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-arcigay": {
+      "notes": "Asosiasi LGBTQIA+ Italia. security.txt-nya mencantumkan fabrizio.sorbara@arcigay.it dengan kunci PGP (kedaluwarsa 2025-12-31). Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-arduino": {
+      "notes": "Perusahaan perangkat keras open source asal Italia yang berkantor pusat di Monza, Italia, dengan halaman keamanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "it-bed-and-breakfast": {
+      "notes": "Portal pemesanan bed and breakfast Italia. security.txt-nya hanya menunjuk halaman tiket dukungannya. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-bocconi-university": {
+      "notes": "Bocconi menerbitkan PDF pengungkapan kerentanan tiga halaman yang ditautkan dari security.txt. Isinya menetapkan target respons 3 hari kerja, melarang teknik fisik, social engineering, DoS, brute force, dan spam, serta menyatakan universitas tidak memberi perlindungan hukum terhadap klaim dari penyedia pihak ketiga. Tidak ada imbalan atau safe harbor. Cakupannya *.unibocconi.it dan *.sdabocconi.it."
+    },
+    "it-borsa-italiana": {
+      "notes": "Operator bursa Italia dalam grup Euronext. security.txt-nya mencantumkan kontak grup Euronext security.incident@euronext.com dan infosecdefensecsirt@euronext.com. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-cert-rafvg": {
+      "notes": "CERT regional Friuli Venezia Giulia, aktif sejak 2005 dan dijalankan bersama Insiel S.p.A. Halaman kontak resmi mencantumkan cert-rafvg@regione.fvg.it dan situs berisi layanan reaktif (peringatan, penanganan insiden), proaktif (pemantauan teknologi, audit, deteksi intrusi), serta konsultasi keamanan. Tidak ada aturan pengujian atau safe harbor."
+    },
+    "it-cert-unibo-universit-di-bologna": {
+      "notes": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT kampus cert@unibo.it (staf bernama, PGP terbit); izin-dulu"
+    },
+    "it-claypaky": {
+      "notes": "Produsen pencahayaan profesional Italia. Policy vulnerability disclosure-nya mendukung coordinated disclosure, mendorong responsible vulnerability testing, dan meminta laporan dalam bahasa Inggris ke security@claypaky.it, terenkripsi dengan kunci PGP-nya."
+    },
+    "it-clipperz": {
+      "notes": "Pengelola kata sandi daring Italia; domain .is hanyalah hack domain, bukan Islandia."
+    },
+    "it-comune-di-torino": {
+      "notes": "Layanan infrastruktur dan keamanan siber Kota Turin di divisi sistem informasi bertanggung jawab melindungi infrastruktur digital kota. Halaman mencantumkan email dan telepon kantor (011 011 30501) serta portal bantuan kota. Tidak ada kebijakan pengungkapan, aturan pengujian, atau safe harbor."
+    },
+    "it-csi-piemonte": {
+      "notes": "Lapor ke csirt@csi.it (PGP tersedia). \"If you have followed the instructions above, we will not take any legal action against you concerning the report.\" Respons dalam 10 hari kerja; kerahasiaan 90 hari; pelaporan dengan nama samaran atau anonim dimungkinkan. Cakupan: proyek yang dikembangkan/dikelola langsung oleh CSI Piemonte di AS2594. \"We do not offer bounties for valid submissions.\""
+    },
+    "it-csirt-abruzzo": {
+      "notes": "tanpa pengakuan yang dijanjikan; RFC 2350 bertanggal Jun 2026 (tersegar di Italia), mendukung administrasi publik lokal; csirt@regione.abruzzo.it; kanal temuan pasif"
+    },
+    "it-csirt-alto-adige": {
+      "notes": "CSIRT regional Provinsi Otonom Bolzano/Alto Adige, dibentuk dengan resolusi provinsi n. 370 tanggal 9 Mei dan dioperasikan bersama Informatica Alto Adige. Profil RFC 2350 mencantumkan CSIRT-aa@siag.it sebagai kotak surat relay (operasi 24/7, dipantau pada jam kerja) dan fingerprint PGP B60ED78199DAA36F52353550F982668E0536C704. Tidak dijelaskan aturan pengujian atau safe harbor."
+    },
+    "it-csirt-italia-acn": {
+      "notes": "Terbuka untuk peneliti internasional. Kebijakan CVD nasional yang diadopsi ACN (Okt 2026): laporkan kerentanan zero-day ke CSIRT Italia via platform khusus ACN (anonim atas permintaan); CSIRT mengoordinasikan mitigasi dengan vendor sebelum pengungkapan publik; tanpa safe harbor tertulis; URL platform di csirt.gov.it perlu cek langsung; info@csirt.gov.it."
+    },
+    "it-csirt-provincia-autonoma-di-trento": {
+      "notes": "CSIRT provinsi Provinsi Otonom Trento, didanai melalui PNRR M1C1 investasi 1.5 dan dijalankan bersama Trentino Digitale. Layanannya (manajemen peristiwa dan insiden, manajemen kerentanan, kesadaran situasional) diperluas ke seluruh sistem publik Trentino. Kontak kantor ICT dan transformasi digital: serv.ICT-TrasformazioneDigitale@provincia.tn.it (PEC serv.ICT-TrasformazioneDigitale@pec.provincia.tn.it). Tidak ada aturan pengujian atau safe harbor."
+    },
+    "it-csirt-puglia": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT regional untuk 200+ administrasi lokal RUPAR, termasuk layanan penilaian kerentanan; info@csirt.puglia.it; kanal temuan pasif"
+    },
+    "it-csirt-regione-calabria": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT regional terafiliasi CSIRT Italia; CSIRT@regione.calabria.it; kanal temuan pasif"
+    },
+    "it-csirt-regione-campania": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan yang dijanjikan; CSIRT regional muda (2024) dengan RFC 2350 segar; csirt@regione.campania.it (PGP terpublikasi); kanal temuan pasif"
+    },
+    "it-csirt-regione-emilia-romagna-lepida": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT regional tertua saat pengecekan (2022); tidak ada email peneliti publik di halaman landing; eskalasi via CSIRT Italia bila kontak langsung tidak ditemukan; kanal temuan pasif"
+    },
+    "it-csirt-regione-lombardia": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT regional via Aria S.p.A.; cybersoc@ariaspa.it; kanal temuan pasif"
+    },
+    "it-csirt-toscana": {
+      "notes": "tanpa pengakuan yang dijanjikan; formulir kontak pihak ketiga di balik registrasi akun; kelayakan pendaftar asing belum terverifikasi; eskalasi via CSIRT Italia bila registrasi gagal; kanal temuan pasif"
+    },
+    "it-csirt-umbria": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT regional pendukung administrasi lokal; csirt@regione.umbria.it + modul \"Segnalazioni\"; kanal temuan pasif"
+    },
+    "it-csirt-veneto": {
+      "notes": "CSIRT regional Veneto, dijalankan direktorat ICT dan Agenda Digital. Halaman kontak mencantumkan info@cert.veneto.it, PEC ictagendadigitale@pec.regione.veneto.it, dan telepon 041 279.2202-2204. Tidak dijelaskan aturan pengujian atau safe harbor."
+    },
+    "it-digital360": {
+      "notes": "Grup media Digital360 Italia. Delapan situs publikasinya menerbitkan security.txt identik dengan kontak security@ctmobi.it. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-doctorsa": {
+      "notes": "Platform pemesanan kesehatan kecil asal Italia dengan agen pemesanan LLM/API MCP (findapi.doctorsa.com). Ruang lingkup dan aturan PHI tertulis di security.txt; jangan menyentuh data pasien nyata. Tanpa batas peserta."
+    },
+    "it-enav": {
+      "notes": "ENAV, penyedia layanan navigasi udara Italia, menerbitkan security.txt yang mencantumkan cert@enav.it. Ini hanya kanal pelaporan dan tidak mengizinkan pengujian keamanan."
+    },
+    "it-fastweb": {
+      "notes": "Penyedia telekomunikasi Italia Fastweb. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    },
+    "it-gay-it": {
+      "notes": "Situs media Italia dengan kontak pelaporan security.txt saja. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-item": {
+      "notes": "ITEM menyambut riset beritikad baik pada produk dan situsnya, memberi kredit kepada pelapor di advisory keamanan kecuali bila memilih anonim, dan tidak menawarkan imbalan finansial.",
+      "reward_details": "ITEM tidak menawarkan imbalan finansial untuk laporan.",
+      "restriction": "Pengujian hanya pada peralatan milik sendiri atau yang berizin untuk diuji, tidak pernah pada sistem yang terpasang di lokasi pelanggan."
+    },
+    "it-lazio-csirt": {
+      "notes": "CSIRT regional Lazio yang melayani entitas dan organisasi Sistema Regionale Laziale. Halaman ini mencantumkan kontak email dan kunci publik PGP untuk laporan; tidak menjelaskan aturan pengujian atau safe harbor."
+    },
+    "it-liguria-csirt": {
+      "notes": "CSIRT Regione Liguria, dibentuk dengan dekret n. 7835 tanggal 30 Oktober 2025 dan dijalankan bersama Liguria Digitale serta entitas jaringan komunitas SIIR regional. Laporan dikirim ke csirt@regione.liguria.it atau PEC CSIRT.liguria@cert.regione.liguria.it; tersedia tautan profil RFC 2350 dan kunci PGP. Tidak ada aturan pengujian atau safe harbor yang dipublikasikan."
+    },
+    "it-macitynet": {
+      "notes": "Situs berita teknologi Italia yang security.txt-nya hanya menunjuk halaman kontaknya sendiri. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-marche-csirt": {
+      "notes": "CSIRT regional Regione Marche, sedang diaktifkan di bawah Investasi PNRR 1.5 dan pedoman ACN (DGR 1637 tanggal 28 Oktober 2024). Melayani struktur regional, kota yang berkonvensi, badan kesehatan regional, dan entitas yang dihosting di pusat data regional. Halaman mencantumkan kontak sektor transisi digital segreteria.sisinf@regione.marche.it dan PEC regione.marche.informatica@emarche.it; menjelaskan kegiatan manajemen kerentanan tetapi tidak memuat aturan pengujian atau safe harbor."
+    },
+    "it-meteo-trentino": {
+      "notes": "Layanan cuaca Provinsi Otonom Trento. security.txt-nya mencantumkan segnalazione_ext@tndigit.it di Trentino Digitale, kedaluwarsa 2024-05-31. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-movieplayer": {
+      "notes": "Situs film dan TV Italia dengan kontak pelaporan security.txt saja. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-open-fiber": {
+      "notes": "Operator jaringan fiber Italia. Security.txt terverifikasi mencantumkan kontak cybersecurity dan kunci PGP; policy pengungkapan yang ditautkan tidak terjangkau dalam evidence, jadi ini hanya kanal pelaporan tanpa izin pengujian."
+    },
+    "it-opencontent-stanza-del-cittadino": {
+      "notes": "Hall of Fame untuk pelapor pertama yang terverifikasi; templat non-penuntutan yang sama seperti PagoPA; respons ≤7 hari kerja, embargo 90 hari; security@opencontent.it; platform dipakai banyak comuni; kompetisi diperkirakan terendah saat pengecekan; pastikan bug berasal dari platform, bukan konten satu comune"
+    },
+    "it-pagopa-s-p-a-pagopa-io": {
+      "notes": "Kebijakan resmi menyebut pencantuman Hall of Fame bersifat opsional atas diskresi PagoPA untuk pelapor pertama isu mayor terverifikasi (tautan HoF khusus tidak dipublikasikan). Respons <=7 hari kerja; kerahasiaan 90 hari; security@pagopa.it (PGP)."
+    },
+    "it-peacelink": {
+      "notes": "Asosiasi relawan Italia yang menjalankan layanan digital untuk masyarakat sipil. Policynya mengundang laporan kerentanan yang bertanggung jawab untuk peacelink.it, mailing list, dan platform kolaboratif yang dihosting, menawarkan pengakuan publik, dan menyatakan tidak ada kompensasi finansial."
+    },
+    "it-pontificia-universita-gregoriana": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-preganziol": {
+      "notes": "Terbuka untuk peneliti internasional. HoF pelapor pertama; SLA respons 7 hari kerja; scope 6 layanan"
+    },
+    "it-prima": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "it-privacylab": {
+      "notes": "Layanan kepatuhan GDPR Italia yang berbasis di Reggio Emilia. Security.txt terverifikasi mencantumkan kontak support dan kunci PGP; ini hanya kanal pelaporan tanpa izin pengujian."
+    },
+    "it-provincia-di-benevento": {
+      "notes": "Terbuka untuk peneliti internasional. eksplisit tanpa bounty; SLA respons 15 hari kerja; tanpa HoF; minta surat terima kasih"
+    },
+    "it-radio-radicale": {
+      "notes": "Stasiun radio politik Italia. security.txt-nya mencantumkan abuse@radioradicale.it sebagai alamat keamanan, tanpa policy yang ditautkan, jadi ini hanya kontak pelaporan tanpa izin pengujian."
+    },
+    "it-retano": {
+      "notes": "Cakupannya produk Retano Shelfplan dalam masa dukungannya; target pengungkapan terkoordinasi 90 hari dan tidak ada kompensasi yang ditawarkan."
+    },
+    "it-rhoss": {
+      "notes": "Produsen pendingin udara dan penanganan udara Italia yang berbasis di Codroipo. Halaman Cyber Resilience Act-nya mengarahkan laporan kerentanan produk ke perusahaan induk NIBE Group, yang mengelola responsible disclosure atas nama Rhoss; ini hanya kanal pelaporan tanpa izin pengujian."
+    },
+    "it-richslots": {
+      "notes": "Situs perbandingan slot online Italia. Security.txt terverifikasi mencantumkan kontak admin di infadawork.ee; ini hanya kanal pelaporan tanpa izin pengujian."
+    },
+    "it-riello-solartech": {
+      "notes": "Merek inverter surya dan penyimpanan energi Italia dari Riello. Pernyataan pengungkapan RPS (Riello UPS) mendukung coordinated vulnerability disclosure, mendorong pengujian kerentanan yang bertanggung jawab, dan meminta laporan email terenkripsi PGP."
+    },
+    "it-riello-ups": {
+      "notes": "Produsen UPS Italia Riello UPS (RPS), bagian dari grup Riello Elettronica, mendukung pengungkapan kerentanan terkoordinasi dan mendorong pengujian kerentanan yang bertanggung jawab, dengan laporan lewat email terenkripsi PGP."
+    },
+    "it-roma-capitale-ufficio-minacce-vulnerabilita": {
+      "notes": "Halaman kontak kantor pengelolaan ancaman dan kerentanan departemen keamanan siber Roma Capitale. Tercantum segreteria.cybersecurity@comune.roma.it dan PEC protocollo.cybersecurity@pec.comune.roma.it, tetapi tidak ada kebijakan pengungkapan publik, aturan pengujian, atau safe harbor."
+    },
+    "it-sandenvendo": {
+      "notes": "Produsen mesin penjual otomatis Italia. Halaman CRA security-nya mendukung coordinated vulnerability disclosure, mendorong pengujian kerentanan yang bertanggung jawab, dan meminta laporan dalam bahasa Inggris ke security@sandenvendo.it, dengan kunci PGP tersedia. Tidak ada pernyataan safe harbor yang terbaca, jadi safe harbor dicatat unknown."
+    },
+    "it-sardegna-servizio-sicurezzait-settore-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; struktur CERT regional tanpa kanal laporan publik yang dipromosikan; ldevola@regione.sardegna.it; jalur utama tetap CSIRT Italia; kanal temuan pasif"
+    },
+    "it-seeweb": {
+      "notes": "Penyedia cloud computing Italia. Security.txt bertanda tangan yang terverifikasi mencantumkan kontak SOC-nya; ini hanya kanal pelaporan tanpa izin pengujian."
+    },
+    "it-tim": {
+      "notes": "Grup telekomunikasi Italia. Policy responsible disclosure-nya mencakup portal TIM, aplikasi mobile, perangkat bermerek TIM, dan peralatan jaringan, menetapkan aturan pelaporan termasuk data pribadi dan detail proof of concept, serta menawarkan pencantuman Hall of Fame dengan persetujuan."
+    },
+    "it-unipegaso": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt, dengan kotak surat keamanan grup Multiversity sebagai kontak; tidak ada izin pengujian yang dinyatakan."
+    },
+    "it-universit-ca-foscari-venezia": {
+      "notes": "Kontak security@unive.it; berlaku hingga 2026-12-31. Tidak ada kebijakan atau aturan pengujian di file tersebut."
+    },
+    "it-universita-degli-studi-di-milano": {
+      "notes": "Halaman NIS2: komunitas akademik wajib melaporkan kerentanan pada sistem ke sicurezza@unimi.it atau lewat tiket SPOC; rencana pengelolaan kerentanan lengkap hanya untuk staf universitas. Tidak ada izin pengujian publik."
+    },
+    "it-universita-di-genova": {
+      "notes": "security.txt Universitas Genova mengarah ke kotak surat Incident Response Team incidenti.ict@unige.it. Kebijakan yang ditautkan adalah halaman intranet berisi prosedur notifikasi insiden komputer NIS2: dugaan serangan siber atau insiden TI lain harus segera dilaporkan ke IRT oleh orang, bukan melalui sistem otomatis. Tidak ada aturan pengujian atau safe harbor."
+    },
+    "it-youmath": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "it-agid": {
+      "notes": "9051656a"
+    },
+    "it-aimag": {
+      "notes": "17dcdaab"
+    },
+    "it-aldolat": {
+      "notes": "6a07d984"
+    },
+    "it-arcigay": {
+      "notes": "44f1b772"
+    },
+    "it-arduino": {
+      "notes": "e02879bf"
+    },
+    "it-bed-and-breakfast": {
+      "notes": "5893c8e9"
+    },
+    "it-bocconi-university": {
+      "notes": "00eb7c26"
+    },
+    "it-borsa-italiana": {
+      "notes": "674d683d"
+    },
+    "it-cert-rafvg": {
+      "notes": "4f204dfc"
+    },
+    "it-cert-unibo-universit-di-bologna": {
+      "notes": "fef29442"
+    },
+    "it-claypaky": {
+      "notes": "62670b1a"
+    },
+    "it-clipperz": {
+      "notes": "b6cb0220"
+    },
+    "it-comune-di-torino": {
+      "notes": "82f91ee9"
+    },
+    "it-csi-piemonte": {
+      "notes": "8527270e"
+    },
+    "it-csirt-abruzzo": {
+      "notes": "0d22be04"
+    },
+    "it-csirt-alto-adige": {
+      "notes": "2b32c50b"
+    },
+    "it-csirt-italia-acn": {
+      "notes": "ee5808a2"
+    },
+    "it-csirt-provincia-autonoma-di-trento": {
+      "notes": "b1180576"
+    },
+    "it-csirt-puglia": {
+      "notes": "5a71daf2"
+    },
+    "it-csirt-regione-calabria": {
+      "notes": "22eed178"
+    },
+    "it-csirt-regione-campania": {
+      "notes": "30a0185d"
+    },
+    "it-csirt-regione-emilia-romagna-lepida": {
+      "notes": "baa82398"
+    },
+    "it-csirt-regione-lombardia": {
+      "notes": "09a80639"
+    },
+    "it-csirt-toscana": {
+      "notes": "1c75939b"
+    },
+    "it-csirt-umbria": {
+      "notes": "ff649d71"
+    },
+    "it-csirt-veneto": {
+      "notes": "131f81e0"
+    },
+    "it-digital360": {
+      "notes": "e9cacab0"
+    },
+    "it-doctorsa": {
+      "notes": "a229ef6f"
+    },
+    "it-enav": {
+      "notes": "199c5503"
+    },
+    "it-fastweb": {
+      "notes": "c0e42993"
+    },
+    "it-gay-it": {
+      "notes": "b3b0e560"
+    },
+    "it-item": {
+      "notes": "9ba25309",
+      "reward_details": "2d7724fe",
+      "restriction": "bc2076be"
+    },
+    "it-lazio-csirt": {
+      "notes": "2146488b"
+    },
+    "it-liguria-csirt": {
+      "notes": "efe95725"
+    },
+    "it-macitynet": {
+      "notes": "4d1dad62"
+    },
+    "it-marche-csirt": {
+      "notes": "ff000135"
+    },
+    "it-meteo-trentino": {
+      "notes": "037863ba"
+    },
+    "it-movieplayer": {
+      "notes": "041aec16"
+    },
+    "it-open-fiber": {
+      "notes": "878c90ee"
+    },
+    "it-opencontent-stanza-del-cittadino": {
+      "notes": "2afc35e0"
+    },
+    "it-pagopa-s-p-a-pagopa-io": {
+      "notes": "d13a9d5e"
+    },
+    "it-peacelink": {
+      "notes": "13396faa"
+    },
+    "it-pontificia-universita-gregoriana": {
+      "notes": "758411e9"
+    },
+    "it-preganziol": {
+      "notes": "35d1deb0"
+    },
+    "it-prima": {
+      "notes": "57839149"
+    },
+    "it-privacylab": {
+      "notes": "a7d63d96"
+    },
+    "it-provincia-di-benevento": {
+      "notes": "71c111b9"
+    },
+    "it-radio-radicale": {
+      "notes": "3ee8bd29"
+    },
+    "it-retano": {
+      "notes": "a801a89d"
+    },
+    "it-rhoss": {
+      "notes": "7e4d80de"
+    },
+    "it-richslots": {
+      "notes": "23ed0211"
+    },
+    "it-riello-solartech": {
+      "notes": "ed291fc0"
+    },
+    "it-riello-ups": {
+      "notes": "e63ce171"
+    },
+    "it-roma-capitale-ufficio-minacce-vulnerabilita": {
+      "notes": "4949d6b3"
+    },
+    "it-sandenvendo": {
+      "notes": "1e58915d"
+    },
+    "it-sardegna-servizio-sicurezzait-settore-cert": {
+      "notes": "22f58515"
+    },
+    "it-seeweb": {
+      "notes": "e8eb7a39"
+    },
+    "it-tim": {
+      "notes": "3bd593e8"
+    },
+    "it-unipegaso": {
+      "notes": "daf5c14e"
+    },
+    "it-universit-ca-foscari-venezia": {
+      "notes": "2cb301ae"
+    },
+    "it-universita-degli-studi-di-milano": {
+      "notes": "92ba3700"
+    },
+    "it-universita-di-genova": {
+      "notes": "f2c96a35"
+    },
+    "it-youmath": {
+      "notes": "758411e9"
+    }
+  }
+}

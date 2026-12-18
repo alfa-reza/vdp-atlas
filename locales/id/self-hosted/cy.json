@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CY"
+  },
+  "entries": {
+    "cy-cyprus-connect": {
+      "notes": "Perusahaan perangkat lunak kepatuhan dan hosting di Limassol, Siprus (Topify Consulting Ltd). Kebijakan Vulnerability Disclosure v1.1 dengan security.txt yang dipublikasikan (kontak security@cyprusconnect.net, tautan kebijakan). Tidak ada bounty berbayar; peneliti dapat menerima kredit publik atas permintaan."
+    },
+    "cy-cyprus-municipalities-via-csirt-cy": {
+      "notes": "info@csirt.cy; menerbitkan penasihat CVE sebagai jalur kredit yang realistis."
+    },
+    "cy-university-of-cyprus-ucy": {
+      "notes": "terima kasih personal terbukti + ditelepon keesokan hari + perbaikan ±2 minggu (2024); kanal temuan pasif; izin-dulu; kanal keamanan khusus belum ditemukan (webmaster@ucy.ac.cy / dpo@ucy.ac.cy terverifikasi sebagian)"
+    }
+  },
+  "_hashes": {
+    "cy-cyprus-connect": {
+      "notes": "b8c5fe00"
+    },
+    "cy-cyprus-municipalities-via-csirt-cy": {
+      "notes": "010ce3e8"
+    },
+    "cy-university-of-cyprus-ucy": {
+      "notes": "7c39b11f"
+    }
+  }
+}

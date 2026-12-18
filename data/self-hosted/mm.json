@@ -24,10 +24,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Government IMEI registration portal. security.txt is valid until 2027-03-06; its contact is East Wind Myanmar, the CEIR system vendor, not a ceir.gov.mm mailbox. No policy, safe-harbor or reward text is published.",
-      "id": "Portal pendaftaran IMEI pemerintah. security.txt berlaku hingga 2027-03-06; kontaknya adalah East Wind Myanmar, vendor sistem CEIR, bukan kotak surat ceir.gov.mm. Tidak ada teks kebijakan, safe harbor, atau hadiah yang dipublikasikan."
-    },
+    "notes": "Government IMEI registration portal. security.txt is valid until 2027-03-06; its contact is East Wind Myanmar, the CEIR system vendor, not a ceir.gov.mm mailbox. No policy, safe-harbor or reward text is published.",
     "featured_beginner": false,
     "country_code": "MM",
     "pgp_key_url": null,
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; incident@mmcert.org.mm; passive findings only; active testing of Myanmar government systems not recommended; official site requires direct browser verification; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; incident@mmcert.org.mm; temuan pasif saja; pengujian aktif sistem pemerintah Myanmar tidak direkomendasikan; URL resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; incident@mmcert.org.mm; passive findings only; active testing of Myanmar government systems not recommended; official site requires direct browser verification; passive-findings channel"
   },
   {
     "id": "mm-wave-mobile-money",
@@ -106,10 +100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no Hall of Fame promised; request written acknowledgment; ack ≤3 workdays; anonymous reports + PGP accepted; security@wave.com; Myanmar context; test strictly inside the written scope, minimal PoC, never touch government systems",
-      "id": "tanpa Hall of Fame yang dijanjikan; minta pengakuan tertulis; akui ≤3 hari kerja; laporan anonim + PGP diterima; security@wave.com; konteks Myanmar; uji ketat di dalam cakupan tertulis, PoC minimal, jangan sentuh sistem pemerintah"
-    }
+    "notes": "no Hall of Fame promised; request written acknowledgment; ack ≤3 workdays; anonymous reports + PGP accepted; security@wave.com; Myanmar context; test strictly inside the written scope, minimal PoC, never touch government systems"
   },
   {
     "id": "mm-yoma-bank",
@@ -136,10 +127,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "security.txt invites vulnerability reports to security@yomabank.com and publishes a PGP key; there is no policy, scope, safe-harbor or reward text, and no Expires field (required by RFC 9116).",
-      "id": "security.txt mengundang laporan kerentanan ke security@yomabank.com dan menerbitkan kunci PGP; tidak ada teks kebijakan, cakupan, safe harbor, atau hadiah, dan tidak ada kolom Expires (yang diwajibkan RFC 9116)."
-    },
+    "notes": "security.txt invites vulnerability reports to security@yomabank.com and publishes a PGP key; there is no policy, scope, safe-harbor or reward text, and no Expires field (required by RFC 9116).",
     "featured_beginner": false,
     "country_code": "MM",
     "pgp_key_url": null,

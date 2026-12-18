@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "KM"
+  },
+  "entries": {
+    "km-kmcert": {
+      "notes": "kmCERT, CERT nasional Uni Komoro, bagian dari Direction Nationale de Cyber Sécurité di bawah ANADEN. Halaman CERT menyediakan formulir kontak publik dan email kontak otoritas adalah contact@ancs.gouv.km; tidak ada formulir pelaporan insiden khusus yang dipublikasikan (halaman formulir menyatakan belum ada yang terbit). Tidak ditemukan pernyataan safe harbor."
+    }
+  },
+  "_hashes": {
+    "km-kmcert": {
+      "notes": "e258bc1a"
+    }
+  }
+}

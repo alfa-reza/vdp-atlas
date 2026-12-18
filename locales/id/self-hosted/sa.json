@@ -1,0 +1,155 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SA"
+  },
+  "entries": {
+    "sa-bugbounty-sa": {
+      "notes": "Platform nasional yang dijalankan SAFCSP (sejak 2019), 300+ organisasi dan 15 ribu+ peneliti; program publik dan privat; VPN untuk lingkungan internal. Berbeda dari NCA Haseen (sudah terkatalog). Hadiah dan ketentuan hukum ditetapkan per program; ketentuan platform belum ditinjau.",
+      "reward_details": "per program; SAR 5M+ earned by researchers; quarterly SAR 5,000 prize"
+    },
+    "sa-five": {
+      "notes": "Five Digital Solutions, perusahaan teknologi Saudi di Riyadh, menjalankan bug bounty berbayar untuk five.sa, learn.sa, subdomainnya, aplikasi, dan platformnya. Hadiah berkisar dari SAR 60 hingga SAR 3.000 berdasarkan tingkat keparahan CVSS dengan kredit Hall of Fame di bawah Rendah; laporan dikirim ke security@five.sa atau formulir yang sudah terisi. Karyawan, kontraktor, dan keluarga mereka tidak memenuhi syarat hadiah.",
+      "reward_details": "Bounty berbayar berdasarkan tingkat keparahan CVSS 3.1, dalam riyal Saudi: Rendah 60-150, Menengah 150-600, Tinggi 600-1.500, Kritis 1.500-3.000. Temuan di bawah Rendah hanya mendapat kredit Hall of Fame.",
+      "restriction": "Karyawan, kontraktor, dan keluarga mereka tidak dapat menerima hadiah."
+    },
+    "sa-gamr-securitytxt": {
+      "notes": "Otoritas Umum Regulasi Media Arab Saudi menerbitkan security.txt di gmedia.gov.sa yang mengarahkan laporan kerentanan ke sec.dp@gmedia.gov.sa, dengan preferensi bahasa Arab dan Inggris serta masa berlaku hingga Oktober 2027. Berkas itu tidak menyebut halaman kebijakan, safe harbor, pengakuan, atau hadiah."
+    },
+    "sa-jahez": {
+      "notes": "Jahez Group meminta peneliti mengirim laporan ke is@jahez.net menggunakan templatnya karena formulir daring sementara tidak tersedia. Cakupannya meliputi jahezgroup.com, jahez.net, dan domain anak perusahaan seperti pik.sa, saned.io, marn.com, theco.sa, bluportal.net, dan blustore. Tidak ada hadiah, pengakuan, atau safe harbor yang diterbitkan."
+    },
+    "sa-king-abdulaziz-university": {
+      "notes": "Pusat Keamanan Siber Universitas King Abdulaziz menjelaskan perannya dalam kebijakan, respons insiden, dan kesadaran, serta mencantumkan cybersecurity@kau.edu.sa (telepon 0126400000) sebagai kontak. Halaman ini merupakan kontak departemen, bukan program pengungkapan formal, dan tidak menerbitkan hadiah, pengakuan, atau safe harbor."
+    },
+    "sa-king-saud-university": {
+      "notes": "Departemen Umum Keamanan Siber Universitas King Saud menjalankan formulir publik untuk melaporkan insiden siber yang juga mencakup kerentanan pada situs dan aplikasi universitas, dengan pilihan jenis seperti SQL injection, XSS, CSRF, RCE, LFI/RFI, command injection, directory traversal, broken authentication, insecure deserialization, dan salah konfigurasi. Formulir meminta detail insiden, prioritas, dan deskripsi. Tidak ada kebijakan, safe harbor, hadiah, atau pengakuan yang diterbitkan."
+    },
+    "sa-ministry-of-tourism": {
+      "notes": "security.txt polos (kedaluwarsa 2027-11-05). Tanpa kolom Policy, cakupan, atau SLA. Situs pemerintah Saudi juga tercakup BugBounty.sa dan NCA Haseen (Haseen sudah terkatalog). Kontak security.txt serupa ada di nelc.gov.sa, vision2030.gov.sa dan gmedia.gov.sa tetapi belum diverifikasi tersendiri. Pasif saja."
+    },
+    "sa-najran-csirt": {
+      "notes": "Halaman layanan Universitas Najran untuk melaporkan kerentanan keamanan atau insiden siber kepada Administrasi Keamanan Siber. Audiens sasaran tercantum sebagai \"Citizen\" (warga); layanan gratis melalui aplikasi web universitas, dan halaman juga mencantumkan care@nu.edu.sa sebagai email kontak. Tidak ada kebijakan, safe harbor, atau hadiah yang dinyatakan."
+    },
+    "sa-paytabs-bug-bounty": {
+      "notes": "PayTabs, pemroses pembayaran asal Arab Saudi, menjalankan bug bounty diskresioner yang mencakup dasbor merchant (PT 2.0), Paymes, SoftPOS, SDK seluler, API, dan express checkout. Laporan dikirim melalui formulir yang tertaut di halaman bug bounty, dengan hadiah USD 100 hingga USD 2.000 tergantung tingkat keparahan dan kualitas laporan. Pengungkapan publik dilarang tanpa persetujuan tertulis sebelumnya dari PayTabs.",
+      "reward_details": "USD 100 hingga USD 2.000 tergantung tingkat keparahan, situs web yang terdampak, dan kualitas laporan; laporan luar biasa dapat menerima lebih. Hadiah sepenuhnya menjadi kebijakan PayTabs.",
+      "restriction": "Hanya pengungkapan terkoordinasi: temuan tidak boleh dipublikasikan tanpa persetujuan tertulis sebelumnya dari PayTabs, dan peserta harus menyetujui syarat dan ketentuan PayTabs."
+    },
+    "sa-qassim-university": {
+      "notes": "Manajemen Keamanan Siber Universitas Qassim menjalankan layanan pelaporan kerentanan dan insiden melalui alamat surel (IR@qu.edu.sa), hotline (0163022444), dan formulir pelaporan elektronik. Laporan sebaiknya menyertakan lokasi kerentanan, tingkat risiko, dan deskripsi. Halaman ini tidak menerbitkan kebijakan pengungkapan, safe harbor, pengakuan, atau hadiah."
+    },
+    "sa-ratepro": {
+      "notes": "Security Hall of Fame; tanya scope tertulis dulu"
+    },
+    "sa-rekaz": {
+      "notes": "Rekaz adalah platform bisnis jasa Arab Saudi. Halaman pengungkapannya hanya menyediakan kanal pelaporan dan tidak memberi otorisasi untuk mengakses atau menguji sistem apa pun."
+    },
+    "sa-rewhats": {
+      "notes": "Hall of Fame (1 nama); scope sangat sempit; konfirmasi kanal dulu"
+    },
+    "sa-sahm": {
+      "notes": "SAHM (EWAN) menerbitkan kebijakan pengungkapan yang bertanggung jawab dan security.txt dengan security@sahm.sa sebagai kotak masuk pelaporan. Perusahaan berkomitmen tidak mengambil tindakan hukum terhadap peneliti yang beriktikad baik dan mengikuti kebijakan ini, serta menetapkan target respons (2 hari kerja untuk konfirmasi, 5 hari untuk triase, 30 hari untuk perbaikan kritis). Tidak ada hadiah uang; kredit diberikan atas permintaan."
+    },
+    "sa-saudi-arabia-amanahs-via-nca-haseen": {
+      "notes": "e-form 24/7; Support@haseen.gov.sa; temuan pasif saja"
+    },
+    "sa-shaqra-csirt": {
+      "notes": "Layanan universitas untuk melaporkan insiden keamanan siber atau meminta penutupan kerentanan keamanan yang ditemukan. Halaman menyebut audiens sasaran \"Faculty Staff and Members\" dan satu-satunya kanal adalah sistem Maak, sehingga pelaporan memerlukan login universitas. Tidak ada kebijakan, safe harbor, atau hadiah yang dinyatakan.",
+      "restriction": "Layanan ini terbatas untuk \"Faculty Staff and Members\" (dosen, staf, dan anggota) dan diakses melalui login ke sistem Maak."
+    },
+    "sa-taibah-university": {
+      "notes": "Halaman keamanan informasi Universitas Taibah menjelaskan hal yang perlu dilaporkan (phishing, malware, kebocoran data, rekayasa sosial) dan meminta pelapor mengirim detail melalui surel ke ISMS@taibahu.edu.sa (telepon 0148618888 ekst. 2332). Halaman ini menyatakan bahwa laporan melalui saluran resmi yang disetujui tidak menimbulkan tanggung jawab bagi pelapor, tetapi tidak memberikan otorisasi pengujian, hadiah, atau pengakuan bagi peneliti."
+    },
+    "sa-taif-csirt": {
+      "notes": "Halaman Administrasi Keamanan Siber Universitas Taif untuk melaporkan insiden siber atau kerentanan keamanan. Halaman ini ditujukan kepada \"الأعزاء منسوبي جامعة الطائف\" (para anggota Universitas Taif), menautkan formulir laporan insiden, dan mencantumkan ir@tu.edu.sa sebagai kanal email. Tidak ada kebijakan, safe harbor, atau hadiah yang dinyatakan.",
+      "restriction": "Pemberitahuan ini hanya ditujukan kepada anggota Universitas Taif (\"para anggota Universitas Taif\")."
+    },
+    "sa-tarabut-vdp": {
+      "notes": "Tarabut, penyedia open banking dan embedded finance yang berkantor pusat di Riyadh, menerbitkan program pengungkapan kerentanan yang mencakup *.tarabut.com dan *.tarabutgateway.io. Laporan dikirim ke vulnerability-disclosure@tarabut.com; pengujian harus non-destruktif dan tidak ada skema hadiah atau pengakuan yang dinyatakan. Pengungkapan publik memerlukan persetujuan eksplisit dari Tarabut.",
+      "restriction": "Pengungkapan publik memerlukan persetujuan eksplisit dari Tarabut, bahkan setelah kerentanan diperbaiki."
+    },
+    "sa-vision2030-securitytxt": {
+      "notes": "Situs web resmi Vision 2030 menerbitkan security.txt minimal yang mengirim laporan ke c.h.muhammad@ceda.cm.gov.sa, alamat pada domain Dewan Urusan Ekonomi dan Pembangunan, dengan masa berlaku hingga 2031. Tidak ada halaman kebijakan, safe harbor, pengakuan, atau hadiah yang disebutkan."
+    },
+    "sa-zid": {
+      "notes": "Zid menjalankan program hadiah kerentanan publik di bounty.zid.sa yang mencakup zid.sa, dashboard.zid.sa, mazeed.sa, API publik, aplikasi seluler, dan POS Zid Cashier. Peneliti mendaftar di platform dan mengirim laporan di sana; hadiah mengikuti keparahan CVSS, hingga USD 1.000 untuk masalah kritis, dengan bonus kualitas. Tidak ada pernyataan safe harbor atau program pengakuan yang diterbitkan.",
+      "reward_details": "Hadiah berdasarkan keparahan CVSS: Rendah hingga USD 150, Sedang hingga USD 300, Tinggi hingga USD 500, Kritis hingga USD 1.000, ditambah bonus untuk kualitas laporan dan saran perbaikan."
+    }
+  },
+  "_hashes": {
+    "sa-bugbounty-sa": {
+      "notes": "b4649397",
+      "reward_details": "ddb2db19"
+    },
+    "sa-five": {
+      "notes": "ee16a1e3",
+      "reward_details": "4f4e1bd1",
+      "restriction": "8a7c0c3e"
+    },
+    "sa-gamr-securitytxt": {
+      "notes": "60d11adf"
+    },
+    "sa-jahez": {
+      "notes": "236a28ca"
+    },
+    "sa-king-abdulaziz-university": {
+      "notes": "97419812"
+    },
+    "sa-king-saud-university": {
+      "notes": "471ab9dc"
+    },
+    "sa-ministry-of-tourism": {
+      "notes": "5a80ddc8"
+    },
+    "sa-najran-csirt": {
+      "notes": "e4c81d7e"
+    },
+    "sa-paytabs-bug-bounty": {
+      "notes": "0e819097",
+      "reward_details": "cf36802c",
+      "restriction": "7798d0ad"
+    },
+    "sa-qassim-university": {
+      "notes": "edc423e3"
+    },
+    "sa-ratepro": {
+      "notes": "1a63e466"
+    },
+    "sa-rekaz": {
+      "notes": "da69b6c7"
+    },
+    "sa-rewhats": {
+      "notes": "4fc0ada3"
+    },
+    "sa-sahm": {
+      "notes": "c3aa3b70"
+    },
+    "sa-saudi-arabia-amanahs-via-nca-haseen": {
+      "notes": "10f28304"
+    },
+    "sa-shaqra-csirt": {
+      "notes": "1af1285d",
+      "restriction": "5b8c284e"
+    },
+    "sa-taibah-university": {
+      "notes": "19c7ef48"
+    },
+    "sa-taif-csirt": {
+      "notes": "d783a74e",
+      "restriction": "a32c8345"
+    },
+    "sa-tarabut-vdp": {
+      "notes": "c59796fe",
+      "restriction": "07c001df"
+    },
+    "sa-vision2030-securitytxt": {
+      "notes": "08683857"
+    },
+    "sa-zid": {
+      "notes": "6ecaae14",
+      "reward_details": "7bc15f01"
+    }
+  }
+}

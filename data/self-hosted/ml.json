@@ -32,9 +32,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; web reporting platform launched Oct 2026; contact@mlcert.ml; official site requires direct browser verification; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; platform pelaporan web diluncurkan Oktober 2026; contact@mlcert.ml; URL resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; web reporting platform launched Oct 2026; contact@mlcert.ml; official site requires direct browser verification; passive-findings channel"
   }
 ]

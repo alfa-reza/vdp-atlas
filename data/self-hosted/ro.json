@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for 9z via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk 9z melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for 9z via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-aeroport-craiova",
@@ -71,10 +68,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Aeroport International Craiova via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Aeroport International Craiova melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Aeroport International Craiova via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-alist-magazine",
@@ -109,10 +103,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Alist Magazine via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Alist Magazine melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Alist Magazine via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-ancpi",
@@ -147,10 +138,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Agenția Națională de Cadastru și Publicitate Imobiliară via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Agenția Națională de Cadastru și Publicitate Imobiliară melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Agenția Națională de Cadastru și Publicitate Imobiliară via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-avocatul-poporului",
@@ -186,10 +174,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Instituția Avocatul Poporului via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Instituția Avocatul Poporului melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Instituția Avocatul Poporului via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-banca-transilvania",
@@ -224,10 +209,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Largest Romanian bank; scope = services in AS34184 and AS34358; 60-day fix commitment; PGP key 0x6F077A29C359A429. No participant limit.",
-      "id": "Bank terbesar Rumania; ruang lingkup layanan di AS34184 dan AS34358; komitmen perbaikan 60 hari; kunci PGP 0x6F077A29C359A429. Tanpa batas peserta."
-    }
+    "notes": "Largest Romanian bank; scope = services in AS34184 and AS34358; 60-day fix commitment; PGP key 0x6F077A29C359A429. No participant limit."
   },
   {
     "id": "ro-bb-shop",
@@ -263,10 +245,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for BB Shop via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk BB Shop melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for BB Shop via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-brasov-municipiu",
@@ -302,10 +281,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "ro-certsign",
@@ -341,10 +317,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CSIRT reporting contact via security.txt (file expired 2024-06-03); no testing authorization is stated.",
-      "id": "Kontak pelaporan CSIRT melalui security.txt (berkas kedaluwarsa 2024-06-03); tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "CSIRT reporting contact via security.txt (file expired 2024-06-03); no testing authorization is stated."
   },
   {
     "id": "ro-citatepedia",
@@ -379,10 +352,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
-      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
     "id": "ro-claus-web",
@@ -419,10 +389,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
-      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
     "id": "ro-cnas",
@@ -458,10 +425,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
-      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
     "id": "ro-cnpp",
@@ -497,10 +461,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
-      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
     "id": "ro-comuna-dezna",
@@ -536,10 +497,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Comuna Dezna via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Comuna Dezna melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Comuna Dezna via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-comuna-dumesti",
@@ -575,10 +533,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Comuna Dumesti via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Comuna Dumesti melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Comuna Dumesti via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-dictie",
@@ -614,10 +569,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact via security.txt only; no testing authorization is stated.",
-      "id": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
     "id": "ro-dnsc",
@@ -651,10 +603,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National Directorate for Cyber Security contact; vulnerability coordination channel; operational reporting mechanism.",
-      "id": "Kontak Direktorat Nasional Keamanan Siber; kanal koordinasi kerentanan; mekanisme pelaporan operasional."
-    }
+    "notes": "National Directorate for Cyber Security contact; vulnerability coordination channel; operational reporting mechanism."
   },
   {
     "id": "ro-doctorul-zilei",
@@ -690,10 +639,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Doctorul Zilei via security.txt; the linked policy page returned 404 and no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif untuk Doctorul Zilei melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Doctorul Zilei via security.txt; the linked policy page returned 404 and no testing authorization is stated."
   },
   {
     "id": "ro-dsp-bihor-direc-ia-de-s-n-tate-public-bihor",
@@ -728,10 +674,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "unknown; county public-health directorate security.txt pointing to a vendor contact (admin@citymanager.online); verify it is an official channel before sending details; passive-findings channel",
-      "id": "tidak diketahui; security.txt direktorat kesehatan masyarakat kabupaten yang menunjuk kontak vendor (admin@citymanager.online); verifikasi sebagai kanal resmi sebelum mengirim detail; kanal temuan pasif"
-    }
+    "notes": "unknown; county public-health directorate security.txt pointing to a vendor contact (admin@citymanager.online); verify it is an official channel before sending details; passive-findings channel"
   },
   {
     "id": "ro-ediconnect",
@@ -767,10 +710,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security reporting contact via security.txt; the linked contact page is a general contact and demo form, and no testing authorization is stated.",
-      "id": "Kontak pelaporan keamanan melalui security.txt; halaman kontak yang ditautkan adalah formulir kontak umum dan demo, dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security reporting contact via security.txt; the linked contact page is a general contact and demo form, and no testing authorization is stated."
   },
   {
     "id": "ro-ejobs",
@@ -805,10 +745,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for eJobs via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk eJobs melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for eJobs via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-galantom",
@@ -844,10 +781,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Galantom publishes a security.txt reporting contact. No testing authorization is stated, so this is a reporting channel only.",
-      "id": "Galantom menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan, jadi ini hanya saluran pelaporan."
-    }
+    "notes": "Galantom publishes a security.txt reporting contact. No testing authorization is stated, so this is a reporting channel only."
   },
   {
     "id": "ro-gorgova",
@@ -882,10 +816,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Gorgova publishes a security.txt reporting contact. No testing authorization is stated, so this is a reporting channel only.",
-      "id": "Gorgova menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan, jadi ini hanya saluran pelaporan."
-    }
+    "notes": "Gorgova publishes a security.txt reporting contact. No testing authorization is stated, so this is a reporting channel only."
   },
   {
     "id": "ro-growee",
@@ -919,10 +850,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "discovery credit on request; cross-tenant/RBAC targets; very low competition",
-      "id": "kredit penemuan atas permintaan; target cross-tenant/RBAC; kompetisi sangat rendah"
-    }
+    "notes": "discovery credit on request; cross-tenant/RBAC targets; very low competition"
   },
   {
     "id": "ro-imobiliare",
@@ -958,10 +886,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Imobiliare.ro via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Imobiliare.ro melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Imobiliare.ro via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-infomusic",
@@ -996,10 +921,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for InfoMusic.ro via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk InfoMusic.ro melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for InfoMusic.ro via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-listafirme",
@@ -1034,15 +956,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Written authorization must be requested before performing active security testing.",
-      "id": "Otorisasi tertulis harus diminta sebelum melakukan pengujian keamanan aktif."
+      "description": "Written authorization must be requested before performing active security testing."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ListaFirme.ro security.txt welcomes vulnerability reports, states there is no bug bounty or monetary reward, and does not authorize security testing without written authorization.",
-      "id": "Security.txt ListaFirme.ro menyambut laporan kerentanan, menyatakan tidak ada bug bounty atau imbalan uang, dan tidak mengizinkan pengujian keamanan tanpa otorisasi tertulis."
-    }
+    "notes": "ListaFirme.ro security.txt welcomes vulnerability reports, states there is no bug bounty or monetary reward, and does not authorize security testing without written authorization."
   },
   {
     "id": "ro-marius-pavel",
@@ -1078,10 +996,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Wedding photographer in Brasov. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
-      "id": "Fotografer pernikahan di Brasov. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
-    }
+    "notes": "Wedding photographer in Brasov. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
     "id": "ro-municipiul-sibiu",
@@ -1117,10 +1032,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists two contacts (dnsadmin@sibiu.ro and cic@sibiu.ro); its Policy line points to a data-protection page, not a VDP.",
-      "id": "security.txt mencantumkan dua kontak (dnsadmin@sibiu.ro dan cic@sibiu.ro); baris Policy mengarah ke halaman perlindungan data, bukan VDP."
-    }
+    "notes": "security.txt lists two contacts (dnsadmin@sibiu.ro and cic@sibiu.ro); its Policy line points to a data-protection page, not a VDP."
   },
   {
     "id": "ro-muzeul-grigore-antipa",
@@ -1155,10 +1067,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Muzeul Național de Istorie Naturală Grigore Antipa via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Muzeul Național de Istorie Naturală Grigore Antipa melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Muzeul Național de Istorie Naturală Grigore Antipa via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-muzeul-national-peles",
@@ -1193,10 +1102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National museum; security.txt lists a personal Gmail contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
-      "id": "Museum nasional; security.txt mencantumkan kontak Gmail pribadi. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
-    }
+    "notes": "National museum; security.txt lists a personal Gmail contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
     "id": "ro-observatorul-prahovean",
@@ -1231,10 +1137,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Prahova local news outlet; security.txt contact is the editorial address. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
-      "id": "Media berita lokal Prahova; kontak security.txt adalah alamat redaksi. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
-    }
+    "notes": "Prahova local news outlet; security.txt contact is the editorial address. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
     "id": "ro-politehnica-bucuresti-centrul-universitar-pitesti",
@@ -1269,10 +1172,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Pitești university centre of POLITEHNICA București in Romania. Its security.txt lists a reporting contact and a PGP key. No testing authorization is stated.",
-      "id": "Pusat universitas Pitești dari POLITEHNICA București di Rumania. security.txt-nya mencantumkan kontak pelaporan dan kunci PGP. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Pitești university centre of POLITEHNICA București in Romania. Its security.txt lists a reporting contact and a PGP key. No testing authorization is stated."
   },
   {
     "id": "ro-politia-de-frontiera-romana",
@@ -1308,10 +1208,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Romanian Border Police cybersecurity contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
-      "id": "Kontak keamanan siber Kepolisian Perbatasan Rumania. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
-    }
+    "notes": "Romanian Border Police cybersecurity contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
     "id": "ro-posturi-gov",
@@ -1347,10 +1244,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Romanian government jobs portal contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
-      "id": "Kontak portal lowongan pemerintah Rumania. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
-    }
+    "notes": "Romanian government jobs portal contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
     "id": "ro-primaria-timisoara",
@@ -1386,10 +1280,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Primaria Timisoara via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Primaria Timisoara melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Primaria Timisoara via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-rompetrol",
@@ -1425,10 +1316,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Rompetrol via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Rompetrol melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Rompetrol via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-senatul-romaniei",
@@ -1464,10 +1352,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Senate of Romania; security.txt Policy and Acknowledgments lines point to the juridic page, which showed no testing invitation. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test.",
-      "id": "Senat Rumania; baris Policy dan Acknowledgments di security.txt mengarah ke halaman juridic, yang tidak menunjukkan undangan pengujian. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
-    }
+    "notes": "Senate of Romania; security.txt Policy and Acknowledgments lines point to the juridic page, which showed no testing invitation. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
     "id": "ro-teatrul-national-marin-sorescu-craiova",
@@ -1503,10 +1388,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Romanian public cultural institution in Craiova. Its security.txt lists a reporting contact; the linked policy page is a privacy policy, not a vulnerability disclosure policy. No testing authorization is stated.",
-      "id": "Institusi budaya publik Rumania di Craiova. security.txt-nya mencantumkan kontak pelaporan; halaman policy yang ditautkan adalah kebijakan privasi, bukan kebijakan pengungkapan kerentanan. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Romanian public cultural institution in Craiova. Its security.txt lists a reporting contact; the linked policy page is a privacy policy, not a vulnerability disclosure policy. No testing authorization is stated."
   },
   {
     "id": "ro-tonica-group",
@@ -1543,10 +1425,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel for Tonica Group via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif untuk Tonica Group melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel for Tonica Group via security.txt; no testing authorization stated."
   },
   {
     "id": "ro-tradeville",
@@ -1581,10 +1460,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Romanian investment broker. Its security.txt lists a security reporting contact only. No testing authorization is stated.",
-      "id": "Pialang investasi asal Rumania. security.txt-nya hanya mencantumkan kontak pelaporan keamanan. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Romanian investment broker. Its security.txt lists a security reporting contact only. No testing authorization is stated."
   },
   {
     "id": "ro-universitatea-transilvania-din-brasov",
@@ -1620,10 +1496,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "ro-versuri",
@@ -1659,10 +1532,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Romanian lyrics website. Its security.txt lists a reporting contact only. No testing authorization is stated.",
-      "id": "Situs lirik asal Rumania. security.txt-nya hanya mencantumkan kontak pelaporan. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Romanian lyrics website. Its security.txt lists a reporting contact only. No testing authorization is stated."
   },
   {
     "id": "ro-vexio",
@@ -1697,10 +1567,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Romanian company website. Its security.txt lists noc@while1.ro as the reporting contact. No testing authorization is stated.",
-      "id": "Situs perusahaan asal Rumania. security.txt-nya mencantumkan noc@while1.ro sebagai kontak pelaporan. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Romanian company website. Its security.txt lists noc@while1.ro as the reporting contact. No testing authorization is stated."
   },
   {
     "id": "ro-vital-s-a",
@@ -1735,9 +1602,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Water and sewerage utility, Baia Mare. Acknowledgment within 7 calendar days, updates every 30 days, 90-day disclosure. Reports may also go to DNSC (anonymity on request). Do NOT test water/SCADA installations or offices. No participant limit.",
-      "id": "Utilitas air dan sanitasi, Baia Mare. Konfirmasi 7 hari kalender, pembaruan tiap 30 hari, pengungkapan 90 hari. Laporan juga bisa ke DNSC (anonim atas permintaan). JANGAN uji instalasi air/SCADA atau kantor. Tanpa batas peserta."
-    }
+    "notes": "Water and sewerage utility, Baia Mare. Acknowledgment within 7 calendar days, updates every 30 days, 90-day disclosure. Reports may also go to DNSC (anonymity on request). Do NOT test water/SCADA installations or offices. No participant limit."
   }
 ]

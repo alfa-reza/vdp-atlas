@@ -8,10 +8,20 @@ restrictions, passive-only, unverified external) is never hidden in a fold.
 """
 from __future__ import annotations
 
-import re
+import pathlib
 import string
+import sys
+from typing import Any
 
-from dataset import clean_display_name, clean_note_prose, is_uninformative, present_list, present_str
+_SCRIPTS_DIR = str(pathlib.Path(__file__).resolve().parent)
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
+
+import i18n  # noqa: E402
+from dataset import clean_display_name, clean_note_prose, is_uninformative, present_list, present_str  # noqa: E402
+
+_REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
+_UI_CACHE: dict[tuple[str, str, float, float], dict[str, Any]] = {}
 
 # Icons are local thesvg UI SVG files under assets/icons/ (CC BY 4.0, see
 # notice/README.md), referenced as <img> tags because GitHub strips inline
@@ -38,27 +48,6 @@ LEGEND_ORDER = [
     "coins", "shield", "shield-check", "trophy", "certificate", "award",
     "mail", "gift", "badge-check", "chart-column", "lock", "inbox",
 ]
-
-
-def icon(name: str, lang: str = "en", base: str = "") -> str:
-    label = ICON_LABEL.get(name, ("", ""))[1 if lang == "id" else 0]
-    label = label.replace('"', "&quot;")
-    return f'<img src="{base}assets/icons/{name}.svg" width="16" height="16" alt="{label}" title="{label}">'
-
-
-def page_icons_self(programs) -> set:
-    used: set = set()
-    for p in programs:
-        used.update(self_entry_icons(p))
-    return used
-
-
-def page_icons_hosted(entries) -> set:
-    used: set = set()
-    for e in entries:
-        used.update(hosted_entry_icons(e))
-    return used
-
 
 RECOGNITION_ICONS = {
     "hall_of_fame": "trophy",
@@ -88,6 +77,90 @@ SAFE_HARBOR_LABEL = {
 STATE_LABEL_EN = {"paused": "paused", "closed": "closed", "invite_only": "invite-only"}
 
 
+def _get_ui(lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> dict[str, Any]:
+    if ui is not None:
+        return ui
+    base = pathlib.Path(root) if root is not None else _REPO_ROOT
+    en_path = base / "locales" / i18n.BASE_LANG / "ui.json"
+    lang_path = base / "locales" / lang / "ui.json"
+    en_mtime = en_path.stat().st_mtime if en_path.is_file() else -1.0
+    lang_mtime = lang_path.stat().st_mtime if lang_path.is_file() else -1.0
+    key = (str(base), lang, en_mtime, lang_mtime)
+    if key in _UI_CACHE:
+        return _UI_CACHE[key]
+    try:
+        loaded = i18n.load_ui(base, lang) if (en_mtime >= 0 or lang_mtime >= 0) else {}
+    except Exception:
+        loaded = {}
+    _UI_CACHE[key] = loaded
+    return loaded
+
+
+def _ui_str(ui: dict[str, Any], section: str, key: str, default: str) -> str:
+    sec = ui.get(section)
+    if isinstance(sec, dict):
+        val = sec.get(key)
+        if isinstance(val, str) and val != "":
+            return val
+    return default
+
+
+def icon_label(name: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
+    fallback = ICON_LABEL.get(name, ("", ""))[1 if lang == "id" else 0]
+    return _ui_str(_get_ui(lang, root, ui), "icons", name, fallback)
+
+
+def recognition_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
+    fallback = RECOGNITION_LABEL.get(lang, RECOGNITION_LABEL["en"]).get(key, "")
+    return _ui_str(_get_ui(lang, root, ui), "recognition", key, fallback)
+
+
+def reward_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
+    fallback = REWARD_LABEL.get(lang, REWARD_LABEL["en"]).get(key, "")
+    return _ui_str(_get_ui(lang, root, ui), "reward", key, fallback)
+
+
+def safe_harbor_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
+    fallback = SAFE_HARBOR_LABEL.get(lang, SAFE_HARBOR_LABEL["en"]).get(key, "")
+    return _ui_str(_get_ui(lang, root, ui), "safe_harbor", key, fallback)
+
+
+def icon(
+    name: str,
+    lang: str = "en",
+    base: str = "",
+    *,
+    root: pathlib.Path | None = None,
+    ui: dict[str, Any] | None = None,
+) -> str:
+    label = icon_label(name, lang, root, ui).replace('"', "&quot;")
+    return f'<img src="{base}assets/icons/{name}.svg" width="16" height="16" alt="{label}" title="{label}">'
+
+
+def _restriction_text(p: dict, lang: str = "en") -> str:
+    """Extract restriction text from either multilingual or single-lang hydrated programs."""
+    restr = p.get("restriction")
+    if not isinstance(restr, dict):
+        return ""
+    if "description" in restr:
+        return present_str(restr.get("description"))
+    return present_str(restr.get(lang) or restr.get(i18n.BASE_LANG))
+
+
+def page_icons_self(programs, lang: str = "en") -> set:
+    used: set = set()
+    for p in programs:
+        used.update(self_entry_icons(p, lang))
+    return used
+
+
+def page_icons_hosted(entries) -> set:
+    used: set = set()
+    for e in entries:
+        used.update(hosted_entry_icons(e))
+    return used
+
+
 def esc_text(s) -> str:
     return str(s).replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
 
@@ -104,7 +177,14 @@ def link(name, url) -> str:
     return f"[{label}]({safe_url(url)})" if url else f"**{label}**"
 
 
-def legend(lang: str = "en", icon_base: str = "", icons=None) -> str:
+def legend(
+    lang: str = "en",
+    icon_base: str = "",
+    icons=None,
+    *,
+    root: pathlib.Path | None = None,
+    ui: dict[str, Any] | None = None,
+) -> str:
     """Collapsed icon legend listing only ``icons`` (default: all known).
 
     Pages pass the set of icons their entries actually use, so a legend
@@ -114,13 +194,20 @@ def legend(lang: str = "en", icon_base: str = "", icons=None) -> str:
     wanted = [n for n in LEGEND_ORDER if icons is None or n in icons]
     if not wanted:
         return ""
-    idx = 1 if lang == "id" else 0
-    title = "Legenda ikon" if lang == "id" else "Icon legend"
-    rows = [f"- {icon(name, lang, icon_base)} {ICON_LABEL[name][idx]}" for name in wanted]
-    if lang == "id":
-        note = "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*"
-    else:
-        note = "*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*"
+    ui_doc = _get_ui(lang, root, ui)
+    title = _ui_str(
+        ui_doc,
+        "labels",
+        "icon_legend_title",
+        "Legenda ikon" if lang == "id" else "Icon legend",
+    )
+    rows = [f"- {icon(name, lang, icon_base, ui=ui_doc)} {icon_label(name, lang, ui=ui_doc)}" for name in wanted]
+    default_note = (
+        "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*"
+        if lang == "id"
+        else "*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*"
+    )
+    note = _ui_str(ui_doc, "labels", "icon_legend_note", default_note)
     return "\n".join([
         "<details>",
         f"<summary><strong>{title}</strong></summary>",
@@ -148,6 +235,7 @@ def alpha_anchor(name: str, prefix: str = "letter") -> str:
     ch = (name or "").strip()[:1] or "#"
     key = ch.lower() if ch in _ASCII_LETTERS else "other"
     return f'<a id="{prefix}-{key}"></a>'
+
 
 _ASCII_LETTERS = string.ascii_letters
 
@@ -182,9 +270,7 @@ def self_entry_icons(p: dict, lang: str = "en") -> list[str]:
             icons.append(RECOGNITION_ICONS[rec])
     if p.get("reward") == "token":
         icons.append("gift")
-    restr = p.get("restriction")
-    restr_text = present_str(restr.get(lang) or restr.get("en")) if isinstance(restr, dict) else ""
-    if restr_text:
+    if _restriction_text(p, lang):
         icons.append("lock")
     return _dedup_icons(icons)
 
@@ -200,7 +286,16 @@ def hosted_entry_icons(e: dict) -> list[str]:
     return _dedup_icons(icons)
 
 
-def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str, icon_base: str = "") -> str:
+def render_self_entry(
+    p: dict,
+    country_en: str,
+    is_global: bool,
+    lang: str,
+    icon_base: str = "",
+    *,
+    root: pathlib.Path | None = None,
+    ui: dict[str, Any] | None = None,
+) -> str:
     """One compact bullet: linked name, conditional icons, textual state.
 
     No per-entry detail block: repeating an "Additional information"
@@ -209,20 +304,20 @@ def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str, icon
     text that always stays visible is an eligibility restriction.
     """
     is_id = lang == "id"
+    ui_doc = _get_ui(lang, root, ui)
     dname = clean_display_name(p["name"], country_en, is_global)
     headline = link(dname, present_str(p.get("official_url")))
     icons = self_entry_icons(p, lang)
     parts = [headline]
     if icons:
-        parts.append(" ".join(icon(name, lang, icon_base) for name in icons))
+        parts.append(" ".join(icon(name, lang, icon_base, ui=ui_doc) for name in icons))
     sh = present_str(p.get("safe_harbor"))
     if sh == "partial":
-        parts.append("(partial)" if not is_id else "(parsial)")
+        parts.append(_ui_str(ui_doc, "labels", "partial_tag", "(parsial)" if is_id else "(partial)"))
     if p.get("program_type") == "passive":
-        parts.append("(passive)" if not is_id else "(pasif)")
+        parts.append(_ui_str(ui_doc, "labels", "passive_tag", "(pasif)" if is_id else "(passive)"))
     lines = ["- " + " ".join(parts)]
-    restr = p.get("restriction")
-    restr_text = present_str(restr.get(lang) or restr.get("en")) if isinstance(restr, dict) else ""
+    restr_text = _restriction_text(p, lang)
     if restr_text:
         # Restriction on its own continuation line keeps the headline
         # scannable without hiding a safety-relevant condition.
@@ -239,7 +334,13 @@ def format_passive_line(p: dict, country_en: str, is_global: bool, lang: str, ic
     return render_self_entry(p, country_en, is_global, lang, icon_base)
 
 
-def render_hosted_entry(e: dict, icon_base: str = "") -> str:
+def render_hosted_entry(
+    e: dict,
+    icon_base: str = "",
+    *,
+    root: pathlib.Path | None = None,
+    ui: dict[str, Any] | None = None,
+) -> str:
     """Compact hosted bullet: link, bounty/safe-harbor icons, textual state.
 
     Scraper metadata (scope counts, reward ranges, inferred country, ...)
@@ -248,13 +349,14 @@ def render_hosted_entry(e: dict, icon_base: str = "") -> str:
     full record remains in the platform JSON. 'stated'/'partial' keep the
     shield icon and are never upgraded to verified 'explicit'.
     """
+    ui_doc = _get_ui("en", root, ui)
     headline = link(str(e.get("name", "")).strip(), e.get("program_url"))
     icons = hosted_entry_icons(e)
     parts = [headline]
     if icons:
-        parts.append(" ".join(icon(name, "en", icon_base) for name in icons))
+        parts.append(" ".join(icon(name, "en", icon_base, ui=ui_doc) for name in icons))
     if present_str(e.get("safe_harbor")) == "partial":
-        parts.append("(partial)")
+        parts.append(_ui_str(ui_doc, "labels", "partial_tag", "(partial)"))
     state_text = STATE_LABEL_EN.get(present_str(e.get("submission_state")), "")
     if state_text:
         parts.append(f"({state_text})")

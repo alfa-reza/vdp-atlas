@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Civil-society organization, not a government body. Scope: cybersyria.org and subdomains, its own infrastructure, and provider misconfigurations belonging to it. Third-party services, DoS, social engineering and raw scanner output are excluded. No SLA stated. No participant limit. No AI rules stated.",
-      "id": "Organisasi masyarakat sipil, bukan lembaga pemerintah. Cakupan: cybersyria.org dan subdomain, infrastruktur sendiri, serta salah konfigurasi penyedia miliknya. Layanan pihak ketiga, DoS, rekayasa sosial dan keluaran scanner mentah dikecualikan. Tanpa SLA. Tanpa batas peserta. Belum ada aturan AI."
-    }
+    "notes": "Civil-society organization, not a government body. Scope: cybersyria.org and subdomains, its own infrastructure, and provider misconfigurations belonging to it. Third-party services, DoS, social engineering and raw scanner output are excluded. No SLA stated. No participant limit. No AI rules stated."
   },
   {
     "id": "sy-nans-information-security-center",
@@ -70,9 +67,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Syrian government network agency; it sells security scanning/pen-testing services and runs an incident centre, not a VDP. No disclosure policy or safe harbor. Contact only, never test.",
-      "id": "Badan jaringan pemerintah Suriah; menjual layanan pemindaian/uji penetrasi dan menjalankan pusat insiden, bukan VDP. Tanpa kebijakan pengungkapan atau safe harbor. Hanya kontak, jangan menguji."
-    }
+    "notes": "Syrian government network agency; it sells security scanning/pen-testing services and runs an incident centre, not a VDP. No disclosure policy or safe harbor. Contact only, never test."
   }
 ]

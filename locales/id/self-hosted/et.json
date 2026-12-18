@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "ET"
+  },
+  "entries": {
+    "et-addis-ababa-university": {
+      "notes": "surat apresiasi terbukti (24 Agu 2026); ict@aau.edu.et; temuan pasif saja, minta surat secara sopan; kanal temuan pasif"
+    },
+    "et-commercial-bank-of-ethiopia-vulnerability-disclosure": {
+      "notes": "Prosedur pengungkapan kerentanan yang diterbitkan sendiri oleh bank milik negara terbesar di Ethiopia, pertama terbit 25 Maret 2023. Cakupannya meliputi *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, aplikasi seluler, dan desktop. Laporan dikirim ke cybersecurity@cbe.com.et (informationsecurity@cbe.com.et juga tercantum); peneliti diminta menunggu setidaknya 120 hari kerja sebelum mengungkapkan ke publik. Tidak ada hadiah maupun pengakuan. PDF kebijakan tidak dapat dijangkau saat verifikasi akhir pada 2026-12-10, jadi status safe harbor dicatat sebagai unknown."
+    },
+    "et-ethio-cert-insa": {
+      "notes": "tanpa pengakuan yang dijanjikan; ethiocert@insa.gov.et; responsivitas ke peneliti asing diragukan; temuan pasif saja; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "et-addis-ababa-university": {
+      "notes": "33a8d00c"
+    },
+    "et-commercial-bank-of-ethiopia-vulnerability-disclosure": {
+      "notes": "f726e26a"
+    },
+    "et-ethio-cert-insa": {
+      "notes": "81ef7fcb"
+    }
+  }
+}

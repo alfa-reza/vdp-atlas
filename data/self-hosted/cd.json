@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; no report contact or alerts visible on homepage; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; tanpa kontak laporan/alert yang terlihat di homepage; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; no report contact or alerts visible on homepage; passive-findings channel"
   },
   {
     "id": "cd-cnc-cyberalerte",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official cybercrime reporting platform of the Conseil National de Cyberdéfense, a specialised service of the DRC Presidency created by Ordonnance-Loi n°23/170 of 2023. Reports can be made anonymously or with identity and receive a tracking number. A companion Alerte VIP portal targets public figures. No vulnerability disclosure terms, safe harbor or rewards are published.",
-      "id": "Platform pelaporan kejahatan siber resmi Conseil National de Cyberdéfense, layanan khusus Kepresidenan RDK yang dibentuk oleh Ordonnance-Loi n°23/170 tahun 2023. Laporan dapat dikirim anonim atau dengan identitas dan memperoleh nomor pelacakan. Portal pendamping Alerte VIP ditujukan bagi tokoh publik. Tidak ada ketentuan divulgasi kerentanan, safe harbor, atau imbalan yang dipublikasikan."
-    },
+    "notes": "Official cybercrime reporting platform of the Conseil National de Cyberdéfense, a specialised service of the DRC Presidency created by Ordonnance-Loi n°23/170 of 2023. Reports can be made anonymously or with identity and receive a tracking number. A companion Alerte VIP portal targets public figures. No vulnerability disclosure terms, safe harbor or rewards are published.",
     "program_type": "passive"
   },
   {
@@ -107,10 +101,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; local contact info@interieur.gouv.cd, no policy; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kontak lokal info@interieur.gouv.cd, tanpa kebijakan; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; local contact info@interieur.gouv.cd, no policy; passive-findings channel"
   },
   {
     "id": "cd-yaboo-cd",
@@ -145,10 +136,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Congolese (DRC) news, jobs and tenders portal operated by SENTECH RDC in Kinshasa. Its security page and RFC 9116 security.txt give securite@yaboo.cd and a phone number for vulnerability reports, with acknowledgement promised within 72 hours. No safe harbor statement, recognition or reward is published.",
-      "id": "Portal berita, lowongan, dan tender Kongo (RDK) yang dioperasikan SENTECH RDC di Kinshasa. Halaman keamanan dan security.txt sesuai RFC 9116 mencantumkan securite@yaboo.cd dan nomor telepon untuk laporan kerentanan, dengan janji konfirmasi dalam 72 jam. Tidak ada pernyataan safe harbor, pengakuan, atau imbalan yang dipublikasikan."
-    },
+    "notes": "Congolese (DRC) news, jobs and tenders portal operated by SENTECH RDC in Kinshasa. Its security page and RFC 9116 security.txt give securite@yaboo.cd and a phone number for vulnerability reports, with acknowledgement promised within 72 hours. No safe harbor statement, recognition or reward is published.",
     "program_type": "passive"
   }
 ]

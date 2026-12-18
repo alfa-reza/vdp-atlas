@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; national CERT under NITA-U (also info@nita.go.ug). Identity note: distinct from UCC CERT below; this entry previously merged the two",
-      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; CERT nasional di bawah NITA-U (juga info@nita.go.ug). Catatan identitas: berbeda dari UCC CERT di bawah; entri ini sebelumnya menggabungkan keduanya"
-    }
+    "notes": "no recognition promised; passive-findings channel; national CERT under NITA-U (also info@nita.go.ug). Identity note: distinct from UCC CERT below; this entry previously merged the two"
   },
   {
     "id": "ug-makerere-university-dicts",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; verified incident channel ictsupport@mak.ac.ug; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kanal insiden terverifikasi ictsupport@mak.ac.ug; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; verified incident channel ictsupport@mak.ac.ug; passive-findings channel"
   },
   {
     "id": "ug-mtn-uganda-security-txt",
@@ -105,10 +99,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Local RFC 9116 security.txt headed 'MTN Secure Vulnerability Disclosure'; contacts are cybersecurity@mtn.com (group) and ITSSSecurity.UG@mtn.com (Uganda). The MTN Group HackerOne program is already listed separately in GLOBAL; this entry records the Uganda subsidiary's own domain-level channel. No policy, safe harbor or reward is stated.",
-      "id": "security.txt RFC 9116 lokal berjudul 'MTN Secure Vulnerability Disclosure'; kontaknya cybersecurity@mtn.com (grup) dan ITSSSecurity.UG@mtn.com (Uganda). Program HackerOne MTN Group sudah tercatat terpisah di GLOBAL; entri ini mencatat kanal domain milik anak perusahaan Uganda. Tidak ada kebijakan, safe harbor, atau hadiah."
-    },
+    "notes": "Local RFC 9116 security.txt headed 'MTN Secure Vulnerability Disclosure'; contacts are cybersecurity@mtn.com (group) and ITSSSecurity.UG@mtn.com (Uganda). The MTN Group HackerOne program is already listed separately in GLOBAL; this entry records the Uganda subsidiary's own domain-level channel. No policy, safe harbor or reward is stated.",
     "program_type": "passive"
   },
   {
@@ -144,10 +135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "education-network coordination channel (not open testing); constituency = RENU member institutions; RFC 2350 at https://cert.renu.ac.ug/csirt-character/ (also info@renu.ac.ug); strongest track record of this group; passive-findings channel",
-      "id": "kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); konstituensi institusi anggota RENU; RFC 2350 di https://cert.renu.ac.ug/csirt-character/ (juga info@renu.ac.ug); rekam jejak terkuat di grup ini; kanal temuan pasif"
-    }
+    "notes": "education-network coordination channel (not open testing); constituency = RENU member institutions; RFC 2350 at https://cert.renu.ac.ug/csirt-character/ (also info@renu.ac.ug); strongest track record of this group; passive-findings channel"
   },
   {
     "id": "ug-ucc-cert",
@@ -182,10 +170,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; Uganda Communications Commission CERT; distinct from CERT.UG/CC (NITA-U) above",
-      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; CERT Uganda Communications Commission; berbeda dari CERT.UG/CC (NITA-U) di atas"
-    }
+    "notes": "no recognition promised; passive-findings channel; Uganda Communications Commission CERT; distinct from CERT.UG/CC (NITA-U) above"
   },
   {
     "id": "ug-wifii-liky-corporation",
@@ -219,9 +204,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; ack within 24 work hours claimed; verify full policy + scope live before active testing",
-      "id": "tanpa pengakuan yang dijanjikan; klaim ack 24 jam kerja; verifikasi kebijakan penuh + scope secara live sebelum pengujian aktif"
-    }
+    "notes": "no recognition promised; ack within 24 work hours claimed; verify full policy + scope live before active testing"
   }
 ]

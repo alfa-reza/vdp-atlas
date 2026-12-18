@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt names a security contact and a Responsible Disclosure Guideline. The guideline page was behind a bot challenge when checked, so its terms could not be read.",
-      "id": "security.txt mencantumkan kontak keamanan dan Pedoman Pengungkapan Bertanggung Jawab. Halaman pedoman berada di balik tantangan bot saat diperiksa, sehingga ketentuannya tidak dapat dibaca."
-    }
+    "notes": "security.txt names a security contact and a Responsible Disclosure Guideline. The guideline page was behind a bot challenge when checked, so its terms could not be read."
   },
   {
     "id": "au-act-government-vdp",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ACT Government VDP for sharing findings with optional Hall of Fame; explicitly does not authorize penetration testing or provide safe harbor.",
-      "id": "VDP Pemerintah ACT untuk berbagi temuan dengan Hall of Fame opsional; secara eksplisit tidak mengizinkan pengujian penetrasi atau memberikan safe harbor."
-    }
+    "notes": "ACT Government VDP for sharing findings with optional Hall of Fame; explicitly does not authorize penetration testing or provide safe harbor."
   },
   {
     "id": "au-airtasker",
@@ -106,10 +100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a security contact address. Its Expires field is in the past, so the file may be stale.",
-      "id": "security.txt memuat alamat kontak keamanan. Kolom Expires sudah lewat, sehingga berkas mungkin kedaluwarsa."
-    }
+    "notes": "security.txt publishes a security contact address. Its Expires field is in the past, so the file may be stale."
   },
   {
     "id": "au-airwallex",
@@ -137,20 +128,14 @@
       "none"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "Monetary rewards at the discretion of the reward panel; amounts vary with severity and originality.",
-      "id": "Hadiah uang sesuai kebijakan panel hadiah; jumlahnya bervariasi menurut tingkat keparahan dan orisinalitas."
-    },
+    "reward_details": "Monetary rewards at the discretion of the reward panel; amounts vary with severity and originality.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope is essentially all Airwallex-owned web services on *.airwallex.com that handle sensitive user data. Automated scanners, DoS, social engineering and listed low-impact findings are excluded.",
-      "id": "Cakupan pada dasarnya semua layanan web milik Airwallex di *.airwallex.com yang menangani data pengguna sensitif. Pemindai otomatis, DoS, rekayasa sosial, dan temuan berdampak rendah yang tercantum dikecualikan."
-    }
+    "notes": "Scope is essentially all Airwallex-owned web services on *.airwallex.com that handle sensitive user data. Automated scanners, DoS, social engineering and listed low-impact findings are excluded."
   },
   {
     "id": "au-alcova",
@@ -185,10 +170,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Alcova Software Pty Ltd policy covers its own products, sets testing rules, and offers public recognition only, with no monetary bounty.",
-      "id": "Kebijakan Alcova Software Pty Ltd mencakup produknya sendiri, menetapkan aturan pengujian, dan hanya menawarkan pengakuan publik tanpa bounty uang."
-    }
+    "notes": "Alcova Software Pty Ltd policy covers its own products, sets testing rules, and offers public recognition only, with no monetary bounty."
   },
   {
     "id": "au-asd-acsc",
@@ -222,10 +204,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "formal CVD intake: ASD's ACSC accepts reports of not-yet-public vulnerabilities (high-impact, critical-infrastructure, and major business/government systems) through a secure reporting process and coordinates disclosure with vendors; no safe harbor, testing scope, or public credit promised on the program page",
-      "id": "intake CVD formal ASD: formulir \"Report a vulnerability\" di cyber.gov.au menerima kerentanan sistem/produk Australia berdampak tinggi yang belum diketahui vendor (scope produk/sistem; bukan lisensi umum menguji sistem pemerintah; agency menjalankan VDP mereka sendiri di bawah kerangka ini); tanpa kredit publik dijanjikan"
-    }
+    "notes": "formal CVD intake: ASD's ACSC accepts reports of not-yet-public vulnerabilities (high-impact, critical-infrastructure, and major business/government systems) through a secure reporting process and coordinates disclosure with vendors; no safe harbor, testing scope, or public credit promised on the program page"
   },
   {
     "id": "au-asic",
@@ -259,10 +238,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ASIC's Vulnerability Disclosure Program accepts reports by email at vulnerability.disclosures@asic.gov.au. No compensation is offered; ASIC publishes reporter names or aliases on request. Scope includes asic.gov.au, moneysmart.gov.au and other ASIC services.",
-      "id": "Program Pengungkapan Kerentanan ASIC menerima laporan lewat email vulnerability.disclosures@asic.gov.au. Tidak ada kompensasi; ASIC mencantumkan nama atau alias pelapor atas permintaan. Cakupan mencakup asic.gov.au, moneysmart.gov.au, dan layanan ASIC lainnya."
-    },
+    "notes": "ASIC's Vulnerability Disclosure Program accepts reports by email at vulnerability.disclosures@asic.gov.au. No compensation is offered; ASIC publishes reporter names or aliases on request. Scope includes asic.gov.au, moneysmart.gov.au and other ASIC services.",
     "program_type": "passive"
   },
   {
@@ -298,10 +274,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a security email address and PGP key; no policy page is published.",
-      "id": "security.txt mencantumkan email keamanan dan kunci PGP; tidak ada halaman kebijakan yang dipublikasikan."
-    }
+    "notes": "security.txt lists a security email address and PGP key; no policy page is published."
   },
   {
     "id": "au-ausgrid",
@@ -335,10 +308,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Electricity distribution network operator (NSW). Physical access, data exfiltration, social engineering and DoS prohibited. Employees and engaged contractors are excluded from participating. No participant limit for the public.",
-      "id": "Operator distribusi listrik (NSW). Akses fisik, eksfiltrasi data, social engineering dan DoS dilarang. Karyawan dan kontraktor yang terlibat dikecualikan. Tanpa batas peserta untuk publik."
-    }
+    "notes": "Electricity distribution network operator (NSW). Physical access, data exfiltration, social engineering and DoS prohibited. Employees and engaged contractors are excluded from participating. No participant limit for the public."
   },
   {
     "id": "au-aussie-broadband",
@@ -372,10 +342,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hall of Fame (2 names); explicitly no monetary compensation",
-      "id": "Hall of Fame (2 nama); eksplisit tanpa kompensasi moneter"
-    }
+    "notes": "Hall of Fame (2 names); explicitly no monetary compensation"
   },
   {
     "id": "au-australia-post",
@@ -409,10 +376,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public recognition on official page (list appears empty; verify live); first contact ≤72h; automated scanners banned and scanner reports rejected; own accounts only",
-      "id": "pengakuan publik di halaman resmi (daftar tampak kosong; verifikasi live); kontak awal ≤72 jam; scanner otomatis dilarang dan laporan scanner ditolak; hanya akun sendiri"
-    }
+    "notes": "public recognition on official page (list appears empty; verify live); first contact ≤72h; automated scanners banned and scanner reports rejected; own accounts only"
   },
   {
     "id": "au-banksa",
@@ -446,10 +410,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Australian bank (Westpac group) with a responsible disclosure page.",
-      "id": "Bank Australia (grup Westpac) dengan halaman pengungkapan yang bertanggung jawab."
-    }
+    "notes": "Australian bank (Westpac group) with a responsible disclosure page."
   },
   {
     "id": "au-bendigo-bank",
@@ -484,10 +445,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bendigo Bank Bugcrowd-backed VDP with Bugcrowd Standard Disclosure Terms; lacks explicit Bugcrowd Safe Harbor badge.",
-      "id": "VDP Bendigo Bank di Bugcrowd dengan Ketentuan Pengungkapan Standar Bugcrowd; tidak memiliki lencana Safe Harbor eksplisit."
-    }
+    "notes": "Bendigo Bank Bugcrowd-backed VDP with Bugcrowd Standard Disclosure Terms; lacks explicit Bugcrowd Safe Harbor badge."
   },
   {
     "id": "au-bupa-australia",
@@ -522,10 +480,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. Bugcrowd HoF; no monetary reward; strict non-disclosure; ⚠️ health data",
-      "id": "Terbuka untuk peneliti internasional. HoF Bugcrowd; tanpa reward moneter; non-disclosure ketat; ⚠️ data kesehatan"
-    }
+    "notes": "Open to international researchers. Bugcrowd HoF; no monetary reward; strict non-disclosure; ⚠️ health data"
   },
   {
     "id": "au-cenet-limited",
@@ -559,10 +514,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "recognition promised, list empty; email permission first",
-      "id": "pengakuan dijanjikan, daftar kosong; email izin dulu"
-    }
+    "notes": "recognition promised, list empty; email permission first"
   },
   {
     "id": "au-city-of-bendigo",
@@ -597,10 +549,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a vulnerability-reporting email address for the council. No policy page, scope or safe-harbour statement is published.",
-      "id": "security.txt memuat alamat email pelaporan kerentanan untuk dewan kota. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour."
-    }
+    "notes": "security.txt publishes a vulnerability-reporting email address for the council. No policy page, scope or safe-harbour statement is published."
   },
   {
     "id": "au-commbank",
@@ -633,10 +582,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Self-published vulnerability disclosure program. Reports go by email to vulnerability@cba.com.au (PGP key available). The page lists prohibited research activities and states CommBank does not waive any rights; it offers thanks but no compensation.",
-      "id": "Program pengungkapan kerentanan yang diterbitkan sendiri. Laporan dikirim lewat email ke vulnerability@cba.com.au (tersedia kunci PGP). Halaman ini memuat daftar aktivitas riset yang dilarang dan menyatakan CommBank tidak melepaskan haknya; mereka berterima kasih tetapi tidak memberi kompensasi."
-    },
+    "notes": "Self-published vulnerability disclosure program. Reports go by email to vulnerability@cba.com.au (PGP key available). The page lists prohibited research activities and states CommBank does not waive any rights; it offers thanks but no compensation.",
     "program_type": "active"
   },
   {
@@ -671,10 +617,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Testing prohibited; passive/incidental findings only. Public acknowledgement register (38 names, international researchers proven); program does not authorize active testing; report incidental findings only, or get written permission first; ack ≤5 workdays",
-      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Register pengakuan publik (38 nama, peneliti internasional terbukti); program tidak mengizinkan pengujian aktif; laporkan temuan insidental saja atau minta izin tertulis dulu; ack ≤5 hari kerja"
-    }
+    "notes": "⚠️ Testing prohibited; passive/incidental findings only. Public acknowledgement register (38 names, international researchers proven); program does not authorize active testing; report incidental findings only, or get written permission first; ack ≤5 workdays"
   },
   {
     "id": "au-department-of-health-disability-and-ageing",
@@ -708,10 +651,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. department policy invites researchers to share findings on department/public credit systems accessed lawfully; reports via the ACSC form; public finder-credit list (30+ names, many international); no compensation; ⚠️ health-public credit services; minimal PoC",
-      "id": "Terbuka untuk peneliti internasional. kebijakan disclosure tersendiri di bawah kerangka ACSC: akses sah dengan itikad baik, tanpa eksploitasi/exfiltration; kredit penemu terbukti (daftar 30+ nama); laporan via formulir ASD/ACSC; ⚠️ layanan kredit publik kesehatan; PoC minimal"
-    }
+    "notes": "Open to international researchers. department policy invites researchers to share findings on department/public credit systems accessed lawfully; reports via the ACSC form; public finder-credit list (30+ names, many international); no compensation; ⚠️ health-public credit services; minimal PoC"
   },
   {
     "id": "au-department-of-home-affairs",
@@ -744,10 +684,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Department of Home Affairs Vulnerability Disclosure Program: email VulnerabilityDisclosure@homeaffairs.gov.au. The department does not pay for reports and publishes acknowledgements with permission. The security.txt Expires date had passed at the time of research but the VDP page is live.",
-      "id": "Program Pengungkapan Kerentanan Departemen Home Affairs: email VulnerabilityDisclosure@homeaffairs.gov.au. Departemen tidak membayar laporan dan menerbitkan ucapan terima kasih dengan izin. Tanggal kedaluwarsa security.txt sudah lewat saat penelitian, tetapi halaman VDP masih aktif."
-    },
+    "notes": "Department of Home Affairs Vulnerability Disclosure Program: email VulnerabilityDisclosure@homeaffairs.gov.au. The department does not pay for reports and publishes acknowledgements with permission. The security.txt Expires date had passed at the time of research but the VDP page is live.",
     "program_type": "active"
   },
   {
@@ -778,20 +715,14 @@
       "thanks"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Bounties paid in USDT on Ethereum for valid, previously unknown, in-scope findings, graded by severity and real-world impact.",
-      "id": "Hadiah dibayarkan dalam USDT di Ethereum untuk temuan valid, belum diketahui sebelumnya, dan dalam cakupan, dinilai berdasarkan keparahan dan dampak nyata."
-    },
+    "reward_details": "Bounties paid in USDT on Ethereum for valid, previously unknown, in-scope findings, graded by severity and real-world impact.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Self-run programme, no platform. Scope: digitalsurge.com.au, app.digitalsurge.com.au, mcp.digitalsurge.com.au and the current iOS/Android apps. Test with your own accounts; reports by email with the subject starting 'Security report'.",
-      "id": "Program yang dijalankan sendiri, tanpa platform. Cakupan: digitalsurge.com.au, app.digitalsurge.com.au, mcp.digitalsurge.com.au dan aplikasi iOS/Android terbaru. Uji dengan akun sendiri; laporan lewat email dengan subjek diawali 'Security report'."
-    }
+    "notes": "Self-run programme, no platform. Scope: digitalsurge.com.au, app.digitalsurge.com.au, mcp.digitalsurge.com.au and the current iOS/Android apps. Test with your own accounts; reports by email with the subject starting 'Security report'."
   },
   {
     "id": "au-dopetech",
@@ -826,10 +757,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Coordinated disclosure for the DopeTech production website in Australia. No cash reward program is advertised. Use only your own test accounts.",
-      "id": "Pengungkapan terkoordinasi untuk situs produksi DopeTech di Australia. Tidak ada program imbalan tunai yang diiklankan. Gunakan hanya akun uji sendiri."
-    }
+    "notes": "Coordinated disclosure for the DopeTech production website in Australia. No cash reward program is advertised. Use only your own test accounts."
   },
   {
     "id": "au-education-services-australia",
@@ -863,10 +791,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Non-invasive findings only; no formal safe harbor.",
-      "id": "Temuan non-invasif saja; tidak ada safe harbor formal."
-    }
+    "notes": "Non-invasive findings only; no formal safe harbor."
   },
   {
     "id": "au-finder",
@@ -900,10 +825,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Australian comparison site Finder vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Kebijakan pengungkapan kerentanan situs perbandingan Australia Finder. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "Australian comparison site Finder vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "au-flatmates",
@@ -937,10 +859,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Australian house-share platform owned by REA Group, using REA's security disclosure page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Platform berbagi rumah asal Australia milik REA Group yang memakai halaman pengungkapan keamanan REA. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
+    "notes": "Australian house-share platform owned by REA Group, using REA's security disclosure page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "au-frollo",
@@ -974,10 +893,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Frollo vulnerability disclosure policy with Hall of Fame for significant issues, but no safe harbor promise.",
-      "id": "Kebijakan pengungkapan kerentanan Frollo dengan Hall of Fame untuk isu signifikan, tetapi tanpa janji safe harbor."
-    }
+    "notes": "Frollo vulnerability disclosure policy with Hall of Fame for significant issues, but no safe harbor promise."
   },
   {
     "id": "au-grok-learning",
@@ -1011,10 +927,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Australian online education platform with a dedicated security policy page.",
-      "id": "Platform pendidikan daring asal Australia dengan halaman kebijakan keamanan."
-    }
+    "notes": "Australian online education platform with a dedicated security policy page."
   },
   {
     "id": "au-halaxy",
@@ -1049,10 +962,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a security contact email only.",
-      "id": "security.txt hanya memuat email kontak keamanan."
-    }
+    "notes": "security.txt publishes a security contact email only."
   },
   {
     "id": "au-healthengine",
@@ -1087,10 +997,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed security.txt with a security contact address and PGP key reference.",
-      "id": "security.txt bertanda tangan dengan alamat kontak keamanan dan referensi kunci PGP."
-    }
+    "notes": "Signed security.txt with a security contact address and PGP key reference."
   },
   {
     "id": "au-heidi-health",
@@ -1124,10 +1031,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "AI medical scribe/health platform. Explicitly in scope: prompt injection and AI model manipulation, AI persistence. 5-business-day triage aim, 90-day coordinated disclosure cap. No participant limit.",
-      "id": "Platform kesehatan/AI medical scribe. Termasuk lingkup: prompt injection dan manipulasi model AI, persistensi AI. Target triase 5 hari kerja, pengungkapan terkoordinasi maksimal 90 hari. Tanpa batas peserta."
-    }
+    "notes": "AI medical scribe/health platform. Explicitly in scope: prompt injection and AI model manipulation, AI persistence. 5-business-day triage aim, 90-day coordinated disclosure cap. No participant limit."
   },
   {
     "id": "au-lake-macquarie-city-council",
@@ -1162,10 +1066,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt points to a 'Bug or vulnerability report' form at security.lakemac.com.au. The form requires JavaScript, so its terms could not be read; no policy page is published.",
-      "id": "security.txt mengarah ke formulir 'Bug or vulnerability report' di security.lakemac.com.au. Formulir memerlukan JavaScript, sehingga ketentuannya tidak dapat dibaca; tidak ada halaman kebijakan."
-    }
+    "notes": "security.txt points to a 'Bug or vulnerability report' form at security.lakemac.com.au. The form requires JavaScript, so its terms could not be read; no policy page is published."
   },
   {
     "id": "au-lectrum",
@@ -1200,10 +1101,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Australian manufacturer in the OPIE Manufacturing Group. The OPIE Platform policy welcomes responsible disclosure for publicly accessible websites and services, asks researchers to stop once a vulnerability is confirmed, and excludes customer, third-party and supplier systems.",
-      "id": "Produsen Australia dalam OPIE Manufacturing Group. Kebijakan OPIE Platform menerima pengungkapan bertanggung jawab untuk situs dan layanan yang dapat diakses publik, meminta peneliti berhenti setelah kerentanan terkonfirmasi, dan mengecualikan sistem pelanggan, pihak ketiga, dan pemasok."
-    }
+    "notes": "Australian manufacturer in the OPIE Manufacturing Group. The OPIE Platform policy welcomes responsible disclosure for publicly accessible websites and services, asks researchers to stop once a vulnerability is confirmed, and excludes customer, third-party and supplier systems."
   },
   {
     "id": "au-macquarie-university",
@@ -1237,10 +1135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "permission first",
-      "id": "izin dulu"
-    }
+    "notes": "permission first"
   },
   {
     "id": "au-megaport",
@@ -1275,10 +1170,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt provides a vulnerability disclosure email address and PGP key.",
-      "id": "security.txt menyediakan alamat email pengungkapan kerentanan dan kunci PGP."
-    }
+    "notes": "security.txt provides a vulnerability disclosure email address and PGP key."
   },
   {
     "id": "au-member-hub",
@@ -1311,15 +1203,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Obtain written approval defining scope and limits before active security testing.",
-      "id": "Minta persetujuan tertulis yang menetapkan cakupan dan batas sebelum pengujian keamanan aktif."
+      "description": "Obtain written approval defining scope and limits before active security testing."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Australian platform for emergency response teams. Its responsible disclosure policy welcomes good-faith reports by email but states it is not an open invitation to scan or attack its systems. No testing authorization is granted without prior written approval.",
-      "id": "Platform Australia untuk tim tanggap darurat. Kebijakan pengungkapan bertanggung jawabnya menerima laporan beritikad baik lewat email, tetapi menyatakan bukan undangan terbuka untuk memindai atau menyerang sistemnya. Tidak ada izin pengujian tanpa persetujuan tertulis sebelumnya."
-    }
+    "notes": "Australian platform for emergency response teams. Its responsible disclosure policy welcomes good-faith reports by email but states it is not an open invitation to scan or attack its systems. No testing authorization is granted without prior written approval."
   },
   {
     "category": "university",
@@ -1341,10 +1229,7 @@
       "EN"
     ],
     "name": "Monash University (MON-CSIRT)",
-    "notes": {
-      "en": "Monash runs a Vulnerability Disclosure Program and a Bug Bounty Program. Reports go through the Monash reporting form or the security.txt contact; MON-CSIRT states it does not provide rewards for submissions by email.",
-      "id": "Monash menjalankan Vulnerability Disclosure Program dan Bug Bounty Program. Laporan dikirim melalui formulir Monash atau kontak security.txt; MON-CSIRT menyatakan tidak memberikan imbalan untuk laporan lewat email."
-    },
+    "notes": "Monash runs a Vulnerability Disclosure Program and a Bug Bounty Program. Reports go through the Monash reporting form or the security.txt contact; MON-CSIRT states it does not provide rewards for submissions by email.",
     "official_url": "https://www.monash.edu/cybersecurity/about/mon-csirt",
     "pgp_key_url": null,
     "policy_url": "https://www.monash.edu/cybersecurity/about/mon-csirt",
@@ -1354,10 +1239,7 @@
     ],
     "restriction": null,
     "reward": "paid",
-    "reward_details": {
-      "en": "Monash runs a Bug Bounty Program via Bugcrowd alongside its VDP; rewards are not provided for submissions via email.",
-      "id": "Monash menjalankan Program Bug Bounty melalui Bugcrowd di samping VDP-nya; imbalan tidak diberikan untuk pengiriman melalui email."
-    },
+    "reward_details": "Monash runs a Bug Bounty Program via Bugcrowd alongside its VDP; rewards are not provided for submissions via email.",
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Safe Harbour will be provided to vulnerability researchers in alignment with the BugCrowd policy when submitted via the Monash University Bug Bounty Program or Vulnerability Disclosure Program (VDP).",
     "securitytxt_url": "https://www.monash.edu/.well-known/security.txt",
@@ -1395,10 +1277,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Museum at Old Parliament House, Canberra. Covers systems it owns and third-party services used as part of its services; no automated scanners, no reverse engineering, no data exfiltration. Initial response within 4 business days. No participant limit.",
-      "id": "Museum di Old Parliament House, Canberra. Mencakup sistem miliknya dan layanan pihak ketiga yang dipakai; tanpa scanner otomatis, reverse engineering, atau eksfiltrasi data. Respons awal 4 hari kerja. Tanpa batas peserta."
-    }
+    "notes": "Museum at Old Parliament House, Canberra. Covers systems it owns and third-party services used as part of its services; no automated scanners, no reverse engineering, no data exfiltration. Initial response within 4 business days. No participant limit."
   },
   {
     "id": "au-myob",
@@ -1432,10 +1311,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "MYOB is an Australian business software provider that publishes vulnerability reporting instructions.",
-      "id": "MYOB adalah penyedia perangkat lunak bisnis Australia yang menerbitkan panduan pelaporan kerentanan."
-    }
+    "notes": "MYOB is an Australian business software provider that publishes vulnerability reporting instructions."
   },
   {
     "category": "subnational_government",
@@ -1456,10 +1332,7 @@
       "EN"
     ],
     "name": "NSW Department of Customer Service Vulnerability Disclosure Program Pilot",
-    "notes": {
-      "en": "Official pilot VDP page read directly; invites professional security researchers and the public to report potential vulnerabilities on listed DCS domains, with Bugcrowd managing submissions under the self-published policy; optional Hall of Thanks recognition when a report leads to a fix; no safe harbor promise published, activities must stay within Australian law",
-      "id": "Halaman VDP pilot resmi dibaca langsung; mengundang peneliti keamanan profesional dan publik untuk melaporkan potensi kerentanan pada domain DCS yang terdaftar, dengan Bugcrowd mengelola pengiriman di bawah kebijakan yang diterbitkan sendiri; pengakuan opsional di Hall of Thanks bila laporan menghasilkan perbaikan; tidak ada janji safe harbor yang dipublikasikan, aktivitas harus tetap dalam hukum Australia"
-    },
+    "notes": "Official pilot VDP page read directly; invites professional security researchers and the public to report potential vulnerabilities on listed DCS domains, with Bugcrowd managing submissions under the self-published policy; optional Hall of Thanks recognition when a report leads to a fix; no safe harbor promise published, activities must stay within Australian law",
     "official_url": "https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program",
     "pgp_key_url": null,
     "policy_url": "https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program",
@@ -1469,8 +1342,7 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "Pilot scope limited to DCS domains listed in the submission form target section; do not access, change or delete data that is not yours; avoid testing that could impact services or users such as spamming or DDoS",
-      "id": "Scope pilot terbatas pada domain DCS yang terdaftar di bagian target formulir pengiriman; jangan mengakses, mengubah atau menghapus data yang bukan milik Anda; hindari pengujian yang dapat berdampak pada layanan atau pengguna seperti spam atau DDoS"
+      "description": "Pilot scope limited to DCS domains listed in the submission form target section; do not access, change or delete data that is not yours; avoid testing that could impact services or users such as spamming or DDoS"
     },
     "reward": "none",
     "reward_details": null,
@@ -1511,10 +1383,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "OpenBook Clinical VDP offering safe harbor and Hall of Fame recognition.",
-      "id": "VDP OpenBook Clinical yang menawarkan safe harbor dan pengakuan Hall of Fame."
-    }
+    "notes": "OpenBook Clinical VDP offering safe harbor and Hall of Fame recognition."
   },
   {
     "id": "au-oz-lotteries",
@@ -1548,10 +1417,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Australian digital lottery operator Jumbo Interactive with a security reporting page.",
-      "id": "Operator lotere digital Australia Jumbo Interactive dengan halaman pelaporan keamanan."
-    }
+    "notes": "Australian digital lottery operator Jumbo Interactive with a security reporting page."
   },
   {
     "id": "au-prospa",
@@ -1586,10 +1452,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a vulnerability disclosure email address only.",
-      "id": "security.txt hanya memuat alamat email pengungkapan kerentanan."
-    }
+    "notes": "security.txt publishes a vulnerability disclosure email address only."
   },
   {
     "id": "au-queensland",
@@ -1623,10 +1486,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no legal action for compliant good-faith research; contact ≤3 workdays",
-      "id": "Terbuka untuk peneliti internasional. tanpa tindakan hukum untuk riset good-faith yang patuh; kontak ≤3 hari kerja"
-    }
+    "notes": "Open to international researchers. no legal action for compliant good-faith research; contact ≤3 workdays"
   },
   {
     "id": "au-qut-queensland-university-of-technology",
@@ -1660,10 +1520,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "QUT vulnerability disclosure statement providing explicit safe harbor and adherence to ISO/IEC 29147.",
-      "id": "Pernyataan pengungkapan kerentanan QUT yang memberikan safe harbor eksplisit dan mematuhi ISO/IEC 29147."
-    }
+    "notes": "QUT vulnerability disclosure statement providing explicit safe harbor and adherence to ISO/IEC 29147."
   },
   {
     "id": "au-service-nsw",
@@ -1698,10 +1555,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Covers Service NSW-owned assets including service.nsw.gov.au websites and the Service NSW app. Submission form on the official site; recognition list published.",
-      "id": "Mencakup aset milik Service NSW termasuk situs service.nsw.gov.au dan aplikasi Service NSW. Formulir pengiriman di situs resmi; daftar pengakuan dipublikasikan."
-    }
+    "notes": "Covers Service NSW-owned assets including service.nsw.gov.au websites and the Service NSW app. Submission form on the official site; recognition list published."
   },
   {
     "id": "au-servicem8",
@@ -1736,10 +1590,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a security contact email only.",
-      "id": "security.txt hanya memuat email kontak keamanan."
-    }
+    "notes": "security.txt publishes a security contact email only."
   },
   {
     "id": "au-services-australia-mygov",
@@ -1772,15 +1623,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "The policy does not allow testing of Services Australia systems. Potential risks are to be reported by email without testing or trying to access systems.",
-      "id": "Kebijakan ini tidak mengizinkan pengujian terhadap sistem Services Australia. Potensi risiko dilaporkan lewat email tanpa melakukan pengujian atau mencoba mengakses sistem."
+      "description": "The policy does not allow testing of Services Australia systems. Potential risks are to be reported by email without testing or trying to access systems."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Cyber Security System Risk Disclosure Policy for Centrelink, Medicare, Child Support and myGov. Reports go to public.disclosure@servicesaustralia.gov.au; the page promises acknowledgement within 5 business days, a reply within 21 business days if the risk is confirmed, optional public credit, and states that no compensation is provided.",
-      "id": "Kebijakan Pengungkapan Risiko Sistem Keamanan Siber untuk Centrelink, Medicare, Child Support, dan myGov. Laporan dikirim ke public.disclosure@servicesaustralia.gov.au; halaman ini menjanjikan konfirmasi dalam 5 hari kerja, balasan dalam 21 hari kerja bila risiko terkonfirmasi, kredit publik yang bersifat opsional, dan menyatakan tidak ada kompensasi."
-    },
+    "notes": "Cyber Security System Risk Disclosure Policy for Centrelink, Medicare, Child Support and myGov. Reports go to public.disclosure@servicesaustralia.gov.au; the page promises acknowledgement within 5 business days, a reply within 21 business days if the risk is confirmed, optional public credit, and states that no compensation is provided.",
     "program_type": "passive"
   },
   {
@@ -1815,10 +1662,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "case-by-case public recognition, no rewards; ack target ≤3 workdays; ask written confirmation before active testing; aggressive automated scanning banned",
-      "id": "pengakuan publik kasus per kasus, tanpa reward; target ack ≤3 hari kerja; minta konfirmasi tertulis sebelum uji aktif; scanning otomatis agresif dilarang"
-    }
+    "notes": "case-by-case public recognition, no rewards; ack target ≤3 workdays; ask written confirmation before active testing; aggressive automated scanning banned"
   },
   {
     "id": "au-south-australia",
@@ -1852,10 +1696,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. policy v1.1 (Nov 2025); no SLA",
-      "id": "Terbuka untuk peneliti internasional. kebijakan v1.1 (Nov 2025); tanpa SLA"
-    }
+    "notes": "Open to international researchers. policy v1.1 (Nov 2025); no SLA"
   },
   {
     "id": "au-southern-cross-university",
@@ -1889,10 +1730,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Southern Cross University publishes an RFC 9116 security.txt signed with PGP, directing reports to csec-reports+bugbounty@scu.edu.au. No public policy page is referenced in the file.",
-      "id": "Southern Cross University menerbitkan security.txt RFC 9116 yang ditandatangani PGP, mengarahkan laporan ke csec-reports+bugbounty@scu.edu.au. Tidak ada halaman kebijakan publik yang dirujuk dalam berkas tersebut."
-    },
+    "notes": "Southern Cross University publishes an RFC 9116 security.txt signed with PGP, directing reports to csec-reports+bugbounty@scu.edu.au. No public policy page is referenced in the file.",
     "program_type": "passive"
   },
   {
@@ -1927,10 +1765,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Australian bank St. George runs a responsible disclosure program through its security centre.",
-      "id": "Bank Australia St. George menjalankan program pengungkapan bertanggung jawab melalui pusat keamanannya."
-    }
+    "notes": "Australian bank St. George runs a responsible disclosure program through its security centre."
   },
   {
     "id": "au-stirling-city-of-stirling",
@@ -1965,10 +1800,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability Disclosure Process published in the council's privacy page. Scope is stirling.wa.gov.au and subdomains plus stirling.net.au. Reports in English only. No compensation.",
-      "id": "Proses Pengungkapan Kerentanan dipublikasikan di halaman privasi dewan. Cakupan stirling.wa.gov.au dan subdomainnya serta stirling.net.au. Laporan hanya dalam bahasa Inggris. Tidak ada kompensasi."
-    }
+    "notes": "Vulnerability Disclosure Process published in the council's privacy page. Scope is stirling.wa.gov.au and subdomains plus stirling.net.au. Reports in English only. No compensation."
   },
   {
     "id": "au-tasmania-department-of-education",
@@ -2002,10 +1834,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Tasmania DoE responsible disclosure policy offering safe harbor protection against legal action.",
-      "id": "Kebijakan pengungkapan bertanggung jawab Tasmania DoE yang menawarkan perlindungan safe harbor dari tindakan hukum."
-    }
+    "notes": "Tasmania DoE responsible disclosure policy offering safe harbor protection against legal action."
   },
   {
     "id": "au-the-card-network",
@@ -2039,10 +1868,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting channel only through the linked InComm responsible disclosure policy. This listing does not grant permission to test.",
-      "id": "Hanya kanal pelaporan melalui tautan kebijakan responsible disclosure InComm. Pencatatan ini tidak memberi izin pengujian."
-    }
+    "notes": "Reporting channel only through the linked InComm responsible disclosure policy. This listing does not grant permission to test."
   },
   {
     "id": "au-tpg-telecom",
@@ -2076,10 +1902,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive channel: TPG Telecom publishes an RFC 9116 security.txt at tpgtelecom.com.au/.well-known/security.txt (verified live, expires 2027-01-01) with the security contact vulnerability@tpgtelecom.com.au. No public policy or safe-harbor text is linked from it.",
-      "id": "Saluran pasif: TPG Telecom menerbitkan security.txt sesuai RFC 9116 di tpgtelecom.com.au/.well-known/security.txt (terverifikasi aktif, berlaku hingga 2027-01-01) dengan kontak keamanan vulnerability@tpgtelecom.com.au. Tidak ada tautan kebijakan publik atau teks safe harbor di dalamnya."
-    },
+    "notes": "Passive channel: TPG Telecom publishes an RFC 9116 security.txt at tpgtelecom.com.au/.well-known/security.txt (verified live, expires 2027-01-01) with the security contact vulnerability@tpgtelecom.com.au. No public policy or safe-harbor text is linked from it.",
     "program_type": "passive"
   },
   {
@@ -2114,10 +1937,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Australian Government Treasury security.txt gives itsecurity@treasury.gov.au as the contact. The Expires date (2026-06-30) had passed at the time of research, so the contact may be stale.",
-      "id": "security.txt Perbendaharaan Pemerintah Australia mencantumkan itsecurity@treasury.gov.au sebagai kontak. Tanggal kedaluwarsa (2026-06-30) sudah lewat saat penelitian, jadi kontaknya mungkin tidak lagi aktif."
-    },
+    "notes": "Australian Government Treasury security.txt gives itsecurity@treasury.gov.au as the contact. The Expires date (2026-06-30) had passed at the time of research, so the contact may be stale.",
     "program_type": "passive"
   },
   {
@@ -2153,10 +1973,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bugcrowd; HoF (100+ names); confirm exact engagement URL live",
-      "id": "Bugcrowd; HoF (100+ nama); konfirmasi URL engagement persis live"
-    }
+    "notes": "Bugcrowd; HoF (100+ names); confirm exact engagement URL live"
   },
   {
     "category": "university",
@@ -2176,10 +1993,7 @@
       "EN"
     ],
     "name": "University of Sydney",
-    "notes": {
-      "en": "The University of Sydney cyber security page invites reports of suspicious activity. Members of the public are directed to ict.askcyber@sydney.edu.au, while staff, students, affiliates and contractors use ict.support@sydney.edu.au. No vulnerability disclosure policy or safe harbour statement is published.",
-      "id": "Halaman keamanan siber University of Sydney mengundang pelaporan aktivitas mencurigakan. Masyarakat umum diarahkan ke ict.askcyber@sydney.edu.au, sedangkan staf, mahasiswa, afiliasi, dan kontraktor menggunakan ict.support@sydney.edu.au. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbour yang dipublikasikan."
-    },
+    "notes": "The University of Sydney cyber security page invites reports of suspicious activity. Members of the public are directed to ict.askcyber@sydney.edu.au, while staff, students, affiliates and contractors use ict.support@sydney.edu.au. No vulnerability disclosure policy or safe harbour statement is published.",
     "official_url": "https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html",
     "pgp_key_url": null,
     "policy_url": null,
@@ -2227,10 +2041,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UWA's security.txt lists hostmaster@uwa.edu.au, a phone number and a cyber security page as contacts. Its Policy link points to the university's generic policy library, not a dedicated VDP.",
-      "id": "security.txt UWA mencantumkan hostmaster@uwa.edu.au, nomor telepon, dan halaman keamanan siber sebagai kontak. Tautan Policy-nya mengarah ke perpustakaan kebijakan umum universitas, bukan VDP khusus."
-    },
+    "notes": "UWA's security.txt lists hostmaster@uwa.edu.au, a phone number and a cyber security page as contacts. Its Policy link points to the university's generic policy library, not a dedicated VDP.",
     "program_type": "passive"
   },
   {
@@ -2265,10 +2076,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. finder credit; response ≤5 workdays; API scope only",
-      "id": "Terbuka untuk peneliti internasional. kredit penemu; respons ≤5 hari kerja; scope API saja"
-    }
+    "notes": "Open to international researchers. finder credit; response ≤5 workdays; API scope only"
   },
   {
     "id": "au-victorian-chamber-of-commerce-and-industry-vcci",
@@ -2302,10 +2110,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VCCI vulnerability disclosure policy featuring public contributor credit, without written legal safe harbor.",
-      "id": "Kebijakan pengungkapan kerentanan VCCI yang menampilkan kredit kontributor publik, tanpa safe harbor hukum tertulis."
-    }
+    "notes": "VCCI vulnerability disclosure policy featuring public contributor credit, without written legal safe harbor."
   },
   {
     "id": "au-volkis",
@@ -2342,10 +2147,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Volkis is an Australian security consultancy running a vulnerability disclosure program with a hall of fame. Listed in diodb as full safe harbor (unverified).",
-      "id": "Volkis adalah konsultan keamanan Australia yang menjalankan program pengungkapan kerentanan dengan hall of fame."
-    }
+    "notes": "Volkis is an Australian security consultancy running a vulnerability disclosure program with a hall of fame. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "au-western-australia-cits",
@@ -2379,10 +2181,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. finder credit; culture/tourism/museum/library scope",
-      "id": "Terbuka untuk peneliti internasional. kredit penemu; scope budaya/pariwisata/museum/perpustakaan"
-    }
+    "notes": "Open to international researchers. finder credit; culture/tourism/museum/library scope"
   },
   {
     "id": "au-western-australia-department-of-education",
@@ -2420,10 +2219,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Encourages researchers to report vulnerabilities on four in-scope websites via an official form. No compensation is provided. No safe harbour statement is published.",
-      "id": "Mendorong peneliti melaporkan kerentanan pada empat situs dalam cakupan melalui formulir resmi. Tidak ada kompensasi. Tidak ada pernyataan safe harbour yang dipublikasikan."
-    }
+    "notes": "Encourages researchers to report vulnerabilities on four in-scope websites via an official form. No compensation is provided. No safe harbour statement is published."
   },
   {
     "id": "au-western-australia-dtmi-transport",
@@ -2457,10 +2253,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. finder credit; ack ≤5 days; broad transport scope",
-      "id": "Terbuka untuk peneliti internasional. kredit penemu; ack ≤5 hari; scope transportasi luas"
-    }
+    "notes": "Open to international researchers. finder credit; ack ≤5 days; broad transport scope"
   },
   {
     "id": "au-westpac",
@@ -2494,10 +2287,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure page on Westpac's own site. Technical issues can be sent to VulnDisclosure@westpac.com.au or through the linked vulnerability disclosure form (hosted on Bugcrowd). The page gives no safe-harbor statement and does not mention rewards.",
-      "id": "Halaman pengungkapan bertanggung jawab di situs Westpac sendiri. Masalah teknis dapat dikirim ke VulnDisclosure@westpac.com.au atau melalui formulir pengungkapan kerentanan yang ditautkan (dikelola di Bugcrowd). Halaman ini tidak memuat pernyataan safe harbor dan tidak menyebut imbalan."
-    },
+    "notes": "Responsible disclosure page on Westpac's own site. Technical issues can be sent to VulnDisclosure@westpac.com.au or through the linked vulnerability disclosure form (hosted on Bugcrowd). The page gives no safe-harbor statement and does not mention rewards.",
     "program_type": "passive"
   },
   {
@@ -2534,9 +2324,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed security.txt pointing to the CSIRT email address, with canonical copies on wisetechglobal.com and cargowise.com.",
-      "id": "security.txt bertanda tangan yang mengarah ke alamat email CSIRT, dengan salinan kanonik di wisetechglobal.com dan cargowise.com."
-    }
+    "notes": "Signed security.txt pointing to the CSIRT email address, with canonical copies on wisetechglobal.com and cargowise.com."
   }
 ]

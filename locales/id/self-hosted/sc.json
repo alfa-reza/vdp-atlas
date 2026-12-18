@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SC"
+  },
+  "entries": {
+    "sc-cert-sc": {
+      "notes": "tanpa pengakuan yang dijanjikan; diluncurkan Jul 2025, formulir insiden tersedia; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "sc-cert-sc": {
+      "notes": "56b6cf2d"
+    }
+  }
+}

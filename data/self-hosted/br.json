@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "br-aegro",
@@ -71,10 +68,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; the linked security policy page returned 404 and the security.txt expiry date has passed. No testing authorization is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; halaman kebijakan keamanan yang ditautkan mengembalikan 404 dan tanggal kedaluwarsa security.txt telah lewat. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; the linked security policy page returned 404 and the security.txt expiry date has passed. No testing authorization is stated."
   },
   {
     "id": "br-afya",
@@ -111,10 +105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public recognition with consent; policy updated Aug 2026",
-      "id": "pengakuan publik dengan persetujuan; kebijakan diperbarui Agu 2026"
-    }
+    "notes": "public recognition with consent; policy updated Aug 2026"
   },
   {
     "id": "br-amdb",
@@ -155,10 +146,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shared AMDB media-group security intake published in security.txt across the listed news portals; passive reporting channel, no testing authorization stated.",
-      "id": "Intake keamanan bersama grup media AMDB yang diterbitkan di security.txt pada portal berita yang tercantum; saluran laporan pasif, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Shared AMDB media-group security intake published in security.txt across the listed news portals; passive reporting channel, no testing authorization stated."
   },
   {
     "id": "br-ati-pe",
@@ -192,10 +180,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "abuse@ati.pe.gov.br; \"any citizen may notify\"; permission-first channel",
-      "id": "abuse@ati.pe.gov.br; \"warga mana pun boleh memberi tahu\"; kanal izin-dulu"
-    }
+    "notes": "abuse@ati.pe.gov.br; \"any citizen may notify\"; permission-first channel"
   },
   {
     "id": "br-b3",
@@ -230,10 +215,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security incident contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak insiden keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security incident contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "br-banco-bs2",
@@ -268,10 +250,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PSIRT contact for vulnerabilities and CSIRT contact for incidents published in security.txt; the security.txt expiry date has passed. No testing authorization is stated.",
-      "id": "Kontak PSIRT untuk kerentanan dan kontak CSIRT untuk insiden diterbitkan di security.txt; tanggal kedaluwarsa security.txt telah lewat. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "PSIRT contact for vulnerabilities and CSIRT contact for incidents published in security.txt; the security.txt expiry date has passed. No testing authorization is stated."
   },
   {
     "id": "br-banco-central-do-brasil",
@@ -305,10 +284,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Institutional RFC 9116 security.txt of Brazil's central bank, listing security@bcb.gov.br as the contact for vulnerability reports; the file also points to an OpenBugBounty profile. No policy or safe-harbor text is included.",
-      "id": "security.txt RFC 9116 institusional milik bank sentral Brasil, mencantumkan security@bcb.gov.br sebagai kontak laporan kerentanan; berkas itu juga menautkan profil OpenBugBounty. Tidak ada teks kebijakan atau safe harbor di dalamnya."
-    },
+    "notes": "Institutional RFC 9116 security.txt of Brazil's central bank, listing security@bcb.gov.br as the contact for vulnerability reports; the file also points to an OpenBugBounty profile. No policy or safe-harbor text is included.",
     "program_type": "passive"
   },
   {
@@ -343,10 +319,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; cais@cais.rnp.br, national academic-network coordinator; referral route for Brazilian universities without their own channel",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; cais@cais.rnp.br, koordinator jaringan akademik nasional; jalur rujukan untuk universitas Brasil tanpa kanal sendiri"
-    }
+    "notes": "no recognition promised; passive-findings channel; cais@cais.rnp.br, national academic-network coordinator; referral route for Brazilian universities without their own channel"
   },
   {
     "id": "br-caixa-csirt",
@@ -379,10 +352,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Caixa's official privacy notice directs anyone who suspects a fake email, message or call in Caixa's name to abuse@caixa.gov.br; the CSIRT CAIXA team is also registered with CERT.br under the same address. No vulnerability disclosure policy or safe-harbor statement is published.",
-      "id": "Pemberitahuan privasi resmi Caixa mengarahkan siapa pun yang mencurigai email, pesan, atau panggilan palsu atas nama Caixa ke abuse@caixa.gov.br; tim CSIRT CAIXA juga terdaftar di CERT.br dengan alamat yang sama. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor yang diterbitkan."
-    },
+    "notes": "Caixa's official privacy notice directs anyone who suspects a fake email, message or call in Caixa's name to abuse@caixa.gov.br; the CSIRT CAIXA team is also registered with CERT.br under the same address. No vulnerability disclosure policy or safe-harbor statement is published.",
     "program_type": "passive"
   },
   {
@@ -418,10 +388,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; the linked policy is a privacy policy. No testing authorization is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; kebijakan yang ditautkan adalah kebijakan privasi. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; the linked policy is a privacy policy. No testing authorization is stated."
   },
   {
     "id": "br-canal-meio",
@@ -456,10 +423,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; the security.txt expiry date has passed and the linked policy is terms of use and privacy. No testing authorization is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tanggal kedaluwarsa security.txt telah lewat dan kebijakan yang ditautkan adalah syarat penggunaan dan privasi. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; the security.txt expiry date has passed and the linked policy is terms of use and privacy. No testing authorization is stated."
   },
   {
     "id": "br-cbpf",
@@ -495,10 +459,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt. No testing authorization is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt. No testing authorization is stated."
   },
   {
     "id": "br-cefet-rj",
@@ -532,10 +493,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ETIR ticket system; permission first",
-      "id": "sistem tiket ETIR; izin dulu"
-    }
+    "notes": "ETIR ticket system; permission first"
   },
   {
     "id": "br-cert-br",
@@ -572,10 +530,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CSIRT reporting contact published in security.txt; the dedupe hit br-usp-csirt is a different organization. No testing authorization is stated.",
-      "id": "Kontak pelaporan CSIRT nasional diterbitkan di security.txt; hasil dedupe br-usp-csirt adalah organisasi yang berbeda. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "National CSIRT reporting contact published in security.txt; the dedupe hit br-usp-csirt is a different organization. No testing authorization is stated."
   },
   {
     "id": "br-claro-brasil-csirt",
@@ -609,10 +564,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Claro's security page offers a CSIRT form for reporting suspicious communications sent in Claro's name or compromised devices, and its privacy policy and supplier security rules publish csirt@claro.com.br as the incident contact. No vulnerability disclosure policy or safe-harbor statement is published.",
-      "id": "Halaman keamanan Claro menyediakan formulir CSIRT untuk melaporkan komunikasi mencurigakan atas nama Claro atau perangkat yang terkompromi, dan kebijakan privasi serta aturan keamanan pemasoknya mencantumkan csirt@claro.com.br sebagai kontak insiden. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor yang diterbitkan."
-    },
+    "notes": "Claro's security page offers a CSIRT form for reporting suspicious communications sent in Claro's name or compromised devices, and its privacy policy and supplier security rules publish csirt@claro.com.br as the incident contact. No vulnerability disclosure policy or safe-harbor statement is published.",
     "program_type": "passive"
   },
   {
@@ -647,10 +599,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no recognition promised; passive-findings channel; cptric@cnj.jus.br; ETIR-CNJ also accepts reports from \"qualquer pessoa\" via abuse@cnj.jus.br per official FAQ",
-      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; cptric@cnj.jus.br; ETIR-CNJ juga menerima laporan \"qualquer pessoa\" via abuse@cnj.jus.br per FAQ resmi"
-    }
+    "notes": "Open to international researchers. no recognition promised; passive-findings channel; cptric@cnj.jus.br; ETIR-CNJ also accepts reports from \"qualquer pessoa\" via abuse@cnj.jus.br per official FAQ"
   },
   {
     "id": "br-control-id",
@@ -686,10 +635,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "br-csirt-prodesp",
@@ -721,10 +667,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "csirt@sp.gov.br; permission-first channel",
-      "id": "csirt@sp.gov.br; kanal izin-dulu"
-    }
+    "notes": "csirt@sp.gov.br; permission-first channel"
   },
   {
     "id": "br-csirt-sefaz-sp",
@@ -758,10 +701,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "csirt@fazenda.sp.gov.br; email reply ≤2 workdays; permission-first channel",
-      "id": "csirt@fazenda.sp.gov.br; balasan email ≤2 hari kerja; kanal izin-dulu"
-    }
+    "notes": "csirt@fazenda.sp.gov.br; email reply ≤2 workdays; permission-first channel"
   },
   {
     "id": "br-ctir-gov",
@@ -795,10 +735,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; ctir@ctir.gov.br; report to the asset-owning ETIR first, CTIR as coordinator/fallback",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; ctir@ctir.gov.br; laporkan ke ETIR pemilik aset dulu, CTIR sebagai koordinator/fallback"
-    }
+    "notes": "no recognition promised; passive-findings channel; ctir@ctir.gov.br; report to the asset-owning ETIR first, CTIR as coordinator/fallback"
   },
   {
     "id": "br-cuponeria",
@@ -835,10 +772,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt to the Loyalme security team; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt ke tim keamanan Loyalme; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt to the Loyalme security team; no testing authorization stated."
   },
   {
     "id": "br-cv-crm",
@@ -873,10 +807,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "br-digital-grafica-atibaia",
@@ -912,10 +843,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "br-etir-ufgd-universidade-federal-da-grande-dourados",
@@ -949,10 +877,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University incident team created by Resolution 12/2023. Its duties include \"tratamento de vulnerabilidades\". Internal and external agents can report through email, the page, phone (67) 3410-2505 or the COIN service desk. No VDP terms, safe harbor or recognition are published.",
-      "id": "Tim insiden universitas yang dibentuk lewat Resolusi 12/2023. Tugasnya mencakup \"tratamento de vulnerabilidades\". Agen internal dan eksternal dapat melapor melalui email, halaman, telepon (67) 3410-2505, atau meja layanan COIN. Tidak ada ketentuan VDP, safe harbor, atau pengakuan yang dipublikasikan."
-    }
+    "notes": "University incident team created by Resolution 12/2023. Its duties include \"tratamento de vulnerabilidades\". Internal and external agents can report through email, the page, phone (67) 3410-2505 or the COIN service desk. No VDP terms, safe harbor or recognition are published."
   },
   {
     "id": "br-fabapp",
@@ -990,10 +915,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt asks anyone who found a vulnerability to report it by email before publishing; passive reporting channel, no testing authorization stated.",
-      "id": "Security.txt meminta siapa pun yang menemukan kerentanan untuk melaporkannya melalui email sebelum mempublikasikan; saluran laporan pasif, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt asks anyone who found a vulnerability to report it by email before publishing; passive reporting channel, no testing authorization stated."
   },
   {
     "id": "br-free-fire-mania",
@@ -1028,10 +950,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Independent Brazilian Free Fire fan site, not operated by Garena. Its security.txt lists admin@freefiremania.com.br and a contact page; the linked policy is a privacy policy, so this is a reporting contact only with no testing authorization.",
-      "id": "Situs penggemar Free Fire Brasil yang independen, tidak dioperasikan Garena. security.txt-nya mencantumkan admin@freefiremania.com.br dan halaman kontak; kebijakan yang ditautkan adalah kebijakan privasi, jadi ini hanya kontak pelaporan tanpa izin pengujian."
-    }
+    "notes": "Independent Brazilian Free Fire fan site, not operated by Garena. Its security.txt lists admin@freefiremania.com.br and a contact page; the linked policy is a privacy policy, so this is a reporting contact only with no testing authorization."
   },
   {
     "id": "br-fundacao-dorina-nowill",
@@ -1066,10 +985,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "br-geekhunter",
@@ -1106,10 +1022,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt with PGP key and hall of fame acknowledgments listed; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kunci PGP dan pengakuan hall of fame yang tercantum; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt with PGP key and hall of fame acknowledgments listed; no testing authorization stated."
   },
   {
     "id": "br-governo-digital-sgd",
@@ -1148,10 +1061,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shared Secretaria de Governo Digital security contact published in security.txt across the listed gov.br services; passive reporting channel, no testing authorization stated.",
-      "id": "Kontak keamanan bersama Secretaria de Governo Digital yang diterbitkan di security.txt pada layanan gov.br yang tercantum; saluran laporan pasif, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Shared Secretaria de Governo Digital security contact published in security.txt across the listed gov.br services; passive reporting channel, no testing authorization stated."
   },
   {
     "id": "br-gran-cursos-online",
@@ -1187,10 +1097,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists cybersecurity@gran.com for vulnerability reports. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan cybersecurity@gran.com untuk laporan kerentanan. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists cybersecurity@gran.com for vulnerability reports. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-granado",
@@ -1226,10 +1133,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "br-guia-do-pc",
@@ -1265,10 +1169,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists admin@guiadopc.com.br for vulnerability reports. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan admin@guiadopc.com.br untuk laporan kerentanan. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists admin@guiadopc.com.br for vulnerability reports. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-gupy",
@@ -1306,10 +1207,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-hallbook",
@@ -1345,10 +1243,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists juniorhallak@gmail.com for vulnerability reports. The file also links an acknowledgments page and an encryption key, and its expiry date of 2026-12-05 has passed. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan juniorhallak@gmail.com untuk laporan kerentanan. Berkas itu juga menautkan halaman acknowledgments dan kunci enkripsi, dan tanggal kedaluwarsanya pada 2026-12-05 sudah lewat. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists juniorhallak@gmail.com for vulnerability reports. The file also links an acknowledgments page and an encryption key, and its expiry date of 2026-12-05 has passed. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-hilab",
@@ -1384,10 +1279,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists cybersecurity@hilab.com.br for vulnerability reports. The file links a PGP key, and its expiry date of 2025-07-07 has passed. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan cybersecurity@hilab.com.br untuk laporan kerentanan. Berkas itu menautkan kunci PGP, dan tanggal kedaluwarsanya pada 2025-07-07 sudah lewat. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists cybersecurity@hilab.com.br for vulnerability reports. The file links a PGP key, and its expiry date of 2025-07-07 has passed. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-hubsoft",
@@ -1425,10 +1317,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists security@hubsoft.com.br for vulnerability reports. The linked policy is a privacy policy, not a disclosure policy. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan security@hubsoft.com.br untuk laporan kerentanan. Kebijakan yang ditautkan adalah kebijakan privasi, bukan kebijakan disclosure. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists security@hubsoft.com.br for vulnerability reports. The linked policy is a privacy policy, not a disclosure policy. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-idinheiro",
@@ -1464,10 +1353,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists time@idinheiro.com.br for vulnerability reports. A second contact, contato@idinheiro.com.br, is also listed, and the linked policy is a privacy policy. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan time@idinheiro.com.br untuk laporan kerentanan. Kontak kedua, contato@idinheiro.com.br, juga tercantum, dan kebijakan yang ditautkan adalah kebijakan privasi. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists time@idinheiro.com.br for vulnerability reports. A second contact, contato@idinheiro.com.br, is also listed, and the linked policy is a privacy policy. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-ifap",
@@ -1501,10 +1387,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "permission first",
-      "id": "izin dulu"
-    }
+    "notes": "permission first"
   },
   {
     "id": "br-ifrn",
@@ -1538,10 +1421,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "permission first",
-      "id": "izin dulu"
-    }
+    "notes": "permission first"
   },
   {
     "id": "br-igesdf",
@@ -1576,10 +1456,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists abuse@igesdf.org.br for vulnerability reports. The signed file expiry date of 2025-08-05 has passed. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan abuse@igesdf.org.br untuk laporan kerentanan. Tanggal kedaluwarsa berkas bertanda tangan itu pada 2025-08-05 sudah lewat. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists abuse@igesdf.org.br for vulnerability reports. The signed file expiry date of 2025-08-05 has passed. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-iob",
@@ -1615,10 +1492,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists privacidade@iob.com.br for vulnerability reports. The listed contact is the privacy team and the linked policy is a privacy notice. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan privacidade@iob.com.br untuk laporan kerentanan. Kontak yang tercantum adalah tim privasi dan kebijakan yang ditautkan adalah pemberitahuan privasi. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists privacidade@iob.com.br for vulnerability reports. The listed contact is the privacy team and the linked policy is a privacy notice. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-itaipu-parquetec",
@@ -1653,10 +1527,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists segurancadainformacao@itaipuparquetec.org.br for vulnerability reports. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan segurancadainformacao@itaipuparquetec.org.br untuk laporan kerentanan. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists segurancadainformacao@itaipuparquetec.org.br for vulnerability reports. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-itanha-m",
@@ -1688,10 +1559,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; tecnologia@itanhaem.sp.gov.br, municipal-level find",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; tecnologia@itanhaem.sp.gov.br, temuan tingkat kota"
-    }
+    "notes": "no recognition promised; passive-findings channel; tecnologia@itanhaem.sp.gov.br, municipal-level find"
   },
   {
     "id": "br-jornal-a-verdade",
@@ -1727,10 +1595,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Contact page published in security.txt. No testing authorization is stated.",
-      "id": "Halaman kontak diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Contact page published in security.txt. No testing authorization is stated."
   },
   {
     "id": "br-jusbrasil",
@@ -1766,10 +1631,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt, read via Firecrawl after the direct fetch was blocked. No testing authorization is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt, dibaca lewat Firecrawl setelah fetch langsung terblokir. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt, read via Firecrawl after the direct fetch was blocked. No testing authorization is stated."
   },
   {
     "id": "br-kiwify",
@@ -1804,10 +1666,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists security@kiwify.com.br for vulnerability reports. The linked policy is a privacy policy, not a disclosure policy. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan security@kiwify.com.br untuk laporan kerentanan. Kebijakan yang ditautkan adalah kebijakan privasi, bukan kebijakan disclosure. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists security@kiwify.com.br for vulnerability reports. The linked policy is a privacy policy, not a disclosure policy. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-lexxen",
@@ -1842,10 +1701,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Lexxen security policy offering explicit safe harbor.",
-      "id": "Kebijakan keamanan Lexxen yang menawarkan safe harbor eksplisit."
-    }
+    "notes": "Lexxen security policy offering explicit safe harbor."
   },
   {
     "id": "br-loft",
@@ -1881,10 +1737,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt directs reports of flaws in Loft systems to the security contact and separates fraud and privacy reports. No testing authorization is stated.",
-      "id": "Security.txt mengarahkan laporan celah pada sistem Loft ke kontak keamanan dan memisahkan laporan penipuan serta privasi. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt directs reports of flaws in Loft systems to the security contact and separates fraud and privacy reports. No testing authorization is stated."
   },
   {
     "id": "br-mapa-etir",
@@ -1921,10 +1774,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; etir@agro.gov.br, structured email report format",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; etir@agro.gov.br, format laporan email terstruktur"
-    }
+    "notes": "no recognition promised; passive-findings channel; etir@agro.gov.br, structured email report format"
   },
   {
     "id": "br-maringa-post",
@@ -1959,10 +1809,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists comercial@maringapost.com.br for vulnerability reports. A second contact, editorchefe@maringapost.com.br, is also listed; both are general newsroom contacts. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan comercial@maringapost.com.br untuk laporan kerentanan. Kontak kedua, editorchefe@maringapost.com.br, juga tercantum; keduanya adalah kontak umum redaksi. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists comercial@maringapost.com.br for vulnerability reports. A second contact, editorchefe@maringapost.com.br, is also listed; both are general newsroom contacts. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-marinha-do-brasil",
@@ -2000,10 +1847,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists abuse@marinha.mil.br for vulnerability reports. The file links a CTIR public key for encrypted reports. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan abuse@marinha.mil.br untuk laporan kerentanan. Berkas itu menautkan kunci publik CTIR untuk laporan terenkripsi. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists abuse@marinha.mil.br for vulnerability reports. The file links a CTIR public key for encrypted reports. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-meu-timao",
@@ -2039,10 +1883,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists contato@meutimao.com.br for vulnerability reports. A contact page is also listed, and the linked policy is a privacy policy. No testing authorization is stated, so treat this as a passive reporting channel only.",
-      "id": "Security.txt mencantumkan contato@meutimao.com.br untuk laporan kerentanan. Halaman kontak juga tercantum, dan kebijakan yang ditautkan adalah kebijakan privasi. Tidak ada izin pengujian yang dinyatakan, jadi perlakukan ini hanya sebagai kanal pelaporan pasif."
-    }
+    "notes": "Security.txt lists contato@meutimao.com.br for vulnerability reports. A contact page is also listed, and the linked policy is a privacy policy. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
     "id": "br-midr-etir",
@@ -2076,10 +1917,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; etir@mdr.gov.br + PGP",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; etir@mdr.gov.br + PGP"
-    }
+    "notes": "no recognition promised; passive-findings channel; etir@mdr.gov.br + PGP"
   },
   {
     "id": "br-mst",
@@ -2114,10 +1952,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists security@mst.org.br for vulnerability reports. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt mencantumkan security@mst.org.br untuk laporan kerentanan. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists security@mst.org.br for vulnerability reports. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-natal-luz-de-gramado",
@@ -2153,10 +1988,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists sac@natalluzdegramado.com.br as the contact. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt mencantumkan sac@natalluzdegramado.com.br sebagai kontak. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists sac@natalluzdegramado.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-neon",
@@ -2192,10 +2024,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; its expiry date of 2026-01-01 has passed. No testing authorization is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tanggal kedaluwarsanya pada 2026-01-01 telah lewat. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; its expiry date of 2026-01-01 has passed. No testing authorization is stated."
   },
   {
     "id": "br-network-education",
@@ -2229,10 +2058,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "recognition promised; ack ≤5 workdays; verify security.txt live",
-      "id": "pengakuan dijanjikan; ack ≤5 hari kerja; verifikasi security.txt live"
-    }
+    "notes": "recognition promised; ack ≤5 workdays; verify security.txt live"
   },
   {
     "id": "br-noticias-automotivas",
@@ -2267,10 +2093,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists contato@noticiasautomotivas.com.br as the contact. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt mencantumkan contato@noticiasautomotivas.com.br sebagai kontak. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists contato@noticiasautomotivas.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-novatec-editora",
@@ -2306,10 +2129,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists webmaster@novatec.com.br as the contact. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt mencantumkan webmaster@novatec.com.br sebagai kontak. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists webmaster@novatec.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-nubank",
@@ -2344,10 +2164,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Nubank publishes a PGP-signed security.txt on its own domain with security@nubank.com.br as the contact; the same file points to a Bugcrowd-hosted VDP mailbox and bug bounty. The self-hosted file contains no safe-harbor text.",
-      "id": "Nubank menerbitkan security.txt bertanda tangan PGP di domainnya sendiri dengan security@nubank.com.br sebagai kontak; berkas yang sama menunjuk ke kotak masuk VDP dan bug bounty yang dijalankan Bugcrowd. Berkas yang dihosting sendiri ini tidak memuat teks safe harbor."
-    },
+    "notes": "Nubank publishes a PGP-signed security.txt on its own domain with security@nubank.com.br as the contact; the same file points to a Bugcrowd-hosted VDP mailbox and bug bounty. The self-hosted file contains no safe-harbor text.",
     "program_type": "passive"
   },
   {
@@ -2383,20 +2200,14 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "USD up to 5,000 per published payout range; check official policy for current tiers.",
-      "id": "USD up to 5.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
-    },
+    "reward_details": "USD up to 5,000 per published payout range; check official policy for current tiers.",
     "languages": [
       "unknown"
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Published payouts up to USD 5,000. Policy page returned bot protection during checks; verify current rules on the official page.",
-      "id": "Pembayaran terpublikasi hingga USD 5.000. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
-    }
+    "notes": "Published payouts up to USD 5,000. Policy page returned bot protection during checks; verify current rules on the official page."
   },
   {
     "id": "br-nuvemshop",
@@ -2434,10 +2245,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Operator security.txt lists security.report@tiendanube.com; the same file is served on client store domains grouped here. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt operator mencantumkan security.report@tiendanube.com; berkas yang sama disajikan di domain toko klien yang digrup di sini. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Operator security.txt lists security.report@tiendanube.com; the same file is served on client store domains grouped here. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-o-melhor-do-pari",
@@ -2472,10 +2280,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists woedelstein@gmail.com as the contact. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt mencantumkan woedelstein@gmail.com sebagai kontak. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists woedelstein@gmail.com as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-oab-sp",
@@ -2510,10 +2315,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt points to a dedicated vulnerability disclosure report form with an acknowledgments page. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt menunjuk ke formulir laporan kerentanan khusus dengan halaman pengakuan. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt points to a dedicated vulnerability disclosure report form with an acknowledgments page. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-planton-planton-genius",
@@ -2548,10 +2350,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no HoF promised; request written credit / agreed publication date; ack ≤1 workday, English reports accepted; multi-tenant emissions-inventory SaaS",
-      "id": "tanpa HoF dijanjikan; minta kredit tertulis / tanggal publikasi disepakati; ack ≤1 hari kerja, laporan EN diterima; SaaS inventaris emisi multi-tenant"
-    }
+    "notes": "no HoF promised; request written credit / agreed publication date; ack ≤1 workday, English reports accepted; multi-tenant emissions-inventory SaaS"
   },
   {
     "id": "br-premier-pet",
@@ -2587,10 +2386,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists security@premierpet.com.br and a contact page; the linked policy is a privacy page. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt mencantumkan security@premierpet.com.br dan halaman kontak; kebijakan yang ditautkan adalah halaman privasi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists security@premierpet.com.br and a contact page; the linked policy is a privacy page. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-primeira-hora",
@@ -2625,10 +2421,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists contato@primeirahora.com.br as the contact. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt mencantumkan contato@primeirahora.com.br sebagai kontak. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists contato@primeirahora.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-printi",
@@ -2664,10 +2457,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt invites reporting a security issue to printi-bugbounty@cimpress.com; the linked policy is a privacy policy. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt mengundang pelaporan masalah keamanan ke printi-bugbounty@cimpress.com; kebijakan yang ditautkan adalah kebijakan privasi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt invites reporting a security issue to printi-bugbounty@cimpress.com; the linked policy is a privacy policy. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-procempa-tri-porto-alegre",
@@ -2701,10 +2491,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "seguranca@procempa.com.br; permission-first channel",
-      "id": "seguranca@procempa.com.br; kanal izin-dulu"
-    }
+    "notes": "seguranca@procempa.com.br; permission-first channel"
   },
   {
     "id": "br-prodam-am",
@@ -2738,10 +2525,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "abuse@prodam.am.gov.br; permission-first channel",
-      "id": "abuse@prodam.am.gov.br; kanal izin-dulu"
-    }
+    "notes": "abuse@prodam.am.gov.br; permission-first channel"
   },
   {
     "id": "br-profix-digital",
@@ -2776,10 +2560,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt designates contato@gsmti.com.br, an external IT support contact. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt menetapkan contato@gsmti.com.br, kontak dukungan TI eksternal. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt designates contato@gsmti.com.br, an external IT support contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-psol",
@@ -2815,10 +2596,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt designates suporte@leverage.inf.br, an external IT support contact. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt menetapkan suporte@leverage.inf.br, kontak dukungan TI eksternal. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt designates suporte@leverage.inf.br, an external IT support contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-reclame-aqui",
@@ -2854,10 +2632,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Check the official policy for current scope and rules."
   },
   {
     "id": "br-registro-br",
@@ -2893,10 +2668,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed security.txt lists security@registro.br for reporting vulnerabilities, with a PGP key. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt bertanda tangan mencantumkan security@registro.br untuk melaporkan kerentanan, dengan kunci PGP. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Signed security.txt lists security@registro.br for reporting vulnerabilities, with a PGP key. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-santana-de-parna-ba-anna-ia-responsible-disclosure",
@@ -2930,10 +2702,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Municipal AI assistant. The security page (v1.1, June/July 2026) states that responsible disclosure reports are welcome through the institutional channels of the Municipal Secretariat of Digital Services / AI Department, and that good-faith vulnerability reporters face no retaliation. No dedicated security email, scope, SLA or formal legal authorization is published. Municipal target with a rare written no-retaliation statement.",
-      "id": "Asisten AI milik kota. Halaman keamanan (v1.1, Juni/Juli 2026) menyatakan laporan pengungkapan bertanggung jawab diterima melalui kanal institusional Sekretariat Layanan Digital / Departemen AI, dan pelapor kerentanan beriktikad baik tidak akan menghadapi pembalasan. Tidak ada email keamanan khusus, cakupan, SLA, atau otorisasi hukum formal yang dipublikasikan. Target kota dengan pernyataan tertulis anti-pembalasan yang langka."
-    }
+    "notes": "Municipal AI assistant. The security page (v1.1, June/July 2026) states that responsible disclosure reports are welcome through the institutional channels of the Municipal Secretariat of Digital Services / AI Department, and that good-faith vulnerability reporters face no retaliation. No dedicated security email, scope, SLA or formal legal authorization is published. Municipal target with a rare written no-retaliation statement."
   },
   {
     "id": "br-sentinelhub",
@@ -2967,10 +2736,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "discretionary public recognition; confirm SLA details directly on the live policy page",
-      "id": "pengakuan publik diskresioner; konfirmasi detail SLA langsung di halaman kebijakan resmi"
-    }
+    "notes": "discretionary public recognition; confirm SLA details directly on the live policy page"
   },
   {
     "id": "br-seo-services",
@@ -3006,10 +2772,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists security@seoservices.com.br as the contact. Reporting contact only; no testing authorization is stated.",
-      "id": "security.txt mencantumkan security@seoservices.com.br sebagai kontak. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists security@seoservices.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-sesc-pr",
@@ -3045,10 +2808,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists a contact form and phone number; the linked policy is a privacy policy. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan formulir kontak dan nomor telepon; kebijakan yang ditautkan adalah kebijakan privasi. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists a contact form and phone number; the linked policy is a privacy policy. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-sistema-fiep",
@@ -3085,10 +2845,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shared Sistema Fiep security contact published in security.txt across the listed domains; passive reporting channel, no testing authorization stated.",
-      "id": "Kontak keamanan bersama Sistema Fiep yang diterbitkan di security.txt pada domain yang tercantum; saluran laporan pasif, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Shared Sistema Fiep security contact published in security.txt across the listed domains; passive reporting channel, no testing authorization stated."
   },
   {
     "id": "br-softplan",
@@ -3125,10 +2882,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt explicitly states there is no bug bounty program. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt secara eksplisit menyatakan tidak ada program bug bounty. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt explicitly states there is no bug bounty program. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-tche",
@@ -3164,10 +2918,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; its expiry date of 2026-05-18 has passed. No testing authorization is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tanggal kedaluwarsanya pada 2026-05-18 telah lewat. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; its expiry date of 2026-05-18 has passed. No testing authorization is stated."
   },
   {
     "id": "br-tecnofit",
@@ -3203,10 +2954,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt titled Security Vulnerability Disclosure welcomes good-faith reports and sets testing limits, including not accessing third-party data or degrading the service. No safe harbor promise is stated.",
-      "id": "Security.txt berjudul Security Vulnerability Disclosure menyambut laporan beritikad baik dan menetapkan batas pengujian, termasuk tidak mengakses data pihak ketiga atau menurunkan layanan. Tidak ada janji safe harbor yang dinyatakan."
-    }
+    "notes": "Security.txt titled Security Vulnerability Disclosure welcomes good-faith reports and sets testing limits, including not accessing third-party data or degrading the service. No safe harbor promise is stated."
   },
   {
     "id": "br-tesouro-direto",
@@ -3241,10 +2989,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists the B3 security incident contact. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan kontak insiden keamanan B3. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists the B3 security incident contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-tjdft-etir",
@@ -3280,10 +3025,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; csirt@tjdft.jus.br, federal judiciary security.txt cluster; read the live security.txt before use",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; csirt@tjdft.jus.br, klaster security.txt yudisial federal; baca security.txt live sebelum memakai"
-    }
+    "notes": "no recognition promised; passive-findings channel; csirt@tjdft.jus.br, federal judiciary security.txt cluster; read the live security.txt before use"
   },
   {
     "id": "br-tjgo",
@@ -3317,10 +3059,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; state judiciary security.txt/ETIR; verify public ETIR email directly on the live page",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt/ETIR yudisial negara bagian; verifikasi email publik ETIR langsung di halaman resmi"
-    }
+    "notes": "no recognition promised; passive-findings channel; state judiciary security.txt/ETIR; verify public ETIR email directly on the live page"
   },
   {
     "id": "br-tjrj-deseg",
@@ -3354,10 +3093,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "deseg.atendimento@tjrj.jus.br; weakest, internally oriented; permission-first channel",
-      "id": "deseg.atendimento@tjrj.jus.br; terlemah, berorientasi internal; kanal izin-dulu"
-    }
+    "notes": "deseg.atendimento@tjrj.jus.br; weakest, internally oriented; permission-first channel"
   },
   {
     "id": "br-trf1",
@@ -3389,10 +3125,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; clri@trf1.jus.br",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; clri@trf1.jus.br"
-    }
+    "notes": "no recognition promised; passive-findings channel; clri@trf1.jus.br"
   },
   {
     "id": "br-trf3-clri",
@@ -3426,10 +3159,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; security@trf3.jus.br, CERT.br-registered",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security@trf3.jus.br, terdaftar CERT.br"
-    }
+    "notes": "no recognition promised; passive-findings channel; security@trf3.jus.br, CERT.br-registered"
   },
   {
     "id": "br-trt16",
@@ -3463,10 +3193,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; sic@trt16.jus.br",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; sic@trt16.jus.br"
-    }
+    "notes": "no recognition promised; passive-findings channel; sic@trt16.jus.br"
   },
   {
     "id": "br-tst",
@@ -3498,10 +3225,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; nssc@tst.jus.br",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; nssc@tst.jus.br"
-    }
+    "notes": "no recognition promised; passive-findings channel; nssc@tst.jus.br"
   },
   {
     "id": "br-ucs",
@@ -3537,10 +3261,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University security.txt lists a security contact email. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt universitas mencantumkan email kontak keamanan. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "University security.txt lists a security contact email. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-ufca",
@@ -3574,10 +3295,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UFCA ETIR incident response page supporting passive reporting without testing permission or safe harbor.",
-      "id": "Halaman respons insiden ETIR UFCA yang mendukung pelaporan pasif tanpa izin pengujian atau safe harbor."
-    }
+    "notes": "UFCA ETIR incident response page supporting passive reporting without testing permission or safe harbor."
   },
   {
     "id": "br-ufg",
@@ -3611,10 +3329,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ETIR channel; permission first",
-      "id": "kanal ETIR; izin dulu"
-    }
+    "notes": "ETIR channel; permission first"
   },
   {
     "id": "br-ufmg-etir",
@@ -3647,10 +3362,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ETIR-UFMG is the university's cyber incident prevention, treatment and response team. Security incidents on the UFMG network are reported by email to etir@ufmg.br; the service runs on business days from 8:00 to 18:00 with a response deadline of two business days.",
-      "id": "ETIR-UFMG adalah tim pencegahan, penanganan, dan respons insiden siber universitas. Insiden keamanan di jaringan UFMG dilaporkan lewat email ke etir@ufmg.br; layanan berjalan pada hari kerja pukul 8.00-18.00 dengan tenggat respons dua hari kerja."
-    },
+    "notes": "ETIR-UFMG is the university's cyber incident prevention, treatment and response team. Security incidents on the UFMG network are reported by email to etir@ufmg.br; the service runs on business days from 8:00 to 18:00 with a response deadline of two business days.",
     "program_type": "passive"
   },
   {
@@ -3688,10 +3400,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed security.txt lists the university incident response team. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt bertanda tangan mencantumkan tim tanggap insiden universitas. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Signed security.txt lists the university incident response team. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-ufob",
@@ -3725,10 +3434,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UFOB institutional portal with passive reporting channel and no safe harbor or recognition policy.",
-      "id": "Portal institusional UFOB dengan saluran pelaporan pasif dan tanpa kebijakan safe harbor atau pengakuan."
-    }
+    "notes": "UFOB institutional portal with passive reporting channel and no safe harbor or recognition policy."
   },
   {
     "id": "br-ufrgs-tri",
@@ -3762,10 +3468,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no recognition promised; passive-findings channel; incident-notification service explicitly open to the general public; tri@ufrgs.br",
-      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; layanan notifikasi insiden eksplisit terbuka untuk publik umum; tri@ufrgs.br"
-    }
+    "notes": "Open to international researchers. no recognition promised; passive-findings channel; incident-notification service explicitly open to the general public; tri@ufrgs.br"
   },
   {
     "id": "br-ufrj-segtic-troti",
@@ -3799,10 +3502,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UFRJ's DivSEG/TROTI incident response team accepts information security incident reports through an online form or by email to incidentes@tic.ufrj.br. The university service catalog says the service is open to any citizen, can be anonymous through the form, and has a 7-business-day deadline.",
-      "id": "Tim respons insiden DivSEG/TROTI UFRJ menerima laporan insiden keamanan informasi melalui formulir daring atau email ke incidentes@tic.ufrj.br. Katalog layanan universitas menyatakan layanan ini terbuka bagi warga mana pun, dapat dilakukan secara anonim lewat formulir, dan memiliki tenggat 7 hari kerja."
-    },
+    "notes": "UFRJ's DivSEG/TROTI incident response team accepts information security incident reports through an online form or by email to incidentes@tic.ufrj.br. The university service catalog says the service is open to any citizen, can be anonymous through the form, and has a 7-business-day deadline.",
     "program_type": "passive"
   },
   {
@@ -3838,10 +3538,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "RFC 9116 file on the university's own domain, signed with PGP and valid until 2027-06-26. Policy points to https://www.sin.ufscar.br/governanca/politicas-e-normas; PGP key at https://www.sin.ufscar.br/chave-pgp.asc. No safe harbor, reward or recognition is stated in the file.",
-      "id": "Berkas RFC 9116 di domain resmi universitas, ditandatangani PGP dan berlaku hingga 2027-06-26. Policy menunjuk https://www.sin.ufscar.br/governanca/politicas-e-normas; kunci PGP di https://www.sin.ufscar.br/chave-pgp.asc. Tidak ada safe harbor, hadiah, atau pengakuan dalam berkas."
-    }
+    "notes": "RFC 9116 file on the university's own domain, signed with PGP and valid until 2027-06-26. Policy points to https://www.sin.ufscar.br/governanca/politicas-e-normas; PGP key at https://www.sin.ufscar.br/chave-pgp.asc. No safe harbor, reward or recognition is stated in the file."
   },
   {
     "id": "br-unb-universidade-de-bras-lia",
@@ -3875,10 +3572,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ETIR central contact; permission first",
-      "id": "titik kontak sentral ETIR; izin dulu"
-    }
+    "notes": "ETIR central contact; permission first"
   },
   {
     "id": "br-unesp",
@@ -3915,10 +3609,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; its expiry date of 2026-09-01 has passed. No testing authorization is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tanggal kedaluwarsanya pada 2026-09-01 telah lewat. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; its expiry date of 2026-09-01 has passed. No testing authorization is stated."
   },
   {
     "id": "br-unicamp-csirt",
@@ -3951,10 +3642,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CSIRT Unicamp handles security incidents on the university network. Reports go by email to security@unicamp.br or abuse@unicamp.br, by phone (19) 3521-2289 or 3521-2290, or through the PGP key published on the contact page. The incident service is open to the internal and external community on business days.",
-      "id": "CSIRT Unicamp menangani insiden keamanan di jaringan universitas. Laporan dikirim lewat email ke security@unicamp.br atau abuse@unicamp.br, telepon (19) 3521-2289 atau 3521-2290, atau melalui kunci PGP yang diterbitkan di halaman kontak. Layanan insiden terbuka bagi komunitas internal maupun eksternal pada hari kerja."
-    },
+    "notes": "CSIRT Unicamp handles security incidents on the university network. Reports go by email to security@unicamp.br or abuse@unicamp.br, by phone (19) 3521-2289 or 3521-2290, or through the PGP key published on the contact page. The incident service is open to the internal and external community on business days.",
     "program_type": "passive"
   },
   {
@@ -3992,10 +3680,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed security.txt lists the university incident response team. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt bertanda tangan mencantumkan tim tanggap insiden universitas. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Signed security.txt lists the university incident response team. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-unifor",
@@ -4029,10 +3714,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no recognition promised; passive-findings channel; security/data incident form open to anyone",
-      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; formulir insiden keamanan/data terbuka untuk siapa pun"
-    }
+    "notes": "Open to international researchers. no recognition promised; passive-findings channel; security/data incident form open to anyone"
   },
   {
     "id": "br-unochapeco",
@@ -4069,10 +3751,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists the university security operations contact. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan kontak operasi keamanan universitas. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists the university security operations contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-usp-csirt",
@@ -4106,10 +3785,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; security@usp.br per CERT.br directory; verify the university's own page live before reporting",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security@usp.br menurut direktori CERT.br; verifikasi halaman universitas sendiri live sebelum melapor"
-    }
+    "notes": "no recognition promised; passive-findings channel; security@usp.br per CERT.br directory; verify the university's own page live before reporting"
   },
   {
     "id": "br-viva-mercantil",
@@ -4146,10 +3822,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists the Banco Mercantil operator security contact. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan kontak keamanan operator Banco Mercantil. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists the Banco Mercantil operator security contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-vivo-csirt",
@@ -4183,10 +3856,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Telefônica Brasil (Vivo) publishes csirt.br@telefonica.com for vulnerability or threat reports affecting Vivo infrastructure. The CSIRT Telefônica/Vivo team is also listed in the CERT.br Brazilian CSIRT registry, with abuse.br@telefonica.com for 24x7 contact. The official page returned HTTP 403 to our fetcher, so safe-harbor status could not be verified.",
-      "id": "Telefônica Brasil (Vivo) mencantumkan csirt.br@telefonica.com untuk laporan kerentanan atau ancaman yang memengaruhi infrastruktur Vivo. Tim CSIRT Telefônica/Vivo juga terdaftar di registri CSIRT Brasil CERT.br, dengan abuse.br@telefonica.com untuk kontak 24x7. Halaman resmi mengembalikan HTTP 403 ke pengambil konten kami, sehingga status safe harbor tidak dapat diverifikasi."
-    },
+    "notes": "Telefônica Brasil (Vivo) publishes csirt.br@telefonica.com for vulnerability or threat reports affecting Vivo infrastructure. The CSIRT Telefônica/Vivo team is also listed in the CERT.br Brazilian CSIRT registry, with abuse.br@telefonica.com for 24x7 contact. The official page returned HTTP 403 to our fetcher, so safe-harbor status could not be verified.",
     "program_type": "passive"
   },
   {
@@ -4222,10 +3892,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "discretionary public recognition + CVE coordination; ⚠️ no active pentest permission; passive findings or ask first; manual validation of scanner findings required",
-      "id": "pengakuan publik diskresioner + koordinasi CVE; ⚠️ tanpa izin pentest aktif; temuan pasif atau tanya dulu; validasi manual temuan scanner wajib"
-    }
+    "notes": "discretionary public recognition + CVE coordination; ⚠️ no active pentest permission; passive findings or ask first; manual validation of scanner findings required"
   },
   {
     "id": "br-w3c-brasil-nic-br",
@@ -4262,10 +3929,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed security.txt is the NIC.br operator template with a shared security contact. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt bertanda tangan adalah templat operator NIC.br dengan kontak keamanan bersama. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Signed security.txt is the NIC.br operator template with a shared security contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "br-yampi",
@@ -4293,10 +3957,7 @@
       "hall_of_fame"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No monetary rewards or bug bounties; valuable contributions are recognized in the Hall of Fame.",
-      "id": "Tidak ada hadiah uang atau bug bounty; kontribusi berharga diakui di Hall of Fame."
-    },
+    "reward_details": "No monetary rewards or bug bounties; valuable contributions are recognized in the Hall of Fame.",
     "languages": [
       "EN",
       "PT"
@@ -4304,9 +3965,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Disclosure policy in security.txt defines scope as Yampi subdomains and Yampi-owned services, with good-faith expectations and prohibitions including accessing customer data without explicit written permission. No safe harbor promise is stated.",
-      "id": "Kebijakan pengungkapan di security.txt menetapkan ruang lingkup subdomain Yampi dan layanan milik Yampi, dengan ekspektasi itikad baik dan larangan termasuk mengakses data pelanggan tanpa izin tertulis eksplisit. Tidak ada janji safe harbor yang dinyatakan."
-    }
+    "notes": "Disclosure policy in security.txt defines scope as Yampi subdomains and Yampi-owned services, with good-faith expectations and prohibitions including accessing customer data without explicit written permission. No safe harbor promise is stated."
   }
 ]

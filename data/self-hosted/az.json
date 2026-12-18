@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Azercell's Telecom CERT, a FIRST member since 2026, publishes an RFC 2350 description. Incident reports go to incident@azercell.com; cert@azercell.com is the general collaboration address, with PGP available.",
-      "id": "Telecom CERT Azercell, anggota FIRST sejak 2026, menerbitkan deskripsi RFC 2350. Laporan insiden dikirim ke incident@azercell.com; cert@azercell.com adalah alamat kolaborasi umum, dengan dukungan PGP."
-    },
+    "notes": "Azercell's Telecom CERT, a FIRST member since 2026, publishes an RFC 2350 description. Incident reports go to incident@azercell.com; cert@azercell.com is the general collaboration address, with PGP available.",
     "program_type": "passive"
   },
   {
@@ -70,10 +67,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Azerbaijan's space agency publishes security.txt and a vulnerability disclosure policy. Reports go to security@azercosmos.az; the policy promises acknowledgement within 3 business days and an initial assessment within 10 business days, and states it will not pursue legal action against good-faith researchers.",
-      "id": "Badan antariksa Azerbaijan menerbitkan security.txt dan kebijakan pengungkapan kerentanan. Laporan dikirim ke security@azercosmos.az; kebijakan menjanjikan konfirmasi dalam 3 hari kerja dan penilaian awal dalam 10 hari kerja, serta menyatakan tidak akan menempuh tindakan hukum terhadap peneliti yang beriktikad baik."
-    },
+    "notes": "Azerbaijan's space agency publishes security.txt and a vulnerability disclosure policy. Reports go to security@azercosmos.az; the policy promises acknowledgement within 3 business days and an initial assessment within 10 business days, and states it will not pursue legal action against good-faith researchers.",
     "program_type": "active"
   },
   {
@@ -108,10 +102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reports are invited but the page warns that interfering with personal data could lead to criminal liability, and it promises no legal protection.",
-      "id": "Laporan diundang tetapi halaman memperingatkan bahwa mengakses data pribadi dapat menimbulkan tanggung jawab pidana, dan tidak menjanjikan perlindungan hukum."
-    }
+    "notes": "Reports are invited but the page warns that interfering with personal data could lead to criminal liability, and it promises no legal protection."
   },
   {
     "id": "az-cert-gov-az",
@@ -146,10 +137,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; hotline 1654; government testing only inside Qarabug rounds (see PAID); passive-findings channel. Identity note: this is CERT.GOV.AZ (FIRST-listed team, info@cert.gov.az); distinct from CERT.AZ proper (National Cybersecurity Agency, https://www.cert.az), which this entry previously conflated",
-      "id": "tanpa pengakuan yang dijanjikan; hotline 1654; pengujian pemerintah hanya di dalam putaran Qarabug (lihat PAID); kanal temuan pasif. Catatan identitas: ini CERT.GOV.AZ (tim tercantum di FIRST, info@cert.gov.az); berbeda dari CERT.AZ proper (National Cybersecurity Agency, https://www.cert.az), yang sebelumnya tercampur di entri ini"
-    }
+    "notes": "no recognition promised; hotline 1654; government testing only inside Qarabug rounds (see PAID); passive-findings channel. Identity note: this is CERT.GOV.AZ (FIRST-listed team, info@cert.gov.az); distinct from CERT.AZ proper (National Cybersecurity Agency, https://www.cert.az), which this entry previously conflated"
   },
   {
     "id": "az-cyberstar-security-disclosure",
@@ -184,10 +172,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope is the cyberstar.az domain and subdomains. Confirmed reporters can be credited by name; no paid bounty programme.",
-      "id": "Cakupan adalah domain cyberstar.az dan subdomainnya. Pelapor yang terkonfirmasi dapat dikreditkan namanya; tidak ada program bounty berbayar."
-    }
+    "notes": "Scope is the cyberstar.az domain and subdomains. Confirmed reporters can be credited by name; no paid bounty programme."
   },
   {
     "id": "az-tendir-vdp",
@@ -214,19 +199,13 @@
       "unknown"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "Cash rewards or special gifts for critical and high severity findings.",
-      "id": "Hadiah uang atau hadiah khusus untuk temuan keparahan kritis dan tinggi."
-    },
+    "reward_details": "Cash rewards or special gifts for critical and high severity findings.",
     "languages": [
       "AZ"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope: *.tendir.fun, mobile apps and API; no DoS, social engineering or data tampering. Reports acknowledged within 48 hours.",
-      "id": "Cakupan: *.tendir.fun, aplikasi mobile, dan API; dilarang DoS, rekayasa sosial, atau perusakan data. Laporan dikonfirmasi dalam 48 jam."
-    }
+    "notes": "Scope: *.tendir.fun, mobile apps and API; no DoS, social engineering or data tampering. Reports acknowledged within 48 hours."
   }
 ]

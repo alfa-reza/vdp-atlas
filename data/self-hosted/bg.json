@@ -30,15 +30,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "Demonstration only: no DoS, no data manipulation or loss, no sharing of findings with third parties; physical security, social engineering, DDoS, spam/phishing and customer-dedicated systems are out of scope.",
-      "id": "Hanya untuk demonstrasi: tanpa DoS, tanpa manipulasi atau kehilangan data, dan temuan tidak boleh dibagikan ke pihak ketiga; keamanan fisik, social engineering, DDoS, spam/phishing, dan sistem khusus pelanggan di luar cakupan."
+      "description": "Demonstration only: no DoS, no data manipulation or loss, no sharing of findings with third parties; physical security, social engineering, DDoS, spam/phishing and customer-dedicated systems are out of scope."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Telecom operator's responsible disclosure section published on its official contact page. Reports go to responsible.disclosure@a1.group; A1 states it will not press legal charges for demonstrating a vulnerability if the conditions are met. PGP key ID C451 95B3 EB90 8ADB CDD2 982C 8F52 2AE8 1AE8 85B2.",
-      "id": "Bagian pengungkapan bertanggung jawab milik operator telekomunikasi ini dipublikasikan di halaman kontak resminya. Laporan dikirim ke responsible.disclosure@a1.group; A1 menyatakan tidak akan menempuh jalur hukum atas demonstrasi kerentanan jika syarat terpenuhi. ID kunci PGP C451 95B3 EB90 8ADB CDD2 982C 8F52 2AE8 1AE8 85B2."
-    },
+    "notes": "Telecom operator's responsible disclosure section published on its official contact page. Reports go to responsible.disclosure@a1.group; A1 states it will not press legal charges for demonstrating a vulnerability if the conditions are met. PGP key ID C451 95B3 EB90 8ADB CDD2 982C 8F52 2AE8 1AE8 85B2.",
     "program_type": "active"
   },
   {
@@ -74,10 +70,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Designated national CVD coordinator (ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor stated; public reporting procedure needs live verification; cert@govcert.bg.",
-      "id": "Koordinator CVD nasional terdesignasi (daftar ENISA); layanan Vulnerability Management-nya menerima dan memproses laporan kerentanan hardware/software serta menyusun rekomendasi deteksi/mitigasi; tanpa izin pengujian atau safe harbor tertulis; prosedur pelaporan publik perlu verifikasi langsung; cert@govcert.bg."
-    }
+    "notes": "Designated national CVD coordinator (ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor stated; public reporting procedure needs live verification; cert@govcert.bg."
   },
   {
     "category": "university",
@@ -100,10 +93,7 @@
       "EN"
     ],
     "name": "University of Economics - Varna",
-    "notes": {
-      "en": "University-run bug bounty page with its own report form; scope covers ue-varna.bg, info.ue-varna.bg and ksp.ue-varna.bg.",
-      "id": "Halaman bug bounty yang dikelola universitas dengan formulir pelaporan sendiri; cakupannya meliputi ue-varna.bg, info.ue-varna.bg, dan ksp.ue-varna.bg."
-    },
+    "notes": "University-run bug bounty page with its own report form; scope covers ue-varna.bg, info.ue-varna.bg and ksp.ue-varna.bg.",
     "official_url": "https://ue-varna.bg/",
     "pgp_key_url": null,
     "policy_url": "https://bugbounty.ue-varna.bg/#bugSection",
@@ -113,10 +103,7 @@
     ],
     "restriction": null,
     "reward": "token",
-    "reward_details": {
-      "en": "Choice of t-shirt, bottle or ceramic cup",
-      "id": "Pilihan kaos, botol, atau cangkir keramik"
-    },
+    "reward_details": "Choice of t-shirt, bottle or ceramic cup",
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "securitytxt_url": "https://ue-varna.bg/.well-known/security.txt",

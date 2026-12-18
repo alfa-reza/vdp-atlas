@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Coordinated vulnerability disclosure guidelines with non-retaliation safe harbor.",
-      "id": "Panduan pengungkapan kerentanan terkoordinasi dengan safe harbor anti pembalasan."
-    }
+    "notes": "Coordinated vulnerability disclosure guidelines with non-retaliation safe harbor."
   },
   {
     "id": "rw-mtn-rwanda-security-txt",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "RFC 9116 security.txt on MTN Rwanda's canonical host; contacts are InformationSecurity.RW@mtn.com and hubert.kwizera@mtn.com. The MTN Group HackerOne program is listed separately in GLOBAL; this entry records the Rwanda subsidiary's own channel. No policy, safe harbor or reward is stated.",
-      "id": "security.txt RFC 9116 di host kanonik MTN Rwanda; kontaknya InformationSecurity.RW@mtn.com dan hubert.kwizera@mtn.com. Program HackerOne MTN Group tercatat terpisah di GLOBAL; entri ini mencatat kanal anak perusahaan Rwanda. Tidak ada kebijakan, safe harbor, atau hadiah."
-    },
+    "notes": "RFC 9116 security.txt on MTN Rwanda's canonical host; contacts are InformationSecurity.RW@mtn.com and hubert.kwizera@mtn.com. The MTN Group HackerOne program is listed separately in GLOBAL; this entry records the Rwanda subsidiary's own channel. No policy, safe harbor or reward is stated.",
     "program_type": "passive"
   },
   {
@@ -106,9 +100,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; rwcsirt@ncsa.gov.rw, RFC 2350 published; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; rwcsirt@ncsa.gov.rw, RFC 2350 diterbitkan; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; rwcsirt@ncsa.gov.rw, RFC 2350 published; passive-findings channel"
   }
 ]

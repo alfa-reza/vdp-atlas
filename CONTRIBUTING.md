@@ -2,7 +2,7 @@
 
 Thanks for helping keep this directory accurate. Contributions go through [GitHub](https://github.com/alfa-reza/vdp-atlas) (GitLab/Codeberg are read-only mirrors).
 
-**[Report a new program](https://github.com/alfa-reza/vdp-atlas/issues/new?template=new-vdp.md)** · **[Correct an entry](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md)** · [Submit a pull request](#submit-a-pull-request) · [Fix a platform listing](#fix-a-platform-listing)
+**[Report a new program](https://github.com/alfa-reza/vdp-atlas/issues/new?template=new-vdp.md)** · **[Correct an entry](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md)** · [Submit a pull request](#submit-a-pull-request) · [Translate VDP Atlas](#translate-vdp-atlas) · [Fix a platform listing](#fix-a-platform-listing)
 
 > [!WARNING]
 > **Never hand-edit** `README.md`, `README-id.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
@@ -45,10 +45,11 @@ Open the [correction form](https://github.com/alfa-reza/vdp-atlas/issues/new?tem
 
 **One rule to know before you start:** the `portal` channel only *labels* the reporting route. It never makes a platform URL acceptable. If reports go through HackerOne etc. but the policy page is organisation-owned, record `portal`, yet every URL field, `domains[]`, and the contact-email domain must still be the organisation's own, never a platform host.
 
-**Language:** English-only contributions are welcome. Entries carry both `en` and `id` text: write the English, draft the Indonesian as best you can, and ask for an Indonesian review in your PR description. A maintainer will help polish it.
+**Language:** Data PRs under `data/` are **English-only**. Write canonical English strings directly in `notes`, `reward_details`, `restriction.description`, `countries.name`, and `do-not-test.summary`. Translations live separately under [`locales/<lang>/`](locales/README.md) and are completely optional in data PRs — untranslated entries automatically fall back to English until translated in a `locales/` PR using `scripts/i18n_sync.py`.
 
 ```bash
 python3 scripts/validate.py data
+python3 scripts/i18n_sync.py --lang id --check
 python3 scripts/validate_platforms.py data
 python3 scripts/build.py .
 ```
@@ -71,10 +72,7 @@ python3 scripts/build.py .
   "reward": "none",
   "languages": ["NL", "EN"],
   "source": "vdp-atlas",
-  "notes": {
-    "en": "Ack within 5 business days; 90-day disclosure window.",
-    "id": "Konfirmasi dalam 5 hari kerja; jangka pengungkapan 90 hari."
-  }
+  "notes": "Ack within 5 business days; 90-day disclosure window."
 }
 ```
 
@@ -85,7 +83,8 @@ python3 scripts/build.py .
 
 - URL fields you may add when they exist: `policy_url`, `contact_url`, `contact_email`, `securitytxt_url`, `pgp_key_url`, `hall_of_fame_url`. Use `null` for ones you don't have.
 - `domains`: the organisation's own domains only, never a platform or shared-SaaS host. Leave empty rather than guess.
-- `reward_details` and `restriction`: short reader-facing explanations; when present, provide both `en` and `id`.
+- `reward_details`: short English string explaining bounty/token details, or `null` when omitted.
+- `restriction`: `{"type": "<enum>", "description": "<English explanation>"}` when participation is restricted, or `null` otherwise.
 - `featured_beginner`: leave `false` unless the entry is active with explicit safe harbor.
 - `safe_harbor_evidence`: the verbatim quote behind `explicit`/`partial`. Include it even though the validator doesn't check this field, but reviewers require it.
 
@@ -102,8 +101,8 @@ Authoritative list: [`schema/self-hosted.schema.json`](schema/self-hosted.schema
 - `safe_harbor`: see [Report a new program](#report-a-new-program)
 - `recognition`: `hall_of_fame` · `thanks` · `letter` · `certificate` · `cve` · `leaderboard` · `swag` · `discretionary` · `none` · `unknown`
 - `reward`: `none` · `token` · `discretionary` · `paid` · `unknown`
-- `restriction.type` (when used): `local_only` · `students_staff` · `invite_only` · `id_required` · `permission_first` · `other`
-- Do-not-test entries: `category` ∈ `testing_prohibited`, `no_safe_harbor`, `active_incident`, `invite_only`, `vendor_default`, `closed_channel`, `policy_conflict`; plus a valid `source_url` and `last_checked` date
+- `restriction.type` (when used): `local_only` · `students_staff` · `invite_only` · `id_required` · `permission_first` · `other` (with non-empty English `restriction.description`)
+- Do-not-test entries: `category` ∈ `testing_prohibited`, `no_safe_harbor`, `active_incident`, `invite_only`, `vendor_default`, `closed_channel`, `policy_conflict`; plus an English `summary`, a valid `source_url`, and a `last_checked` date
 
 </details>
 
@@ -118,16 +117,27 @@ The failures reviewers see most often:
 - `official_url` can be `null` only when `contact_email` is present; a present value must be a valid `https?://` URL.
 - `recognition` needs at least one value; `languages` items match `^([A-Z]{2,3}|unknown)$`; `source` ∈ `vdp-atlas`, `diodb`, `public-bugbounty-programs`, `lissy93-bug-bounties`, `merged`.
 - `featured_beginner: true` only for `active` entries with `explicit` safe harbor.
-- `restriction` texts and do-not-test summaries must be non-empty in both languages; `notes` must contain `en` and `id` strings. Throughout `data/` JSON, use plain hyphens, never Unicode em-dashes.
+- `restriction.description` and do-not-test `summary` must be non-empty English strings; `notes` must be a string (may be empty `""`). Throughout `data/` JSON, use plain hyphens, never Unicode em-dashes.
 
 </details>
 
 <details>
 <summary><strong>Dataset export (optional)</strong></summary>
 
-`python3 scripts/export.py` writes JSON/SQLite/CSV/JSONL/`domains.txt` to `dist/` (gitignored). `--source hosted|external|all` selects platform-hosted listings or external references; the default `self-hosted` output is unchanged, and platform/external records are never exported as active targets.
+`python3 scripts/export.py` writes JSON/SQLite/CSV/JSONL/`domains.txt` to `dist/` (gitignored). `--lang all|en|id` selects bilingual (default, hydrated from `locales/`) or single-language output; `--source hosted|external|all` selects platform-hosted listings or external references; the default `self-hosted` output is unchanged, and platform/external records are never exported as active targets.
 
 </details>
+
+## Translate VDP Atlas
+
+Translations live in sharded JSON overlays under `locales/<lang>/` (for example, `locales/id/`). To add or update translations:
+
+1. Run `python3 scripts/i18n_sync.py --lang id --check` to list missing or stale entries (or `--extract worklist.json` to export them).
+2. Edit only the relevant files under `locales/<lang>/` (never hand-edit `README-id.md` or `directory/`).
+3. Run `python3 scripts/i18n_sync.py --lang id --update-hashes` so source hashes match the current English text.
+4. Validate with `python3 scripts/validate.py data` and `python3 scripts/i18n_sync.py --lang id --check`, then open a PR.
+
+See [`locales/README.md`](locales/README.md) for the full overlay format, hash tracking rules, and instructions for starting a new locale.
 
 ## Fix a platform listing
 
@@ -137,5 +147,6 @@ Please don't edit `data/platforms/*.json` here. Those listings stay synced from 
 
 - Schema: [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json)
 - Validators: [`scripts/validate.py`](scripts/validate.py) · [`scripts/validate_platforms.py`](scripts/validate_platforms.py)
+- Localization: [`locales/README.md`](locales/README.md) · [`scripts/i18n_sync.py`](scripts/i18n_sync.py)
 - Platform hosts: [`scripts/platforms.py`](scripts/platforms.py)
 - Countries: [`data/countries.json`](data/countries.json)

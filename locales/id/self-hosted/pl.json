@@ -1,0 +1,415 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "PL"
+  },
+  "entries": {
+    "pl-agh-krak-w": {
+      "notes": "halaman kontak resmi Centre for Information Security (AGH CSIRT terdaftar TF-CSIRT sejak 29 Jun 2026; juga bezpieczenstwo@agh.edu.pl). Izin dulu: agregator mengklaim program disclosure self-hosted scope agh.edu.pl, tetapi belum terkonfirmasi di halaman resmi; verifikasi live sebelum memperlakukannya sebagai VDP yang mengizinkan pengujian"
+    },
+    "pl-android-com-pl": {
+      "notes": "Kebijakan menerima laporan kerentanan dengan proof of concept tetapi tidak memberi izin pengujian dan tidak menawarkan hadiah finansial.",
+      "reward_details": "Tidak ada hadiah finansial; pengakuan atas kebijakan operator."
+    },
+    "pl-atomstore": {
+      "notes": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-avlab": {
+      "notes": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-bielsko-biala": {
+      "notes": "Portal regional Bielsko-Biala. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-bitcoin-pl": {
+      "notes": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-bookero": {
+      "notes": "Kebijakan coordinated disclosure mengundang pencarian aman pada kode plugin publik, instalasi sendiri, atau akun sendiri, dengan jaminan tanpa tuntutan yang terbatas pada SAFI STUDIO.",
+      "reward_details": "Tidak ada program hadiah uang; pelapor dapat disebutkan dalam pemberitahuan perbaikan atas permintaan."
+    },
+    "pl-bricoman": {
+      "notes": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-bugbug": {
+      "notes": "Inbox info tercantum di security.txt. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-busko-zdroj": {
+      "notes": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-cdrinfo": {
+      "notes": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-ceneo": {
+      "notes": "Security.txt yang diterbitkan kedaluwarsa pada 2023 tetapi kontaknya tetap tercantum. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-ceo-com-pl": {
+      "notes": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-certum": {
+      "notes": "Kebijakan pengungkapan kerentanan mengizinkan riset keamanan beritikad baik pada sistem SimplySign dan SmartSign yang tercantum, dengan safe harbor eksplisit dan pelaporan via formulir."
+    },
+    "pl-chata-zagadek": {
+      "notes": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-columbus-energy": {
+      "notes": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-empik": {
+      "notes": "Kontak keamanan TI grup Empik di Empik Bilety. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-enp": {
+      "notes": "Kontak disclosure bersama untuk Avans dan Electro.pl. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-esky": {
+      "notes": "eSky menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-forbes-polska": {
+      "notes": "security.txt Forbes Polska mencantumkan kontak abuse Ringier Axel Springer Polska. Tidak ditemukan kebijakan yang mengundang pengujian keamanan, sehingga tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-fundigic": {
+      "notes": "Fundigic, penyedia keamanan terkelola, meminta tim eksternal dan peneliti melaporkan ancaman atau kerentanan yang memengaruhi kliennya ke security@fundigic.com. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-gmina-w-adys-awowo-via-cert-polska": {
+      "notes": "Bug bounty municipal yang dijalankan melalui platform CERT Polska hack.cert.pl dengan total hadiah 1 juta PLN.",
+      "reward_details": "total hadiah PLN 1.000.000",
+      "restriction": "khusus residen (wajib PESEL + residensi pajak Polandia + rekening bank Polandia)"
+    },
+    "pl-grupa-wp": {
+      "notes": "Hanya kontak pelaporan security.txt Grupa WP, dicapai melalui penzion.cz; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-gust": {
+      "notes": "Kontak security.txt Polska Grupa Użytkowników Systemu TeX; tanggal kedaluwarsa berkas 2026-03-31 telah lewat. Tidak ditemukan kebijakan yang mengundang pengujian keamanan, sehingga tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-helion": {
+      "notes": "Kontak keamanan bersama Helion di Bezdroza dan Ebookpoint. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-home-pl": {
+      "notes": "Kontak security.txt penyedia hosting home.pl. Tidak ditemukan kebijakan yang mengundang pengujian keamanan, sehingga tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-jakdojade": {
+      "notes": "Jakdojade menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-kalbi": {
+      "notes": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-kn-white-hats-wroc-aw-university-of-science-and-technology": {
+      "notes": "Saluran pelaporan grup keamanan mahasiswa (kn.whitehats@pwr.edu.pl). Meminta URL terdampak, waktu penemuan, bukti dan PoC; dapat diteruskan anonim; pelapor boleh disebutkan ke portal terkait jika mau. Tidak ada izin pengujian atau pernyataan safe harbor."
+    },
+    "pl-koleo": {
+      "notes": "KOLEO menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-kostbet": {
+      "notes": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-kupbilecik": {
+      "notes": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-mapa-turystyczna": {
+      "notes": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-mbank": {
+      "notes": "Kontak pelaporan CERT mBank diterbitkan di security.txt dengan profil RFC 2350. Tidak ada izin pengujian yang dinyatakan dalam evidence yang terbaca."
+    },
+    "pl-media-expert": {
+      "notes": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-muzeum-historii-polski": {
+      "notes": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-najlepsi-bukmacherzy": {
+      "notes": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-nask": {
+      "notes": "NASK mengoperasikan registry domain .pl di dns.pl. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-neonet": {
+      "notes": "Kontak pelaporan di induk x-kom diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-niebezpiecznik": {
+      "notes": "Niebezpiecznik.pl menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-nodea": {
+      "notes": "Nodea adalah penyedia cloud Polandia yang security.txt-nya mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-opi-pib": {
+      "notes": "Halaman institut riset negara yang meminta siapa pun yang menemukan kerentanan di sistemnya untuk mengirim email ke tim keamanan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-pcpm": {
+      "notes": "Kontak pelaporan security.txt untuk yayasan Polish Center for International Aid. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-pesa": {
+      "notes": "Program pengungkapan kerentanan mendorong peneliti melaporkan kerentanan produk PESA, dengan pengujian keamanan hanya diizinkan untuk produk yang eksplisit dalam scope kebijakan."
+    },
+    "pl-poland-cert-polska-cvd": {
+      "notes": "koordinasi; CVE dimungkinkan untuk perangkat lunak multi-sistem"
+    },
+    "pl-polska-press": {
+      "notes": "Kontak keamanan bersama Polska Press di situs berita regionalnya; security.txt yang diterbitkan kedaluwarsa pada akhir 2025. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-pozna-university-of-technology-hackpp": {
+      "notes": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Hadiah berdasarkan risiko; mahasiswa PUT dapat magang 3 bulan untuk bug serius. Hanya pelapor pertama; pengujian terbatas pada sistem/domain PUT; DoS, social engineering, brute force dan ekstraksi data dilarang; tidak boleh mengungkap publik tanpa persetujuan. Laporan ke hackpp@put.poznan.pl (24/7)."
+    },
+    "pl-radio-wroclaw": {
+      "notes": "Kontak pelaporan security.txt untuk Radio Wrocław dan Radio RAM. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-rankomat": {
+      "notes": "Rankomat.pl menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-ringier-axel-springer-polska": {
+      "notes": "Kontak keamanan bersama grup untuk Auto Swiat dan Business Insider Polska. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-rmf": {
+      "notes": "Teks kebijakan keamanan RMF memberikan kontak untuk masalah teknis dan menyatakan tidak ada bug bounty atau kebijakan pengungkapan kerentanan yang ditawarkan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-saascity": {
+      "notes": "SaaSCity adalah direktori SaaS dengan kebijakan pelaporan kerentanan, safe harbor untuk riset good faith, dan kredit; tanpa bounty berbayar."
+    },
+    "pl-skupszop": {
+      "notes": "Kontak pelaporan insiden security.txt untuk toko buku SkupSzop.pl. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-swiat-czytnikow": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-syskonf": {
+      "notes": "Security.txt mengundang laporan kerentanan untuk layanan dan aplikasi Syskonf melalui email; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-tatara": {
+      "notes": "Tatara menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-the-software-house": {
+      "notes": "Kontak web testing diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "pl-tim": {
+      "notes": "TIM menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-university-of-cz-stochowa-land": {
+      "notes": "acknowledgment dapat diterbitkan dengan persetujuan; institusi sangat baru"
+    },
+    "pl-uokik": {
+      "notes": "Security.txt UOKiK mencantumkan kontak webmaster umum dan mengarahkan insiden IT ke CSIRT GOV (incydent@csirt.gov.pl); tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-urbanity": {
+      "notes": "Urbanity.pl menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-verseo": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-webdisk": {
+      "notes": "Scope mencakup webdisk.pl, webdisk.io, panel dan aplikasi; data dan layanan pelanggan di luar scope dan tidak ada hadiah uang."
+    },
+    "pl-x-kom": {
+      "notes": "x-kom menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-zaufana-trzecia-strona": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan kunci PGP; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pl-zory": {
+      "notes": "Miasto Żory menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "pl-agh-krak-w": {
+      "notes": "823f20f1"
+    },
+    "pl-android-com-pl": {
+      "notes": "6027454a",
+      "reward_details": "49508e47"
+    },
+    "pl-atomstore": {
+      "notes": "b008b440"
+    },
+    "pl-avlab": {
+      "notes": "b008b440"
+    },
+    "pl-bielsko-biala": {
+      "notes": "89d11b80"
+    },
+    "pl-bitcoin-pl": {
+      "notes": "b008b440"
+    },
+    "pl-bookero": {
+      "notes": "f70721c4",
+      "reward_details": "b3e9c696"
+    },
+    "pl-bricoman": {
+      "notes": "b008b440"
+    },
+    "pl-bugbug": {
+      "notes": "64e020df"
+    },
+    "pl-busko-zdroj": {
+      "notes": "b008b440"
+    },
+    "pl-cdrinfo": {
+      "notes": "b008b440"
+    },
+    "pl-ceneo": {
+      "notes": "605fc557"
+    },
+    "pl-ceo-com-pl": {
+      "notes": "b008b440"
+    },
+    "pl-certum": {
+      "notes": "bb10a000"
+    },
+    "pl-chata-zagadek": {
+      "notes": "b008b440"
+    },
+    "pl-columbus-energy": {
+      "notes": "b008b440"
+    },
+    "pl-empik": {
+      "notes": "d98402d0"
+    },
+    "pl-enp": {
+      "notes": "9b9c1f17"
+    },
+    "pl-esky": {
+      "notes": "0d18e649"
+    },
+    "pl-forbes-polska": {
+      "notes": "4a07b732"
+    },
+    "pl-fundigic": {
+      "notes": "8fbb7ec1"
+    },
+    "pl-gmina-w-adys-awowo-via-cert-polska": {
+      "notes": "b3325830",
+      "reward_details": "bb3df4dd",
+      "restriction": "6011d253"
+    },
+    "pl-grupa-wp": {
+      "notes": "106ffad0"
+    },
+    "pl-gust": {
+      "notes": "f8895be8"
+    },
+    "pl-helion": {
+      "notes": "0ef13279"
+    },
+    "pl-home-pl": {
+      "notes": "7da03088"
+    },
+    "pl-jakdojade": {
+      "notes": "d729b4e4"
+    },
+    "pl-kalbi": {
+      "notes": "9450033b"
+    },
+    "pl-kn-white-hats-wroc-aw-university-of-science-and-technology": {
+      "notes": "73f280b7"
+    },
+    "pl-koleo": {
+      "notes": "48dbcd13"
+    },
+    "pl-kostbet": {
+      "notes": "9450033b"
+    },
+    "pl-kupbilecik": {
+      "notes": "9450033b"
+    },
+    "pl-mapa-turystyczna": {
+      "notes": "9450033b"
+    },
+    "pl-mbank": {
+      "notes": "75aa8a27"
+    },
+    "pl-media-expert": {
+      "notes": "9450033b"
+    },
+    "pl-muzeum-historii-polski": {
+      "notes": "9450033b"
+    },
+    "pl-najlepsi-bukmacherzy": {
+      "notes": "9450033b"
+    },
+    "pl-nask": {
+      "notes": "ff8369a5"
+    },
+    "pl-neonet": {
+      "notes": "b4f8d96e"
+    },
+    "pl-niebezpiecznik": {
+      "notes": "19ce2ced"
+    },
+    "pl-nodea": {
+      "notes": "443d779f"
+    },
+    "pl-opi-pib": {
+      "notes": "8f93f9aa"
+    },
+    "pl-pcpm": {
+      "notes": "37e84f10"
+    },
+    "pl-pesa": {
+      "notes": "619d7951"
+    },
+    "pl-poland-cert-polska-cvd": {
+      "notes": "a8fbb20f"
+    },
+    "pl-polska-press": {
+      "notes": "ade643c5"
+    },
+    "pl-pozna-university-of-technology-hackpp": {
+      "notes": "7ddfbc9b"
+    },
+    "pl-radio-wroclaw": {
+      "notes": "63107626"
+    },
+    "pl-rankomat": {
+      "notes": "d7dddb50"
+    },
+    "pl-ringier-axel-springer-polska": {
+      "notes": "9a11edae"
+    },
+    "pl-rmf": {
+      "notes": "0ea7b6a1"
+    },
+    "pl-saascity": {
+      "notes": "74afd5b4"
+    },
+    "pl-skupszop": {
+      "notes": "422d38f1"
+    },
+    "pl-swiat-czytnikow": {
+      "notes": "758411e9"
+    },
+    "pl-syskonf": {
+      "notes": "c5903111"
+    },
+    "pl-tatara": {
+      "notes": "ad4a2bf3"
+    },
+    "pl-the-software-house": {
+      "notes": "5a073d70"
+    },
+    "pl-tim": {
+      "notes": "e6296026"
+    },
+    "pl-university-of-cz-stochowa-land": {
+      "notes": "a5584d85"
+    },
+    "pl-uokik": {
+      "notes": "e0cdf02e"
+    },
+    "pl-urbanity": {
+      "notes": "ef7bc5c2"
+    },
+    "pl-verseo": {
+      "notes": "758411e9"
+    },
+    "pl-webdisk": {
+      "notes": "5d0065a8"
+    },
+    "pl-x-kom": {
+      "notes": "1915189d"
+    },
+    "pl-zaufana-trzecia-strona": {
+      "notes": "a35f6c9d"
+    },
+    "pl-zory": {
+      "notes": "7eebf777"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Simple local dataset exporter for VDP Atlas (Python 3 stdlib only).
 
-Exports canonical JSON under `data/` to `dist/` (gitignored):
+Exports canonical JSON under `data/` (hydrated with `locales/`) to `dist/` (gitignored):
   - json    : Full JSON bundle (countries + programs + do_not_test)
   - sqlite  : SQLite database (tables + indexes + views)
   - csv     : Excel-friendly CSV (UTF-8 BOM, includes country name)
@@ -32,7 +32,8 @@ _SCRIPTS_DIR = str(pathlib.Path(__file__).resolve().parent)
 if _SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, _SCRIPTS_DIR)
 
-from dataset import load_platform_docs  # noqa: E402
+import i18n  # noqa: E402
+from dataset import load_hydrated_dataset, load_platform_docs  # noqa: E402
 from platforms import is_platform_host  # noqa: E402
 from validate import _ENUMS  # noqa: E402
 
@@ -48,7 +49,7 @@ class Config:
     root: pathlib.Path = field(default_factory=lambda: pathlib.Path(__file__).resolve().parent.parent)
     out_dir: pathlib.Path = field(default_factory=lambda: pathlib.Path("dist"))
     formats: list[str] = field(default_factory=lambda: ["json", "sqlite"])
-    lang: str = "all"  # all | en | id
+    lang: str = "all"  # all | en | id | <locale>
     active_only: bool = False
     countries: list[str] = field(default_factory=list)
     categories: list[str] = field(default_factory=list)
@@ -65,13 +66,17 @@ class Config:
 
 
 def load_dataset(root: pathlib.Path) -> tuple[list[dict], list[dict], list[dict]]:
-    data_dir = root / "data"
-    programs: list[dict] = []
-    for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
-        programs.extend(json.loads(pfile.read_text(encoding="utf-8")))
-    countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
-    dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
-    return programs, countries, dnt
+    """Load canonical data/ hydrated with locales/ in multilingual ('all') shape.
+
+    Always includes 'id' alongside discovered non-base locales so schema v3
+    exports and SQLite NOT NULL columns remain 100% backward-compatible with
+    English fallback even when a translation is absent.
+    """
+    root = pathlib.Path(root)
+    langs = i18n.list_locales(root, include_base=False)
+    if "id" not in langs:
+        langs = ["id", *langs]
+    return load_hydrated_dataset(root, langs=langs, lang="all")
 
 
 def normalize_platform_entry(e: dict, kind: str) -> dict:
@@ -158,10 +163,16 @@ def filter_programs(programs: list[dict], cfg: Config) -> list[dict]:
         if rew_set and p["reward"] not in rew_set:
             continue
         if q:
-            notes = p.get("notes") or {}
+            notes = p.get("notes")
+            if isinstance(notes, dict):
+                notes_text = " ".join(v for v in notes.values() if isinstance(v, str))
+            elif isinstance(notes, str):
+                notes_text = notes
+            else:
+                notes_text = ""
             hay = " ".join([
                 p.get("id") or "", p.get("name") or "", p.get("official_url") or "",
-                " ".join(p.get("domains") or []), notes.get("en") or "", notes.get("id") or "",
+                " ".join(p.get("domains") or []), notes_text,
             ]).lower()
             if q not in hay:
                 continue
@@ -182,31 +193,59 @@ def filter_related(
     )
 
 
-def _pick(obj: dict | None, lang: str) -> str | None:
+def _pick(obj: dict | str | None, lang: str) -> str | None:
+    if isinstance(obj, str):
+        return obj
     if not isinstance(obj, dict):
         return None
-    return obj.get(lang) or obj.get("en")
+    val = obj.get(lang)
+    if isinstance(val, str) and val != "":
+        return val
+    en_val = obj.get("en")
+    if isinstance(en_val, str):
+        return en_val
+    return val if isinstance(val, str) else None
 
 
-def localize_country(c: dict, lang: str) -> dict:
+def localize_country(c: dict, lang: str, *, for_sqlite: bool = False) -> dict:
+    en_name = c.get("name_en") or c.get("name") or ""
     if lang == "all":
+        if for_sqlite:
+            return {
+                "country_code": c["country_code"],
+                "slug": c["slug"],
+                "name_en": en_name,
+                "name_id": c.get("name_id") or en_name,
+            }
         return dict(c)
     return {
         "country_code": c["country_code"],
         "slug": c["slug"],
-        "name": c.get(f"name_{lang}") or c["name_en"],
+        "name": c.get(f"name_{lang}") or en_name,
     }
 
 
-def localize_dnt(d: dict, lang: str) -> dict:
+def localize_dnt(d: dict, lang: str, *, for_sqlite: bool = False) -> dict:
+    en_summary = d.get("summary_en") or d.get("summary") or ""
     if lang == "all":
+        if for_sqlite:
+            return {
+                "id": d["id"],
+                "entity": d["entity"],
+                "country_code": d["country_code"],
+                "category": d["category"],
+                "summary_en": en_summary,
+                "summary_id": d.get("summary_id") or en_summary,
+                "source_url": d["source_url"],
+                "last_checked": d["last_checked"],
+            }
         return dict(d)
     return {
         "id": d["id"],
         "entity": d["entity"],
         "country_code": d["country_code"],
         "category": d["category"],
-        "summary": d.get(f"summary_{lang}") or d["summary_en"],
+        "summary": d.get(f"summary_{lang}") or en_summary,
         "source_url": d["source_url"],
         "last_checked": d["last_checked"],
     }
@@ -219,11 +258,11 @@ def localize_program(p: dict, lang: str) -> dict:
     item["notes"] = _pick(p.get("notes"), lang) or ""
     item["reward_details"] = _pick(p.get("reward_details"), lang)
     restr = p.get("restriction")
-    item["restriction"] = (
-        {"type": restr.get("type"), "description": _pick(restr, lang)}
-        if isinstance(restr, dict)
-        else None
-    )
+    if isinstance(restr, dict):
+        desc = restr.get("description") if "description" in restr else _pick(restr, lang)
+        item["restriction"] = {"type": restr.get("type"), "description": desc}
+    else:
+        item["restriction"] = None
     return item
 
 
@@ -279,6 +318,7 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
         arr = val or []
         return json.dumps(arr, ensure_ascii=False) if for_sqlite else "; ".join(str(x) for x in arr)
 
+    en_country = c.get("name_en") or c.get("name") or ""
     row: dict[str, Any] = {
         "id": p.get("id", ""),
         "name": p.get("name", ""),
@@ -286,10 +326,10 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
     }
     if not for_sqlite:
         if lang == "all":
-            row["country_name_en"] = c.get("name_en", "")
-            row["country_name_id"] = c.get("name_id", "")
+            row["country_name_en"] = en_country
+            row["country_name_id"] = c.get("name_id") or en_country
         else:
-            row["country_name"] = c.get(f"name_{lang}") or c.get("name_en", "")
+            row["country_name"] = c.get(f"name_{lang}") or en_country
 
     row.update({
         "category": p.get("category", "company"),
@@ -310,25 +350,32 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
     })
 
     if lang == "all":
-        row["reward_details_en"] = rdet.get("en") or (None if for_sqlite else "")
-        row["reward_details_id"] = rdet.get("id") or (None if for_sqlite else "")
+        rd_en = _pick(rdet, "en")
+        rd_id = _pick(rdet, "id")
+        row["reward_details_en"] = rd_en or (None if for_sqlite else "")
+        row["reward_details_id"] = rd_id or (None if for_sqlite else "")
     else:
         row["reward_details"] = _pick(rdet, lang) or (None if for_sqlite else "")
 
     row["languages_json" if for_sqlite else "languages"] = fmt_arr(p.get("languages"))
     row["restriction_type"] = restr.get("type") or (None if for_sqlite else "")
     if lang == "all":
-        row["restriction_en"] = restr.get("en") or (None if for_sqlite else "")
-        row["restriction_id"] = restr.get("id") or (None if for_sqlite else "")
+        r_en = restr.get("en") or restr.get("description")
+        r_id = restr.get("id") or r_en
+        row["restriction_en"] = r_en or (None if for_sqlite else "")
+        row["restriction_id"] = r_id or (None if for_sqlite else "")
     else:
-        row["restriction"] = _pick(restr, lang) or (None if for_sqlite else "")
+        r_val = restr.get("description") if "description" in restr else _pick(restr, lang)
+        row["restriction"] = r_val or (None if for_sqlite else "")
 
     row["source"] = p.get("source", "")
     row["featured_beginner"] = (1 if p.get("featured_beginner") else 0) if for_sqlite else ("true" if p.get("featured_beginner") else "false")
 
     if lang == "all":
-        row["notes_en"] = notes.get("en") or ""
-        row["notes_id"] = notes.get("id") or ""
+        n_en = _pick(notes, "en") or ""
+        n_id = _pick(notes, "id") if n_en != "" else ""
+        row["notes_en"] = n_en
+        row["notes_id"] = n_id or ""
     else:
         row["notes"] = _pick(notes, lang) or ""
     return row
@@ -416,9 +463,9 @@ def export_sqlite(
         ("lang", cfg.lang),
         ("total_programs", str(len(programs))),
     ])
-    _insert_dicts(cur, "countries", [localize_country(c, cfg.lang) for c in countries])
+    _insert_dicts(cur, "countries", [localize_country(c, cfg.lang, for_sqlite=True) for c in countries])
     _insert_dicts(cur, "programs", [_program_flat_row(p, cmap, cfg.lang, for_sqlite=True) for p in programs])
-    _insert_dicts(cur, "do_not_test", [localize_dnt(d, cfg.lang) for d in dnt])
+    _insert_dicts(cur, "do_not_test", [localize_dnt(d, cfg.lang, for_sqlite=True) for d in dnt])
     conn.commit()
     conn.close()
     return out_path, f"{len(programs)} programs (SQLite + views, lang={cfg.lang})"
@@ -515,9 +562,11 @@ def run_wizard(programs: list[dict], countries: list[dict], cfg: Config) -> Conf
 
 
 def parse_args(argv: list[str]) -> tuple[argparse.Namespace, bool]:
+    repo_root = pathlib.Path(__file__).resolve().parent.parent
+    lang_choices = tuple(dict.fromkeys(["all", "en", "id", *i18n.list_locales(repo_root)]))
     p = argparse.ArgumentParser(description="Export VDP Atlas dataset locally into dist/.")
     p.add_argument("--format", dest="formats", default="json,sqlite", help="Comma-separated: json,sqlite,csv,jsonl,domains, or 'all'")
-    p.add_argument("--lang", choices=("all", "en", "id"), default="all", help="Output language (default: all)")
+    p.add_argument("--lang", choices=lang_choices, default="all", help="Output language (default: all)")
     p.add_argument("--active-only", action="store_true", help="Only active programs (program_type=active); excludes passive reporting channels")
     p.add_argument("--country", default="", help="Filter country codes (e.g. ID,SG,GLOBAL)")
     p.add_argument("--category", default="", help="Filter categories (comma-separated: national_government,subnational_government,company,university,open_source)")

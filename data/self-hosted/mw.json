@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; reporting@mwcert.mw, active advisories; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; reporting@mwcert.mw, advisory aktif; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; reporting@mwcert.mw, active advisories; passive-findings channel"
   },
   {
     "id": "mw-rbm-fin-csirt",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Fin-CSIRT is the financial sector computer security incident response team hosted by the Reserve Bank of Malawi. Its official page publishes an RFC 2350 profile, an inline PGP public key and the contacts fin-csirt@rbm.mw and +265 1 770 600. It handles incidents and coordinates vulnerability disclosure for banks, non-bank financial institutions, fintechs and payment providers. The RFC 2350 states no safe harbour for external testing.",
-      "id": "Fin-CSIRT adalah tim respons insiden keamanan komputer sektor keuangan yang dikelola Reserve Bank of Malawi. Halaman resminya memuat profil RFC 2350, kunci publik PGP, serta kontak fin-csirt@rbm.mw dan +265 1 770 600. Tim ini menangani insiden dan mengoordinasikan pengungkapan kerentanan bagi bank, lembaga keuangan non-bank, fintech, dan penyedia pembayaran. RFC 2350 tidak menyatakan safe harbour untuk pengujian eksternal."
-    },
+    "notes": "Fin-CSIRT is the financial sector computer security incident response team hosted by the Reserve Bank of Malawi. Its official page publishes an RFC 2350 profile, an inline PGP public key and the contacts fin-csirt@rbm.mw and +265 1 770 600. It handles incidents and coordinates vulnerability disclosure for banks, non-bank financial institutions, fintechs and payment providers. The RFC 2350 states no safe harbour for external testing.",
     "program_type": "passive"
   }
 ]

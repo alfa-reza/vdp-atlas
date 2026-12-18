@@ -1,0 +1,937 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "GB"
+  },
+  "entries": {
+    "gb-ace-learning-multi-academy-trust": {
+      "notes": "ucapan terima kasih publik atas permintaan setelah perbaikan; laporan itikad baik sesuai kebijakan \"tidak akan menempuh tindakan hukum atau merujuk Anda ke polisi\", tetapi pengujian aktif/penetration testing butuh izin tertulis di muka; temuan pasif adalah jalur aman; tanda terima ≤5 hari kerja, triase ≤10, target perbaikan ≤90 hari; security@ace-learning.org.uk; trust kecil (3 situs); data pupil = safeguarding; berhenti dan lapor segera",
+      "restriction": "Pengujian keamanan atau penetrasi aktif memerlukan izin tertulis terlebih dahulu; kebijakan ini mencakup pelaporan kerentanan yang ditemukan dengan itikad baik"
+    },
+    "gb-ags-airports": {
+      "notes": "Operator bandara Aberdeen, Glasgow, Southampton; respons 5 hari kerja, triase 10 hari; tanpa DoS, tanpa laporan TLS/header, tanpa tuntutan kompensasi. Tidak ada batas peserta."
+    },
+    "gb-ans": {
+      "notes": "Kebijakan vulnerability disclosure diterbitkan sebagai PDF, sebelumnya UKFast."
+    },
+    "gb-argyll-and-bute-council": {
+      "notes": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); security.txt tersegar saat pengecekan (diperbarui 2026-12-04, kedaluwarsa 2027-03-04) via BigBlueDoor; council Skotlandia kepulauan/pesisir barat; kanal temuan pasif"
+    },
+    "gb-arm": {
+      "notes": "Perusahaan IP semikonduktor asal Inggris yang berkantor pusat di Cambridge dengan halaman pelaporan kerentanan."
+    },
+    "gb-barnsley-hospital-nhs-foundation-trust": {
+      "notes": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC; ⚠️ data kesehatan"
+    },
+    "gb-bbc": {
+      "notes": "Penyiar publik Inggris yang berkantor pusat di London; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "gb-bournemouth-university-bu-cert": {
+      "notes": "direklasifikasi dari pasif: kebijakan responsible disclosure resmi BU-CERT beserta Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). Kebijakan mencadangkan hak BU-CERT menerima/menolak laporan dan redaksi safe harbor-nya belum terkonfirmasi; email izin dulu sebelum pengujian aktif apa pun"
+    },
+    "gb-british-gas": {
+      "notes": "Pemasok energi Inggris dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "gb-british-library": {
+      "notes": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
+    },
+    "gb-brunel-university-london": {
+      "notes": "HoF intranet (kredit publik lemah); respons 5 hari kerja"
+    },
+    "gb-bt-group": {
+      "notes": "BT Group (termasuk EE, Plusnet, dan Openreach) menjalankan kebijakan responsible disclosure dengan formulir laporan web dan target penyelesaian 90 hari. Tidak ada bounty berbayar; pelapor kerentanan terkonfirmasi diakui di Hall of Fame BT dengan persetujuan mereka."
+    },
+    "gb-calderdale-council": {
+      "notes": "Terbuka untuk peneliti internasional. ithelpdesk@calderdale.gov.uk; baseline NCSC; SLA 5/10 hari; security.txt kedaluwarsa 2026-08-18"
+    },
+    "gb-calproof": {
+      "notes": "Halaman keamanan mengundang laporan kerentanan lewat email dengan pengungkapan terkoordinasi dan bagian bug bounty; jangan mengakses data pelanggan lain atau mengganggu layanan saat pengujian. Periksa kebijakan resmi untuk cakupan dan ketentuan imbalan terkini."
+    },
+    "gb-camden-council-vdp": {
+      "notes": "Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
+    },
+    "gb-causeway-coast-and-glens-borough-council": {
+      "notes": "Kontak security.txt hanya untuk temuan insidental."
+    },
+    "gb-ccw-consumer-council-for-water": {
+      "notes": "tanpa HoF terjanji; disclosure terkoordinasi disambut; respons ≤5 hari kerja, triase ≤10; formulir HackerOne tertanam; permukaan web kecil (badan konsumen, bukan operator)"
+    },
+    "gb-centrica": {
+      "notes": "Centrica adalah perusahaan energi dan layanan Inggris yang berkantor di Windsor; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "gb-childcare-co-uk": {
+      "notes": "Marketplace penitipan anak Inggris dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai partial safe harbor (belum terverifikasi)."
+    },
+    "gb-christleton-parish-council": {
+      "notes": "Terbuka untuk peneliti internasional. Dewan paroki lokal kecil; SLA 10/10 hari; konfirmasi email laporan via clerk@christleton-pc.gov.uk"
+    },
+    "gb-city-of-wolverhampton-council": {
+      "notes": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
+    },
+    "gb-city-of-york-council": {
+      "notes": "Saluran pelaporan pasif tanpa izin pengujian aktif."
+    },
+    "gb-clamxav": {
+      "notes": "ClamXav adalah vendor antivirus macOS asal Inggris yang menerbitkan kebijakan pengungkapan kerentanan."
+    },
+    "gb-claromentis": {
+      "notes": "Claromentis adalah vendor perangkat lunak intranet asal Inggris yang memiliki kebijakan pengungkapan bertanggung jawab."
+    },
+    "gb-co-op-group": {
+      "notes": "Kebijakan menyatakan Co-op tidak menjalankan bug bounty atau program reward dan tidak dapat memberi pengakuan atau hadiah; laporan dikirim ke vulnerability.disclosure@coop.co.uk (juga ada di security.txt)."
+    },
+    "gb-co-operative-bank": {
+      "notes": "Bank koperasi Inggris dengan halaman pengungkapan keamanan yang bertanggung jawab."
+    },
+    "gb-coggle": {
+      "notes": "Kebijakan keamanan Coggle mengundang laporan masalah dengan detail reproduksi lengkap ke security@coggle.it dan menyatakan pelanggan dapat menjalankan pemindaian keamanan sendiri yang tidak mengganggu terhadap coggle.it. Safe harbor tidak dinyatakan.",
+      "reward_details": "Coggle menyatakan tidak dapat menawarkan pembayaran untuk laporan.",
+      "restriction": "Pemindaian keamanan dinyatakan untuk pelanggan Coggle dan harus tidak mengganggu."
+    },
+    "gb-complify": {
+      "notes": "Laporan dalam Bahasa Inggris atau Turki; scanning otomatis di luar aturan tidak diizinkan.",
+      "reward_details": "Tidak ada bug bounty berbayar; acknowledgment publik dan mungkin tanda terima kasih atas kebijakan Complify"
+    },
+    "gb-contensis": {
+      "notes": "Contensis adalah penyedia sistem manajemen konten asal Inggris dengan halaman keamanan khusus."
+    },
+    "gb-coventry-city-council": {
+      "notes": "menyambut temuan non-eksploitatif (header keamanan, TLS lemah); paling ramah pemula"
+    },
+    "gb-cryptograb": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "gb-darktrace": {
+      "notes": "Darktrace yang berbasis di Cambridge menjanjikan kredit penuh di release notes dan tidak akan menuntut secara hukum untuk laporan in-scope (Darktrace appliances dan sensors adalah scope yang tercantum); kontak awal via email, metode aman menyusul. Isi kebijakan berupa PDF tautan."
+    },
+    "gb-dartmoor-national-park-authority": {
+      "notes": "Terbuka untuk peneliti internasional. disclosure terkoordinasi disambut, tanpa halaman terima kasih yang dinyatakan; kebijakan pola NCSC sendiri, kontak langsung DPO (dataprotectionofficer@dartmoor.gov.uk); otoritas kecil, permukaan web sempit; security.txt tanpa field Expires"
+    },
+    "gb-dato-capital": {
+      "notes": "Dato Capital adalah penyedia informasi bisnis yang berkantor pusat di Inggris dengan halaman pelaporan masalah keamanan."
+    },
+    "gb-deliveroo": {
+      "notes": "Deliveroo menerbitkan security.txt yang live (dibaca 2026-12-09) dengan reports.vulnerability@deliveroo.com dan kunci PGP di security-report.deliveroo.net; tidak ada halaman kebijakan publik yang bisa diakses, jadi safe harbor dan reward tidak diketahui."
+    },
+    "gb-deltatre": {
+      "notes": "Deltatre adalah perusahaan teknologi media olahraga yang berbasis di London dengan kebijakan pengungkapan kerentanan terkoordinasi."
+    },
+    "gb-department-of-finance-northern-ireland": {
+      "notes": "Terbuka untuk peneliti internasional. HackerOne (triase NCC Group); 13 domain NI dalam scope"
+    },
+    "gb-derby-city-council": {
+      "notes": "Terbuka untuk peneliti internasional. security@derby.gov.uk; baseline NCSC"
+    },
+    "gb-dssw-co-uk": {
+      "notes": "Halaman pengungkapan keamanan untuk pengembang perangkat lunak Inggris, DssW."
+    },
+    "gb-easyhotel": {
+      "notes": "easyHotel adalah jaringan hotel hemat asal Inggris dengan kebijakan pengungkapan kerentanan."
+    },
+    "gb-efficientether": {
+      "notes": "Policy coordinated disclosure untuk produk EfficientEther; uji hanya instalasi, tenant, akun, dan data milik sendiri; kredit bila diinginkan."
+    },
+    "gb-elite-enterprise-software": {
+      "notes": "Reseller software Inggris; kontak security.txt dan hall of fame diterbitkan (security.txt kedaluwarsa 2025-12-31); tidak ada izin pengujian yang terbaca, hanya pelaporan."
+    },
+    "gb-elive": {
+      "notes": "Elvie, perusahaan femtech asal London, menerbitkan kebijakan pengungkapan kerentanan yang sah. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "gb-embl-ebi": {
+      "notes": "Terbuka untuk peneliti internasional. Hall of Fame aktif dengan tautan LinkedIn/GitHub (peneliti Indonesia terbukti); ack ≤3 hari kerja; permukaan bioinformatika luas; hapus data terambil ≤1 bulan setelah resolusi"
+    },
+    "gb-epping-forest-district-council": {
+      "notes": "Terbuka untuk peneliti internasional. via CivicUK; tanpa SLA tertulis"
+    },
+    "gb-erewash-borough-council": {
+      "notes": "Terbuka untuk peneliti internasional. cybersecurity@erewash.gov.uk; baseline NCSC"
+    },
+    "gb-essex-county-council": {
+      "notes": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); security.txt via BigBlueDoor, berlaku s.d. 2027-02-21; county besar; perhatian relatif lebih tinggi, tetap tanpa reward; kanal temuan pasif"
+    },
+    "gb-fyxer": {
+      "notes": "Dalam cakupan: fyxer.com dan app.fyxer.com. Laporan hasil AI yang belum divalidasi dapat tidak ditanggapi.",
+      "reward_details": "Imbalan berbasis severity dari $100 sampai $10.000; temuan berdampak rendah dapat menerima swag atau ucapan terima kasih. Jumlah bersifat diskresioner."
+    },
+    "gb-gamechanger360": {
+      "notes": "Perusahaan govtech Inggris dengan kebijakan disclosure self-hosted yang rinci untuk situsnya; pertanyaan scope dapat dikirim ke security@gamechanger360.co.uk sebelum pengujian. Tidak menawarkan reward moneter."
+    },
+    "gb-gc3-ncsc-government-vulnerability-reporting-service": {
+      "notes": "Terbuka untuk peneliti internasional. halaman acknowledgement atas permintaan; jalur se-UK yang meneruskan laporan ke pemilik sistem pemerintah lain atas nama peneliti; jalur resmi untuk temuan situs parish/town council dan badan publik kecil; respons ≤5 hari kerja, triase ≤10 hari kerja; layanan pelaporan murni; temuan pasif saja, tanpa otorisasi pengujian"
+    },
+    "gb-gear4music": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Gear4music; tidak ada izin pengujian yang dinyatakan."
+    },
+    "gb-global": {
+      "notes": "Perusahaan media dan hiburan Inggris dengan kebijakan bug bounty dan tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "gb-guy-s-and-st-thomas-nhs-foundation-trust": {
+      "notes": "Terbuka untuk peneliti internasional. gstt.informationsecurityteam@nhs.net; SLA lambat 10/20 hari; ⚠️ data kesehatan"
+    },
+    "gb-hampshire-police-crime-commissioner": {
+      "notes": "Terbuka untuk peneliti internasional. opcc.comms@hampshire.police.uk; disclosure terkoordinasi setelah perbaikan; kebijakan 2022"
+    },
+    "gb-harlow-district-council": {
+      "notes": "Terbuka untuk peneliti internasional. it.security@harlow.gov.uk; baseline NCSC"
+    },
+    "gb-heriot-watt-university": {
+      "notes": "Heriot-Watt menerbitkan kebijakan pelaporan kerentanan yang ditautkan dari security.txt-nya. Kebijakan tidak menawarkan imbalan uang dan secara tegas tidak memberi izin bertindak di luar hukum, sehingga tidak ada janji safe harbor. Laporan dikirim ke ISHelp@hw.ac.uk."
+    },
+    "gb-hermes-parcelnet": {
+      "notes": "Kebijakan pengungkapan yang bertanggung jawab perusahaan pengiriman paket Inggris Hermes."
+    },
+    "gb-hindawi": {
+      "notes": "Penerbit akses terbuka yang berbasis di Inggris dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "gb-historic-environment-scotland": {
+      "notes": "VDP dengan safe harbor eksplisit yang melindungi penelitian iktikad baik."
+    },
+    "gb-hive-home": {
+      "notes": "Merek rumah pintar asal Inggris dengan halaman keamanan."
+    },
+    "gb-idox-group": {
+      "notes": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "gb-ihg": {
+      "notes": "IHG Hotels & Resorts adalah perusahaan hotel global yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "gb-imperial-war-museums-iwm": {
+      "notes": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
+    },
+    "gb-impero-software": {
+      "notes": "Vendor perangkat lunak pendidikan yang berbasis di Inggris dengan halaman pelaporan kerentanan."
+    },
+    "gb-iot-technologies": {
+      "notes": "Perusahaan keamanan IoT Inggris; laporan via email dengan pengiriman terenkripsi tersedia atas permintaan. Menyatakan eksplisit tidak menjalankan bug bounty dan tidak membayar reward, biaya, atau hadiah."
+    },
+    "gb-islington-council": {
+      "notes": "Terbuka untuk peneliti internasional. cybersecurity@islington.gov.uk; baseline NCSC"
+    },
+    "gb-jamieweb": {
+      "notes": "Jamieweb adalah situs pribadi bertema keamanan yang hanya menyediakan halaman kontak dan email keamanan sebagai saluran pengungkapan."
+    },
+    "gb-jisc": {
+      "notes": "Kebijakan pengungkapan kerentanan jaringan pendidikan dan riset Inggris Jisc. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "gb-jt": {
+      "notes": "JT Group adalah penyedia layanan telekomunikasi dan IoT dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "gb-kynekt": {
+      "notes": "Perusahaan teknologi Indonesia Kynekt dengan kebijakan pengungkapan kerentanan publik."
+    },
+    "gb-lancashire-county-council-vdp": {
+      "notes": "Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none."
+    },
+    "gb-leicester-city-council-vdp": {
+      "notes": "Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template."
+    },
+    "gb-london-metropolitan-university": {
+      "notes": "Universitas ini menerbitkan ITS Security Vulnerability Reporting Policy sendiri dengan halaman kredit. Kebijakan menyebut tidak ada imbalan uang dan tidak memberi izin bertindak di luar hukum, sehingga tidak ada janji safe harbor. Cakupannya londonmet.ac.uk dan lmu.ac.uk."
+    },
+    "gb-manchester-city-council": {
+      "notes": "Kebijakan pengungkapan kerentanan resmi dibaca langsung pada jalur security.txt; laporan meminta website, IP atau halaman terdampak, deskripsi dan langkah reproduksi yang jinak dan tidak destruktif; respons dalam 5 hari kerja, target triase 10 hari kerja; imbalan uang tidak ditawarkan; pengiriman menggunakan formulir tertanam HackerOne yang ditautkan dari kebijakan mandiri, sehingga contact_url diisi null; tanpa ruang lingkup pengujian yang ditentukan atau undangan pengujian eksplisit, kanal temuan pasif"
+    },
+    "gb-merton-council": {
+      "notes": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
+    },
+    "gb-midlothian-council": {
+      "notes": "Terbuka untuk peneliti internasional. HackerOne (SC3); SLA 5/10 hari"
+    },
+    "gb-ministry-of-justice": {
+      "notes": "Kementerian Kehakiman Inggris menerbitkan kebijakan pengungkapan kerentanan melalui blog MoJ Digital. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "gb-national-farmers-union-nfu": {
+      "notes": "VDP perusahaan dengan panduan pengungkapan, tanpa safe harbor eksplisit atau komitmen non-penuntutan."
+    },
+    "gb-national-records-of-scotland": {
+      "notes": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); agensi arsip/registrasi devolusi, permukaan web publik kecil; security.txt di root /security.txt, kontak relay Teams; jaga pesan pertama non-sensitif; kanal temuan pasif"
+    },
+    "gb-nationwide-building-society": {
+      "notes": "pengakuan publik diskresioner, tanpa HoF tetap; temuan pasif saja / minta izin dulu; alur post-auth butuh akun Inggris; ambil email laporan dari security.txt live"
+    },
+    "gb-ncsc": {
+      "notes": "Pusat Keamanan Siber Nasional Inggris dengan halaman pelaporan kerentanan."
+    },
+    "gb-new-forest-national-park-authority": {
+      "notes": "Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari; badan sangat kecil"
+    },
+    "gb-newark-and-sherwood-district-council": {
+      "notes": "Terbuka untuk peneliti internasional. security@newark-sherwooddc.gov.uk; baseline NCSC; SLA 5/10 hari"
+    },
+    "gb-news-uk": {
+      "notes": "News UK, perusahaan media Inggris, menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk news.co.uk."
+    },
+    "gb-nhs-england-vdp": {
+      "notes": "Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Pengakuan profil HackerOne."
+    },
+    "gb-nhs-national-services-scotland": {
+      "notes": "VDP NHS Skotlandia dengan safe harbor eksplisit."
+    },
+    "gb-noctula-risk-intelligence": {
+      "notes": "Penyedia SaaS intelijen risiko yang berbasis di Inggris dengan halaman pengungkapan keamanan. Terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "gb-north-lincolnshire-council": {
+      "notes": "VDP dengan respons 5 hari kerja dan target triase 10 hari kerja; tanpa hadiah uang. Kebijakan tidak memberikan janji eksplisit safe harbor. Pemindaian destruktif, gangguan, social engineering, dan tuntutan kompensasi dilarang."
+    },
+    "gb-north-york-moors-national-park-authority": {
+      "notes": "Terbuka untuk peneliti internasional. disclosure terkoordinasi setelah perbaikan; kebijakan pola NCSC sendiri; kontak security.txt persis belum terambil; cek /.well-known/security.txt langsung sebelum melapor"
+    },
+    "gb-nothing": {
+      "notes": "Nothing Technology adalah perusahaan elektronik konsumen yang berbasis di London dengan halaman pelaporan kerentanan."
+    },
+    "gb-ocean-bottle": {
+      "notes": "Kebijakan menyambut peneliti etis beritikad baik untuk mengidentifikasi dan menyelidiki isu keamanan di platform dan layanan Ocean Bottle, dengan aturan keterlibatan dan aturan berhenti lalu meminta izin setelah isu pertama; tidak ada bug bounty berbayar dan safe harbor tidak dinyatakan. Kontak security.txt adalah security@weareocean.co."
+    },
+    "gb-office-of-rail-and-road": {
+      "notes": "Kontak keamanan diterbitkan di security.txt."
+    },
+    "gb-ofwat": {
+      "notes": "Regulator air Inggris Ofwat. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)."
+    },
+    "gb-onsecurity": {
+      "notes": "OnSecurity adalah firma pentesting Inggris yang security.txt-nya mencantumkan kontak infosec. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "gb-oviva": {
+      "notes": "Perusahaan kesehatan digital Inggris dengan halaman keamanan khusus di situs UK-nya."
+    },
+    "gb-pagegroup": {
+      "notes": "Kontak pelaporan security.txt saja, dengan mailbox diobfuskasi di berkas dan kedaluwarsa 2024-10-09; tidak ada izin pengujian yang dinyatakan."
+    },
+    "gb-peak-district-national-park-authority": {
+      "notes": "Terbuka untuk peneliti internasional. disclosure terkoordinasi setelah perbaikan; kebijakan sendiri, kotak surat khusus reporting@peakdistrict.gov.uk; security.txt kedaluwarsa 2026-12-31; cek perpanjangan pada 2027"
+    },
+    "gb-pentair": {
+      "notes": "Pentair adalah perusahaan pengolahan air yang berkantor pusat di Inggris dengan halaman pengungkapan yang bertanggung jawab; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "gb-pitchero": {
+      "notes": "Platform manajemen klub olahraga asal Inggris dengan kebijakan keamanan publik. Tercatat di diodb sebagai partial safe harbor (belum terverifikasi)."
+    },
+    "gb-quarterwise": {
+      "notes": "Fintech Inggris untuk alat pajak terkait HMRC dengan kebijakan self-hosted: laporan via form security report atau email; kredit mengikuti preferensi peneliti dan reward dibayar berdasarkan severity.",
+      "reward_details": "Hadiah dibayar untuk laporan pertama kerentanan in-scope yang terkonfirmasi dengan demonstrasi yang bekerja: Critical £500, High £250, Medium £100 (dibaca 2026-12-09)."
+    },
+    "gb-ranktide": {
+      "notes": "Ranktide adalah alat pelacakan SEO dengan kebijakan keamanan, pedoman pengujian, dan safe harbour; tanpa bounty berbayar."
+    },
+    "gb-reading-borough-council": {
+      "notes": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
+    },
+    "gb-recognise-bank": {
+      "notes": "Bank tantangan Inggris; layanan yang menghadap internet masuk lingkup; kunci PGP ditawarkan. Tanpa batas peserta."
+    },
+    "gb-redgate": {
+      "notes": "Pelaporan isu keamanan dijelaskan di pemberitahuan privasi; PGP tersedia."
+    },
+    "gb-rodmena": {
+      "notes": "Perusahaan perangkat lunak Inggris; trust centre mencantumkan security@rodmena.co.uk sebagai kontak keamanan. Tidak ada izin pengujian yang terverifikasi di evidence, laporkan temuan saja."
+    },
+    "gb-royal-bank-of-scotland": {
+      "notes": "Royal Bank of Scotland, bank Inggris, menerbitkan kebijakan pengungkapan yang bertanggung jawab melalui pusat keamanannya."
+    },
+    "gb-scopekit": {
+      "notes": "Scope mencakup scopekit.co.uk, app.scopekit.co.uk, dan aplikasi iOS/Android; uji hanya dengan akun milik sendiri atau yang diizinkan, minta akun uji bila perlu. Konfirmasi dalam 3 hari kerja.",
+      "reward_details": "Saat ini tidak ada hadiah uang untuk laporan."
+    },
+    "gb-scottish-government": {
+      "notes": "Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari; jalur SC3 mencakup situs sektor publik Skotlandia"
+    },
+    "gb-scottish-parliament": {
+      "notes": "VDP parlemen yang menggunakan formulir pelaporan HackerOne, tanpa komitmen non-penuntutan atau safe harbor eksplisit dalam kebijakannya."
+    },
+    "gb-scottish-public-pensions-agency": {
+      "notes": "Terbuka untuk peneliti internasional. acknowledgement tercepat (24 jam kerja); agensi kecil"
+    },
+    "gb-senedd-welsh-parliament": {
+      "notes": "Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari"
+    },
+    "gb-sheffield-children-s-nhs-foundation-trust": {
+      "notes": "Terbuka untuk peneliti internasional. disclosure terkoordinasi setelah perbaikan, tanpa Hall of Fame yang dinyatakan; kebijakan trust sendiri; laporan exploitable via HackerOne, respons ≤5 hari kerja, asesmen ≤10; ⚠️ data kesehatan anak; PoC minimal, jangan akses data pasien"
+    },
+    "gb-sheffield-city-council": {
+      "notes": "Terbuka untuk peneliti internasional. website via Big Blue Door; sistem lain security@sheffield.gov.uk; baseline NCSC"
+    },
+    "gb-shell": {
+      "notes": "Perusahaan energi multinasional yang berkantor pusat di Inggris dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "gb-simply-business": {
+      "notes": "Penyedia asuransi usaha kecil yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "gb-sky": {
+      "notes": "security.txt Sky.ch mengarah ke halaman kontak responsible disclosure Sky; hanya pelaporan, tidak ada izin pengujian yang dinyatakan dalam bukti."
+    },
+    "gb-smart-communications": {
+      "notes": "SmartComms SC Limited (terdaftar di Inggris) menerbitkan kebijakan pengungkapan kerentanan dan security.txt sesuai RFC 9116. Laporan dikirim ke security_disclosures@smartcommunications.com. Tidak ada imbalan uang. Kebijakan ini tidak memberikan izin pengujian; hanya menyatakan bahwa posisi peneliti yang patuh dapat disampaikan jika pihak ketiga mengambil tindakan hukum. Tidak ada hall of fame.",
+      "reward_details": "Smart Communications tidak memberikan imbalan uang atas pengungkapan kerentanan."
+    },
+    "gb-smile": {
+      "notes": "Bank Inggris Smile dengan halaman pengungkapan keamanan yang bertanggung jawab."
+    },
+    "gb-somerset-council": {
+      "notes": "Terbuka untuk peneliti internasional. cybersecurity@somerset.gov.uk; baseline NCSC"
+    },
+    "gb-south-kesteven-district-council": {
+      "notes": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
+    },
+    "gb-south-staffordshire-council": {
+      "notes": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); district council kecil via BigBlueDoor, berlaku s.d. 2027-02-18; profil kompetisi rendah; kanal temuan pasif"
+    },
+    "gb-southwark-council-vdp": {
+      "notes": "Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
+    },
+    "gb-starling-bank": {
+      "notes": "Bank digital Inggris yang menerbitkan halaman pengungkapan kerentanan khusus."
+    },
+    "gb-surevine": {
+      "notes": "Perusahaan perangkat lunak kolaborasi aman asal Inggris dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    },
+    "gb-swiftrms": {
+      "notes": "Penyedia SaaS Inggris untuk manajemen perumahan; laporan via email, kredit publik atas permintaan, tanpa bug bounty berbayar."
+    },
+    "gb-synthesia": {
+      "notes": "Artikel bantuan mengundang laporan kerentanan ke tim keamanan. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "gb-tesco-insurance": {
+      "notes": "Vulnerability Disclosure Programme untuk aset Tesco Insurance; laporan lengkap dikirim ke SecurityDisclosure@tescoims.com. Halaman terverifikasi live 2026-12-09; tidak ada bounty atau pernyataan safe harbor di halaman."
+    },
+    "gb-the-alan-turing-institute": {
+      "notes": "Cakupan: situs, sistem, dan layanan milik Institute (platform pihak ketiga dikecualikan). \"The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy.\" Konfirmasi penerimaan dalam 7 hari kerja; tanpa NDA; tanpa bug bounty. Pengakuan publik dengan persetujuan."
+    },
+    "gb-the-hut-group": {
+      "notes": "Grup e-commerce Inggris yang berbasis di Manchester dengan halaman bounty dan kunci PGP."
+    },
+    "gb-the-national-archives": {
+      "notes": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
+    },
+    "gb-the-national-lottery": {
+      "notes": "Operator Lotere Nasional Inggris dengan halaman keamanan."
+    },
+    "gb-the-wallace-collection": {
+      "notes": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
+    },
+    "gb-tribepad": {
+      "notes": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "gb-uk-gov-uk-vulnerability-reporting": {
+      "notes": "Terbuka untuk peneliti internasional. HackerOne; tanpa bounty; disclosure terkoordinasi setelah perbaikan; halaman terima kasih publik di vdp.cabinetoffice.gov.uk/thanks.txt; perlindungan terbatas pada tindakan untuk menemukan/mengonfirmasi kerentanan dan pengajuan laporan, bukan lisensi umum; hanya scope terdaftar dan berhenti pada PoC"
+    },
+    "gb-uk-hydrographic-office": {
+      "notes": "Kebijakan pengungkapan untuk sistem UKHO termasuk situs Admiralty; laporan dikirim melalui kanal pengiriman yang tertaut di halaman kebijakan dan tidak ada imbalan uang. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "gb-uk-ministry-of-defence": {
+      "notes": "Panduan GOV.UK untuk melaporkan kerentanan pada sistem Ministry of Defence mengarahkan laporan lewat portal HackerOne, menjanjikan tidak ada penuntutan bagi peneliti beritikad baik yang bertindak sesuai kebijakan, dan secara tegas tidak menawarkan imbalan uang."
+    },
+    "gb-uk-parliament": {
+      "notes": "Terbuka untuk peneliti internasional. formulir HackerOne di seluruh *.parliament.uk; syarat di formulir; baca sebelum menguji"
+    },
+    "gb-university-of-chichester": {
+      "notes": "VDP universitas dengan ketentuan pengungkapan bertanggung jawab tetapi tanpa janji non-penuntutan atau safe harbor."
+    },
+    "gb-university-of-edinburgh": {
+      "notes": "Halaman pengungkapan bertanggung jawab yang singkat dengan saluran email; tidak menyebut safe harbor atau izin pengujian.",
+      "reward_details": "Tanpa imbalan: halaman menyebut tidak dapat menjalankan skema bug bounty."
+    },
+    "gb-university-of-sheffield": {
+      "notes": "kredit publik (37 nama); ack ≤5 hari kerja; ⚠️ scanner otomatis dilarang; berhenti setelah vuln pertama"
+    },
+    "gb-university-of-warwick": {
+      "notes": "University of Warwick menerbitkan security.txt (kedaluwarsa 2027-02-28) yang mengarahkan laporan ke tim WAR-CSIIRT via email, dengan kunci PGP yang dipublikasikan. Tidak ditemukan halaman kebijakan disclosure terpisah saat verifikasi."
+    },
+    "gb-university-of-york": {
+      "notes": "VDP universitas dengan safe harbor eksplisit dan hall of fame."
+    },
+    "gb-usecure": {
+      "notes": "Pengujian tanpa persetujuan tertulis sebelumnya tidak diizinkan; pelanggan dapat meminta persetujuan lewat email. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. ",
+      "restriction": "Tidak ada pengujian keamanan sistem usecure tanpa persetujuan tertulis sebelumnya dari usecure"
+    },
+    "gb-utonomy": {
+      "notes": "Perusahaan teknologi jaringan gas dengan kebijakan coordinated vulnerability disclosure dan safe harbour eksplisit; kredit pelapor hanya dengan persetujuan dan umumnya tidak publik."
+    },
+    "gb-vale-of-white-horse-district-council": {
+      "notes": "Terbuka untuk peneliti internasional. via CivicUK; tanpa SLA tertulis"
+    },
+    "gb-wealden-district-council": {
+      "notes": "Terbuka untuk peneliti internasional. security@wealden.gov.uk; baseline NCSC"
+    },
+    "gb-welsh-government": {
+      "notes": "Terbuka untuk peneliti internasional. umpan balik profil HackerOne sebagai pengakuan; SLA 5/10 hari"
+    },
+    "gb-west-suffolk-council": {
+      "notes": "Terbuka untuk peneliti internasional. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 hari"
+    },
+    "gb-west-yorkshire-fire-rescue-service": {
+      "notes": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); layanan pemadam kebakaran terverifikasi (via BigBlueDoor); security.txt tanpa field Expires/Last-Updated; kanal temuan pasif"
+    },
+    "gb-westminster-city-council": {
+      "notes": "Terbuka untuk peneliti internasional. via agensi web Big Blue Door; baseline NCSC"
+    },
+    "gb-worcestershire-county-council": {
+      "notes": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); kotak surat cybersecurity@worcestershire.gov.uk milik council sendiri (bukan agensi), berlaku s.d. 2027-02-21; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "gb-ace-learning-multi-academy-trust": {
+      "notes": "646bc6e0",
+      "restriction": "45253db9"
+    },
+    "gb-ags-airports": {
+      "notes": "8bd4fbf3"
+    },
+    "gb-ans": {
+      "notes": "ff57cb8b"
+    },
+    "gb-argyll-and-bute-council": {
+      "notes": "35ff1289"
+    },
+    "gb-arm": {
+      "notes": "7cc6abf7"
+    },
+    "gb-barnsley-hospital-nhs-foundation-trust": {
+      "notes": "445626b2"
+    },
+    "gb-bbc": {
+      "notes": "03cc12c9"
+    },
+    "gb-bournemouth-university-bu-cert": {
+      "notes": "cb8db23a"
+    },
+    "gb-british-gas": {
+      "notes": "0daa1ec6"
+    },
+    "gb-british-library": {
+      "notes": "aa3c4073"
+    },
+    "gb-brunel-university-london": {
+      "notes": "7bdc0c99"
+    },
+    "gb-bt-group": {
+      "notes": "2d956981"
+    },
+    "gb-calderdale-council": {
+      "notes": "20a276c1"
+    },
+    "gb-calproof": {
+      "notes": "15481b85"
+    },
+    "gb-camden-council-vdp": {
+      "notes": "1e9c3f77"
+    },
+    "gb-causeway-coast-and-glens-borough-council": {
+      "notes": "984ce4ea"
+    },
+    "gb-ccw-consumer-council-for-water": {
+      "notes": "5f5155b6"
+    },
+    "gb-centrica": {
+      "notes": "53fb8843"
+    },
+    "gb-childcare-co-uk": {
+      "notes": "98f820aa"
+    },
+    "gb-christleton-parish-council": {
+      "notes": "1094b0ee"
+    },
+    "gb-city-of-wolverhampton-council": {
+      "notes": "c355907b"
+    },
+    "gb-city-of-york-council": {
+      "notes": "3f91c94f"
+    },
+    "gb-clamxav": {
+      "notes": "cef24dad"
+    },
+    "gb-claromentis": {
+      "notes": "6c034060"
+    },
+    "gb-co-op-group": {
+      "notes": "4bc6a149"
+    },
+    "gb-co-operative-bank": {
+      "notes": "556d1182"
+    },
+    "gb-coggle": {
+      "notes": "45ba0130",
+      "reward_details": "c0046a14",
+      "restriction": "10871944"
+    },
+    "gb-complify": {
+      "notes": "d6e0cc83",
+      "reward_details": "09221d94"
+    },
+    "gb-contensis": {
+      "notes": "b821f8a7"
+    },
+    "gb-coventry-city-council": {
+      "notes": "0117f27b"
+    },
+    "gb-cryptograb": {
+      "notes": "976a4329"
+    },
+    "gb-darktrace": {
+      "notes": "4c26d6ef"
+    },
+    "gb-dartmoor-national-park-authority": {
+      "notes": "ad92544c"
+    },
+    "gb-dato-capital": {
+      "notes": "b1a3762e"
+    },
+    "gb-deliveroo": {
+      "notes": "e0f82ce0"
+    },
+    "gb-deltatre": {
+      "notes": "c015ea8d"
+    },
+    "gb-department-of-finance-northern-ireland": {
+      "notes": "a5c646bf"
+    },
+    "gb-derby-city-council": {
+      "notes": "6b3fe5bb"
+    },
+    "gb-dssw-co-uk": {
+      "notes": "85e521d9"
+    },
+    "gb-easyhotel": {
+      "notes": "c0ac59c3"
+    },
+    "gb-efficientether": {
+      "notes": "15aeb015"
+    },
+    "gb-elite-enterprise-software": {
+      "notes": "4f54f0ab"
+    },
+    "gb-elive": {
+      "notes": "40b60ab8"
+    },
+    "gb-embl-ebi": {
+      "notes": "5579424c"
+    },
+    "gb-epping-forest-district-council": {
+      "notes": "8cdcd5ca"
+    },
+    "gb-erewash-borough-council": {
+      "notes": "aa46ad3e"
+    },
+    "gb-essex-county-council": {
+      "notes": "eb35d54a"
+    },
+    "gb-fyxer": {
+      "notes": "072cf16a",
+      "reward_details": "180c107b"
+    },
+    "gb-gamechanger360": {
+      "notes": "5b2113d7"
+    },
+    "gb-gc3-ncsc-government-vulnerability-reporting-service": {
+      "notes": "17d30bd5"
+    },
+    "gb-gear4music": {
+      "notes": "b279e3a7"
+    },
+    "gb-global": {
+      "notes": "c525ceda"
+    },
+    "gb-guy-s-and-st-thomas-nhs-foundation-trust": {
+      "notes": "21a19b09"
+    },
+    "gb-hampshire-police-crime-commissioner": {
+      "notes": "3c541e34"
+    },
+    "gb-harlow-district-council": {
+      "notes": "3c0aefcd"
+    },
+    "gb-heriot-watt-university": {
+      "notes": "dcc50dad"
+    },
+    "gb-hermes-parcelnet": {
+      "notes": "5a8c4170"
+    },
+    "gb-hindawi": {
+      "notes": "37989738"
+    },
+    "gb-historic-environment-scotland": {
+      "notes": "46946857"
+    },
+    "gb-hive-home": {
+      "notes": "006f7390"
+    },
+    "gb-idox-group": {
+      "notes": "9ca38d4e"
+    },
+    "gb-ihg": {
+      "notes": "715c7844"
+    },
+    "gb-imperial-war-museums-iwm": {
+      "notes": "aa3c4073"
+    },
+    "gb-impero-software": {
+      "notes": "6b2caa8e"
+    },
+    "gb-iot-technologies": {
+      "notes": "bc6d33ab"
+    },
+    "gb-islington-council": {
+      "notes": "d0369bb3"
+    },
+    "gb-jamieweb": {
+      "notes": "7d011a78"
+    },
+    "gb-jisc": {
+      "notes": "49f23290"
+    },
+    "gb-jt": {
+      "notes": "0647752d"
+    },
+    "gb-kynekt": {
+      "notes": "5a82dcde"
+    },
+    "gb-lancashire-county-council-vdp": {
+      "notes": "b35692b5"
+    },
+    "gb-leicester-city-council-vdp": {
+      "notes": "59da0a10"
+    },
+    "gb-london-metropolitan-university": {
+      "notes": "47978139"
+    },
+    "gb-manchester-city-council": {
+      "notes": "ba069e4c"
+    },
+    "gb-merton-council": {
+      "notes": "c355907b"
+    },
+    "gb-midlothian-council": {
+      "notes": "f9a168f3"
+    },
+    "gb-ministry-of-justice": {
+      "notes": "1c07148f"
+    },
+    "gb-national-farmers-union-nfu": {
+      "notes": "764bf32e"
+    },
+    "gb-national-records-of-scotland": {
+      "notes": "3a76fec0"
+    },
+    "gb-nationwide-building-society": {
+      "notes": "679809a8"
+    },
+    "gb-ncsc": {
+      "notes": "a239a6b6"
+    },
+    "gb-new-forest-national-park-authority": {
+      "notes": "7764fb8c"
+    },
+    "gb-newark-and-sherwood-district-council": {
+      "notes": "95591702"
+    },
+    "gb-news-uk": {
+      "notes": "04f12cf3"
+    },
+    "gb-nhs-england-vdp": {
+      "notes": "8817ed7d"
+    },
+    "gb-nhs-national-services-scotland": {
+      "notes": "c1288ba0"
+    },
+    "gb-noctula-risk-intelligence": {
+      "notes": "fcc0fc72"
+    },
+    "gb-north-lincolnshire-council": {
+      "notes": "1845e0cb"
+    },
+    "gb-north-york-moors-national-park-authority": {
+      "notes": "1b7e3497"
+    },
+    "gb-nothing": {
+      "notes": "4b90da71"
+    },
+    "gb-ocean-bottle": {
+      "notes": "14d444bf"
+    },
+    "gb-office-of-rail-and-road": {
+      "notes": "6b884757"
+    },
+    "gb-ofwat": {
+      "notes": "34c09ae9"
+    },
+    "gb-onsecurity": {
+      "notes": "795dd9d1"
+    },
+    "gb-oviva": {
+      "notes": "ba49c15c"
+    },
+    "gb-pagegroup": {
+      "notes": "0e17ee9e"
+    },
+    "gb-peak-district-national-park-authority": {
+      "notes": "cbcfa24b"
+    },
+    "gb-pentair": {
+      "notes": "b17a8823"
+    },
+    "gb-pitchero": {
+      "notes": "f874a7f1"
+    },
+    "gb-quarterwise": {
+      "notes": "56d2eca8",
+      "reward_details": "fd46814f"
+    },
+    "gb-ranktide": {
+      "notes": "7e2dd88a"
+    },
+    "gb-reading-borough-council": {
+      "notes": "c355907b"
+    },
+    "gb-recognise-bank": {
+      "notes": "24932bc2"
+    },
+    "gb-redgate": {
+      "notes": "0d26f6b0"
+    },
+    "gb-rodmena": {
+      "notes": "218c4ff5"
+    },
+    "gb-royal-bank-of-scotland": {
+      "notes": "af3ed512"
+    },
+    "gb-scopekit": {
+      "notes": "d84a6047",
+      "reward_details": "91b790cd"
+    },
+    "gb-scottish-government": {
+      "notes": "a710c25c"
+    },
+    "gb-scottish-parliament": {
+      "notes": "8d5f2ca4"
+    },
+    "gb-scottish-public-pensions-agency": {
+      "notes": "df6ac438"
+    },
+    "gb-senedd-welsh-parliament": {
+      "notes": "260beb40"
+    },
+    "gb-sheffield-children-s-nhs-foundation-trust": {
+      "notes": "1a8b65f0"
+    },
+    "gb-sheffield-city-council": {
+      "notes": "b3731d4b"
+    },
+    "gb-shell": {
+      "notes": "af52a2fe"
+    },
+    "gb-simply-business": {
+      "notes": "996f65eb"
+    },
+    "gb-sky": {
+      "notes": "e1fdcae0"
+    },
+    "gb-smart-communications": {
+      "notes": "bca1a1c9",
+      "reward_details": "efb413a8"
+    },
+    "gb-smile": {
+      "notes": "c323e057"
+    },
+    "gb-somerset-council": {
+      "notes": "7fc06e16"
+    },
+    "gb-south-kesteven-district-council": {
+      "notes": "c355907b"
+    },
+    "gb-south-staffordshire-council": {
+      "notes": "76b0740f"
+    },
+    "gb-southwark-council-vdp": {
+      "notes": "c9bafa58"
+    },
+    "gb-starling-bank": {
+      "notes": "00d53a1c"
+    },
+    "gb-surevine": {
+      "notes": "d37dcd05"
+    },
+    "gb-swiftrms": {
+      "notes": "f4037590"
+    },
+    "gb-synthesia": {
+      "notes": "65e6d47b"
+    },
+    "gb-tesco-insurance": {
+      "notes": "a3c0c7dc"
+    },
+    "gb-the-alan-turing-institute": {
+      "notes": "4fc614d7"
+    },
+    "gb-the-hut-group": {
+      "notes": "a2dd0d3a"
+    },
+    "gb-the-national-archives": {
+      "notes": "aa3c4073"
+    },
+    "gb-the-national-lottery": {
+      "notes": "33e60583"
+    },
+    "gb-the-wallace-collection": {
+      "notes": "aa3c4073"
+    },
+    "gb-tribepad": {
+      "notes": "ad8b26f4"
+    },
+    "gb-uk-gov-uk-vulnerability-reporting": {
+      "notes": "2fc20ad7"
+    },
+    "gb-uk-hydrographic-office": {
+      "notes": "139f14c1"
+    },
+    "gb-uk-ministry-of-defence": {
+      "notes": "f5c8d371"
+    },
+    "gb-uk-parliament": {
+      "notes": "1f7667ec"
+    },
+    "gb-university-of-chichester": {
+      "notes": "be4ccbff"
+    },
+    "gb-university-of-edinburgh": {
+      "notes": "78d8e9cc",
+      "reward_details": "164e5680"
+    },
+    "gb-university-of-sheffield": {
+      "notes": "6862f90f"
+    },
+    "gb-university-of-warwick": {
+      "notes": "6a44def2"
+    },
+    "gb-university-of-york": {
+      "notes": "74469241"
+    },
+    "gb-usecure": {
+      "notes": "e3d0f1e9",
+      "restriction": "422b9cdb"
+    },
+    "gb-utonomy": {
+      "notes": "5e185cd1"
+    },
+    "gb-vale-of-white-horse-district-council": {
+      "notes": "8cdcd5ca"
+    },
+    "gb-wealden-district-council": {
+      "notes": "4f404be4"
+    },
+    "gb-welsh-government": {
+      "notes": "48c17d86"
+    },
+    "gb-west-suffolk-council": {
+      "notes": "c2274374"
+    },
+    "gb-west-yorkshire-fire-rescue-service": {
+      "notes": "bba72a20"
+    },
+    "gb-westminster-city-council": {
+      "notes": "766046d9"
+    },
+    "gb-worcestershire-county-council": {
+      "notes": "3c0153c9"
+    }
+  }
+}

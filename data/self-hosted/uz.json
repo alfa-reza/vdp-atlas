@@ -33,10 +33,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "LLC Unitel publishes an RFC 9116 security.txt for beeline.uz with the contact cybersecurity@beeline.uz and preferred languages ru, uz and en. No separate policy page, reward or recognition scheme is published.",
-      "id": "LLC Unitel menerbitkan security.txt RFC 9116 untuk beeline.uz dengan kontak cybersecurity@beeline.uz dan bahasa pilihan ru, uz, dan en. Tidak ada halaman kebijakan terpisah, skema imbalan, atau pengakuan yang dipublikasikan."
-    },
+    "notes": "LLC Unitel publishes an RFC 9116 security.txt for beeline.uz with the contact cybersecurity@beeline.uz and preferred languages ru, uz and en. No separate policy page, reward or recognition scheme is published.",
     "program_type": "passive"
   },
   {
@@ -73,10 +70,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no Hall of Fame promised; the written SLA response is the evidence; ack ≤3 days, assessment ≤10 days; scope: web, /api/v1, MCP server, OAuth, Android app, Telegram bot (@birinchishop_support); explicitly no paid bounty; ⚠️ never place real orders (the call center phones real people)",
-      "id": "tanpa Hall of Fame yang dijanjikan; respons SLA tertulis adalah buktinya; akui ≤3 hari, penilaian ≤10 hari; cakupan: web, /api/v1, server MCP, OAuth, aplikasi Android, bot Telegram (@birinchishop_support); eksplisit tanpa bounty berbayar; ⚠️ jangan pernah membuat pesanan sungguhan (call center menelepon orang asli)"
-    }
+    "notes": "no Hall of Fame promised; the written SLA response is the evidence; ack ≤3 days, assessment ≤10 days; scope: web, /api/v1, MCP server, OAuth, Android app, Telegram bot (@birinchishop_support); explicitly no paid bounty; ⚠️ never place real orders (the call center phones real people)"
   },
   {
     "id": "uz-cdctf-uz",
@@ -111,10 +105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Recognition unconfirmed; explicit safe harbor stated in policy; triage 24-48h; reward unconfirmed; confirm before testing.",
-      "id": "Pengakuan belum terkonfirmasi; safe harbor eksplisit tertulis di kebijakan; triase 24-48 jam; imbalan belum terkonfirmasi; konfirmasi sebelum menguji."
-    }
+    "notes": "Recognition unconfirmed; explicit safe harbor stated in policy; triage 24-48h; reward unconfirmed; confirm before testing."
   },
   {
     "id": "uz-cert-cbu",
@@ -151,10 +142,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CERT-CBU was founded in July 2021 under the Central Bank of Uzbekistan to handle cybersecurity for payment system operators, credit and payment organizations. UZCERT's official Q&A lists its report form at cert.cbu.uz/report and phone +998 (71) 232-10-13; the report form could not be opened from this network (connection reset), so safe harbor is unknown. The Central Bank page gives the CERT phone 71-212-60-88.",
-      "id": "CERT-CBU didirikan pada Juli 2021 di bawah Bank Sentral Uzbekistan untuk menangani keamanan siber operator sistem pembayaran serta organisasi kredit dan pembayaran. Halaman tanya-jawab resmi UZCERT mencantumkan formulir laporannya di cert.cbu.uz/report dan telepon +998 (71) 232-10-13; formulir tersebut tidak dapat dibuka dari jaringan ini (koneksi terputus), sehingga safe harbor tidak diketahui. Halaman Bank Sentral mencantumkan telepon CERT 71-212-60-88."
-    },
+    "notes": "CERT-CBU was founded in July 2021 under the Central Bank of Uzbekistan to handle cybersecurity for payment system operators, credit and payment organizations. UZCERT's official Q&A lists its report form at cert.cbu.uz/report and phone +998 (71) 232-10-13; the report form could not be opened from this network (connection reset), so safe harbor is unknown. The Central Bank page gives the CERT phone 71-212-60-88.",
     "program_type": "passive"
   },
   {
@@ -183,20 +171,14 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Bug bounty listed: Critical $500-$2000, High $200-$500, Medium $50-$200.",
-      "id": "Bug bounty tercantum: Kritis $500-$2000, Tinggi $200-$500, Sedang $50-$200."
-    },
+    "reward_details": "Bug bounty listed: Critical $500-$2000, High $200-$500, Medium $50-$200.",
     "languages": [
       "UZ"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Short notice only: security reports to clarysupport@gmail.com or Telegram. No scope, rules or safe-harbor wording are published.",
-      "id": "Hanya pemberitahuan singkat: laporan keamanan ke clarysupport@gmail.com atau Telegram. Tidak ada cakupan, aturan, atau pernyataan safe harbor yang dipublikasikan."
-    }
+    "notes": "Short notice only: security reports to clarysupport@gmail.com or Telegram. No scope, rules or safe-harbor wording are published."
   },
   {
     "id": "uz-cybernode-securitytxt",
@@ -233,10 +215,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy page renders only with JavaScript and could not be read; security.txt itself lists policy, PGP key and hall of fame.",
-      "id": "Halaman kebijakan hanya tampil dengan JavaScript dan tidak dapat dibaca; security.txt sendiri mencantumkan kebijakan, kunci PGP, dan hall of fame."
-    }
+    "notes": "Policy page renders only with JavaScript and could not be read; security.txt itself lists policy, PGP key and hall of fame."
   },
   {
     "id": "uz-eywa-responsible-disclosure-policy-alcyone-technologies",
@@ -273,10 +252,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy edition 2026-04-01. Scope: eywa.uz and owned subdomains, web app, public APIs, mobile and Telegram clients, inference infrastructure; third-party integrations and customer systems excluded. Reports to security@eywa.uz. Safe harbor in section 8: no civil or other legal action for good-faith compliance, with exclusions for illegal acts, excess personal-data handling, extortion, DoS and premature public disclosure. Discretionary rewards only until a public bounty launches.",
-      "id": "Edisi kebijakan 2026-04-01. Cakupan: eywa.uz dan subdomain miliknya, aplikasi web, API publik, klien seluler dan Telegram, infrastruktur inferensi; integrasi pihak ketiga dan sistem pelanggan dikecualikan. Laporan ke security@eywa.uz. Safe harbor di bagian 8: tidak ada gugatan perdata atau tindakan hukum lain bagi kepatuhan beriktikad baik, dengan pengecualian tindakan ilegal, penanganan data pribadi berlebihan, pemerasan, DoS, dan pengungkapan publik dini. Hadiah hanya diskresioner sampai bounty publik diluncurkan."
-    }
+    "notes": "Policy edition 2026-04-01. Scope: eywa.uz and owned subdomains, web app, public APIs, mobile and Telegram clients, inference infrastructure; third-party integrations and customer systems excluded. Reports to security@eywa.uz. Safe harbor in section 8: no civil or other legal action for good-faith compliance, with exclusions for illegal acts, excess personal-data handling, extortion, DoS and premature public disclosure. Discretionary rewards only until a public bounty launches."
   },
   {
     "id": "uz-payme",
@@ -310,10 +286,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Payme publishes a short security.txt at /security.txt (not the standard well-known path) asking researchers to report security issues to info@payme.uz. The file has no Expires field, so it is not fully RFC 9116 compliant. No policy, reward or recognition scheme is published.",
-      "id": "Payme menerbitkan security.txt singkat di /security.txt (bukan jalur well-known standar) yang meminta peneliti melaporkan masalah keamanan ke info@payme.uz. Berkas ini tidak memiliki kolom Expires sehingga belum sepenuhnya sesuai RFC 9116. Tidak ada kebijakan, imbalan, atau skema pengakuan yang dipublikasikan."
-    },
+    "notes": "Payme publishes a short security.txt at /security.txt (not the standard well-known path) asking researchers to report security issues to info@payme.uz. The file has no Expires field, so it is not fully RFC 9116 compliant. No policy, reward or recognition scheme is published.",
     "program_type": "passive"
   },
   {
@@ -348,10 +321,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy commits to acknowledge and investigate reports and asks for reasonable time before public disclosure, but makes no safe-harbor or no-legal-action statement.",
-      "id": "Kebijakan berjanji mengakui dan menyelidiki laporan serta meminta waktu wajar sebelum pengungkapan publik, tetapi tidak menyatakan safe harbor atau tidak menempuh jalur hukum."
-    }
+    "notes": "Policy commits to acknowledge and investigate reports and asks for reasonable time before public disclosure, but makes no safe-harbor or no-legal-action statement."
   },
   {
     "id": "uz-temurid-responsible-disclosure",
@@ -386,10 +356,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Page states it is not a public bug bounty programme and promises no reward ('Bu sahifa ommaviy bug bounty dasturi emas va mukofot va'da qilmaydi'). Testing only on accounts and devices you own.",
-      "id": "Halaman menyatakan ini bukan program bug bounty publik dan tidak menjanjikan hadiah ('Bu sahifa ommaviy bug bounty dasturi emas va mukofot va'da qilmaydi'). Pengujian hanya pada akun dan perangkat milik sendiri."
-    }
+    "notes": "Page states it is not a public bug bounty programme and promises no reward ('Bu sahifa ommaviy bug bounty dasturi emas va mukofot va'da qilmaydi'). Testing only on accounts and devices you own."
   },
   {
     "id": "uz-turan-security-turansec-cna-vulnerability-disclosure-policy",
@@ -424,10 +391,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Research CNA operating under the CVE Program (CNA Rules v4.1). Reports to security@turansec.uz or the form https://cve.turansec.uz/submit; PGP key published. Scope is limited to vulnerabilities from TuranSec's own independent research. Assigns CVE IDs and publishes advisories at https://cve.turansec.uz/cve. No reward or safe-harbor statement was found.",
-      "id": "CNA riset di bawah CVE Program (CNA Rules v4.1). Laporan ke security@turansec.uz atau formulir https://cve.turansec.uz/submit; kunci PGP dipublikasikan. Cakupan terbatas pada kerentanan dari riset independen TuranSec sendiri. Memberi ID CVE dan menerbitkan advisory di https://cve.turansec.uz/cve. Tidak ditemukan hadiah atau pernyataan safe harbor."
-    }
+    "notes": "Research CNA operating under the CVE Program (CNA Rules v4.1). Reports to security@turansec.uz or the form https://cve.turansec.uz/submit; PGP key published. Scope is limited to vulnerabilities from TuranSec's own independent research. Assigns CVE IDs and publishes advisories at https://cve.turansec.uz/cve. No reward or safe-harbor statement was found."
   },
   {
     "id": "uz-uzcert",
@@ -461,9 +425,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No recognition promised; info@uzcert.uz; passive-findings channel only.",
-      "id": "Tanpa pengakuan yang dijanjikan; info@uzcert.uz; kanal temuan pasif saja."
-    }
+    "notes": "No recognition promised; info@uzcert.uz; passive-findings channel only."
   }
 ]

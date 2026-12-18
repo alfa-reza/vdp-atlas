@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SI"
+  },
+  "entries": {
+    "si-acros": {
+      "notes": "Perusahaan keamanan Slovenia di Maribor. security.txt-nya mengundang laporan masalah keamanan lewat email, menjanjikan pengakuan publik atas kontribusi yang valid, dan menyatakan tidak ada bug bounty. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "si-adria-media": {
+      "notes": "Kontak keamanan grup untuk merek Adria Media seperti Metropolitan, diterbitkan di security.txt; hanya kanal pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "si-aero-print": {
+      "notes": "Perusahaan percetakan di Ljubljana, Slovenia. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "si-alter": {
+      "notes": "Komunitas forum daring Slovenia. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "si-bankart": {
+      "notes": "Security Researcher Wall of Fame (konfirmasi; prinsip kebijakan bertentangan dengan komitmen); ⚠️ otorisasi tertulis wajib sebelum pengujian apa pun (email dulu; temuan insidental boleh dilaporkan langsung); respons ≤5 hari kerja",
+      "restriction": "Semua pengujian keamanan harus dikomunikasikan kepada tim keamanan terlebih dahulu dan disetujui secara tertulis (responsible-disclosure@bankart.si); hanya temuan pasif atau tidak sengaja yang boleh dilaporkan tanpa pemberitahuan awal"
+    },
+    "si-data": {
+      "notes": "Perusahaan jasa bisnis Slovenia yang menerbitkan security.txt dengan kontak staf bernama. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "si-loterija-slovenije": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Loterija Slovenije, dengan kunci PGP; tidak ada izin pengujian yang dinyatakan."
+    },
+    "si-podjetniski-sklad": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "si-primorske-novice": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "si-rechazo": {
+      "notes": "Policy vulnerability disclosure untuk rechazo.si dengan safe harbour eksplisit bagi riset good faith sesuai aturannya; kredit di daftar terima kasih dan surat referensi atas permintaan, tanpa imbalan tunai."
+    },
+    "si-register-si": {
+      "notes": "Policy responsible disclosure registry .si yang menyatakan apa yang boleh diuji dan menjanjikan tanpa konsekuensi hukum bagi riset yang mengikuti aturannya; tanpa imbalan dan tanpa hall of fame."
+    },
+    "si-si-cert": {
+      "notes": "CSIRT nasional Slovenia sekaligus koordinator resmi pengungkapan kerentanan secara terkoordinasi menurut Undang-Undang Keamanan Informasi (ZinfV-1). Kerentanan dilaporkan lewat email ke cert@cert.si; SI-CERT bertindak sebagai perantara tepercaya dan menjaga anonimitas pelapor."
+    },
+    "si-tax-fin-lex": {
+      "notes": "Kontak pelaporan keamanan pasif melalui security.txt untuk portal hukum Slovenia Tax-Fin-Lex; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "si-acros": {
+      "notes": "3a50b6f5"
+    },
+    "si-adria-media": {
+      "notes": "541f0035"
+    },
+    "si-aero-print": {
+      "notes": "5192204c"
+    },
+    "si-alter": {
+      "notes": "a3af782a"
+    },
+    "si-bankart": {
+      "notes": "9fe4a616",
+      "restriction": "3ef78f9e"
+    },
+    "si-data": {
+      "notes": "29765e43"
+    },
+    "si-loterija-slovenije": {
+      "notes": "da44b14e"
+    },
+    "si-podjetniski-sklad": {
+      "notes": "cde517ce"
+    },
+    "si-primorske-novice": {
+      "notes": "cde517ce"
+    },
+    "si-rechazo": {
+      "notes": "13385e05"
+    },
+    "si-register-si": {
+      "notes": "4141d178"
+    },
+    "si-si-cert": {
+      "notes": "d8a32d25"
+    },
+    "si-tax-fin-lex": {
+      "notes": "566d7ab2"
+    }
+  }
+}

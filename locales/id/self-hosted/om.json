@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "OM"
+  },
+  "entries": {
+    "om-bugbounty-om": {
+      "notes": "Platform bug bounty Oman yang dijalankan perusahaan swasta (CR 1413362) dan terdaftar di katalog layanan keamanan siber MTCIT. Program publik dan privat. Kelayakan peneliti asing tidak dinyatakan. Ketentuan platform belum ditinjau.",
+      "reward_details": "bervariasi per program sesuai tingkat keparahan"
+    },
+    "om-mithaq": {
+      "notes": "Mithaq, penyedia perangkat lunak manajemen dewan yang berbasis di Muscat, menerbitkan security.txt RFC 9116 yang meminta peneliti melaporkan masalah secara privat ke security@mithaq.om sebelum diungkapkan. Halaman keamanannya menjelaskan isolasi tenant dan kontrol lain, tetapi tidak menawarkan hadiah, pengakuan, atau pernyataan safe harbor."
+    },
+    "om-oman": {
+      "notes": "ocert999@ita.gov.om (verifikasi di cert.gov.om); temuan pasif saja; kotamadya tambahan (Dhofar, Sohar, Nizwa, Sur, …) semua rute OCERT; sebagian security.txt pemerintah adalah jebakan vendor (Moodle/Nextcloud/Bitly)"
+    },
+    "om-ompay-responsible-disclosure": {
+      "notes": "OMPAY, dompet digital dan penyedia pembayaran di Oman yang dioperasikan oleh Global Financial Technology LLC dan didukung Omantel, mencantumkan bagian pengungkapan bertanggung jawab di halaman Security Infrastructure. Peneliti diminta mengirim detail ke support@ompay.com, menghindari data pelanggan dan pengujian denial-of-service, serta memberikan waktu wajar sebelum pengungkapan publik. Tidak ada hadiah, pengakuan, atau safe harbor hukum yang dinyatakan.",
+      "restriction": "Jangan mengakses data pelanggan, mengubah sistem, atau menjalankan pengujian denial-of-service, dan berikan waktu wajar untuk perbaikan sebelum pengungkapan publik."
+    },
+    "om-thawani-vulnerability-reporting": {
+      "notes": "Thawani Pay, penyedia layanan pembayaran yang berizin dari Central Bank of Oman, mencantumkan security@thawani.om di halaman Security and Compliance untuk laporan kerentanan. Halaman tersebut tidak menyatakan cakupan, hadiah, atau ketentuan safe harbor selain saluran kontak itu."
+    },
+    "om-vodafone-oman": {
+      "notes": "Telekomunikasi Oman. Daftar di luar cakupan dipublikasikan; tanpa SLA konfirmasi; berjanji menangani rahasia dan memperbaiki cepat, tetapi tanpa jaminan hukum tidak menuntut. Tanpa batas peserta. Belum ada aturan AI.",
+      "reward_details": "merujuk bounty HackerOne; nominal tidak dicantumkan di halaman resmi"
+    }
+  },
+  "_hashes": {
+    "om-bugbounty-om": {
+      "notes": "57536435",
+      "reward_details": "5d784cb9"
+    },
+    "om-mithaq": {
+      "notes": "268e1e25"
+    },
+    "om-oman": {
+      "notes": "64f784de"
+    },
+    "om-ompay-responsible-disclosure": {
+      "notes": "e4e0e2b4",
+      "restriction": "144a1a93"
+    },
+    "om-thawani-vulnerability-reporting": {
+      "notes": "23ab0704"
+    },
+    "om-vodafone-oman": {
+      "notes": "64c59a4b",
+      "reward_details": "4574f246"
+    }
+  }
+}

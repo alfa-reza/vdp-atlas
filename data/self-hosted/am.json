@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; cert@am-cert.am; FIRST/TF-CSIRT-accredited, critical-infrastructure constituency; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; cert@am-cert.am; terakreditasi FIRST/TF-CSIRT, konstituensi infrastruktur kritis; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; cert@am-cert.am; FIRST/TF-CSIRT-accredited, critical-infrastructure constituency; passive-findings channel"
   },
   {
     "id": "am-keri-responsible-disclosure",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Food delivery platform; short responsible-disclosure note asks reporters not to publish personal data or secrets. No safe-harbor statement.",
-      "id": "Platform pesan antar makanan; catatan pengungkapan bertanggung jawab singkat meminta pelapor tidak mempublikasikan data pribadi atau rahasia. Tidak ada pernyataan safe harbor."
-    }
+    "notes": "Food delivery platform; short responsible-disclosure note asks reporters not to publish personal data or secrets. No safe-harbor statement."
   },
   {
     "id": "am-stp-securitytxt",
@@ -108,9 +102,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt invites reports; the trust page describes security practice but sets no testing rules or safe harbor.",
-      "id": "security.txt mengundang laporan; halaman trust menjelaskan praktik keamanan tetapi tidak menetapkan aturan pengujian atau safe harbor."
-    }
+    "notes": "security.txt invites reports; the trust page describes security practice but sets no testing rules or safe harbor."
   }
 ]

@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "ZW"
+  },
+  "entries": {
+    "zw-cliffsecurity": {
+      "notes": "Cliff Security, perusahaan keamanan berbasis di Harare, menerbitkan halaman pengungkapan terkoordinasi untuk cliffsecurity.net dan platform Sentinel360. Laporan dikirim ke info@cliffsecurity.co.zw dengan subjek Security report. Halaman yang terbit menjanjikan konfirmasi dan pembaruan, menyatakan tidak ada bug bounty berbayar, dan tidak memuat pernyataan safe harbour."
+    },
+    "zw-erudyt": {
+      "notes": "Erudyt, platform manajemen sekolah dan buku terlindungi asal Zimbabwe, menerbitkan kebijakan pengungkapan yang bertanggung jawab di security.erudyt.co.zw. Laporan dikirim ke security@erudyt.co.zw, dengan konfirmasi dalam 3 hari kerja. Kebijakan memberi safe harbour eksplisit, tidak membayar hadiah uang, dan mencantumkan nama pelapor sebagai ucapan terima kasih. Beberapa placeholder templat masih tersisa di teks yang terbit."
+    },
+    "zw-zorithal": {
+      "notes": "⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. tanpa pengakuan yang dijanjikan; halaman secara eksplisit tidak memberi otorisasi pengujian; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "zw-cliffsecurity": {
+      "notes": "c16448c5"
+    },
+    "zw-erudyt": {
+      "notes": "c5fd4f60"
+    },
+    "zw-zorithal": {
+      "notes": "3cf6ff2d"
+    }
+  }
+}

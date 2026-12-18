@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "TO"
+  },
+  "entries": {
+    "to-cert-tonga": {
+      "notes": "tanpa pengakuan yang dijanjikan; report@cert.gov.to; mandat mencakup kerentanan aplikasi/perangkat keras; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "to-cert-tonga": {
+      "notes": "aaee50dd"
+    }
+  }
+}

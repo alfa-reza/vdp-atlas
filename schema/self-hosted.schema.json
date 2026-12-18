@@ -170,22 +170,9 @@
       },
       "reward_details": {
         "type": [
-          "object",
+          "string",
           "null"
-        ],
-        "additionalProperties": false,
-        "required": [
-          "en",
-          "id"
-        ],
-        "properties": {
-          "en": {
-            "type": "string"
-          },
-          "id": {
-            "type": "string"
-          }
-        }
+        ]
       },
       "languages": {
         "type": "array",
@@ -204,8 +191,7 @@
         "additionalProperties": false,
         "required": [
           "type",
-          "en",
-          "id"
+          "description"
         ],
         "properties": {
           "type": {
@@ -219,11 +205,9 @@
               "other"
             ]
           },
-          "en": {
-            "type": "string"
-          },
-          "id": {
-            "type": "string"
+          "description": {
+            "type": "string",
+            "minLength": 1
           }
         }
       },
@@ -241,20 +225,7 @@
         "type": "boolean"
       },
       "notes": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "en",
-          "id"
-        ],
-        "properties": {
-          "en": {
-            "type": "string"
-          },
-          "id": {
-            "type": "string"
-          }
-        }
+        "type": "string"
       }
     }
   }

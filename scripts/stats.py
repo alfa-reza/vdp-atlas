@@ -2,12 +2,51 @@
 """Single source of truth for VDP Atlas counts (README, index pages, exporter)."""
 from __future__ import annotations
 
+import pathlib
+import sys
 from collections import Counter, defaultdict
 
+_SCRIPTS_DIR = str(pathlib.Path(__file__).resolve().parent)
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
 
-def fmt_num(n: int, lang: str = "en") -> str:
+import i18n  # noqa: E402
+
+_REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
+_DEFAULT_SEPS = {"en": ",", "id": "."}
+_SEP_CACHE: dict[tuple[str, str, float], str] = {}
+
+
+def _thousands_sep(lang: str, root: pathlib.Path | None = None) -> str:
+    base = pathlib.Path(root) if root is not None else _REPO_ROOT
+    ui_path = base / "locales" / lang / "ui.json"
+    mtime = ui_path.stat().st_mtime if ui_path.is_file() else -1.0
+    cache_key = (str(base), lang, mtime)
+    if cache_key in _SEP_CACHE:
+        return _SEP_CACHE[cache_key]
+
+    sep = _DEFAULT_SEPS.get(lang, ",")
+    if mtime >= 0:
+        try:
+            ui = i18n.load_ui(base, lang)
+            val = ui.get("number_thousands_sep")
+            if isinstance(val, str) and val:
+                sep = val
+        except Exception:
+            pass
+    _SEP_CACHE[cache_key] = sep
+    return sep
+
+
+def fmt_num(
+    n: int,
+    lang: str = "en",
+    root: pathlib.Path | None = None,
+    sep: str | None = None,
+) -> str:
     s = f"{n:,}"
-    return s.replace(",", ".") if lang == "id" else s
+    use_sep = sep if sep is not None else _thousands_sep(lang, root)
+    return s.replace(",", use_sep) if use_sep != "," else s
 
 
 def compute_stats(self_hosted: list[dict], platform_docs: list[dict], countries: list[dict]) -> dict:

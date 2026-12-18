@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "UG"
+  },
+  "entries": {
+    "ug-cert-ug-cc-nita-u": {
+      "notes": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; CERT nasional di bawah NITA-U (juga info@nita.go.ug). Catatan identitas: berbeda dari UCC CERT di bawah; entri ini sebelumnya menggabungkan keduanya"
+    },
+    "ug-makerere-university-dicts": {
+      "notes": "tanpa pengakuan yang dijanjikan; kanal insiden terverifikasi ictsupport@mak.ac.ug; kanal temuan pasif"
+    },
+    "ug-mtn-uganda-security-txt": {
+      "notes": "security.txt RFC 9116 lokal berjudul 'MTN Secure Vulnerability Disclosure'; kontaknya cybersecurity@mtn.com (grup) dan ITSSSecurity.UG@mtn.com (Uganda). Program HackerOne MTN Group sudah tercatat terpisah di GLOBAL; entri ini mencatat kanal domain milik anak perusahaan Uganda. Tidak ada kebijakan, safe harbor, atau hadiah."
+    },
+    "ug-renu-cert-uganda": {
+      "notes": "kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); konstituensi institusi anggota RENU; RFC 2350 di https://cert.renu.ac.ug/csirt-character/ (juga info@renu.ac.ug); rekam jejak terkuat di grup ini; kanal temuan pasif"
+    },
+    "ug-ucc-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; CERT Uganda Communications Commission; berbeda dari CERT.UG/CC (NITA-U) di atas"
+    },
+    "ug-wifii-liky-corporation": {
+      "notes": "tanpa pengakuan yang dijanjikan; klaim ack 24 jam kerja; verifikasi kebijakan penuh + scope secara live sebelum pengujian aktif"
+    }
+  },
+  "_hashes": {
+    "ug-cert-ug-cc-nita-u": {
+      "notes": "c011b695"
+    },
+    "ug-makerere-university-dicts": {
+      "notes": "010d729c"
+    },
+    "ug-mtn-uganda-security-txt": {
+      "notes": "4b34bcfd"
+    },
+    "ug-renu-cert-uganda": {
+      "notes": "445acb27"
+    },
+    "ug-ucc-cert": {
+      "notes": "d0c9d506"
+    },
+    "ug-wifii-liky-corporation": {
+      "notes": "a0cbd8cb"
+    }
+  }
+}

@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "kmCERT, the national CERT of the Union of the Comoros, part of the Direction Nationale de Cyber Sécurité under ANADEN. The CERT page has a public contact form and the authority's contact email is contact@ancs.gouv.km; no dedicated incident-reporting form is published (the forms page states none has been published). No safe harbor statement was found.",
-      "id": "kmCERT, CERT nasional Uni Komoro, bagian dari Direction Nationale de Cyber Sécurité di bawah ANADEN. Halaman CERT menyediakan formulir kontak publik dan email kontak otoritas adalah contact@ancs.gouv.km; tidak ada formulir pelaporan insiden khusus yang dipublikasikan (halaman formulir menyatakan belum ada yang terbit). Tidak ditemukan pernyataan safe harbor."
-    },
+    "notes": "kmCERT, the national CERT of the Union of the Comoros, part of the Direction Nationale de Cyber Sécurité under ANADEN. The CERT page has a public contact form and the authority's contact email is contact@ancs.gouv.km; no dedicated incident-reporting form is published (the forms page states none has been published). No safe harbor statement was found.",
     "program_type": "passive"
   }
 ]
