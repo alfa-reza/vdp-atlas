@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **191 public programs** synced from HackenProof (last synced `2026-12-17`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **192 public programs** synced from HackenProof (last synced `2026-12-19`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -156,6 +156,7 @@
 - [Nado Web](https://hackenproof.com/programs/nado-web) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NAVI Protocol](https://hackenproof.com/programs/navi-protocol) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NAVI Protocol Web](https://hackenproof.com/programs/navi-protocol-web) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [NEAR AI](https://hackenproof.com/programs/near-ai) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [NEAR Foundation Web (Low)](https://hackenproof.com/programs/near-foundation-web-low) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NEAR Intents: Bridges](https://hackenproof.com/programs/near-intents-bridges) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NEAR Intents: SDK](https://hackenproof.com/programs/near-intents-sdk) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -173,12 +174,12 @@
 <a id="letter-p"></a>
 
 - [P2B Exchange](https://hackenproof.com/programs/p2b-exchange) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Parity Polkadot Release Infrastructure](https://hackenproof.com/programs/parity-polkadot-release-infrastructure) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Parity Polkadot Release Infrastructure](https://hackenproof.com/programs/parity-polkadot-release-infrastructure) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Phemex Web & Mobile](https://hackenproof.com/programs/phemex-web-and-mobile) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Pionex App & API](https://hackenproof.com/programs/pionex-app-and-api) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [PointPay Web & Mobile](https://hackenproof.com/programs/pointpay-web-and-mobile) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Polkadot Bridge](https://hackenproof.com/programs/polkadot-bridge) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
-- [Polkadot SDK, Runtime by Parity](https://hackenproof.com/programs/polkadot-sdk-runtime-by-parity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Polkadot SDK, Runtime by Parity](https://hackenproof.com/programs/polkadot-sdk-runtime-by-parity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Poloniex Web & API](https://hackenproof.com/programs/poloniex-web-and-api) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [PUMB Web](https://hackenproof.com/programs/pumb-web) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-q"></a>

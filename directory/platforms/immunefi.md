@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **153 public programs** synced from Immunefi (last synced `2026-12-17`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **152 public programs** synced from Immunefi (last synced `2026-12-19`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -42,7 +42,7 @@
 - [Audit Comp \| Polyester](https://immunefi.com/bug-bounty/audit-comp-polyester/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Autonolas](https://immunefi.com/bug-bounty/autonolas/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Ava Labs](https://immunefi.com/bug-bounty/avalabs/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
-- [Ava Labs Avalanche](https://immunefi.com/bug-bounty/avalanche/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
+- [Ava Labs Avalanche](https://immunefi.com/bug-bounty/avalanche/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Avail](https://immunefi.com/bug-bounty/avail/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Axelar Network](https://immunefi.com/bug-bounty/axelarnetwork/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-b"></a>
@@ -121,7 +121,6 @@
 
 - [Katana](https://immunefi.com/bug-bounty/katana/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Kelp DAO](https://immunefi.com/bug-bounty/kelp-dao/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Kleidi](https://immunefi.com/bug-bounty/kleidi/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-l"></a>
 
 - [LayerZero](https://immunefi.com/bug-bounty/layerzero/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">

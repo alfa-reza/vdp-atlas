@@ -4,7 +4,7 @@ An open dataset of vulnerability disclosure programs, bug bounties, and security
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Records](https://img.shields.io/badge/records-13182-2563eb) ![Countries](https://img.shields.io/badge/countries-174-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
+![Records](https://img.shields.io/badge/records-13177-2563eb) ![Countries](https://img.shields.io/badge/countries-174-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
 
 <a id="browse-directory"></a>
 
@@ -14,9 +14,9 @@ An open dataset of vulnerability disclosure programs, bug bounties, and security
 |---|---:|
 | Self-hosted active programs | 2,472 |
 | Passive reporting channels | 3,257 |
-| Platform-hosted programs | 1,870 |
+| Platform-hosted programs | 1,865 |
 | External references | 5,583 |
-| **Total** | **13,182** |
+| **Total** | **13,177** |
 
 [Browse by Country](directory/self-hosted/en/README.md) · [Global Programs](directory/self-hosted/en/global.md) · [Hosted Platforms](directory/platforms/README.md) · [External References](directory/platforms/README.md#external-directories-unverified-references)
 
@@ -28,7 +28,7 @@ Counts represent records, not unique organizations or authorized testing targets
 
 [JSON data](data/) · [Schema](schema/) · [Export documentation](data/README.md)
 
-Latest platform sync: `2026-12-17`
+Latest platform sync: `2026-12-19`
 
 ## Resources
 
