@@ -1,0 +1,717 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "FR"
+  },
+  "entries": {
+    "fr-adam-et-eve": {
+      "notes": "Security.txt khusus brand ini mengundang laporan temuan masalah ke kontak grup EQOM; brand terpisah dari Pabo dan EasyToys. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-aegirex": {
+      "notes": "HoF publik (belum ada nama); AGPL; audit lokal"
+    },
+    "fr-ag2r-la-mondiale": {
+      "notes": "Kontak CERT diterbitkan di security.txt dengan tautan acknowledgments RFC 2350. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-agefi": {
+      "notes": "Kontak keamanan di penerbit Bey Medias diterbitkan di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-aix-marseille-universit-dircom-portals": {
+      "notes": "Cakupan terbatas pada alat digital DIRCOM: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) dan modulnya; layanan AMU lain di luar cakupan (\"adressez-vous au RSSI\"). Lapor ke dircom-digital@univ-amu.fr. Kebijakan menyatakan \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\". Tidak ada hadiah finansial; nama di ucapan terima kasih saat perbaikan dipublikasikan dengan persetujuan. Kebijakan tertanggal 2026-09-04."
+    },
+    "fr-albi": {
+      "notes": "security.txt yang diterbitkan Kota Albi: Contact mailto:dsi-securite@mairie-albi.fr, Preferred-Languages fr, en, Acknowledgments https://dsi-securite.mairie-albi.fr/hall-of-fame.txt. Hall of fame berterima kasih kepada peneliti yang disebutkan atas laporan sebelumnya. Tidak ada halaman kebijakan atau teks safe harbor."
+    },
+    "fr-alternative-sante": {
+      "notes": "Publikasi BioSanté Éditions; kontak kandidat adalah portal VDP grup penerbit dan homepage aktif, sedangkan fetch security.txt menghasilkan 500. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-alwaysdata": {
+      "notes": "Program bug bounty terdokumentasi di pusat bantuan; pelaporan melalui situs keamanan."
+    },
+    "fr-annuaire-mairie": {
+      "notes": "Security.txt terverifikasi lewat evidence gap mengarahkan laporan ke formulir kontak situs. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-ap-hp-paris": {
+      "notes": "Terbuka untuk peneliti internasional. HoF resmi 1 entri; SLA evaluasi 3 hari kerja; ⚠️ data pasien"
+    },
+    "fr-auchan": {
+      "notes": "Security.txt terverifikasi lewat evidence gap memberi email kontak cybersecurity. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-brake-point": {
+      "notes": "Melaporkan sesuatu yang terlihat tidak perlu otorisasi; pengujian tanpa otorisasi di luar policy, jadi tidak ada izin pengujian terbuka.",
+      "restriction": "Otorisasi tertulis sebelumnya wajib sebelum pengujian apa pun; otorisasi baru hanya untuk peneliti dengan rekam jejak yang mapan dan dapat diverifikasi"
+    },
+    "fr-breizh-cyber": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT territorial Bretagne yang RFC 2350-nya mencantumkan pemindaian kerentanan permukaan serangan eksternal; budaya alerting paling eksplisit di Prancis métropole; contact@breizhcyber.bzh; kanal temuan pasif"
+    },
+    "fr-brgm": {
+      "notes": "Security.txt bertanda tangan PGP terverifikasi lewat evidence gap memberi kontak insiden, kunci PGP dan halaman acknowledgments. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-bureau-veritas": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-butagaz": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-caenhackyou-universit-de-caen-normandie": {
+      "notes": "\"nous autorisons expressément les tests\"; arena latihan untuk mahasiswa, dengan aturan jelas (tanpa akses data pihak ketiga, tanpa DoS, tanpa social engineering, tanpa persistensi). Kredit Hall of Fame publik dengan persetujuan; tanpa hadiah uang.",
+      "restriction": "Hanya terbuka bagi mahasiswa Université de Caen Normandie yang melapor dari alamat @etu.unicaen.fr"
+    },
+    "fr-carrefour": {
+      "notes": "Kebijakan vulnerability disclosure grup meminta peneliti memberi tahu Carrefour tentang kerentanan yang ditemukan, tanpa program reward dan tanpa izin pengujian yang dinyatakan."
+    },
+    "fr-cea": {
+      "notes": "Halaman CERT-CEA mencakup koordinasi insiden dan notifikasi lewat email; halaman itu tidak mengundang pengujian good-faith dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-centre-cyber-du-pacifique": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT teritorial Prancis (bersama ANSSI), hotline 505300; insiden signifikan lewat CERT-FR; halaman resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
+    },
+    "fr-cert-sant": {
+      "notes": "tanpa pengakuan yang dijanjikan; CERT sektoral kesehatan; jalur eskalasi untuk paparan serius CHU/hôpital; jangan pernah mengakses data pasien, bukti pasif seminimal mungkin; kanal temuan pasif"
+    },
+    "fr-chu-lyon": {
+      "notes": "Terbuka untuk peneliti internasional. eksplisit bukan bug bounty; ack dalam 2 minggu; ⚠️ data kesehatan; email kontak di security.txt (verifikasi live)"
+    },
+    "fr-cleanfox": {
+      "notes": "Laporan ke product security NielsenIQ; Cleanfox produk perusahaan NielsenIQ. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-coface": {
+      "notes": "Security.txt secara eksplisit menyatakan tidak ada program bug bounty dan berterima kasih kepada pelapor. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "Security.txt menyatakan Coface saat ini tidak memiliki program bug bounty dan tidak dapat mentransfer uang tanpa kontrak formal."
+    },
+    "fr-courroie-distribution": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-credit-mutuel-de-bretagne": {
+      "notes": "Security.txt menunjuk halaman kontak CERT grup Arkéa. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-cryptoast": {
+      "notes": "Hanya kontak pelaporan security.txt, kedaluwarsa pada 2023; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-csirt-atlantic-accyb": {
+      "notes": "tanpa pengakuan yang dijanjikan; satu pintu untuk Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 usang (kunci PGP kedaluwarsa 30 Jun 2025); verifikasi kontak terkini sebelum melapor; kanal temuan pasif"
+    },
+    "fr-csirt-bourgogne-franche-comt": {
+      "notes": "Halaman transparansi CSIRT BFC untuk pelaporan pasif yang memerlukan otorisasi tertulis sebelumnya."
+    },
+    "fr-csirt-cybercorsica": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT territorial Korsika, operasional sejak Apr 2024, strategi diadopsi Apr 2026; ekosistem pulau kecil masih matang; kompetisi sangat rendah; contact@cyber.corsica; kanal temuan pasif"
+    },
+    "fr-csirt-hauts-de-france": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT territorial dengan deposit aman BlueFiles; urgence-cyber@csirt-hdf.fr; pasangan eskalasi alami untuk temuan Université de Lille; kanal temuan pasif"
+    },
+    "fr-csirt-la-r-union-cyber-r-union": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT territorial Prancis paling proaktif: pemantauan permukaan serangan domain .re berkelanjutan + RFC 2350/PGP; laporkan temuan Université de La Réunion / CHU Réunion melalui CSIRT; csirt@cyber-reunion.fr; kanal temuan pasif"
+    },
+    "fr-cyber-assistance-auvergne-rhone-alpes": {
+      "notes": "Pusat respons insiden siber regional (CSIRT territorial) untuk Auvergne-Rhône-Alpes, terdaftar di CERT-FR. Insiden dilaporkan melalui 04 72 40 56 56 atau halaman kontak; situs menawarkan diagnosis dan pendampingan bersama pakar bersertifikat. Tidak ada aturan pengujian atau safe harbor.",
+      "restriction": "Layanan ditujukan bagi organisasi di wilayah Auvergne-Rhône-Alpes."
+    },
+    "fr-cyber-occ": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT territorial Occitanie yang diakui ANSSI; urgence@cyberocc.fr; kanal temuan pasif"
+    },
+    "fr-cyber-ponse-centre-val-de-loire": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT regional (GIP RECIA) untuk PME/collectivités; jalur eskalasi regional untuk kawasan Bourges; kanal temuan pasif"
+    },
+    "fr-d-partement-de-la-gironde": {
+      "notes": "Kebijakan diperbarui 2026-07-02. Semua pihak didorong melapor, termasuk peneliti, mitra, CSIRT/CERT, warga dan pegawai; vulnerabilites@gironde.fr, OpenPGP didukung. \"Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique\"; komitmen upaya, bukan pembebasan mutlak. Laporan dan implementasi hasilnya diterima tanpa kompensasi."
+    },
+    "fr-dcode": {
+      "notes": "Security.txt mengarah ke halaman kontak umum; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-decathlon": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "fr-dept-bouches-seines-vdp": {
+      "notes": "Département des Bouches-du-Rhône (dewan departmental, pemerintah subnasional) mempublikasikan halaman Kebijakan Divulgasi Kerentanan yang mengundang pengungkapan bertanggung jawab. Menyediakan komitmen safe harbor eksplisit untuk peneliti yang berniat baik. Bukti ditangkap secara kata demi kata dari halaman VDP. Kontak via security@bouchesseines.fr."
+    },
+    "fr-devinci": {
+      "notes": "Security.txt mendorong pelaporan kerentanan yang ditemukan ke departemen TI; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-ekwateur": {
+      "notes": "Kontak email security.txt dengan halaman pengakuan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-ensicaen": {
+      "notes": "Security.txt terverifikasi lewat evidence gap memberi email kontak RSSI sekolah. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-entrevue": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-etsi": {
+      "notes": "Lembaga standar Eropa yang berbasis di Prancis dengan kebijakan pengungkapan kerentanan terkoordinasi. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "fr-evaneos": {
+      "notes": "Policy disclosure kerentanan menyambut masukan peneliti dengan cakupan dan aturan pengujian; tanpa bounty atau hadiah."
+    },
+    "fr-ffvl": {
+      "notes": "Security.txt terverifikasi lewat evidence gap memberi email kontak IT federasi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-fichier-pdf": {
+      "notes": "Policy resmi terverifikasi lewat evidence gap mengundang pencarian celah di alamat fichier-pdf.fr dalam aturan yang dinyatakan, tanpa hadiah finansial dan nama dicantumkan atas permintaan."
+    },
+    "fr-fnac-darty": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "fr-fortuneo": {
+      "notes": "Security.txt mengarahkan laporan ke CERT Arkéa grup induk; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-france-anssi-cert-fr": {
+      "notes": "Kanal koordinasi nasional untuk laporan kerentanan ke ANSSI; kanal temuan pasif, bukan otorisasi pengujian umum."
+    },
+    "fr-france-travail": {
+      "notes": "Security.txt di francetravail.fr menunjuk portal VDP bekas Pôle emploi; tidak ada teks policy yang mengundang pengujian dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-free": {
+      "notes": "Security.txt bertanda tangan PGP menunjuk portal policy VDP Iliad/Free; tidak ada teks policy yang mengundang pengujian dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-gladia": {
+      "notes": "Bug bounty untuk eu.api.gladia.io, us.api.gladia.io, eu.app.gladia.io, dan us.app.gladia.io dengan panduan riset dan hadiah berbayar.",
+      "reward_details": "Critical $2.000, High $1.000, Medium $250, Low $50, dibayar dalam USD via transfer bank."
+    },
+    "fr-grand-est-cybers-curit": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT territorial Grand Est (Région Grand Est), RFC 2350 terpublikasi, hotline web 24/7; kanal temuan pasif"
+    },
+    "fr-grand-lyon": {
+      "notes": "security.txt dibaca langsung di domain resmi; hanya kontak ssi@grandlyon.com, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file; kanal temuan pasif"
+    },
+    "fr-groupe-bpce": {
+      "notes": "Kontak CERT Groupe BPCE diterbitkan di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-groupe-la-poste": {
+      "notes": "Security.txt Colissimo mengarahkan laporan ke CERT La Poste dan menyatakan secara umum tidak ada program bug bounty; teks halaman VDP tertaut dalam bukti tidak mengundang pengujian. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "Security.txt menyatakan situs-situsnya secara umum tidak memiliki program bug bounty khusus."
+    },
+    "fr-hello-watt": {
+      "notes": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-kiln": {
+      "notes": "Policy vulnerability disclosure yang diterbitkan sendiri dan mengizinkan riset keamanan good faith dalam cakupan dan pedomannya; sebagian sistem memiliki pengaturan bounty terpisah. Periksa policy resmi untuk cakupan dan aturan terkini."
+    },
+    "fr-kreezalid": {
+      "notes": "Halaman responsible disclosure tertaut dari security.txt."
+    },
+    "fr-kryll": {
+      "notes": "Security.txt menyatakan tidak ada bug bounty dan pengujian keamanan tidak diizinkan; laporkan temuan secara privat via email. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "fr-la-fabrique-de-la-cite": {
+      "notes": "Halaman CERT Vinci mencakup La Fabrique de la Cité, anak perusahaan grup konstruksi Prancis."
+    },
+    "fr-la-fabrique-du-net": {
+      "notes": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-la-france-insoumise": {
+      "notes": "Hanya kontak pelaporan security.txt, kedaluwarsa 2022-04-30 tetapi masih diterbitkan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-laas-cnrs": {
+      "notes": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-le-figaro": {
+      "notes": "Security.txt terverifikasi lewat evidence gap memberi email kontak keamanan. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-le-livre-scolaire": {
+      "notes": "Hanya kontak pelaporan security.txt, kedaluwarsa 2025-12-31 tetapi masih diterbitkan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-ledenicheur": {
+      "notes": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-lemagit": {
+      "notes": "Kontak pelaporan security.txt melalui Informa TechTarget; policy yang ditautkan adalah kebijakan privasi, bukan policy pengujian. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-leroy-merlin": {
+      "notes": "Kontak pelaporan CSIRT grup Prancis diterbitkan di security.txt pada domain Polandia, kanonis pada domain Prancis. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-liora": {
+      "notes": "Isu keamanan dilaporkan ke email keamanan grup induk yang diterbitkan di security.txt. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "fr-lopinion": {
+      "notes": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-m6": {
+      "notes": "Security.txt di m6.fr meminta laporan ke kontak keamanan Bedrock Streaming milik Groupe M6. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-matmut": {
+      "notes": "Security.txt terbaca lewat evidence gap memberi email kontak cyber SOC; tanggal kedaluwarsa berkas sudah lewat. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-mines-saint-etienne": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-msa": {
+      "notes": "security.txt mencantumkan abuse@msa.fr dan CERT sektor sosial cert@cert-social.fr sebagai kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-mus-e-du-louvre": {
+      "notes": "security.txt resmi sudah kedaluwarsa (Expires: 2024-01-01) tetapi masih dipublikasikan. Pedoman meminta waktu remediasi wajar dan melarang DoS/DDoS, pengujian fisik, dan social engineering. Kanal pasif; keandalan kontak rendah."
+    },
+    "fr-musee-picasso-paris": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-normandie-cyber": {
+      "notes": "Pusat darurat siber regional (CSIRT) untuk Normandie, dijalankan oleh AD Normandie bersama Région Normandie dan ANSSI. Menyediakan hotline insiden dan bantuan tingkat pertama bagi UKM, perusahaan menengah, dan pemerintah daerah setempat. Halaman tidak memuat aturan pengujian atau safe harbor.",
+      "restriction": "Layanan ditujukan bagi UKM, perusahaan menengah, dan pemerintah daerah berukuran menengah di Normandie."
+    },
+    "fr-oney": {
+      "notes": "security.txt mengarahkan laporan keamanan ke CERT Groupe BPCE di cert@bpce.fr saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-operis": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-orange": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-outscale": {
+      "notes": "Bug bounty berbayar bersama YesWeHack; periksa halaman resmi untuk cakupan dan aturan terkini."
+    },
+    "fr-pathe": {
+      "notes": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "fr-pays-de-la-loire-cyberassistance": {
+      "notes": "CSIRT respons insiden regional Pays de la Loire (Gigalis). RFC 2350 menyebutkan penerima manfaat adalah organisasi yang berlokasi di Pays de la Loire (UKM, perusahaan menengah, pemerintah daerah, asosiasi). Hotline insiden 0 800 100 200, tersedia 24/7 kecuali hari libur; kunci PGP 0x2C3D542D. Tidak ada aturan pengujian atau safe harbor.",
+      "restriction": "Dukungan terbatas pada organisasi yang berlokasi di wilayah Pays de la Loire."
+    },
+    "fr-radio-france": {
+      "notes": "Kontak pelaporan security.txt grup untuk situs stasiun Radio France; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-registre-numerique": {
+      "notes": "security.txt mencantumkan kontak operator securite@publilegal.fr untuk pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-sante": {
+      "notes": "security.txt mencantumkan security@esante.gouv.fr sebagai kontak pelaporan saja dan kedaluwarsa 2024-01-01; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-scrapfly": {
+      "notes": "Scrapfly adalah API web scraping; program bug bounty-nya tutup dan security.txt-nya mencantumkan kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-selectra": {
+      "notes": "Kanal pelaporan passive: security.txt di situs Selectra Spanyol mencantumkan kontak keamanan grup. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-sengager": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-service-public": {
+      "notes": "Security.txt terverifikasi lewat evidence gap mengarahkan laporan ke formulir kontak bug resmi; subdomain annuaire memakai kontak yang sama. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-sfr": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-silae": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-sipf-dsi-polyn-sie-fran-aise": {
+      "notes": "tanpa pengakuan yang dijanjikan; layanan TI teritorial dengan tim keamanan khusus; CRC/CSIRT (Clusir Tahiti) sedang dibentuk menjelang Jeux du Pacifique 2027; jendela early-mover; laporkan temuan pasif .pf dengan sopan dalam bahasa Prancis; kanal temuan pasif"
+    },
+    "fr-slate": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-societe-des-grands-projets": {
+      "notes": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-spiko": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "fr-symetrie": {
+      "notes": "Kebijakan coordinated vulnerability disclosure menyambut laporan responsible disclosure melalui email; tidak ada undangan atau izin pengujian keamanan yang dinyatakan dalam evidence."
+    },
+    "fr-tribune-de-lyon": {
+      "notes": "Security.txt terverifikasi lewat evidence gap memberi email kontak keamanan grup penerbit. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-unitag": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "fr-universit-bordeaux-montaigne": {
+      "notes": "tanpa pengakuan yang dijanjikan; rssi@u-bordeaux-montaigne.fr untuk insiden keamanan (incident-phishing@ untuk phishing); universitas humaniora ukuran menengah; target jarang diketahui yang khas; kanal temuan pasif"
+    },
+    "fr-universit-de-la-rochelle": {
+      "notes": "tanpa pengakuan yang dijanjikan; universitas kecil-menengah pesisir Atlantik; rssi@univ-lr.fr + abuse@univ-lr.fr; permukaan web lebih kecil, kompetisi sangat rendah; kanal temuan pasif"
+    },
+    "fr-universit-de-lille": {
+      "notes": "tanpa pengakuan yang dijanjikan; minta acknowledgment tertulis; satu-satunya universitas Prancis yang secara eksplisit mengarahkan laporan insiden \"tout visiteur externe\" (setiap pengunjung eksternal) ke layanan bernama (tembusan rssi@univ-lille.fr); universitas besar, kompetisi peneliti eksternal sangat rendah; kanal temuan pasif"
+    },
+    "fr-universit-de-lorraine": {
+      "notes": "tanpa pengakuan yang dijanjikan; tata kelola SSI matang (tiga RSSI bernama + CSSI per komponen, eskalasi ke CERT-RENATER); rssi@univ-lorraine.fr; kanal temuan pasif"
+    },
+    "fr-universit-de-montpellier": {
+      "notes": "tanpa pengakuan yang dijanjikan; FAQ resmi mengarahkan kompromi server/pencurian data ke contact-rssi@umontpellier.fr; universitas riset besar; kanal temuan pasif"
+    },
+    "fr-universit-de-strasbourg": {
+      "notes": "Security.txt Universitas Strasbourg secara eksplisit memperingatkan penuntutan tanpa safe harbor pengujian."
+    },
+    "fr-universit-gustave-eiffel": {
+      "notes": "tanpa pengakuan yang dijanjikan; insiden yang mengompromikan data wajib dilaporkan ke RSSI dan DPO (kontak bernama di halaman resmi LCS); gunakan alamat RSSI institusional dan tembuskan DPO untuk temuan data pribadi; kanal temuan pasif. Alamat DPO muncul dalam dua varian di snippet (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); konfirmasi live sebelum mengirim"
+    },
+    "fr-universite-rennes-2": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan halaman acknowledgements publik; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fr-urgence-cyber-le-de-france": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT territorial Île-de-France dengan PGP + layanan proaktif; ekosistem collectivité terpadat di Prancis, perhatian peneliti relatif lebih tinggi; kanal temuan pasif"
+    },
+    "fr-urgence-cyber-r-gion-sud": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT territorial PACA (Région Sud + ANSSI); contact@urgencecyber-regionsud.fr; kanal temuan pasif"
+    },
+    "fr-ville-d-orleans": {
+      "notes": "security.txt yang diterbitkan Kota Orléans mengarahkan laporan ke security@orleans-metropole.fr, dengan bahasa Prancis dan Inggris sebagai bahasa pilihan. Tidak ada halaman kebijakan atau teks safe harbor."
+    },
+    "fr-ville-de-bourges": {
+      "notes": "Saluran pelaporan keamanan IT Ville de Bourges yang ditujukan untuk temuan pasif tanpa safe harbor."
+    },
+    "fr-ville-de-marseille": {
+      "notes": "Portal VDP kota dan email pelaporan keamanan dengan hall of fame. Tidak ada izin pengujian yang dinyatakan dalam evidence."
+    },
+    "fr-ville-de-villejuif": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk pemerintah kota Villejuif; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "fr-adam-et-eve": {
+      "notes": "52b06642"
+    },
+    "fr-aegirex": {
+      "notes": "311fead4"
+    },
+    "fr-ag2r-la-mondiale": {
+      "notes": "092bb06c"
+    },
+    "fr-agefi": {
+      "notes": "1d67fb6a"
+    },
+    "fr-aix-marseille-universit-dircom-portals": {
+      "notes": "a20596ef"
+    },
+    "fr-albi": {
+      "notes": "1d1df7bd"
+    },
+    "fr-alternative-sante": {
+      "notes": "40b5f4fb"
+    },
+    "fr-alwaysdata": {
+      "notes": "65378298"
+    },
+    "fr-annuaire-mairie": {
+      "notes": "965a98a6"
+    },
+    "fr-ap-hp-paris": {
+      "notes": "dcbd1e9d"
+    },
+    "fr-auchan": {
+      "notes": "c38df309"
+    },
+    "fr-brake-point": {
+      "notes": "fd3275a7",
+      "restriction": "6ec9c38f"
+    },
+    "fr-breizh-cyber": {
+      "notes": "79a605c0"
+    },
+    "fr-brgm": {
+      "notes": "0ebeb8b4"
+    },
+    "fr-bureau-veritas": {
+      "notes": "976a4329"
+    },
+    "fr-butagaz": {
+      "notes": "976a4329"
+    },
+    "fr-caenhackyou-universit-de-caen-normandie": {
+      "notes": "916a1816",
+      "restriction": "a7f8710a"
+    },
+    "fr-carrefour": {
+      "notes": "289f784c"
+    },
+    "fr-cea": {
+      "notes": "725fdba0"
+    },
+    "fr-centre-cyber-du-pacifique": {
+      "notes": "9a01cdb9"
+    },
+    "fr-cert-sant": {
+      "notes": "aeb72638"
+    },
+    "fr-chu-lyon": {
+      "notes": "4dc22ea8"
+    },
+    "fr-cleanfox": {
+      "notes": "b98311e6"
+    },
+    "fr-coface": {
+      "notes": "4cadef01",
+      "reward_details": "ce72db71"
+    },
+    "fr-courroie-distribution": {
+      "notes": "dd156717"
+    },
+    "fr-credit-mutuel-de-bretagne": {
+      "notes": "0aa22ee4"
+    },
+    "fr-cryptoast": {
+      "notes": "9138c53c"
+    },
+    "fr-csirt-atlantic-accyb": {
+      "notes": "974df2c9"
+    },
+    "fr-csirt-bourgogne-franche-comt": {
+      "notes": "de86e9ad"
+    },
+    "fr-csirt-cybercorsica": {
+      "notes": "a86a1cf3"
+    },
+    "fr-csirt-hauts-de-france": {
+      "notes": "66f07e75"
+    },
+    "fr-csirt-la-r-union-cyber-r-union": {
+      "notes": "da72c9b3"
+    },
+    "fr-cyber-assistance-auvergne-rhone-alpes": {
+      "notes": "cc0bd42a",
+      "restriction": "bccc51ef"
+    },
+    "fr-cyber-occ": {
+      "notes": "363dae32"
+    },
+    "fr-cyber-ponse-centre-val-de-loire": {
+      "notes": "f7fe52a0"
+    },
+    "fr-d-partement-de-la-gironde": {
+      "notes": "79b64dac"
+    },
+    "fr-dcode": {
+      "notes": "302b19d5"
+    },
+    "fr-decathlon": {
+      "notes": "1e1976c9"
+    },
+    "fr-dept-bouches-seines-vdp": {
+      "notes": "a07ae1ed"
+    },
+    "fr-devinci": {
+      "notes": "adee8348"
+    },
+    "fr-ekwateur": {
+      "notes": "57e12e58"
+    },
+    "fr-ensicaen": {
+      "notes": "19bde43d"
+    },
+    "fr-entrevue": {
+      "notes": "dd156717"
+    },
+    "fr-etsi": {
+      "notes": "408fb45f"
+    },
+    "fr-evaneos": {
+      "notes": "8428128c"
+    },
+    "fr-ffvl": {
+      "notes": "22c6e2fe"
+    },
+    "fr-fichier-pdf": {
+      "notes": "434fec87"
+    },
+    "fr-fnac-darty": {
+      "notes": "8a6d0319"
+    },
+    "fr-fortuneo": {
+      "notes": "7ea8a1ff"
+    },
+    "fr-france-anssi-cert-fr": {
+      "notes": "f0187db9"
+    },
+    "fr-france-travail": {
+      "notes": "cf9c1bcb"
+    },
+    "fr-free": {
+      "notes": "beefef87"
+    },
+    "fr-gladia": {
+      "notes": "067b60ae",
+      "reward_details": "34910708"
+    },
+    "fr-grand-est-cybers-curit": {
+      "notes": "d9f2b23c"
+    },
+    "fr-grand-lyon": {
+      "notes": "60eb74ed"
+    },
+    "fr-groupe-bpce": {
+      "notes": "1a2127e8"
+    },
+    "fr-groupe-la-poste": {
+      "notes": "7bb97ed6",
+      "reward_details": "a8f8c26a"
+    },
+    "fr-hello-watt": {
+      "notes": "2f64502e"
+    },
+    "fr-kiln": {
+      "notes": "baa6d2cc"
+    },
+    "fr-kreezalid": {
+      "notes": "23d035aa"
+    },
+    "fr-kryll": {
+      "notes": "26debb49"
+    },
+    "fr-la-fabrique-de-la-cite": {
+      "notes": "baf080ae"
+    },
+    "fr-la-fabrique-du-net": {
+      "notes": "2f64502e"
+    },
+    "fr-la-france-insoumise": {
+      "notes": "7fa6ec80"
+    },
+    "fr-laas-cnrs": {
+      "notes": "2f64502e"
+    },
+    "fr-le-figaro": {
+      "notes": "909ce984"
+    },
+    "fr-le-livre-scolaire": {
+      "notes": "e32a1452"
+    },
+    "fr-ledenicheur": {
+      "notes": "2f64502e"
+    },
+    "fr-lemagit": {
+      "notes": "394def78"
+    },
+    "fr-leroy-merlin": {
+      "notes": "9bb7c5bd"
+    },
+    "fr-liora": {
+      "notes": "75b58dfc"
+    },
+    "fr-lopinion": {
+      "notes": "2f64502e"
+    },
+    "fr-m6": {
+      "notes": "c379355b"
+    },
+    "fr-matmut": {
+      "notes": "f55a311e"
+    },
+    "fr-mines-saint-etienne": {
+      "notes": "dd156717"
+    },
+    "fr-msa": {
+      "notes": "b81ac4fa"
+    },
+    "fr-mus-e-du-louvre": {
+      "notes": "6001eade"
+    },
+    "fr-musee-picasso-paris": {
+      "notes": "c0019e6b"
+    },
+    "fr-normandie-cyber": {
+      "notes": "5b17d340",
+      "restriction": "7e1a4775"
+    },
+    "fr-oney": {
+      "notes": "1d357f06"
+    },
+    "fr-operis": {
+      "notes": "c0019e6b"
+    },
+    "fr-orange": {
+      "notes": "c0019e6b"
+    },
+    "fr-outscale": {
+      "notes": "25f391e7"
+    },
+    "fr-pathe": {
+      "notes": "9ca38d4e"
+    },
+    "fr-pays-de-la-loire-cyberassistance": {
+      "notes": "6107e0fd",
+      "restriction": "7a222f5f"
+    },
+    "fr-radio-france": {
+      "notes": "514eb456"
+    },
+    "fr-registre-numerique": {
+      "notes": "86a277e3"
+    },
+    "fr-sante": {
+      "notes": "0d6720d2"
+    },
+    "fr-scrapfly": {
+      "notes": "b70e9dcd"
+    },
+    "fr-selectra": {
+      "notes": "ca11fe67"
+    },
+    "fr-sengager": {
+      "notes": "c0019e6b"
+    },
+    "fr-service-public": {
+      "notes": "27e42940"
+    },
+    "fr-sfr": {
+      "notes": "c0019e6b"
+    },
+    "fr-silae": {
+      "notes": "c0019e6b"
+    },
+    "fr-sipf-dsi-polyn-sie-fran-aise": {
+      "notes": "da5f2983"
+    },
+    "fr-slate": {
+      "notes": "c0019e6b"
+    },
+    "fr-societe-des-grands-projets": {
+      "notes": "2f64502e"
+    },
+    "fr-spiko": {
+      "notes": "29ed51f7"
+    },
+    "fr-symetrie": {
+      "notes": "58980133"
+    },
+    "fr-tribune-de-lyon": {
+      "notes": "da45b80b"
+    },
+    "fr-unitag": {
+      "notes": "29ed51f7"
+    },
+    "fr-universit-bordeaux-montaigne": {
+      "notes": "de52f260"
+    },
+    "fr-universit-de-la-rochelle": {
+      "notes": "e429239e"
+    },
+    "fr-universit-de-lille": {
+      "notes": "6113bcc7"
+    },
+    "fr-universit-de-lorraine": {
+      "notes": "65eb7f64"
+    },
+    "fr-universit-de-montpellier": {
+      "notes": "a2dcedd1"
+    },
+    "fr-universit-de-strasbourg": {
+      "notes": "653ce995"
+    },
+    "fr-universit-gustave-eiffel": {
+      "notes": "b4a63487"
+    },
+    "fr-universite-rennes-2": {
+      "notes": "360d9367"
+    },
+    "fr-urgence-cyber-le-de-france": {
+      "notes": "c8058d82"
+    },
+    "fr-urgence-cyber-r-gion-sud": {
+      "notes": "307ff74f"
+    },
+    "fr-ville-d-orleans": {
+      "notes": "0123cc7b"
+    },
+    "fr-ville-de-bourges": {
+      "notes": "b7a9b1f0"
+    },
+    "fr-ville-de-marseille": {
+      "notes": "22ea3ba5"
+    },
+    "fr-ville-de-villejuif": {
+      "notes": "84cce8b2"
+    }
+  }
+}

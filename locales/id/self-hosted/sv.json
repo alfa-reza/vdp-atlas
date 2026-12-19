@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SV"
+  },
+  "entries": {
+    "sv-ace-agencia-de-ciberseguridad-del-estado-reporte-de-incidentes": {
+      "notes": "Badan keamanan siber nasional. Halaman formulir memuat layanan \"Reporte de Incidentes\" (darurat 24/7) plus formulir perlindungan data, dan mencantumkan contacto@ace.gob.sv / (503) 7530-6114. Tidak ada kebijakan pengungkapan kerentanan, cakupan, atau safe harbor. Hanya kanal insiden pasif."
+    }
+  },
+  "_hashes": {
+    "sv-ace-agencia-de-ciberseguridad-del-estado-reporte-de-incidentes": {
+      "notes": "b70dbddd"
+    }
+  }
+}

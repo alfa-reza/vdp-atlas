@@ -1,0 +1,223 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CA"
+  },
+  "entries": {
+    "ca-aiorouter": {
+      "notes": "HoF bertingkat P0-P3; ack 48 jam + tracking ID"
+    },
+    "ca-alberta": {
+      "notes": "Program pelaporan kerentanan Alberta yang menampilkan ketentuan safe harbor eksplisit."
+    },
+    "ca-atb-financial": {
+      "notes": "tanpa HoF; konfirmasi pengakuan tertulis; eksplisit tanpa reward; riset sesuai kebijakan adalah \"authorized conduct\" tetapi ATB \"reserves all legal rights\""
+    },
+    "ca-bluink": {
+      "notes": "Pengungkapan bertanggung jawab untuk eID-Me, berbasis di Ottawa, Kanada. Tanpa imbalan uang. Uji hanya dalam cakupan dan tanpa memengaruhi pelanggan."
+    },
+    "ca-boompay": {
+      "notes": "VDP untuk boompay.ca dan subdomain yang dioperasikan BoomPay di Ontario, Kanada. Gunakan hanya akun dan data sendiri.",
+      "reward_details": "Tanpa bounty tunai. Laporan valid dapat menerima swag perusahaan dan pengakuan Hall of Fame dengan izin."
+    },
+    "ca-british-columbia-vrm": {
+      "notes": "Information Security Branch pemerintah B.C. menerbitkan VulnerabilityandRiskManagement@gov.bc.ca sebagai kontak untuk melaporkan atau membahas kerentanan keamanan IM/IT. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "ca-canada-canadian-digital-service": {
+      "notes": "Terbuka untuk peneliti internasional. kebijakan keamanan siber dan disclosure CDS (di bawah kebijakan GC CVD, scope cds-snc.ca dan layanan cloud CDS): pengujian beritikad baik dalam aturan terlarang; ack ≤7 hari, triase ≤30 hari; disclosure publik 120 hari (hari ke-30 bila tanpa respons); CDS boleh mengkredit Anda di advisories GitHub-nya; lapor ke cybersecurity@cds-snc.ca"
+    },
+    "ca-cccs-canadian-centre-for-cyber-security": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; hanya pelaporan insiden/ancaman"
+    },
+    "ca-chit-chats": {
+      "notes": "Chit Chats adalah platform pengiriman Kanada milik Reinvent yang menghosting kebijakan keamanannya."
+    },
+    "ca-clinical-support-systems-cab-md-mend-md": {
+      "notes": "Security Researcher Hall of Fame (1 entri); ack ≤72 jam; ⚠️ platform manajemen pasien; permukaan unauthenticated dulu, redaksi semua PII; GoSecure/OneID di luar scope"
+    },
+    "ca-d2l-brightspace": {
+      "notes": "Vendor LMS. Ruang lingkup: instance Brightspace/Course Merchant, API pendukung dan github.com/Brightspace. Instance pelanggan butuh izin pelanggan. Konfirmasi 3 hari kerja; tanpa PGP. Tanpa batas peserta."
+    },
+    "ca-desjardins": {
+      "notes": "Pelaporan kerentanan dengan aturan investigasi; pemindaian otomatis dilarang dan ada peringatan konsekuensi hukum."
+    },
+    "ca-dmoj": {
+      "notes": "Platform juri pemrograman kompetitif open source asal Kanada dengan halaman kebijakan keamanan khusus."
+    },
+    "ca-exposia": {
+      "notes": "Kebijakan pengungkapan bertanggung jawab dari Certi360 untuk layanan Exposia; pengakuan publik dapat ditawarkan dan tidak ada imbalan yang dijamin. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ca-flare": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ca-macewan-university-security-txt": {
+      "notes": "Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-03-01, dengan kunci PGP. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. Tidak ada safe harbor atau pengakuan yang dinyatakan di security.txt."
+    },
+    "ca-mississauga-securitytxt": {
+      "notes": "security.txt mencantumkan kotak surat kerentanan khusus (vulnerability@mississauga.ca) yang kedaluwarsa 2035-12-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "ca-open-stack-forge": {
+      "notes": "Kebijakan pengungkapan kerentanan yang mengizinkan riset beritikad baik pada aset yang dimiliki dan dioperasikan perusahaan, dengan safe harbour eksplisit."
+    },
+    "ca-pingram": {
+      "notes": "Pingram adalah platform komunikasi dengan kebijakan pengungkapan kerentanan dan safe harbor; tidak ada bounty berbayar."
+    },
+    "ca-qu-bec": {
+      "notes": "Platform keamanan siber Québec dengan komitmen safe harbor eksplisit yang kuat."
+    },
+    "ca-shakepay": {
+      "notes": "Halaman bug bounty Shakepay berbahasa Prancis mencakup shakepay.com, API-nya, dan aplikasi mobile, membayar hingga CAD 4.000 untuk isu berat (maksimum CAD 5.000 per bulan) dalam Bitcoin atau Interac, dan menerima laporan di bugbounty@shakepay.com."
+    },
+    "ca-silvergoldbull": {
+      "notes": "Pedagang logam mulia online Kanada dengan program bug bounty; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "ca-skilledhub": {
+      "notes": "Situs panduan dan ulasan perbaikan rumah yang berbasis di Ottawa, Kanada, dengan kebijakan pengungkapan kerentanan."
+    },
+    "ca-tealyra": {
+      "notes": "Pengecer teh Kanada dengan berkas pengungkapan policy.txt."
+    },
+    "ca-ubc-physics-astronomy": {
+      "notes": "scope departemen kecil"
+    },
+    "ca-ufv-university-of-the-fraser-valley-report-a-cybersecurity-concern": {
+      "notes": "Menerima laporan dari siapa pun yang menemukan bug atau kerentanan di sistem/situs UFV; formulir diteruskan ke tim keamanan siber. Tidak ada ketentuan VDP, pernyataan otorisasi, hadiah, atau pengakuan yang dipublikasikan. Pertanyaan umum: 604-864-4650."
+    },
+    "ca-university-of-guelph": {
+      "notes": "kanal pelaporan (tanpa kredit publik)"
+    },
+    "ca-university-of-victoria": {
+      "notes": "ucapan terima kasih resmi terbukti dalam praktik (peneliti asing, Feb 2026), tanpa HoF; eksplisit tanpa reward; permission-first untuk pengujian aktif; vulnerabilities@uvic.ca"
+    },
+    "ca-university-of-waterloo": {
+      "notes": "kanal pelaporan (tanpa kredit publik)"
+    },
+    "ca-vancouver-island-university-security-txt": {
+      "notes": "Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-01-30, dengan kunci PGP. Hanya memuat kontak keamanan; tidak ada URL kebijakan, safe harbor, hadiah, atau pengakuan."
+    },
+    "ca-vention": {
+      "notes": "Halaman keamanan mengundang peneliti keamanan melaporkan masalah pada situs Vention. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "ca-vid-otron": {
+      "notes": "Konfirmasi untuk tiap laporan; minta kredit tertulis; safe harbor eksplisit tertulis di kebijakan; declarationresponsable@videotron.com, PGP diminta tetapi kunci belum tercantum."
+    },
+    "ca-vinclo": {
+      "notes": "Kebijakan pengungkapan kerentanan dengan pengujian dalam scope memakai akun sendiri, safe harbour eksplisit, dan kredit dengan izin sebagai pengganti bounty berbayar."
+    },
+    "ca-whatbox": {
+      "notes": "Whatbox adalah penyedia hosting Kanada dengan kebijakan keamanan lengkap dan hall of fame."
+    },
+    "ca-yukon-vdp": {
+      "notes": "Pemerintah Yukon mempublikasikan security.txt di https://www.yukon.ca/.well-known/security.txt (Contact: mailto:itsecurity@yukon.ca, mailto:thomas.dang@yukon.ca, Expires: 2027-06-01T00:00:00Z, Preferred-Languages: en). Halaman keamanan informasi (https://yukon.ca/en/information-technology/information-security) diverifikasi via webfetch mengembalikan redirect HTTP 301 ke URL yang sama; konten tidak dapat diambil (HTTP 403 pada akses langsung sebelumnya). Halaman kebijakan VDP/CVD eksplisit tidak ditemukan; security.txt adalah saluran pengungkapan utama. Tidak ditemukan bahasa safe harbor di halaman yang dapat diakses. Yukon adalah anggota aktif Canadian Centre for Cyber Security. Diverifikasi 2026-12-10."
+    }
+  },
+  "_hashes": {
+    "ca-aiorouter": {
+      "notes": "a51903cb"
+    },
+    "ca-alberta": {
+      "notes": "4a8b3c4c"
+    },
+    "ca-atb-financial": {
+      "notes": "90830c81"
+    },
+    "ca-bluink": {
+      "notes": "b0359c01"
+    },
+    "ca-boompay": {
+      "notes": "30d38979",
+      "reward_details": "b280dc36"
+    },
+    "ca-british-columbia-vrm": {
+      "notes": "f3417a0a"
+    },
+    "ca-canada-canadian-digital-service": {
+      "notes": "38b0ee1a"
+    },
+    "ca-cccs-canadian-centre-for-cyber-security": {
+      "notes": "e97bc2fb"
+    },
+    "ca-chit-chats": {
+      "notes": "c5965610"
+    },
+    "ca-clinical-support-systems-cab-md-mend-md": {
+      "notes": "855b490a"
+    },
+    "ca-d2l-brightspace": {
+      "notes": "4c118f6d"
+    },
+    "ca-desjardins": {
+      "notes": "5dffec9a"
+    },
+    "ca-dmoj": {
+      "notes": "784505b0"
+    },
+    "ca-exposia": {
+      "notes": "4510c921"
+    },
+    "ca-flare": {
+      "notes": "976a4329"
+    },
+    "ca-macewan-university-security-txt": {
+      "notes": "a5ed25cd"
+    },
+    "ca-mississauga-securitytxt": {
+      "notes": "31b3b1bc"
+    },
+    "ca-open-stack-forge": {
+      "notes": "11c5a8d9"
+    },
+    "ca-pingram": {
+      "notes": "c431a70d"
+    },
+    "ca-qu-bec": {
+      "notes": "38def928"
+    },
+    "ca-shakepay": {
+      "notes": "bb868717"
+    },
+    "ca-silvergoldbull": {
+      "notes": "3fab0f84"
+    },
+    "ca-skilledhub": {
+      "notes": "47863563"
+    },
+    "ca-tealyra": {
+      "notes": "ef7b7c66"
+    },
+    "ca-ubc-physics-astronomy": {
+      "notes": "a086ded3"
+    },
+    "ca-ufv-university-of-the-fraser-valley-report-a-cybersecurity-concern": {
+      "notes": "f5edacc4"
+    },
+    "ca-university-of-guelph": {
+      "notes": "7a322a7a"
+    },
+    "ca-university-of-victoria": {
+      "notes": "481b6f5c"
+    },
+    "ca-university-of-waterloo": {
+      "notes": "7a322a7a"
+    },
+    "ca-vancouver-island-university-security-txt": {
+      "notes": "a610e963"
+    },
+    "ca-vention": {
+      "notes": "3dc3ef95"
+    },
+    "ca-vid-otron": {
+      "notes": "b516acfd"
+    },
+    "ca-vinclo": {
+      "notes": "4bc3f77e"
+    },
+    "ca-whatbox": {
+      "notes": "09b9d89d"
+    },
+    "ca-yukon-vdp": {
+      "notes": "934f5b13"
+    }
+  }
+}

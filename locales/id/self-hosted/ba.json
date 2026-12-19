@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BA"
+  },
+  "entries": {
+    "ba-csec-csirt": {
+      "notes": "Tanpa pengakuan yang dijanjikan; pusat non-pemerintah (Cybersecurity Excellence Center, Sarajevo), bukan CSIRT negara resmi; report@csec.ba; kanal temuan pasif saja."
+    }
+  },
+  "_hashes": {
+    "ba-csec-csirt": {
+      "notes": "32a2ef1d"
+    }
+  }
+}

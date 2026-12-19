@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MU"
+  },
+  "entries": {
+    "mu-cert-mu-ncvd": {
+      "notes": "Terbuka untuk peneliti internasional. kerangka National Coordinated Vulnerability Disclosure (NCVD) formal yang terbuka bagi peneliti, organisasi, dan individu; tetapi temuan wajib diperoleh secara sah/terotorisasi: ⚠️ scanning atau pengujian aktif tanpa otorisasi tidak diizinkan dalam kerangka ini (temuan pasif saja); vulnerability@cert.govmu.org"
+    },
+    "mu-mauritius-telecom-vulnerability-disclosure": {
+      "notes": "Kebijakan pengungkapan kerentanan Mauritius Telecom Group untuk situs web, API terbuka, dan aplikasi seluler yang menghadap publik; laporan dikirim ke securityreporting@telecom.mu. Tidak ada bug bounty atau hall of fame; MT mengonfirmasi laporan dalam 24 jam dan menargetkan penyelesaian dalam 90 hari atau kurang. Mitra dan karyawan tidak termasuk dalam cakupan kebijakan.",
+      "restriction": "Laporan harus berasal dari orang perseorangan, bukan robot atau AI; penggunaan alat otomatis harus diungkapkan. Pengujian terbatas pada akun milik peneliti sendiri atau dengan izin eksplisit pemilik akun."
+    }
+  },
+  "_hashes": {
+    "mu-cert-mu-ncvd": {
+      "notes": "3429bb52"
+    },
+    "mu-mauritius-telecom-vulnerability-disclosure": {
+      "notes": "09dd6087",
+      "restriction": "31ee4593"
+    }
+  }
+}

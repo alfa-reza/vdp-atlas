@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; incident@camcert.gov.kh, report-incident page on camcert.gov.kh (verify live); under the Ministry of Posts and Telecommunications; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; incident@camcert.gov.kh, halaman report-incident di camcert.gov.kh (verifikasi live); di bawah Kementerian Pos & Telekomunikasi; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; incident@camcert.gov.kh, report-incident page on camcert.gov.kh (verify live); under the Ministry of Posts and Telecommunications; passive-findings channel"
   },
   {
     "id": "kh-truemoney-cambodia-ascend-money",
@@ -68,9 +65,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hall of Fame and/or exclusive swag; ack ≤7 workdays; regional group scope (*.truemoney.*, *.ascendmoney.io, *.ascendcorp.com); ⚠️ public disclosure banned and report rights assigned; public credit proof is their HoF entry, ask for written HoF confirmation when reporting; confirm the reporting email live",
-      "id": "Hall of Fame dan/atau swag eksklusif; akui ≤7 hari kerja; cakupan grup regional (*.truemoney.*, *.ascendmoney.io, *.ascendcorp.com); ⚠️ disclosure publik dilarang dan hak laporan dialihkan; bukti kredit publik adalah entri HoF mereka, minta konfirmasi HoF tertulis saat melapor; konfirmasi email pelaporan live"
-    }
+    "notes": "Hall of Fame and/or exclusive swag; ack ≤7 workdays; regional group scope (*.truemoney.*, *.ascendmoney.io, *.ascendcorp.com); ⚠️ public disclosure banned and report rights assigned; public credit proof is their HoF entry, ask for written HoF confirmation when reporting; confirm the reporting email live"
   }
 ]

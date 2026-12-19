@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Kuwait-HQ retail franchise operator. Open scope over 184 owned assets; first response 1 day, triage 3-5 days; 160 reports resolved and 159 hackers thanked (HackerOne page, 2025 update). No participant cap, no AI rules stated. The same VDP page is served under several country locales (e.g. /eg/, /kw/). Additional official link: (program: https://hackerone.com/alshaya)",
-      "id": "Operator waralaba ritel berkantor pusat di Kuwait. Cakupan terbuka atas 184 aset; respons pertama 1 hari, triase 3-5 hari; 160 laporan diselesaikan dan 159 hacker diberi terima kasih. Tanpa batas peserta dan tanpa aturan AI."
-    }
+    "notes": "Kuwait-HQ retail franchise operator. Open scope over 184 owned assets; first response 1 day, triage 3-5 days; 160 reports resolved and 159 hackers thanked (HackerOne page, 2025 update). No participant cap, no AI rules stated. The same VDP page is served under several country locales (e.g. /eg/, /kw/). Additional official link: (program: https://hackerone.com/alshaya)"
   },
   {
     "id": "kw-citra-cybersecurity",
@@ -70,10 +67,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CITRA is Kuwait's communications and IT regulator and states on this page that it carries out national cybersecurity and emergency-response duties for individuals, the public sector and the private sector. The cybersecurity contact is cs@citra.gov.kw (phone 125, WhatsApp 22330125). Security alerts and awareness material are published, but no vulnerability disclosure policy, safe harbor or reward is offered.",
-      "id": "CITRA adalah regulator komunikasi dan TI Kuwait dan menyatakan di halaman ini bahwa mereka menjalankan tugas keamanan siber serta tanggap darurat nasional untuk individu, sektor publik, dan sektor swasta. Kontak keamanan sibernya adalah cs@citra.gov.kw (telepon 125, WhatsApp 22330125). Peringatan keamanan dan materi kesadaran dipublikasikan, tetapi tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah."
-    }
+    "notes": "CITRA is Kuwait's communications and IT regulator and states on this page that it carries out national cybersecurity and emergency-response duties for individuals, the public sector and the private sector. The cybersecurity contact is cs@citra.gov.kw (phone 125, WhatsApp 22330125). Security alerts and awareness material are published, but no vulnerability disclosure policy, safe harbor or reward is offered."
   },
   {
     "id": "kw-gulf-bank",
@@ -100,20 +94,14 @@
       "none"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "discretionary, severity-based; amounts not published",
-      "id": "opsional berdasarkan tingkat keparahan; nominal tidak dipublikasikan"
-    },
+    "reward_details": "discretionary, severity-based; amounts not published",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Kuwaiti bank. VDP form for declarations; bug bounty requires YesWeHack account with KYC, then email bugbounty@gulfbank.com.kw with the UserID. Launched July 2025. Eligibility: legal age, first reporter, no current/former staff. No published SLA or scope list in the excerpt; foreign researchers eligible subject to KYC.",
-      "id": "Bank Kuwait. Formulir VDP untuk deklarasi; bug bounty perlu akun YesWeHack dengan KYC, lalu email bugbounty@gulfbank.com.kw beserta UserID. Diluncurkan Juli 2025. Syarat: usia legal, pelapor pertama, bukan staf. SLA/cakupan tidak dipublikasikan; peneliti asing boleh ikut dengan KYC."
-    }
+    "notes": "Kuwaiti bank. VDP form for declarations; bug bounty requires YesWeHack account with KYC, then email bugbounty@gulfbank.com.kw with the UserID. Launched July 2025. Eligibility: legal age, first reporter, no current/former staff. No published SLA or scope list in the excerpt; foreign researchers eligible subject to KYC."
   },
   {
     "id": "kw-kuwait-visa",
@@ -149,9 +137,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official visa and portal services contact; security reporting channel for official platform; operational vulnerability contact.",
-      "id": "Kontak layanan visa dan portal resmi; kanal pelaporan keamanan untuk platform resmi; kontak kerentanan operasional."
-    }
+    "notes": "Official visa and portal services contact; security reporting channel for official platform; operational vulnerability contact."
   }
 ]

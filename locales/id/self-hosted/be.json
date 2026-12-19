@@ -1,0 +1,557 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BE"
+  },
+  "entries": {
+    "be-8530cloud": {
+      "notes": "Kebijakan responsible disclosure menyambut riset keamanan sesuai aturan scope dan pengujian, reward sepenuhnya diskresi 8530Cloud dan safe harbor tidak dinyatakan."
+    },
+    "be-aanbieders": {
+      "notes": "Security.txt sendiri mengarah ke halaman kontak Aanbieders.be untuk pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-antp": {
+      "notes": "Situs software open source dengan email pelaporan security.txt sendiri; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-antwerp-city-group-digipolis": {
+      "notes": "Terbuka untuk peneliti internasional. kebijakan responsible disclosure resmi Kota Antwerpen: komitmen eksplisit tidak mengambil langkah hukum terhadap pelapor itikad baik yang patuh aturan; respons ≤5 hari kerja bila memungkinkan; scope seluruh sistem grup kota Antwerpen; tanpa pengakuan yang dijanjikan"
+    },
+    "be-az-groeninge": {
+      "notes": "Kebijakan responsible disclosure rumah sakit menetapkan batas pengujian dan menjanjikan tidak ada langkah hukum bagi pelapor yang patuh, dengan penyebutan opsional sebagai penemu."
+    },
+    "be-baloise": {
+      "notes": "Kebijakan responsible disclosure untuk sistem Baloise Belgium mengizinkan pengujian untuk mendeteksi potensi kerentanan sesuai pedomannya, dengan hall of fame dan tanpa kompensasi uang."
+    },
+    "be-betrouwbaar-casino": {
+      "notes": "Security.txt sendiri mencantumkan email pelaporan dan tautan hall of fame; halaman policy yang terhubung mengembalikan 404 di evidence dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-bloom": {
+      "notes": "Security.txt mencantumkan kontak Das Media, halaman kebijakan keamanan, kunci PGP dan acknowledgements; teks policy tidak terbaca, jadi tidak ada izin pengujian yang diklaim."
+    },
+    "be-bocholt": {
+      "notes": "Kontak pelaporan security.txt Gemeente Bocholt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-brussels-airlines": {
+      "notes": "Pernyataan maskapai: \"We investigate all reports of security vulnerabilities affecting our web presence.\" Tidak ada detail kebijakan, SLA, atau safe harbor. Kanal pasif."
+    },
+    "be-caracal-agency": {
+      "notes": "Teks disclosure agensi di security.txt klien, mencakup klien dan sistem Caracal. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-casino-king": {
+      "notes": "Security.txt mencantumkan kontak operator Green Island untuk laporan Casino King; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-cegeka": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "be-constitutional-court": {
+      "notes": "Halaman keamanan Mahkamah mengundang laporan masalah keamanan yang ditemukan lewat email; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-council-of-european-national-top-level-domain-regi": {
+      "notes": "CENTR adalah asosiasi registri domain tingkat atas negara Eropa yang berbasis di Brussel dengan kebijakan pengungkapan bertanggung jawab."
+    },
+    "be-cu-be": {
+      "notes": "Kebijakan vulnerability disclosure mengundang laporan kerentanan yang ditemukan dengan aturan pelaporan, tanpa undangan pengujian atau safe harbor; tidak ada izin pengujian.",
+      "reward_details": "Kebijakan menyatakan tidak ada imbalan uang yang ditawarkan dan kompensasi finansial berada pada kebijakan organisasi."
+    },
+    "be-cyberwise": {
+      "notes": "Halaman responsible disclosure untuk melaporkan kerentanan di sistem dan situs Cyberwise. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-dailybits": {
+      "notes": "Security.txt sendiri mengundang laporan kerentanan keamanan nyata dan menolak permintaan beg bounty; file sudah expired di evidence dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-de-druglijn": {
+      "notes": "Halaman disclaimer meminta pengunjung melaporkan masalah keamanan situs lewat formulir mail. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-de-watergroep": {
+      "notes": "Halaman responsible disclosure untuk melaporkan kerentanan ICT lewat email. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-delaware-consulting": {
+      "notes": "Delaware Consulting adalah konsultan TI Belgia dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "be-dns-belgium": {
+      "notes": "Policy responsible disclosure dengan scope pengujian yang jelas untuk situs dan sistem ICT-nya, tanpa pemindai otomatis."
+    },
+    "be-doccle": {
+      "notes": "Kontak security.txt untuk melaporkan masalah keamanan. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-duvel": {
+      "notes": "Kontak security.txt untuk melaporkan masalah keamanan. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-dynamate": {
+      "notes": "Policy responsible disclosure untuk melaporkan kelemahan yang ditemukan, dengan imbalan voucher. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "Imbalan untuk setiap masalah keamanan yang belum diketahui, ditentukan oleh tingkat keparahan dan kualitas laporan, dengan nilai voucher minimum 25 euro."
+    },
+    "be-fluvius": {
+      "notes": "Security.txt mencantumkan webmaster@fluvius.be dan halaman responsible disclosure untuk laporan kerentanan; tidak ada izin pengujian yang dinyatakan di security.txt."
+    },
+    "be-ghent-university": {
+      "notes": "jalur publik unpaid (jalur berbayar YesWeHack undangan saja); respons tidak dijamin"
+    },
+    "be-goed": {
+      "notes": "Halaman responsible disclosure untuk melaporkan kerentanan yang ditemukan, secara eksplisit tanpa program bug bounty. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-group-s": {
+      "notes": "Security.txt sendiri menyebut sel keamanan Group S dan menautkan kebijakan responsible disclosure-nya; tidak ada izin pengujian yang dapat diverifikasi dari teks terbaca."
+    },
+    "be-hex-rays": {
+      "notes": "Perusahaan perangkat lunak asal Belgia yang dikenal karena IDA Pro dengan halaman bug bounty."
+    },
+    "be-hotwin": {
+      "notes": "Kontak security.txt di operator untuk melaporkan masalah keamanan. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-ibanfirst": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "be-imio": {
+      "notes": "iMio mengoperasikan layanan untuk otoritas lokal Wallonia dan menerbitkan satu kontak pelaporan keamanan di domain-domain mereka; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-immotheker-finotheker": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-infino": {
+      "notes": "Kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-ironpeak": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-itsme": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-kaartdirect": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-kringwinkel": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt (info@kringwinkel.be juga tercantum); tanggal Expires berkas 2026-06-24 sudah lewat dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-ku-leuven": {
+      "notes": "KU Leuven menjalankan program CVD (sebelumnya responsible disclosure) yang memberi kepastian hukum bagi peneliti yang bekerja sama. Temuan didaftarkan melalui platform mitra Intigriti; bila tidak memungkinkan, laporan diterima lewat email beveiligingscoordinator@kuleuven.be dengan syarat yang sama. Aturan melarang serangan fisik, social engineering, DDoS, spam, aplikasi pihak ketiga, dan pengelolaan data pihak ketiga. Pembaruan terakhir 19 Juni 2026.",
+      "reward_details": "Dalam kasus luar biasa, bounty finansial dapat diberikan untuk kerentanan yang bernilai signifikan bagi KU Leuven."
+    },
+    "be-lcp": {
+      "notes": "Policy coordinated disclosure operator untuk semua sistem LCP, melayani situs klien pemerintah lokal Belgia. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-liantis": {
+      "notes": "Kebijakan coordinated disclosure mengizinkan tindakan yang perlu untuk mendeteksi kerentanan sesuai aturannya, dengan wall of fame dan safe harbor eksplisit."
+    },
+    "be-luminex": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-madewithlove": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; kebijakan privasi tertaut memuat bagian responsible disclosure. Tidak ada izin pengujian yang dinyatakan dalam evidence yang terbaca."
+    },
+    "be-madison-casino": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-nav": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan hall of fame; kebijakan keamanan tertaut mengembalikan 404 dalam evidence yang terkumpul dan berkas kedaluwarsa 2026-12-16. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-notaris-notaire": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-nviso": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang diterbitkan di security.txt untuk sistem yang dioperasikan NVISO, dengan aturan dasar peneliti, embargo, dan kredit setelah perbaikan (csirt@nviso.eu juga tercantum). Tidak ada safe harbor atau izin pengujian yang dinyatakan."
+    },
+    "be-oh-dear": {
+      "notes": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "be-pabo": {
+      "notes": "Security.txt mengundang laporan ke kontak grup Eqom. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-parentia": {
+      "notes": "Security.txt mencantumkan kontak dukungan Parentia untuk laporan keamanan. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-phished": {
+      "notes": "Perusahaan kesadaran keamanan Belgia (Phished BV). Kebijakan pengungkapan bertanggung jawabnya mendorong pelaporan, mengizinkan pengujian dalam akun sendiri, dan dapat memberi pengakuan hall of fame; tidak ada janji safe harbor yang dinyatakan."
+    },
+    "be-plopsa": {
+      "notes": "Kebijakan responsible disclosure membatasi tindakan pada pengujian untuk mengidentifikasi potensi kerentanan, dengan hall of fame, tanpa kompensasi, dan safe harbor eksplisit."
+    },
+    "be-pom-west-vlaanderen": {
+      "notes": "Security.txt mencantumkan kontak operasional agensi dan halaman hall of fame; halaman policy yang dirujuk tidak dapat dijangkau. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-port-of-antwerp-bruges": {
+      "notes": "Pelabuhan utama Eropa; riset hanya via Intigriti; halaman program https://app.intigriti.com/programs/portofantwerp/portofantwerp/detail. Laporan duplikat pada basis kode bersama dianggap duplikat. Tidak ada batas peserta."
+    },
+    "be-proper-tools": {
+      "notes": "Policy mendefinisikan riset good faith dalam scope dan menjanjikan tidak ada tindakan hukum untuk riset good faith sesuai policy. Tidak ada pembayaran yang dijanjikan; kredit publik ditawarkan."
+    },
+    "be-proximus": {
+      "notes": "Kontak pelaporan CSIRT Proximus diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-psa-antwerp-psa-zeebrugge": {
+      "notes": "Operator terminal kontainer; ruang lingkup terbatas pada psa-eportal.antwerpterminals.be, antwerpterminalservices.be, psa-antwerp.be, psa-zeebrugge.be dan aplikasi PSA Optritruck/Optibarge; produk pihak ketiga dikecualikan. Model CVDP Belgia; laporan melalui formulir terstruktur (Lampiran I)."
+    },
+    "be-publiq": {
+      "notes": "Kebijakan responsible disclosure untuk semua aplikasi dan sistem publiq, termasuk platform museumPASSmusées: laporkan kerentanan yang ditemukan ke security@publiq.be, dengan hall of fame. Kebijakan tidak mengundang pengujian aktif, jadi tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-registrarhub": {
+      "notes": "Operator Registrarhub menerbitkan satu teks responsible disclosure untuk situs pelanggannya. Saluran laporan coordinated vulnerability disclosure; kebijakannya mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "be-rootshell": {
+      "notes": "Security.txt mencantumkan kontak CSIRT XAMECO. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-rtbf": {
+      "notes": "Policy coordinated vulnerability disclosure memberi peserta kesempatan mencari kerentanan dengan niat baik dalam syarat yang dinyatakan. Policy ini tidak mencakup program bug bounty."
+    },
+    "be-sentra": {
+      "notes": "Security.txt menjelaskan coordinated disclosure, meminta laporan privat dengan 90 hari untuk perbaikan, dan menawarkan kredit. Security.txt ini tidak secara eksplisit memberi izin pengujian."
+    },
+    "be-slots-decoration": {
+      "notes": "Security.txt mencantumkan kontak webmaster agensi dan halaman hall of fame; halaman policy yang dirujuk tidak dapat dijangkau. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-smartschool": {
+      "notes": "Halaman coordinated disclosure meminta laporan kelemahan yang ditemukan, menjanjikan tidak ada langkah hukum untuk laporan yang patuh, dan menawarkan reward diskresioner. Halaman ini tidak secara eksplisit mengundang pengujian.",
+      "reward_details": "Reward ditawarkan untuk setiap laporan masalah keamanan yang belum diketahui; besarnya bergantung pada tingkat keparahan dan kualitas laporan."
+    },
+    "be-sncb-nmbs": {
+      "notes": "Wall of Fame (hanya 3 nama); jawaban ≤2 minggu; operator melakukan pengujian lanjutan sendiri; laporkan temuan awal saja; ambil email/PGP persis dari halaman live"
+    },
+    "be-spacepage": {
+      "notes": "Security.txt mencantumkan kontak redaksi; situs mengumumkan perpisahan setelah 23 tahun. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-stad-gent-responsible-disclosure": {
+      "notes": "Kebijakan Responsible Disclosure berlaku untuk semua sistem Stad Gent dan District09. Kontak untuk pertanyaan: security@district09.gent."
+    },
+    "be-starcasino": {
+      "notes": "Security.txt mencantumkan kontak operator Green Island yang mencakup Starcasino dan situs olahraganya. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-statik": {
+      "notes": "Policy responsible disclosure operator yang mencakup sistem Statik dan situs klien seperti EAAE dan Hockey Belgium. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-stripinfo": {
+      "notes": "Email pelaporan security.txt dan formulir kontak; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-thomas-more": {
+      "notes": "Kontak laporan security.txt untuk Thomas More; halaman kebijakan terkait timeout dalam evidence, jadi tidak ada izin pengujian yang terverifikasi."
+    },
+    "be-ucll": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2024-12-31; pastikan kontaknya masih dipantau."
+    },
+    "be-uclouvain": {
+      "notes": "security.txt di uclouvain.be mencantumkan abuse@uclouvain.be dengan Preferred-Languages fr,en dan Expires yang sangat panjang (2039). Tidak ditemukan kebijakan pengungkapan publik atau aturan pengujian yang tertaut."
+    },
+    "be-university-of-liege-cvd": {
+      "notes": "Mencakup ULiège dan CHU de Liège. Halaman menegaskan ini bukan ajakan memindai jaringan atau sistem secara aktif; bila ragu, tanyakan tertulis ke soc.segi@uliege.be sebelum bertindak."
+    },
+    "be-unix-solutions": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakannya mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "be-vanbreda": {
+      "notes": "Program laporan kerentanan mengundang peserta luar mengidentifikasi kerentanan sesuai ketentuannya, dengan safe harbor eksplisit bagi peserta yang patuh dan reward diskresioner menurut kategori dan tingkat keparahan.",
+      "reward_details": "Website EUR 50-500; aplikasi, portal dan API EUR 100-1.000; infrastruktur dan server EUR 100-5.000, atas diskresi Vanbreda, umumnya untuk pelapor pertama."
+    },
+    "be-vdab": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakannya mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif. Security.txt kedaluwarsa 2026-03-19; pastikan kontaknya masih dipantau."
+    },
+    "be-vib": {
+      "notes": "Kontak laporan security.txt untuk VIB; halaman kebijakan terkait terblokir dalam evidence, jadi tidak ada izin pengujian yang terverifikasi. Security.txt kedaluwarsa 2026-10-24."
+    },
+    "be-vivalis-iriscare-brussels": {
+      "notes": "halaman/formulir responsible disclosure resmi Vivalis (Iriscare): safe harbor eksplisit (tidak ada tindakan hukum untuk laporan yang patuh); respons ≤5 hari kerja; scope seluruh sistem Iriscare; domain kesehatan/sosial; ekstra hati-hati"
+    },
+    "be-vivaqua": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakannya mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "be-vliz": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; VLIZ menyatakan tidak memiliki program bug bounty resmi dan tidak menawarkan imbalan uang, dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-voka": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2025-07-01; pastikan kontaknya masih dipantau."
+    },
+    "be-vrt": {
+      "notes": "VRT adalah penyiar publik Flandria di Belgia yang menjalankan kebijakan responsible disclosure."
+    },
+    "be-vub-bug-hunt": {
+      "notes": "Program perburuan bug mahasiswa VUB tanpa safe harbor dan pengakuan kontributor historis.",
+      "restriction": "khusus mahasiswa VUB"
+    },
+    "be-watchfaces": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-weblounge": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-west-vlaanderen": {
+      "notes": "Saluran laporan keamanan provinsi pasif melalui security.txt, juga tercantum untuk Zwin Natuur Park; tidak ada izin pengujian yang dinyatakan."
+    },
+    "be-xerius": {
+      "notes": "Portal laporan kerentanan pasif yang ditautkan dari security.txt; tidak ada izin pengujian yang dinyatakan dalam evidence."
+    }
+  },
+  "_hashes": {
+    "be-8530cloud": {
+      "notes": "c2945276"
+    },
+    "be-aanbieders": {
+      "notes": "acd0d398"
+    },
+    "be-antp": {
+      "notes": "96a4d33d"
+    },
+    "be-antwerp-city-group-digipolis": {
+      "notes": "330fce34"
+    },
+    "be-az-groeninge": {
+      "notes": "91cb6318"
+    },
+    "be-baloise": {
+      "notes": "b1626719"
+    },
+    "be-betrouwbaar-casino": {
+      "notes": "377da598"
+    },
+    "be-bloom": {
+      "notes": "e89d285d"
+    },
+    "be-bocholt": {
+      "notes": "1e2d0295"
+    },
+    "be-brussels-airlines": {
+      "notes": "b78e6cf2"
+    },
+    "be-caracal-agency": {
+      "notes": "bca56136"
+    },
+    "be-casino-king": {
+      "notes": "5b377f09"
+    },
+    "be-cegeka": {
+      "notes": "57839149"
+    },
+    "be-constitutional-court": {
+      "notes": "556120ae"
+    },
+    "be-council-of-european-national-top-level-domain-regi": {
+      "notes": "4ced51c3"
+    },
+    "be-cu-be": {
+      "notes": "2ea4a500",
+      "reward_details": "cafe7456"
+    },
+    "be-cyberwise": {
+      "notes": "6bcfd43b"
+    },
+    "be-dailybits": {
+      "notes": "71c451bb"
+    },
+    "be-de-druglijn": {
+      "notes": "041a459a"
+    },
+    "be-de-watergroep": {
+      "notes": "97bfd3b8"
+    },
+    "be-delaware-consulting": {
+      "notes": "e8a5d1bb"
+    },
+    "be-dns-belgium": {
+      "notes": "6471d315"
+    },
+    "be-doccle": {
+      "notes": "fc49ec7c"
+    },
+    "be-duvel": {
+      "notes": "fc49ec7c"
+    },
+    "be-dynamate": {
+      "notes": "e9ad1231",
+      "reward_details": "6518583a"
+    },
+    "be-fluvius": {
+      "notes": "41cbcf1e"
+    },
+    "be-ghent-university": {
+      "notes": "8b742d71"
+    },
+    "be-goed": {
+      "notes": "663f8727"
+    },
+    "be-group-s": {
+      "notes": "e398d3bf"
+    },
+    "be-hex-rays": {
+      "notes": "578e325a"
+    },
+    "be-hotwin": {
+      "notes": "048d603c"
+    },
+    "be-ibanfirst": {
+      "notes": "57839149"
+    },
+    "be-imio": {
+      "notes": "3ac1d536"
+    },
+    "be-immotheker-finotheker": {
+      "notes": "758411e9"
+    },
+    "be-infino": {
+      "notes": "eb33cfa9"
+    },
+    "be-ironpeak": {
+      "notes": "758411e9"
+    },
+    "be-itsme": {
+      "notes": "758411e9"
+    },
+    "be-kaartdirect": {
+      "notes": "758411e9"
+    },
+    "be-kringwinkel": {
+      "notes": "05d3b800"
+    },
+    "be-ku-leuven": {
+      "notes": "b794f9d5",
+      "reward_details": "2cc4a811"
+    },
+    "be-lcp": {
+      "notes": "3edeb3b8"
+    },
+    "be-liantis": {
+      "notes": "da0b8cb4"
+    },
+    "be-luminex": {
+      "notes": "758411e9"
+    },
+    "be-madewithlove": {
+      "notes": "94c835bb"
+    },
+    "be-madison-casino": {
+      "notes": "758411e9"
+    },
+    "be-nav": {
+      "notes": "4d39ef83"
+    },
+    "be-notaris-notaire": {
+      "notes": "758411e9"
+    },
+    "be-nviso": {
+      "notes": "d47a3699"
+    },
+    "be-oh-dear": {
+      "notes": "45283960"
+    },
+    "be-pabo": {
+      "notes": "cbf9430b"
+    },
+    "be-parentia": {
+      "notes": "04a503f5"
+    },
+    "be-phished": {
+      "notes": "985ad582"
+    },
+    "be-plopsa": {
+      "notes": "52b1a7ca"
+    },
+    "be-pom-west-vlaanderen": {
+      "notes": "fd6369d8"
+    },
+    "be-port-of-antwerp-bruges": {
+      "notes": "8543ad7a"
+    },
+    "be-proper-tools": {
+      "notes": "43f2cc47"
+    },
+    "be-proximus": {
+      "notes": "7f94c3c4"
+    },
+    "be-psa-antwerp-psa-zeebrugge": {
+      "notes": "db707651"
+    },
+    "be-publiq": {
+      "notes": "553be67c"
+    },
+    "be-registrarhub": {
+      "notes": "7e17829e"
+    },
+    "be-rootshell": {
+      "notes": "3adfed12"
+    },
+    "be-rtbf": {
+      "notes": "47165f7c"
+    },
+    "be-sentra": {
+      "notes": "0b0bf40c"
+    },
+    "be-slots-decoration": {
+      "notes": "673114a7"
+    },
+    "be-smartschool": {
+      "notes": "cb777c2e",
+      "reward_details": "48786dcc"
+    },
+    "be-sncb-nmbs": {
+      "notes": "af3ed32a"
+    },
+    "be-spacepage": {
+      "notes": "fb983008"
+    },
+    "be-stad-gent-responsible-disclosure": {
+      "notes": "d2882378"
+    },
+    "be-starcasino": {
+      "notes": "c630b98e"
+    },
+    "be-statik": {
+      "notes": "ffb42148"
+    },
+    "be-stripinfo": {
+      "notes": "bb803bee"
+    },
+    "be-thomas-more": {
+      "notes": "2a4ca95e"
+    },
+    "be-ucll": {
+      "notes": "79ef0708"
+    },
+    "be-uclouvain": {
+      "notes": "b4a9d42a"
+    },
+    "be-university-of-liege-cvd": {
+      "notes": "5dc02bda"
+    },
+    "be-unix-solutions": {
+      "notes": "1c73a47b"
+    },
+    "be-vanbreda": {
+      "notes": "2a7999d2",
+      "reward_details": "c979c016"
+    },
+    "be-vdab": {
+      "notes": "a6e3d7ea"
+    },
+    "be-vib": {
+      "notes": "b64b6def"
+    },
+    "be-vivalis-iriscare-brussels": {
+      "notes": "984d9bb2"
+    },
+    "be-vivaqua": {
+      "notes": "1c73a47b"
+    },
+    "be-vliz": {
+      "notes": "2f0b76a4"
+    },
+    "be-voka": {
+      "notes": "0848f19a"
+    },
+    "be-vrt": {
+      "notes": "9d4060a5"
+    },
+    "be-vub-bug-hunt": {
+      "notes": "325eb7dc",
+      "restriction": "2e1950e0"
+    },
+    "be-watchfaces": {
+      "notes": "2c4da64f"
+    },
+    "be-weblounge": {
+      "notes": "2c4da64f"
+    },
+    "be-west-vlaanderen": {
+      "notes": "4ddc2475"
+    },
+    "be-xerius": {
+      "notes": "c606398b"
+    }
+  }
+}

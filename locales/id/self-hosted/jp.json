@@ -1,0 +1,427 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "JP"
+  },
+  "entries": {
+    "jp-atsugi-city-poc": {
+      "notes": "PoC di Divisi Promosi DX Pemerintah Kota Atsugi; kontak melalui telepon, faks, atau formulir email."
+    },
+    "jp-ayase-city-poc": {
+      "notes": "PoC yang dijalankan oleh CSIRT Pemerintah Kota Ayase; kontak melalui email, faks, atau telepon pada hari kerja."
+    },
+    "jp-choshi-city-poc": {
+      "notes": "PoC di Kantor Kebijakan Informasi Pemerintah Kota Choshi; laporan melalui email, formulir online, atau telepon, dengan nomor darurat di luar jam kerja."
+    },
+    "jp-fujimi-city-poc": {
+      "notes": "PoC di Divisi Promosi TIK Pemerintah Kota Fujimi; kontak melalui telepon atau formulir email halaman pada hari kerja."
+    },
+    "jp-fukagawa-city-poc": {
+      "notes": "PoC di Bagian Promosi Digital Pemerintah Kota Fukagawa; laporan melalui telepon atau faks pada hari kerja."
+    },
+    "jp-funabashi-city-poc": {
+      "notes": "PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Funabashi; laporan melalui email, formulir web, atau telepon pada jam kerja."
+    },
+    "jp-g123": {
+      "notes": "Email pelaporan security.txt di domain operator ctw.inc. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "jp-gmo-internet-group": {
+      "notes": "Security.txt mengarah ke formulir kontak kerentanan dan menyatakan Disclosure: None. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "jp-gmo-pepabo": {
+      "notes": "Penyedia hosting Jepang di balik layanan server sewa Lolipop. Jendela pelaporan kerentanannya menerima laporan lewat email dengan PGP tersedia, melarang verifikasi DoS dan akses ke akun lain, serta menyatakan saat ini tidak ada sistem imbalan.",
+      "reward_details": "Saat ini tidak ada sistem imbalan."
+    },
+    "jp-hachinohe-city-poc": {
+      "notes": "PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Hachinohe; kontak melalui telepon, faks, atau formulir pertanyaan pada hari kerja."
+    },
+    "jp-hakusan-city-poc": {
+      "notes": "PoC untuk informasi insiden pada sistem Pemerintah Kota Hakusan; kontak melalui telepon atau formulir pertanyaan kota pada hari kerja."
+    },
+    "jp-higashihiroshima-city-poc": {
+      "notes": "PoC yang dijalankan oleh CSIRT Pemerintah Kota Higashihiroshima untuk insiden pada sistem kota; kontak melalui telepon atau email pada hari kerja, dengan saluran darurat di luar jam kerja."
+    },
+    "jp-hiratsuka-city-poc": {
+      "notes": "PoC untuk informasi insiden pada sistem Pemerintah Kota Hiratsuka; laporan melalui email, faks, atau telepon pada hari kerja."
+    },
+    "jp-hiroshima-kouiki-rengo": {
+      "notes": "union municipal wilayah luas; temuan pasif saja"
+    },
+    "jp-hulu": {
+      "notes": "Email pelaporan security.txt di HJ Holdings, operator Hulu di Jepang. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "jp-ichinoseki-city-poc": {
+      "notes": "PoC di dalam CSIRT Pemerintah Kota Ichinoseki; laporan diterima melalui telepon, faks, atau formulir kota."
+    },
+    "jp-japan-ipa-jpcert-cc-early-warning-partnership": {
+      "notes": "⚠️ Scope terbatas; hanya produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp; formulir dalam bahasa Jepang, tanpa safe harbor; kredit penemu dalam dokumen countermeasure/advisory (JVN)",
+      "restriction": "scope terbatas pada produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp"
+    },
+    "jp-jpcert-cc-vulnerability-coordination": {
+      "notes": "Pusat koordinasi tim tanggap darurat komputer Jepang. Laporan kerentanan diterima melalui email di vuls@jpcert.or.jp (PGP disarankan); JPCERT/CC berkoordinasi dengan vendor dan menerbitkan saran di JVN. Kebijakan ini menjanjikan respons awal dalam 5 hari kerja dan menutup laporan yang tak terselesaikan 120 hari setelah kontak pertama dengan pengembang."
+    },
+    "jp-kadoma-city-csirt": {
+      "notes": "mengundang laporan publik dengan format laporan"
+    },
+    "jp-kagoshima-city-csirt": {
+      "notes": "kanal PoC; temuan pasif saja"
+    },
+    "jp-kagoshima-prefecture-csirt": {
+      "notes": "kebijakan direvisi Mei 2026 + nomor darurat luar jam kerja"
+    },
+    "jp-kakogawa-city-poc": {
+      "notes": "PoC untuk informasi insiden pada sistem Pemerintah Kota Kakogawa; laporan melalui formulir web kota, telepon, atau faks pada hari kerja."
+    },
+    "jp-kasaoka-city-poc": {
+      "notes": "Titik kontak keamanan informasi Pemerintah Kota Kasaoka; laporan melalui email atau telepon pada hari kerja."
+    },
+    "jp-kashiwa-city": {
+      "notes": "kebijakan keamanan + tautan PoC resmi; halaman detail PoC belum terverifikasi (429)"
+    },
+    "jp-keio-csirt": {
+      "notes": "Keio CSIRT adalah tim tanggap insiden untuk sistem informasi dan jaringan Universitas Keio. Tim meminta siapa pun yang menemukan insiden keamanan pada layanan atau data Keio untuk melapor ke csirt@info.keio.ac.jp; tersedia pula formulir laporan internal yang memerlukan autentikasi keio.jp."
+    },
+    "jp-kitami-city-poc": {
+      "notes": "PoC untuk informasi insiden pada sistem Pemerintah Kota Kitami; kontak melalui telepon atau formulir web pada hari kerja."
+    },
+    "jp-kofu-city-poc": {
+      "notes": "PoC untuk informasi insiden pada sistem Pemerintah Kota Kofu; laporan melalui formulir kontak, telepon, atau faks pada hari kerja."
+    },
+    "jp-kuruma-news": {
+      "notes": "Situs berita otomotif Jepang. security.txt-nya mengarahkan laporan ke formulir kontak operator di mediavague.co.jp dan mencantumkan bahasa Jepang dan Inggris; berkas itu menunjukkan kedaluwarsa 2026-06-30. Tidak ditemukan kebijakan yang mengundang pengujian dan tidak ada izin pengujian."
+    },
+    "jp-kyoto-university-iimc-security-txt": {
+      "notes": "Organisasi Lingkungan Informasi Universitas Kyoto menerbitkan security.txt (kedaluwarsa 2027-03-31, bahasa pilihan ja, en) yang Contact-nya berupa formulir pertanyaan untuk urusan keamanan informasi. Halaman keamanan dikelola Institut Manajemen dan Komunikasi Informasi (IIMC). Tidak ada pernyataan perlindungan hukum atau hadiah."
+    },
+    "jp-locondo": {
+      "notes": "Peritel sepatu dan fesyen Jepang yang dioperasikan Jade Group. Hanya kontak security.txt yang diterbitkan, dengan catatan imbalan diskresioner untuk temuan berdampak tinggi. Tidak ditemukan kebijakan yang mengundang pengujian dan tidak ada izin pengujian.",
+      "reward_details": "Imbalan bersifat diskresioner dan hanya dipertimbangkan untuk temuan baru berdampak tinggi."
+    },
+    "jp-ly-corporation": {
+      "notes": "Operator Jepang untuk layanan LINE dan Yahoo! JAPAN. Program pengungkapan kerentanannya yang terpadu menerima laporan email untuk layanan LY Corporation, membatasi pengujian kerentanan pada port 80 dan 443, dan mengecualikan layanan pembayaran, keuangan, dan asuransi dari cakupan.",
+      "reward_details": "Tidak ada imbalan uang, hadiah, atau kompensasi lain yang diberikan."
+    },
+    "jp-memuro-town-poc": {
+      "notes": "PoC di Divisi Urusan Umum Kota Memuro; laporan melalui telepon atau faks, termasuk malam hari dan hari libur."
+    },
+    "jp-mercari-vulnerability-disclosure": {
+      "notes": "Kebijakan pengungkapan yang dikelola sendiri, dengan formulir laporan dan email (kunci PGP tertanam). Kebijakan memuat aturan program dan daftar di luar cakupan, meminta pelapor tidak mengungkapkan temuan sebelum perbaikan, dan menyatakan Mercari tidak akan menempuh tindakan hukum atas riset yang mengikuti pedoman. jp.mercari.com juga menerbitkan security.txt yang mengarah ke security@mercari.com dan kebijakan ini.",
+      "reward_details": "Tidak ada imbalan uang. Mercari dapat memberikan swag atau suvenir seperti kaus untuk laporan yang valid, tergantung batasan pengiriman dan impor."
+    },
+    "jp-mitsubishi-electric": {
+      "notes": "Kebijakan keamanan produk PSIRT dan kontak pengungkapan diterbitkan melalui security.txt. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "jp-mobara-city-poc": {
+      "notes": "PoC di Divisi Urusan Umum Pemerintah Kota Mobara; laporan melalui email atau telepon pada hari kerja."
+    },
+    "jp-morimachi-town-poc": {
+      "notes": "PoC di Bagian Manajemen Sistem Kota Morimachi untuk informasi insiden pada sistem kota; kontak melalui telepon atau formulir pertanyaan."
+    },
+    "jp-nagano-city-poc": {
+      "notes": "PoC untuk informasi insiden pada sistem Pemerintah Kota Nagano; kontak melalui telepon atau formulir pertanyaan, dengan saluran telepon darurat di luar jam kerja."
+    },
+    "jp-naganuma-town-poc": {
+      "notes": "PoC di Bagian Humas dan Informasi Kota Naganuma; email internet dan alamat LGWAN dipublikasikan, ditambah telepon dan faks."
+    },
+    "jp-nagareyama-city-csirt-chiba-prefecture": {
+      "notes": "PoC kota yang dijalankan Nagareyama City CSIRT (Divisi Kebijakan Informasi dan Reformasi). Formulir kontak; telepon 04-7150-6078 (hari kerja 8:30-17:15) atau 04-7158-1111 (malam/hari libur); penerimaan 24/7. Menerima laporan gangguan, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    },
+    "jp-nagasaki-prefecture-csirt": {
+      "notes": "CSIRT prefektur sebagai PoC untuk laporan insiden dan triase. Dokumen pernyataan aktivitas CSIRT diterbitkan dalam bentuk PDF. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah. Belum ada entri Prefektur Nagasaki di direktori (hanya prefektur Kagoshima, Tottori, Tokushima, dan Saitama)."
+    },
+    "jp-nagoya-city-poc": {
+      "notes": "Point of Contact publik untuk insiden keamanan informasi pada sistem Pemerintah Kota Nagoya; laporan diterima melalui telepon atau email pada hari kerja."
+    },
+    "jp-obihiro-city-poc": {
+      "notes": "PoC untuk informasi insiden pada sistem Pemerintah Kota Obihiro; laporan melalui email, faks, atau telepon pada hari kerja."
+    },
+    "jp-osaka-university-information-security-contact": {
+      "notes": "Kontak publik untuk gangguan atau insiden keamanan informasi di Universitas Osaka, dikelola Grup Keamanan Informasi dari Divisi Infrastruktur Informasi. Halaman mencantumkan telepon 06-6879-4482 dan memakai tanda @ lebar penuh yang harus diubah menjadi @ biasa. Alamat yang sama muncul di daftar kontak universitas."
+    },
+    "jp-oshu-city-poc": {
+      "notes": "PoC di dalam CSIRT Pemerintah Kota Oshu; kontak melalui telepon atau formulir pertanyaan kota."
+    },
+    "jp-panasonic": {
+      "notes": "Panasonic, grup elektronik Jepang yang berbasis di Osaka, menerbitkan kebijakan PSIRT ini."
+    },
+    "jp-saitama-prefecture-csirt": {
+      "notes": "kanal PoC; temuan pasif saja"
+    },
+    "jp-sakura-internet": {
+      "notes": "security.txt menyambut laporan kerentanan yang bertanggung jawab dan menyatakan tidak ada bug bounty atau imbalan uang. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "jp-shinshinotsu-village-poc": {
+      "notes": "PoC di Bagian Urusan Umum Desa Shinshinotsu; laporan melalui email, telepon, atau faks."
+    },
+    "jp-shirakawa-city-poc": {
+      "notes": "PoC di Divisi Manajemen Administrasi Pemerintah Kota Shirakawa untuk insiden serius pada sistem dan data kota; kontak melalui telepon, faks, atau formulir pertanyaan."
+    },
+    "jp-six-apart-japan": {
+      "notes": "Kontak security.txt untuk Six Apart Japan dan Movable Type. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "jp-smarthr": {
+      "notes": "Kontak pelaporan security.txt dengan halaman penghargaan. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "jp-softbank-csirt-vulnerability-reporting": {
+      "notes": "SoftBank CSIRT menerima laporan kerentanan situs dan layanan SoftBank melalui email. Alamatnya disamarkan dengan JavaScript di halaman; hasil dekodenya adalah GRP-PSIRT@g.softbank.co.jp, sama dengan ID pengguna kunci PGP yang diterbitkan di sana. Halaman menyatakan belum ada program bug bounty atau hadiah dan tidak memuat pernyataan perlindungan hukum (safe harbor).",
+      "reward_details": "SoftBank menyatakan belum menjalankan program bug bounty atau hadiah."
+    },
+    "jp-suwa-city-csirt-nagano-prefecture": {
+      "notes": "PoC kota yang dijalankan Suwa City CSIRT (Divisi Perencanaan dan Kebijakan, Seksi Promosi Cerdas). Email info2@city.suwa.lg.jp atau formulir kontak kota; telepon 0266-52-4141 (ext. 360/361), hari kerja 8:30-17:15 dengan penerimaan malam/hari libur. Menerima laporan gangguan sistem, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    },
+    "jp-takeo-city-csirt-saga-prefecture": {
+      "notes": "PoC kota yang dijalankan Takeo City CSIRT (Divisi Kebijakan Digital, Seksi Sistem Informasi). Email digital@city.takeo.lg.jp, telepon 0954-27-7107, hari kerja 8:30-17:15. Menerima laporan gangguan, serangan siber, kebocoran data, dan sejenisnya. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    },
+    "jp-takikawa-city-poc": {
+      "notes": "PoC yang dijalankan oleh CSIRT Pemerintah Kota Takikawa; kontak melalui telepon atau formulir pertanyaan."
+    },
+    "jp-the-pok-mon-company": {
+      "notes": "Perusahaan Jepang pengelola waralaba Pokémon dengan program pengungkapan kerentanan."
+    },
+    "jp-tokushima-prefecture-csirt": {
+      "notes": "kanal PoC resmi; temuan pasif saja"
+    },
+    "jp-tokyo-kyosai": {
+      "notes": "temuan pasif saja"
+    },
+    "jp-tokyo-metropolitan-university-csirt": {
+      "notes": "Halaman ini mencantumkan telepon dan email CSIRT untuk melaporkan insiden keamanan informasi. Tidak ada VDP atau otorisasi pengujian yang dipublikasikan, dan baik saluran maupun manualnya terbatas untuk komunitas universitas.",
+      "restriction": "Kontak CSIRT secara eksplisit ditujukan untuk dosen/staf dan mahasiswa (\"東京都立大学CSIRT窓口（教職員、学生用）\"), dan manual insiden terbatas untuk anggota universitas (\"本学関係者限定\")."
+    },
+    "jp-tottori-prefecture-csirt": {
+      "notes": "kanal PoC resmi"
+    },
+    "jp-toyonaka-city-csirt": {
+      "notes": "terakhir diperbarui Apr 2023"
+    },
+    "jp-traffic-news": {
+      "notes": "Hanya kontak pelaporan melalui formulir operator yang disebut di security.txt, yang kedaluwarsa pada 2026-06-30. Pencatatan ini tidak memberi izin pengujian."
+    },
+    "jp-university-of-tokyo-utokyo-cert": {
+      "notes": "UTokyo-CERT menangani insiden keamanan yang melibatkan sistem informasi universitas. Halaman kontaknya memuat bagian khusus untuk pihak di luar universitas dan mencantumkan office@cert.u-tokyo.ac.jp (ditulis dengan spasi di halaman untuk mencegah spam). Pelapor dapat meminta datanya tidak diteruskan ke departemen penanganan."
+    },
+    "jp-urasoe-city-poc": {
+      "notes": "PoC yang dioperasikan oleh CSIRT Pemerintah Kota Urasoe untuk informasi insiden pada sistem kota; kontak melalui email atau telepon pada hari kerja."
+    },
+    "jp-wovn": {
+      "notes": "Halaman keamanan menjelaskan cara melaporkan kerentanan yang ditemukan pada layanan WOVN. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "jp-yatsushiro-city-poc": {
+      "notes": "PoC di Divisi Promosi Digital Pemerintah Kota Yatsushiro; formulir khusus menerima laporan 24 jam, dukungan telepon pada hari kerja."
+    },
+    "jp-yokosuka-city-poc": {
+      "notes": "PoC yang dioperasikan oleh CSIRT Pemerintah Kota Yokosuka untuk informasi insiden pada sistem kota; kontak melalui telepon atau formulir pertanyaan."
+    }
+  },
+  "_hashes": {
+    "jp-atsugi-city-poc": {
+      "notes": "515b2830"
+    },
+    "jp-ayase-city-poc": {
+      "notes": "a2b8b89d"
+    },
+    "jp-choshi-city-poc": {
+      "notes": "a563db1d"
+    },
+    "jp-fujimi-city-poc": {
+      "notes": "0f455966"
+    },
+    "jp-fukagawa-city-poc": {
+      "notes": "62852c1e"
+    },
+    "jp-funabashi-city-poc": {
+      "notes": "36da76aa"
+    },
+    "jp-g123": {
+      "notes": "489c2e9a"
+    },
+    "jp-gmo-internet-group": {
+      "notes": "32977589"
+    },
+    "jp-gmo-pepabo": {
+      "notes": "7c5464c0",
+      "reward_details": "838e057b"
+    },
+    "jp-hachinohe-city-poc": {
+      "notes": "af64581c"
+    },
+    "jp-hakusan-city-poc": {
+      "notes": "d3e70fb2"
+    },
+    "jp-higashihiroshima-city-poc": {
+      "notes": "69803de7"
+    },
+    "jp-hiratsuka-city-poc": {
+      "notes": "7e25bbfb"
+    },
+    "jp-hiroshima-kouiki-rengo": {
+      "notes": "260ca830"
+    },
+    "jp-hulu": {
+      "notes": "4ebbdbd4"
+    },
+    "jp-ichinoseki-city-poc": {
+      "notes": "7f3bc5fa"
+    },
+    "jp-japan-ipa-jpcert-cc-early-warning-partnership": {
+      "notes": "af118c57",
+      "restriction": "4f755b0a"
+    },
+    "jp-jpcert-cc-vulnerability-coordination": {
+      "notes": "bce75266"
+    },
+    "jp-kadoma-city-csirt": {
+      "notes": "26b83b4a"
+    },
+    "jp-kagoshima-city-csirt": {
+      "notes": "bbd523a6"
+    },
+    "jp-kagoshima-prefecture-csirt": {
+      "notes": "9a0ee0f4"
+    },
+    "jp-kakogawa-city-poc": {
+      "notes": "8bcb0dde"
+    },
+    "jp-kasaoka-city-poc": {
+      "notes": "a86350fe"
+    },
+    "jp-kashiwa-city": {
+      "notes": "cfabc8f2"
+    },
+    "jp-keio-csirt": {
+      "notes": "d31083e6"
+    },
+    "jp-kitami-city-poc": {
+      "notes": "8e3f6fa2"
+    },
+    "jp-kofu-city-poc": {
+      "notes": "5b4f4d69"
+    },
+    "jp-kuruma-news": {
+      "notes": "39a0a6cb"
+    },
+    "jp-kyoto-university-iimc-security-txt": {
+      "notes": "5e471be3"
+    },
+    "jp-locondo": {
+      "notes": "e07fc675",
+      "reward_details": "ce286836"
+    },
+    "jp-ly-corporation": {
+      "notes": "4eb21c2d",
+      "reward_details": "c5f285d0"
+    },
+    "jp-memuro-town-poc": {
+      "notes": "2ce18d22"
+    },
+    "jp-mercari-vulnerability-disclosure": {
+      "notes": "c80d31ea",
+      "reward_details": "6e468477"
+    },
+    "jp-mitsubishi-electric": {
+      "notes": "d6ac89b5"
+    },
+    "jp-mobara-city-poc": {
+      "notes": "c270e03b"
+    },
+    "jp-morimachi-town-poc": {
+      "notes": "6dbb5c7f"
+    },
+    "jp-nagano-city-poc": {
+      "notes": "7d1cee55"
+    },
+    "jp-naganuma-town-poc": {
+      "notes": "2e0ae1b3"
+    },
+    "jp-nagareyama-city-csirt-chiba-prefecture": {
+      "notes": "1eb1f6d9"
+    },
+    "jp-nagasaki-prefecture-csirt": {
+      "notes": "48a82e4a"
+    },
+    "jp-nagoya-city-poc": {
+      "notes": "12a3cf79"
+    },
+    "jp-obihiro-city-poc": {
+      "notes": "8e160d94"
+    },
+    "jp-osaka-university-information-security-contact": {
+      "notes": "975d7522"
+    },
+    "jp-oshu-city-poc": {
+      "notes": "e47c598f"
+    },
+    "jp-panasonic": {
+      "notes": "c35ccab8"
+    },
+    "jp-saitama-prefecture-csirt": {
+      "notes": "bbd523a6"
+    },
+    "jp-sakura-internet": {
+      "notes": "475e13f1"
+    },
+    "jp-shinshinotsu-village-poc": {
+      "notes": "2ff0d84b"
+    },
+    "jp-shirakawa-city-poc": {
+      "notes": "aa7a02dd"
+    },
+    "jp-six-apart-japan": {
+      "notes": "9c8a6181"
+    },
+    "jp-smarthr": {
+      "notes": "fe3234bb"
+    },
+    "jp-softbank-csirt-vulnerability-reporting": {
+      "notes": "c706234c",
+      "reward_details": "f8cf056a"
+    },
+    "jp-suwa-city-csirt-nagano-prefecture": {
+      "notes": "23ae4f9d"
+    },
+    "jp-takeo-city-csirt-saga-prefecture": {
+      "notes": "38f9caa8"
+    },
+    "jp-takikawa-city-poc": {
+      "notes": "58609a1e"
+    },
+    "jp-the-pok-mon-company": {
+      "notes": "39d54050"
+    },
+    "jp-tokushima-prefecture-csirt": {
+      "notes": "042c9713"
+    },
+    "jp-tokyo-kyosai": {
+      "notes": "26e0ffeb"
+    },
+    "jp-tokyo-metropolitan-university-csirt": {
+      "notes": "99f7bc62",
+      "restriction": "8693aec2"
+    },
+    "jp-tottori-prefecture-csirt": {
+      "notes": "0687f962"
+    },
+    "jp-toyonaka-city-csirt": {
+      "notes": "fd6a2971"
+    },
+    "jp-traffic-news": {
+      "notes": "0d442f5a"
+    },
+    "jp-university-of-tokyo-utokyo-cert": {
+      "notes": "70f08905"
+    },
+    "jp-urasoe-city-poc": {
+      "notes": "f717dd89"
+    },
+    "jp-wovn": {
+      "notes": "863761f7"
+    },
+    "jp-yatsushiro-city-poc": {
+      "notes": "101615b6"
+    },
+    "jp-yokosuka-city-poc": {
+      "notes": "b9489c49"
+    }
+  }
+}

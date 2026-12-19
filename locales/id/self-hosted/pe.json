@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "PE"
+  },
+  "entries": {
+    "pe-axus-advisory-group": {
+      "notes": "Konsultan keamanan siber Peru di Miraflores, Lima, yang mengoperasikan CyberSOC CSIRT. Menyediakan formulir pelaporan insiden publik dan kotak surat CSIRT 24x7, soc@axus.tech, dengan kunci PGP (KeyID 0x0ab2485b) dan menerima surel terenkripsi di support@axus.tech. Tidak ada otorisasi pengujian atau hadiah yang dinyatakan di halaman resmi."
+    },
+    "pe-cnsd": {
+      "notes": "Kanal koordinasi Pusat Keamanan Digital Nasional; kontak pelaporan kerentanan; koordinasi keamanan operasional."
+    },
+    "pe-elot-lotobola": {
+      "notes": "Kontak keamanan layanan lotre dan digital; kanal pelaporan kerentanan; penanganan keamanan operasional."
+    },
+    "pe-koana": {
+      "notes": "minta kredit tertulis; janji non-litigasi iktikad baik; security@koana.fit"
+    },
+    "pe-la-tinka": {
+      "notes": "Operator lotere dan taruhan olahraga Peru (La Tinka S.A.). Kebijakan pengungkapan bertanggung jawabnya mengikuti panduan World Lottery Association dan meminta peneliti mengirim temuan ke seguridadincidencias@latinka.com.pe. Halaman memperingatkan bahwa menyalahgunakan kerentanan atau memberi tahu pihak ketiga dapat berujung tindakan hukum; tidak ada otorisasi pengujian. Namun dijamin tidak akan ada upaya mengidentifikasi pelapor anonim yang tidak mengeksploitasi kerentanan dan tidak mengungkapkannya ke pihak ketiga. Pengakuan bersifat diskresioner."
+    },
+    "pe-lotowow": {
+      "notes": "Lotere daring Peru yang dijalankan MOHIO LATAM S.A.C. di Lima. Kebijakannya yang disahkan (v1.1, 3 Sep 2026) menerima laporan kerentanan lewat surel tetapi secara tegas tidak mengizinkan pengujian aktif tanpa izin tertulis sebelumnya. Laporan dikirim ke administration@fichadorada.com, kanal yang dioperasikan penyedia teknologi FICHA DORADA EAS di Ciudad del Este, Paraguay. Tidak ada program hadiah; pengakuan bersifat diskresioner.",
+      "reward_details": "Tidak ada hak otomatis atas hadiah ekonomi, hadiah, atau kompensasi; pengakuan bersifat diskresioner.",
+      "restriction": "Pengujian aktif memerlukan otorisasi sebelumnya yang tegas, spesifik, dan terdokumentasi dari LOTOWOW.COM."
+    },
+    "pe-piloto": {
+      "notes": "Hall of Fame; respons <72 jam dijanjikan, tetapi safe harbor dan kanal persis belum terkonfirmasi tertulis; permission-first: konfirmasi keduanya sebelum pengujian aktif; data klinis, PoC minimal saja"
+    },
+    "pe-verisure": {
+      "notes": "Halaman Peru dari kebijakan pengungkapan bertanggung jawab Verisure untuk produk dan sistem alarmnya. Laporan dikirim melalui formulir; Verisure menjanjikan tidak menempuh jalur hukum bagi pelapor beritikad baik dan menyatakan akan mengonfirmasi laporan dalam 30 hari serta memberi pembaruan dua mingguan. Tidak ada hadiah ekonomi.",
+      "reward_details": "Verisure tidak menawarkan hadiah ekonomi untuk pengungkapan kerentanan keamanan."
+    }
+  },
+  "_hashes": {
+    "pe-axus-advisory-group": {
+      "notes": "e47dd28b"
+    },
+    "pe-cnsd": {
+      "notes": "8fea91bf"
+    },
+    "pe-elot-lotobola": {
+      "notes": "07b2749f"
+    },
+    "pe-koana": {
+      "notes": "2384f7a6"
+    },
+    "pe-la-tinka": {
+      "notes": "ee4ae855"
+    },
+    "pe-lotowow": {
+      "notes": "43bed4fa",
+      "reward_details": "dcc69b25",
+      "restriction": "9c536945"
+    },
+    "pe-piloto": {
+      "notes": "e1705a35"
+    },
+    "pe-verisure": {
+      "notes": "dfbc480c",
+      "reward_details": "e2b4e6b7"
+    }
+  }
+}

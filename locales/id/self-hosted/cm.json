@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CM"
+  },
+  "entries": {
+    "cm-cirt-cm-antic": {
+      "notes": "tanpa pengakuan yang dijanjikan; 24/7, alerts@cirt.cm; juga melakukan forensik digital; temuan pasif saja; halaman pelaporan insiden perlu diverifikasi langsung di browser; kanal temuan pasif"
+    },
+    "cm-grace-technologie": {
+      "notes": "Perusahaan teknologi di Kamerun. Halaman keamanannya menjelaskan program pengungkapan bertanggung jawab dengan laporan dikirim ke security@gracetechnologie.com. Tidak ada rincian kebijakan divulgasi, nominal imbalan, atau pernyataan safe harbor yang dipublikasikan.",
+      "restriction": "Program pengungkapan bertanggung jawab disebut terbuka hanya bagi peneliti keamanan terakreditasi."
+    },
+    "cm-otopcy": {
+      "notes": "terima kasih untuk pelapor beritikad baik; ack 2 hari kerja; konfirmasi email pasti secara live (ter-mask Cloudflare); kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "cm-cirt-cm-antic": {
+      "notes": "d15bac3b"
+    },
+    "cm-grace-technologie": {
+      "notes": "ea509343",
+      "restriction": "7695c9e6"
+    },
+    "cm-otopcy": {
+      "notes": "2ba9738b"
+    }
+  }
+}

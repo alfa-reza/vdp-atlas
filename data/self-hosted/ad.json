@@ -24,10 +24,7 @@
       "thanks"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "BlackDogs does not operate a bug bounty programme and does not offer monetary rewards; credit is offered with the researcher's permission.",
-      "id": "BlackDogs tidak menjalankan program bug bounty dan tidak menawarkan imbalan uang; kredit diberikan dengan izin peneliti."
-    },
+    "reward_details": "BlackDogs does not operate a bug bounty programme and does not offer monetary rewards; credit is offered with the researcher's permission.",
     "languages": [
       "EN",
       "ES",
@@ -36,10 +33,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Private CSIRT operated by BlackDogs Security Andorra, S.L. in Andorra la Vella, sister team of BlackDogs CSIRT in Barcelona. Publishes an RFC 2350 team description and a CVD policy with explicit safe harbor. Not the national CSIRT-AD; the documents mention coordination with CSIRT-AD for Andorran entities. No bounty; credit offered.",
-      "id": "CSIRT swasta yang dijalankan BlackDogs Security Andorra, S.L. di Andorra la Vella, tim saudara BlackDogs CSIRT di Barcelona. Menerbitkan deskripsi tim RFC 2350 dan kebijakan CVD dengan safe harbor eksplisit. Bukan CSIRT-AD nasional; dokumen menyebutkan koordinasi dengan CSIRT-AD untuk entitas Andorra. Tidak ada bounty; kredit tersedia."
-    },
+    "notes": "Private CSIRT operated by BlackDogs Security Andorra, S.L. in Andorra la Vella, sister team of BlackDogs CSIRT in Barcelona. Publishes an RFC 2350 team description and a CVD policy with explicit safe harbor. Not the national CSIRT-AD; the documents mention coordination with CSIRT-AD for Andorran entities. No bounty; credit offered.",
     "program_type": "active"
   },
   {
@@ -73,14 +67,10 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "constituency is entities based in Andorra and persons in Andorra",
-      "id": "konstituensinya entitas yang berbasis di Andorra dan orang di Andorra"
+      "description": "constituency is entities based in Andorra and persons in Andorra"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Accredited national CSIRT (TF-CSIRT since 2023); csirt.anc@govern.ad; entry URL is a third-party TF-CSIRT directory (official ANC-AD site not found); passive-findings channel",
-      "id": "csirt.anc@govern.ad; URL resmi adalah entri direktori TF-CSIRT (situs resmi CSIRT-AD tidak ditemukan); kanal temuan pasif"
-    }
+    "notes": "Accredited national CSIRT (TF-CSIRT since 2023); csirt.anc@govern.ad; entry URL is a third-party TF-CSIRT directory (official ANC-AD site not found); passive-findings channel"
   }
 ]

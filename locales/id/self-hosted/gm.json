@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "GM"
+  },
+  "entries": {
+    "gm-gmcsirt": {
+      "notes": "tanpa pengakuan yang dijanjikan; kanal koordinasi CVD nasional, anggota FIRST sejak Nov 2026; halaman pelaporan kerentanan perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "gm-gmcsirt": {
+      "notes": "0b4fd9ca"
+    }
+  }
+}

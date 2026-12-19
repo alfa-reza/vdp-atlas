@@ -31,15 +31,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "report form requires Icelandic eID",
-      "id": "formulir laporan membutuhkan eID Islandia"
+      "description": "report form requires Icelandic eID"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "is is the fallback). Incident channel for telecom operators + ministries; no CVD policy or safe harbor; passive-findings channel",
-      "id": "is membutuhkan eID Islandia; cert@cert.is adalah satu-satunya jalur cadangan, tanpa pengakuan yang dijanjikan; konstituensi operator telekomunikasi + kementerian; kanal temuan pasif"
-    }
+    "notes": "is is the fallback). Incident channel for telecom operators + ministries; no CVD policy or safe harbor; passive-findings channel"
   },
   {
     "id": "is-defend-iceland-hackpod-vdp",
@@ -73,10 +69,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "per-program recognition; free VDP tier with published security policy + safe harbor template for participating Icelandic SMEs/government bodies; enumerate the program list and foreign eligibility in the portal before touching any target; avoid participating banks at first; project funding ended 21 Oct 2026; check continuation",
-      "id": "pengakuan per program; tier VDP gratis dengan kebijakan keamanan + templat safe harbor terpublikasi untuk SME/badan pemerintah Islandia peserta; enumerasi daftar program dan kelayakan asing di portal sebelum menyentuh target apa pun; hindari bank peserta pada awal; pendanaan proyek berakhir 21 Okt 2026; cek kelanjutan"
-    }
+    "notes": "per-program recognition; free VDP tier with published security policy + safe harbor template for participating Icelandic SMEs/government bodies; enumerate the program list and foreign eligibility in the portal before touching any target; avoid participating banks at first; project funding ended 21 Oct 2026; check continuation"
   },
   {
     "id": "is-eve-online",
@@ -110,10 +103,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Icelandic game studio CCP Games publishes a responsible disclosure policy for EVE Online.",
-      "id": "Studio game asal Islandia, CCP Games, menerbitkan kebijakan pengungkapan bertanggung jawab untuk EVE Online."
-    }
+    "notes": "Icelandic game studio CCP Games publishes a responsible disclosure policy for EVE Online."
   },
   {
     "id": "is-islandsbanki",
@@ -148,10 +138,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Íslandsbanki publishes an RFC 9116 security.txt with a direct SecOps mailbox (secops@islandsbanki.is), a public thanks page listing responsible disclosures, and Icelandic/English language preferences. Its BugBounty field points to the Defend Iceland platform; no own policy page with safe-harbor terms was found.",
-      "id": "Íslandsbanki menerbitkan security.txt sesuai RFC 9116 dengan kotak surel SecOps langsung (secops@islandsbanki.is), halaman ucapan terima kasih publik yang mencantumkan pengungkapan bertanggung jawab, serta preferensi bahasa Islandia/Inggris. Kolom BugBounty mengarah ke platform Defend Iceland; tidak ditemukan halaman kebijakan sendiri dengan ketentuan safe harbor."
-    },
+    "notes": "Íslandsbanki publishes an RFC 9116 security.txt with a direct SecOps mailbox (secops@islandsbanki.is), a public thanks page listing responsible disclosures, and Icelandic/English language preferences. Its BugBounty field points to the Defend Iceland platform; no own policy page with safe-harbor terms was found.",
     "program_type": "passive"
   },
   {
@@ -186,9 +173,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); isnic@isnic.is; passive/minimal findings only, coordinate the timeline first",
-      "id": "kredit publik di situs web + media sosial, eksplisit tanpa kompensasi uang; kebijakan sangat ringkas pola RFPolicy 2.0 (beri tahu, beri waktu, koordinasikan linimasa); isnic@isnic.is; temuan pasif/minimal saja, koordinasikan linimasa dulu"
-    }
+    "notes": "public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); isnic@isnic.is; passive/minimal findings only, coordinate the timeline first"
   }
 ]

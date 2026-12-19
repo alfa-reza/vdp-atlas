@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Compliance page invites responsible disclosure to security@dreamon.mn; acknowledges within one business day and aims to triage within five. No safe-harbor pledge.",
-      "id": "Halaman kepatuhan mengundang pengungkapan bertanggung jawab ke security@dreamon.mn; konfirmasi dalam satu hari kerja dan triase dalam lima hari. Tidak ada janji safe harbor."
-    }
+    "notes": "Compliance page invites responsible disclosure to security@dreamon.mn; acknowledges within one business day and aims to triage within five. No safe-harbor pledge."
   },
   {
     "id": "mn-mncert-cc-mongolia",
@@ -70,10 +67,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; non-government community CERT (APCERT/FIRST operational member), phishing monitoring and threat statistics; coordination channel, not a VDP; passive-findings channel. Mongolia has three CERTs: the National CSIRT (ncsirt.gov.mn), this NGO MNCERT/CC, and a Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, est. 2023 under the Ministry of Digital Development) listed separately under Mongolia",
-      "id": "tanpa pengakuan yang dijanjikan; CERT komunitas non-pemerintah (anggota operasional APCERT/FIRST), pemantauan phishing dan statistik ancaman; kanal koordinasi, bukan VDP; kanal temuan pasif. Mongolia punya tiga CERT: National CSIRT (ncsirt.gov.mn), MNCERT/CC NGO ini, dan Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, berdiri 2023 di bawah Kementerian Pengembangan Digital) yang tercantum terpisah di halaman Mongolia"
-    }
+    "notes": "no recognition promised; non-government community CERT (APCERT/FIRST operational member), phishing monitoring and threat statistics; coordination channel, not a VDP; passive-findings channel. Mongolia has three CERTs: the National CSIRT (ncsirt.gov.mn), this NGO MNCERT/CC, and a Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, est. 2023 under the Ministry of Digital Development) listed separately under Mongolia"
   },
   {
     "id": "mn-national-csirt-of-mongolia-mongolia",
@@ -108,10 +102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; contact@ncsirt.gov.mn; covers government sites incl. Ulaanbaatar city; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; contact@ncsirt.gov.mn; mencakup situs pemerintah termasuk Kota Ulaanbaatar; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; contact@ncsirt.gov.mn; covers government sites incl. Ulaanbaatar city; passive-findings channel"
   },
   {
     "id": "mn-public-csirt-of-mongolia-pubcert-incident-vulnerability-reporting",
@@ -146,9 +137,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "RFC 2350 §4.1 lists vulnerability reports among handled incidents. Contacts: contact@pubcert.mn, hotline 113, online form https://www.113.mn/report/. No public VDP terms, no safe harbor, no HoF, no reward. Constituency includes critical infrastructure, private organizations and citizens. Foreign-researcher eligibility is not stated.",
-      "id": "RFC 2350 §4.1 mencantumkan laporan kerentanan sebagai salah satu insiden yang ditangani. Kontak: contact@pubcert.mn, hotline 113, formulir daring https://www.113.mn/report/. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau hadiah. Konstituen mencakup infrastruktur kritis, organisasi swasta, dan warga. Kelayakan peneliti asing tidak dinyatakan."
-    }
+    "notes": "RFC 2350 §4.1 lists vulnerability reports among handled incidents. Contacts: contact@pubcert.mn, hotline 113, online form https://www.113.mn/report/. No public VDP terms, no safe harbor, no HoF, no reward. Constituency includes critical infrastructure, private organizations and citizens. Foreign-researcher eligibility is not stated."
   }
 ]

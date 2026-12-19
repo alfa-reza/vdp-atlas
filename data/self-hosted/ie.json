@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting.",
-      "id": "Kontak CVD National Cyber Security Centre; laporan ditangani via email / kontak keamanan; kerangka pengungkapan terkoordinasi; panduan operasional pelaporan kerentanan."
-    }
+    "notes": "National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting."
   },
   {
     "id": "ie-irish-centre-for-high-end-computing-ichec",
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "responsible-disclosure@ichec.ie. Explicitly \"not an invitation to actively scan our network\"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired.",
-      "id": "responsible-disclosure@ichec.ie. Secara eksplisit \"not an invitation to actively scan our network\"; tanpa pengujian keamanan fisik, pihak ketiga, social engineering, DoS, malware atau spam. Target respons 1 dan 5 hari kerja; laporan dijaga anonim dan data pribadi tidak diteruskan tanpa izin. Pelapor boleh disebutkan di laporan kelemahan jika mau."
-    }
+    "notes": "responsible-disclosure@ichec.ie. Explicitly \"not an invitation to actively scan our network\"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired."
   },
   {
     "id": "ie-syott",
@@ -100,20 +94,14 @@
       "thanks"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No paid bug bounty programme is currently offered; public credit is offered instead.",
-      "id": "Saat ini tidak ada program bug bounty berbayar; sebagai gantinya ditawarkan kredit publik."
-    },
+    "reward_details": "No paid bug bounty programme is currently offered; public credit is offered instead.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Irish company with a vulnerability disclosure policy inviting good-faith research within scope and an explicit safe harbour.",
-      "id": "Perusahaan Irlandia dengan kebijakan pengungkapan kerentanan yang mengundang riset good faith dalam scope dan safe harbour eksplisit."
-    }
+    "notes": "Irish company with a vulnerability disclosure policy inviting good-faith research within scope and an explicit safe harbour."
   },
   {
     "id": "ie-tophost",
@@ -147,9 +135,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; the linked responsible disclosure policy text could not be read, so no testing authorization is claimed.",
-      "id": "Kontak pelaporan saja; teks policy responsible disclosure yang ditautkan tidak terbaca, jadi tidak ada izin pengujian yang diklaim."
-    }
+    "notes": "Reporting contact only; the linked responsible disclosure policy text could not be read, so no testing authorization is claimed."
   }
 ]

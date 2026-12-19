@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MG"
+  },
+  "entries": {
+    "mg-cirt-mg": {
+      "notes": "profil RFC 2350 (v1.0, Mar 2026) mencantumkan layanan proaktif koordinasi disclosure kerentanan antara peneliti keamanan dan penerbit/operator; lapor via https://www.cirt.mg/signaler atau incident@cirt.mg; konstituensi institusi/operator/warga Madagaskar, tanpa batasan kewarganegaraan eksplisit bagi peneliti"
+    }
+  },
+  "_hashes": {
+    "mg-cirt-mg": {
+      "notes": "9c42d42f"
+    }
+  }
+}

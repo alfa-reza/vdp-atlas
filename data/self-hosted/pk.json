@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Explicitly not a bug bounty; no rewards or compensation. First researcher to report a confirmed vulnerability is named in the Hall of Fame unless anonymous. Pledge not to initiate legal action for good-faith adherence to the policy. Reports by email (see the live page for the contact address); PGP key available. 90-day confidentiality commitment.",
-      "id": "Secara eksplisit bukan bug bounty; tanpa hadiah atau kompensasi. Peneliti pertama yang melaporkan kerentanan terkonfirmasi dicantumkan di Hall of Fame kecuali anonim. Janji tidak menempuh tindakan hukum bagi kepatuhan beriktikad baik. Laporan melalui email (lihat halaman resmi untuk alamat kontak); tersedia kunci PGP. Komitmen kerahasiaan 90 hari."
-    }
+    "notes": "Explicitly not a bug bounty; no rewards or compensation. First researcher to report a confirmed vulnerability is named in the Hall of Fame unless anonymous. Pledge not to initiate legal action for good-faith adherence to the policy. Reports by email (see the live page for the contact address); PGP key available. 90-day confidentiality commitment."
   },
   {
     "id": "pk-meri-pharmacy-vdp",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope limited to meripharmacy.pk web properties; DoS, social engineering and physical testing are not authorised. No bounty is offered.",
-      "id": "Cakupan terbatas pada properti web meripharmacy.pk; DoS, rekayasa sosial, dan pengujian fisik tidak diizinkan. Tidak ada bounty."
-    }
+    "notes": "Scope limited to meripharmacy.pk web properties; DoS, social engineering and physical testing are not authorised. No bounty is offered."
   },
   {
     "id": "pk-nayapay-responsible-disclosure",
@@ -105,10 +99,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "NayaPay is a State Bank of Pakistan-licensed electronic money institution. Its responsible disclosure program covers all *.nayapay.com subdomains plus the Android and iOS apps; reports go to security@nayapay.com (PGP supported). The policy sets confidentiality and testing rules but contains no safe-harbor statement and no monetary reward; researchers are credited in a hall of fame.",
-      "id": "NayaPay adalah lembaga uang elektronik berlisensi State Bank of Pakistan. Program pengungkapan bertanggung jawabnya mencakup seluruh subdomain *.nayapay.com serta aplikasi Android dan iOS; laporan dikirim ke security@nayapay.com (mendukung PGP). Kebijakannya memuat aturan kerahasiaan dan pengujian, tetapi tidak mencantumkan pernyataan safe harbor maupun imbalan uang; peneliti dicantumkan di hall of fame."
-    },
+    "notes": "NayaPay is a State Bank of Pakistan-licensed electronic money institution. Its responsible disclosure program covers all *.nayapay.com subdomains plus the Android and iOS apps; reports go to security@nayapay.com (PGP supported). The policy sets confidentiality and testing rules but contains no safe-harbor statement and no monetary reward; researchers are credited in a hall of fame.",
     "program_type": "active"
   },
   {
@@ -144,10 +135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No recognition promised; security.txt contact admin@nccia.gov.pk; government cyber agency; passive findings only, never actively test; passive-findings channel.",
-      "id": "Tanpa pengakuan yang dijanjikan; kontak security.txt admin@nccia.gov.pk; lembaga siber pemerintah; temuan pasif saja, jangan pernah menguji aktif; kanal temuan pasif."
-    }
+    "notes": "No recognition promised; security.txt contact admin@nccia.gov.pk; government cyber agency; passive findings only, never actively test; passive-findings channel."
   },
   {
     "id": "pk-ots-pakistan",
@@ -183,10 +171,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Public acknowledgment + letter of appreciation + future Hall of Fame; explicit safe harbor stated in policy; ack ≤5 workdays; info@otspk.com; stay strictly in scope.",
-      "id": "Pengakuan publik + surat apresiasi + Hall of Fame mendatang; safe harbor eksplisit tertulis di kebijakan; konfirmasi ≤5 hari kerja; info@otspk.com; patuhi cakupan secara ketat."
-    }
+    "notes": "Public acknowledgment + letter of appreciation + future Hall of Fame; explicit safe harbor stated in policy; ack ≤5 workdays; info@otspk.com; stay strictly in scope."
   },
   {
     "id": "pk-pak-llm-coder",
@@ -220,10 +205,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security Hall of Fame; request written permission before active testing; AI coding platform (WASM sandbox surface); security@pak-llm.com.",
-      "id": "Security Hall of Fame; minta izin tertulis sebelum pengujian aktif; platform AI coding (permukaan sandbox WASM); security@pak-llm.com."
-    }
+    "notes": "Security Hall of Fame; request written permission before active testing; AI coding platform (WASM sandbox surface); security@pak-llm.com."
   },
   {
     "id": "pk-pakistan-pkcert-cyber-patriot-vdp",
@@ -258,10 +240,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CERT VDP initiative; structured reporting channel; operational vulnerability handling framework.",
-      "id": "Inisiatif VDP CERT nasional; kanal pelaporan terstruktur; kerangka penanganan kerentanan operasional."
-    }
+    "notes": "National CERT VDP initiative; structured reporting channel; operational vulnerability handling framework."
   },
   {
     "id": "pk-pta-ntcert",
@@ -295,10 +274,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Sectoral CERT run by the Pakistan Telecommunication Authority for the telecom sector. Incidents can be reported by email to cert@pta.gov.pk or by phone; no vulnerability disclosure policy, safe harbor, or rewards are published.",
-      "id": "CERT sektoral yang dijalankan Pakistan Telecommunication Authority untuk sektor telekomunikasi. Insiden dapat dilaporkan melalui email cert@pta.gov.pk atau telepon; tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau imbalan yang dipublikasikan."
-    },
+    "notes": "Sectoral CERT run by the Pakistan Telecommunication Authority for the telecom sector. Incidents can be reported by email to cert@pta.gov.pk or by phone; no vulnerability disclosure policy, safe harbor, or rewards are published.",
     "program_type": "passive"
   },
   {
@@ -327,20 +303,14 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Rs. 1,000 to Rs. 30,000 per security bug; amount not fixed in advance.",
-      "id": "Rs. 1.000 hingga Rs. 30.000 per bug keamanan; jumlahnya tidak ditetapkan di muka."
-    },
+    "reward_details": "Rs. 1,000 to Rs. 30,000 per security bug; amount not fixed in advance.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Page states the public prosecutor's office, not ROZEE.PK, decides on prosecution, so the no-action promise is limited.",
-      "id": "Halaman menyatakan kantor jaksa penuntut umum, bukan ROZEE.PK, yang memutuskan penuntutan, sehingga janji tidak menempuh hukum bersifat terbatas."
-    }
+    "notes": "Page states the public prosecutor's office, not ROZEE.PK, decides on prosecution, so the no-action promise is limited."
   },
   {
     "id": "pk-scatter-instruments",
@@ -374,9 +344,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security Researcher Hall of Fame; ack 2-3 workdays; explicitly no money bounty; small Sialkot instrument exporter, very low competition; contact@scatterinstruments.com.",
-      "id": "Security Researcher Hall of Fame; konfirmasi 2-3 hari kerja; eksplisit tanpa bounty uang; eksportir instrumen kecil Sialkot, kompetisi sangat rendah; contact@scatterinstruments.com."
-    }
+    "notes": "Security Researcher Hall of Fame; ack 2-3 workdays; explicitly no money bounty; small Sialkot instrument exporter, very low competition; contact@scatterinstruments.com."
   }
 ]

@@ -5,12 +5,11 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["country_code", "slug", "name_en", "name_id"],
+    "required": ["country_code", "slug", "name"],
     "properties": {
       "country_code": { "type": "string", "pattern": "^([A-Z]{2}|GLOBAL)$" },
       "slug": { "type": "string", "minLength": 1 },
-      "name_en": { "type": "string", "minLength": 1 },
-      "name_id": { "type": "string", "minLength": 1 }
+      "name": { "type": "string", "minLength": 1 }
     }
   }
 }

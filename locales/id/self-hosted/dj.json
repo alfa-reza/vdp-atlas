@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "DJ"
+  },
+  "entries": {
+    "dj-dj-cert-incident-declaration": {
+      "notes": "Government CERT of Djibouti under the National Cybersecurity Authority, Presidency. Encourages public bodies and critical infrastructure to declare incidents immediately (malware, phishing, DoS/DDoS, unauthorised access, data disclosure, ransomware). Phone +253 21 44 44 00. No VDP policy, scope, recognition or safe harbor is published; foreign-researcher eligibility is not stated."
+    }
+  },
+  "_hashes": {
+    "dj-dj-cert-incident-declaration": {
+      "notes": "9087a6b4"
+    }
+  }
+}

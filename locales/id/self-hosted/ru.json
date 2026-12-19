@@ -1,0 +1,211 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "RU"
+  },
+  "entries": {
+    "ru-1c-bitrix": {
+      "notes": "Perusahaan perangkat lunak bisnis Rusia. security.txt-nya mencantumkan bugbounty@bitrix.ru. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ru-1sept": {
+      "notes": "Penerbit pendidikan Rusia. security.txt-nya mencantumkan webmaster@1sept.ru dan kedaluwarsa pada 2025-12-31, sementara situsnya tetap aktif. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ru-b17": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-baltika": {
+      "notes": "Perusahaan bir Rusia. security.txt-nya mencantumkan itsecurity@baltika.com. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ru-beeline": {
+      "notes": "Operator seluler dan internet Rusia. security.txt-nya mencantumkan securitytxt@beeline.ru. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ru-cian": {
+      "notes": "Marketplace properti Rusia. security.txt-nya menyatakan masalah keamanan yang memengaruhi Cian dapat dilaporkan ke security@cian.ru, dalam bahasa Inggris atau Rusia. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ru-cloud-ru": {
+      "notes": "Penyedia cloud Rusia. security.txt-nya mencantumkan security@cloud.ru sebagai alamat keamanan dan mengarahkan program bug bounty-nya ke platform eksternal; entri ini hanya mencatat kontak pelaporan milik perusahaan sendiri. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ru-discours": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-dr-web": {
+      "notes": "Perusahaan antivirus Rusia Doctor Web. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-drevo": {
+      "notes": "Proyek ensiklopedia Ortodoks Rusia. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-drive2": {
+      "notes": "Platform komunitas otomotif Rusia. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-farpost": {
+      "notes": "Platform iklan baris Rusia. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-gid-kaliningrad": {
+      "notes": "Security.txt hanya mencantumkan cool_raven@rambler.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-gosuslugi": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-government-of-moscow": {
+      "notes": "Security.txt hanya mencantumkan infosec@mos.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-hse-university": {
+      "notes": "Universitas Rusia (HSE University). Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "security.txt menyatakan tidak ada imbalan uang yang ditawarkan."
+    },
+    "ru-ivi": {
+      "notes": "Security.txt hanya mencantumkan security@ivi.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-kontur": {
+      "notes": "Program kerentanan resmi menyambut riset publik dan menyediakan form laporan sendiri di samping platform eksternal."
+    },
+    "ru-kupibilet": {
+      "notes": "Security.txt hanya mencantumkan iib@kupibilet.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-moysklad": {
+      "notes": "Halaman bug bounty mengundang pencarian kerentanan pada layanan MoySklad dengan imbalan uang dan menerima laporan melalui formulirnya; tidak ada pernyataan safe harbor dalam evidence.",
+      "reward_details": "Hingga 900.000 RUB untuk kerentanan kritis (RCE), hingga 270.000 RUB untuk kerentanan berisiko tinggi, dan hingga 90.000 RUB untuk kerentanan serius, sebagaimana dinyatakan pada halaman program.",
+      "restriction": "Jangan menguji pada malam hari atau akhir pekan, jangan melakukan stress testing, dan jangan mengungkapkan kerentanan yang ditemukan kepada pihak ketiga atau sumber publik."
+    },
+    "ru-nstarikov": {
+      "notes": "Security.txt hanya mencantumkan security@nstarikov.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-ozon": {
+      "notes": "Security.txt mencantumkan kontak email sebagai saluran pelaporan alternatif, sedangkan pelaporan bounty berbayar berjalan melalui platform bug bounty eksternal. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin.",
+      "reward_details": "Pembayaran hanya dilakukan melalui program platform bug bounty eksternal, bukan untuk laporan lewat email."
+    },
+    "ru-photographer": {
+      "notes": "Jurnal dan arsip fotografi; security.txt mencantumkan kontak email langsung. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ru-privet-mir": {
+      "notes": "Kontak pelaporan saja melalui NSPK; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-rosgosstrakh": {
+      "notes": "Perusahaan asuransi Rusia; security.txt mencantumkan kontak email bug bounty, tanpa kebijakan terpublikasi yang ditemukan dalam bukti. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ru-saby": {
+      "notes": "Platform manajemen bisnis dari Tensor, sebelumnya SBIS; security.txt menyatakan program bug bounty masih dalam pengembangan dan mencantumkan email keamanan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ru-tsniioiz": {
+      "notes": "Security.txt hanya mencantumkan cniioiz@mednet.ru sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-tutu": {
+      "notes": "Layanan pemesanan perjalanan Rusia; security.txt mencantumkan kontak email keamanan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ru-vl-ru": {
+      "notes": "Security.txt mencantumkan security@vl.ru untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-volgograd-state-university": {
+      "notes": "Security.txt mencantumkan oib@volsu.ru untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ru-wamba": {
+      "notes": "Platform kencan lintas negara dengan formulir pengungkapan keamanan untuk pengembang."
+    },
+    "ru-wikiznanie": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "ru-1c-bitrix": {
+      "notes": "7253c3d8"
+    },
+    "ru-1sept": {
+      "notes": "5c186667"
+    },
+    "ru-b17": {
+      "notes": "976a4329"
+    },
+    "ru-baltika": {
+      "notes": "59dd0c80"
+    },
+    "ru-beeline": {
+      "notes": "8e4b551f"
+    },
+    "ru-cian": {
+      "notes": "685a3438"
+    },
+    "ru-cloud-ru": {
+      "notes": "18e9a5c4"
+    },
+    "ru-discours": {
+      "notes": "976a4329"
+    },
+    "ru-dr-web": {
+      "notes": "f950617b"
+    },
+    "ru-drevo": {
+      "notes": "b6f0075b"
+    },
+    "ru-drive2": {
+      "notes": "f24b95ce"
+    },
+    "ru-farpost": {
+      "notes": "8e231623"
+    },
+    "ru-gid-kaliningrad": {
+      "notes": "f2d23b8a"
+    },
+    "ru-gosuslugi": {
+      "notes": "976a4329"
+    },
+    "ru-government-of-moscow": {
+      "notes": "f4f7bfdf"
+    },
+    "ru-hse-university": {
+      "notes": "17cd064e",
+      "reward_details": "77eed1d4"
+    },
+    "ru-ivi": {
+      "notes": "261fa4bb"
+    },
+    "ru-kontur": {
+      "notes": "077f93b0"
+    },
+    "ru-kupibilet": {
+      "notes": "c608760d"
+    },
+    "ru-moysklad": {
+      "notes": "2100c6c5",
+      "reward_details": "c5f91f0b",
+      "restriction": "b3c353b3"
+    },
+    "ru-nstarikov": {
+      "notes": "953332ee"
+    },
+    "ru-ozon": {
+      "notes": "f20efd38",
+      "reward_details": "03f620cc"
+    },
+    "ru-photographer": {
+      "notes": "c6360d99"
+    },
+    "ru-privet-mir": {
+      "notes": "55164541"
+    },
+    "ru-rosgosstrakh": {
+      "notes": "db0a1383"
+    },
+    "ru-saby": {
+      "notes": "76ee3f9a"
+    },
+    "ru-tsniioiz": {
+      "notes": "3e830eda"
+    },
+    "ru-tutu": {
+      "notes": "4198324f"
+    },
+    "ru-vl-ru": {
+      "notes": "eac5a87e"
+    },
+    "ru-volgograd-state-university": {
+      "notes": "175a3fc9"
+    },
+    "ru-wamba": {
+      "notes": "11885ed1"
+    },
+    "ru-wikiznanie": {
+      "notes": "976a4329"
+    }
+  }
+}

@@ -32,9 +32,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CERT and cybersecurity department reporting channel; incident response contact; passive findings mechanism.",
-      "id": "Kanal pelaporan CERT nasional dan departemen siber; kontak respons insiden; mekanisme temuan pasif."
-    }
+    "notes": "National CERT and cybersecurity department reporting channel; incident response contact; passive findings mechanism."
   }
 ]

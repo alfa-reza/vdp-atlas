@@ -1,0 +1,97 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "NP"
+  },
+  "entries": {
+    "np-devs-nepal-gurkha-sdoc-security-hall-of-fame": {
+      "notes": "Terbuka untuk peneliti internasional. Hall of Fame publik + leaderboard poin; didukung pemerintah (OPMCM), ±50 submission tertriase Jul 2026; siapa pun (peneliti keamanan, ethical hacker, warga biasa) boleh melaporkan; target adalah aplikasi web pmdevcore.gov.np; safe harbor tertulis (tak ada tuntutan hukum atas riset beritikad baik dalam aturan); verifikasi jalur laporan anonim secara langsung"
+    },
+    "np-ganga-offensive-ops-vdp": {
+      "notes": "22 aset dalam cakupan; pengiriman publik anonim tanpa autentikasi; selaras ISO/IEC 29147.",
+      "reward_details": "Hadiah kredit platform (CR), hingga 2.000 CR; tidak disebutkan pembayaran tunai."
+    },
+    "np-ip-sewa": {
+      "notes": "pengakuan belum terkonfirmasi; platform legal-tech, kebijakan ditinjau 20 Nov 2026; baca halaman penuh soal safe harbor/pengakuan sebelum pengujian aktif; portal klien hanya akun sendiri, gateway pembayaran di luar cakupan; info@ipsewa.com"
+    },
+    "np-khepee": {
+      "notes": "Platform infrastruktur pinjaman yang dijalankan Lacspace Corporation di Kathmandu, Nepal. Laporkan ke security@khepee.com; kebijakan menyatakan safe harbour secara eksplisit, meminta penguji menggunakan lingkungan uji alih-alih data produksi, dan menyebut belum ada bounty berbayar saat ini."
+    },
+    "np-madhesh-province": {
+      "notes": "satu-satunya provinsi Nepal berkontak resmi; temuan pasif saja"
+    },
+    "np-nagarik-app-helpdesk": {
+      "notes": "tanpa pengakuan yang dijanjikan; helpdesk@nagarikapp.gov.np via security.txt; kontak bantuan, bukan VDP; kanal temuan pasif"
+    },
+    "np-national-cyber-security-center-ncsc-contact-channel": {
+      "notes": "NCSC pemerintah (Singha Durbar, Kathmandu) mencantumkan info@ncsc.gov.np dan +977-01-4211130. Tidak ditemukan VDP publik, safe harbor, Hall of Fame, atau hadiah di situs; ini kanal kontak umum untuk urusan keamanan siber dan advisory."
+    },
+    "np-national-vigilance-centre": {
+      "notes": "Halaman pengungkapan keamanan dan formulir laporan di portal deklarasi aset Pemerintah Nepal, dilengkapi security.txt. Kebijakan berbahasa Nepal menyatakan tidak ada tindakan hukum terhadap riset dengan niat baik, meminta agar data pribadi tidak dilihat atau diubah, dan sistem tidak diganggu. Email: security@nvc.gov.np."
+    },
+    "np-npcert-incident-report": {
+      "notes": "Tim bergaya CERT nirlaba; laporan insiden diajukan melalui sistem dukungan osTicket."
+    },
+    "np-stockyatra": {
+      "notes": "pengakuan belum terkonfirmasi; kebijakan v1.0 (Agu 2026) dengan bab Safe Harbour tersendiri; simulator paper-trading; tanpa uang riil, target latihan paling aman saat pengecekan; security@stockyatra.com"
+    },
+    "np-tech-integrators": {
+      "notes": "Halaman pelaporan kerentanan dari perusahaan layanan TI di Kathmandu. Laporan dikirim lewat email ke security@tech-integrators.com dengan subjek 'Security Vulnerability Report'; tanda terima dikonfirmasi dalam 48 jam. Tidak ada pernyataan safe harbor dan tidak ada imbalan; pengakuan publik dimungkinkan."
+    },
+    "np-techpsc": {
+      "notes": "Hall of Fame baru 3 nama (2026); \"recognition, not bounty\"; cakupan: aplikasi Android com.techpsc.nepal + web; minta konfirmasi safe harbor tertulis sebelum pengujian aktif; official@techpsc.com"
+    },
+    "np-trinity-technology": {
+      "notes": "Kebijakan pengungkapan kerentanan dari konsultan keamanan siber di Kathmandu, dengan pelaporan lewat email dan security.txt. Riset dengan niat baik yang mengikuti kebijakan dianggap sah dan tidak akan dituntut secara hukum. Tidak ada bounty uang; peneliti dapat dicantumkan namanya sebagai terima kasih."
+    },
+    "np-yatra-for-fun": {
+      "notes": "pengakuan belum terkonfirmasi; minta kredit saat melapor; safe harbour berlandaskan ISO 29147/30111; akui ≤24 jam, inbox 24×7; security@yatraforfun.com"
+    }
+  },
+  "_hashes": {
+    "np-devs-nepal-gurkha-sdoc-security-hall-of-fame": {
+      "notes": "2c156ca4"
+    },
+    "np-ganga-offensive-ops-vdp": {
+      "notes": "e700f423",
+      "reward_details": "7d4e9bd2"
+    },
+    "np-ip-sewa": {
+      "notes": "b0d41a60"
+    },
+    "np-khepee": {
+      "notes": "f9da7046"
+    },
+    "np-madhesh-province": {
+      "notes": "b75bf685"
+    },
+    "np-nagarik-app-helpdesk": {
+      "notes": "16ba1bbb"
+    },
+    "np-national-cyber-security-center-ncsc-contact-channel": {
+      "notes": "6ec4b576"
+    },
+    "np-national-vigilance-centre": {
+      "notes": "9250d7e5"
+    },
+    "np-npcert-incident-report": {
+      "notes": "8de7d26b"
+    },
+    "np-stockyatra": {
+      "notes": "8e1efd6d"
+    },
+    "np-tech-integrators": {
+      "notes": "9cf34a83"
+    },
+    "np-techpsc": {
+      "notes": "66624a61"
+    },
+    "np-trinity-technology": {
+      "notes": "7ace5b28"
+    },
+    "np-yatra-for-fun": {
+      "notes": "c55f1093"
+    }
+  }
+}

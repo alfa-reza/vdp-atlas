@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "LU"
+  },
+  "entries": {
+    "lu-circl": {
+      "notes": "Pusat tanggap insiden keamanan komputer nasional Luksemburg dengan kebijakan pengungkapan kerentanan."
+    },
+    "lu-govcert-lu": {
+      "notes": "Terbuka untuk peneliti internasional. Kontak CVD nasional di bawah Responsible Disclosure Policy POL-226: lapor via Report Assistant (anonim bisa) atau email PGP ke soc@govcert.etat.lu; Hall of Fame opt-in setelah perbaikan atau masa tenggang 90 hari; tanpa safe harbor tertulis; baca kebijakan resmi langsung sebelum menguji."
+    },
+    "lu-passbolt": {
+      "notes": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "lu-restena-csirt": {
+      "notes": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT NREN riset/pendidikan (termasuk komunitas University of Luxembourg); kanal koordinasi, bukan VDP universitas"
+    }
+  },
+  "_hashes": {
+    "lu-circl": {
+      "notes": "24ab45b1"
+    },
+    "lu-govcert-lu": {
+      "notes": "d1ab012d"
+    },
+    "lu-passbolt": {
+      "notes": "ad8b26f4"
+    },
+    "lu-restena-csirt": {
+      "notes": "3223cdde"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "LB"
+  },
+  "entries": {
+    "lb-aub": {
+      "notes": "Tim Keamanan Informasi AUB meminta komunitas universitas melaporkan insiden keamanan ke IT Service Desk (servicedesk@aub.edu.lb, ekstensi 4000), dan halaman kontak TI juga mencantumkan IT.SECURITY@aub.edu.lb (ekstensi 2089). Halaman-halaman ini tidak menerbitkan kebijakan pengungkapan, cakupan, hadiah, atau pengakuan."
+    },
+    "lb-internal-security-forces-isf": {
+      "notes": "Halaman kesadaran keamanan internet ISF mengarahkan laporan kejahatan siber, pemerasan online dan ancaman siber ke Biro Kejahatan Siber dan Kekayaan Intelektual melalui telepon 01/293293 atau formulir Pengaduan Anonim ISF. Ini adalah saluran pelaporan insiden, bukan program pengujian resmi."
+    },
+    "lb-lebanon-cert": {
+      "notes": "Hanya halaman kontak; tanpa VDP, cakupan, atau SLA. TRA Lebanon menyebut inisiatif CERT nasional. Tanpa safe harbor nasional. Pastikan status organisasi sebelum mengirim data sensitif. Pasif saja."
+    }
+  },
+  "_hashes": {
+    "lb-aub": {
+      "notes": "4f5d307b"
+    },
+    "lb-internal-security-forces-isf": {
+      "notes": "337548d6"
+    },
+    "lb-lebanon-cert": {
+      "notes": "79fc63b7"
+    }
+  }
+}

@@ -31,9 +31,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No recognition promised; info@tic.gov.tl; runs government network/data center with a cybersecurity unit; official site requires direct browser verification; passive-findings channel.",
-      "id": "Tanpa pengakuan yang dijanjikan; info@tic.gov.tl; mengelola jaringan/data center pemerintah dengan unit keamanan siber; situs resmi perlu diverifikasi langsung di browser; kanal temuan pasif."
-    }
+    "notes": "No recognition promised; info@tic.gov.tl; runs government network/data center with a cybersecurity unit; official site requires direct browser verification; passive-findings channel."
   }
 ]

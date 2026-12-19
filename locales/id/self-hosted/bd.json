@@ -1,0 +1,149 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BD"
+  },
+  "entries": {
+    "bd-aihr-bd": {
+      "notes": "HoF + kredit advisory; ack 24 jam; permukaan auth/billing/API multi-tenant"
+    },
+    "bd-bangladesh-university": {
+      "notes": "security.txt institusional dari Bangladesh University (Dhaka) dengan kotak surat keamanan khusus, bahasa Bengali dan Inggris sebagai bahasa pilihan, serta masa berlaku 2027. Tidak ada kebijakan yang ditautkan, sehingga ketentuan safe harbor dan imbalan tidak dipublikasikan."
+    },
+    "bd-bangladeshexport-com": {
+      "notes": "halaman VDP resmi: safe harbor eksplisit (tidak menuntut peneliti itikad baik); ack ≤72 jam, triase & retest; pengakuan publik \"Security Testing Helpers\" (1 nama sejauh ini: Sh3kaf, lapor 2026-10-14, perbaikan terkonfirmasi 2026-11-05); eksplisit tanpa uang (platform beta)"
+    },
+    "bd-bgd-e-gov-cirt-incident-reporting": {
+      "notes": "Formulir insiden daring CIRT Bangladesh Computer Council dengan data pelapor, domain/IP terdampak, unggahan bukti, dan jenis insiden. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah."
+    },
+    "bd-civic-bd-vulnerability-disclosure-policy": {
+      "notes": "civic.bd dijelaskan sebagai sistem operasi sipil digital nasional yang menangani data pengaduan warga. Cakupan: civic.bd dan *.civic.bd, permukaan terautentikasi maupun tidak; dependensi pihak ketiga dan sistem instansi yang dirutekan dikecualikan. Laporan ke security@civic.bd; target konfirmasi 72 jam. Safe harbor: tidak ada tindakan hukum bagi kepatuhan beriktikad baik. Dilarang mengungkap publik sebelum perbaikan; tidak ada Hall of Fame atau bounty."
+    },
+    "bd-gems-gov-bd": {
+      "notes": "tanpa pengakuan yang dijanjikan; security.txt pemerintah, baru tercatat; situs pemerintah lain lewat BGD e-GOV CIRT; kanal temuan pasif"
+    },
+    "bd-grameenphone": {
+      "notes": "security.txt sesuai RFC 9116 dengan kontak keamanan informasi khusus. Tanggal Expires (2025-12-29) sudah lewat sehingga berkas ini kedaluwarsa, tetapi masih disajikan secara aktif."
+    },
+    "bd-gsmtel-vdp": {
+      "notes": "Laporkan ke support@gsmtel.com.bd dengan subjek '[SECURITY DISCLOSURE]'. Uji hanya dengan akun milik sendiri; dilarang DoS, brute-force, rekayasa sosial, atau scraping massal."
+    },
+    "bd-land-gov-bd": {
+      "notes": "security.txt kedaluwarsa; tanya dulu"
+    },
+    "bd-ldtax": {
+      "notes": "layanan pajak tanah; kontak Gmail pengembang; temuan pasif saja; data warga; ekstra hati-hati"
+    },
+    "bd-meetpure": {
+      "notes": "Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak petugas kepatuhan. Halaman tersebut menjanjikan tidak ada tindakan hukum terhadap pelapor beritikad baik yang mengikuti panduan dan menawarkan kredit jika pelapor menginginkannya."
+    },
+    "bd-ncsa-cirs": {
+      "notes": "Badan Keamanan Siber Nasional (penerus Badan Keamanan Digital) mengoperasikan Sistem Pelaporan Insiden Siber (CIRS) di report.ncsa.gov.bd, yang diluncurkan pada 4 Agustus 2026 untuk melaporkan insiden siber. Ini adalah saluran pelaporan insiden, bukan program pengungkapan kerentanan atau bug bounty. Situs lembaga ini memblokir sebagian jaringan datacenter, tetapi layanan CIRS ditautkan dari beranda resmi NCSA."
+    },
+    "bd-north-south-university": {
+      "notes": "security.txt sesuai RFC 9116 dipublikasikan di /.well-known/security.txt dengan kontak infosec khusus; tidak ada teks kebijakan, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "bd-nusaifa-it-responsible-disclosure": {
+      "notes": "Kirim email dengan subjek SECURITY; kredit diberikan kepada pelapor yang ingin disebutkan namanya. Jangan mengakses atau menghapus data institusi."
+    },
+    "bd-nvdp-national-vulnerability-disclosure-program-bcsi": {
+      "notes": "Portal National Vulnerability Disclosure Program hanya dengan undangan, detail halaman langsung belum terverifikasi.",
+      "reward_details": "likely paid",
+      "restriction": "khusus undangan"
+    },
+    "bd-oi-technologies": {
+      "notes": "VDP yang diterbitkan sendiri dengan formulir laporan, kontak email, dan safe harbor eksplisit. Tidak ada imbalan uang, tetapi pengakuan mencakup Hall of Fame, swag, serta sertifikat atau surat penghargaan.",
+      "reward_details": "Tidak ada bug bounty berbayar. Laporan yang memenuhi syarat dapat memperoleh pengakuan Hall of Fame, swag Oi, serta sertifikat atau surat penghargaan."
+    },
+    "bd-pathao": {
+      "notes": "Pathao adalah platform ride-sharing dan pengiriman asal Bangladesh dengan halaman bug bounty."
+    },
+    "bd-shopup": {
+      "notes": "Hall of Fame + swag sesekali, eksplisit tanpa uang; konfirmasi safe harbor tertulis dulu (risiko DSA/CSA Bangladesh); akui ≤5 hari kerja; pemindai otomatis dilarang; disclosure publik dilarang; security@shopup.org"
+    },
+    "bd-sohub-connect": {
+      "notes": "Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak keamanan khusus. Halaman tersebut menyatakan bahwa riset dengan itikad baik tidak akan dituntut secara hukum dan menawarkan pengakuan publik dengan persetujuan peneliti."
+    },
+    "bd-syssolution-responsible-disclosure": {
+      "notes": "Kebijakan keamanan mencakup bagian pengungkapan bertanggung jawab: laporan dikonfirmasi dalam 2 hari kerja dan dikoordinasikan. Tidak ada bug bounty berbayar."
+    },
+    "bd-ucare-responsible-disclosure": {
+      "notes": "Tidak ada hadiah uang, tetapi sertifikat penghargaan ditawarkan; daftar Kontributor dipublikasikan. Tidak ada pernyataan safe harbor eksplisit."
+    },
+    "bd-zeroday-test": {
+      "notes": "Hall of Fame global; \"we will not take any legal action\" untuk laporan sesuai kebijakan; cakupan terbatas *.zerodaytest.com; platform baru/niche, kompetisi rendah"
+    }
+  },
+  "_hashes": {
+    "bd-aihr-bd": {
+      "notes": "dac014f2"
+    },
+    "bd-bangladesh-university": {
+      "notes": "cc5ba078"
+    },
+    "bd-bangladeshexport-com": {
+      "notes": "faada4b7"
+    },
+    "bd-bgd-e-gov-cirt-incident-reporting": {
+      "notes": "f34ad85f"
+    },
+    "bd-civic-bd-vulnerability-disclosure-policy": {
+      "notes": "be6bf319"
+    },
+    "bd-gems-gov-bd": {
+      "notes": "09073ed5"
+    },
+    "bd-grameenphone": {
+      "notes": "d4847d09"
+    },
+    "bd-gsmtel-vdp": {
+      "notes": "d17c52ab"
+    },
+    "bd-land-gov-bd": {
+      "notes": "e1b55ce5"
+    },
+    "bd-ldtax": {
+      "notes": "1e640f74"
+    },
+    "bd-meetpure": {
+      "notes": "62ac6be3"
+    },
+    "bd-ncsa-cirs": {
+      "notes": "161e0866"
+    },
+    "bd-north-south-university": {
+      "notes": "0b4ca231"
+    },
+    "bd-nusaifa-it-responsible-disclosure": {
+      "notes": "b9c7bb6f"
+    },
+    "bd-nvdp-national-vulnerability-disclosure-program-bcsi": {
+      "notes": "8e28b808",
+      "reward_details": "a2287a54",
+      "restriction": "3f1d7b70"
+    },
+    "bd-oi-technologies": {
+      "notes": "ad593e83",
+      "reward_details": "23cd97d6"
+    },
+    "bd-pathao": {
+      "notes": "3bb3e6ab"
+    },
+    "bd-shopup": {
+      "notes": "9674dca3"
+    },
+    "bd-sohub-connect": {
+      "notes": "fffc94ae"
+    },
+    "bd-syssolution-responsible-disclosure": {
+      "notes": "87d3d099"
+    },
+    "bd-ucare-responsible-disclosure": {
+      "notes": "e17a7e92"
+    },
+    "bd-zeroday-test": {
+      "notes": "9e763c3b"
+    }
+  }
+}

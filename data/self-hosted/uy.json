@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition; publication prohibited without Itaú approval; conditional safe harbor, response ≤2 workdays; automated scanners banned; public credit weak unless publication is negotiated; see TRAPS",
-      "id": "tanpa pengakuan; publikasi dilarang tanpa persetujuan Itaú; safe harbor bersyarat, respons ≤2 hari kerja; scanner otomatis dilarang; kredit publik terbatas kecuali publikasi dinegosiasikan; lihat TRAPS"
-    }
+    "notes": "no recognition; publication prohibited without Itaú approval; conditional safe harbor, response ≤2 workdays; automated scanners banned; public credit weak unless publication is negotiated; see TRAPS"
   },
   {
     "id": "uy-antel-csirt",
@@ -67,15 +64,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "The CSIRT serves Antel and its customers as its target community.",
-      "id": "CSIRT melayani Antel dan pelanggannya sebagai komunitas sasaran."
+      "description": "The CSIRT serves Antel and its customers as its target community."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CSIRT Antel is the state telecom's incident response team, a FIRST member founded in 2005. It accepts security event reports by email at csirt@antel.com.uy, supports PGP-encrypted mail, and treats reports as confidential under Uruguayan law 18.381.",
-      "id": "CSIRT Antel adalah tim respons insiden milik perusahaan telekomunikasi negara, anggota FIRST yang didirikan pada 2005. Tim ini menerima laporan peristiwa keamanan lewat email csirt@antel.com.uy, mendukung surat terenkripsi PGP, dan memperlakukan laporan sebagai rahasia menurut hukum Uruguay 18.381."
-    },
+    "notes": "CSIRT Antel is the state telecom's incident response team, a FIRST member founded in 2005. It accepts security event reports by email at csirt@antel.com.uy, supports PGP-encrypted mail, and treats reports as confidential under Uruguayan law 18.381.",
     "program_type": "passive"
   },
   {
@@ -110,10 +103,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; voluntary reports handled by priority",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; laporan sukarela ditangani menurut prioritas"
-    }
+    "notes": "no recognition promised; passive-findings channel; voluntary reports handled by priority"
   },
   {
     "id": "uy-gns",
@@ -146,10 +136,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "GNS Software, a Uruguayan ERP vendor, documents an incident and vulnerability reporting process with email intake at 27001@gns.com.uy under subject Reporte de seguridad. The page asks reporters not to disclose findings before a fix but states no safe-harbor commitment.",
-      "id": "GNS Software, vendor ERP Uruguay, mendokumentasikan proses pelaporan insiden dan kerentanan lewat email 27001@gns.com.uy dengan subjek Reporte de seguridad. Halaman meminta pelapor tidak mengungkap temuan sebelum diperbaiki, tetapi tidak menyatakan komitmen safe harbor."
-    },
+    "notes": "GNS Software, a Uruguayan ERP vendor, documents an incident and vulnerability reporting process with email intake at 27001@gns.com.uy under subject Reporte de seguridad. The page asks reporters not to disclose findings before a fix but states no safe-harbor commitment.",
     "program_type": "passive"
   },
   {
@@ -183,10 +170,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Itaú Uruguay publishes a self-hosted responsible disclosure policy. Reports go by email to abuse@itau-unibanco.com.br; the policy promises a reply within two business days and states that no monetary reward is offered. AFAP Itaú, already in the repo, is a separate pension entity.",
-      "id": "Itaú Uruguay menerbitkan kebijakan pengungkapan bertanggung jawab di situsnya sendiri. Laporan dikirim lewat email ke abuse@itau-unibanco.com.br; kebijakan menjanjikan balasan dalam dua hari kerja dan menyatakan tidak ada imbalan uang. AFAP Itaú yang sudah ada di repo adalah entitas pensiun yang terpisah."
-    },
+    "notes": "Itaú Uruguay publishes a self-hosted responsible disclosure policy. Reports go by email to abuse@itau-unibanco.com.br; the policy promises a reply within two business days and states that no monetary reward is offered. AFAP Itaú, already in the repo, is a separate pension entity.",
     "program_type": "active"
   },
   {
@@ -221,10 +205,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "general thanks, no HoF; conditional non-litigation promise, explicitly no economic compensation; ⚠ policy verified only on the bqmtest.com.uy testing subdomain; verify the production labanca.com.uy policy before testing anything",
-      "id": "ucapan terima kasih umum, tanpa HoF; janji non-litigasi bersyarat, eksplisit tanpa kompensasi ekonomi; ⚠ kebijakan hanya terverifikasi di subdomain testing bqmtest.com.uy; verifikasi kebijakan produksi labanca.com.uy sebelum menguji apa pun"
-    }
+    "notes": "general thanks, no HoF; conditional non-litigation promise, explicitly no economic compensation; ⚠ policy verified only on the bqmtest.com.uy testing subdomain; verify the production labanca.com.uy policy before testing anything"
   },
   {
     "id": "uy-oca",
@@ -257,10 +238,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "OCA, a Uruguayan payments and services company, publishes a responsible disclosure policy on oca.uy. Reports go to abuse@oca.com.uy, the policy promises a reply within two business days, and it states that no bug bounty rewards are offered.",
-      "id": "OCA, perusahaan pembayaran dan layanan Uruguay, menerbitkan kebijakan pengungkapan bertanggung jawab di oca.uy. Laporan dikirim ke abuse@oca.com.uy, kebijakan menjanjikan balasan dalam dua hari kerja, dan dinyatakan tidak ada imbalan bug bounty."
-    },
+    "notes": "OCA, a Uruguayan payments and services company, publishes a responsible disclosure policy on oca.uy. Reports go to abuse@oca.com.uy, the policy promises a reply within two business days, and it states that no bug bounty rewards are offered.",
     "program_type": "active"
   }
 ]

@@ -1,0 +1,935 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "NO"
+  },
+  "entries": {
+    "no-akademika": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-akershus-fylkeskommune": {
+      "notes": "Kontak pelaporan fylkeskommune melalui FRID IKS. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-akershus-universitetssykehus": {
+      "notes": "security.txt mencantumkan kontak terpisah untuk privasi, kerentanan web dan kerentanan lain melalui CERT Sykehuspartner. Policy responsible disclosure tertaut mengembalikan 404. Tidak ada izin pengujian yang dipublikasikan."
+    },
+    "no-andoya-space": {
+      "notes": "Cakupannya layanan di subdomain andoyaspace.no, kecuali layanan pihak ketiga. Periksa policy resmi untuk isu di luar cakupan dan aturan dasar.",
+      "reward_details": "Tidak ada uang atau suvenir. Tempat di Security Hall of Fame ditawarkan."
+    },
+    "no-appfarm": {
+      "notes": "Reward disebut tanpa nominal; alat AI boleh asal temuan dibuktikan dengan akun sendiri.",
+      "restriction": "Uji hanya appfarm.io dan environment sandbox sendiri; solusi pelanggan di appfarm.app di luar scope"
+    },
+    "no-arbeidstilsynet": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-avinor": {
+      "notes": "Halaman information security mengundang laporan pelanggaran ke CSIRT Avinor. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-baerum-kommune": {
+      "notes": "security.txt menyambut laporan bug yang baik dan meminta peneliti menghubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau denial of service. Tidak ada pernyataan safe harbor yang dipublikasikan."
+    },
+    "no-bankid": {
+      "notes": "security.txt bertanda tangan dengan kontak responsible disclosure, kunci PGP dan Hall of Fame. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-bare-bitcoin": {
+      "notes": "Policy mencakup domain di bawah barebitcoin.no dan bb.no, kecuali layanan pihak ketiga. Social engineering dilarang.",
+      "reward_details": "Reward finansial dapat ditawarkan untuk kerentanan yang dilaporkan dan tervalidasi, per kasus."
+    },
+    "no-barentswatch": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-berg-hansen": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-bergen-kommune": {
+      "notes": "Terbuka untuk peneliti internasional. Security.txt resmi menyambut \"friendly bug report\" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui"
+    },
+    "no-bertel-o-steen": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-bitfocus": {
+      "notes": "Inbox support tercantum di security.txt. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-bn-bank": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-bouvet": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-bronnoysundregistrene": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-buskerud-fylkeskommune": {
+      "notes": "Kontak pelaporan fylkeskommune melalui FRID IKS. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-buypass": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-coop-norge": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-datatilsynet": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-deichman": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-det-norske-teatret": {
+      "notes": "security.txt menautkan Hall of Fame dan kunci PGP. Security policy tertaut mengembalikan 404. Tidak ada izin pengujian yang dipublikasikan."
+    },
+    "no-diakonhjemmet-sykehus": {
+      "notes": "Kontak security.txt melalui Norsk helsenett untuk solusi web bersama spesialisthelsetjenesten. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-digitaliseringsdirektoratet": {
+      "notes": "Responsible Disclosure Policy dengan acknowledgment untuk pelapor. Diskusi publik memerlukan izin eksplisit setelah perbaikan.",
+      "reward_details": "Digitaliseringsdirektoratet tidak menawarkan reward."
+    },
+    "no-direktoratet-for-medisinske-produkter": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-dnb": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-domeneshop": {
+      "notes": "Tanggal Expires security.txt adalah 2024-12-31 sehingga berkas sudah kedaluwarsa. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-dr-dropin": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-dsb": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-eidsiva": {
+      "notes": "Kontak abuse bersama untuk Eidsiva dan Elvia. Tanggal Expires security.txt adalah 2026-01-19 sehingga berkas sudah kedaluwarsa. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-eiendomsmegler-1": {
+      "notes": "Kontak security.txt melalui keamanan grup SpareBank 1. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-elektroimportoren": {
+      "notes": "Security.txt meminta insiden keamanan dilaporkan ke penanggung jawab keamanan lewat email atau telepon; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-eliteserien": {
+      "notes": "security.txt dengan halaman acknowledgment Hall of Fame. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-enova": {
+      "notes": "Kontak pelaporan melalui security.txt (kedaluwarsa 2025-11-02); pengakuan publik ditawarkan untuk laporan severity lebih tinggi. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-entur": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-fagforbundet": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-fargerike": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-fiken": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-fineart": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-fnsp": {
+      "notes": "Kontak pelaporan security.txt bersama (security@nhn.no) untuk platform web layanan kesehatan spesialis di domain-domain health trust yang terdaftar; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-forsvaret": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-forsvarshistorisk-museum": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-fremtind-forsikring": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-frende-forsikring": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-fretex": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-gjensidige": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-havforskningsinstituttet": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-help-forsikring": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-helse-sor-ost-rhf": {
+      "notes": "Kontak pelaporan security.txt untuk kerentanan halaman web dan kerentanan lain; PDF policy responsible disclosure yang ditautkan mengembalikan 404 dalam evidence. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-ibexa": {
+      "notes": "Hanya halaman keamanan produk dan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-ice": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-innlandet-fylkeskommune": {
+      "notes": "security.txt sudah melewati tanggal Expires (2025-01-06). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
+    },
+    "no-itslearning": {
+      "notes": "Aplikasi web dan mobile LMS masuk lingkup; DoS, spam/social engineering dan laporan scanner mentah dikecualikan. Hall of Fame mensyaratkan laporan pertama yang baru, dapat dieksploitasi, dan jelas. Tanpa batas peserta."
+    },
+    "no-justervesenet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-kahoot": {
+      "notes": "Platform pembelajaran global. Hanya konfigurasi yang dikelola Kahoot yang masuk lingkup; infrastruktur penyedia cloud dikecualikan. Kunci PGP tersedia (security_public_key.txt). Tanpa batas peserta."
+    },
+    "no-kartverket": {
+      "notes": "Kebijakan pengungkapan bertanggung jawab yang mendorong riset kerentanan dengan iktikad baik pada *.kartverket.no dan *.geonorge.no, tidak termasuk layanan pihak ketiga. Tanpa uang atau swag; pengakuan di Security Hall of Fame."
+    },
+    "no-kid": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-klp": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-kode24": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Tanggal kedaluwarsa security.txt telah lewat sementara situs tetap aktif."
+    },
+    "no-komplett": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Komplett; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-kondomeriet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-kreftforeningen": {
+      "notes": "Security.txt mencantumkan post@kreftforeningen.no sebagai kontak; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-kristiania-university-college": {
+      "notes": "Kristiania memiliki Responsible Disclosure Policy sendiri dengan Security Hall of Fame; kebijakan menyebut tidak ada uang atau suvenir yang diberikan. Cakupannya layanan di kristiania.no kecuali layanan pihak ketiga. security.txt yang dipublikasikan berisi Expires 2024-08-31 sehingga sudah kedaluwarsa walau halaman kebijakannya masih aktif."
+    },
+    "no-kulturminnesok": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Layanan ini dioperasikan oleh Riksantikvaren; kontak security.txt adalah alamat CERT Miljødirektoratet dan tanggal kedaluwarsanya telah lewat."
+    },
+    "no-landbruksdirektoratet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-lhl": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-mailia": {
+      "notes": "Security.txt di domain Mailia mencantumkan post@corp.inbox.com sebagai kontak keamanan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-mattilsynet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Tanggal kedaluwarsa security.txt telah lewat sementara situs tetap aktif."
+    },
+    "no-meteorologisk-institutt": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-mf-vitenskapelig-hoyskole": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-mnemonic": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-moller-mobility-group": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Security.txt yang sama diterbitkan di mollerbil.no; field Policy dan Acknowledgments-nya mengarah kembali ke security.txt itu sendiri."
+    },
+    "no-morrow-bank": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-nav": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-ndla": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-neat": {
+      "notes": "Target konfirmasi 2 hari. Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "no-nina": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-nkom": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-norges-bank": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-norges-bank-investment-management": {
+      "notes": "Kebijakan pengungkapan bertanggung jawab untuk *.nbim.no dan *.generasjonsfondet.no yang mengundang temuan iktikad baik lewat email dalam cakupan; entitas Norges Bank lain di luar cakupan. Tanpa imbalan uang; kontributor diakui di security hall of fame. Tidak ada pernyataan safe harbor dalam evidence."
+    },
+    "no-norid": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-norsar": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Layanan gempa jordskjelv.no dioperasikan oleh NORSAR."
+    },
+    "no-norsk-folkehjelp": {
+      "notes": "Kontak pelaporan melalui security.txt dengan hall of fame; halaman policy yang ditautkan mengembalikan 404 dalam evidence. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-norsk-helsenett": {
+      "notes": "Policy disclosure kerentanan menghargai hacker beritikad baik, mencakup *.helsenorge.no dan *.nhn.no, serta menawarkan pengakuan hall of fame tanpa imbalan finansial; tidak ada pernyataan safe harbor yang dipublikasikan."
+    },
+    "no-norsk-pasientskadeerstatning": {
+      "notes": "Kontak keamanan melalui Norsk Helsenett diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-nrk": {
+      "notes": "Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    },
+    "no-nte": {
+      "notes": "security.txt mengundang laporan masalah keamanan melalui email. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-ntnu-norwegian-university-of-science-and-technology": {
+      "notes": "File ditandatangani; Kontak soc@ntnu.no; berlaku hingga 2026-12-31. Halaman NTNU SOC menjelaskan pemantauan dan respons insiden, bukan VDP eksternal. Hanya saluran kontak."
+    },
+    "no-nuug": {
+      "notes": "Kontak keamanan diterbitkan di security.txt yang kedaluwarsa pada 2025-07-06. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-nye-metoder": {
+      "notes": "Kontak keamanan melalui Norsk Helsenett diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-obos": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-oslo": {
+      "notes": "pengakuan publik severity tinggi (1 entri, Nov 2025)"
+    },
+    "no-oslo-bors": {
+      "notes": "Oslo Børs, bursa saham Norwegia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "no-oslo-universitetssykehus": {
+      "notes": "security.txt mencantumkan CERT Sykehuspartner untuk kerentanan dan Norsk Helsenett untuk kerentanan halaman web; policy yang ditautkan mengembalikan 404. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-oslomet": {
+      "notes": "Kontak CSIRT diterbitkan di security.txt dengan pengakuan untuk kerentanan valid yang dilaporkan secara bertanggung jawab. Tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "Tidak ada imbalan uang atau kompensasi; laporan yang valid dapat menerima pengakuan formal, termasuk pengakuan publik."
+    },
+    "no-ostfold-fylkeskommune": {
+      "notes": "Kontak keamanan melalui FRID IKS diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-politiet": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-porsgrunn-kommune": {
+      "notes": "security.txt sudah melewati tanggal Expires (2025-12-31). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
+    },
+    "no-posten-bring": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-poweroffice": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-prisjakt": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-promon": {
+      "notes": "Promon menyediakan perlindungan aplikasi runtime dan mendukung riset keamanan good faith menurut kebijakan pengungkapannya."
+    },
+    "no-qbee": {
+      "notes": "VDP komprehensif yang menawarkan safe harbor eksplisit, kredit penasihat, swag, surat rekomendasi, dan ID CVE."
+    },
+    "no-riksantikvaren": {
+      "notes": "Kontak keamanan melalui CERT Miljødirektoratet diterbitkan di security.txt yang kedaluwarsa pada 2025-12-31. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-riksteatret": {
+      "notes": "Kontak keamanan khusus diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-ruter": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-schibsted": {
+      "notes": "Kontak keamanan grup untuk brand media Schibsted termasuk Stavanger Aftenblad, Aftenposten dan Bergens Tidende. Policy tertaut adalah policy keamanan internal. Tidak ada izin pengujian atau safe harbor yang dipublikasikan."
+    },
+    "no-secure-practice": {
+      "notes": "Laporkan isu keamanan melalui email."
+    },
+    "no-sikt": {
+      "notes": "Kebijakan keamanan menyambut responsible disclosure untuk sistem milik atau yang dioperasikan Sikt, dengan safe harbor eksplisit, tanpa reward finansial, dan pengakuan Hall of Fame."
+    },
+    "no-sivilrettsforvaltningen": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-skatteetaten": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-sorlandet-sykehus-hf": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-sparebanken-more": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-sparebanken-norge": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-statens-vegvesen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-statistisk-sentralbyra": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-statkraft": {
+      "notes": "Saluran laporan insiden pasif melalui security.txt yang menunjuk ke halaman IRT Statkraft; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-statnett": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-statsforvalteren": {
+      "notes": "Security.txt menyambut laporan bug yang baik dan meminta kontak terlebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service; tidak ada izin pengujian umum yang dinyatakan."
+    },
+    "no-stavanger-kommune": {
+      "notes": "isi security.txt (dikoleksi 2026-10-23) menyambut \"friendly bug report\" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui"
+    },
+    "no-store-norske-leksikon": {
+      "notes": "Security.txt mengarah ke halaman kontak redaksi sebagai kanal kontak; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-stortinget": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-strim": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt ke kontak keamanan RiksTV; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-sunnaas-sykehus-hf": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-sykehuset-i-vestfold": {
+      "notes": "security.txt mencantumkan CERT Sykehuspartner untuk kerentanan dan Norsk Helsenett untuk kerentanan halaman web; policy yang ditautkan mengembalikan 404. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-sykehuset-innlandet-hf": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-sykehuset-ostfold-hf": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-sykehuset-telemark-hf": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-sysselmesteren-pa-svalbard": {
+      "notes": "Saluran laporan pasif: laporan bug yang bersahabat diterima melalui security.txt, dengan kontak terlebih dahulu wajib untuk metode yang dapat memicu peringatan atau denial of service; tidak ada izin pengujian umum yang dinyatakan. sysselmannen.no adalah domain nama lama untuk kantor yang sama.",
+      "restriction": "Hubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau menyebabkan denial of service"
+    },
+    "no-tekna": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-telemark-fylkeskommune": {
+      "notes": "Security.txt menyambut laporan bug yang bersahabat dan pengakuan publik untuk laporan severity tinggi, meminta pelapor menghubungi terlebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service.",
+      "restriction": "Hubungi terlebih dahulu sebelum memakai metode yang dapat memicu peringatan atau menyebabkan denial of service."
+    },
+    "no-telenor-norge": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-thon-gruppen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-thon-hotels": {
+      "notes": "Saluran laporan pasif: laporan bug yang bersahabat diterima melalui security.txt, dengan kontak terlebih dahulu wajib untuk metode yang dapat memicu peringatan atau denial of service; tidak ada izin pengujian umum yang dinyatakan.",
+      "restriction": "Hubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau menyebabkan denial of service"
+    },
+    "no-tolletaten": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-tv-2-norway": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "no-universitetet-i-innlandet": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-university-of-bergen": {
+      "notes": "izin dulu"
+    },
+    "no-university-of-oslo": {
+      "notes": "surat apresiasi dan/atau HoF; PoC wajib"
+    },
+    "no-utlendingsdirektoratet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-valgdirektoratet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-vestfold-fylkeskommune": {
+      "notes": "Security.txt menyambut laporan bug yang bersahabat dan pengakuan publik untuk laporan severity tinggi, meminta pelapor menghubungi terlebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service.",
+      "restriction": "Hubungi terlebih dahulu sebelum memakai metode yang dapat memicu peringatan atau menyebabkan denial of service."
+    },
+    "no-vestland-fylkeskommune": {
+      "notes": "security.txt sudah melewati tanggal Expires (2025-12-13). Halaman kebijakan yang tertaut hanya merupakan saluran kontak dan meminta kontak lebih dahulu sebelum metode yang dapat menyebabkan denial of service; tidak ada pernyataan safe harbor yang dipublikasikan."
+    },
+    "no-vestre-viken-hf": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan kontak CERT sektor kesehatan bersama; PDF kebijakan regional yang tertaut mengembalikan 404 pada evidence dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-veterinaerinstituttet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "no-vipps-as": {
+      "notes": "Vipps AS adalah perusahaan aplikasi pembayaran Norwegia dengan kebijakan responsible disclosure, hall of fame, dan kunci PGP."
+    },
+    "no-vipps-mobilepay": {
+      "notes": "Domain MobilePay Denmark menerbitkan security.txt yang mencantumkan responsible-disclosure@vippsmobilepay.com sebagai kontak keamanan Vipps MobilePay. File tersebut tidak menyatakan izin pengujian."
+    },
+    "no-voss-herad": {
+      "notes": "Halaman kebijakan yang tertaut adalah kebijakan kontak singkat yang menyambut laporan bug dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service. Tidak ada cakupan pengujian atau pernyataan safe harbor yang dipublikasikan."
+    },
+    "no-vy": {
+      "notes": "Dalam cakupan: vy.no, vy.se, vylabs.io, digitalekanaler.vydev.io dan aplikasi Vy. Kebijakan meminta setidaknya 120 hari sebelum pengungkapan publik."
+    }
+  },
+  "_hashes": {
+    "no-akademika": {
+      "notes": "dbab773a"
+    },
+    "no-akershus-fylkeskommune": {
+      "notes": "6e1c6f41"
+    },
+    "no-akershus-universitetssykehus": {
+      "notes": "8ce08826"
+    },
+    "no-andoya-space": {
+      "notes": "4bda31d2",
+      "reward_details": "13e14401"
+    },
+    "no-appfarm": {
+      "notes": "b3c1a74a",
+      "restriction": "719594a6"
+    },
+    "no-arbeidstilsynet": {
+      "notes": "dbab773a"
+    },
+    "no-avinor": {
+      "notes": "9ea92c5f"
+    },
+    "no-baerum-kommune": {
+      "notes": "c2339bca"
+    },
+    "no-bankid": {
+      "notes": "fbcfbd47"
+    },
+    "no-bare-bitcoin": {
+      "notes": "83fd928f",
+      "reward_details": "db2b1b01"
+    },
+    "no-barentswatch": {
+      "notes": "dbab773a"
+    },
+    "no-berg-hansen": {
+      "notes": "dbab773a"
+    },
+    "no-bergen-kommune": {
+      "notes": "c14d31f9"
+    },
+    "no-bertel-o-steen": {
+      "notes": "dbab773a"
+    },
+    "no-bitfocus": {
+      "notes": "7d95eb9e"
+    },
+    "no-bn-bank": {
+      "notes": "dbab773a"
+    },
+    "no-bouvet": {
+      "notes": "dbab773a"
+    },
+    "no-bronnoysundregistrene": {
+      "notes": "dbab773a"
+    },
+    "no-buskerud-fylkeskommune": {
+      "notes": "6e1c6f41"
+    },
+    "no-buypass": {
+      "notes": "dbab773a"
+    },
+    "no-coop-norge": {
+      "notes": "dbab773a"
+    },
+    "no-datatilsynet": {
+      "notes": "dbab773a"
+    },
+    "no-deichman": {
+      "notes": "dbab773a"
+    },
+    "no-det-norske-teatret": {
+      "notes": "cf237838"
+    },
+    "no-diakonhjemmet-sykehus": {
+      "notes": "290be084"
+    },
+    "no-digitaliseringsdirektoratet": {
+      "notes": "75c75b9c",
+      "reward_details": "c1c7c589"
+    },
+    "no-direktoratet-for-medisinske-produkter": {
+      "notes": "dbab773a"
+    },
+    "no-dnb": {
+      "notes": "2c4da64f"
+    },
+    "no-domeneshop": {
+      "notes": "501dd867"
+    },
+    "no-dr-dropin": {
+      "notes": "dbab773a"
+    },
+    "no-dsb": {
+      "notes": "dbab773a"
+    },
+    "no-eidsiva": {
+      "notes": "ee8f46d5"
+    },
+    "no-eiendomsmegler-1": {
+      "notes": "8f865346"
+    },
+    "no-elektroimportoren": {
+      "notes": "34d53778"
+    },
+    "no-eliteserien": {
+      "notes": "8eba40b2"
+    },
+    "no-enova": {
+      "notes": "45abad5f"
+    },
+    "no-entur": {
+      "notes": "dd156717"
+    },
+    "no-fagforbundet": {
+      "notes": "dd156717"
+    },
+    "no-fargerike": {
+      "notes": "dd156717"
+    },
+    "no-fiken": {
+      "notes": "dd156717"
+    },
+    "no-fineart": {
+      "notes": "dd156717"
+    },
+    "no-fnsp": {
+      "notes": "3b5bcde8"
+    },
+    "no-forsvaret": {
+      "notes": "dd156717"
+    },
+    "no-forsvarshistorisk-museum": {
+      "notes": "dd156717"
+    },
+    "no-fremtind-forsikring": {
+      "notes": "dd156717"
+    },
+    "no-frende-forsikring": {
+      "notes": "dd156717"
+    },
+    "no-fretex": {
+      "notes": "dd156717"
+    },
+    "no-gjensidige": {
+      "notes": "2c4da64f"
+    },
+    "no-havforskningsinstituttet": {
+      "notes": "dd156717"
+    },
+    "no-help-forsikring": {
+      "notes": "dd156717"
+    },
+    "no-helse-sor-ost-rhf": {
+      "notes": "77307c3a"
+    },
+    "no-ibexa": {
+      "notes": "ab314345"
+    },
+    "no-ice": {
+      "notes": "dd156717"
+    },
+    "no-innlandet-fylkeskommune": {
+      "notes": "43c276a4"
+    },
+    "no-itslearning": {
+      "notes": "83ad1a7c"
+    },
+    "no-justervesenet": {
+      "notes": "2c4da64f"
+    },
+    "no-kahoot": {
+      "notes": "8300b06d"
+    },
+    "no-kartverket": {
+      "notes": "bfa8d2e8"
+    },
+    "no-kid": {
+      "notes": "2c4da64f"
+    },
+    "no-klp": {
+      "notes": "2c4da64f"
+    },
+    "no-kode24": {
+      "notes": "05d7bb78"
+    },
+    "no-komplett": {
+      "notes": "7e7c0bdb"
+    },
+    "no-kondomeriet": {
+      "notes": "2c4da64f"
+    },
+    "no-kreftforeningen": {
+      "notes": "65a30437"
+    },
+    "no-kristiania-university-college": {
+      "notes": "be2c7e65"
+    },
+    "no-kulturminnesok": {
+      "notes": "703128cb"
+    },
+    "no-landbruksdirektoratet": {
+      "notes": "2c4da64f"
+    },
+    "no-lhl": {
+      "notes": "2c4da64f"
+    },
+    "no-mailia": {
+      "notes": "b34ac30d"
+    },
+    "no-mattilsynet": {
+      "notes": "05d7bb78"
+    },
+    "no-meteorologisk-institutt": {
+      "notes": "2c4da64f"
+    },
+    "no-mf-vitenskapelig-hoyskole": {
+      "notes": "2c4da64f"
+    },
+    "no-mnemonic": {
+      "notes": "2c4da64f"
+    },
+    "no-moller-mobility-group": {
+      "notes": "71c81040"
+    },
+    "no-morrow-bank": {
+      "notes": "2c4da64f"
+    },
+    "no-nav": {
+      "notes": "2c4da64f"
+    },
+    "no-ndla": {
+      "notes": "2c4da64f"
+    },
+    "no-neat": {
+      "notes": "05a242fe"
+    },
+    "no-nina": {
+      "notes": "2c4da64f"
+    },
+    "no-nkom": {
+      "notes": "2c4da64f"
+    },
+    "no-norges-bank": {
+      "notes": "9cc487c2"
+    },
+    "no-norges-bank-investment-management": {
+      "notes": "c068befd"
+    },
+    "no-norid": {
+      "notes": "9cc487c2"
+    },
+    "no-norsar": {
+      "notes": "2cadeb99"
+    },
+    "no-norsk-folkehjelp": {
+      "notes": "91fa620d"
+    },
+    "no-norsk-helsenett": {
+      "notes": "134501ee"
+    },
+    "no-norsk-pasientskadeerstatning": {
+      "notes": "69299d00"
+    },
+    "no-nrk": {
+      "notes": "a395786e"
+    },
+    "no-nte": {
+      "notes": "ef258adc"
+    },
+    "no-ntnu-norwegian-university-of-science-and-technology": {
+      "notes": "deed2257"
+    },
+    "no-nuug": {
+      "notes": "505e0110"
+    },
+    "no-nye-metoder": {
+      "notes": "69299d00"
+    },
+    "no-obos": {
+      "notes": "9cc487c2"
+    },
+    "no-oslo": {
+      "notes": "64d6b83f"
+    },
+    "no-oslo-bors": {
+      "notes": "8724bef1"
+    },
+    "no-oslo-universitetssykehus": {
+      "notes": "8e1cd4b3"
+    },
+    "no-oslomet": {
+      "notes": "416bfeac",
+      "reward_details": "afdedf27"
+    },
+    "no-ostfold-fylkeskommune": {
+      "notes": "f5041f96"
+    },
+    "no-politiet": {
+      "notes": "9cc487c2"
+    },
+    "no-porsgrunn-kommune": {
+      "notes": "ea488e9d"
+    },
+    "no-posten-bring": {
+      "notes": "2c4da64f"
+    },
+    "no-poweroffice": {
+      "notes": "9cc487c2"
+    },
+    "no-prisjakt": {
+      "notes": "9cc487c2"
+    },
+    "no-promon": {
+      "notes": "86d9c137"
+    },
+    "no-qbee": {
+      "notes": "baf8918d"
+    },
+    "no-riksantikvaren": {
+      "notes": "2b04cb9c"
+    },
+    "no-riksteatret": {
+      "notes": "2a800350"
+    },
+    "no-ruter": {
+      "notes": "9cc487c2"
+    },
+    "no-schibsted": {
+      "notes": "be8d9b60"
+    },
+    "no-secure-practice": {
+      "notes": "f6f5032b"
+    },
+    "no-sikt": {
+      "notes": "dc38e3c4"
+    },
+    "no-sivilrettsforvaltningen": {
+      "notes": "9cc487c2"
+    },
+    "no-skatteetaten": {
+      "notes": "9cc487c2"
+    },
+    "no-sorlandet-sykehus-hf": {
+      "notes": "2da790b5"
+    },
+    "no-sparebanken-more": {
+      "notes": "9cc487c2"
+    },
+    "no-sparebanken-norge": {
+      "notes": "9cc487c2"
+    },
+    "no-statens-vegvesen": {
+      "notes": "2c4da64f"
+    },
+    "no-statistisk-sentralbyra": {
+      "notes": "9cc487c2"
+    },
+    "no-statkraft": {
+      "notes": "50a4de5c"
+    },
+    "no-statnett": {
+      "notes": "2c4da64f"
+    },
+    "no-statsforvalteren": {
+      "notes": "ed66427a"
+    },
+    "no-stavanger-kommune": {
+      "notes": "4ddde66a"
+    },
+    "no-store-norske-leksikon": {
+      "notes": "1e67fecc"
+    },
+    "no-stortinget": {
+      "notes": "2c4da64f"
+    },
+    "no-strim": {
+      "notes": "e5b7aa06"
+    },
+    "no-sunnaas-sykehus-hf": {
+      "notes": "2da790b5"
+    },
+    "no-sykehuset-i-vestfold": {
+      "notes": "8e1cd4b3"
+    },
+    "no-sykehuset-innlandet-hf": {
+      "notes": "2da790b5"
+    },
+    "no-sykehuset-ostfold-hf": {
+      "notes": "2da790b5"
+    },
+    "no-sykehuset-telemark-hf": {
+      "notes": "2da790b5"
+    },
+    "no-sysselmesteren-pa-svalbard": {
+      "notes": "0a5cc805",
+      "restriction": "e04e84ea"
+    },
+    "no-tekna": {
+      "notes": "2c4da64f"
+    },
+    "no-telemark-fylkeskommune": {
+      "notes": "1463f298",
+      "restriction": "76796eed"
+    },
+    "no-telenor-norge": {
+      "notes": "2c4da64f"
+    },
+    "no-thon-gruppen": {
+      "notes": "2c4da64f"
+    },
+    "no-thon-hotels": {
+      "notes": "7f9da7d0",
+      "restriction": "e04e84ea"
+    },
+    "no-tolletaten": {
+      "notes": "2c4da64f"
+    },
+    "no-tv-2-norway": {
+      "notes": "57839149"
+    },
+    "no-universitetet-i-innlandet": {
+      "notes": "dd156717"
+    },
+    "no-university-of-bergen": {
+      "notes": "40d4acf8"
+    },
+    "no-university-of-oslo": {
+      "notes": "b59793da"
+    },
+    "no-utlendingsdirektoratet": {
+      "notes": "2c4da64f"
+    },
+    "no-valgdirektoratet": {
+      "notes": "2c4da64f"
+    },
+    "no-vestfold-fylkeskommune": {
+      "notes": "1463f298",
+      "restriction": "76796eed"
+    },
+    "no-vestland-fylkeskommune": {
+      "notes": "de9fa989"
+    },
+    "no-vestre-viken-hf": {
+      "notes": "2da790b5"
+    },
+    "no-veterinaerinstituttet": {
+      "notes": "2c4da64f"
+    },
+    "no-vipps-as": {
+      "notes": "90c8e1e8"
+    },
+    "no-vipps-mobilepay": {
+      "notes": "06f80fc0"
+    },
+    "no-voss-herad": {
+      "notes": "754b7659"
+    },
+    "no-vy": {
+      "notes": "fcfe7e91"
+    }
+  }
+}

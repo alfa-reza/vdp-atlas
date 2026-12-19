@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Brand-specific security.txt invites reports of found issues to the EQOM group contacts; separate brand from Pabo and EasyToys. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt khusus brand ini mengundang laporan temuan masalah ke kontak grup EQOM; brand terpisah dari Pabo dan EasyToys. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Brand-specific security.txt invites reports of found issues to the EQOM group contacts; separate brand from Pabo and EasyToys. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-aegirex",
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public HoF (no names yet); AGPL; audit locally",
-      "id": "HoF publik (belum ada nama); AGPL; audit lokal"
-    }
+    "notes": "public HoF (no names yet); AGPL; audit locally"
   },
   {
     "id": "fr-ag2r-la-mondiale",
@@ -109,10 +103,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CERT contact published in security.txt with an RFC 2350 acknowledgments link. Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak CERT diterbitkan di security.txt dengan tautan acknowledgments RFC 2350. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "CERT contact published in security.txt with an RFC 2350 acknowledgments link. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-agefi",
@@ -148,10 +139,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact at publisher Bey Medias published in security.txt. Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak keamanan di penerbit Bey Medias diterbitkan di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security contact at publisher Bey Medias published in security.txt. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-aix-marseille-universit-dircom-portals",
@@ -185,10 +173,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope limited to DIRCOM digital tools: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) and their modules; other AMU services are out of scope (\"adressez-vous au RSSI\"). Report to dircom-digital@univ-amu.fr. Policy states \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\". No financial reward; name in acknowledgements at fix publication with consent. Policy dated 2026-09-04.",
-      "id": "Cakupan terbatas pada alat digital DIRCOM: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) dan modulnya; layanan AMU lain di luar cakupan (\"adressez-vous au RSSI\"). Lapor ke dircom-digital@univ-amu.fr. Kebijakan menyatakan \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\". Tidak ada hadiah finansial; nama di ucapan terima kasih saat perbaikan dipublikasikan dengan persetujuan. Kebijakan tertanggal 2026-09-04."
-    }
+    "notes": "Scope limited to DIRCOM digital tools: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) and their modules; other AMU services are out of scope (\"adressez-vous au RSSI\"). Report to dircom-digital@univ-amu.fr. Policy states \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\". No financial reward; name in acknowledgements at fix publication with consent. Policy dated 2026-09-04."
   },
   {
     "id": "fr-albi",
@@ -226,10 +211,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt published by the City of Albi: Contact mailto:dsi-securite@mairie-albi.fr, Preferred-Languages fr, en, Acknowledgments https://dsi-securite.mairie-albi.fr/hall-of-fame.txt. The hall of fame thanks named researchers for past reports. No policy page or safe harbor text is included.",
-      "id": "security.txt yang diterbitkan Kota Albi: Contact mailto:dsi-securite@mairie-albi.fr, Preferred-Languages fr, en, Acknowledgments https://dsi-securite.mairie-albi.fr/hall-of-fame.txt. Hall of fame berterima kasih kepada peneliti yang disebutkan atas laporan sebelumnya. Tidak ada halaman kebijakan atau teks safe harbor."
-    }
+    "notes": "security.txt published by the City of Albi: Contact mailto:dsi-securite@mairie-albi.fr, Preferred-Languages fr, en, Acknowledgments https://dsi-securite.mairie-albi.fr/hall-of-fame.txt. The hall of fame thanks named researchers for past reports. No policy page or safe harbor text is included."
   },
   {
     "id": "fr-alternative-sante",
@@ -263,10 +245,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Publication of BioSanté Éditions; candidate contact is the publisher group VDP portal and the homepage is live, while the security.txt fetch returned 500. Reporting contact only; no testing authorization is stated.",
-      "id": "Publikasi BioSanté Éditions; kontak kandidat adalah portal VDP grup penerbit dan homepage aktif, sedangkan fetch security.txt menghasilkan 500. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Publication of BioSanté Éditions; candidate contact is the publisher group VDP portal and the homepage is live, while the security.txt fetch returned 500. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-alwaysdata",
@@ -301,10 +280,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bug bounty program documented in the help centre; reporting via the security site.",
-      "id": "Program bug bounty terdokumentasi di pusat bantuan; pelaporan melalui situs keamanan."
-    }
+    "notes": "Bug bounty program documented in the help centre; reporting via the security site."
   },
   {
     "id": "fr-annuaire-mairie",
@@ -339,10 +315,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt verified via gap evidence points reports to the site contact form. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt terverifikasi lewat evidence gap mengarahkan laporan ke formulir kontak situs. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt verified via gap evidence points reports to the site contact form. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-ap-hp-paris",
@@ -377,10 +350,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. official HoF with 1 entry; evaluation SLA 3 workdays; ⚠️ patient data",
-      "id": "Terbuka untuk peneliti internasional. HoF resmi 1 entri; SLA evaluasi 3 hari kerja; ⚠️ data pasien"
-    }
+    "notes": "Open to international researchers. official HoF with 1 entry; evaluation SLA 3 workdays; ⚠️ patient data"
   },
   {
     "id": "fr-auchan",
@@ -416,10 +386,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt verified via gap evidence gives a cybersecurity contact email. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak cybersecurity. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt verified via gap evidence gives a cybersecurity contact email. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-brake-point",
@@ -454,15 +421,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Prior written authorization required before any testing; new authorizations only for researchers with an established, verifiable track record",
-      "id": "Otorisasi tertulis sebelumnya wajib sebelum pengujian apa pun; otorisasi baru hanya untuk peneliti dengan rekam jejak yang mapan dan dapat diverifikasi"
+      "description": "Prior written authorization required before any testing; new authorizations only for researchers with an established, verifiable track record"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting something noticed needs no authorization; testing without authorization is outside the policy, so no open testing permission.",
-      "id": "Melaporkan sesuatu yang terlihat tidak perlu otorisasi; pengujian tanpa otorisasi di luar policy, jadi tidak ada izin pengujian terbuka."
-    }
+    "notes": "Reporting something noticed needs no authorization; testing without authorization is outside the policy, so no open testing permission."
   },
   {
     "id": "fr-breizh-cyber",
@@ -496,10 +459,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; Brittany territorial CSIRT whose RFC 2350 lists external attack-surface vulnerability scanning; the most explicit alerting culture in metropolitan France; contact@breizhcyber.bzh; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Bretagne yang RFC 2350-nya mencantumkan pemindaian kerentanan permukaan serangan eksternal; budaya alerting paling eksplisit di Prancis métropole; contact@breizhcyber.bzh; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; Brittany territorial CSIRT whose RFC 2350 lists external attack-surface vulnerability scanning; the most explicit alerting culture in metropolitan France; contact@breizhcyber.bzh; passive-findings channel"
   },
   {
     "id": "fr-brgm",
@@ -535,10 +495,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PGP-signed security.txt verified via gap evidence gives an incident contact, PGP key and acknowledgments page. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt bertanda tangan PGP terverifikasi lewat evidence gap memberi kontak insiden, kunci PGP dan halaman acknowledgments. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "PGP-signed security.txt verified via gap evidence gives an incident contact, PGP key and acknowledgments page. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-bureau-veritas",
@@ -574,10 +531,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-butagaz",
@@ -612,10 +566,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-caenhackyou-universit-de-caen-normandie",
@@ -648,15 +599,11 @@
     ],
     "restriction": {
       "type": "students_staff",
-      "en": "Open only to students of Université de Caen Normandie reporting from an @etu.unicaen.fr address",
-      "id": "Hanya terbuka bagi mahasiswa Université de Caen Normandie yang melapor dari alamat @etu.unicaen.fr"
+      "description": "Open only to students of Université de Caen Normandie reporting from an @etu.unicaen.fr address"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "\"nous autorisons expressément les tests\"; a practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward.",
-      "id": "\"nous autorisons expressément les tests\"; arena latihan untuk mahasiswa, dengan aturan jelas (tanpa akses data pihak ketiga, tanpa DoS, tanpa social engineering, tanpa persistensi). Kredit Hall of Fame publik dengan persetujuan; tanpa hadiah uang."
-    }
+    "notes": "\"nous autorisons expressément les tests\"; a practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward."
   },
   {
     "policy_url": "https://carrefour.com/disclosure",
@@ -697,10 +644,7 @@
     "category": "company",
     "program_type": "passive",
     "official_url": "https://carrefour.com/disclosure",
-    "notes": {
-      "en": "Group vulnerability disclosure policy asks researchers to notify Carrefour of found vulnerabilities, with no reward program and no testing authorization stated.",
-      "id": "Kebijakan vulnerability disclosure grup meminta peneliti memberi tahu Carrefour tentang kerentanan yang ditemukan, tanpa program reward dan tanpa izin pengujian yang dinyatakan."
-    }
+    "notes": "Group vulnerability disclosure policy asks researchers to notify Carrefour of found vulnerabilities, with no reward program and no testing authorization stated."
   },
   {
     "id": "fr-cea",
@@ -737,10 +681,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CERT-CEA page covers incident coordination and notification by email; it does not invite good-faith testing in the evidence. Reporting contact only; no testing authorization is stated.",
-      "id": "Halaman CERT-CEA mencakup koordinasi insiden dan notifikasi lewat email; halaman itu tidak mengundang pengujian good-faith dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "CERT-CEA page covers incident coordination and notification by email; it does not invite good-faith testing in the evidence. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-centre-cyber-du-pacifique",
@@ -774,10 +715,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; French territorial CSIRT (with ANSSI), hotline 505300; significant incidents route via CERT-FR; official page requires direct browser verification; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT teritorial Prancis (bersama ANSSI), hotline 505300; insiden signifikan lewat CERT-FR; halaman resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; French territorial CSIRT (with ANSSI), hotline 505300; significant incidents route via CERT-FR; official page requires direct browser verification; passive-findings channel"
   },
   {
     "id": "fr-cert-sant",
@@ -811,10 +749,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; health-sector CERT; escalation route for serious CHU/hôpital exposures; never access patient data, minimal passive evidence only; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CERT sektoral kesehatan; jalur eskalasi untuk paparan serius CHU/hôpital; jangan pernah mengakses data pasien, bukti pasif seminimal mungkin; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; health-sector CERT; escalation route for serious CHU/hôpital exposures; never access patient data, minimal passive evidence only; passive-findings channel"
   },
   {
     "id": "fr-chu-lyon",
@@ -848,10 +783,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. explicitly no bug bounty; ack within 2 weeks; ⚠️ health data; contact email in security.txt (verify live)",
-      "id": "Terbuka untuk peneliti internasional. eksplisit bukan bug bounty; ack dalam 2 minggu; ⚠️ data kesehatan; email kontak di security.txt (verifikasi live)"
-    }
+    "notes": "Open to international researchers. explicitly no bug bounty; ack within 2 weeks; ⚠️ health data; contact email in security.txt (verify live)"
   },
   {
     "id": "fr-cleanfox",
@@ -887,10 +819,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reports go to NielsenIQ product security; Cleanfox is a NielsenIQ company product. Reporting contact only; no testing permission is stated.",
-      "id": "Laporan ke product security NielsenIQ; Cleanfox produk perusahaan NielsenIQ. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reports go to NielsenIQ product security; Cleanfox is a NielsenIQ company product. Reporting contact only; no testing permission is stated."
   },
   {
     "id": "fr-coface",
@@ -919,10 +848,7 @@
       "unknown"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "Security.txt states Coface does not currently have a bug bounty program and cannot transfer money without a formal contract.",
-      "id": "Security.txt menyatakan Coface saat ini tidak memiliki program bug bounty dan tidak dapat mentransfer uang tanpa kontrak formal."
-    },
+    "reward_details": "Security.txt states Coface does not currently have a bug bounty program and cannot transfer money without a formal contract.",
     "languages": [
       "FR",
       "EN"
@@ -930,10 +856,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt explicitly states there is no bug bounty program and thanks reporters. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt secara eksplisit menyatakan tidak ada program bug bounty dan berterima kasih kepada pelapor. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt explicitly states there is no bug bounty program and thanks reporters. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-courroie-distribution",
@@ -969,10 +892,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-credit-mutuel-de-bretagne",
@@ -1008,10 +928,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt points to the Arkéa group CERT contact page. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt menunjuk halaman kontak CERT grup Arkéa. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt points to the Arkéa group CERT contact page. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-cryptoast",
@@ -1047,10 +964,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only, expired in 2023; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt, kedaluwarsa pada 2023; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only, expired in 2023; no testing authorization is stated."
   },
   {
     "id": "fr-csirt-atlantic-accyb",
@@ -1084,10 +998,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; one door for Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 is stale (PGP key expired 30 Jun 2025); verify current contact before reporting; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; satu pintu untuk Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 usang (kunci PGP kedaluwarsa 30 Jun 2025); verifikasi kontak terkini sebelum melapor; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; one door for Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 is stale (PGP key expired 30 Jun 2025); verify current contact before reporting; passive-findings channel"
   },
   {
     "id": "fr-csirt-bourgogne-franche-comt",
@@ -1121,10 +1032,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CSIRT BFC transparency page for passive reporting requiring prior written authorization.",
-      "id": "Halaman transparansi CSIRT BFC untuk pelaporan pasif yang memerlukan otorisasi tertulis sebelumnya."
-    }
+    "notes": "CSIRT BFC transparency page for passive reporting requiring prior written authorization."
   },
   {
     "id": "fr-csirt-cybercorsica",
@@ -1158,10 +1066,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; Corsica territorial CSIRT, operational since Apr 2024, strategy adopted Apr 2026; small island ecosystem still maturing; very low competition; contact@cyber.corsica; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Korsika, operasional sejak Apr 2024, strategi diadopsi Apr 2026; ekosistem pulau kecil masih matang; kompetisi sangat rendah; contact@cyber.corsica; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; Corsica territorial CSIRT, operational since Apr 2024, strategy adopted Apr 2026; small island ecosystem still maturing; very low competition; contact@cyber.corsica; passive-findings channel"
   },
   {
     "id": "fr-csirt-hauts-de-france",
@@ -1195,10 +1100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; territorial CSIRT with secure BlueFiles deposit; urgence-cyber@csirt-hdf.fr; natural escalation partner for Université de Lille findings; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial dengan deposit aman BlueFiles; urgence-cyber@csirt-hdf.fr; pasangan eskalasi alami untuk temuan Université de Lille; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; territorial CSIRT with secure BlueFiles deposit; urgence-cyber@csirt-hdf.fr; natural escalation partner for Université de Lille findings; passive-findings channel"
   },
   {
     "id": "fr-csirt-la-r-union-cyber-r-union",
@@ -1232,10 +1134,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; most proactive French territorial CSIRT: continuous attack-surface monitoring of .re domains + RFC 2350/PGP; report Université de La Réunion / CHU Réunion findings through the CSIRT; csirt@cyber-reunion.fr; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Prancis paling proaktif: pemantauan permukaan serangan domain .re berkelanjutan + RFC 2350/PGP; laporkan temuan Université de La Réunion / CHU Réunion melalui CSIRT; csirt@cyber-reunion.fr; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; most proactive French territorial CSIRT: continuous attack-surface monitoring of .re domains + RFC 2350/PGP; report Université de La Réunion / CHU Réunion findings through the CSIRT; csirt@cyber-reunion.fr; passive-findings channel"
   },
   {
     "id": "fr-cyber-assistance-auvergne-rhone-alpes",
@@ -1269,15 +1168,11 @@
     ],
     "restriction": {
       "type": "local_only",
-      "en": "The service is aimed at organisations of the Auvergne-Rhône-Alpes territory.",
-      "id": "Layanan ditujukan bagi organisasi di wilayah Auvergne-Rhône-Alpes."
+      "description": "The service is aimed at organisations of the Auvergne-Rhône-Alpes territory."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional cyber incident response centre (CSIRT territorial) for Auvergne-Rhône-Alpes, listed by CERT-FR. Incidents are reported on 04 72 40 56 56 or through the contact page; the site offers diagnosis and guidance in coordination with qualified experts. No testing rules or safe harbor are published.",
-      "id": "Pusat respons insiden siber regional (CSIRT territorial) untuk Auvergne-Rhône-Alpes, terdaftar di CERT-FR. Insiden dilaporkan melalui 04 72 40 56 56 atau halaman kontak; situs menawarkan diagnosis dan pendampingan bersama pakar bersertifikat. Tidak ada aturan pengujian atau safe harbor."
-    }
+    "notes": "Regional cyber incident response centre (CSIRT territorial) for Auvergne-Rhône-Alpes, listed by CERT-FR. Incidents are reported on 04 72 40 56 56 or through the contact page; the site offers diagnosis and guidance in coordination with qualified experts. No testing rules or safe harbor are published."
   },
   {
     "id": "fr-cyber-occ",
@@ -1311,10 +1206,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; ANSSI-recognized Occitanie territorial CSIRT; urgence@cyberocc.fr; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Occitanie yang diakui ANSSI; urgence@cyberocc.fr; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; ANSSI-recognized Occitanie territorial CSIRT; urgence@cyberocc.fr; passive-findings channel"
   },
   {
     "id": "fr-cyber-ponse-centre-val-de-loire",
@@ -1348,10 +1240,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; regional CSIRT (GIP RECIA) for PME/collectivités; regional escalation route for the Bourges area; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT regional (GIP RECIA) untuk PME/collectivités; jalur eskalasi regional untuk kawasan Bourges; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; regional CSIRT (GIP RECIA) for PME/collectivités; regional escalation route for the Bourges area; passive-findings channel"
   },
   {
     "id": "fr-d-partement-de-la-gironde",
@@ -1385,10 +1274,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy updated 2026-07-02. Everyone is encouraged to report, including researchers, partners, CSIRT/CERT, residents and staff; vulnerabilites@gironde.fr, OpenPGP supported. \"Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique\"; an effort commitment, not an absolute waiver. Reports and resulting implementations are accepted without compensation.",
-      "id": "Kebijakan diperbarui 2026-07-02. Semua pihak didorong melapor, termasuk peneliti, mitra, CSIRT/CERT, warga dan pegawai; vulnerabilites@gironde.fr, OpenPGP didukung. \"Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique\"; komitmen upaya, bukan pembebasan mutlak. Laporan dan implementasi hasilnya diterima tanpa kompensasi."
-    }
+    "notes": "Policy updated 2026-07-02. Everyone is encouraged to report, including researchers, partners, CSIRT/CERT, residents and staff; vulnerabilites@gironde.fr, OpenPGP supported. \"Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique\"; an effort commitment, not an absolute waiver. Reports and resulting implementations are accepted without compensation."
   },
   {
     "id": "fr-dcode",
@@ -1423,10 +1309,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt points to a general contact page; no testing authorization is stated.",
-      "id": "Security.txt mengarah ke halaman kontak umum; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt points to a general contact page; no testing authorization is stated."
   },
   {
     "id": "fr-decathlon",
@@ -1468,10 +1351,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
-      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
-    }
+    "notes": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions."
   },
   {
     "id": "fr-dept-bouches-seines-vdp",
@@ -1506,10 +1386,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The Département des Bouches-du-Rhône (departmental council, subnational government) publishes a Vulnerability Disclosure Policy page inviting responsible disclosure. It provides an explicit safe harbor commitment for good-faith researchers. Evidence was captured verbatim from the VDP page. Contact via security@bouchesseines.fr.",
-      "id": "Département des Bouches-du-Rhône (dewan departmental, pemerintah subnasional) mempublikasikan halaman Kebijakan Divulgasi Kerentanan yang mengundang pengungkapan bertanggung jawab. Menyediakan komitmen safe harbor eksplisit untuk peneliti yang berniat baik. Bukti ditangkap secara kata demi kata dari halaman VDP. Kontak via security@bouchesseines.fr."
-    }
+    "notes": "The Département des Bouches-du-Rhône (departmental council, subnational government) publishes a Vulnerability Disclosure Policy page inviting responsible disclosure. It provides an explicit safe harbor commitment for good-faith researchers. Evidence was captured verbatim from the VDP page. Contact via security@bouchesseines.fr."
   },
   {
     "id": "fr-devinci",
@@ -1545,10 +1422,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt encourages reporting discovered vulnerabilities to the IT department; no testing authorization is stated.",
-      "id": "Security.txt mendorong pelaporan kerentanan yang ditemukan ke departemen TI; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt encourages reporting discovered vulnerabilities to the IT department; no testing authorization is stated."
   },
   {
     "id": "fr-ekwateur",
@@ -1583,10 +1457,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt email contact with an acknowledgments page; no testing authorization is stated.",
-      "id": "Kontak email security.txt dengan halaman pengakuan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt email contact with an acknowledgments page; no testing authorization is stated."
   },
   {
     "id": "fr-ensicaen",
@@ -1622,10 +1493,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt verified via gap evidence gives the school RSSI contact email. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak RSSI sekolah. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt verified via gap evidence gives the school RSSI contact email. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-entrevue",
@@ -1661,10 +1529,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-etsi",
@@ -1698,10 +1563,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "European standards institute headquartered in France with a coordinated vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Lembaga standar Eropa yang berbasis di Prancis dengan kebijakan pengungkapan kerentanan terkoordinasi. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
+    "notes": "European standards institute headquartered in France with a coordinated vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "fr-evaneos",
@@ -1738,10 +1600,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy welcomes researcher feedback with scope and testing rules; no bounty or rewards.",
-      "id": "Policy disclosure kerentanan menyambut masukan peneliti dengan cakupan dan aturan pengujian; tanpa bounty atau hadiah."
-    }
+    "notes": "Vulnerability disclosure policy welcomes researcher feedback with scope and testing rules; no bounty or rewards."
   },
   {
     "id": "fr-ffvl",
@@ -1777,10 +1636,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt verified via gap evidence gives a federation IT contact email. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak IT federasi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt verified via gap evidence gives a federation IT contact email. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-fichier-pdf",
@@ -1816,10 +1672,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official policy verified via gap evidence invites searching for flaws on fichier-pdf.fr addresses within stated rules, with no financial reward and name citation on request.",
-      "id": "Policy resmi terverifikasi lewat evidence gap mengundang pencarian celah di alamat fichier-pdf.fr dalam aturan yang dinyatakan, tanpa hadiah finansial dan nama dicantumkan atas permintaan."
-    }
+    "notes": "Official policy verified via gap evidence invites searching for flaws on fichier-pdf.fr addresses within stated rules, with no financial reward and name citation on request."
   },
   {
     "id": "fr-fnac-darty",
@@ -1855,10 +1708,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "fr-fortuneo",
@@ -1894,10 +1744,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt directs reports to the parent group CERT Arkéa; no testing authorization is stated.",
-      "id": "Security.txt mengarahkan laporan ke CERT Arkéa grup induk; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt directs reports to the parent group CERT Arkéa; no testing authorization is stated."
   },
   {
     "id": "fr-france-anssi-cert-fr",
@@ -1931,10 +1778,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National coordination channel for vulnerability reports to ANSSI; passive-findings channel, not a general testing authorization.",
-      "id": "Kanal koordinasi nasional untuk laporan kerentanan ke ANSSI; kanal temuan pasif, bukan otorisasi pengujian umum."
-    }
+    "notes": "National coordination channel for vulnerability reports to ANSSI; passive-findings channel, not a general testing authorization."
   },
   {
     "id": "fr-france-travail",
@@ -1972,10 +1816,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt on francetravail.fr points to the former Pôle emploi VDP portal; no policy text inviting testing is in evidence. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt di francetravail.fr menunjuk portal VDP bekas Pôle emploi; tidak ada teks policy yang mengundang pengujian dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt on francetravail.fr points to the former Pôle emploi VDP portal; no policy text inviting testing is in evidence. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-free",
@@ -2011,10 +1852,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PGP-signed security.txt points to the Iliad/Free VDP policy portal; no policy text inviting testing is in evidence. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt bertanda tangan PGP menunjuk portal policy VDP Iliad/Free; tidak ada teks policy yang mengundang pengujian dalam bukti. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "PGP-signed security.txt points to the Iliad/Free VDP policy portal; no policy text inviting testing is in evidence. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-gladia",
@@ -2041,10 +1879,7 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Critical $2,000, High $1,000, Medium $250, Low $50, paid in USD by bank transfer.",
-      "id": "Critical $2.000, High $1.000, Medium $250, Low $50, dibayar dalam USD via transfer bank."
-    },
+    "reward_details": "Critical $2,000, High $1,000, Medium $250, Low $50, paid in USD by bank transfer.",
     "languages": [
       "EN",
       "FR"
@@ -2052,10 +1887,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bug bounty for eu.api.gladia.io, us.api.gladia.io, eu.app.gladia.io and us.app.gladia.io with research guidelines and paid rewards.",
-      "id": "Bug bounty untuk eu.api.gladia.io, us.api.gladia.io, eu.app.gladia.io, dan us.app.gladia.io dengan panduan riset dan hadiah berbayar."
-    }
+    "notes": "Bug bounty for eu.api.gladia.io, us.api.gladia.io, eu.app.gladia.io and us.app.gladia.io with research guidelines and paid rewards."
   },
   {
     "id": "fr-grand-est-cybers-curit",
@@ -2089,10 +1921,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; Grand Est territorial CSIRT (Région Grand Est), RFC 2350 published, 24/7 web hotline; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Grand Est (Région Grand Est), RFC 2350 terpublikasi, hotline web 24/7; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; Grand Est territorial CSIRT (Région Grand Est), RFC 2350 published, 24/7 web hotline; passive-findings channel"
   },
   {
     "category": "subnational_government",
@@ -2113,10 +1942,7 @@
       "FR"
     ],
     "name": "Grand Lyon (Métropole de Lyon)",
-    "notes": {
-      "en": "security.txt read directly on the official domain; contact ssi@grandlyon.com only, with no policy page, testing invitation or safe harbor promise in the file; passive-findings channel",
-      "id": "security.txt dibaca langsung di domain resmi; hanya kontak ssi@grandlyon.com, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file; kanal temuan pasif"
-    },
+    "notes": "security.txt read directly on the official domain; contact ssi@grandlyon.com only, with no policy page, testing invitation or safe harbor promise in the file; passive-findings channel",
     "official_url": "https://www.grandlyon.com",
     "pgp_key_url": null,
     "policy_url": "https://www.grandlyon.com/security.txt",
@@ -2169,10 +1995,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CERT Groupe BPCE contact published in security.txt. Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak CERT Groupe BPCE diterbitkan di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "CERT Groupe BPCE contact published in security.txt. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-groupe-la-poste",
@@ -2205,10 +2028,7 @@
       "unknown"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "Security.txt states the sites generally have no specific bug bounty program.",
-      "id": "Security.txt menyatakan situs-situsnya secara umum tidak memiliki program bug bounty khusus."
-    },
+    "reward_details": "Security.txt states the sites generally have no specific bug bounty program.",
     "languages": [
       "FR",
       "EN"
@@ -2216,10 +2036,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Colissimo security.txt directs reports to CERT La Poste and states there is generally no bug bounty program; the linked VDP page text in evidence does not invite testing. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt Colissimo mengarahkan laporan ke CERT La Poste dan menyatakan secara umum tidak ada program bug bounty; teks halaman VDP tertaut dalam bukti tidak mengundang pengujian. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Colissimo security.txt directs reports to CERT La Poste and states there is generally no bug bounty program; the linked VDP page text in evidence does not invite testing. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-hello-watt",
@@ -2254,10 +2071,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "fr-kiln",
@@ -2293,10 +2107,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Self-published vulnerability disclosure policy authorizing good faith security research within its scope and guidelines; a subset of systems has separate bounty arrangements. Check the official policy for current scope and rules.",
-      "id": "Policy vulnerability disclosure yang diterbitkan sendiri dan mengizinkan riset keamanan good faith dalam cakupan dan pedomannya; sebagian sistem memiliki pengaturan bounty terpisah. Periksa policy resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Self-published vulnerability disclosure policy authorizing good faith security research within its scope and guidelines; a subset of systems has separate bounty arrangements. Check the official policy for current scope and rules."
   },
   {
     "id": "fr-kreezalid",
@@ -2331,10 +2142,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure page linked from security.txt.",
-      "id": "Halaman responsible disclosure tertaut dari security.txt."
-    }
+    "notes": "Responsible disclosure page linked from security.txt."
   },
   {
     "id": "fr-kryll",
@@ -2370,10 +2178,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt states there is no bug bounty and security testing is not authorised; report findings privately by email. Reporting channel only. No permission for security testing is stated.",
-      "id": "Security.txt menyatakan tidak ada bug bounty dan pengujian keamanan tidak diizinkan; laporkan temuan secara privat via email. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security.txt states there is no bug bounty and security testing is not authorised; report findings privately by email. Reporting channel only. No permission for security testing is stated."
   },
   {
     "id": "fr-la-fabrique-de-la-cite",
@@ -2407,10 +2212,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vinci's CERT page covers La Fabrique de la Cité, a subsidiary of the French construction group.",
-      "id": "Halaman CERT Vinci mencakup La Fabrique de la Cité, anak perusahaan grup konstruksi Prancis."
-    }
+    "notes": "Vinci's CERT page covers La Fabrique de la Cité, a subsidiary of the French construction group."
   },
   {
     "id": "fr-la-fabrique-du-net",
@@ -2446,10 +2248,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "fr-la-france-insoumise",
@@ -2486,10 +2285,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only, expired 2022-04-30 but still published. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt, kedaluwarsa 2022-04-30 tetapi masih diterbitkan. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only, expired 2022-04-30 but still published. No testing authorization is stated."
   },
   {
     "id": "fr-laas-cnrs",
@@ -2525,10 +2321,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "fr-le-figaro",
@@ -2564,10 +2357,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt verified via gap evidence gives a security contact email. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak keamanan. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt verified via gap evidence gives a security contact email. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-le-livre-scolaire",
@@ -2602,10 +2392,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only, expired 2025-12-31 but still published. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt, kedaluwarsa 2025-12-31 tetapi masih diterbitkan. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only, expired 2025-12-31 but still published. No testing authorization is stated."
   },
   {
     "id": "fr-ledenicheur",
@@ -2640,10 +2427,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "fr-lemagit",
@@ -2680,10 +2464,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact via Informa TechTarget; linked policy is a privacy policy, not a testing policy. No testing authorization is stated.",
-      "id": "Kontak pelaporan security.txt melalui Informa TechTarget; policy yang ditautkan adalah kebijakan privasi, bukan policy pengujian. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact via Informa TechTarget; linked policy is a privacy policy, not a testing policy. No testing authorization is stated."
   },
   {
     "id": "fr-leroy-merlin",
@@ -2721,10 +2502,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "French group CSIRT reporting contact published in security.txt on the Polish domain, canonical on the French domain. No permission to test is stated.",
-      "id": "Kontak pelaporan CSIRT grup Prancis diterbitkan di security.txt pada domain Polandia, kanonis pada domain Prancis. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "French group CSIRT reporting contact published in security.txt on the Polish domain, canonical on the French domain. No permission to test is stated."
   },
   {
     "id": "fr-liora",
@@ -2759,10 +2537,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security issues are reported to the parent group security email published in security.txt. Reporting channel only. No permission for security testing is stated.",
-      "id": "Isu keamanan dilaporkan ke email keamanan grup induk yang diterbitkan di security.txt. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security issues are reported to the parent group security email published in security.txt. Reporting channel only. No permission for security testing is stated."
   },
   {
     "id": "fr-lopinion",
@@ -2798,10 +2573,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "fr-m6",
@@ -2838,10 +2610,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt on m6.fr asks reports to the Bedrock Streaming security contact of Groupe M6. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt di m6.fr meminta laporan ke kontak keamanan Bedrock Streaming milik Groupe M6. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt on m6.fr asks reports to the Bedrock Streaming security contact of Groupe M6. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-matmut",
@@ -2876,10 +2645,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt read via gap evidence gives a cyber SOC contact email; the file expiry date has passed. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt terbaca lewat evidence gap memberi email kontak cyber SOC; tanggal kedaluwarsa berkas sudah lewat. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt read via gap evidence gives a cyber SOC contact email; the file expiry date has passed. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-mines-saint-etienne",
@@ -2914,10 +2680,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-msa",
@@ -2954,10 +2717,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists abuse@msa.fr and the social-sector CERT cert@cert-social.fr as reporting contacts only; no testing permission is stated.",
-      "id": "security.txt mencantumkan abuse@msa.fr dan CERT sektor sosial cert@cert-social.fr sebagai kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists abuse@msa.fr and the social-sector CERT cert@cert-social.fr as reporting contacts only; no testing permission is stated."
   },
   {
     "id": "fr-mus-e-du-louvre",
@@ -2992,10 +2752,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official security.txt is stale (Expires: 2024-01-01) but still published. Guidelines request reasonable remediation time and forbid DoS/DDoS, physical testing and social engineering. Passive channel; treat as low-reliability contact.",
-      "id": "security.txt resmi sudah kedaluwarsa (Expires: 2024-01-01) tetapi masih dipublikasikan. Pedoman meminta waktu remediasi wajar dan melarang DoS/DDoS, pengujian fisik, dan social engineering. Kanal pasif; keandalan kontak rendah."
-    }
+    "notes": "Official security.txt is stale (Expires: 2024-01-01) but still published. Guidelines request reasonable remediation time and forbid DoS/DDoS, physical testing and social engineering. Passive channel; treat as low-reliability contact."
   },
   {
     "id": "fr-musee-picasso-paris",
@@ -3031,10 +2788,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "fr-normandie-cyber",
@@ -3069,15 +2823,11 @@
     ],
     "restriction": {
       "type": "local_only",
-      "en": "The service targets regional SMEs, mid-caps and intermediate-sized local authorities in Normandie.",
-      "id": "Layanan ditujukan bagi UKM, perusahaan menengah, dan pemerintah daerah berukuran menengah di Normandie."
+      "description": "The service targets regional SMEs, mid-caps and intermediate-sized local authorities in Normandie."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional cyber emergency centre (CSIRT) for Normandie, operated by AD Normandie with the Région Normandie and ANSSI. It offers an incident hotline and first-level assistance to regional SMEs, mid-caps and local authorities. The page does not publish testing rules or safe harbor.",
-      "id": "Pusat darurat siber regional (CSIRT) untuk Normandie, dijalankan oleh AD Normandie bersama Région Normandie dan ANSSI. Menyediakan hotline insiden dan bantuan tingkat pertama bagi UKM, perusahaan menengah, dan pemerintah daerah setempat. Halaman tidak memuat aturan pengujian atau safe harbor."
-    }
+    "notes": "Regional cyber emergency centre (CSIRT) for Normandie, operated by AD Normandie with the Région Normandie and ANSSI. It offers an incident hotline and first-level assistance to regional SMEs, mid-caps and local authorities. The page does not publish testing rules or safe harbor."
   },
   {
     "id": "fr-oney",
@@ -3114,10 +2864,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt directs security reports to CERT Groupe BPCE at cert@bpce.fr only; no testing permission is stated.",
-      "id": "security.txt mengarahkan laporan keamanan ke CERT Groupe BPCE di cert@bpce.fr saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt directs security reports to CERT Groupe BPCE at cert@bpce.fr only; no testing permission is stated."
   },
   {
     "id": "fr-operis",
@@ -3153,10 +2900,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "fr-orange",
@@ -3192,10 +2936,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "fr-outscale",
@@ -3231,10 +2972,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Paid bug bounty run with YesWeHack; check the official page for current scope and rules.",
-      "id": "Bug bounty berbayar bersama YesWeHack; periksa halaman resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Paid bug bounty run with YesWeHack; check the official page for current scope and rules."
   },
   {
     "id": "fr-pathe",
@@ -3273,10 +3011,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
-      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Acknowledgement target 5 days. Check the official policy for current scope and rules."
   },
   {
     "id": "fr-pays-de-la-loire-cyberassistance",
@@ -3312,15 +3047,11 @@
     ],
     "restriction": {
       "type": "local_only",
-      "en": "Support is limited to organisations located in the Pays de la Loire region.",
-      "id": "Dukungan terbatas pada organisasi yang berlokasi di wilayah Pays de la Loire."
+      "description": "Support is limited to organisations located in the Pays de la Loire region."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional incident response CSIRT of the Pays de la Loire Region (Gigalis). The RFC 2350 says the beneficiaries are organisations located in Pays de la Loire (SMEs, mid-caps, local authorities, associations). Incident hotline 0 800 100 200, available 24/7 excluding holidays; PGP key 0x2C3D542D. No testing rules or safe harbor are stated.",
-      "id": "CSIRT respons insiden regional Pays de la Loire (Gigalis). RFC 2350 menyebutkan penerima manfaat adalah organisasi yang berlokasi di Pays de la Loire (UKM, perusahaan menengah, pemerintah daerah, asosiasi). Hotline insiden 0 800 100 200, tersedia 24/7 kecuali hari libur; kunci PGP 0x2C3D542D. Tidak ada aturan pengujian atau safe harbor."
-    }
+    "notes": "Regional incident response CSIRT of the Pays de la Loire Region (Gigalis). The RFC 2350 says the beneficiaries are organisations located in Pays de la Loire (SMEs, mid-caps, local authorities, associations). Incident hotline 0 800 100 200, available 24/7 excluding holidays; PGP key 0x2C3D542D. No testing rules or safe harbor are stated."
   },
   {
     "id": "fr-radio-france",
@@ -3366,10 +3097,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Group security.txt reporting contact covering Radio France station sites; no testing authorization is stated.",
-      "id": "Kontak pelaporan security.txt grup untuk situs stasiun Radio France; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Group security.txt reporting contact covering Radio France station sites; no testing authorization is stated."
   },
   {
     "id": "fr-registre-numerique",
@@ -3405,10 +3133,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists operator contact securite@publilegal.fr for reporting only; no testing permission is stated.",
-      "id": "security.txt mencantumkan kontak operator securite@publilegal.fr untuk pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists operator contact securite@publilegal.fr for reporting only; no testing permission is stated."
   },
   {
     "id": "fr-sante",
@@ -3443,10 +3168,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists security@esante.gouv.fr as reporting contact only and expired 2024-01-01; no testing permission is stated.",
-      "id": "security.txt mencantumkan security@esante.gouv.fr sebagai kontak pelaporan saja dan kedaluwarsa 2024-01-01; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists security@esante.gouv.fr as reporting contact only and expired 2024-01-01; no testing permission is stated."
   },
   {
     "id": "fr-scrapfly",
@@ -3482,10 +3204,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scrapfly is a web scraping API; its bug bounty program is closed and its security.txt lists a reporting contact. Reporting channel only; no permission to test is stated.",
-      "id": "Scrapfly adalah API web scraping; program bug bounty-nya tutup dan security.txt-nya mencantumkan kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Scrapfly is a web scraping API; its bug bounty program is closed and its security.txt lists a reporting contact. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fr-selectra",
@@ -3522,10 +3241,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive reporting channel: the security.txt on the Spanish Selectra site lists the group security contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated.",
-      "id": "Kanal pelaporan passive: security.txt di situs Selectra Spanyol mencantumkan kontak keamanan grup. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive reporting channel: the security.txt on the Spanish Selectra site lists the group security contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated."
   },
   {
     "id": "fr-sengager",
@@ -3560,10 +3276,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "fr-service-public",
@@ -3600,10 +3313,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt verified via gap evidence points reports to the official bug contact form; the annuaire subdomain shares the same contact. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt terverifikasi lewat evidence gap mengarahkan laporan ke formulir kontak bug resmi; subdomain annuaire memakai kontak yang sama. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt verified via gap evidence points reports to the official bug contact form; the annuaire subdomain shares the same contact. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-sfr",
@@ -3639,10 +3349,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "fr-silae",
@@ -3678,10 +3385,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "fr-sipf-dsi-polyn-sie-fran-aise",
@@ -3715,10 +3419,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; territorial IT service with a dedicated security team; a CRC/CSIRT (Clusir Tahiti) is being set up ahead of the 2027 Pacific Games; early-mover window; report .pf passive findings politely in French; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; layanan TI teritorial dengan tim keamanan khusus; CRC/CSIRT (Clusir Tahiti) sedang dibentuk menjelang Jeux du Pacifique 2027; jendela early-mover; laporkan temuan pasif .pf dengan sopan dalam bahasa Prancis; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; territorial IT service with a dedicated security team; a CRC/CSIRT (Clusir Tahiti) is being set up ahead of the 2027 Pacific Games; early-mover window; report .pf passive findings politely in French; passive-findings channel"
   },
   {
     "id": "fr-slate",
@@ -3754,10 +3455,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "fr-societe-des-grands-projets",
@@ -3796,10 +3494,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "fr-spiko",
@@ -3835,10 +3530,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No testing authorization is stated; report only findings you already have. Security contact published in security.txt.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
-    }
+    "notes": "No testing authorization is stated; report only findings you already have. Security contact published in security.txt."
   },
   {
     "id": "fr-symetrie",
@@ -3874,10 +3566,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Coordinated vulnerability disclosure policy welcomes responsible disclosure reports by email; no invitation or permission for security testing is stated in the evidence.",
-      "id": "Kebijakan coordinated vulnerability disclosure menyambut laporan responsible disclosure melalui email; tidak ada undangan atau izin pengujian keamanan yang dinyatakan dalam evidence."
-    }
+    "notes": "Coordinated vulnerability disclosure policy welcomes responsible disclosure reports by email; no invitation or permission for security testing is stated in the evidence."
   },
   {
     "id": "fr-tribune-de-lyon",
@@ -3913,10 +3602,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt verified via gap evidence gives a publisher group security contact email. Reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt terverifikasi lewat evidence gap memberi email kontak keamanan grup penerbit. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt verified via gap evidence gives a publisher group security contact email. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fr-unitag",
@@ -3952,10 +3638,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No testing authorization is stated; report only findings you already have. Security contact published in security.txt.",
-      "id": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
-    }
+    "notes": "No testing authorization is stated; report only findings you already have. Security contact published in security.txt."
   },
   {
     "id": "fr-universit-bordeaux-montaigne",
@@ -3989,10 +3672,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; rssi@u-bordeaux-montaigne.fr for security incidents (incident-phishing@ for phishing); mid-size humanities university; classic rarely-known target; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; rssi@u-bordeaux-montaigne.fr untuk insiden keamanan (incident-phishing@ untuk phishing); universitas humaniora ukuran menengah; target jarang diketahui yang khas; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; rssi@u-bordeaux-montaigne.fr for security incidents (incident-phishing@ for phishing); mid-size humanities university; classic rarely-known target; passive-findings channel"
   },
   {
     "id": "fr-universit-de-la-rochelle",
@@ -4026,10 +3706,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; small-mid Atlantic-coast university; rssi@univ-lr.fr + abuse@univ-lr.fr; smaller web surface, very low competition; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; universitas kecil-menengah pesisir Atlantik; rssi@univ-lr.fr + abuse@univ-lr.fr; permukaan web lebih kecil, kompetisi sangat rendah; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; small-mid Atlantic-coast university; rssi@univ-lr.fr + abuse@univ-lr.fr; smaller web surface, very low competition; passive-findings channel"
   },
   {
     "id": "fr-universit-de-lille",
@@ -4063,10 +3740,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; request written acknowledgment; the one French university explicitly routing \"tout visiteur externe\" (any external visitor) incident reports to a named service (copy rssi@univ-lille.fr); large university, very low external-researcher competition; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; minta acknowledgment tertulis; satu-satunya universitas Prancis yang secara eksplisit mengarahkan laporan insiden \"tout visiteur externe\" (setiap pengunjung eksternal) ke layanan bernama (tembusan rssi@univ-lille.fr); universitas besar, kompetisi peneliti eksternal sangat rendah; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; request written acknowledgment; the one French university explicitly routing \"tout visiteur externe\" (any external visitor) incident reports to a named service (copy rssi@univ-lille.fr); large university, very low external-researcher competition; passive-findings channel"
   },
   {
     "id": "fr-universit-de-lorraine",
@@ -4100,10 +3774,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; mature SSI governance (three named RSSI + per-component CSSI, escalation to CERT-RENATER); rssi@univ-lorraine.fr; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; tata kelola SSI matang (tiga RSSI bernama + CSSI per komponen, eskalasi ke CERT-RENATER); rssi@univ-lorraine.fr; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; mature SSI governance (three named RSSI + per-component CSSI, escalation to CERT-RENATER); rssi@univ-lorraine.fr; passive-findings channel"
   },
   {
     "id": "fr-universit-de-montpellier",
@@ -4137,10 +3808,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; official FAQ routes server compromise/data theft to contact-rssi@umontpellier.fr; large research university; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; FAQ resmi mengarahkan kompromi server/pencurian data ke contact-rssi@umontpellier.fr; universitas riset besar; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; official FAQ routes server compromise/data theft to contact-rssi@umontpellier.fr; large research university; passive-findings channel"
   },
   {
     "id": "fr-universit-de-strasbourg",
@@ -4174,10 +3842,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University of Strasbourg security.txt explicitly warns of prosecution without testing safe harbor.",
-      "id": "Security.txt Universitas Strasbourg secara eksplisit memperingatkan penuntutan tanpa safe harbor pengujian."
-    }
+    "notes": "University of Strasbourg security.txt explicitly warns of prosecution without testing safe harbor."
   },
   {
     "id": "fr-universit-gustave-eiffel",
@@ -4211,10 +3876,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; data-compromising incidents must be reported to the RSSI and DPO (named contacts on the official LCS page); use the institutional RSSI address and copy the DPO for personal-data findings; passive-findings channel. The DPO address appears in two variants in snippets (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); confirm live before sending",
-      "id": "tanpa pengakuan yang dijanjikan; insiden yang mengompromikan data wajib dilaporkan ke RSSI dan DPO (kontak bernama di halaman resmi LCS); gunakan alamat RSSI institusional dan tembuskan DPO untuk temuan data pribadi; kanal temuan pasif. Alamat DPO muncul dalam dua varian di snippet (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); konfirmasi live sebelum mengirim"
-    }
+    "notes": "no recognition promised; data-compromising incidents must be reported to the RSSI and DPO (named contacts on the official LCS page); use the institutional RSSI address and copy the DPO for personal-data findings; passive-findings channel. The DPO address appears in two variants in snippets (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); confirm live before sending"
   },
   {
     "id": "fr-universite-rennes-2",
@@ -4249,10 +3911,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt with a public acknowledgements page; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt dengan halaman acknowledgements publik; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt with a public acknowledgements page; no testing authorization is stated."
   },
   {
     "id": "fr-urgence-cyber-le-de-france",
@@ -4286,10 +3945,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; Île-de-France territorial CSIRT with PGP + proactive services; densest collectivité ecosystem in France, relatively higher researcher attention; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Île-de-France dengan PGP + layanan proaktif; ekosistem collectivité terpadat di Prancis, perhatian peneliti relatif lebih tinggi; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; Île-de-France territorial CSIRT with PGP + proactive services; densest collectivité ecosystem in France, relatively higher researcher attention; passive-findings channel"
   },
   {
     "id": "fr-urgence-cyber-r-gion-sud",
@@ -4323,10 +3979,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; PACA territorial CSIRT (Région Sud + ANSSI); contact@urgencecyber-regionsud.fr; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial PACA (Région Sud + ANSSI); contact@urgencecyber-regionsud.fr; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; PACA territorial CSIRT (Région Sud + ANSSI); contact@urgencecyber-regionsud.fr; passive-findings channel"
   },
   {
     "id": "fr-ville-d-orleans",
@@ -4363,10 +4016,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt published by the City of Orléans directs reports to security@orleans-metropole.fr, with French and English as preferred languages. No policy page or safe harbor text is included.",
-      "id": "security.txt yang diterbitkan Kota Orléans mengarahkan laporan ke security@orleans-metropole.fr, dengan bahasa Prancis dan Inggris sebagai bahasa pilihan. Tidak ada halaman kebijakan atau teks safe harbor."
-    }
+    "notes": "security.txt published by the City of Orléans directs reports to security@orleans-metropole.fr, with French and English as preferred languages. No policy page or safe harbor text is included."
   },
   {
     "id": "fr-ville-de-bourges",
@@ -4400,10 +4050,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ville de Bourges IT security reporting channel intended for passive findings without safe harbor.",
-      "id": "Saluran pelaporan keamanan IT Ville de Bourges yang ditujukan untuk temuan pasif tanpa safe harbor."
-    }
+    "notes": "Ville de Bourges IT security reporting channel intended for passive findings without safe harbor."
   },
   {
     "id": "fr-ville-de-marseille",
@@ -4441,10 +4088,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Municipal VDP portal and security reporting email with a hall of fame. No testing authorization is stated in the evidence.",
-      "id": "Portal VDP kota dan email pelaporan keamanan dengan hall of fame. Tidak ada izin pengujian yang dinyatakan dalam evidence."
-    }
+    "notes": "Municipal VDP portal and security reporting email with a hall of fame. No testing authorization is stated in the evidence."
   },
   {
     "id": "fr-ville-de-villejuif",
@@ -4480,9 +4124,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for the Villejuif city government; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk pemerintah kota Villejuif; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for the Villejuif city government; no testing authorization is stated."
   }
 ]

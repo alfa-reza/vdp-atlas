@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "IQ"
+  },
+  "entries": {
+    "iq-darculture-book-portal": {
+      "notes": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; security.txt book.darculture.gov.iq, kontak tech@darculture.gov.iq; permukaan portal budaya kecil; isi file belum terverifikasi; pasif dulu"
+    },
+    "iq-digifort": {
+      "notes": "DigiFort, perusahaan perangkat lunak, AI, dan keamanan siber di Baghdad, menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk digifort.iq dan subdomainnya beserta security.txt RFC 9116. Laporan dikirim ke sales@digifort.iq dengan subjek 'Security report'. Tidak ada bounty yang dibayarkan, dan peneliti yang bertindak dengan itikad baik dijanjikan status sah serta tidak ada tindakan hukum atau pelaporan ke otoritas."
+    },
+    "iq-earthlink-iraq": {
+      "notes": "ISP Irak. Cakupan: RCE, SQLi, akses sistem berkas tanpa batas, bypass autentikasi/otorisasi, XSS, CSRF aksi kritis, \"kerentanan apa pun yang memengaruhi pengguna/server\"; DDoS dikecualikan. Tanpa SLA dan tanpa safe harbor tertulis.",
+      "reward_details": "$250-$2,000 by CVSS; discretionary"
+    },
+    "iq-industrial-bank-of-iraq": {
+      "notes": "Kontak keamanan lembaga keuangan; kanal pelaporan kerentanan portal; penanganan keamanan operasional."
+    },
+    "iq-ministry-of-communications-moc": {
+      "notes": "Kanal komunikasi kementerian; kontak keamanan portal resmi; mekanisme pelaporan operasional."
+    },
+    "iq-miswag": {
+      "notes": "Miswag, toko online terbesar di Irak, menerbitkan security.txt RFC 9116 yang memuat kebijakan pengungkapan kerentanannya secara lengkap. Laporan dikirim ke security@miswag.com atau formulir pengiriman HackerOne di misw.ag/srt; cakupannya meliputi *.miswag.com serta aplikasi Android dan iOS. Tidak ada program bounty, meskipun laporan kritis yang luar biasa dapat diberi imbalan, dan peneliti dapat diakui di halaman Hall of Fame.",
+      "reward_details": "Tidak ada program bug bounty; laporan tingkat kritis yang luar biasa dengan tulisan yang jelas dan rinci dapat diberi imbalan atas kebijaksanaan Miswag.",
+      "restriction": "Pelapor harus berusia 18+, berpartisipasi sebagai individu, menambahkan header X-VDP, menghindari pemindaian otomatis, dan tidak mengungkapkan ke publik sebelum perbaikan."
+    },
+    "iq-national-cybersecurity-center": {
+      "notes": "Pusat Keamanan Siber Nasional Irak dibentuk berdasarkan undang-undang yang diterbitkan dalam Lembaran Negara Irak (No. 4847 tanggal 10 November 2025) dan menangani tanggap insiden siber nasional, manajemen risiko, serta peringatan dini. Pusat ini mencantumkan info@ncc.gov.iq dan +964 0788 393 9400 sebagai kontak dan menjalankan pusat pelaporan insiden. Tidak ditemukan program hadiah, program pengakuan, atau pernyataan safe harbor yang publik."
+    }
+  },
+  "_hashes": {
+    "iq-darculture-book-portal": {
+      "notes": "180476dd"
+    },
+    "iq-digifort": {
+      "notes": "38110162"
+    },
+    "iq-earthlink-iraq": {
+      "notes": "40236f4a",
+      "reward_details": "c31bda3d"
+    },
+    "iq-industrial-bank-of-iraq": {
+      "notes": "f9216376"
+    },
+    "iq-ministry-of-communications-moc": {
+      "notes": "27518ae8"
+    },
+    "iq-miswag": {
+      "notes": "1a77a34f",
+      "reward_details": "60aa32ec",
+      "restriction": "3fe6ab10"
+    },
+    "iq-national-cybersecurity-center": {
+      "notes": "9dd6e1b5"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "AD"
+  },
+  "entries": {
+    "ad-blackdogs-csirt-andorra": {
+      "notes": "CSIRT swasta yang dijalankan BlackDogs Security Andorra, S.L. di Andorra la Vella, tim saudara BlackDogs CSIRT di Barcelona. Menerbitkan deskripsi tim RFC 2350 dan kebijakan CVD dengan safe harbor eksplisit. Bukan CSIRT-AD nasional; dokumen menyebutkan koordinasi dengan CSIRT-AD untuk entitas Andorra. Tidak ada bounty; kredit tersedia.",
+      "reward_details": "BlackDogs tidak menjalankan program bug bounty dan tidak menawarkan imbalan uang; kredit diberikan dengan izin peneliti."
+    },
+    "ad-csirt-ad-anc-ad": {
+      "notes": "csirt.anc@govern.ad; URL resmi adalah entri direktori TF-CSIRT (situs resmi CSIRT-AD tidak ditemukan); kanal temuan pasif",
+      "restriction": "konstituensinya entitas yang berbasis di Andorra dan orang di Andorra"
+    }
+  },
+  "_hashes": {
+    "ad-blackdogs-csirt-andorra": {
+      "notes": "36363623",
+      "reward_details": "7095f42c"
+    },
+    "ad-csirt-ad-anc-ad": {
+      "notes": "264a5565",
+      "restriction": "1a91f588"
+    }
+  }
+}

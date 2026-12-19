@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "PK"
+  },
+  "entries": {
+    "pk-malkiyat-responsible-disclosure-policy": {
+      "notes": "Secara eksplisit bukan bug bounty; tanpa hadiah atau kompensasi. Peneliti pertama yang melaporkan kerentanan terkonfirmasi dicantumkan di Hall of Fame kecuali anonim. Janji tidak menempuh tindakan hukum bagi kepatuhan beriktikad baik. Laporan melalui email (lihat halaman resmi untuk alamat kontak); tersedia kunci PGP. Komitmen kerahasiaan 90 hari."
+    },
+    "pk-meri-pharmacy-vdp": {
+      "notes": "Cakupan terbatas pada properti web meripharmacy.pk; DoS, rekayasa sosial, dan pengujian fisik tidak diizinkan. Tidak ada bounty."
+    },
+    "pk-nayapay-responsible-disclosure": {
+      "notes": "NayaPay adalah lembaga uang elektronik berlisensi State Bank of Pakistan. Program pengungkapan bertanggung jawabnya mencakup seluruh subdomain *.nayapay.com serta aplikasi Android dan iOS; laporan dikirim ke security@nayapay.com (mendukung PGP). Kebijakannya memuat aturan kerahasiaan dan pengujian, tetapi tidak mencantumkan pernyataan safe harbor maupun imbalan uang; peneliti dicantumkan di hall of fame."
+    },
+    "pk-nccia": {
+      "notes": "Tanpa pengakuan yang dijanjikan; kontak security.txt admin@nccia.gov.pk; lembaga siber pemerintah; temuan pasif saja, jangan pernah menguji aktif; kanal temuan pasif."
+    },
+    "pk-ots-pakistan": {
+      "notes": "Pengakuan publik + surat apresiasi + Hall of Fame mendatang; safe harbor eksplisit tertulis di kebijakan; konfirmasi ≤5 hari kerja; info@otspk.com; patuhi cakupan secara ketat."
+    },
+    "pk-pak-llm-coder": {
+      "notes": "Security Hall of Fame; minta izin tertulis sebelum pengujian aktif; platform AI coding (permukaan sandbox WASM); security@pak-llm.com."
+    },
+    "pk-pakistan-pkcert-cyber-patriot-vdp": {
+      "notes": "Inisiatif VDP CERT nasional; kanal pelaporan terstruktur; kerangka penanganan kerentanan operasional."
+    },
+    "pk-pta-ntcert": {
+      "notes": "CERT sektoral yang dijalankan Pakistan Telecommunication Authority untuk sektor telekomunikasi. Insiden dapat dilaporkan melalui email cert@pta.gov.pk atau telepon; tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "pk-rozee-vdp": {
+      "notes": "Halaman menyatakan kantor jaksa penuntut umum, bukan ROZEE.PK, yang memutuskan penuntutan, sehingga janji tidak menempuh hukum bersifat terbatas.",
+      "reward_details": "Rs. 1.000 hingga Rs. 30.000 per bug keamanan; jumlahnya tidak ditetapkan di muka."
+    },
+    "pk-scatter-instruments": {
+      "notes": "Security Researcher Hall of Fame; konfirmasi 2-3 hari kerja; eksplisit tanpa bounty uang; eksportir instrumen kecil Sialkot, kompetisi sangat rendah; contact@scatterinstruments.com."
+    }
+  },
+  "_hashes": {
+    "pk-malkiyat-responsible-disclosure-policy": {
+      "notes": "834b55f4"
+    },
+    "pk-meri-pharmacy-vdp": {
+      "notes": "beb599ba"
+    },
+    "pk-nayapay-responsible-disclosure": {
+      "notes": "9f96a85e"
+    },
+    "pk-nccia": {
+      "notes": "b87d7d6e"
+    },
+    "pk-ots-pakistan": {
+      "notes": "07b3c8a2"
+    },
+    "pk-pak-llm-coder": {
+      "notes": "59426885"
+    },
+    "pk-pakistan-pkcert-cyber-patriot-vdp": {
+      "notes": "2e5c4886"
+    },
+    "pk-pta-ntcert": {
+      "notes": "2dfe8f6e"
+    },
+    "pk-rozee-vdp": {
+      "notes": "554bfbc4",
+      "reward_details": "196d6335"
+    },
+    "pk-scatter-instruments": {
+      "notes": "c8044f3b"
+    }
+  }
+}

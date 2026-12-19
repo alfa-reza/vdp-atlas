@@ -1,0 +1,143 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "AR"
+  },
+  "entries": {
+    "ar-arca-agencia-de-recaudaci-n-y-control-aduanero-vulnerability-disclo": {
+      "notes": "Intake minimal. Halaman hanya menyediakan formulir laporan kerentanan untuk layanan ARCA; laporan anonim dimungkinkan dengan alias dan email. Tidak ada cakupan, safe harbor, tenggat pengungkapan, atau pengakuan yang dipublikasikan. Anggap kanal notifikasi, bukan program pengujian resmi."
+    },
+    "ar-ariu-csirt": {
+      "notes": "CSIRT milik ARIU, asosiasi yang mengelola domain EDU.AR dan menghubungkan universitas nasional Argentina. Halaman CSIRT menyatakan komunitas sasarannya adalah sistem pendidikan pengguna domain EDU.AR, universitas nasional, dan organisasi pada AS4270; laporan insiden diajukan melalui formulir permintaan akses di halaman reporte-incidente. Profil RFC 2350 tersedia lewat tautan. Tidak ada safe harbor atau hadiah yang dinyatakan."
+    },
+    "ar-ba-csirt-caba": {
+      "notes": "ciberseguridad@ba-csirt.gob.ar; kanal izin-dulu; temuan pasif saja"
+    },
+    "ar-boldt-b-gaming": {
+      "notes": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. tanpa pengakuan dijanjikan; temuan pasif saja: pemindaian kerentanan eksplisit di luar scope, eksplisit tanpa reward ekonomi; operator sistem lotere provinsi; jangan uji aktif"
+    },
+    "ar-cert-ar": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; formulir publik menerima laporan kerentanan, bisa anonim; kanal pemerintah terbaik jalur Amerika Selatan"
+    },
+    "ar-certunlp-universidad-nacional-de-la-plata-csirt": {
+      "notes": "CSIRT universitas untuk unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). Menerima laporan kerentanan perangkat lunak dan protokol dari siapa pun yang merasa menemukan insiden. Tidak ada ketentuan VDP, otorisasi cakupan, atau safe harbor yang dipublikasikan; ini kanal insiden pasif."
+    },
+    "ar-cobratia": {
+      "notes": "minta kredit tertulis; SaaS penagihan/CRM multi-tenant dengan security.txt; periksa security.txt live untuk SLA/pengakuan"
+    },
+    "ar-csirt-c-rdoba": {
+      "notes": "email publik belum ditemukan; kanal izin-dulu"
+    },
+    "ar-csirt-nqn-neuqu-n": {
+      "notes": "formulir insiden berorientasi instansi provinsi; kanal izin-dulu"
+    },
+    "ar-csirt-pba-buenos-aires-province": {
+      "notes": "isi portal belum terverifikasi (429); kanal izin-dulu"
+    },
+    "ar-csirt-unc": {
+      "notes": "CSIRT Universitas Nasional Córdoba. Halaman pelaporannya menyatakan siapa pun yang menduga menemukan insiden keamanan siber pada layanan TI UNC dapat melaporkannya melalui email incidentes@csirt.unc.edu.ar. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "ar-entre-r-os-direcci-n-general-de-inform-tica": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; provinsi, berorientasi internal; permission-first"
+    },
+    "ar-flybondi": {
+      "notes": "Berkas RFC 9116 institusional di /.well-known/security.txt dengan kontak keamanan engineering yang nyata dan bahasa pilihan es, en. Tidak ditemukan halaman kebijakan publik. Kolom Expires (2025-12-02) sudah lewat sehingga berkasnya kedaluwarsa, tetapi masih disajikan secara langsung."
+    },
+    "ar-invgate": {
+      "notes": "kredit changelog produk; akun demo disediakan; verifikasi SLA triase live"
+    },
+    "ar-lemon": {
+      "notes": "Lemon Cash, dompet kripto Argentina, menerbitkan security.txt institusional dengan kontak email dan meminta periset memakai subjek khusus BugBounty. Berkas ini tidak memuat klausa Policy atau safe harbor, jadi tidak ada klaim otorisasi pengujian."
+    },
+    "ar-mendoza-province": {
+      "notes": "⚠️ Pengujian dilarang; kanal belum aktif. Program belum aktif (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji."
+    },
+    "ar-ostigerlab": {
+      "notes": "Kebijakan keamanan resmi dengan SLA respons dan berbagai bentuk pengakuan, tetapi tanpa klausul safe harbor hukum eksplisit."
+    },
+    "ar-renova": {
+      "notes": "RENOVA SA menerbitkan dokumen pengungkapan bertanggung jawab miliknya sendiri dalam bentuk PDF dan mengarahkan pengiriman ke formulir yang dihosting Zerocopter. Kebijakan ini berjanji tidak menempuh jalur hukum bila panduannya dipatuhi, mengizinkan laporan anonim, dan menawarkan kredit publik sebagai kolaborator."
+    },
+    "ar-tech-del-fuego": {
+      "notes": "pengakuan publik atas persetujuan; jaminan non-persekusi; ack ≤5 hari kerja"
+    },
+    "ar-udesa-security-txt": {
+      "notes": "security.txt institusional (RFC 9116) yang dipublikasikan di domain Universidad de San Andrés. Berkas ini mencantumkan dpizzoli@udesa.edu.ar sebagai kontak dan kedaluwarsa pada 2027-10-19. Tidak ada kebijakan, safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "ar-uncoma-ciberseguridad": {
+      "notes": "Bidang keamanan siber Universidad Nacional del Comahue. Situs ini menerbitkan peringatan keamanan dan meminta insiden komputer dilaporkan ke ciberseguridad@central.uncoma.edu.ar atau melalui telepon +54 9299 4490317. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "ar-vanthal": {
+      "notes": "Platform manajemen bisnis Argentina untuk UKM dengan halaman pengungkapan berbahasa Spanyol. Terdaftar di diodb sebagai full safe harbor (belum terverifikasi)."
+    }
+  },
+  "_hashes": {
+    "ar-arca-agencia-de-recaudaci-n-y-control-aduanero-vulnerability-disclo": {
+      "notes": "aff57134"
+    },
+    "ar-ariu-csirt": {
+      "notes": "1a478f89"
+    },
+    "ar-ba-csirt-caba": {
+      "notes": "52688552"
+    },
+    "ar-boldt-b-gaming": {
+      "notes": "e48f8ac9"
+    },
+    "ar-cert-ar": {
+      "notes": "7720ce3f"
+    },
+    "ar-certunlp-universidad-nacional-de-la-plata-csirt": {
+      "notes": "7b5ddadd"
+    },
+    "ar-cobratia": {
+      "notes": "08d8ae43"
+    },
+    "ar-csirt-c-rdoba": {
+      "notes": "8a9c65c9"
+    },
+    "ar-csirt-nqn-neuqu-n": {
+      "notes": "70a09e13"
+    },
+    "ar-csirt-pba-buenos-aires-province": {
+      "notes": "81874f07"
+    },
+    "ar-csirt-unc": {
+      "notes": "42f82b3e"
+    },
+    "ar-entre-r-os-direcci-n-general-de-inform-tica": {
+      "notes": "eca10bba"
+    },
+    "ar-flybondi": {
+      "notes": "0aac4a69"
+    },
+    "ar-invgate": {
+      "notes": "9ea6b34f"
+    },
+    "ar-lemon": {
+      "notes": "bdc3b9ee"
+    },
+    "ar-mendoza-province": {
+      "notes": "e5cf7c99"
+    },
+    "ar-ostigerlab": {
+      "notes": "990d36a0"
+    },
+    "ar-renova": {
+      "notes": "f2778ce8"
+    },
+    "ar-tech-del-fuego": {
+      "notes": "40cbac5c"
+    },
+    "ar-udesa-security-txt": {
+      "notes": "e0a78d1b"
+    },
+    "ar-uncoma-ciberseguridad": {
+      "notes": "099a81a0"
+    },
+    "ar-vanthal": {
+      "notes": "02315aa3"
+    }
+  }
+}

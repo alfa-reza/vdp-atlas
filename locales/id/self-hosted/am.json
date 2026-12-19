@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "AM"
+  },
+  "entries": {
+    "am-am-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; cert@am-cert.am; terakreditasi FIRST/TF-CSIRT, konstituensi infrastruktur kritis; kanal temuan pasif"
+    },
+    "am-keri-responsible-disclosure": {
+      "notes": "Platform pesan antar makanan; catatan pengungkapan bertanggung jawab singkat meminta pelapor tidak mempublikasikan data pribadi atau rahasia. Tidak ada pernyataan safe harbor."
+    },
+    "am-stp-securitytxt": {
+      "notes": "security.txt mengundang laporan; halaman trust menjelaskan praktik keamanan tetapi tidak menetapkan aturan pengujian atau safe harbor."
+    }
+  },
+  "_hashes": {
+    "am-am-cert": {
+      "notes": "bf6b861d"
+    },
+    "am-keri-responsible-disclosure": {
+      "notes": "ca583957"
+    },
+    "am-stp-securitytxt": {
+      "notes": "04e42d3e"
+    }
+  }
+}

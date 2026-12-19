@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SS"
+  },
+  "entries": {
+    "ss-office-of-the-president-security-txt": {
+      "notes": "tanpa pengakuan yang dijanjikan; satu-satunya security.txt pemerintah lokal yang ditemukan; kanal temuan pasif"
+    },
+    "ss-ss-cirt": {
+      "notes": "Kontak tim respons insiden komputer nasional; kanal pelaporan kerentanan; manajemen insiden operasional."
+    }
+  },
+  "_hashes": {
+    "ss-office-of-the-president-security-txt": {
+      "notes": "e11b5e8f"
+    },
+    "ss-ss-cirt": {
+      "notes": "5422bbcf"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "LV"
+  },
+  "entries": {
+    "lv-airbaltic": {
+      "notes": "Maskapai Latvia yang berkantor pusat di Riga. VDP mencakup aplikasi seluler dan domain airbaltic; laporan melalui email itsec@airbaltic.com atau platform CVD CERT.lv. Safe harbor eksplisit bagi peneliti yang beritikad baik. Kunci PGP ada di halaman kebijakan. Tidak ada bounty berbayar.",
+      "reward_details": "airBaltic tidak menawarkan program bug bounty berbayar."
+    },
+    "lv-andele-mandele": {
+      "notes": "Marketplace daring Latvia. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lv-cert-lv-cvd-platform": {
+      "notes": "Platform pengungkapan kerentanan terkoordinasi CERT nasional; kanal pelaporan resmi; manajemen kerentanan terstruktur."
+    },
+    "lv-cloudhosting": {
+      "notes": "Penyedia hosting Latvia yang menerbitkan security.txt dengan kotak surel kontak umum. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lv-cvk": {
+      "notes": "Komisi Pemilihan Umum Pusat Latvia menerbitkan security.txt dengan kotak surel kontak umum; halaman kebijakan yang dirujuknya mengembalikan 404 saat diperiksa. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lv-files-fm": {
+      "notes": "Layanan penyimpanan berkas Latvia yang security.txt failiem.lv-nya menunjuk ke kotak surel keamanan grup dan kunci PGP di files.fm serta merujuk halaman kepatuhan NIS2 yang tidak terbaca dalam bukti cache. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lv-healthchecks": {
+      "notes": "Kontak keamanan diterbitkan di security.txt dengan tautan kebijakan FAQ. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "lv-j-rmala-city-administration-jkarte": {
+      "notes": "Program resmi cvd.cert.lv untuk situs web, sistem informasi, dan e-service publik Jūrmala. Pengujian terbatas pada cakupan yang tercantum (mis. karte-test.jurmala.lv, karte-admin-test.jurmala.lv). Tidak ada hadiah finansial; aturan melarang pengungkapan publik sebelum perbaikan, penyalahgunaan data, DoS dan social engineering."
+    },
+    "lv-kalkulatori": {
+      "notes": "security.txt menyatakan file ini ditujukan untuk laporan kerentanan keamanan dan meminta langkah reproduksi; halaman kebijakan yang ditautkan mengembalikan 404 dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "lv-latvijas-banka": {
+      "notes": "Kontak keamanan bank sentral; kanal pelaporan kerentanan; perlindungan sistem keuangan operasional."
+    },
+    "lv-latvijas-universit-te-university-of-latvia": {
+      "notes": "Terdaftar di platform CVD nasional resmi CERT.LV (cvd.cert.lv). Cakupan: sumber daya web LU yang publik, fungsi LUIS publik, dan sistem e-studies. Aturan mengizinkan identifikasi dan verifikasi kerentanan serta pengujian non-invasif pada sumber daya dalam cakupan. Dinyatakan: \"Ja pētnieks ir rīkojies atbilstoši šiem noteikumiem, LU neuzskatīs šādas darbības par ļaunprātīgu piekļuvi vai neatļautu sistēmu izmantošanu.\" Tidak ada bug bounty; ucapan terima kasih publik dimungkinkan dengan persetujuan.",
+      "restriction": "Partisipasi memerlukan registrasi terlebih dahulu di platform CVD CERT.LV dan kepatuhan pada aturan program"
+    },
+    "lv-latvijas-valsts-mezi": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Latvijas valsts meži, mencakup lvm.lv dan mammadaba.lv; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lv-liep-ja-city-municipality": {
+      "notes": "Program resmi di cvd.cert.lv. Peneliti terdaftar maupun tidak terdaftar boleh menguji hanya sumber daya kotamadya yang tercantum selama program aktif. Lapor via platform atau it@liepaja.lv. \"Finansiāla atlīdzība par atrastu ievainojamību netiek piedāvāta.\" Aturan melarang akses melebihi bukti, modifikasi/penghapusan data, DoS dan social engineering; pengujian diizinkan tetapi tidak ada kalimat pembebasan hukum eksplisit."
+    },
+    "lv-lnso": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Orkestra Simfoni Nasional Latvia; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lv-lumii-latvian-university-institute-of-mathematics-and-computer-scie": {
+      "notes": "Program resmi cvd.cert.lv; peneliti terdaftar maupun tidak terdaftar boleh menguji cakupan yang tercantum (sigmanet.lv, *.lumii.lv) selama aktif. Laporan via platform atau cert@cert.lv. Tidak ada hadiah atau pengakuan yang dinyatakan; larangan standar (penyalahgunaan data, DoS, social engineering, pengungkapan publik sebelum perbaikan)."
+    },
+    "lv-mikrotik-com": {
+      "notes": "Halaman dukungan MikroTik berfungsi sebagai saluran kontak pasif untuk produsen perangkat jaringan asal Latvia."
+    },
+    "lv-nic-lv-lv-registry": {
+      "notes": "Kontak keamanan registry domain; kanal pelaporan kerentanan; perlindungan infrastruktur operasional."
+    },
+    "lv-ropa-i-municipality": {
+      "notes": "Program resmi cvd.cert.lv yang mencakup ropazi.lv, aplikasi mobile \"Ropažu novads\", situs sekolah menengah Ulbroka, dan sumber daya kotamadya lain. \"Finansiāla atlīdzība ... šobrīd netiek piedāvāta.\" Publisitas/dukungan positif setelah perbaikan dapat diberikan atas permintaan."
+    },
+    "lv-seb-banka": {
+      "notes": "Halaman pelaporan kerentanan SEB banka menerima laporan melalui surel dengan kunci PGP opsional dan memungkinkan laporan anonim. Halaman tersebut menyatakan bahwa penemuan kerentanan tidak menjadi alasan untuk aktivitas melanggar hukum dan SEB tidak membayar imbalan finansial. Tidak ada pernyataan safe harbor; versi halaman dalam bahasa Latvia juga tersedia.",
+      "reward_details": "SEB tidak memberikan imbalan finansial untuk pelaporan kerentanan."
+    }
+  },
+  "_hashes": {
+    "lv-airbaltic": {
+      "notes": "64b25e63",
+      "reward_details": "1639dd99"
+    },
+    "lv-andele-mandele": {
+      "notes": "2dfc9ca7"
+    },
+    "lv-cert-lv-cvd-platform": {
+      "notes": "254ff305"
+    },
+    "lv-cloudhosting": {
+      "notes": "0df9d9b4"
+    },
+    "lv-cvk": {
+      "notes": "37d30f7a"
+    },
+    "lv-files-fm": {
+      "notes": "ac527cda"
+    },
+    "lv-healthchecks": {
+      "notes": "daa450b4"
+    },
+    "lv-j-rmala-city-administration-jkarte": {
+      "notes": "5d262d34"
+    },
+    "lv-kalkulatori": {
+      "notes": "a209725c"
+    },
+    "lv-latvijas-banka": {
+      "notes": "4e77b41a"
+    },
+    "lv-latvijas-universit-te-university-of-latvia": {
+      "notes": "2e4d557e",
+      "restriction": "d060a227"
+    },
+    "lv-latvijas-valsts-mezi": {
+      "notes": "6cd1734c"
+    },
+    "lv-liep-ja-city-municipality": {
+      "notes": "13641aca"
+    },
+    "lv-lnso": {
+      "notes": "ba6ace4a"
+    },
+    "lv-lumii-latvian-university-institute-of-mathematics-and-computer-scie": {
+      "notes": "e4a89d61"
+    },
+    "lv-mikrotik-com": {
+      "notes": "962c4d79"
+    },
+    "lv-nic-lv-lv-registry": {
+      "notes": "94ad57cc"
+    },
+    "lv-ropa-i-municipality": {
+      "notes": "32598c8b"
+    },
+    "lv-seb-banka": {
+      "notes": "f15abba7",
+      "reward_details": "e3319b6c"
+    }
+  }
+}

@@ -1,0 +1,569 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "AT"
+  },
+  "entries": {
+    "at-a-trust": {
+      "notes": "A-Trust hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-adsimple": {
+      "notes": "adsimple hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-aerztekammer-kaernten": {
+      "notes": "Kamar dokter Kärnten menyambut probing etis yang tidak destruktif untuk masalah keamanan dan menyatakan tidak memiliki program bug bounty; alamat pelaporan tercantum di security.txt."
+    },
+    "at-ait": {
+      "notes": "AIT hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-ankoe": {
+      "notes": "ANKÖ hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-anton-bruckner-privatuniversitaet": {
+      "notes": "Anton Bruckner Privatuniversität hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-ara": {
+      "notes": "ARA hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-asylkoordination-oesterreich": {
+      "notes": "asylkoordination österreich hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-austrian-power-grid": {
+      "notes": "Austrian Power Grid hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-bank99": {
+      "notes": "bank99 mendorong riset keamanan yang bertanggung jawab dan menerbitkan aturan pengujian serta pelaporan kerentanan, dengan halaman pengakuan dan kunci PGP."
+    },
+    "at-bb-group": {
+      "notes": "Grup kereta api federal Austria. Halaman adalah kanal Security Operations Center; hanya untuk kerentanan/insiden keamanan, bukan layanan pelanggan. Tanpa batas peserta."
+    },
+    "at-bdo": {
+      "notes": "BDO hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-bellaflora": {
+      "notes": "bellaflora hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-bfi-ooe": {
+      "notes": "BFI OÖ hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-bks-bank": {
+      "notes": "BKS Bank hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-bundeskanzleramt": {
+      "notes": "Halaman Bundeskanzleramt Austria mencantumkan titik kontak keamanan siber termasuk GovCERT Austria; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-bundesministerium-inneres": {
+      "notes": "Bundesministerium für Inneres Austria menjalankan policy CVD yang mengizinkan penelitian kerentanan pada domain in-scope yang tercantum, dengan safe harbor eksplisit dan tanpa hadiah finansial."
+    },
+    "at-cal-group": {
+      "notes": "Policy responsible disclosure grup mengundang laporan kerentanan yang ditemukan dan secara eksplisit bukan undangan untuk aktif menguji jaringannya; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-cert-at": {
+      "notes": "CERT.at adalah tim tanggap darurat komputer nasional Austria dan halaman RFC 2350-nya menjelaskan cara melaporkan insiden."
+    },
+    "at-delugan-meissl-associated-architects": {
+      "notes": "Firma arsitektur Wina. security.txt mencantumkan kontak, kunci PGP, dan hall of fame; kebijakan keamanan yang ditautkan mengembalikan 404. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-elda": {
+      "notes": "Layanan pertukaran data elektronik asuransi sosial Austria; security.txt mengarahkan laporan ke SV-CERT. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-energiedirect": {
+      "notes": "Pemasok energi Austria dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-eversports": {
+      "notes": "Saluran laporan keamanan pasif untuk Eversports melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-exxpress": {
+      "notes": "eXXpress menerbitkan kontak responsible disclosure security.txt dengan scope tercantum; halaman policy yang ditautkan saat ini 404 dan tidak ada izin pengujian atau safe harbor yang dinyatakan."
+    },
+    "at-fhv": {
+      "notes": "Universitas ilmu terapan di Vorarlberg dengan kontak security.txt dan tautan kunci PGP. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-fluxiom": {
+      "notes": "Fluxiom adalah SaaS manajemen aset digital milik Wollzelle yang berbasis di Wina, Austria, dengan halaman kontak keamanan."
+    },
+    "at-funkfeuer": {
+      "notes": "Inisiatif jaringan komunitas nirlaba dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-futureweb": {
+      "notes": "Penyedia web hosting Austria dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-gaijin": {
+      "notes": "Kebijakan pengungkapan kerentanan untuk laporan email rahasia, dengan tindakan terlarang dan tanpa kompensasi. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-gleap": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-hargassner": {
+      "notes": "Perusahaan teknologi pemanas Austria; security.txt memberikan kontak keamanan produk, sedangkan URL kebijakan yang ditautkan adalah halaman syarat. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-heute": {
+      "notes": "Media berita Austria dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-hot-telekom": {
+      "notes": "Penyedia seluler Austria HoT dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-htu-wien": {
+      "notes": "Serikat mahasiswa TU Wien dengan kontak security.txt. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-idm-energiesysteme": {
+      "notes": "Kebijakan pengungkapan kerentanan terkoordinasi untuk produk dan sistem digital iDM, dengan safe harbor yang dinyatakan untuk laporan beritikad baik dalam kebijakan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-iqoqi": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-jobs-at": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-johannes-kepler-universitaet-linz": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-karl-voit": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-karriere-at": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-kleine-zeitung": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-kletterzentrum-innsbruck": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-kunstuniversitaet-graz": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-land-nieder-sterreich": {
+      "notes": "contact-only; ⚠️ \"laporan usaha rendah seperti AI slop bisa diabaikan\"; verifikasi manual + PoC visual wajib"
+    },
+    "at-land-ober-sterreich": {
+      "notes": "Security@ooe.gv.at; contact-only; temuan pasif"
+    },
+    "at-land-tirol": {
+      "notes": "via DVT; contact-only; temuan pasif"
+    },
+    "at-latini": {
+      "notes": "latini hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-legalweb": {
+      "notes": "Kontak dukungan diterbitkan di security.txt. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-linuxtage": {
+      "notes": "Kontak security.txt saja. File menyatakan tidak ada hadiah atau kompensasi yang ditawarkan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-linz-ag": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-montanuniversitaet-leoben": {
+      "notes": "Kontak keamanan TI universitas di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-nessus": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-netzwerk-bgf": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-newsflix": {
+      "notes": "Kontak security.txt saja. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-noe-landesgesundheitsagentur": {
+      "notes": "SOC badan kesehatan Austria Bawah menerbitkan deskripsi RFC 2350 dan menerima laporan insiden lewat email; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-nuki": {
+      "notes": "Nuki membuat kunci pintar dan menerbitkan kontak pengungkapan bertanggung jawab pada halaman pembaruan keamanannya. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-objective-development": {
+      "notes": "Kebijakan pengungkapan kerentanan yang mendorong riset bertanggung jawab pada obdev.at dan perangkat lunak yang dapat diunduh, dengan safe harbor eksplisit, pemberian nomor CVE sebagai CNA untuk produknya sendiri, dan pengakuan di catatan rilis. Rahasiakan detail setidaknya 90 hari atau sampai diperbaiki."
+    },
+    "at-oesd-sterreichische-staatsdruckerei": {
+      "notes": "pengakuan + hadiah simbolis untuk laporan berkualitas, tanpa bounty finansial; percetakan negara (dokumen identitas); hanya layanan online ber-security.txt, produk ID fisik di luar cakupan; csirt@staatsdruckerei.at; email pertama tidak boleh memuat detail reproduksi; kanal aman dibangun setelahnya"
+    },
+    "at-oesterreichische-gesundheitskasse": {
+      "notes": "Dana asuransi kesehatan Austria; security.txt mengarahkan laporan ke SV-CERT. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-oesterreichische-lotterien": {
+      "notes": "Halaman responsible disclosure untuk melaporkan kelemahan yang ditemukan. Halaman itu menyatakan kebijakannya bukan undangan untuk memindai jaringan perusahaan secara aktif, jadi tidak ada izin pengujian yang diberikan."
+    },
+    "at-oesterreichische-nationalbank": {
+      "notes": "Bank sentral Austria. Security.txt bertanda tangannya mencantumkan kotak disclosure dan menautkan kebijakan responsible disclosure; teks kebijakan tidak ada dalam evidence, jadi tidak ada izin pengujian yang diklaim. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-oesterreichische-post": {
+      "notes": "Perusahaan pos dan logistik Austria. Security.txt menunjuk halaman CSIRT RFC 2350 sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-omv-oesterreich": {
+      "notes": "Situs Austria OMV. Security.txt hanya mencantumkan kotak keamanan, tanpa kebijakan atau bahasa pilihan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-orf": {
+      "notes": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "at-paedagogische-hochschule-steiermark": {
+      "notes": "Perguruan tinggi pendidikan guru di Steiermark. Security.txt mencantumkan kotak security dan office, tanpa halaman kebijakan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-playlists": {
+      "notes": "Alat playlist YouTube kecil. Security.txt mengundang laporan keamanan lewat halaman kontak imprint dan tidak mencantumkan kotak email atau kebijakan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-porsche-informatik": {
+      "notes": "Unit TI Porsche Holding Salzburg yang melayani domain Porsche Austria dan Porsche Bank. Kebijakan pelaporannya menyambut laporan kerentanan lewat email dan menetapkan panduan pelaporan, tetapi tidak mengundang pengujian. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-promomasters": {
+      "notes": "Agensi SEO Austria di Salzburg, Villach, dan Wien. Security.txt bertanda tangan mencantumkan kotak email bernama, halaman kontak, dan kunci PGP. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-proxmox": {
+      "notes": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "at-shopping-nord": {
+      "notes": "Pusat perbelanjaan di Graz yang dioperasikan EKZ Shopping Nord GmbH bersama Kovac Management. Security.txt mencantumkan kotak manajemen; tautan policy-nya menuju halaman pemberitahuan hukum, bukan kebijakan keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-sozialversicherung": {
+      "notes": "Portal dan lembaga asuransi sosial Austria (termasuk dana asuransi kesehatan dan asuransi pensiun) berbagi satu kotak pelaporan SV-CERT dalam security.txt identik; digrupkan sebagai satu entri. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-sozialversicherung-cert": {
+      "notes": "Sozialversicherung CERT hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan. Kontak yang sama mencakup AUVA, BVAEB, dan chipkarte.at."
+    },
+    "at-sparkasse-austria": {
+      "notes": "Kebijakan pengungkapan bertanggung jawab Sparkasse Austria dengan jaminan safe harbor eksplisit."
+    },
+    "at-spusu": {
+      "notes": "Operator seluler Austria spusu. Security.txt mencantumkan kotak abuse operator di Mass Response sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-stadt-hall-in-tirol": {
+      "notes": "Kota Hall in Tirol dengan kontak security.txt di kantor kota. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-stadt-wels": {
+      "notes": "security.txt dibaca langsung di domain resmi; alamat email keamanan khusus security@wels.gv.at, file berlaku hingga 2027-11-30; tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file; kanal temuan pasif"
+    },
+    "at-stoppt-die-rechten": {
+      "notes": "Situs dokumentasi antifasis Austria. Security.txt hanya mencantumkan kotak webmaster. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "at-studo": {
+      "notes": "Pembuat aplikasi mahasiswa asal Austria dengan halaman keamanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    },
+    "at-svs": {
+      "notes": "Lembaga asuransi sosial Austria untuk pekerja mandiri; kontak pelaporan SV-CERT di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-treatsoft": {
+      "notes": "Perangkat lunak praktik Austria untuk terapis; kontak dukungan di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-tu-graz": {
+      "notes": "security.txt di tugraz.at (kedaluwarsa 2028) mencantumkan cert@tugraz.at, nomor telepon CERT, dan sertifikat enkripsi. Halaman IT-Security ZID telah dibaca; isinya panduan kebijakan keamanan umum dan tautan ke CERT.at, tanpa program pengungkapan kerentanan."
+    },
+    "at-tu-wien": {
+      "notes": "Halaman Information Security memuat kebijakan ISMS dan CISO, serta security.txt aktif yang mencantumkan security@tuwien.ac.at. Ada milis staf bernama bugbounty, tetapi itu daftar staf, bukan program publik."
+    },
+    "at-universitaet-innsbruck": {
+      "notes": "Kontak keamanan informasi universitas di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-universitaet-salzburg": {
+      "notes": "security.txt menunjuk ke halaman kontak keamanan universitas. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-university-of-vienna": {
+      "notes": "University of Vienna menerbitkan security.txt bertanda tangan PGP (kedaluwarsa 2031-02-01) dengan kontak security.zid@univie.ac.at. Tidak ada kebijakan pengungkapan kerentanan publik atau izin pengujian yang tertaut."
+    },
+    "at-ustp-st-p-lten": {
+      "notes": "⚠️ Kebijakan menyatakan bukan jaminan mengikat; program baru."
+    },
+    "at-vienna-wiencert": {
+      "notes": "kontak CERT kota (PGP diterbitkan); tanpa teks kebijakan"
+    },
+    "at-vobs": {
+      "notes": "Layanan pendidikan Vorarlberg; kontak webmaster di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-volkspartei-niederoesterreich": {
+      "notes": "Partai Rakyat Austria Bawah; kontak kantor di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-wiener-stadtwerke": {
+      "notes": "Grup utilitas kota Wina; kontak keamanan TI di security.txt, URL kebijakan yang ditautkan adalah pemberitahuan privasi. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-wiener-staedtische": {
+      "notes": "Kebijakan responsible disclosure untuk melaporkan kerentanan yang ditemukan; pengujian otomatis atau ekstensif dilarang dan tidak ada imbalan. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-wiiw": {
+      "notes": "Institut riset ekonomi Wina; kontak keamanan TI di security.txt. Hanya kontak pelaporan; tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "at-world4you": {
+      "notes": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  "_hashes": {
+    "at-a-trust": {
+      "notes": "dae6ddf5"
+    },
+    "at-adsimple": {
+      "notes": "d9f061fd"
+    },
+    "at-aerztekammer-kaernten": {
+      "notes": "627c04cf"
+    },
+    "at-ait": {
+      "notes": "8051bf36"
+    },
+    "at-ankoe": {
+      "notes": "64e1f522"
+    },
+    "at-anton-bruckner-privatuniversitaet": {
+      "notes": "e65dc8bc"
+    },
+    "at-ara": {
+      "notes": "c2eac65e"
+    },
+    "at-asylkoordination-oesterreich": {
+      "notes": "114c6c0b"
+    },
+    "at-austrian-power-grid": {
+      "notes": "e624f3fc"
+    },
+    "at-bank99": {
+      "notes": "83e6f187"
+    },
+    "at-bb-group": {
+      "notes": "651785d0"
+    },
+    "at-bdo": {
+      "notes": "bf9d79f3"
+    },
+    "at-bellaflora": {
+      "notes": "4840a847"
+    },
+    "at-bfi-ooe": {
+      "notes": "48213477"
+    },
+    "at-bks-bank": {
+      "notes": "5ce0f320"
+    },
+    "at-bundeskanzleramt": {
+      "notes": "9e1c009c"
+    },
+    "at-bundesministerium-inneres": {
+      "notes": "1e98bf42"
+    },
+    "at-cal-group": {
+      "notes": "04048746"
+    },
+    "at-cert-at": {
+      "notes": "f7363903"
+    },
+    "at-delugan-meissl-associated-architects": {
+      "notes": "76f8cec0"
+    },
+    "at-elda": {
+      "notes": "16efd38f"
+    },
+    "at-energiedirect": {
+      "notes": "8fa6df34"
+    },
+    "at-eversports": {
+      "notes": "f7a3833e"
+    },
+    "at-exxpress": {
+      "notes": "2402d9e0"
+    },
+    "at-fhv": {
+      "notes": "3ea939b5"
+    },
+    "at-fluxiom": {
+      "notes": "7c6f6c62"
+    },
+    "at-funkfeuer": {
+      "notes": "ade2dbd8"
+    },
+    "at-futureweb": {
+      "notes": "d27b8b0c"
+    },
+    "at-gaijin": {
+      "notes": "eb8f2451"
+    },
+    "at-gleap": {
+      "notes": "976a4329"
+    },
+    "at-hargassner": {
+      "notes": "46c3574b"
+    },
+    "at-heute": {
+      "notes": "c9fde0b8"
+    },
+    "at-hot-telekom": {
+      "notes": "d0de4423"
+    },
+    "at-htu-wien": {
+      "notes": "12d31311"
+    },
+    "at-idm-energiesysteme": {
+      "notes": "9ab116e3"
+    },
+    "at-iqoqi": {
+      "notes": "59c5452d"
+    },
+    "at-jobs-at": {
+      "notes": "59c5452d"
+    },
+    "at-johannes-kepler-universitaet-linz": {
+      "notes": "59c5452d"
+    },
+    "at-karl-voit": {
+      "notes": "59c5452d"
+    },
+    "at-karriere-at": {
+      "notes": "59c5452d"
+    },
+    "at-kleine-zeitung": {
+      "notes": "59c5452d"
+    },
+    "at-kletterzentrum-innsbruck": {
+      "notes": "59c5452d"
+    },
+    "at-kunstuniversitaet-graz": {
+      "notes": "59c5452d"
+    },
+    "at-land-nieder-sterreich": {
+      "notes": "ccc766bf"
+    },
+    "at-land-ober-sterreich": {
+      "notes": "fb73738c"
+    },
+    "at-land-tirol": {
+      "notes": "81335535"
+    },
+    "at-latini": {
+      "notes": "82853875"
+    },
+    "at-legalweb": {
+      "notes": "5955e3c7"
+    },
+    "at-linuxtage": {
+      "notes": "0f1eb4c1"
+    },
+    "at-linz-ag": {
+      "notes": "59c5452d"
+    },
+    "at-montanuniversitaet-leoben": {
+      "notes": "1619e2e0"
+    },
+    "at-nessus": {
+      "notes": "59c5452d"
+    },
+    "at-netzwerk-bgf": {
+      "notes": "59c5452d"
+    },
+    "at-newsflix": {
+      "notes": "59c5452d"
+    },
+    "at-noe-landesgesundheitsagentur": {
+      "notes": "76c42a79"
+    },
+    "at-nuki": {
+      "notes": "3b6ce08a"
+    },
+    "at-objective-development": {
+      "notes": "50174d4e"
+    },
+    "at-oesd-sterreichische-staatsdruckerei": {
+      "notes": "e9a9df45"
+    },
+    "at-oesterreichische-gesundheitskasse": {
+      "notes": "f44427f9"
+    },
+    "at-oesterreichische-lotterien": {
+      "notes": "e417b5a8"
+    },
+    "at-oesterreichische-nationalbank": {
+      "notes": "2d4b925a"
+    },
+    "at-oesterreichische-post": {
+      "notes": "466c75d4"
+    },
+    "at-omv-oesterreich": {
+      "notes": "7283440f"
+    },
+    "at-orf": {
+      "notes": "5558f091"
+    },
+    "at-paedagogische-hochschule-steiermark": {
+      "notes": "4f4ae5c5"
+    },
+    "at-playlists": {
+      "notes": "86f9a2cf"
+    },
+    "at-porsche-informatik": {
+      "notes": "7658dab0"
+    },
+    "at-promomasters": {
+      "notes": "5867b919"
+    },
+    "at-proxmox": {
+      "notes": "45283960"
+    },
+    "at-shopping-nord": {
+      "notes": "b3c0af46"
+    },
+    "at-sozialversicherung": {
+      "notes": "0e26004c"
+    },
+    "at-sozialversicherung-cert": {
+      "notes": "42c98163"
+    },
+    "at-sparkasse-austria": {
+      "notes": "085b325d"
+    },
+    "at-spusu": {
+      "notes": "075bfd28"
+    },
+    "at-stadt-hall-in-tirol": {
+      "notes": "4a9623c5"
+    },
+    "at-stadt-wels": {
+      "notes": "fd695d61"
+    },
+    "at-stoppt-die-rechten": {
+      "notes": "92105090"
+    },
+    "at-studo": {
+      "notes": "d3bdd557"
+    },
+    "at-svs": {
+      "notes": "8cec436e"
+    },
+    "at-treatsoft": {
+      "notes": "ce2a45d0"
+    },
+    "at-tu-graz": {
+      "notes": "bebbbcc3"
+    },
+    "at-tu-wien": {
+      "notes": "77f1d6d3"
+    },
+    "at-universitaet-innsbruck": {
+      "notes": "1fe2f2ef"
+    },
+    "at-universitaet-salzburg": {
+      "notes": "40fc1d5a"
+    },
+    "at-university-of-vienna": {
+      "notes": "9120c8c9"
+    },
+    "at-ustp-st-p-lten": {
+      "notes": "e5341f2e"
+    },
+    "at-vienna-wiencert": {
+      "notes": "f33a3189"
+    },
+    "at-vobs": {
+      "notes": "bdb541d6"
+    },
+    "at-volkspartei-niederoesterreich": {
+      "notes": "1a099a83"
+    },
+    "at-wiener-stadtwerke": {
+      "notes": "5fa467a9"
+    },
+    "at-wiener-staedtische": {
+      "notes": "cd83154c"
+    },
+    "at-wiiw": {
+      "notes": "fff82765"
+    },
+    "at-world4you": {
+      "notes": "45283960"
+    }
+  }
+}

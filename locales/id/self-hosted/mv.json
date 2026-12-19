@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MV"
+  },
+  "entries": {
+    "mv-fahipay": {
+      "notes": "Kebijakan pengungkapan dan security.txt dari layanan pembayaran Maladewa. Laporan dikirim lewat email ke admin@fahipay.mv dan tanda terima dikonfirmasi dalam 48 jam. Tidak ada pernyataan safe harbor dan tidak ada imbalan."
+    },
+    "mv-maldives-ncsa": {
+      "notes": "sertifikat resmi terverifikasi untuk disclosure valid (skala CVSS v3.1); verifikasi aman saja; tanpa eksploitasi, exfiltration, atau modifikasi; scope situs pemerintah Maladewa terverifikasi"
+    },
+    "mv-one-gov": {
+      "notes": "Hanya security.txt. Kontak mengarahkan laporan ke security@mindco.mv, tim yang menjalankan platform one.gov.mv; kontak yang sama juga dipublikasikan di www.gov.mv. Tidak ada halaman kebijakan dan tidak ada informasi imbalan."
+    }
+  },
+  "_hashes": {
+    "mv-fahipay": {
+      "notes": "47bac45b"
+    },
+    "mv-maldives-ncsa": {
+      "notes": "574d92c5"
+    },
+    "mv-one-gov": {
+      "notes": "94bb66d3"
+    }
+  }
+}

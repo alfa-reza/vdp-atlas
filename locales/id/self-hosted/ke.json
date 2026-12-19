@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "KE"
+  },
+  "entries": {
+    "ke-diamond-trust-bank-responsible-disclosure": {
+      "notes": "security.txt RFC 9116 di situs grup DTB Africa (kantor pusat Kenya) mencantumkan kontak keamanan InternalSOC@dtbafrica.com, kunci PGP, halaman hall of fame, dan kebijakan pengungkapan, dengan bahasa Inggris dan Swahili. Portal kebijakan security.diamondtrustbank.co.ke dilindungi login Cloudflare Access, sehingga teks kebijakan tidak dapat dibaca: status safe harbor, hadiah, dan cakupan belum diketahui."
+    },
+    "ke-ke-cirt-report-a-vulnerability": {
+      "notes": "Kenya Communications Authority national CIRT. Form accepts incident/vulnerability details; anonymous submission allowed (name \"Anonymous\", email Anonymous@anonymous) though then no follow-up is possible. Hotlines +254-703-042700 / +254-730-172700. No published policy or safe harbor, so counted as passive."
+    },
+    "ke-kenet-cert-kenya": {
+      "notes": "kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); portal https://cert.kenet.or.ke/; insiden dilaporkan via email/portal dukungan/helpdesk; kanal temuan pasif"
+    },
+    "ke-kenya-ncsa-coordinated-vulnerability-disclosure": {
+      "notes": "Kenya's autonomous regulatory and technical cybersecurity body (NCSA). Form collects researcher identity, affected asset, reproduction steps, impact. Reporter must accept a non-disclosure agreement; NCSA may contact the researcher. No participant restriction stated. This is a national CVD intake, not a paid program."
+    },
+    "ke-kenyatta-university": {
+      "notes": "izin dulu"
+    },
+    "ke-kvuc": {
+      "notes": "kredit opt-in; SLA ack ≤5 hari kerja (belum terbukti); institusi & program brand-new 2026"
+    },
+    "ke-kwale-county": {
+      "notes": "kontak county"
+    },
+    "ke-nc4-kenya-responsible-vulnerability-disclosure": {
+      "notes": "National Computer and Cybercrimes Coordination Committee. Published CVD process: factual, reproducible submissions; valid reports are acknowledged and routed to coordination workflows. Hotline +254 716 148 341, info@nc4.go.ke. No geographic limit stated."
+    },
+    "ke-neurobyte-technologies": {
+      "notes": "Bagian pengungkapan bertanggung jawab menyambut riset beritikad baik, menawarkan kredit untuk laporan valid, dan mencantumkan penghargaan peneliti."
+    },
+    "ke-ng-cdf-likoni": {
+      "notes": "admin@likoni.cdf.go.ke; kanal dana pembangunan konstituensi; temuan pasif saja"
+    },
+    "ke-open-university-of-kenya": {
+      "notes": "izin dulu"
+    },
+    "ke-safaricom-responsible-disclosure": {
+      "notes": "VDP covers \"products and services\". The disclosure form explicitly does NOT qualify for bounty rewards; bounty requires onboarding via bugbounty@safaricom.co.ke with a Bugcrowd profile/CV, then a private program invite. HackerOne policy forbids public disclosure and bars rewards to sanctions-listed individuals. No geographic restriction stated; international researchers appear eligible."
+    },
+    "ke-tespok-icsirt-report-a-security-breach": {
+      "notes": "Tim CSIRT industri (iCSIRT) milik TESPOK, asosiasi penyedia layanan teknologi Kenya. Insiden keamanan dilaporkan lewat email ke icsirt@tespok.co.ke; iCSIRT juga menyediakan manajemen kerentanan, intelijen ancaman, berbagi informasi, dan pemantauan jaringan. Layanan ditujukan bagi anggota TESPOK, dan halaman tidak menyebut safe harbor maupun imbalan."
+    },
+    "ke-workpay": {
+      "notes": "Hall of Fame (2 entri); SLA ack 2 hari kerja, resolusi 30-60 hari"
+    }
+  },
+  "_hashes": {
+    "ke-diamond-trust-bank-responsible-disclosure": {
+      "notes": "ab7b6048"
+    },
+    "ke-ke-cirt-report-a-vulnerability": {
+      "notes": "9f3d87ef"
+    },
+    "ke-kenet-cert-kenya": {
+      "notes": "c22533d1"
+    },
+    "ke-kenya-ncsa-coordinated-vulnerability-disclosure": {
+      "notes": "b54833d7"
+    },
+    "ke-kenyatta-university": {
+      "notes": "40d4acf8"
+    },
+    "ke-kvuc": {
+      "notes": "4f5ba12e"
+    },
+    "ke-kwale-county": {
+      "notes": "8772a1eb"
+    },
+    "ke-nc4-kenya-responsible-vulnerability-disclosure": {
+      "notes": "d3e2c445"
+    },
+    "ke-neurobyte-technologies": {
+      "notes": "9a9ecbba"
+    },
+    "ke-ng-cdf-likoni": {
+      "notes": "102887e9"
+    },
+    "ke-open-university-of-kenya": {
+      "notes": "40d4acf8"
+    },
+    "ke-safaricom-responsible-disclosure": {
+      "notes": "e47aebf4"
+    },
+    "ke-tespok-icsirt-report-a-security-breach": {
+      "notes": "cbea8449"
+    },
+    "ke-workpay": {
+      "notes": "eaa02286"
+    }
+  }
+}

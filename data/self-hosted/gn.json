@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; incident.gncert@anssi.gov.gn, DjamaSutura platform; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; incident.gncert@anssi.gov.gn, platform DjamaSutura; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; incident.gncert@anssi.gov.gn, DjamaSutura platform; passive-findings channel"
   },
   {
     "id": "gn-sadikou",
@@ -68,9 +65,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   }
 ]

@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "2degrees coordinated vulnerability disclosure policy, based on the NZITF guidelines. Reports go to sec.notify@2degrees.nz and the domain publishes an RFC 9116 security.txt with a PGP key. The policy promises not to sue or refer researchers to law enforcement when reports are made in good faith and given reasonable time before disclosure. Acknowledgement is by name on the policy page; no money is offered.",
-      "id": "Kebijakan pengungkapan kerentanan terkoordinasi 2degrees, mengacu pada pedoman NZITF. Laporan dikirim ke sec.notify@2degrees.nz dan domain ini menerbitkan security.txt sesuai RFC 9116 beserta kunci PGP. Kebijakan ini menjanjikan tidak akan menuntut atau melaporkan peneliti ke penegak hukum bila laporan dibuat dengan iktikad baik dan diberi waktu wajar sebelum pengungkapan. Pengakuan diberikan dengan mencantumkan nama di halaman kebijakan; tidak ada imbalan uang."
-    },
+    "notes": "2degrees coordinated vulnerability disclosure policy, based on the NZITF guidelines. Reports go to sec.notify@2degrees.nz and the domain publishes an RFC 9116 security.txt with a PGP key. The policy promises not to sue or refer researchers to law enforcement when reports are made in good faith and given reasonable time before disclosure. Acknowledgement is by name on the policy page; no money is offered.",
     "program_type": "active"
   },
   {
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Airline; large listed scope of airnewzealand.* domains and Airpoints/Grabaseat properties; acknowledgement target 3 business days; PGP on request. No participant limit or AI rules stated.",
-      "id": "Maskapai; ruang lingkup domain airnewzealand.* serta properti Airpoints/Grabaseat; target konfirmasi 3 hari kerja; PGP atas permintaan. Tidak ada batas peserta atau aturan AI."
-    }
+    "notes": "Airline; large listed scope of airnewzealand.* domains and Airpoints/Grabaseat properties; acknowledgement target 3 business days; PGP on request. No participant limit or AI rules stated."
   },
   {
     "id": "nz-asb-bank",
@@ -105,10 +99,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ASB Bank responsible disclosure programme. Reports go by email to vulnerability@asb.co.nz; researchers may report anonymously or under a pseudonym. A PGP key is offered for encrypted email. ASB states it does not compensate reporters, and the page contains no safe-harbour commitment, though it says security research on its products and services is encouraged.",
-      "id": "Program pengungkapan yang bertanggung jawab dari ASB Bank. Laporan dikirim lewat email ke vulnerability@asb.co.nz; peneliti boleh melapor secara anonim atau memakai nama samaran. Kunci PGP tersedia untuk email terenkripsi. ASB menyatakan tidak memberi kompensasi kepada pelapor, dan halaman ini tidak memuat jaminan perlindungan hukum, meskipun disebutkan bahwa riset keamanan atas produk dan layanan mereka didorong."
-    },
+    "notes": "ASB Bank responsible disclosure programme. Reports go by email to vulnerability@asb.co.nz; researchers may report anonymously or under a pseudonym. A PGP key is offered for encrypted email. ASB states it does not compensate reporters, and the page contains no safe-harbour commitment, though it says security research on its products and services is encouraged.",
     "program_type": "active"
   },
   {
@@ -130,10 +121,7 @@
       "EN"
     ],
     "name": "Bay of Plenty Regional Council",
-    "notes": {
-      "en": "security.txt read directly on the official domain; security contact security@boprc.govt.nz plus a phone contact, with no policy page, testing invitation or safe harbor promise in the file; passive-findings channel",
-      "id": "security.txt dibaca langsung di domain resmi; kontak keamanan security@boprc.govt.nz plus kontak telepon, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file; kanal temuan pasif"
-    },
+    "notes": "security.txt read directly on the official domain; security contact security@boprc.govt.nz plus a phone contact, with no policy page, testing invitation or safe harbor promise in the file; passive-findings channel",
     "official_url": "https://www.boprc.govt.nz",
     "pgp_key_url": null,
     "policy_url": "https://www.boprc.govt.nz/.well-known/security.txt",
@@ -183,10 +171,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Provider alterSec Limited (NZBN registered) trades as CISO360AI; policy authorizes good-faith research on ciso360.ai and ciso360.net under New Zealand law.",
-      "id": "Penyedia alterSec Limited (terdaftar NZBN) beroperasi sebagai CISO360AI; kebijakan mengizinkan riset beritikad baik pada ciso360.ai dan ciso360.net menurut hukum Selandia Baru."
-    }
+    "notes": "Provider alterSec Limited (NZBN registered) trades as CISO360AI; policy authorizes good-faith research on ciso360.ai and ciso360.net under New Zealand law."
   },
   {
     "id": "nz-fenko",
@@ -222,10 +207,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy covering fenko.nz, riskyplugins.com, and Fenko products; no paid bug bounty, credit on request. Reports are encrypted with an age or SSH key, not PGP.",
-      "id": "Kebijakan pengungkapan kerentanan yang mencakup fenko.nz, riskyplugins.com, dan produk Fenko; tanpa bug bounty berbayar, kredit atas permintaan. Laporan dienkripsi dengan kunci age atau SSH, bukan PGP."
-    }
+    "notes": "Vulnerability disclosure policy covering fenko.nz, riskyplugins.com, and Fenko products; no paid bug bounty, credit on request. Reports are encrypted with an age or SSH key, not PGP."
   },
   {
     "id": "nz-fisher-paykel",
@@ -260,10 +242,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes an information-security email address and an OpenPGP key. No policy page, scope or safe-harbour statement is published.",
-      "id": "security.txt memuat alamat email keamanan informasi dan kunci OpenPGP. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour."
-    }
+    "notes": "security.txt publishes an information-security email address and an OpenPGP key. No policy page, scope or safe-harbour statement is published."
   },
   {
     "id": "nz-gcsb-new-zealand-intelligence-community",
@@ -301,10 +280,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible Disclosure Guidelines for NZIC websites including gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz and protectivesecurity.govt.nz. Reports in English by email; acknowledgement within seven days. Third-party hosted services and other agencies are out of scope.",
-      "id": "Pedoman Pengungkapan Bertanggung Jawab untuk situs NZIC termasuk gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz dan protectivesecurity.govt.nz. Laporan dalam bahasa Inggris melalui email; konfirmasi dalam tujuh hari. Layanan pihak ketiga dan instansi lain di luar cakupan."
-    }
+    "notes": "Responsible Disclosure Guidelines for NZIC websites including gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz and protectivesecurity.govt.nz. Reports in English by email; acknowledgement within seven days. Third-party hosted services and other agencies are out of scope."
   },
   {
     "id": "nz-geekzone",
@@ -339,10 +315,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "nz-genesis-energy",
@@ -377,10 +350,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a security contact email only; no policy, scope or reward information is published.",
-      "id": "security.txt hanya memuat email kontak keamanan; tidak ada kebijakan, cakupan, atau informasi hadiah."
-    }
+    "notes": "security.txt publishes a security contact email only; no policy, scope or reward information is published."
   },
   {
     "id": "nz-heartland-bank",
@@ -415,10 +385,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a security email and phone. The linked online-security page explains how to report suspicious activity, not a testing programme; no scope or safe harbour is published.",
-      "id": "security.txt mencantumkan email dan telepon keamanan. Halaman online-security yang ditautkan menjelaskan cara melaporkan aktivitas mencurigakan, bukan program pengujian; tidak ada cakupan atau safe harbour."
-    }
+    "notes": "security.txt lists a security email and phone. The linked online-security page explains how to report suspicious activity, not a testing programme; no scope or safe harbour is published."
   },
   {
     "id": "nz-iso-mate",
@@ -445,20 +412,14 @@
       "hall_of_fame"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "No guaranteed paid bounty; discretionary retroactive rewards may be issued as the company grows.",
-      "id": "Tidak ada bounty berbayar yang dijamin; hadiah retroaktif diskresioner dapat diberikan seiring pertumbuhan perusahaan."
-    },
+    "reward_details": "No guaranteed paid bounty; discretionary retroactive rewards may be issued as the company grows.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security hall of fame with safe harbor for authorized good-faith research and possible discretionary retroactive rewards.",
-      "id": "Security hall of fame dengan safe harbor untuk riset good-faith yang diizinkan dan kemungkinan hadiah retroaktif diskresioner."
-    }
+    "notes": "Security hall of fame with safe harbor for authorized good-faith research and possible discretionary retroactive rewards."
   },
   {
     "id": "nz-kiwibank",
@@ -491,10 +452,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Kiwibank responsible disclosure programme, covering kiwibank.co.nz and the Kiwibank mobile apps. Reports are submitted through the online form linked from the policy page. Kiwibank promises to acknowledge reports within 10 business days, offers no bug bounty or financial incentive, and the page has no safe-harbour statement.",
-      "id": "Program pengungkapan yang bertanggung jawab dari Kiwibank, mencakup kiwibank.co.nz dan aplikasi seluler Kiwibank. Laporan dikirim melalui formulir online yang ditautkan dari halaman kebijakan. Kiwibank berjanji mengonfirmasi laporan dalam 10 hari kerja, tidak menawarkan bug bounty atau insentif finansial, dan halaman ini tidak memuat pernyataan perlindungan hukum."
-    },
+    "notes": "Kiwibank responsible disclosure programme, covering kiwibank.co.nz and the Kiwibank mobile apps. Reports are submitted through the online form linked from the policy page. Kiwibank promises to acknowledge reports within 10 business days, offers no bug bounty or financial incentive, and the page has no safe-harbour statement.",
     "program_type": "passive"
   },
   {
@@ -529,10 +487,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "New Zealand lending arm of Cash Converters with a security policy.",
-      "id": "Cabang pinjaman Cash Converters di Selandia Baru dengan kebijakan keamanan."
-    }
+    "notes": "New Zealand lending arm of Cash Converters with a security policy."
   },
   {
     "id": "nz-ministry-of-education",
@@ -567,10 +522,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ministry of Education responsible disclosure standards: report to security.reports@education.govt.nz. The security.txt states there is no bug bounty and no financial rewards; contributors can be recognised in the hall of fame or with a letter of acknowledgement.",
-      "id": "Standar pengungkapan yang bertanggung jawab Kementerian Pendidikan: lapor ke security.reports@education.govt.nz. security.txt menyatakan tidak ada bug bounty dan tidak ada imbalan uang; kontributor dapat diakui di hall of fame atau lewat surat pengakuan."
-    },
+    "notes": "Ministry of Education responsible disclosure standards: report to security.reports@education.govt.nz. The security.txt states there is no bug bounty and no financial rewards; contributors can be recognised in the hall of fame or with a letter of acknowledgement.",
     "program_type": "active"
   },
   {
@@ -605,10 +557,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ministry of Health security.txt directs reports to vulnerability-disclosures@health.govt.nz and cites its responsible disclosure guidelines. The guidelines page returned HTTP 403 to automated clients, so its terms could not be read.",
-      "id": "security.txt Kementerian Kesehatan mengarahkan laporan ke vulnerability-disclosures@health.govt.nz dan merujuk panduan pengungkapan yang bertanggung jawab. Halaman panduan menolak akses otomatis (HTTP 403), sehingga isinya tidak dapat dibaca."
-    },
+    "notes": "Ministry of Health security.txt directs reports to vulnerability-disclosures@health.govt.nz and cites its responsible disclosure guidelines. The guidelines page returned HTTP 403 to automated clients, so its terms could not be read.",
     "program_type": "passive"
   },
   {
@@ -643,10 +592,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "New Zealand cinema software company under Vista Group with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Perusahaan perangkat lunak bioskop asal Selandia Baru di bawah Vista Group dengan kebijakan pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "New Zealand cinema software company under Vista Group with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "nz-msd-govt-nz",
@@ -680,10 +626,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "New Zealand Ministry of Social Development. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Kementerian Pembangunan Sosial Selandia Baru. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)."
-    }
+    "notes": "New Zealand Ministry of Social Development. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "nz-new-zealand-ncsc-nz",
@@ -717,10 +660,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details",
-      "id": "perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya"
-    }
+    "notes": "intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details"
   },
   {
     "id": "nz-nz-registry",
@@ -754,10 +694,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Operator of the .nz country-code registry with a published vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Operator registri kode negara .nz dengan kebijakan pengungkapan kerentanan yang dipublikasikan."
-    }
+    "notes": "Operator of the .nz country-code registry with a published vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "nz-nzitf",
@@ -790,10 +727,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "NZITF (New Zealand Internet Task Force) coordinated disclosure service. It accepts vulnerability reports by email at disclosure@nzitf.org.nz (PGP key available) and provides a coordination route for getting them to affected organisations. It is an industry coordination channel, not a CERT or incident response team, and it does not grant safe harbour itself.",
-      "id": "Layanan pengungkapan terkoordinasi NZITF (New Zealand Internet Task Force). Laporan kerentanan diterima lewat email di disclosure@nzitf.org.nz (tersedia kunci PGP) dan menjadi jalur koordinasi untuk meneruskannya ke organisasi yang terdampak. Ini kanal koordinasi industri, bukan CERT atau tim respons insiden, dan tidak memberikan perlindungan hukum dengan sendirinya."
-    },
+    "notes": "NZITF (New Zealand Internet Task Force) coordinated disclosure service. It accepts vulnerability reports by email at disclosure@nzitf.org.nz (PGP key available) and provides a coordination route for getting them to affected organisations. It is an industry coordination channel, not a CERT or incident response team, and it does not grant safe harbour itself.",
     "program_type": "passive"
   },
   {
@@ -829,10 +763,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt gives a security email and states that Pushpay does not pay bug bounties.",
-      "id": "security.txt memberikan email keamanan dan menyatakan bahwa Pushpay tidak membayar bug bounty."
-    }
+    "notes": "security.txt gives a security email and states that Pushpay does not pay bug bounties."
   },
   {
     "id": "nz-reserve-bank-of-new-zealand",
@@ -867,10 +798,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Reserve Bank of New Zealand responsible disclosure guidelines. Scope is rbnz.govt.nz, bankdashboard.rbnz.govt.nz and cofr.govt.nz. Reports go by email to info@rbnz.govt.nz; the page commits to an initial confirmation within seven days and says no legal action will be taken if the guidelines are followed. Recognition may be a letter of acknowledgement; no monetary reward is offered.",
-      "id": "Pedoman pengungkapan yang bertanggung jawab dari Reserve Bank of New Zealand. Cakupannya rbnz.govt.nz, bankdashboard.rbnz.govt.nz, dan cofr.govt.nz. Laporan dikirim lewat email ke info@rbnz.govt.nz; halaman ini menjanjikan konfirmasi awal dalam tujuh hari dan menyatakan tidak akan ada tindakan hukum bila pedoman diikuti. Pengakuan dapat berupa surat penghargaan; tidak ada imbalan uang."
-    },
+    "notes": "Reserve Bank of New Zealand responsible disclosure guidelines. Scope is rbnz.govt.nz, bankdashboard.rbnz.govt.nz and cofr.govt.nz. Reports go by email to info@rbnz.govt.nz; the page commits to an initial confirmation within seven days and says no legal action will be taken if the guidelines are followed. Recognition may be a letter of acknowledgement; no monetary reward is offered.",
     "program_type": "active"
   },
   {
@@ -905,10 +833,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "New Zealand pay television broadcaster with responsible disclosure guidelines hosted on its customer help site.",
-      "id": "Penyiar televisi berbayar Selandia Baru dengan panduan pengungkapan kerentanan di situs bantuan pelanggan."
-    }
+    "notes": "New Zealand pay television broadcaster with responsible disclosure guidelines hosted on its customer help site."
   },
   {
     "id": "nz-trade-me",
@@ -943,10 +868,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a security contact and PGP key only; no disclosure policy or programme terms are published.",
-      "id": "security.txt hanya memuat kontak keamanan dan kunci PGP; tidak ada kebijakan pengungkapan atau ketentuan program yang dipublikasikan."
-    }
+    "notes": "security.txt publishes a security contact and PGP key only; no disclosure policy or programme terms are published."
   },
   {
     "id": "nz-university-of-canterbury",
@@ -981,10 +903,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bugcrowd; HoF (100 names); confirm exact engagement URL live",
-      "id": "Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live"
-    }
+    "notes": "Bugcrowd; HoF (100 names); confirm exact engagement URL live"
   },
   {
     "id": "nz-vend",
@@ -1025,9 +944,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible Disclosure Policy covering *.vend.com, *.finn.no, *.dba.dk, *.bilbasen.dk, *.blocket.se, *.tori.fi and *.oikotie.fi. No money or swag; recognition in the Security Hall of Fame.",
-      "id": "Kebijakan Pengungkapan Bertanggung Jawab mencakup *.vend.com, *.finn.no, *.dba.dk, *.bilbasen.dk, *.blocket.se, *.tori.fi dan *.oikotie.fi. Tidak ada uang atau swag; pengakuan di Security Hall of Fame."
-    }
+    "notes": "Responsible Disclosure Policy covering *.vend.com, *.finn.no, *.dba.dk, *.bilbasen.dk, *.blocket.se, *.tori.fi and *.oikotie.fi. No money or swag; recognition in the Security Hall of Fame."
   }
 ]

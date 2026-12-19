@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "GT"
+  },
+  "entries": {
+    "gt-cert-gt": {
+      "notes": "CERT swasta berbasis komunitas untuk Guatemala yang dijalankan oleh Devel Group (DSOC-CERT-nya menjadi anggota FIRST sejak 2021). Tersedia formulir pelaporan insiden publik dan email, gratis dan tanpa akun. Situs ini menyatakan bukan CSIRT-GT milik pemerintah. Kebijakan pengungkapan dan safe harbor belum dipublikasikan."
+    }
+  },
+  "_hashes": {
+    "gt-cert-gt": {
+      "notes": "4b12d0f1"
+    }
+  }
+}

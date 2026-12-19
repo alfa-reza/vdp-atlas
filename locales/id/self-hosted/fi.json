@@ -1,0 +1,395 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "FI"
+  },
+  "entries": {
+    "fi-a-lehdet": {
+      "notes": "Grup media Finlandia; security.txt memberikan kontak untuk melaporkan kemungkinan kerentanan di situs-situs yang tercantum. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-aktia-bank": {
+      "notes": "Bank/manajer aset/asuransi Finlandia. SLA: respons pertama 2 hari kerja, triase 2 hari kerja. Duplikat: laporan pertama yang sepenuhnya reproducible menang. Tanpa batas peserta."
+    },
+    "fi-aves-netsec": {
+      "notes": "Perusahaan keamanan siber asal Finlandia yang berkantor pusat di Espoo dengan halaman keamanan. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "fi-casambi": {
+      "notes": "Kebijakan Casambi Technologies Oy, ditempatkan di Finlandia, bukan Amerika Serikat. Cakupan meliputi layanan casambi.com yang tercantum dan aplikasi, bukan situs pemasaran atau dukungan."
+    },
+    "fi-castren-snellman": {
+      "notes": "Firma hukum Finlandia; teks kebijakannya sendiri menyambut laporan keamanan, menyatakan tidak ada program bug bounty, dan meminta pelapor tidak melakukan pengujian yang berpotensi destruktif. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-city-of-helsinki": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Kota Helsinki dan layanannya; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-coronaria": {
+      "notes": "Penyedia layanan kesehatan dan rehabilitasi Finlandia; security.txt mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-csc": {
+      "notes": "Penyedia IT riset dan pendidikan Finlandia milik Pemerintah Finlandia dan institusi pendidikan tinggi; security.txt mencantumkan kontak keamanan, dan halaman tertaut adalah kebijakan keamanan korporat, bukan undangan pengungkapan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-digitoimisto-dude": {
+      "notes": "Penyedia hosting Finlandia; kebijakan handbook-nya meminta isu keamanan di situs klien dilaporkan langsung ke Dude, dengan bounty diskresioner. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "Jumlah bounty menurut kebijakan operator, biasanya USD 10 sampai 50, dibayar via PayPal."
+    },
+    "fi-dna": {
+      "notes": "Operator telekomunikasi Finlandia; security.txt hanya mencantumkan email kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-doria-national-library": {
+      "notes": "Layanan repositori Perpustakaan Nasional Finlandia; security.txt mencantumkan kontak keamanan perpustakaan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-elenia": {
+      "notes": "Perusahaan jaringan listrik Finlandia; security.txt mencantumkan kontak keamanan informasi. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-elisa": {
+      "notes": "Operator telekomunikasi Finlandia; security.txt mengarah ke halaman kontak kerentanan dan email abuse, tanpa undangan pengujian dalam bukti. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-fennia": {
+      "notes": "Grup asuransi Finlandia; security.txt mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-finavia": {
+      "notes": "Operator bandara Finlandia; security.txt hanya mengarah ke formulir kontak secure mail. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-finhockey": {
+      "notes": "Federasi hoki es Finlandia; finhockey.fi dan leijonat.fi menerbitkan security.txt dengan email kontak yang sama. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-fortum": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Fortum; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-helsinki": {
+      "notes": "Terbuka untuk peneliti internasional. contact-only; temuan pasif. csirt@hel.fi yang sebelumnya tercantum tidak terkonfirmasi di hel.fi; alamat resmi situasi keamanan informasi kota adalah kaskotietoturvatilanne@hel.fi (perlindungan data: tietosuoja@hel.fi). https://www.hel.fi/data-breach ditujukan bagi korban kebocoran data, bukan peneliti; tidak ada halaman keamanan peneliti publik"
+    },
+    "fi-hintaopas": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-huoltovarmuuskeskus": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; berkasnya menunjukkan tanggal kedaluwarsa pada 2025 tetapi masih diterbitkan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-kapsi": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-kela": {
+      "notes": "Kontak pusat situasi Kela mencakup kela.fi dan domain layanan Kanta kanta.fi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-kesko": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-kone-cvd": {
+      "notes": "Perusahaan lift dan eskalator berbasis di Finlandia. Kebijakan CVD resminya menerima laporan anonim ke security@kone.com dan memberi safe harbor hukum bersyarat untuk riset beriktikad baik; kredit pelapor dapat dicantumkan dalam advisori. KONE menyatakan program bounty terpisah dan tidak diwajibkan untuk pelaporan CVD."
+    },
+    "fi-kuntarahoitus": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-lahitapiola": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-liquidium": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-lynex": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-lyyti": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-mnx": {
+      "notes": "Bug bounty berbayar untuk kerentanan smart contract mainnet dan sistem MNX yang dapat menghilangkan atau membekukan dana atau memberi akses produksi tanpa izin. Periksa policy resmi untuk cakupan dan aturan terkini.",
+      "reward_details": "USD 5.000 sampai 100.000 per kerentanan berbeda, dibayar dalam USDC. Temuan kritis dibayar yang lebih besar antara USD 25.000 dan 10% dana yang terdampak langsung, maksimal USD 100.000."
+    },
+    "fi-motonet": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-ncsc-fi-vulnerability-coordination": {
+      "notes": "Terbuka untuk peneliti internasional. layanan koordinasi kerentanan formal (Traficom/NCSC-FI): lapor ke sini bila pemilik layanan tidak punya kanal, tidak merespons, atau Anda ingin anonim; NCSC-FI membantu menemukan kontak yang tepat dan mengoordinasikan penanganan; e-service gratis \"Report vulnerabilities\"; VulnCoord@traficom.fi (PGP); tanpa safe harbor; berhenti menguji begitu kerentanan terkonfirmasi dan ikuti program organisasi target"
+    },
+    "fi-omasp": {
+      "notes": "security.txt mencantumkan security@generaxion.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-palloliitto": {
+      "notes": "security.txt mencantumkan abuse@palloliitto.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-pori": {
+      "notes": "security.txt Kota Pori, yang juga diterbitkan di domain Museum Seni Pori, mencantumkan security@pori.fi. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-prasos-coinmotion": {
+      "notes": "Grup kripto Finlandia; security.txt bersama mencantumkan domain kanonis grup dan mengarah ke halaman kontak Coinmotion. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-proagria": {
+      "notes": "security.txt mencantumkan services@agencyleroy.com sebagai kontak pelaporan; halaman kebijakan yang tertaut mengembalikan 404 saat dicek. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-rakennustieto": {
+      "notes": "security.txt mencantumkan asiakaspalvelu@rakennustieto.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-rakentaja": {
+      "notes": "security.txt mencantumkan tekniikka@rakentaja.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-sanoma": {
+      "notes": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "fi-seravo": {
+      "notes": "security.txt mencantumkan security@seravo.com sebagai kontak pelaporan, dengan kunci PGP. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-solita": {
+      "notes": "Teks kebijakan menyatakan tidak ada program bug bounty tetapi laporan keamanan diterima via email. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-summarum": {
+      "notes": "security.txt mencantumkan anssi.hautaviita@summarum.fi dan asiakaspalvelu@summarum.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-suomi-fi": {
+      "notes": "security.txt Suomi.fi mencantumkan turvallisuus@dvv.fi, Badan Layanan Data Digital dan Kependudukan, sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
+    },
+    "fi-supercell": {
+      "notes": "Kontak koordinasi kerentanan diterbitkan di security.txt."
+    },
+    "fi-svenska-teatern": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-tampere-university": {
+      "notes": "Kontak sec-report@tuni.fi dengan kunci PGP; tanggal Expires telah lewat, jadi kontak mungkin sudah usang. Tidak ada kebijakan atau izin pengujian di file tersebut."
+    },
+    "fi-turva": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt di turva.fi, dengan kontak di lahitapiola.fi; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-ulkoministerio": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-university-of-helsinki": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan terjanji; kanal temuan pasif; pihak luar eksplisit diharapkan melapor deviasi keamanan (tietoturva@helsinki.fi)"
+    },
+    "fi-university-of-turku": {
+      "notes": "\"General cybersecurity contact and vulnerability reports: security@utu.fi\". Halaman ucapan terima kasih publik (https://security.utu.fi/acknowledgements.html) mencantumkan peneliti per tahun (2023-2025), jadi pengakuan ada dalam praktik, tetapi tidak ada aturan pengujian atau teks safe harbor hukum yang dipublikasikan."
+    },
+    "fi-ursa": {
+      "notes": "Asosiasi astronomi Ursa menerbitkan situs Tähdet ja avaruus; security.txt mencantumkan kontak adminnya. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-valio": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-valtiolle": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt, dengan kontak di palkeet.fi; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-veikkaus": {
+      "notes": "Kebijakan pengungkapan kerentanan aktif yang mengizinkan riset keamanan beritikad baik menurut aturannya; hentikan pengujian dan beri tahu Veikkaus bila menemukan data pribadi atau risiko gangguan. Tidak ada imbalan finansial.",
+      "reward_details": "Laporan disampaikan tanpa harapan kompensasi finansial, imbalan, atau manfaat lain kecuali disepakati lain secara eksplisit oleh Veikkaus."
+    },
+    "fi-verisure": {
+      "notes": "Perusahaan alarm/pemantauan rumah yang beroperasi di beberapa negara Eropa. Tidak ada batas peserta."
+    },
+    "fi-verohallinto": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt yang menunjuk portal vdp.vero.fi; tidak ada izin pengujian yang dinyatakan dalam evidence yang dibaca."
+    },
+    "fi-viestimedia": {
+      "notes": "Kontak keamanan Viestimedia Oy mencakup koneviesti.fi dan maaseuduntulevaisuus.fi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-visit-pori": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt, dengan kontak Kota Pori security@pori.fi; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-vr": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-yle": {
+      "notes": "Saluran laporan keamanan grup pasif melalui security.txt di domain Yle; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-zef": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "fi-zone-media": {
+      "notes": "Penyedia hosting Finlandia Zone Media Oy; security.txt mencantumkan kontak keamanan terobfuskasi di zone.ee dengan sidik jari PGP. Kanal pelaporan saja; tidak ada izin pengujian, safe harbor, atau tanggal kedaluwarsa yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "fi-a-lehdet": {
+      "notes": "0d3488d5"
+    },
+    "fi-aktia-bank": {
+      "notes": "12210d3d"
+    },
+    "fi-aves-netsec": {
+      "notes": "57957e1d"
+    },
+    "fi-casambi": {
+      "notes": "3010f92a"
+    },
+    "fi-castren-snellman": {
+      "notes": "1f3e59e1"
+    },
+    "fi-city-of-helsinki": {
+      "notes": "077ea095"
+    },
+    "fi-coronaria": {
+      "notes": "4078cb51"
+    },
+    "fi-csc": {
+      "notes": "e4478a7d"
+    },
+    "fi-digitoimisto-dude": {
+      "notes": "7530d122",
+      "reward_details": "aa82726c"
+    },
+    "fi-dna": {
+      "notes": "6cdc427a"
+    },
+    "fi-doria-national-library": {
+      "notes": "767d67d1"
+    },
+    "fi-elenia": {
+      "notes": "dc54044c"
+    },
+    "fi-elisa": {
+      "notes": "a2410795"
+    },
+    "fi-fennia": {
+      "notes": "7dd62352"
+    },
+    "fi-finavia": {
+      "notes": "279d5f7d"
+    },
+    "fi-finhockey": {
+      "notes": "6b277773"
+    },
+    "fi-fortum": {
+      "notes": "96b78381"
+    },
+    "fi-helsinki": {
+      "notes": "19d5d5e8"
+    },
+    "fi-hintaopas": {
+      "notes": "2c4da64f"
+    },
+    "fi-huoltovarmuuskeskus": {
+      "notes": "9f2aa771"
+    },
+    "fi-kapsi": {
+      "notes": "d181898a"
+    },
+    "fi-kela": {
+      "notes": "05bf9be3"
+    },
+    "fi-kesko": {
+      "notes": "2c4da64f"
+    },
+    "fi-kone-cvd": {
+      "notes": "d65225f0"
+    },
+    "fi-kuntarahoitus": {
+      "notes": "d181898a"
+    },
+    "fi-lahitapiola": {
+      "notes": "d181898a"
+    },
+    "fi-liquidium": {
+      "notes": "d181898a"
+    },
+    "fi-lynex": {
+      "notes": "d181898a"
+    },
+    "fi-lyyti": {
+      "notes": "d181898a"
+    },
+    "fi-mnx": {
+      "notes": "7e9561d3",
+      "reward_details": "c1999c5a"
+    },
+    "fi-motonet": {
+      "notes": "d181898a"
+    },
+    "fi-ncsc-fi-vulnerability-coordination": {
+      "notes": "aca8b5bb"
+    },
+    "fi-omasp": {
+      "notes": "5d7363b6"
+    },
+    "fi-palloliitto": {
+      "notes": "bfa8326c"
+    },
+    "fi-pori": {
+      "notes": "7fc67134"
+    },
+    "fi-prasos-coinmotion": {
+      "notes": "e3f93085"
+    },
+    "fi-proagria": {
+      "notes": "4cedbf67"
+    },
+    "fi-rakennustieto": {
+      "notes": "e1ee7e12"
+    },
+    "fi-rakentaja": {
+      "notes": "ca57336a"
+    },
+    "fi-sanoma": {
+      "notes": "5558f091"
+    },
+    "fi-seravo": {
+      "notes": "be11cbfc"
+    },
+    "fi-solita": {
+      "notes": "caa43737"
+    },
+    "fi-summarum": {
+      "notes": "06c2891f"
+    },
+    "fi-suomi-fi": {
+      "notes": "ebda03ea"
+    },
+    "fi-supercell": {
+      "notes": "a499a4cd"
+    },
+    "fi-svenska-teatern": {
+      "notes": "2c4da64f"
+    },
+    "fi-tampere-university": {
+      "notes": "1fefb183"
+    },
+    "fi-turva": {
+      "notes": "07ddf9b9"
+    },
+    "fi-ulkoministerio": {
+      "notes": "2c4da64f"
+    },
+    "fi-university-of-helsinki": {
+      "notes": "d8cdc71a"
+    },
+    "fi-university-of-turku": {
+      "notes": "291c7c96"
+    },
+    "fi-ursa": {
+      "notes": "ec675f2e"
+    },
+    "fi-valio": {
+      "notes": "2c4da64f"
+    },
+    "fi-valtiolle": {
+      "notes": "043ee6c8"
+    },
+    "fi-veikkaus": {
+      "notes": "2f639bf5",
+      "reward_details": "fae07e1d"
+    },
+    "fi-verisure": {
+      "notes": "806ac128"
+    },
+    "fi-verohallinto": {
+      "notes": "d4556c99"
+    },
+    "fi-viestimedia": {
+      "notes": "ab8501ae"
+    },
+    "fi-visit-pori": {
+      "notes": "0a5b5f8f"
+    },
+    "fi-vr": {
+      "notes": "2c4da64f"
+    },
+    "fi-yle": {
+      "notes": "e05ea8b9"
+    },
+    "fi-zef": {
+      "notes": "2c4da64f"
+    },
+    "fi-zone-media": {
+      "notes": "c9f54bc8"
+    }
+  }
+}

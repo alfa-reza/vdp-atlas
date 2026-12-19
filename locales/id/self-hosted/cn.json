@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CN"
+  },
+  "entries": {
+    "cn-alibaba": {
+      "notes": "Alibaba Security Response Center; akun diperlukan dan kebijakan ini bukan lisensi pengujian."
+    },
+    "cn-bytedance": {
+      "notes": "ByteDance Security Response Center untuk produk di Tiongkok; bounty hingga CNY 200.000 per kerentanan.",
+      "reward_details": "Hingga CNY 200.000 per kerentanan."
+    },
+    "cn-cncert-cc": {
+      "notes": "Halaman kontak CERT nasional dengan saluran telepon Tiongkok dan Inggris, faks, dan email untuk melaporkan insiden keamanan siber."
+    },
+    "cn-fudan-university": {
+      "notes": "Pemberitahuan kantor TI Fudan menerima laporan tentang sistem informasi Fudan dari dosen, mahasiswa, atau pihak mana pun melalui telepon (021-65643555) atau email. Pihaknya berjanji memverifikasi laporan, menindaklanjuti perbaikan, serta berterima kasih dan memberi penghargaan kepada pelapor yang valid. Tidak ada pernyataan otorisasi pengujian maupun safe harbour."
+    },
+    "cn-guangdong-cncert-branch": {
+      "notes": "Cabang CNCERT Guangdong; telepon 020-85651919, faks 020-85557770, dan email dipublikasikan di direktori kontak cabang CNCERT."
+    },
+    "cn-meituan": {
+      "notes": "Meituan Security Response Center menerima laporan lewat portalnya untuk meituan.com, dianping.com, dan properti terkait, membayar reward tunai/security-coin, serta menerbitkan papan kehormatan bulanan."
+    },
+    "cn-nanjing-university-of-posts-and-telecommunications-src": {
+      "notes": "NJUPT SRC digambarkan sebagai platform pelaporan kerentanan untuk sektor pendidikan. Pengiriman laporan memerlukan akun; kebijakan penilaian yang dipublikasikan memberi peringkat 0-15 dan koin keamanan untuk ditukar hadiah, dengan papan kontribusi publik.",
+      "reward_details": "Laporan memperoleh koin keamanan yang dapat ditukar dengan hadiah di pusat hadiah; tidak ada nominal uang yang dipublikasikan."
+    },
+    "cn-oppo": {
+      "notes": "OPPO Security Center (OSRC) adalah portal untuk melaporkan kerentanan produk OPPO di domain seperti oppo.com dan coloros.com, memberi skor reward dalam USD/poin, dan menerbitkan hall of fame bulanan."
+    },
+    "cn-tencent": {
+      "notes": "Bounty Tencent Security Response Center; akun diperlukan untuk mengirim laporan."
+    },
+    "cn-unionpay": {
+      "notes": "Portal USRC China UnionPay berbahasa Tionghoa mengumumkan tantangan risiko tinggi berbatas waktu dan kampanye hadiah, yang menunjukkan program hadiah kerentanan berbayar, meskipun teks safe harbor tidak terlihat di halaman utama yang aktif."
+    },
+    "cn-vivo": {
+      "notes": "Portal SRC vivo berbahasa Tionghoa menampilkan hadiah poin dan hadiah fisik dengan penyelesaian bulanan, tetapi pengumuman aktifnya menyatakan pengiriman kerentanan baru dihentikan sejak 2026-09-11 selama peningkatan platform sementara laporan yang sudah ada tetap diproses."
+    },
+    "cn-xi-an-university-of-posts-and-telecommunications": {
+      "notes": "Pusat Jaringan Informasi XUPT menerima laporan kerentanan dan risiko dari unit kampus, dosen, dan mahasiswa melalui telepon (029-88166121). Mereka melakukan verifikasi dan perbaikan. Halaman ini merupakan deskripsi layanan, bukan VDP publik, dan tidak menyebut safe harbour.",
+      "restriction": "Layanan ini hanya menyasar unit kampus, dosen, dan mahasiswa: \"服务对象：校内单位、教职工、学生\"."
+    },
+    "cn-zte": {
+      "notes": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    }
+  },
+  "_hashes": {
+    "cn-alibaba": {
+      "notes": "c6174ed4"
+    },
+    "cn-bytedance": {
+      "notes": "270a5f9d",
+      "reward_details": "5f267317"
+    },
+    "cn-cncert-cc": {
+      "notes": "9a4b6fcd"
+    },
+    "cn-fudan-university": {
+      "notes": "521f36ed"
+    },
+    "cn-guangdong-cncert-branch": {
+      "notes": "a989f4d1"
+    },
+    "cn-meituan": {
+      "notes": "613f1f41"
+    },
+    "cn-nanjing-university-of-posts-and-telecommunications-src": {
+      "notes": "dee86317",
+      "reward_details": "982ad6f9"
+    },
+    "cn-oppo": {
+      "notes": "92f1f872"
+    },
+    "cn-tencent": {
+      "notes": "ac3ac6a9"
+    },
+    "cn-unionpay": {
+      "notes": "a80df4f7"
+    },
+    "cn-vivo": {
+      "notes": "4d36b409"
+    },
+    "cn-xi-an-university-of-posts-and-telecommunications": {
+      "notes": "ee0a28dd",
+      "restriction": "e55d880c"
+    },
+    "cn-zte": {
+      "notes": "45283960"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "PH"
+  },
+  "entries": {
+    "ph-asian-development-bank": {
+      "notes": "Terbuka untuk peneliti internasional. Security Researcher Hall of Fame (nama + deskripsi singkat temuan); kerangka kerja sama tanpa janji anti-penuntutan eksplisit; patuhi batasannya secara harfiah; konfirmasi ≤5 hari kerja; PGP wajib; daftar out-of-scope panjang; markas Manila, nilai kredit publik institusional tinggi; konfirmasi email pelaporan live"
+    },
+    "ph-ateneo-de-manila-udpo-security-incident": {
+      "notes": "Kantor Perlindungan Data Universitas dan Tim Respons Insiden Keamanannya menerima laporan insiden keamanan dan kebocoran data melalui Formulir Kontak publik dan alert.udpo@ateneo.edu (keluhan; info.udpo@ateneo.edu untuk pertanyaan). Ini adalah saluran pelaporan insiden, bukan izin untuk menguji sistem; tidak ditemukan kebijakan pengungkapan kerentanan atau bug bounty."
+    },
+    "ph-bago-city-water-district": {
+      "notes": "kontak Gmail (sinyal lemah)"
+    },
+    "ph-davao-city-water-district": {
+      "notes": "kontak infosec"
+    },
+    "ph-department-of-energy": {
+      "notes": "tanpa pengakuan yang dijanjikan; security.txt terverifikasi (kedaluwarsa 2027-07-01); kanal temuan pasif"
+    },
+    "ph-dict-vulnerability-disclosure-safe-harbor-bug-bounty": {
+      "notes": "Program nasional yang dikelola Biro Keamanan Siber DICT (PMO) dengan CERT-PH sebagai unit pelaksana. URL portal VDPP belum diumumkan secara publik; sementara itu laporan dan masalah insiden dapat dikirim ke CERT-PH di cert-ph@dict.gov.ph. Program ini berlaku untuk lembaga pemerintah pusat, GOCC, GFI, SUC, operator infrastruktur informasi kritis, dan entitas swasta yang terdaftar.",
+      "reward_details": "Hadiah uang ditentukan dan dibayarkan oleh masing-masing entitas peserta. Pengakuan berkisar dari ucapan terima kasih dan pencantuman di Hall of Fame hingga Sertifikat Penghargaan, dengan Sertifikat + Hall of Fame untuk temuan kritis.",
+      "restriction": "Hadiah uang memerlukan verifikasi Know Your Contributor (KYC) DICT: ID resmi pemerintah yang valid, data kontak terverifikasi, dan Researcher Participation Agreement yang ditandatangani (ditambah NBI Clearance untuk program bug bounty privat). Laporan tanpa KYC tetap menerima pengakuan non-uang."
+    },
+    "ph-gcash": {
+      "notes": "Terbuka untuk peneliti internasional. HackerOne thanks (19 hacker); meluncur Nov 2026, 127 laporan/90 hari"
+    },
+    "ph-iligan-city-cirs": {
+      "notes": "Portal pelaporan insiden siber yang dikelola Pusat Teknologi Informasi dan Komunikasi Kota Iligan. Warga dan pegawai kota dapat melaporkan phishing, malware, ransomware, kebocoran data, akses tidak sah dan sejenisnya tanpa akun; laporan ditangani secara rahasia sesuai Data Privacy Act."
+    },
+    "ph-national-computer-emergency-response-team-ncert-cert-ph-incident-su": {
+      "notes": "CERT nasional di bawah Biro Keamanan Siber DICT menerima laporan insiden (lihat halaman resmi untuk kontak email dan telepon terkini). NCERT juga menerbitkan advisory. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau bounty."
+    },
+    "ph-pcssd": {
+      "notes": "tanpa pengakuan yang dijanjikan; security.txt mengarah ke pcssd.gov.ph/contact (sumber agregator; verifikasi live); badan kecil olahraga selam; kanal temuan pasif"
+    },
+    "ph-university-of-nueva-caceres": {
+      "notes": "tanpa pengakuan yang dijanjikan; security.txt hanya menurut agregator (unc.edu.ph); verifikasi live sebelum melapor; kanal temuan pasif"
+    },
+    "ph-up-diliman": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan terjanji; kanal temuan pasif; kanal insiden privasi terbuka siapa pun (dpo.updiliman@up.edu.ph); pelaporan insiden, bukan VDP kerentanan"
+    },
+    "ph-up-mindanao": {
+      "notes": "tanpa pengakuan yang dijanjikan; security.txt hanya menurut agregator (upmin.edu.ph); verifikasi live sebelum melapor; kanal temuan pasif"
+    },
+    "ph-valenzuela-city-security-txt": {
+      "notes": "security.txt pemerintah daerah yang menyambut pengungkapan bertanggung jawab dari peneliti manusia, tetapi secara tegas melarang pemindaian otomatis, berbasis AI, atau skrip tanpa izin tertulis. Peneliti diminta menghubungi alamat yang tercantum (sesuai tulisan: nocontact@valenzula.gov.ph) sebelum pengujian selain observasi pasif."
+    }
+  },
+  "_hashes": {
+    "ph-asian-development-bank": {
+      "notes": "0a79c2cd"
+    },
+    "ph-ateneo-de-manila-udpo-security-incident": {
+      "notes": "bfa12ee7"
+    },
+    "ph-bago-city-water-district": {
+      "notes": "edf0943e"
+    },
+    "ph-davao-city-water-district": {
+      "notes": "e4c1079a"
+    },
+    "ph-department-of-energy": {
+      "notes": "0bc5a231"
+    },
+    "ph-dict-vulnerability-disclosure-safe-harbor-bug-bounty": {
+      "notes": "d5c8eb6f",
+      "reward_details": "92abdea5",
+      "restriction": "bc510961"
+    },
+    "ph-gcash": {
+      "notes": "72419792"
+    },
+    "ph-iligan-city-cirs": {
+      "notes": "8411e815"
+    },
+    "ph-national-computer-emergency-response-team-ncert-cert-ph-incident-su": {
+      "notes": "a648f51e"
+    },
+    "ph-pcssd": {
+      "notes": "2a8a2e8b"
+    },
+    "ph-university-of-nueva-caceres": {
+      "notes": "ddf21218"
+    },
+    "ph-up-diliman": {
+      "notes": "f17cf601"
+    },
+    "ph-up-mindanao": {
+      "notes": "13e79c9b"
+    },
+    "ph-valenzuela-city-security-txt": {
+      "notes": "7d6338bd"
+    }
+  }
+}

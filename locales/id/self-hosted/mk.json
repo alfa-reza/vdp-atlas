@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MK"
+  },
+  "entries": {
+    "mk-mkd-cirt-cvd-portal": {
+      "notes": "Terbuka untuk peneliti internasional. koordinasi CVD formal: kerentanan produk IKT dilaporkan terpisah via portal CVD khusus (cvd.mkd-cirt.mk); formulir aman, opsi anonim, ID kasus + kode pelacakan; MKD-CIRT meninjau tiap laporan, mengoordinasikan remediasi, dan menerbitkan pemberitahuan keamanan setelah perbaikan/mitigasi; tanpa safe harbor tertulis, jadi koordinasikan lewat portal dan jangan menguji melebihi pembuktian temuan; kompetisi sangat rendah"
+    },
+    "mk-op-tina-mogila": {
+      "notes": "tidak diketahui (policy tidak terakses); satu-satunya munisipalitas Balkan dengan kontak websec@ sendiri + tautan policy sendiri; ⚠️ security.txt kedaluwarsa 2025-12-31 dan halaman policy 404; email websec@mogila.gov.mk meminta policy terkini sebelum apa pun; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "mk-mkd-cirt-cvd-portal": {
+      "notes": "2a62f6e0"
+    },
+    "mk-op-tina-mogila": {
+      "notes": "4b81179a"
+    }
+  }
+}

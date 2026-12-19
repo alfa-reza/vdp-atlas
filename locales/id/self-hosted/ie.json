@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "IE"
+  },
+  "entries": {
+    "ie-ireland-ncsc-cvd": {
+      "notes": "Kontak CVD National Cyber Security Centre; laporan ditangani via email / kontak keamanan; kerangka pengungkapan terkoordinasi; panduan operasional pelaporan kerentanan."
+    },
+    "ie-irish-centre-for-high-end-computing-ichec": {
+      "notes": "responsible-disclosure@ichec.ie. Secara eksplisit \"not an invitation to actively scan our network\"; tanpa pengujian keamanan fisik, pihak ketiga, social engineering, DoS, malware atau spam. Target respons 1 dan 5 hari kerja; laporan dijaga anonim dan data pribadi tidak diteruskan tanpa izin. Pelapor boleh disebutkan di laporan kelemahan jika mau."
+    },
+    "ie-syott": {
+      "notes": "Perusahaan Irlandia dengan kebijakan pengungkapan kerentanan yang mengundang riset good faith dalam scope dan safe harbour eksplisit.",
+      "reward_details": "Saat ini tidak ada program bug bounty berbayar; sebagai gantinya ditawarkan kredit publik."
+    },
+    "ie-tophost": {
+      "notes": "Kontak pelaporan saja; teks policy responsible disclosure yang ditautkan tidak terbaca, jadi tidak ada izin pengujian yang diklaim."
+    }
+  },
+  "_hashes": {
+    "ie-ireland-ncsc-cvd": {
+      "notes": "ab9759c0"
+    },
+    "ie-irish-centre-for-high-end-computing-ichec": {
+      "notes": "22200c48"
+    },
+    "ie-syott": {
+      "notes": "d3635e3f",
+      "reward_details": "1ec0e50d"
+    },
+    "ie-tophost": {
+      "notes": "8198bf05"
+    }
+  }
+}

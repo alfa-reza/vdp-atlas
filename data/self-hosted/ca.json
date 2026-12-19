@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "tiered HoF P0-P3; ack 48h + tracking ID",
-      "id": "HoF bertingkat P0-P3; ack 48 jam + tracking ID"
-    }
+    "notes": "tiered HoF P0-P3; ack 48h + tracking ID"
   },
   {
     "id": "ca-alberta",
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Alberta vulnerability reporting program featuring explicit safe harbor terms.",
-      "id": "Program pelaporan kerentanan Alberta yang menampilkan ketentuan safe harbor eksplisit."
-    }
+    "notes": "Alberta vulnerability reporting program featuring explicit safe harbor terms."
   },
   {
     "id": "ca-atb-financial",
@@ -106,10 +100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no HoF; confirm written recognition; explicitly unpaid; in-policy research is \"authorized conduct\" but ATB \"reserves all legal rights\"",
-      "id": "tanpa HoF; konfirmasi pengakuan tertulis; eksplisit tanpa reward; riset sesuai kebijakan adalah \"authorized conduct\" tetapi ATB \"reserves all legal rights\""
-    }
+    "notes": "no HoF; confirm written recognition; explicitly unpaid; in-policy research is \"authorized conduct\" but ATB \"reserves all legal rights\""
   },
   {
     "id": "ca-bluink",
@@ -143,10 +134,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure for eID-Me, based in Ottawa, Canada. No monetary rewards. Test only within scope and without affecting customers.",
-      "id": "Pengungkapan bertanggung jawab untuk eID-Me, berbasis di Ottawa, Kanada. Tanpa imbalan uang. Uji hanya dalam cakupan dan tanpa memengaruhi pelanggan."
-    }
+    "notes": "Responsible disclosure for eID-Me, based in Ottawa, Canada. No monetary rewards. Test only within scope and without affecting customers."
   },
   {
     "id": "ca-boompay",
@@ -175,20 +163,14 @@
       "swag"
     ],
     "reward": "token",
-    "reward_details": {
-      "en": "No cash bounties. Valid reports may receive company swag and Hall of Fame recognition with permission.",
-      "id": "Tanpa bounty tunai. Laporan valid dapat menerima swag perusahaan dan pengakuan Hall of Fame dengan izin."
-    },
+    "reward_details": "No cash bounties. Valid reports may receive company swag and Hall of Fame recognition with permission.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP for boompay.ca and BoomPay operated subdomains in Ontario, Canada. Use only your own accounts and data.",
-      "id": "VDP untuk boompay.ca dan subdomain yang dioperasikan BoomPay di Ontario, Kanada. Gunakan hanya akun dan data sendiri."
-    }
+    "notes": "VDP for boompay.ca and BoomPay operated subdomains in Ontario, Canada. Use only your own accounts and data."
   },
   {
     "category": "subnational_government",
@@ -208,10 +190,7 @@
       "EN"
     ],
     "name": "British Columbia Vulnerability and Risk Management (VRM)",
-    "notes": {
-      "en": "The B.C. government Information Security Branch publishes VulnerabilityandRiskManagement@gov.bc.ca as the contact to report or discuss an IM/IT security vulnerability. No public testing invitation or safe harbor statement is published.",
-      "id": "Information Security Branch pemerintah B.C. menerbitkan VulnerabilityandRiskManagement@gov.bc.ca sebagai kontak untuk melaporkan atau membahas kerentanan keamanan IM/IT. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
-    },
+    "notes": "The B.C. government Information Security Branch publishes VulnerabilityandRiskManagement@gov.bc.ca as the contact to report or discuss an IM/IT security vulnerability. No public testing invitation or safe harbor statement is published.",
     "official_url": "https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security",
     "pgp_key_url": null,
     "policy_url": "https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security",
@@ -260,10 +239,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. official Security Notice advocating responsible disclosure (security+securite@cds-snc.ca, anonymous accepted); written investigation rules, ack ≤3 workdays, acknowledgements page for valid reports; no paid bug bounty",
-      "id": "Terbuka untuk peneliti internasional. kebijakan keamanan siber dan disclosure CDS (di bawah kebijakan GC CVD, scope cds-snc.ca dan layanan cloud CDS): pengujian beritikad baik dalam aturan terlarang; ack ≤7 hari, triase ≤30 hari; disclosure publik 120 hari (hari ke-30 bila tanpa respons); CDS boleh mengkredit Anda di advisories GitHub-nya; lapor ke cybersecurity@cds-snc.ca"
-    }
+    "notes": "Open to international researchers. official Security Notice advocating responsible disclosure (security+securite@cds-snc.ca, anonymous accepted); written investigation rules, ack ≤3 workdays, acknowledgements page for valid reports; no paid bug bounty"
   },
   {
     "id": "ca-cccs-canadian-centre-for-cyber-security",
@@ -298,10 +274,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; incident/threat reporting only",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; hanya pelaporan insiden/ancaman"
-    }
+    "notes": "no recognition promised; passive-findings channel; incident/threat reporting only"
   },
   {
     "id": "ca-chit-chats",
@@ -335,10 +308,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Chit Chats is a Canadian shipping platform owned by Reinvent, which hosts its security policy.",
-      "id": "Chit Chats adalah platform pengiriman Kanada milik Reinvent yang menghosting kebijakan keamanannya."
-    }
+    "notes": "Chit Chats is a Canadian shipping platform owned by Reinvent, which hosts its security policy."
   },
   {
     "id": "ca-clinical-support-systems-cab-md-mend-md",
@@ -372,10 +342,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security Researcher Hall of Fame (1 entry); ack ≤72h; ⚠️ patient-management platform; unauthenticated surface first, redact all PII; GoSecure/OneID out of scope",
-      "id": "Security Researcher Hall of Fame (1 entri); ack ≤72 jam; ⚠️ platform manajemen pasien; permukaan unauthenticated dulu, redaksi semua PII; GoSecure/OneID di luar scope"
-    }
+    "notes": "Security Researcher Hall of Fame (1 entry); ack ≤72h; ⚠️ patient-management platform; unauthenticated surface first, redact all PII; GoSecure/OneID out of scope"
   },
   {
     "id": "ca-d2l-brightspace",
@@ -409,10 +376,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.",
-      "id": "Vendor LMS. Ruang lingkup: instance Brightspace/Course Merchant, API pendukung dan github.com/Brightspace. Instance pelanggan butuh izin pelanggan. Konfirmasi 3 hari kerja; tanpa PGP. Tanpa batas peserta."
-    }
+    "notes": "LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit."
   },
   {
     "id": "ca-desjardins",
@@ -447,10 +411,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability reporting with investigation rules; automated scanning is prohibited and legal consequences are warned of.",
-      "id": "Pelaporan kerentanan dengan aturan investigasi; pemindaian otomatis dilarang dan ada peringatan konsekuensi hukum."
-    }
+    "notes": "Vulnerability reporting with investigation rules; automated scanning is prohibited and legal consequences are warned of."
   },
   {
     "id": "ca-dmoj",
@@ -484,10 +445,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Canadian open-source competitive programming judge with a dedicated security policy page.",
-      "id": "Platform juri pemrograman kompetitif open source asal Kanada dengan halaman kebijakan keamanan khusus."
-    }
+    "notes": "Canadian open-source competitive programming judge with a dedicated security policy page."
   },
   {
     "id": "ca-exposia",
@@ -525,10 +483,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy by Certi360 for the Exposia service; public recognition may be offered and no remuneration is guaranteed. Reporting channel only; no testing authorization is stated.",
-      "id": "Kebijakan pengungkapan bertanggung jawab dari Certi360 untuk layanan Exposia; pengakuan publik dapat ditawarkan dan tidak ada imbalan yang dijamin. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Responsible disclosure policy by Certi360 for the Exposia service; public recognition may be offered and no remuneration is guaranteed. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "ca-flare",
@@ -564,10 +519,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ca-macewan-university-security-txt",
@@ -601,10 +553,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed RFC 9116 file valid until 2027-03-01, with a PGP key. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. No safe harbor or recognition is stated in the security.txt itself.",
-      "id": "Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-03-01, dengan kunci PGP. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. Tidak ada safe harbor atau pengakuan yang dinyatakan di security.txt."
-    }
+    "notes": "Signed RFC 9116 file valid until 2027-03-01, with a PGP key. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. No safe harbor or recognition is stated in the security.txt itself."
   },
   {
     "category": "subnational_government",
@@ -625,10 +574,7 @@
       "EN"
     ],
     "name": "City of Mississauga, Ontario",
-    "notes": {
-      "en": "security.txt lists a dedicated vulnerability mailbox (vulnerability@mississauga.ca) expiring 2035-12-31; no public policy page and no testing authorization, so this is a passive-findings channel only.",
-      "id": "security.txt mencantumkan kotak surat kerentanan khusus (vulnerability@mississauga.ca) yang kedaluwarsa 2035-12-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
-    },
+    "notes": "security.txt lists a dedicated vulnerability mailbox (vulnerability@mississauga.ca) expiring 2035-12-31; no public policy page and no testing authorization, so this is a passive-findings channel only.",
     "official_url": "https://mississauga.ca/.well-known/security.txt",
     "pgp_key_url": null,
     "policy_url": null,
@@ -678,10 +624,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy authorizing good faith research on assets the company owns and operates, with an explicit safe harbour.",
-      "id": "Kebijakan pengungkapan kerentanan yang mengizinkan riset beritikad baik pada aset yang dimiliki dan dioperasikan perusahaan, dengan safe harbour eksplisit."
-    }
+    "notes": "Vulnerability disclosure policy authorizing good faith research on assets the company owns and operates, with an explicit safe harbour."
   },
   {
     "id": "ca-pingram",
@@ -716,10 +659,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Pingram is a communications platform with a vulnerability disclosure policy and safe harbor; no paid bounty is offered.",
-      "id": "Pingram adalah platform komunikasi dengan kebijakan pengungkapan kerentanan dan safe harbor; tidak ada bounty berbayar."
-    }
+    "notes": "Pingram is a communications platform with a vulnerability disclosure policy and safe harbor; no paid bounty is offered."
   },
   {
     "id": "ca-qu-bec",
@@ -754,10 +694,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Québec cybersecurity platform with strong explicit safe harbor commitments.",
-      "id": "Platform keamanan siber Québec dengan komitmen safe harbor eksplisit yang kuat."
-    }
+    "notes": "Québec cybersecurity platform with strong explicit safe harbor commitments."
   },
   {
     "id": "ca-shakepay",
@@ -791,10 +728,7 @@
     "restriction": null,
     "source": "public-bugbounty-programs",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shakepay's French bug bounty page covers shakepay.com, its API and mobile apps, pays up to CAD 4,000 for severe issues (CAD 5,000/month maximum) in Bitcoin or Interac, and takes reports at bugbounty@shakepay.com.",
-      "id": "Halaman bug bounty Shakepay berbahasa Prancis mencakup shakepay.com, API-nya, dan aplikasi mobile, membayar hingga CAD 4.000 untuk isu berat (maksimum CAD 5.000 per bulan) dalam Bitcoin atau Interac, dan menerima laporan di bugbounty@shakepay.com."
-    }
+    "notes": "Shakepay's French bug bounty page covers shakepay.com, its API and mobile apps, pays up to CAD 4,000 for severe issues (CAD 5,000/month maximum) in Bitcoin or Interac, and takes reports at bugbounty@shakepay.com."
   },
   {
     "id": "ca-silvergoldbull",
@@ -828,10 +762,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Canadian online bullion dealer with a bug bounty program. Listed in diodb as full safe harbor (unverified).",
-      "id": "Pedagang logam mulia online Kanada dengan program bug bounty; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "Canadian online bullion dealer with a bug bounty program. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "ca-skilledhub",
@@ -865,10 +796,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Home improvement media and calculator site headquartered in Ottawa with a responsible disclosure policy.",
-      "id": "Situs panduan dan ulasan perbaikan rumah yang berbasis di Ottawa, Kanada, dengan kebijakan pengungkapan kerentanan."
-    }
+    "notes": "Home improvement media and calculator site headquartered in Ottawa with a responsible disclosure policy."
   },
   {
     "id": "ca-tealyra",
@@ -902,10 +830,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Canadian tea retailer with a policy.txt disclosure file. Listed in diodb as full safe harbor (unverified).",
-      "id": "Pengecer teh Kanada dengan berkas pengungkapan policy.txt."
-    }
+    "notes": "Canadian tea retailer with a policy.txt disclosure file. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "ca-ubc-physics-astronomy",
@@ -939,10 +864,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "small department scope",
-      "id": "scope departemen kecil"
-    }
+    "notes": "small department scope"
   },
   {
     "id": "ca-ufv-university-of-the-fraser-valley-report-a-cybersecurity-concern",
@@ -976,10 +898,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Accepts reports from anyone who finds a bug or vulnerability in a UFV system or website; the form is routed to the cybersecurity team. No VDP terms, authorization statement, reward or recognition are published. General inquiries: 604-864-4650.",
-      "id": "Menerima laporan dari siapa pun yang menemukan bug atau kerentanan di sistem/situs UFV; formulir diteruskan ke tim keamanan siber. Tidak ada ketentuan VDP, pernyataan otorisasi, hadiah, atau pengakuan yang dipublikasikan. Pertanyaan umum: 604-864-4650."
-    }
+    "notes": "Accepts reports from anyone who finds a bug or vulnerability in a UFV system or website; the form is routed to the cybersecurity team. No VDP terms, authorization statement, reward or recognition are published. General inquiries: 604-864-4650."
   },
   {
     "id": "ca-university-of-guelph",
@@ -1013,10 +932,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "reporting channel (no public credit)",
-      "id": "kanal pelaporan (tanpa kredit publik)"
-    }
+    "notes": "reporting channel (no public credit)"
   },
   {
     "id": "ca-university-of-victoria",
@@ -1050,10 +966,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. official thank-you evidenced in practice (foreign researcher, Feb 2026), no HoF; explicitly unpaid; permission-first for active testing; vulnerabilities@uvic.ca",
-      "id": "ucapan terima kasih resmi terbukti dalam praktik (peneliti asing, Feb 2026), tanpa HoF; eksplisit tanpa reward; permission-first untuk pengujian aktif; vulnerabilities@uvic.ca"
-    }
+    "notes": "Open to international researchers. official thank-you evidenced in practice (foreign researcher, Feb 2026), no HoF; explicitly unpaid; permission-first for active testing; vulnerabilities@uvic.ca"
   },
   {
     "id": "ca-university-of-waterloo",
@@ -1087,10 +1000,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "reporting channel (no public credit)",
-      "id": "kanal pelaporan (tanpa kredit publik)"
-    }
+    "notes": "reporting channel (no public credit)"
   },
   {
     "id": "ca-vancouver-island-university-security-txt",
@@ -1124,10 +1034,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Signed RFC 9116 file valid until 2027-01-30, with a PGP key. It publishes only the security contact; no policy URL, safe harbor, reward or recognition.",
-      "id": "Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-01-30, dengan kunci PGP. Hanya memuat kontak keamanan; tidak ada URL kebijakan, safe harbor, hadiah, atau pengakuan."
-    }
+    "notes": "Signed RFC 9116 file valid until 2027-01-30, with a PGP key. It publishes only the security contact; no policy URL, safe harbor, reward or recognition."
   },
   {
     "id": "ca-vention",
@@ -1164,10 +1071,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No testing authorization is stated; report only findings you already have. The security page invites security researchers to report issues on the Vention website.",
-      "id": "Halaman keamanan mengundang peneliti keamanan melaporkan masalah pada situs Vention. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
-    }
+    "notes": "No testing authorization is stated; report only findings you already have. The security page invites security researchers to report issues on the Vention website."
   },
   {
     "id": "ca-vid-otron",
@@ -1201,10 +1105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Acknowledgment for every report; request written credit; explicit safe harbor stated in policy; declarationresponsable@videotron.com, PGP requested but key not listed.",
-      "id": "Konfirmasi untuk tiap laporan; minta kredit tertulis; safe harbor eksplisit tertulis di kebijakan; declarationresponsable@videotron.com, PGP diminta tetapi kunci belum tercantum."
-    }
+    "notes": "Acknowledgment for every report; request written credit; explicit safe harbor stated in policy; declarationresponsable@videotron.com, PGP requested but key not listed."
   },
   {
     "id": "ca-vinclo",
@@ -1241,10 +1142,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy with in-scope testing on own accounts, explicit safe harbour, and credit with permission instead of a paid bounty.",
-      "id": "Kebijakan pengungkapan kerentanan dengan pengujian dalam scope memakai akun sendiri, safe harbour eksplisit, dan kredit dengan izin sebagai pengganti bounty berbayar."
-    }
+    "notes": "Vulnerability disclosure policy with in-scope testing on own accounts, explicit safe harbour, and credit with permission instead of a paid bounty."
   },
   {
     "id": "ca-whatbox",
@@ -1279,10 +1177,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Whatbox is a Canadian hosting provider with a full security policy and hall of fame. Listed in diodb as full safe harbor (unverified).",
-      "id": "Whatbox adalah penyedia hosting Kanada dengan kebijakan keamanan lengkap dan hall of fame."
-    }
+    "notes": "Whatbox is a Canadian hosting provider with a full security policy and hall of fame. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "ca-yukon-vdp",
@@ -1317,9 +1212,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Government of Yukon publishes security.txt at https://www.yukon.ca/.well-known/security.txt (Contact: mailto:itsecurity@yukon.ca, mailto:thomas.dang@yukon.ca, Expires: 2027-06-01T00:00:00Z, Preferred-Languages: en). The information security page (https://yukon.ca/en/information-technology/information-security) was verified via webfetch to return HTTP 301 redirect to same URL; the content could not be fetched (HTTP 403 on direct access earlier). No explicit VDP/CVD policy page found; security.txt is the primary disclosure channel. No safe harbor language found on accessible pages. Yukon is an active member of Canadian Centre for Cyber Security. Verified 2026-12-10.",
-      "id": "Pemerintah Yukon mempublikasikan security.txt di https://www.yukon.ca/.well-known/security.txt (Contact: mailto:itsecurity@yukon.ca, mailto:thomas.dang@yukon.ca, Expires: 2027-06-01T00:00:00Z, Preferred-Languages: en). Halaman keamanan informasi (https://yukon.ca/en/information-technology/information-security) diverifikasi via webfetch mengembalikan redirect HTTP 301 ke URL yang sama; konten tidak dapat diambil (HTTP 403 pada akses langsung sebelumnya). Halaman kebijakan VDP/CVD eksplisit tidak ditemukan; security.txt adalah saluran pengungkapan utama. Tidak ditemukan bahasa safe harbor di halaman yang dapat diakses. Yukon adalah anggota aktif Canadian Centre for Cyber Security. Diverifikasi 2026-12-10."
-    }
+    "notes": "Government of Yukon publishes security.txt at https://www.yukon.ca/.well-known/security.txt (Contact: mailto:itsecurity@yukon.ca, mailto:thomas.dang@yukon.ca, Expires: 2027-06-01T00:00:00Z, Preferred-Languages: en). The information security page (https://yukon.ca/en/information-technology/information-security) was verified via webfetch to return HTTP 301 redirect to same URL; the content could not be fetched (HTTP 403 on direct access earlier). No explicit VDP/CVD policy page found; security.txt is the primary disclosure channel. No safe harbor language found on accessible pages. Yukon is an active member of Canadian Centre for Cyber Security. Verified 2026-12-10."
   }
 ]

@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MM"
+  },
+  "entries": {
+    "mm-ceir": {
+      "notes": "Portal pendaftaran IMEI pemerintah. security.txt berlaku hingga 2027-03-06; kontaknya adalah East Wind Myanmar, vendor sistem CEIR, bukan kotak surat ceir.gov.mm. Tidak ada teks kebijakan, safe harbor, atau hadiah yang dipublikasikan."
+    },
+    "mm-mmcert": {
+      "notes": "tanpa pengakuan yang dijanjikan; incident@mmcert.org.mm; temuan pasif saja; pengujian aktif sistem pemerintah Myanmar tidak direkomendasikan; URL resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
+    },
+    "mm-wave-mobile-money": {
+      "notes": "tanpa Hall of Fame yang dijanjikan; minta pengakuan tertulis; akui ≤3 hari kerja; laporan anonim + PGP diterima; security@wave.com; konteks Myanmar; uji ketat di dalam cakupan tertulis, PoC minimal, jangan sentuh sistem pemerintah"
+    },
+    "mm-yoma-bank": {
+      "notes": "security.txt mengundang laporan kerentanan ke security@yomabank.com dan menerbitkan kunci PGP; tidak ada teks kebijakan, cakupan, safe harbor, atau hadiah, dan tidak ada kolom Expires (yang diwajibkan RFC 9116)."
+    }
+  },
+  "_hashes": {
+    "mm-ceir": {
+      "notes": "f620b490"
+    },
+    "mm-mmcert": {
+      "notes": "e6424964"
+    },
+    "mm-wave-mobile-money": {
+      "notes": "7111f5c3"
+    },
+    "mm-yoma-bank": {
+      "notes": "37adbfd1"
+    }
+  }
+}

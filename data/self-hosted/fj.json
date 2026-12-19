@@ -31,9 +31,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; active alerts/advisories (2026); public report contact not visible on the homepage; confirm live; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; alert/advisory aktif (2026); kontak lapor publik tidak terlihat di halaman utama; konfirmasi live; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; active alerts/advisories (2026); public report contact not visible on the homepage; confirm live; passive-findings channel"
   }
 ]

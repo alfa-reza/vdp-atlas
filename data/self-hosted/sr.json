@@ -32,9 +32,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CSIRT contact form for cybercrime/incident reports. The site says the platform is still being built. No VDP terms, scope, safe harbor or recognition are published.",
-      "id": "Formulir kontak CSIRT nasional untuk laporan kejahatan siber/insiden. Situs menyatakan platform masih dibangun. Tidak ada ketentuan VDP, cakupan, safe harbor, atau pengakuan."
-    }
+    "notes": "National CSIRT contact form for cybercrime/incident reports. The site says the platform is still being built. No VDP terms, scope, safe harbor or recognition are published."
   }
 ]

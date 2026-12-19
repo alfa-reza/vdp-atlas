@@ -1,0 +1,1191 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SE"
+  },
+  "entries": {
+    "se-abc-klubben": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-accodeing": {
+      "notes": "Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "se-adda": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-addrevenue": {
+      "notes": "Tidak ada bounty berbayar; kredit di halaman acknowledgments dengan izin. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-afa-forsakring": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Afa Försäkring; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-aftonbladet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-akademikernas-a-kassa": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-albanova": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk AlbaNova University Center; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-alingsas-kommun": {
+      "notes": "security.txt sudah melewati tanggal Expires (2026-09-30) tetapi masih dipublikasikan di alingsas.se/security.txt."
+    },
+    "se-alvsbyns-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-amnesty-international-sverige": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-apoteket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-arbetsformedlingen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Arbetsförmedlingen; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-arbetsgivarverket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Arbetsgivarverket; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-avanza": {
+      "notes": "Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan."
+    },
+    "se-bankid": {
+      "notes": "Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm."
+    },
+    "se-bettingkollen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-bildelsbasen-nordic-ab": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-billerud": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-bio-link": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-bjurfors": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-blekinge-tekniska-hogskola": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-bokadirekt": {
+      "notes": "Skema bug bounty aktif dengan persyaratan pengujian dan disclosure serta hadiah untuk celah kritis; laporkan melalui email."
+    },
+    "se-bonnier-news": {
+      "notes": "Saluran laporan keamanan grup pasif melalui security.txt di domain brand Bonnier News; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-bookmakerbonus": {
+      "notes": "Situs perbandingan bonus taruhan berbahasa Italia yang security.txt-nya mencantumkan kontak WS Group AB di Swedia; halaman policy keamanan yang ditautkan mengembalikan 404. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-business-region-goteborg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-byggnads": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Byggnads; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-city-of-stockholm": {
+      "notes": "halaman resmi \"Rapportera säkerhetsbrister\" (diperbarui 2025-11-13): komitmen tertulis tidak mengambil tindakan hukum untuk pelaporan itikad baik tanpa kerusakan; laporan anonim diterima; scope situs web kota; tanpa HoF"
+    },
+    "se-coolstuff": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-crisp": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-digg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-dunkers-kulturhus": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Dunkers kulturhus; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-dustin": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-eksjo-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-ellevio": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-falkopings-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-fastighetsmaklarinspektionen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-finansinspektionen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-folkhalsomyndigheten": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-folksam": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Folksam; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-forex": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-forsakringskassan": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-forskning-se": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-forsvarshogskolan": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Försvarshögskolan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-forsvarsmakten": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-fysioterapeuterna": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-g-teborgs-stad": {
+      "notes": "Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut."
+    },
+    "se-gavle-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-gislaveds-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-glesys": {
+      "notes": "Kebijakan responsible disclosure aktif dengan ruang lingkup, panduan riset, dan safe harbor eksplisit; laporan melalui email ke security@glesys.com. Kebijakan meminta peneliti menghindari pengujian sistem produksi tanpa izin dan menjaga dampak seminimal mungkin.",
+      "reward_details": "Laporan valid berdampak tinggi dapat diakui secara privat dan imbalan kecil atau tanda apresiasi dapat ditawarkan atas kebijakan Glesys; tidak ada bug bounty formal atau hall of fame publik.",
+      "restriction": "Hindari menguji sistem produksi tanpa izin; tidak ada lingkungan uji yang disediakan, dampak minimal saja."
+    },
+    "se-goteborg-energi": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Göteborg Energi; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-gotene-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-grand-hotel": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Grand Hôtel; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-granngarden": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Granngården; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-handelsbanken": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-haninge-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-harnosands-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-hedemora-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Hedemora kommun; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-hemnet": {
+      "notes": "Program responsible disclosure sedang dijeda sementara; laporan keamanan tetap diterima melalui email dan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-hoglandet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-hogskolan-i-halmstad": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-hogskolan-i-skovde": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-hudiksvalls-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-ica-gruppen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk ICA Gruppen; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-imy": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Integritetsskyddsmyndigheten; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-inera": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-inet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-institutet-for-rymdfysik": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-internetmedicin": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-internetstiftelsen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-jamtkraft": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-jernhusen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-jo-riksdagens-ombudsman": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-jonkopings-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-jordbruksverket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-kalender": {
+      "notes": "Kebijakan keamanan aktif yang mengundang laporan tentang layanan dan aplikasi Kalender, dengan aturan riset memakai akun dan data uji sendiri serta pelaporan melalui email."
+    },
+    "se-kalmar-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-karlshamns-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Karlshamns kommun; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-karlstads-universitet": {
+      "notes": "security.txt sudah melewati tanggal Expires (2026-06-04) tetapi masih dipublikasikan."
+    },
+    "se-karolinska-institutet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-klarna": {
+      "notes": "Kanal pelaporan responsible disclosure; pengiriman ditinjau bersama HackerOne."
+    },
+    "se-knowit": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-konjunkturinstitutet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-konkurrensverket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-konsumentverket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-kopings-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Köpings kommun; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-kronofogden": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-kth-royal-institute-of-technology": {
+      "notes": "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)"
+    },
+    "se-kungahuset": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-kustbevakningen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-lakare-utan-granser": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Läkare Utan Gränser; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-lakemedelsverket": {
+      "notes": "Kebijakan responsible disclosure aktif yang menyambut riset keamanan independen dalam scope dan kode etiknya; laporkan ke CSIRT melalui email."
+    },
+    "se-lantmateriet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-ledarna": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-ledningskollen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-lidkopings-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-linkopings-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-linkopings-universitet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-ljusdals-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Ljusdals kommun; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-lulea-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-lund-university": {
+      "notes": "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)"
+    },
+    "se-malardalens-universitet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-malarenergi": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-malmo-opera": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Malmö Opera; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-malmo-stad": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-malmo-universitet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-marginalen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-mediemyndigheten": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Mediemyndigheten; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-migrationsverket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-miljopartiet-de-grona": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-min-stora-dag": {
+      "notes": "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
+    },
+    "se-mittuniversitetet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Mittuniversitetet; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-modular-finance": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Modular Finance; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-mucf": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk MUCF; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-myndigheten-for-civilt-forsvar": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-nacka-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-nassjo-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-natur-och-kultur": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-ncsc": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-nibe-group": {
+      "notes": "Program disclosure keamanan produk aktif untuk NIBE Group dengan safe harbor eksplisit dan tanpa reward uang; laporkan melalui portal atau email PSIRT."
+    },
+    "se-nilsongroup": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk NilsonGroup; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-nordiska-museet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-nordnet": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "se-orebro-universitet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-ornskoldsviks-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-pensionsmyndigheten": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Pensionsmyndigheten; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-plikt-och-provningsverket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-polisen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-psykologforbundet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-pts": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Post- och telestyrelsen; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-quicknet-ab": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-qx": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk QX; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-rattsmedicinalverket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-regeringskansliet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-region-vasterbotten": {
+      "notes": "Baris Contact di security.txt ditulis tanpa awalan mailto:. Berkas ini ditandatangani dengan PGP."
+    },
+    "se-region-vasternorrland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Region Västernorrland; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-riddermark-bil": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-riksgalden": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Riksgälden; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-sambla-group": {
+      "notes": "Pedoman pengungkapan kerentanan Sambla Group yang aktif, mencakup anak perusahaan grup termasuk Advisa, dengan aturan pengujian yang diizinkan dan pelaporan melalui email."
+    },
+    "se-sbab": {
+      "notes": "SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "se-scilifelab": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-sfv": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-showtic": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Showtic; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-sida": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-skandia": {
+      "notes": "Program responsible disclosure aktif untuk domain Skandia, mengundang laporan komunitas keamanan melalui email dalam aturan keterlibatan yang dinyatakan."
+    },
+    "se-skara-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Skara kommun; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-skatteverket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-slu": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk SLU; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-soderkopings-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-sodersjukhuset": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-spares-nordic": {
+      "notes": "Kebijakan pengungkapan kerentanan aktif yang mengundang riset beritikad baik dalam cakupan; laporkan melalui saluran yang diterbitkan."
+    },
+    "se-spelinspektionen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Spelinspektionen; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-srat": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-statistikmyndigheten-scb": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-stim": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-stockholm-business-region": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-stodlinjen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-strawberry": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-suntarbetsliv": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Suntarbetsliv; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-svenljunga-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-svensk-exportkredit-sek": {
+      "notes": "Kebijakan pengungkapan kerentanan aktif yang mengundang riset beritikad baik dalam cakupan; laporkan melalui saluran yang diterbitkan."
+    },
+    "se-svenska-fotbollforbundet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-svenska-golfforbundet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Svenska Golfförbundet; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-svenska-jagareforbundet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Svenska Jägareförbundet; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-svenska-spel": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-sveriges-domstolar": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-sveriges-lakarforbund": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-sveriges-riksdag": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-svt": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-systembolaget": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-t-by-kommun": {
+      "notes": "Halaman pelaporan bertanggung jawab milik kotamadya: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan."
+    },
+    "se-tele2": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-telenor-sverige": {
+      "notes": "Program bug bounty publik aktif melalui portal disclosure kerentanan Telenor, dengan reward untuk temuan kritis dan hall of fame."
+    },
+    "se-teoricentralen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-trafikanalys": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Trafikanalys; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-trafikverket": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-transportforetagen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Transportföretagen; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-transportstyrelsen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-trustly": {
+      "notes": "Kebijakan pengungkapan bertanggung jawab dengan pengakuan hall of fame."
+    },
+    "se-tv4": {
+      "notes": "Kebijakan responsible disclosure aktif yang mengundang riset kerentanan dengan itikad baik, dengan pelaporan melalui halaman kontak dan security.txt."
+    },
+    "se-uddevalla-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-umea-universitet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Umeå universitet; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-universitets-och-hogskoleradet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-uppsala-university-uu-csirt": {
+      "notes": "Laporkan intrusi, upaya intrusi, penyalahgunaan jaringan, dan insiden siber lain di infrastruktur universitas ke security@uu.se; tersedia tautan profil RFC 2350 UU-CSIRT. security.txt di uu.se adalah bawaan CMS SiteVision yang menunjuk ke soc@sitevision.se, bukan universitas, sehingga tidak dipakai di sini."
+    },
+    "se-uropenn": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-valmyndigheten": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-vara-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-vardforbundet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-vasterviks-kommun": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-vasttrafik": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-vattenfall": {
+      "notes": "apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter"
+    },
+    "se-visit-linkoping": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-visita": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Visita; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-webbagenten": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-xenit-ab": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "se-yrkeshogskolan": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "se-abc-klubben": {
+      "notes": "2c4da64f"
+    },
+    "se-accodeing": {
+      "notes": "a123d1c3"
+    },
+    "se-adda": {
+      "notes": "2c4da64f"
+    },
+    "se-addrevenue": {
+      "notes": "d7b342ea"
+    },
+    "se-afa-forsakring": {
+      "notes": "0d03add8"
+    },
+    "se-aftonbladet": {
+      "notes": "2c4da64f"
+    },
+    "se-akademikernas-a-kassa": {
+      "notes": "2c4da64f"
+    },
+    "se-albanova": {
+      "notes": "caf62ad2"
+    },
+    "se-alingsas-kommun": {
+      "notes": "7fd86116"
+    },
+    "se-alvsbyns-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-amnesty-international-sverige": {
+      "notes": "2c4da64f"
+    },
+    "se-apoteket": {
+      "notes": "2c4da64f"
+    },
+    "se-arbetsformedlingen": {
+      "notes": "fffc8cca"
+    },
+    "se-arbetsgivarverket": {
+      "notes": "ced9bd90"
+    },
+    "se-avanza": {
+      "notes": "a0414d63"
+    },
+    "se-bankid": {
+      "notes": "443e38a6"
+    },
+    "se-bettingkollen": {
+      "notes": "2c4da64f"
+    },
+    "se-bildelsbasen-nordic-ab": {
+      "notes": "2c4da64f"
+    },
+    "se-billerud": {
+      "notes": "2c4da64f"
+    },
+    "se-bio-link": {
+      "notes": "2c4da64f"
+    },
+    "se-bjurfors": {
+      "notes": "2c4da64f"
+    },
+    "se-blekinge-tekniska-hogskola": {
+      "notes": "2c4da64f"
+    },
+    "se-bokadirekt": {
+      "notes": "dfd107d5"
+    },
+    "se-bonnier-news": {
+      "notes": "8ed8fcd5"
+    },
+    "se-bookmakerbonus": {
+      "notes": "c1486e7f"
+    },
+    "se-business-region-goteborg": {
+      "notes": "2c4da64f"
+    },
+    "se-byggnads": {
+      "notes": "9be8a8c3"
+    },
+    "se-city-of-stockholm": {
+      "notes": "c3c65210"
+    },
+    "se-coolstuff": {
+      "notes": "2c4da64f"
+    },
+    "se-crisp": {
+      "notes": "2c4da64f"
+    },
+    "se-digg": {
+      "notes": "2c4da64f"
+    },
+    "se-dunkers-kulturhus": {
+      "notes": "8947c20c"
+    },
+    "se-dustin": {
+      "notes": "2c4da64f"
+    },
+    "se-eksjo-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-ellevio": {
+      "notes": "2c4da64f"
+    },
+    "se-falkopings-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-fastighetsmaklarinspektionen": {
+      "notes": "2c4da64f"
+    },
+    "se-finansinspektionen": {
+      "notes": "2c4da64f"
+    },
+    "se-folkhalsomyndigheten": {
+      "notes": "2c4da64f"
+    },
+    "se-folksam": {
+      "notes": "88804397"
+    },
+    "se-forex": {
+      "notes": "2c4da64f"
+    },
+    "se-forsakringskassan": {
+      "notes": "2c4da64f"
+    },
+    "se-forskning-se": {
+      "notes": "2c4da64f"
+    },
+    "se-forsvarshogskolan": {
+      "notes": "8381bce3"
+    },
+    "se-forsvarsmakten": {
+      "notes": "2c4da64f"
+    },
+    "se-fysioterapeuterna": {
+      "notes": "2c4da64f"
+    },
+    "se-g-teborgs-stad": {
+      "notes": "df706040"
+    },
+    "se-gavle-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-gislaveds-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-glesys": {
+      "notes": "05aaaa9f",
+      "reward_details": "0e2cd2df",
+      "restriction": "bf035b43"
+    },
+    "se-goteborg-energi": {
+      "notes": "3803b5b7"
+    },
+    "se-gotene-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-grand-hotel": {
+      "notes": "5e9eb37f"
+    },
+    "se-granngarden": {
+      "notes": "ede307d6"
+    },
+    "se-handelsbanken": {
+      "notes": "2c4da64f"
+    },
+    "se-haninge-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-harnosands-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-hedemora-kommun": {
+      "notes": "5300daea"
+    },
+    "se-hemnet": {
+      "notes": "0eab7a61"
+    },
+    "se-hoglandet": {
+      "notes": "2c4da64f"
+    },
+    "se-hogskolan-i-halmstad": {
+      "notes": "2c4da64f"
+    },
+    "se-hogskolan-i-skovde": {
+      "notes": "2c4da64f"
+    },
+    "se-hudiksvalls-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-ica-gruppen": {
+      "notes": "84f85a56"
+    },
+    "se-imy": {
+      "notes": "7e0c669f"
+    },
+    "se-inera": {
+      "notes": "2c4da64f"
+    },
+    "se-inet": {
+      "notes": "2c4da64f"
+    },
+    "se-institutet-for-rymdfysik": {
+      "notes": "2c4da64f"
+    },
+    "se-internetmedicin": {
+      "notes": "2c4da64f"
+    },
+    "se-internetstiftelsen": {
+      "notes": "2c4da64f"
+    },
+    "se-jamtkraft": {
+      "notes": "2c4da64f"
+    },
+    "se-jernhusen": {
+      "notes": "2c4da64f"
+    },
+    "se-jo-riksdagens-ombudsman": {
+      "notes": "2c4da64f"
+    },
+    "se-jonkopings-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-jordbruksverket": {
+      "notes": "2c4da64f"
+    },
+    "se-kalender": {
+      "notes": "3cbbbaff"
+    },
+    "se-kalmar-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-karlshamns-kommun": {
+      "notes": "8ee19738"
+    },
+    "se-karlstads-universitet": {
+      "notes": "47297f5a"
+    },
+    "se-karolinska-institutet": {
+      "notes": "2c4da64f"
+    },
+    "se-klarna": {
+      "notes": "6f6fb6ff"
+    },
+    "se-knowit": {
+      "notes": "2c4da64f"
+    },
+    "se-konjunkturinstitutet": {
+      "notes": "2c4da64f"
+    },
+    "se-konkurrensverket": {
+      "notes": "2c4da64f"
+    },
+    "se-konsumentverket": {
+      "notes": "2c4da64f"
+    },
+    "se-kopings-kommun": {
+      "notes": "d11a8343"
+    },
+    "se-kronofogden": {
+      "notes": "2c4da64f"
+    },
+    "se-kth-royal-institute-of-technology": {
+      "notes": "84252cbe"
+    },
+    "se-kungahuset": {
+      "notes": "2c4da64f"
+    },
+    "se-kustbevakningen": {
+      "notes": "2c4da64f"
+    },
+    "se-lakare-utan-granser": {
+      "notes": "8ca95b31"
+    },
+    "se-lakemedelsverket": {
+      "notes": "2ea97669"
+    },
+    "se-lantmateriet": {
+      "notes": "2c4da64f"
+    },
+    "se-ledarna": {
+      "notes": "2c4da64f"
+    },
+    "se-ledningskollen": {
+      "notes": "2c4da64f"
+    },
+    "se-lidkopings-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-linkopings-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-linkopings-universitet": {
+      "notes": "2c4da64f"
+    },
+    "se-ljusdals-kommun": {
+      "notes": "23e75668"
+    },
+    "se-lulea-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-lund-university": {
+      "notes": "82316107"
+    },
+    "se-malardalens-universitet": {
+      "notes": "2c4da64f"
+    },
+    "se-malarenergi": {
+      "notes": "2c4da64f"
+    },
+    "se-malmo-opera": {
+      "notes": "ec932942"
+    },
+    "se-malmo-stad": {
+      "notes": "2c4da64f"
+    },
+    "se-malmo-universitet": {
+      "notes": "2c4da64f"
+    },
+    "se-marginalen": {
+      "notes": "2c4da64f"
+    },
+    "se-mediemyndigheten": {
+      "notes": "a498bf99"
+    },
+    "se-migrationsverket": {
+      "notes": "2c4da64f"
+    },
+    "se-miljopartiet-de-grona": {
+      "notes": "2c4da64f"
+    },
+    "se-min-stora-dag": {
+      "notes": "24aa936c"
+    },
+    "se-mittuniversitetet": {
+      "notes": "9dfc2950"
+    },
+    "se-modular-finance": {
+      "notes": "7aa4d811"
+    },
+    "se-mucf": {
+      "notes": "31339566"
+    },
+    "se-myndigheten-for-civilt-forsvar": {
+      "notes": "2c4da64f"
+    },
+    "se-nacka-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-nassjo-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-natur-och-kultur": {
+      "notes": "2c4da64f"
+    },
+    "se-ncsc": {
+      "notes": "2c4da64f"
+    },
+    "se-nibe-group": {
+      "notes": "c94b9144"
+    },
+    "se-nilsongroup": {
+      "notes": "5e90460e"
+    },
+    "se-nordiska-museet": {
+      "notes": "2c4da64f"
+    },
+    "se-nordnet": {
+      "notes": "57839149"
+    },
+    "se-orebro-universitet": {
+      "notes": "2c4da64f"
+    },
+    "se-ornskoldsviks-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-pensionsmyndigheten": {
+      "notes": "442aafb1"
+    },
+    "se-plikt-och-provningsverket": {
+      "notes": "2c4da64f"
+    },
+    "se-polisen": {
+      "notes": "2c4da64f"
+    },
+    "se-psykologforbundet": {
+      "notes": "2c4da64f"
+    },
+    "se-pts": {
+      "notes": "3d05cb1f"
+    },
+    "se-quicknet-ab": {
+      "notes": "2c4da64f"
+    },
+    "se-qx": {
+      "notes": "7b05cc2d"
+    },
+    "se-rattsmedicinalverket": {
+      "notes": "2c4da64f"
+    },
+    "se-regeringskansliet": {
+      "notes": "2c4da64f"
+    },
+    "se-region-vasterbotten": {
+      "notes": "46da2ece"
+    },
+    "se-region-vasternorrland": {
+      "notes": "83da6732"
+    },
+    "se-riddermark-bil": {
+      "notes": "2c4da64f"
+    },
+    "se-riksgalden": {
+      "notes": "4566bf19"
+    },
+    "se-sambla-group": {
+      "notes": "050d31f2"
+    },
+    "se-sbab": {
+      "notes": "63b530d0"
+    },
+    "se-scilifelab": {
+      "notes": "2c4da64f"
+    },
+    "se-sfv": {
+      "notes": "2c4da64f"
+    },
+    "se-showtic": {
+      "notes": "65537a9d"
+    },
+    "se-sida": {
+      "notes": "2c4da64f"
+    },
+    "se-skandia": {
+      "notes": "eaaad5f6"
+    },
+    "se-skara-kommun": {
+      "notes": "49c6beb1"
+    },
+    "se-skatteverket": {
+      "notes": "2c4da64f"
+    },
+    "se-slu": {
+      "notes": "263ac0fd"
+    },
+    "se-soderkopings-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-sodersjukhuset": {
+      "notes": "2c4da64f"
+    },
+    "se-spares-nordic": {
+      "notes": "43613e13"
+    },
+    "se-spelinspektionen": {
+      "notes": "36c3df5c"
+    },
+    "se-srat": {
+      "notes": "2c4da64f"
+    },
+    "se-statistikmyndigheten-scb": {
+      "notes": "2c4da64f"
+    },
+    "se-stim": {
+      "notes": "2c4da64f"
+    },
+    "se-stockholm-business-region": {
+      "notes": "2c4da64f"
+    },
+    "se-stodlinjen": {
+      "notes": "2c4da64f"
+    },
+    "se-strawberry": {
+      "notes": "2c4da64f"
+    },
+    "se-suntarbetsliv": {
+      "notes": "76721caa"
+    },
+    "se-svenljunga-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-svensk-exportkredit-sek": {
+      "notes": "43613e13"
+    },
+    "se-svenska-fotbollforbundet": {
+      "notes": "2c4da64f"
+    },
+    "se-svenska-golfforbundet": {
+      "notes": "127fa5ce"
+    },
+    "se-svenska-jagareforbundet": {
+      "notes": "56f1fccc"
+    },
+    "se-svenska-spel": {
+      "notes": "2c4da64f"
+    },
+    "se-sveriges-domstolar": {
+      "notes": "2c4da64f"
+    },
+    "se-sveriges-lakarforbund": {
+      "notes": "2c4da64f"
+    },
+    "se-sveriges-riksdag": {
+      "notes": "2c4da64f"
+    },
+    "se-svt": {
+      "notes": "2c4da64f"
+    },
+    "se-systembolaget": {
+      "notes": "2c4da64f"
+    },
+    "se-t-by-kommun": {
+      "notes": "d6b70654"
+    },
+    "se-tele2": {
+      "notes": "2c4da64f"
+    },
+    "se-telenor-sverige": {
+      "notes": "d914bf2a"
+    },
+    "se-teoricentralen": {
+      "notes": "2c4da64f"
+    },
+    "se-trafikanalys": {
+      "notes": "80e8defd"
+    },
+    "se-trafikverket": {
+      "notes": "2c4da64f"
+    },
+    "se-transportforetagen": {
+      "notes": "cc01a8f9"
+    },
+    "se-transportstyrelsen": {
+      "notes": "2c4da64f"
+    },
+    "se-trustly": {
+      "notes": "973df9a7"
+    },
+    "se-tv4": {
+      "notes": "7b0a90a5"
+    },
+    "se-uddevalla-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-umea-universitet": {
+      "notes": "907a9720"
+    },
+    "se-universitets-och-hogskoleradet": {
+      "notes": "2c4da64f"
+    },
+    "se-uppsala-university-uu-csirt": {
+      "notes": "89d56599"
+    },
+    "se-uropenn": {
+      "notes": "2c4da64f"
+    },
+    "se-valmyndigheten": {
+      "notes": "2c4da64f"
+    },
+    "se-vara-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-vardforbundet": {
+      "notes": "2c4da64f"
+    },
+    "se-vasterviks-kommun": {
+      "notes": "2c4da64f"
+    },
+    "se-vasttrafik": {
+      "notes": "2c4da64f"
+    },
+    "se-vattenfall": {
+      "notes": "ef6faa84"
+    },
+    "se-visit-linkoping": {
+      "notes": "2c4da64f"
+    },
+    "se-visita": {
+      "notes": "850f8663"
+    },
+    "se-webbagenten": {
+      "notes": "2c4da64f"
+    },
+    "se-xenit-ab": {
+      "notes": "2c4da64f"
+    },
+    "se-yrkeshogskolan": {
+      "notes": "2c4da64f"
+    }
+  }
+}

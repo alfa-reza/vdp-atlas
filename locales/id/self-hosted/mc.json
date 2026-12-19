@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MC"
+  },
+  "entries": {
+    "mc-cert-mc": {
+      "notes": "tanpa pengakuan yang dijanjikan; CERT nasional untuk pemerintah/operator vital; cert-mc@gouv.mc; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "mc-cert-mc": {
+      "notes": "59174f26"
+    }
+  }
+}

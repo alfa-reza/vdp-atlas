@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "RW"
+  },
+  "entries": {
+    "rw-cmu-africa": {
+      "notes": "Panduan pengungkapan kerentanan terkoordinasi dengan safe harbor anti pembalasan."
+    },
+    "rw-mtn-rwanda-security-txt": {
+      "notes": "security.txt RFC 9116 di host kanonik MTN Rwanda; kontaknya InformationSecurity.RW@mtn.com dan hubert.kwizera@mtn.com. Program HackerOne MTN Group tercatat terpisah di GLOBAL; entri ini mencatat kanal anak perusahaan Rwanda. Tidak ada kebijakan, safe harbor, atau hadiah."
+    },
+    "rw-rw-csirt": {
+      "notes": "tanpa pengakuan yang dijanjikan; rwcsirt@ncsa.gov.rw, RFC 2350 diterbitkan; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "rw-cmu-africa": {
+      "notes": "a0b4d407"
+    },
+    "rw-mtn-rwanda-security-txt": {
+      "notes": "0bcc8c86"
+    },
+    "rw-rw-csirt": {
+      "notes": "7b4142c3"
+    }
+  }
+}

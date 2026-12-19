@@ -1,0 +1,155 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "HU"
+  },
+  "entries": {
+    "hu-balmazujvaros": {
+      "notes": "Pemerintah kota Balmazújváros di Hungaria. security.txt bertanda tangannya memuat kontak pelaporan dan kunci PGP; tidak ditemukan undangan pengujian, jadi tidak ada izin pengujian."
+    },
+    "hu-crysys-lab": {
+      "notes": "Laboratorium riset keamanan Hungaria. security.txt-nya memuat kontak pelaporan; tidak ditemukan undangan pengujian, jadi tidak ada izin pengujian."
+    },
+    "hu-digital-hungary": {
+      "notes": "Kontak pelaporan saja melalui mitra bernama; security.txt kedaluwarsa Agustus 2026 dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "hu-galco": {
+      "notes": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "hu-heim-pal-orszagos-gyermekgyogyaszati-intezet": {
+      "notes": "Security.txt mencantumkan kontak perlindungan data dan sekretariat; halaman yang ditautkan adalah halaman privasi. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "hu-hetkoznapi-hosok": {
+      "notes": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "hu-hup": {
+      "notes": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "hu-jofogas": {
+      "notes": "Kontak pelaporan security.txt untuk Jófogás, juga mencakup expressz.hu yang mengarah ke jofogas.hu. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "hu-k-monitor": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
+    },
+    "hu-konyves-magazin": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
+    },
+    "hu-lfze": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt untuk domain-domain Akademi Liszt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
+    },
+    "hu-mbvk": {
+      "notes": "Kontak pelaporan insiden diterbitkan di security.txt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
+    },
+    "hu-media1": {
+      "notes": "Situs berita media Hungaria Media1 menerbitkan security.txt dengan alamat kontak umum. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    },
+    "hu-mountex": {
+      "notes": "Peritel perlengkapan luar ruang Hungaria Mountex. Kebijakan pengungkapan kerentanan yang diterbitkannya menyatakan berlaku hingga 31 Desember 2025, jadi tidak ada izin pengujian saat ini yang diklaim; kontak pelaporan security.txt-nya masih berlaku."
+    },
+    "hu-mozibp": {
+      "notes": "Situs jadwal bioskop Budapest MoziBP, dioperasikan Gráfium Kft., menerbitkan security.txt yang menunjuk ke halaman impressum. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    },
+    "hu-mszp": {
+      "notes": "Partai Sosialis Hungaria (MSZP) menerbitkan security.txt dengan alamat kontak perlindungan data. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    },
+    "hu-muosz": {
+      "notes": "Asosiasi jurnalis Hungaria MÚOSZ. security.txt-nya memuat kontak pelaporan; tidak ditemukan undangan pengujian, jadi tidak ada izin pengujian."
+    },
+    "hu-naih": {
+      "notes": "Otoritas Nasional Hungaria untuk Perlindungan Data dan Kebebasan Informasi menerbitkan security.txt dengan alamat kontak situs web. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    },
+    "hu-nki-csirt": {
+      "notes": "CSIRT nasional Hungaria (NCSC-HU, di bawah Special Service for National Security). Insiden dan kerentanan dapat dilaporkan lewat email ke CSIRT@nki.gov.hu atau secara anonim ke hacker@nki.gov.hu, melalui telepon +36 1 336 4833, atau lewat antarmuka pelaporan incidens.nki.gov.hu."
+    },
+    "hu-renyi-institute": {
+      "notes": "Institut Matematika Alfred Renyi HUN-REN di Budapest menerbitkan security.txt dengan alamat kontak keamanan. Tidak ada izin pengujian; ini hanya kontak pelaporan."
+    },
+    "hu-rtlplus": {
+      "notes": "RTL+ Hungaria menerbitkan kontak security.txt untuk melaporkan masalah keamanan. Ini hanya saluran pelaporan dan tidak memberi izin pengujian keamanan."
+    },
+    "hu-szeged365": {
+      "notes": "Szeged365 menerbitkan kontak security.txt untuk laporan keamanan dalam bahasa Inggris. Ini hanya saluran pelaporan dan tidak memberi izin pengujian keamanan."
+    },
+    "hu-terebess": {
+      "notes": "Terebess Online menerbitkan kontak security.txt untuk laporan keamanan. Ini hanya saluran pelaporan dan tidak memberi izin pengujian keamanan."
+    },
+    "hu-webonic": {
+      "notes": "Penyedia hosting Slovakia WebSupport menerbitkan panduan pelaporan kerentanan di basis pengetahuannya."
+    }
+  },
+  "_hashes": {
+    "hu-balmazujvaros": {
+      "notes": "8e7ffd55"
+    },
+    "hu-crysys-lab": {
+      "notes": "e6e1df21"
+    },
+    "hu-digital-hungary": {
+      "notes": "c08df0e9"
+    },
+    "hu-galco": {
+      "notes": "2f64502e"
+    },
+    "hu-heim-pal-orszagos-gyermekgyogyaszati-intezet": {
+      "notes": "c1e9313f"
+    },
+    "hu-hetkoznapi-hosok": {
+      "notes": "2f64502e"
+    },
+    "hu-hup": {
+      "notes": "2f64502e"
+    },
+    "hu-jofogas": {
+      "notes": "aa2e926f"
+    },
+    "hu-k-monitor": {
+      "notes": "68dda53e"
+    },
+    "hu-konyves-magazin": {
+      "notes": "68dda53e"
+    },
+    "hu-lfze": {
+      "notes": "06805a38"
+    },
+    "hu-mbvk": {
+      "notes": "dc1a6708"
+    },
+    "hu-media1": {
+      "notes": "cdd29a7f"
+    },
+    "hu-mountex": {
+      "notes": "992797bf"
+    },
+    "hu-mozibp": {
+      "notes": "f6bb461e"
+    },
+    "hu-mszp": {
+      "notes": "ddafeb9b"
+    },
+    "hu-muosz": {
+      "notes": "a4945e31"
+    },
+    "hu-naih": {
+      "notes": "bd0bfdf1"
+    },
+    "hu-nki-csirt": {
+      "notes": "d7b0c631"
+    },
+    "hu-renyi-institute": {
+      "notes": "7753486d"
+    },
+    "hu-rtlplus": {
+      "notes": "2b06a867"
+    },
+    "hu-szeged365": {
+      "notes": "4b03a229"
+    },
+    "hu-terebess": {
+      "notes": "6faa6267"
+    },
+    "hu-webonic": {
+      "notes": "425b718d"
+    }
+  }
+}

@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; FIRST member, active alerts; cert.incidents@anssi.gouv.ci; signalement portal requires direct browser verification; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; anggota FIRST, alert aktif; cert.incidents@anssi.gouv.ci; portal pelaporan perlu diverifikasi langsung di browser; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; FIRST member, active alerts; cert.incidents@anssi.gouv.ci; signalement portal requires direct browser verification; passive-findings channel"
   },
   {
     "id": "ci-clinik-africa-responsible-disclosure",
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Health-tech company (ISOCELE SAS, RCCM Abidjan). Scope: clinik.africa and clinik.academy domains, public APIs, public pages, .well-known/security.txt, auth/KYC/payments/teleconsultation. 90-day maximum embargo before researcher may publish. PGP accepted. RFC 9116 compliant. No geographic restriction stated.",
-      "id": "Health-tech company (ISOCELE SAS, RCCM Abidjan). Scope: clinik.africa and clinik.academy domains, public APIs, public pages, .well-known/security.txt, auth/KYC/payments/teleconsultation. 90-day maximum embargo before researcher may publish. PGP accepted. RFC 9116 compliant. No geographic restriction stated."
-    }
+    "notes": "Health-tech company (ISOCELE SAS, RCCM Abidjan). Scope: clinik.africa and clinik.academy domains, public APIs, public pages, .well-known/security.txt, auth/KYC/payments/teleconsultation. 90-day maximum embargo before researcher may publish. PGP accepted. RFC 9116 compliant. No geographic restriction stated."
   },
   {
     "id": "ci-inopay-responsible-disclosure",
@@ -107,10 +101,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Fintech/payments group based in Abidjan (Cocody-Angré). Scope covers public domains and officially published client libraries; excludes partner SGI apps, regulator sites (BRVM, AMF-UMOA, BCEAO), cloud infrastructure and third-party SaaS. Agreed embargo, no DoS/social engineering/automated scans without exploitation attempt. Hall of Fame currently empty (\"program just opened\"). No geographic restriction stated.",
-      "id": "Fintech/payments group based in Abidjan (Cocody-Angré). Scope covers public domains and officially published client libraries; excludes partner SGI apps, regulator sites (BRVM, AMF-UMOA, BCEAO), cloud infrastructure and third-party SaaS. Agreed embargo, no DoS/social engineering/automated scans without exploitation attempt. Hall of Fame currently empty (\"program just opened\"). No geographic restriction stated."
-    }
+    "notes": "Fintech/payments group based in Abidjan (Cocody-Angré). Scope covers public domains and officially published client libraries; excludes partner SGI apps, regulator sites (BRVM, AMF-UMOA, BCEAO), cloud infrastructure and third-party SaaS. Agreed embargo, no DoS/social engineering/automated scans without exploitation attempt. Hall of Fame currently empty (\"program just opened\"). No geographic restriction stated."
   },
   {
     "id": "ci-jelogo",
@@ -144,10 +135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ack + updates; passive-findings channel; no testing authorization stated.",
-      "id": "Konfirmasi + pembaruan; kanal temuan pasif; tidak ada izin pengujian tertulis."
-    }
+    "notes": "Ack + updates; passive-findings channel; no testing authorization stated."
   },
   {
     "id": "ci-tabora",
@@ -182,10 +170,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ivorian restaurant booking platform based in Abidjan. Its security page and RFC 9116 security.txt invite vulnerability reports to security@tabora.ci and promise that every report is read and answered. No safe harbor statement, recognition or reward is published.",
-      "id": "Platform reservasi restoran Pantai Gading yang berbasis di Abidjan. Halaman keamanan dan security.txt sesuai RFC 9116 mengundang laporan kerentanan ke security@tabora.ci dan berjanji setiap laporan dibaca serta dijawab. Tidak ada pernyataan safe harbor, pengakuan, atau imbalan yang dipublikasikan."
-    },
+    "notes": "Ivorian restaurant booking platform based in Abidjan. Its security page and RFC 9116 security.txt invite vulnerability reports to security@tabora.ci and promise that every report is read and answered. No safe harbor statement, recognition or reward is published.",
     "program_type": "passive"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "LR"
+  },
+  "entries": {
+    "lr-global-it-firm": {
+      "notes": "kredit atas permintaan; penelitian dianggap terotorisasi, bersedia menyatakan otorisasi ke pihak ketiga; ack 5 hari kerja"
+    }
+  },
+  "_hashes": {
+    "lr-global-it-firm": {
+      "notes": "66a57353"
+    }
+  }
+}

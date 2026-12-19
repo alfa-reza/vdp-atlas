@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; verify reporting email on official page (two variants in press); passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; verifikasi email pelaporan di halaman resmi (dua varian di pers); kanal temuan pasif"
-    }
+    "notes": "no recognition promised; verify reporting email on official page (two variants in press); passive-findings channel"
   },
   {
     "id": "sl-wangov",
@@ -68,9 +65,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "acknowledgments page exists, activity unverified; government services portal; open the policy page directly in a browser before acting; do not test actively until safe harbor is confirmed; passive-findings channel",
-      "id": "halaman acknowledgments ada, aktivitas belum terverifikasi; portal layanan pemerintah; buka halaman kebijakan langsung di browser sebelum bertindak; jangan uji aktif sebelum safe harbor dipastikan; kanal temuan pasif"
-    }
+    "notes": "acknowledgments page exists, activity unverified; government services portal; open the policy page directly in a browser before acting; do not test actively until safe harbor is confirmed; passive-findings channel"
   }
 ]

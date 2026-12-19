@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BB"
+  },
+  "entries": {
+    "bb-bra-barbados-revenue-authority": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\"; bukan izin pengujian; badan halaman policy perlu cek live"
+    },
+    "bb-epd-environmental-protection-department": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\""
+    },
+    "bb-ministry-of-health": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\"; URL policy terhubung tidak ditemukan saat verifikasi"
+    },
+    "bb-tourism-portal": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\""
+    }
+  },
+  "_hashes": {
+    "bb-bra-barbados-revenue-authority": {
+      "notes": "e096952b"
+    },
+    "bb-epd-environmental-protection-department": {
+      "notes": "8941062a"
+    },
+    "bb-ministry-of-health": {
+      "notes": "b9d4e306"
+    },
+    "bb-tourism-portal": {
+      "notes": "8941062a"
+    }
+  }
+}

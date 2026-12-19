@@ -31,9 +31,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; national CERT for government/vital operators; cert-mc@gouv.mc; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CERT nasional untuk pemerintah/operator vital; cert-mc@gouv.mc; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; national CERT for government/vital operators; cert-mc@gouv.mc; passive-findings channel"
   }
 ]

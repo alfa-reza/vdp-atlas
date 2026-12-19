@@ -27,25 +27,18 @@
       "hall_of_fame"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "International program pays only High and Critical findings, up to USD 7,500, in cryptocurrency after passport KYC.",
-      "id": "Program internasional hanya membayar temuan High dan Critical, hingga USD 7.500, dalam mata uang kripto setelah KYC paspor."
-    },
+    "reward_details": "International program pays only High and Critical findings, up to USD 7,500, in cryptocurrency after passport KYC.",
     "languages": [
       "EN",
       "FA"
     ],
     "restriction": {
       "type": "id_required",
-      "en": "Passport identity verification is required before payment.",
-      "id": "Verifikasi identitas paspor diperlukan sebelum pembayaran."
+      "description": "Passport identity verification is required before payment."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bug bounty with a defined testing scope on Divar assets. Check asset priority and severity tables on the official page before testing.",
-      "id": "Bug bounty dengan cakupan pengujian terdefinisi pada aset Divar. Periksa tabel prioritas aset dan tingkat keparahan di halaman resmi sebelum menguji."
-    }
+    "notes": "Bug bounty with a defined testing scope on Divar assets. Check asset priority and severity tables on the official page before testing."
   },
   {
     "id": "ir-maher-iran-national-cert",
@@ -80,9 +73,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CERT vulnerability reporting channel; incident management and coordination contact; passive reporting mechanism.",
-      "id": "Kanal pelaporan kerentanan CERT nasional; manajemen insiden dan kontak koordinasi; mekanisme pelaporan pasif."
-    }
+    "notes": "National CERT vulnerability reporting channel; incident management and coordination contact; passive reporting mechanism."
   }
 ]

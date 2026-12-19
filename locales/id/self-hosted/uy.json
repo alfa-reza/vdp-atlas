@@ -1,0 +1,55 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "UY"
+  },
+  "entries": {
+    "uy-afap-ita": {
+      "notes": "tanpa pengakuan; publikasi dilarang tanpa persetujuan Itaú; safe harbor bersyarat, respons ≤2 hari kerja; scanner otomatis dilarang; kredit publik terbatas kecuali publikasi dinegosiasikan; lihat TRAPS"
+    },
+    "uy-antel-csirt": {
+      "notes": "CSIRT Antel adalah tim respons insiden milik perusahaan telekomunikasi negara, anggota FIRST yang didirikan pada 2005. Tim ini menerima laporan peristiwa keamanan lewat email csirt@antel.com.uy, mendukung surat terenkripsi PGP, dan memperlakukan laporan sebagai rahasia menurut hukum Uruguay 18.381.",
+      "restriction": "CSIRT melayani Antel dan pelanggannya sebagai komunitas sasaran."
+    },
+    "uy-certuy": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; laporan sukarela ditangani menurut prioritas"
+    },
+    "uy-gns": {
+      "notes": "GNS Software, vendor ERP Uruguay, mendokumentasikan proses pelaporan insiden dan kerentanan lewat email 27001@gns.com.uy dengan subjek Reporte de seguridad. Halaman meminta pelapor tidak mengungkap temuan sebelum diperbaiki, tetapi tidak menyatakan komitmen safe harbor."
+    },
+    "uy-itau": {
+      "notes": "Itaú Uruguay menerbitkan kebijakan pengungkapan bertanggung jawab di situsnya sendiri. Laporan dikirim lewat email ke abuse@itau-unibanco.com.br; kebijakan menjanjikan balasan dalam dua hari kerja dan menyatakan tidak ada imbalan uang. AFAP Itaú yang sudah ada di repo adalah entitas pensiun yang terpisah."
+    },
+    "uy-la-banca-de-quinielas": {
+      "notes": "ucapan terima kasih umum, tanpa HoF; janji non-litigasi bersyarat, eksplisit tanpa kompensasi ekonomi; ⚠ kebijakan hanya terverifikasi di subdomain testing bqmtest.com.uy; verifikasi kebijakan produksi labanca.com.uy sebelum menguji apa pun"
+    },
+    "uy-oca": {
+      "notes": "OCA, perusahaan pembayaran dan layanan Uruguay, menerbitkan kebijakan pengungkapan bertanggung jawab di oca.uy. Laporan dikirim ke abuse@oca.com.uy, kebijakan menjanjikan balasan dalam dua hari kerja, dan dinyatakan tidak ada imbalan bug bounty."
+    }
+  },
+  "_hashes": {
+    "uy-afap-ita": {
+      "notes": "d6ebc04e"
+    },
+    "uy-antel-csirt": {
+      "notes": "cf8c06c5",
+      "restriction": "a61a8c46"
+    },
+    "uy-certuy": {
+      "notes": "8fb53a3b"
+    },
+    "uy-gns": {
+      "notes": "fea65f70"
+    },
+    "uy-itau": {
+      "notes": "51ba7325"
+    },
+    "uy-la-banca-de-quinielas": {
+      "notes": "1fa0d401"
+    },
+    "uy-oca": {
+      "notes": "44faf212"
+    }
+  }
+}

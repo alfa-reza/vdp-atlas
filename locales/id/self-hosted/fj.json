@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "FJ"
+  },
+  "entries": {
+    "fj-fiji-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; alert/advisory aktif (2026); kontak lapor publik tidak terlihat di halaman utama; konfirmasi live; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "fj-fiji-cert": {
+      "notes": "833a5f9d"
+    }
+  }
+}

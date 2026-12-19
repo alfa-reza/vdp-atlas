@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "TJ"
+  },
+  "entries": {
+    "tj-cert-tj": {
+      "notes": "CERT.TJ adalah tim tanggap darurat komputer nasional untuk segmen internet Tajikistan. Situs resminya meminta insiden dilaporkan melalui e-mail ke info@cert.tj dan mencantumkan telepon +992 44 610 53 53. Tidak ada kebijakan pengungkapan, imbalan, atau pernyataan safe harbor yang dipublikasikan."
+    }
+  },
+  "_hashes": {
+    "tj-cert-tj": {
+      "notes": "38e7a5b2"
+    }
+  }
+}

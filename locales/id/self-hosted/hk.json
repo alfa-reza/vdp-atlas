@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "HK"
+  },
+  "entries": {
+    "hk-allswap": {
+      "notes": "Scope mencakup web app dan API allswap.io; kredit publik setelah perbaikan dengan persetujuan; kontak Telegram juga tercantum."
+    },
+    "hk-cuhk-itsc": {
+      "notes": "tanpa pengakuan yang dijanjikan; kebijakan pelaporan insiden (INM 001), berbingkai internal tetapi alamat publik infosec@cuhk.edu.hk; kanal temuan pasif"
+    },
+    "hk-dotwee": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "hk-govcert-hk": {
+      "notes": "CERT pemerintah (PGP diterbitkan), bukan VDP publik"
+    },
+    "hk-hkcert": {
+      "notes": "tanpa pengakuan yang dijanjikan; hkcert@hkcert.org, hotline 24 jam 8105 6060; kanal insiden publik yang dioperasikan HKPC (berbeda dari GovCERT.HK); kanal temuan pasif"
+    },
+    "hk-hku-its": {
+      "notes": "tanpa pengakuan yang dijanjikan; penanganan abuse jaringan kampus, berbingkai internal; ithelp@hku.hk; kanal temuan pasif"
+    },
+    "hk-hkust-itso": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan yang dijanjikan; secara eksplisit kanal \"for users or outsiders to report security incident or abuse\"; security@ust.hk; kanal pasif universitas Hong Kong terbaik; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "hk-allswap": {
+      "notes": "d227b9f7"
+    },
+    "hk-cuhk-itsc": {
+      "notes": "57bdd01d"
+    },
+    "hk-dotwee": {
+      "notes": "976a4329"
+    },
+    "hk-govcert-hk": {
+      "notes": "06a9c50c"
+    },
+    "hk-hkcert": {
+      "notes": "8c9523b0"
+    },
+    "hk-hku-its": {
+      "notes": "7a6c57f4"
+    },
+    "hk-hkust-itso": {
+      "notes": "3a9a3124"
+    }
+  }
+}

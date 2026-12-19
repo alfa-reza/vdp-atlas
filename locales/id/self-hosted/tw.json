@@ -1,0 +1,127 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "TW"
+  },
+  "entries": {
+    "tw-asus-psirt": {
+      "notes": "Terbuka untuk peneliti internasional. Hall of Fame bulanan aktif (±50 nama/tahun, termasuk peneliti Indonesia); aturan responsible reporting tanpa janji anti-penuntutan tertulis; akui ≤3 hari kerja; kompensasi eksplisit tidak dipertimbangkan; analisis manual + PoC wajib; laporan murni tool dideprioritaskan"
+    },
+    "tw-auo-display-plus": {
+      "notes": "Terbuka untuk peneliti internasional. kredit advisory + CVE + HoF; laporan anonim diterima; kebijakan v1.0 Nov 2026"
+    },
+    "tw-britemed": {
+      "notes": "Bounty keamanan untuk produk dan perangkat lunak sistem BriteMED. Enkripsi laporan dengan kunci PGP di halaman resmi. Safe harbor tidak dinyatakan.",
+      "reward_details": "Jumlah imbalan ditetapkan komite imbalan BriteMED berdasarkan kompleksitas, tingkat keparahan, dan pengguna terdampak."
+    },
+    "tw-d-link-security": {
+      "notes": "advisory dengan referensi pelapor/CVE (pola lama); kanal lemah, halaman kebijakan terkini belum terverifikasi; lebih baik laporkan kerentanan produk D-Link via TWCERT/CC untuk kredit CVE/TVN; security@dlink.com"
+    },
+    "tw-fisac": {
+      "notes": "Didirikan oleh Komisi Pengawas Keuangan Taiwan pada 2017, F-ISAC berbagi intelijen ancaman siber dengan lembaga keuangan anggota dari sektor perbankan, sekuritas, dan asuransi. Kontak publiknya service@fisac.tw dan kotak surat berbagi intelijen/pelaporan notice@fisac.tw."
+    },
+    "tw-hitcon-zeroday": {
+      "notes": "perantara tepercaya situs pemerintah termasuk kota; publikasi terbuka + ID ZD-xxxx; kompetisi tinggi"
+    },
+    "tw-htc": {
+      "notes": "Produsen elektronik konsumen asal Taiwan dengan halaman keamanan produk."
+    },
+    "tw-ite-tech-psirt": {
+      "notes": "advisory produk masih kosong (\"TBA\"); peluang pelapor pertama; PSIRT Taiwan dengan safe harbor eksplisit; PSIRT@ite.com.tw, PGP diterbitkan, ISO 29147/30111; verifikasi redaksi kebijakan langsung di browser sebelum melapor"
+    },
+    "tw-lilin-psirt": {
+      "notes": "Security Bulletins publik; kredit pelapor tidak dijanjikan; balas ≤72 jam; niche kamera/NVR/VMS; konfirmasi email pelaporan langsung di halaman resmi"
+    },
+    "tw-mediatek-product-security": {
+      "notes": "halaman Acknowledgements + buletin bulanan mencantumkan sumber laporan (mayoritas External); halaman kebijakan disclosure belum terverifikasi; kompetisi tinggi dan hambatan riset chipset besar; prioritas rendah untuk kredit publik awal"
+    },
+    "tw-ntu-information-security-center": {
+      "notes": "Pusat Keamanan Informasi Universitas Nasional Taiwan mencantumkan security@ntu.edu.tw dan abuse@ntu.edu.tw beserta nomor telepon untuk pelaporan insiden keamanan. Halaman isms.ntu.edu.tw menjelaskan prosedur pelaporan melalui scyteam@ntu.edu.tw. Tidak ditemukan kebijakan VDP maupun pernyataan safe harbor."
+    },
+    "tw-starnum": {
+      "notes": "Kebijakan responsible disclosure dengan scope pengujian untuk domain utama dan subdomain; laporan melalui DM Instagram. Imbalan tidak dinyatakan."
+    },
+    "tw-super-8-studio": {
+      "notes": "SUPER 8 Studio adalah platform AI enterprise yang security.txt-nya mencantumkan kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "tw-synology": {
+      "notes": "Vendor penyimpanan dan NAS asal Taiwan dengan program bounty keamanan."
+    },
+    "tw-taipei-city-cybersecurity-center": {
+      "notes": "Halaman kontak resmi tim keamanan siber Pemerintah Kota Taipei; dapat dihubungi melalui hotline 1999 atau 02-27208889 (ekstensi pusat keamanan 51501). Hanya pelaporan insiden internal, tidak ada saluran publik untuk melaporkan kerentanan."
+    },
+    "tw-tanet-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; CERT jaringan pendidikan yang meneruskan alert TWCERT/CC ke kampus; laporkan temuan situs kampus ke kampus terkait dan minta balasan tertulis; service@cert.tanet.edu.tw; kanal temuan pasif"
+    },
+    "tw-twcert-cc-coordinated-vulnerability-disclosure": {
+      "notes": "Terbuka untuk peneliti internasional. kredit CVE resmi (CNA sejak 2018) + publikasi Taiwan Vulnerability Note mencantumkan pelapor; publikasi ≤90 hari kalender; CVD produk saja; uji produk milik sendiri, situs pemerintah lewat HITCON ZeroDay; kerentanan situs web/SaaS tidak diterbitkan CVE; cve@cert.org.tw (PGP)"
+    },
+    "tw-zytemp-radiant-innovation": {
+      "notes": "pengakuan tidak dinyatakan; cakupan mencakup websites + products + services sehingga temuan web tanpa perangkat keras; program ramping/tampak baru, kompetisi sangat rendah; inbound-psirt-v26@radiantek.com.tw"
+    },
+    "tw-zyxel-psirt": {
+      "notes": "advisory keamanan publik; kredit pelapor belum terkonfirmasi; tanyakan saat melapor; eksplisit tanpa bug bounty/reward; laporan wajib Bahasa Inggris dan didemonstrasikan pada perangkat fisik dengan firmware terbaru (emulasi/analisis statis saja tidak dinilai); security@zyxel.com.tw"
+    }
+  },
+  "_hashes": {
+    "tw-asus-psirt": {
+      "notes": "2bf69f4f"
+    },
+    "tw-auo-display-plus": {
+      "notes": "96e82a9a"
+    },
+    "tw-britemed": {
+      "notes": "9d5d5995",
+      "reward_details": "637dc8c5"
+    },
+    "tw-d-link-security": {
+      "notes": "b0d7debd"
+    },
+    "tw-fisac": {
+      "notes": "18200141"
+    },
+    "tw-hitcon-zeroday": {
+      "notes": "373c6e27"
+    },
+    "tw-htc": {
+      "notes": "542690b7"
+    },
+    "tw-ite-tech-psirt": {
+      "notes": "24e3df12"
+    },
+    "tw-lilin-psirt": {
+      "notes": "0f75af59"
+    },
+    "tw-mediatek-product-security": {
+      "notes": "71b9be11"
+    },
+    "tw-ntu-information-security-center": {
+      "notes": "454aa54a"
+    },
+    "tw-starnum": {
+      "notes": "f231d886"
+    },
+    "tw-super-8-studio": {
+      "notes": "99dccbf7"
+    },
+    "tw-synology": {
+      "notes": "eb7e143d"
+    },
+    "tw-taipei-city-cybersecurity-center": {
+      "notes": "1191fbee"
+    },
+    "tw-tanet-cert": {
+      "notes": "0970bf20"
+    },
+    "tw-twcert-cc-coordinated-vulnerability-disclosure": {
+      "notes": "077af8df"
+    },
+    "tw-zytemp-radiant-innovation": {
+      "notes": "c68edab1"
+    },
+    "tw-zyxel-psirt": {
+      "notes": "b8093a4a"
+    }
+  }
+}

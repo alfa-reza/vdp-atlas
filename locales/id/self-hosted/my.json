@@ -1,0 +1,131 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MY"
+  },
+  "entries": {
+    "my-bank-negara-malaysia-security-txt-cluster": {
+      "notes": "tanpa pengakuan yang dijanjikan; puluhan subdomain bnm.gov.my, csdstu@bnm.gov.my (URL representatif, sumber agregator; verifikasi live); bank sentral = infrastruktur keuangan kritis, temuan pasif saja; kanal temuan pasif"
+    },
+    "my-cybersarawak-incident-report": {
+      "notes": "Formulir pelaporan insiden Helpdesk CyberSarawak yang dikelola Unit Keamanan Siber Sarawak Multimedia Authority (SMA) di bawah pemerintah negara bagian Sarawak; formulir mencantumkan 'Vulnerabilities Report' sebagai salah satu jenis insiden. Tidak ada pernyataan safe harbour atau izin pengujian."
+    },
+    "my-department-of-fisheries": {
+      "notes": "tanpa pengakuan yang dijanjikan; kontak security.txt webmaster@dof.gov.my; kanal temuan pasif"
+    },
+    "my-funding-societies-malaysia": {
+      "notes": "Hall of Fame untuk kontributor substansial; saudara dari Modalku Indonesia."
+    },
+    "my-idataraya": {
+      "notes": "Pengakuan hanya diskresioner; safe harbor bersyarat tertulis di kebijakan (baca kebijakan langsung untuk cakupan dan ketentuan pihak ketiga); konfirmasi ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan langsung."
+    },
+    "my-integraxor-scada": {
+      "notes": "IntegraXor, produk SCADA dari Ecava yang berbasis di Malaysia, menyediakan halaman program bug bounty khusus."
+    },
+    "my-jakoa": {
+      "notes": "tanpa pengakuan yang dijanjikan; kontak security.txt webmaster@jakoa.gov.my; kanal temuan pasif"
+    },
+    "my-jmg-csirt-department-of-mineral-and-geoscience-malaysia-incident-re": {
+      "notes": "Insiden pada sistem, akun, situs, dan aplikasi JMG dilaporkan ke helpdesk@jmg.gov.my. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah; ini kanal respons insiden."
+    },
+    "my-lumos-srkk": {
+      "notes": "Terbuka untuk peneliti internasional. security acknowledgements \"planned for GA\"; peluang nama pertama; kelas kerentanan keamanan AI eksplisit dalam cakupan (prompt injection, output-validation bypass, Atlas grounding bypass); eksplisit bukan bounty berbayar; laporan anonim diterima (tanpa kredit); security@srkk.com"
+    },
+    "my-mycert-coordinated-vulnerability-disclosure-cvd": {
+      "notes": "Pengungkapan terkoordinasi oleh CERT nasional (CyberSecurity Malaysia). Laporan ke cvd@cybersecurity.my dengan detail produk/vendor dan PGP opsional. Tidak ada bounty, pernyataan safe harbor, atau Hall of Fame di halaman ini; pelapor dapat memilih dicantumkan namanya atau tidak."
+    },
+    "my-nacsa-incident-reporting": {
+      "notes": "Formulir resmi pelaporan insiden Badan Keamanan Siber Nasional Malaysia (NACSA) untuk instansi non-NCII; instansi NCII wajib melapor melalui Portal NC4. Kebijakan Keamanan situs menyatakan bahwa upaya membobol atau meretas portal dilarang dan merupakan tindak pidana menurut Undang-Undang Kejahatan Komputer 1997, sehingga tidak ada klaim izin pengujian."
+    },
+    "my-ocbc-bank-malaysia-vulnerability-disclosure-policy": {
+      "notes": "Kebijakan diterbitkan di situs resmi OCBC Bank (Malaysia) Berhad dan mencakup OCBC Bank (Malaysia) Berhad serta OCBC Al-Amin Bank Berhad; formulir laporan dialihkan ke vendor yang ditunjuk Bank di vdp.ocbc.com. Kebijakan mencantumkan tindakan terlarang dan menyatakan laporan dibuat tanpa mengharapkan imbalan."
+    },
+    "my-pahang-csirt": {
+      "notes": "Tim Tanggap Insiden Keamanan Siber pemerintah negara bagian Pahang. Laporan insiden dikirim ke csirt@pahang.gov.my dan dicatat di sistem keamanan ICT negara bagian cert.pahang.gov.my. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "my-peripamo": {
+      "notes": "\"Hall of thanks: to be populated\"; masih kosong, kredit saat perbaikan dirilis; akui ≤3 hari kerja, triase ≤10 hari kerja; laporan murni pemindai tanpa dampak yang dapat dieksploitasi di luar cakupan; konfirmasi email pelaporan langsung di halaman resmi"
+    },
+    "my-sabah-davetsa": {
+      "notes": "dvsskie@sabah.gov.my; temuan pasif saja"
+    },
+    "my-sgcsirt-sabah-government-cyber-security-incident-response-team": {
+      "notes": "CSIRT negara bagian Sabah di bawah Sabah Digital Technology and Innovation Department; menangani insiden, kerentanan, dan artifak untuk sektor publik negara bagian. Laporan ke Keselamatan.JTDI@sabah.gov.my atau +06 088 368890. Tidak ada kebijakan VDP publik, safe harbor, Hall of Fame, atau hadiah."
+    },
+    "my-tvh-responsible-disclosure": {
+      "notes": "TVH Malaysia menerbitkan kebijakan responsible disclosure publik yang meminta peneliti mengirim temuan langsung melalui email, berjanji tidak menempuh tindakan hukum bila aturan dipatuhi, dan menawarkan pengakuan di Hall of Fame."
+    },
+    "my-u-mobile": {
+      "notes": "tanpa pengakuan yang dijanjikan; ⚠️ kelas lemah: hak atas laporan dialihkan dan bahkan mengungkap fakta telah melapor dilarang; respons tidak dijamin; dalam praktik hanya temuan pasif; Bugreport@u.com.my (slug URL resmi menyesatkan; isi halaman terverifikasi sebagai VDP)"
+    },
+    "my-um-umcert-incident-reporting": {
+      "notes": "Saluran pelaporan UMCert dari Departemen Teknologi Digital University of Malaya: insiden keamanan ICT harus dilaporkan melalui email ke ictsecurity@um.edu.my dengan rincian insiden. Tidak ada VDP, imbalan, atau pernyataan safe harbour."
+    },
+    "my-utm-security-txt": {
+      "notes": "security.txt sesuai RFC 9116 dengan Contact mailto:webmaster@utm.my, Expires 2027-11-01, Preferred-Languages en, ms, dan Canonical https://www.utm.my/.well-known/security.txt. Tidak ada kolom Policy dan tidak ada pernyataan safe harbour; kontaknya adalah kotak surat webmaster umum."
+    }
+  },
+  "_hashes": {
+    "my-bank-negara-malaysia-security-txt-cluster": {
+      "notes": "3030a566"
+    },
+    "my-cybersarawak-incident-report": {
+      "notes": "fdcc1a07"
+    },
+    "my-department-of-fisheries": {
+      "notes": "59fa4cfb"
+    },
+    "my-funding-societies-malaysia": {
+      "notes": "bdc01e2f"
+    },
+    "my-idataraya": {
+      "notes": "8e858eb8"
+    },
+    "my-integraxor-scada": {
+      "notes": "f89621f2"
+    },
+    "my-jakoa": {
+      "notes": "ad5ffe7a"
+    },
+    "my-jmg-csirt-department-of-mineral-and-geoscience-malaysia-incident-re": {
+      "notes": "b2ae2dd4"
+    },
+    "my-lumos-srkk": {
+      "notes": "727bee7d"
+    },
+    "my-mycert-coordinated-vulnerability-disclosure-cvd": {
+      "notes": "a01647d5"
+    },
+    "my-nacsa-incident-reporting": {
+      "notes": "23ddb42a"
+    },
+    "my-ocbc-bank-malaysia-vulnerability-disclosure-policy": {
+      "notes": "68132781"
+    },
+    "my-pahang-csirt": {
+      "notes": "b46ed203"
+    },
+    "my-peripamo": {
+      "notes": "f588969e"
+    },
+    "my-sabah-davetsa": {
+      "notes": "740811ed"
+    },
+    "my-sgcsirt-sabah-government-cyber-security-incident-response-team": {
+      "notes": "6b0bba6c"
+    },
+    "my-tvh-responsible-disclosure": {
+      "notes": "0501bac9"
+    },
+    "my-u-mobile": {
+      "notes": "ff3ad6c2"
+    },
+    "my-um-umcert-incident-reporting": {
+      "notes": "70ce4475"
+    },
+    "my-utm-security-txt": {
+      "notes": "b9ce9202"
+    }
+  }
+}

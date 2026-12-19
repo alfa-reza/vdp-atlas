@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Maltese salon booking software (Christian Azzopardi trading as Bookify Malta, Qala, Gozo). Vulnerability Disclosure Policy v1.0 of August 2026: report by email to legal@bookify.mt, acknowledgement within 72 hours. No monetary bounty, public acknowledgement on request.",
-      "id": "Perangkat lunak pemesanan salon asal Malta (Christian Azzopardi berdagang sebagai Bookify Malta, Qala, Gozo). Kebijakan Vulnerability Disclosure v1.0 Agustus 2026: laporkan melalui email ke legal@bookify.mt, konfirmasi dalam 72 jam. Tidak ada bounty uang, pengakuan publik tersedia atas permintaan."
-    },
+    "notes": "Maltese salon booking software (Christian Azzopardi trading as Bookify Malta, Qala, Gozo). Vulnerability Disclosure Policy v1.0 of August 2026: report by email to legal@bookify.mt, acknowledgement within 72 hours. No monetary bounty, public acknowledgement on request.",
     "program_type": "active"
   },
   {
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. coordinated publication after remediation, no Hall of Fame; response ≤5 workdays, assessment ≤10 workdays, remediation 90/180/365 days by severity; scope only government systems publishing a security.txt; verify the target domain first; real contact details required (not anonymous)",
-      "id": "Terbuka untuk peneliti internasional. publikasi terkoordinasi setelah remediasi, tanpa Hall of Fame; respons ≤5 hari kerja, asesmen ≤10 hari kerja, remediasi 90/180/365 hari per severity; cakupan hanya sistem pemerintah yang menerbitkan security.txt; verifikasi domain target dulu; detail kontak asli wajib (tidak anonim); safe harbor eksplisit (§8) untuk aktivitas dalam scope"
-    }
+    "notes": "Open to international researchers. coordinated publication after remediation, no Hall of Fame; response ≤5 workdays, assessment ≤10 workdays, remediation 90/180/365 days by severity; scope only government systems publishing a security.txt; verify the target domain first; real contact details required (not anonymous)"
   },
   {
     "id": "mt-vf-empire",
@@ -108,10 +102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Maltese software house (Gozo). Vulnerability disclosure policy effective 15 September 2026, linked from security.txt (RFC 9116) and covering its products, GitHub repositories and vfempire.com. Reports to info@vfempire.com, response within 24 hours; reporters credited in public post-mortems unless they ask to stay anonymous. No bounty.",
-      "id": "Rumah perangkat lunak Malta (Gozo). Kebijakan pengungkapan kerentanan berlaku 15 September 2026, tertaut dari security.txt (RFC 9116) dan mencakup produk, repositori GitHub, serta vfempire.com. Laporan ke info@vfempire.com, respons dalam 24 jam; pelapor diberi kredit pada post-mortem publik kecuali meminta anonim. Tidak ada bounty."
-    },
+    "notes": "Maltese software house (Gozo). Vulnerability disclosure policy effective 15 September 2026, linked from security.txt (RFC 9116) and covering its products, GitHub repositories and vfempire.com. Reports to info@vfempire.com, response within 24 hours; reporters credited in public post-mortems unless they ask to stay anonymous. No bounty.",
     "program_type": "active"
   }
 ]

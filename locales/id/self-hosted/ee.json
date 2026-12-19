@@ -1,0 +1,141 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "EE"
+  },
+  "entries": {
+    "ee-apollo-group": {
+      "notes": "Domain bioskop Apollo Group dari Estonia di Estonia dan Latvia berbagi satu kontak keamanan grup. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-bigbank": {
+      "notes": "security.txt Bigbank menautkan kebijakan responsible disclosure di ca.bigbank.eu/security dengan laporan ke security@bigbank.eu dan hall of fame publik, meskipun halaman kebijakannya mengembalikan konten kosong."
+    },
+    "ee-breeze": {
+      "notes": "Dioperasikan Template OU di Tallinn, Estonia, meski memakai domain .pm. Tanpa bounty, fee, atau swag. Keluaran scanner otomatis diabaikan."
+    },
+    "ee-cert-ee-ria": {
+      "notes": "Terbuka untuk peneliti internasional. CERT-EE (di bawah RIA) adalah koordinator CVD nasional terdesignasi Estonia (daftar ENISA Sep 2026) dan CSIRT .ee; cert@cert.ee 24/7 (PGP); verifikasi halaman kebijakan CVD publik terperinci (cakupan/tenggat/safe harbor) secara langsung sebelum uji aktif."
+    },
+    "ee-coop-pank": {
+      "notes": "Coop Pank menerbitkan security.txt sesuai RFC 9116 dengan kotak surel khusus keamanan (bug@cooppank.ee) dan kunci PGP. Tidak ditemukan halaman kebijakan pengungkapan kerentanan publik, sehingga ketentuan safe harbor tidak diketahui."
+    },
+    "ee-cryptee": {
+      "notes": "Layanan penyimpanan awan terenkripsi dengan kebijakan pengungkapan kerentanan publik yang mengundang riset keamanan pada aplikasi web live dan beta dalam ruang lingkup yang dinyatakan, dilengkapi halaman pengakuan."
+    },
+    "ee-eans": {
+      "notes": "Penyedia layanan navigasi udara Estonia yang menerbitkan security.txt dengan kotak surel keamanan informasi dan berkas pengakuan. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-eesti-raudtee": {
+      "notes": "Perusahaan infrastruktur perkeretaapian Estonia yang menerbitkan security.txt dengan kotak surel keamanan informasi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-ekspress-grupp": {
+      "notes": "Grup media Estonia yang domain Delfi, Ekspress, dan Eesti Päevaleht-nya berbagi satu kotak surel keamanan grup melalui security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-enefit": {
+      "notes": "Grup energi Estonia yang domain Enefit Estonia dan Lituania serta energia.ee-nya berbagi satu kotak surel keamanan grup melalui security.txt. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-err": {
+      "notes": "Lembaga penyiaran publik Estonia yang menerbitkan security.txt dengan alamat kontak keamanan yang disamarkan. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-forum": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Forum.ee; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-lhv-bank": {
+      "notes": "LHV Bank AS menerbitkan kebijakan pengungkapan kerentanan, security.txt, dan kunci PGP yang disematkan. Pengujian diizinkan pada layanan yang dapat diakses publik dengan mengikuti aturan kebijakan; DoS, akses ke data pengguna lain, social engineering, dan malware dilarang. LHV menyatakan tidak menjalankan bug bounty publik dan bahwa pengakuan, termasuk imbalan finansial, bersifat diskresioner.",
+      "reward_details": "LHV saat ini tidak menjalankan program bug bounty publik. Bergantung pada dampak dan kualitas laporan Anda, LHV dapat memberikan pengakuan atas kontribusi Anda sesuai kebijakannya sendiri. Pengakuan apa pun, termasuk imbalan finansial, tidak dijamin."
+    },
+    "ee-metalstorm": {
+      "notes": "Kontak keamanan dan tautan policy keamanan diterbitkan di security.txt; hanya kanal pelaporan, tidak ada izin pengujian yang dinyatakan dalam evidence yang ditinjau."
+    },
+    "ee-nns": {
+      "notes": "Formulir kontak keamanan situs pribadi diterbitkan di security.txt; hanya kanal pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-pulmad": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-seb-pank": {
+      "notes": "Halaman pelaporan kerentanan SEB Pank menerima laporan melalui surel dengan kunci PGP opsional dan memungkinkan laporan anonim. Halaman tersebut menyatakan bahwa penemuan kerentanan tidak menjadi alasan untuk aktivitas melanggar hukum dan SEB tidak membayar imbalan finansial. Tidak ada pernyataan safe harbor.",
+      "reward_details": "SEB tidak memberikan imbalan finansial untuk pelaporan kerentanan."
+    },
+    "ee-swedbank": {
+      "notes": "Halaman pengungkapan kerentanan tingkat grup Swedbank (situs induk di Swedia) dengan alamat responsible-disclosure@swedbank.com dan kunci PGP. Berkas security.txt yang sama diterbitkan di swedbank.ee, swedbank.lv, dan swedbank.lt. Laporan anonim diterima, tetapi halaman tersebut tidak memberikan komitmen safe harbor atau imbalan."
+    },
+    "ee-tallinna-sadam": {
+      "notes": "Kontak pelaporan keamanan pasif melalui security.txt untuk Tallinna Sadam, Pelabuhan Tallinn, dengan kunci PGP dan halaman acknowledgements; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-valimised": {
+      "notes": "Kontak pelaporan keamanan pasif melalui security.txt untuk situs pemilu Estonia; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ee-zone": {
+      "notes": "Kontak pelaporan keamanan pasif melalui security.txt untuk layanan Zone.ee dari Estonia; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "ee-apollo-group": {
+      "notes": "2813fcc4"
+    },
+    "ee-bigbank": {
+      "notes": "788808db"
+    },
+    "ee-breeze": {
+      "notes": "ca47bca9"
+    },
+    "ee-cert-ee-ria": {
+      "notes": "3b2dc9dd"
+    },
+    "ee-coop-pank": {
+      "notes": "c717cd40"
+    },
+    "ee-cryptee": {
+      "notes": "d456e226"
+    },
+    "ee-eans": {
+      "notes": "9db77cc4"
+    },
+    "ee-eesti-raudtee": {
+      "notes": "54b77d99"
+    },
+    "ee-ekspress-grupp": {
+      "notes": "bc8d4ea6"
+    },
+    "ee-enefit": {
+      "notes": "6fef7d93"
+    },
+    "ee-err": {
+      "notes": "24897f06"
+    },
+    "ee-forum": {
+      "notes": "38546313"
+    },
+    "ee-lhv-bank": {
+      "notes": "a0f10b17",
+      "reward_details": "98d58dc2"
+    },
+    "ee-metalstorm": {
+      "notes": "934cc858"
+    },
+    "ee-nns": {
+      "notes": "58cc5daa"
+    },
+    "ee-pulmad": {
+      "notes": "cde517ce"
+    },
+    "ee-seb-pank": {
+      "notes": "f5395113",
+      "reward_details": "e3319b6c"
+    },
+    "ee-swedbank": {
+      "notes": "86f144ae"
+    },
+    "ee-tallinna-sadam": {
+      "notes": "f348aa1f"
+    },
+    "ee-valimised": {
+      "notes": "5d9d5a2b"
+    },
+    "ee-zone": {
+      "notes": "d8e408d6"
+    }
+  }
+}

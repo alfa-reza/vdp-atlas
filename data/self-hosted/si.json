@@ -33,10 +33,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovenian security company in Maribor. Its security.txt invites reports of security issues by email, promises public acknowledgement of valid contributions, and states there is no bug bounty. Reporting contact only via security.txt; no testing authorization is stated.",
-      "id": "Perusahaan keamanan Slovenia di Maribor. security.txt-nya mengundang laporan masalah keamanan lewat email, menjanjikan pengakuan publik atas kontribusi yang valid, dan menyatakan tidak ada bug bounty. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovenian security company in Maribor. Its security.txt invites reports of security issues by email, promises public acknowledgement of valid contributions, and states there is no bug bounty. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
     "id": "si-adria-media",
@@ -73,10 +70,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Group security contact for Adria Media brands such as Metropolitan, published in security.txt; reporting channel only, no testing permission is stated.",
-      "id": "Kontak keamanan grup untuk merek Adria Media seperti Metropolitan, diterbitkan di security.txt; hanya kanal pelaporan, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Group security contact for Adria Media brands such as Metropolitan, published in security.txt; reporting channel only, no testing permission is stated."
   },
   {
     "id": "si-aero-print",
@@ -112,10 +106,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Printing company in Ljubljana, Slovenia. Reporting contact only via security.txt; no testing authorization is stated.",
-      "id": "Perusahaan percetakan di Ljubljana, Slovenia. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Printing company in Ljubljana, Slovenia. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
     "id": "si-alter",
@@ -151,10 +142,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovenian online forum community. Reporting contact only via security.txt; no testing authorization is stated.",
-      "id": "Komunitas forum daring Slovenia. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovenian online forum community. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
     "id": "si-bankart",
@@ -188,15 +176,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "All security testing must be communicated to the security team in advance and approved in writing (responsible-disclosure@bankart.si); only passive or accidental discoveries may be reported without prior notice",
-      "id": "Semua pengujian keamanan harus dikomunikasikan kepada tim keamanan terlebih dahulu dan disetujui secara tertulis (responsible-disclosure@bankart.si); hanya temuan pasif atau tidak sengaja yang boleh dilaporkan tanpa pemberitahuan awal"
+      "description": "All security testing must be communicated to the security team in advance and approved in writing (responsible-disclosure@bankart.si); only passive or accidental discoveries may be reported without prior notice"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security Researcher Wall of Fame (confirm; policy principles contradict commitment); ⚠️ written authorization required before any testing (email first; incidental findings may be reported directly); response ≤5 workdays",
-      "id": "Security Researcher Wall of Fame (konfirmasi; prinsip kebijakan bertentangan dengan komitmen); ⚠️ otorisasi tertulis wajib sebelum pengujian apa pun (email dulu; temuan insidental boleh dilaporkan langsung); respons ≤5 hari kerja"
-    }
+    "notes": "Security Researcher Wall of Fame (confirm; policy principles contradict commitment); ⚠️ written authorization required before any testing (email first; incidental findings may be reported directly); response ≤5 workdays"
   },
   {
     "id": "si-data",
@@ -231,10 +215,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovenian business services company publishing a security.txt with a named staff contact. Reporting contact only; no testing permission is stated.",
-      "id": "Perusahaan jasa bisnis Slovenia yang menerbitkan security.txt dengan kontak staf bernama. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovenian business services company publishing a security.txt with a named staff contact. Reporting contact only; no testing permission is stated."
   },
   {
     "id": "si-loterija-slovenije",
@@ -270,10 +251,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Loterija Slovenije, with a PGP key; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Loterija Slovenije, dengan kunci PGP; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Loterija Slovenije, with a PGP key; no testing authorization is stated."
   },
   {
     "id": "si-podjetniski-sklad",
@@ -308,10 +286,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing permission is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing permission is stated."
   },
   {
     "id": "si-primorske-novice",
@@ -347,10 +322,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing permission is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing permission is stated."
   },
   {
     "id": "si-rechazo",
@@ -386,10 +358,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy for rechazo.si with explicit safe harbour for good faith research within its rules; credit in a thank-you list and a reference letter on request, no cash rewards.",
-      "id": "Policy vulnerability disclosure untuk rechazo.si dengan safe harbour eksplisit bagi riset good faith sesuai aturannya; kredit di daftar terima kasih dan surat referensi atas permintaan, tanpa imbalan tunai."
-    }
+    "notes": "Vulnerability disclosure policy for rechazo.si with explicit safe harbour for good faith research within its rules; credit in a thank-you list and a reference letter on request, no cash rewards."
   },
   {
     "id": "si-register-si",
@@ -425,10 +394,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy of the .si registry stating what can be tested and promising no legal consequences for research following its rules; no rewards and no hall of fame.",
-      "id": "Policy responsible disclosure registry .si yang menyatakan apa yang boleh diuji dan menjanjikan tanpa konsekuensi hukum bagi riset yang mengikuti aturannya; tanpa imbalan dan tanpa hall of fame."
-    }
+    "notes": "Responsible disclosure policy of the .si registry stating what can be tested and promising no legal consequences for research following its rules; no rewards and no hall of fame."
   },
   {
     "id": "si-si-cert",
@@ -464,10 +430,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CSIRT of Slovenia and the statutory coordinator for coordinated vulnerability disclosure under the Information Security Act (ZInfV-1). Vulnerabilities are reported by email to cert@cert.si; SI-CERT acts as a trusted intermediary and keeps the reporter anonymous.",
-      "id": "CSIRT nasional Slovenia sekaligus koordinator resmi pengungkapan kerentanan secara terkoordinasi menurut Undang-Undang Keamanan Informasi (ZinfV-1). Kerentanan dilaporkan lewat email ke cert@cert.si; SI-CERT bertindak sebagai perantara tepercaya dan menjaga anonimitas pelapor."
-    },
+    "notes": "National CSIRT of Slovenia and the statutory coordinator for coordinated vulnerability disclosure under the Information Security Act (ZInfV-1). Vulnerabilities are reported by email to cert@cert.si; SI-CERT acts as a trusted intermediary and keeps the reporter anonymous.",
     "program_type": "passive"
   },
   {
@@ -504,9 +467,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting contact via security.txt for the Slovenian legal portal Tax-Fin-Lex; no testing permission stated.",
-      "id": "Kontak pelaporan keamanan pasif melalui security.txt untuk portal hukum Slovenia Tax-Fin-Lex; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting contact via security.txt for the Slovenian legal portal Tax-Fin-Lex; no testing permission stated."
   }
 ]

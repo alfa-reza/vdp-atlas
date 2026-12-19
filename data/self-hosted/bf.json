@@ -31,9 +31,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; CSIRT/SOC operational since Apr 2025; incident emails from AFRINIC records, verify on official site; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT/SOC operasional sejak Apr 2025; email insiden dari catatan AFRINIC, verifikasi di situs resmi; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; CSIRT/SOC operational since Apr 2025; incident emails from AFRINIC records, verify on official site; passive-findings channel"
   }
 ]

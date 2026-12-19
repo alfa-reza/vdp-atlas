@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; university-network CSIRT for member institutions; coordination referral only, with asset-owner permission",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; CSIRT jaringan universitas untuk institusi anggota; hanya rujukan koordinasi, dengan izin pemilik aset"
-    }
+    "notes": "no recognition promised; passive-findings channel; university-network CSIRT for member institutions; coordination referral only, with asset-owner permission"
   },
   {
     "id": "ec-cert-radical",
@@ -70,10 +67,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ecuadorian cybersecurity company headquartered in Quito. CERT Radical publishes an RFC 2350 policy, a PGP key and a public incident report form. Its community is described as commercial, public and private institutions, government agencies, critical infrastructure and SMEs, nationally and internationally. No testing authorization or reward is stated.",
-      "id": "Perusahaan keamanan siber Ekuador yang berkantor pusat di Quito. CERT Radical menerbitkan kebijakan RFC 2350, kunci PGP, dan formulir pelaporan insiden yang terbuka untuk publik. Komunitasnya disebut mencakup lembaga komersial, publik dan swasta, instansi pemerintah, infrastruktur kritis, dan UKM, baik nasional maupun internasional. Tidak ada pernyataan otorisasi pengujian atau hadiah."
-    },
+    "notes": "Ecuadorian cybersecurity company headquartered in Quito. CERT Radical publishes an RFC 2350 policy, a PGP key and a public incident report form. Its community is described as commercial, public and private institutions, government agencies, critical infrastructure and SMEs, nationally and internationally. No testing authorization or reward is stated.",
     "program_type": "passive"
   },
   {
@@ -109,10 +103,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; incidente@ecucert.gob.ec; cybersecurity guidelines require explicit consent for testing; permission-first absolute",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; incidente@ecucert.gob.ec; pedoman siber mensyaratkan persetujuan eksplisit; permission-first mutlak"
-    }
+    "notes": "no recognition promised; passive-findings channel; incidente@ecucert.gob.ec; cybersecurity guidelines require explicit consent for testing; permission-first absolute"
   },
   {
     "id": "ec-miboleto-ec",
@@ -146,10 +137,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; narrow conditional protection; permission-first; digital security guidelines require explicit consent for testing",
-      "id": "tanpa pengakuan dijanjikan; perlindungan bersyarat sempit; permission-first; pedoman keamanan digital mensyaratkan persetujuan eksplisit untuk pengujian"
-    }
+    "notes": "no recognition promised; narrow conditional protection; permission-first; digital security guidelines require explicit consent for testing"
   },
   {
     "id": "ec-prendy",
@@ -176,10 +164,7 @@
       "none"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No rewards or hall of fame; reports are read, answered, fixed and thanked.",
-      "id": "Tidak ada hadiah atau hall of fame; laporan dibaca, dijawab, diperbaiki, dan diberi ucapan terima kasih."
-    },
+    "reward_details": "No rewards or hall of fame; reports are read, answered, fixed and thanked.",
     "languages": [
       "ES",
       "EN"
@@ -187,10 +172,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Ecuadorian online fashion retailer operated by VENDLY S.A.S. Publishes a responsible disclosure program (scope: prendy.ec and subdomains, public /api/* endpoints, mobile apps) and an RFC 9116 security.txt. Contact is security@prendy.ec. No rewards or hall of fame, but an explicit no-legal-action commitment for researchers who follow the rules.",
-      "id": "Pengecer mode daring Ekuador yang dioperasikan VENDLY S.A.S. Menerbitkan program pengungkapan bertanggung jawab (lingkup: prendy.ec dan subdomainnya, endpoint publik /api/*, aplikasi seluler) serta security.txt RFC 9116. Kontaknya security@prendy.ec. Tidak ada hadiah atau hall of fame, tetapi ada komitmen tegas untuk tidak menempuh jalur hukum bagi peneliti yang mengikuti aturan."
-    },
+    "notes": "Ecuadorian online fashion retailer operated by VENDLY S.A.S. Publishes a responsible disclosure program (scope: prendy.ec and subdomains, public /api/* endpoints, mobile apps) and an RFC 9116 security.txt. Contact is security@prendy.ec. No rewards or hall of fame, but an explicit no-legal-action commitment for researchers who follow the rules.",
     "program_type": "active"
   },
   {
@@ -225,10 +207,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ digital security guidelines require explicit consent; ask first",
-      "id": "⚠️ Pedoman keamanan digital mewajibkan persetujuan tegas; tanya dulu"
-    }
+    "notes": "⚠️ digital security guidelines require explicit consent; ask first"
   },
   {
     "id": "ec-utpl",
@@ -262,9 +241,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UTPL CSIRT vulnerability disclosure page requiring prior authorization for active testing.",
-      "id": "Halaman pengungkapan kerentanan CSIRT UTPL yang memerlukan otorisasi sebelumnya untuk pengujian aktif."
-    }
+    "notes": "UTPL CSIRT vulnerability disclosure page requiring prior authorization for active testing."
   }
 ]

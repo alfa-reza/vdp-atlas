@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ExpressCredit Namibia publishes the same responsible vulnerability disclosure policy as its Botswana sister company, with intake at security@expresscredit.com.na and a matching security.txt. Reports are acknowledged, no monetary rewards are offered, and no safe harbour is stated.",
-      "id": "ExpressCredit Namibia menerbitkan kebijakan pengungkapan kerentanan yang sama dengan perusahaan saudaranya di Botswana, dengan kanal security@expresscredit.com.na dan security.txt yang sesuai. Laporan diakui, tidak ada hadiah uang, dan tidak ada pernyataan safe harbour."
-    },
+    "notes": "ExpressCredit Namibia publishes the same responsible vulnerability disclosure policy as its Botswana sister company, with intake at security@expresscredit.com.na and a matching security.txt. Reports are acknowledged, no monetary rewards are offered, and no safe harbour is stated.",
     "program_type": "passive"
   },
   {
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. official Vulnerability Coordination and Disclosure Policy (effective 12 Sep 2025): NAM-CSIRT acts as a CVE Numbering Authority, accepts reports from researchers/users/organisations, ack ≤5 workdays, coordinates remediation, publishes advisories with CVE IDs after patch (~120 days); product/vendor coordination, not permission to test government sites",
-      "id": "Terbuka untuk peneliti internasional. kredit CVE sebagai CNA (kebijakan disclosure efektif 12 Sep 2025, CNA terdaftar MITRE); kebijakan CVD formal (ack ≤5 hari kerja, disclosure terkoordinasi ±120 hari); koordinasi produk/vendor, bukan izin menguji situs pemerintah"
-    }
+    "notes": "Open to international researchers. official Vulnerability Coordination and Disclosure Policy (effective 12 Sep 2025): NAM-CSIRT acts as a CVE Numbering Authority, accepts reports from researchers/users/organisations, ack ≤5 workdays, coordinates remediation, publishes advisories with CVE IDs after patch (~120 days); product/vendor coordination, not permission to test government sites"
   },
   {
     "id": "na-technology-warehouse",
@@ -105,10 +99,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Namibian hosting and cloud provider Technology Warehouse publishes a vulnerability disclosure policy covering *.tw.na and *.twna.dev, with an explicit safe harbour and a 90-day remediation target. No dedicated security email is published; the company contact page lists support@tw.na and abuse@tw.na. No monetary rewards are offered.",
-      "id": "Penyedia hosting dan cloud Namibia Technology Warehouse menerbitkan kebijakan pengungkapan kerentanan untuk *.tw.na dan *.twna.dev, dengan safe harbour eksplisit dan target perbaikan 90 hari. Tidak ada email keamanan khusus; halaman kontak perusahaan mencantumkan support@tw.na dan abuse@tw.na. Tidak ada hadiah uang."
-    },
+    "notes": "Namibian hosting and cloud provider Technology Warehouse publishes a vulnerability disclosure policy covering *.tw.na and *.twna.dev, with an explicit safe harbour and a 90-day remediation target. No dedicated security email is published; the company contact page lists support@tw.na and abuse@tw.na. No monetary rewards are offered.",
     "program_type": "active"
   }
 ]

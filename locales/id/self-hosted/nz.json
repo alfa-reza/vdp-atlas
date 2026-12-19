@@ -1,0 +1,175 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "NZ"
+  },
+  "entries": {
+    "nz-2degrees": {
+      "notes": "Kebijakan pengungkapan kerentanan terkoordinasi 2degrees, mengacu pada pedoman NZITF. Laporan dikirim ke sec.notify@2degrees.nz dan domain ini menerbitkan security.txt sesuai RFC 9116 beserta kunci PGP. Kebijakan ini menjanjikan tidak akan menuntut atau melaporkan peneliti ke penegak hukum bila laporan dibuat dengan iktikad baik dan diberi waktu wajar sebelum pengungkapan. Pengakuan diberikan dengan mencantumkan nama di halaman kebijakan; tidak ada imbalan uang."
+    },
+    "nz-air-new-zealand": {
+      "notes": "Maskapai; ruang lingkup domain airnewzealand.* serta properti Airpoints/Grabaseat; target konfirmasi 3 hari kerja; PGP atas permintaan. Tidak ada batas peserta atau aturan AI."
+    },
+    "nz-asb-bank": {
+      "notes": "Program pengungkapan yang bertanggung jawab dari ASB Bank. Laporan dikirim lewat email ke vulnerability@asb.co.nz; peneliti boleh melapor secara anonim atau memakai nama samaran. Kunci PGP tersedia untuk email terenkripsi. ASB menyatakan tidak memberi kompensasi kepada pelapor, dan halaman ini tidak memuat jaminan perlindungan hukum, meskipun disebutkan bahwa riset keamanan atas produk dan layanan mereka didorong."
+    },
+    "nz-bay-of-plenty-regional-council": {
+      "notes": "security.txt dibaca langsung di domain resmi; kontak keamanan security@boprc.govt.nz plus kontak telepon, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file; kanal temuan pasif"
+    },
+    "nz-ciso360ai": {
+      "notes": "Penyedia alterSec Limited (terdaftar NZBN) beroperasi sebagai CISO360AI; kebijakan mengizinkan riset beritikad baik pada ciso360.ai dan ciso360.net menurut hukum Selandia Baru."
+    },
+    "nz-fenko": {
+      "notes": "Kebijakan pengungkapan kerentanan yang mencakup fenko.nz, riskyplugins.com, dan produk Fenko; tanpa bug bounty berbayar, kredit atas permintaan. Laporan dienkripsi dengan kunci age atau SSH, bukan PGP."
+    },
+    "nz-fisher-paykel": {
+      "notes": "security.txt memuat alamat email keamanan informasi dan kunci OpenPGP. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour."
+    },
+    "nz-gcsb-new-zealand-intelligence-community": {
+      "notes": "Pedoman Pengungkapan Bertanggung Jawab untuk situs NZIC termasuk gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz dan protectivesecurity.govt.nz. Laporan dalam bahasa Inggris melalui email; konfirmasi dalam tujuh hari. Layanan pihak ketiga dan instansi lain di luar cakupan."
+    },
+    "nz-geekzone": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nz-genesis-energy": {
+      "notes": "security.txt hanya memuat email kontak keamanan; tidak ada kebijakan, cakupan, atau informasi hadiah."
+    },
+    "nz-heartland-bank": {
+      "notes": "security.txt mencantumkan email dan telepon keamanan. Halaman online-security yang ditautkan menjelaskan cara melaporkan aktivitas mencurigakan, bukan program pengujian; tidak ada cakupan atau safe harbour."
+    },
+    "nz-iso-mate": {
+      "notes": "Security hall of fame dengan safe harbor untuk riset good-faith yang diizinkan dan kemungkinan hadiah retroaktif diskresioner.",
+      "reward_details": "Tidak ada bounty berbayar yang dijamin; hadiah retroaktif diskresioner dapat diberikan seiring pertumbuhan perusahaan."
+    },
+    "nz-kiwibank": {
+      "notes": "Program pengungkapan yang bertanggung jawab dari Kiwibank, mencakup kiwibank.co.nz dan aplikasi seluler Kiwibank. Laporan dikirim melalui formulir online yang ditautkan dari halaman kebijakan. Kiwibank berjanji mengonfirmasi laporan dalam 10 hari kerja, tidak menawarkan bug bounty atau insentif finansial, dan halaman ini tidak memuat pernyataan perlindungan hukum."
+    },
+    "nz-loans-cashconverters-co-nz": {
+      "notes": "Cabang pinjaman Cash Converters di Selandia Baru dengan kebijakan keamanan."
+    },
+    "nz-ministry-of-education": {
+      "notes": "Standar pengungkapan yang bertanggung jawab Kementerian Pendidikan: lapor ke security.reports@education.govt.nz. security.txt menyatakan tidak ada bug bounty dan tidak ada imbalan uang; kontributor dapat diakui di hall of fame atau lewat surat pengakuan."
+    },
+    "nz-ministry-of-health": {
+      "notes": "security.txt Kementerian Kesehatan mengarahkan laporan ke vulnerability-disclosures@health.govt.nz dan merujuk panduan pengungkapan yang bertanggung jawab. Halaman panduan menolak akses otomatis (HTTP 403), sehingga isinya tidak dapat dibaca."
+    },
+    "nz-moviexchange": {
+      "notes": "Perusahaan perangkat lunak bioskop asal Selandia Baru di bawah Vista Group dengan kebijakan pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "nz-msd-govt-nz": {
+      "notes": "Kementerian Pembangunan Sosial Selandia Baru. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)."
+    },
+    "nz-new-zealand-ncsc-nz": {
+      "notes": "perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya"
+    },
+    "nz-nz-registry": {
+      "notes": "Operator registri kode negara .nz dengan kebijakan pengungkapan kerentanan yang dipublikasikan."
+    },
+    "nz-nzitf": {
+      "notes": "Layanan pengungkapan terkoordinasi NZITF (New Zealand Internet Task Force). Laporan kerentanan diterima lewat email di disclosure@nzitf.org.nz (tersedia kunci PGP) dan menjadi jalur koordinasi untuk meneruskannya ke organisasi yang terdampak. Ini kanal koordinasi industri, bukan CERT atau tim respons insiden, dan tidak memberikan perlindungan hukum dengan sendirinya."
+    },
+    "nz-pushpay": {
+      "notes": "security.txt memberikan email keamanan dan menyatakan bahwa Pushpay tidak membayar bug bounty."
+    },
+    "nz-reserve-bank-of-new-zealand": {
+      "notes": "Pedoman pengungkapan yang bertanggung jawab dari Reserve Bank of New Zealand. Cakupannya rbnz.govt.nz, bankdashboard.rbnz.govt.nz, dan cofr.govt.nz. Laporan dikirim lewat email ke info@rbnz.govt.nz; halaman ini menjanjikan konfirmasi awal dalam tujuh hari dan menyatakan tidak akan ada tindakan hukum bila pedoman diikuti. Pengakuan dapat berupa surat penghargaan; tidak ada imbalan uang."
+    },
+    "nz-sky-tv": {
+      "notes": "Penyiar televisi berbayar Selandia Baru dengan panduan pengungkapan kerentanan di situs bantuan pelanggan."
+    },
+    "nz-trade-me": {
+      "notes": "security.txt hanya memuat kontak keamanan dan kunci PGP; tidak ada kebijakan pengungkapan atau ketentuan program yang dipublikasikan."
+    },
+    "nz-university-of-canterbury": {
+      "notes": "Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live"
+    },
+    "nz-vend": {
+      "notes": "Kebijakan Pengungkapan Bertanggung Jawab mencakup *.vend.com, *.finn.no, *.dba.dk, *.bilbasen.dk, *.blocket.se, *.tori.fi dan *.oikotie.fi. Tidak ada uang atau swag; pengakuan di Security Hall of Fame."
+    }
+  },
+  "_hashes": {
+    "nz-2degrees": {
+      "notes": "9872e8f9"
+    },
+    "nz-air-new-zealand": {
+      "notes": "a61c401f"
+    },
+    "nz-asb-bank": {
+      "notes": "7f956099"
+    },
+    "nz-bay-of-plenty-regional-council": {
+      "notes": "c31575ec"
+    },
+    "nz-ciso360ai": {
+      "notes": "0aaed14a"
+    },
+    "nz-fenko": {
+      "notes": "0e8812c2"
+    },
+    "nz-fisher-paykel": {
+      "notes": "8afc172c"
+    },
+    "nz-gcsb-new-zealand-intelligence-community": {
+      "notes": "55f24ade"
+    },
+    "nz-geekzone": {
+      "notes": "976a4329"
+    },
+    "nz-genesis-energy": {
+      "notes": "51a60e42"
+    },
+    "nz-heartland-bank": {
+      "notes": "fb162bcf"
+    },
+    "nz-iso-mate": {
+      "notes": "87a98311",
+      "reward_details": "7b9c03af"
+    },
+    "nz-kiwibank": {
+      "notes": "9efc6451"
+    },
+    "nz-loans-cashconverters-co-nz": {
+      "notes": "34c7b84a"
+    },
+    "nz-ministry-of-education": {
+      "notes": "1f7ee1f6"
+    },
+    "nz-ministry-of-health": {
+      "notes": "daf330f1"
+    },
+    "nz-moviexchange": {
+      "notes": "24c78a73"
+    },
+    "nz-msd-govt-nz": {
+      "notes": "8700e931"
+    },
+    "nz-new-zealand-ncsc-nz": {
+      "notes": "c0027795"
+    },
+    "nz-nz-registry": {
+      "notes": "68cfa270"
+    },
+    "nz-nzitf": {
+      "notes": "35c76110"
+    },
+    "nz-pushpay": {
+      "notes": "dd145664"
+    },
+    "nz-reserve-bank-of-new-zealand": {
+      "notes": "93bf6353"
+    },
+    "nz-sky-tv": {
+      "notes": "95c78ae1"
+    },
+    "nz-trade-me": {
+      "notes": "ff489046"
+    },
+    "nz-university-of-canterbury": {
+      "notes": "638f637d"
+    },
+    "nz-vend": {
+      "notes": "da098d71"
+    }
+  }
+}

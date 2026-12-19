@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CG"
+  },
+  "entries": {
+    "cg-anssi-congo": {
+      "notes": "Otoritas keamanan siber nasional Republik Kongo. Halaman kontak resminya menerima laporan insiden keamanan siber melalui email atau telepon; tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan."
+    },
+    "cg-minist-re-du-d-veloppement-durable-security-txt-republic-of-congo": {
+      "notes": "tanpa pengakuan yang dijanjikan; kontak lokal, tanpa kebijakan; kanal temuan pasif"
+    },
+    "cg-pssn-congo-vulnerability-reporting": {
+      "notes": "PSSN (Plateforme de Sensibilisation sur la Sécurité Numérique) is the national awareness/reporting platform; its footer names CIRAS (Centre d'Informatique et de Recherche de l'Armée et de la Sécurité, ciras.cg). The digital ministry describes a national SOC and CERT (numerique.gouv.cg), and ANSSI Congo (anssi.cg) is the national cybersecurity authority. The vulnerability form asks for reporter identity/contact and details, and promises confidentiality of identity and report. No scope, SLA, safe harbor or reward is published."
+    }
+  },
+  "_hashes": {
+    "cg-anssi-congo": {
+      "notes": "517a9ff1"
+    },
+    "cg-minist-re-du-d-veloppement-durable-security-txt-republic-of-congo": {
+      "notes": "d08011fd"
+    },
+    "cg-pssn-congo-vulnerability-reporting": {
+      "notes": "5c0cd567"
+    }
+  }
+}

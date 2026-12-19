@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "GE"
+  },
+  "entries": {
+    "ge-bitsec": {
+      "notes": "pengakuan + kabar perbaikan dijanjikan; info@bitsec.ge, subjek \"Security report\"; tanpa akses data orang lain, tanpa DoS/social engineering; perusahaan keamanan niche Tbilisi, kompetisi sangat rendah"
+    },
+    "ge-cert-dga": {
+      "notes": "tanpa pengakuan yang dijanjikan; cert@dga.gov.ge; CERT Digital Governance Agency yang mencakup situs pemerintah; kanal temuan pasif"
+    },
+    "ge-cert-ge": {
+      "notes": "CERT dari Asosiasi Jaringan Riset dan Pendidikan Georgia (GRENA), didirikan pada 2007. Tim ini memberikan konsultasi penanganan insiden dan menerima laporan di cert@cert.ge atau melalui formulir pelaporan insiden."
+    },
+    "ge-foxlab-responsible-disclosure": {
+      "notes": "Cakupan foxlab.ge dan subdomain; sistem klien di luar cakupan. Kredit diberikan dengan izin; tidak ada bounty berbayar saat ini."
+    },
+    "ge-prosecutor-general-office-securitytxt": {
+      "notes": "security.txt mencantumkan penyedia layanan Proservice sebagai kontak dan tidak menerbitkan kebijakan atau cakupan."
+    },
+    "ge-tbc-insurance": {
+      "notes": "TBC Insurance menerbitkan kebijakan pengungkapan bertanggung jawab untuk *.tbcinsurance.ge. Laporan dikirim ke websecurity@tbcinsurance.ge; perusahaan memberikan pengakuan Hall of Fame tetapi tidak ada hadiah uang."
+    }
+  },
+  "_hashes": {
+    "ge-bitsec": {
+      "notes": "991a925f"
+    },
+    "ge-cert-dga": {
+      "notes": "ae4810d7"
+    },
+    "ge-cert-ge": {
+      "notes": "74e427c3"
+    },
+    "ge-foxlab-responsible-disclosure": {
+      "notes": "f84e9df0"
+    },
+    "ge-prosecutor-general-office-securitytxt": {
+      "notes": "15e06e84"
+    },
+    "ge-tbc-insurance": {
+      "notes": "26d42366"
+    }
+  }
+}

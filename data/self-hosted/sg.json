@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Singapore electronics group headquartered in Singapore with a Kyla Connect vulnerability disclosure page.",
-      "id": "Grup elektronik Singapura yang berkantor pusat di Singapura dengan halaman pengungkapan kerentanan Kyla Connect."
-    }
+    "notes": "Singapore electronics group headquartered in Singapore with a Kyla Connect vulnerability disclosure page."
   },
   {
     "id": "sg-changi-airport-group",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation; no response guarantee; passive reporting channel only.",
-      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi; tanpa jaminan respons; hanya kanal pelaporan pasif."
-    }
+    "notes": "⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation; no response guarantee; passive reporting channel only."
   },
   {
     "id": "sg-csa-singcert-responsible-vulnerability-disclosure",
@@ -100,13 +94,9 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Report to the system owner first; SingCERT coordinates only when the owner cannot be reached. Obtain the owner's permission before testing where possible.",
-      "id": "Laporkan lebih dulu ke pemilik sistem; SingCERT hanya berkoordinasi bila pemilik tidak dapat dihubungi. Bila memungkinkan, minta izin pemilik sebelum melakukan pengujian."
+      "description": "Report to the system owner first; SingCERT coordinates only when the owner cannot be reached. Obtain the owner's permission before testing where possible."
     },
-    "notes": {
-      "en": "National CSIRT coordination channel for Singapore. SingCERT acknowledges reports within 5 business days and may assign a CVE ID. The policy offers no reward and states it confers no protection from legal liability.",
-      "id": "Kanal koordinasi CSIRT nasional Singapura. SingCERT mengonfirmasi laporan dalam 5 hari kerja dan dapat memberikan ID CVE. Kebijakan ini tidak memberi imbalan dan menyatakan tidak memberikan perlindungan dari tanggung jawab hukum."
-    },
+    "notes": "National CSIRT coordination channel for Singapore. SingCERT acknowledges reports within 5 business days and may assign a CVE ID. The policy offers no reward and states it confers no protection from legal liability.",
     "featured_beginner": false,
     "country_code": "SG",
     "pgp_key_url": null,
@@ -149,10 +139,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "DBS is a Singapore-based bank that operates a dedicated vulnerability disclosure programme.",
-      "id": "DBS adalah bank yang berbasis di Singapura dan menjalankan program pengungkapan kerentanan khusus."
-    }
+    "notes": "DBS is a Singapore-based bank that operates a dedicated vulnerability disclosure programme."
   },
   {
     "id": "sg-getblock",
@@ -187,10 +174,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "sg-ghost",
@@ -224,10 +208,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open source security policy with credit for security commits.",
-      "id": "Kebijakan keamanan sumber terbuka dengan kredit untuk commit keamanan."
-    }
+    "notes": "Open source security policy with credit for security commits."
   },
   {
     "id": "sg-imda-csvr",
@@ -261,10 +242,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "IMDA coordinates vulnerability reports concerning public-facing applications and networks of Singapore telecommunication, broadcast, print and postal service providers. Reports go by email to ISG_CERT@imda.gov.sg with the subject prefix [CSVR], optionally PGP-encrypted with the key on the page. IMDA states it does not provide protection or immunity from civil or criminal liability.",
-      "id": "IMDA mengoordinasikan laporan kerentanan pada aplikasi dan jaringan publik milik penyedia layanan telekomunikasi, penyiaran, media cetak dan pos di Singapura. Laporan dikirim via email ke ISG_CERT@imda.gov.sg dengan awalan subjek [CSVR], opsional terenkripsi PGP dengan kunci di halaman. IMDA menyatakan tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata atau pidana."
-    }
+    "notes": "IMDA coordinates vulnerability reports concerning public-facing applications and networks of Singapore telecommunication, broadcast, print and postal service providers. Reports go by email to ISG_CERT@imda.gov.sg with the subject prefix [CSVR], optionally PGP-encrypted with the key on the page. IMDA states it does not provide protection or immunity from civil or criminal liability."
   },
   {
     "id": "sg-m1-vulnerability-disclosure-policy",
@@ -290,10 +268,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Self-hosted disclosure form on M1's site. The policy explicitly does not authorise any action that may contravene applicable laws, and it offers no reward or recognition.",
-      "id": "Formulir pengungkapan yang dihosting sendiri di situs M1. Kebijakan secara tegas tidak mengizinkan tindakan yang melanggar hukum yang berlaku, dan tidak menawarkan imbalan maupun pengakuan."
-    },
+    "notes": "Self-hosted disclosure form on M1's site. The policy explicitly does not authorise any action that may contravene applicable laws, and it offers no reward or recognition.",
     "featured_beginner": false,
     "country_code": "SG",
     "pgp_key_url": null,
@@ -335,10 +310,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Report Vulnerability page of MPA's OCEANS-X maritime data service. It thanks researchers for responsible disclosure and asks that vulnerabilities be emailed to OCEANS-X@mpa.gov.sg. No scope, reward or safe-harbor terms are stated.",
-      "id": "Halaman Report Vulnerability layanan data maritim OCEANS-X milik MPA. Halaman berterima kasih atas pengungkapan bertanggung jawab dan meminta kerentanan dikirim via email ke OCEANS-X@mpa.gov.sg. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
-    }
+    "notes": "Report Vulnerability page of MPA's OCEANS-X maritime data service. It thanks researchers for responsible disclosure and asks that vulnerabilities be emailed to OCEANS-X@mpa.gov.sg. No scope, reward or safe-harbor terms are stated."
   },
   {
     "id": "sg-ntuc-enterprise",
@@ -372,10 +344,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Testing prohibited; passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice.",
-      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice."
-    }
+    "notes": "⚠️ Testing prohibited; passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice."
   },
   {
     "id": "sg-ocbc-vulnerability-disclosure-policy",
@@ -401,10 +370,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Open to the public through a form. Reports are made without expectation of reward, and OCBC assigns ownership of the report. The form is hosted on a YesWeHack-powered VDP portal on OCBC's own domain.",
-      "id": "Terbuka untuk publik melalui formulir. Laporan dikirim tanpa mengharapkan imbalan, dan OCBC memperoleh hak atas laporan tersebut. Formulir dihosting di portal VDP bertenaga YesWeHack pada domain milik OCBC sendiri."
-    },
+    "notes": "Open to the public through a form. Reports are made without expectation of reward, and OCBC assigns ownership of the report. The form is hosted on a YesWeHack-powered VDP portal on OCBC's own domain.",
     "featured_beginner": false,
     "country_code": "SG",
     "pgp_key_url": null,
@@ -447,10 +413,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy for systems operated by Opensource Pte Ltd, with credit offered and no paid bug bounty.",
-      "id": "Kebijakan pengungkapan kerentanan untuk sistem yang dioperasikan Opensource Pte Ltd, dengan kredit yang ditawarkan dan tanpa bug bounty berbayar."
-    }
+    "notes": "Vulnerability disclosure policy for systems operated by Opensource Pte Ltd, with credit offered and no paid bug bounty."
   },
   {
     "id": "sg-payboy",
@@ -484,10 +447,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Payboy is a Singapore HR software company with a security page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Payboy adalah perusahaan perangkat lunak HR asal Singapura dengan halaman keamanan; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
+    "notes": "Payboy is a Singapore HR software company with a security page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "sg-redstorm",
@@ -522,10 +482,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Indonesian cybersecurity company with a researcher program portal and bug bounty. Operator: Redstorm Information Security Pte. Ltd. (HQ Singapore, Jakarta operations). Program covers RedStorm own web platform; rewards P1 IDR 2,000,000 to P5 points per indexed program page (direct read pending bot-wall).",
-      "id": "Perusahaan keamanan siber asal Indonesia dengan portal program peneliti dan bug bounty. Penyelenggara: Redstorm Information Security Pte. Ltd. (HQ Singapura, operasi Jakarta). Program mencakup platform web RedStorm sendiri; imbalan P1 IDR 2.000.000 sampai P5 poin menurut halaman program terindeks (pembacaan langsung menunggu bot-wall)."
-    }
+    "notes": "Indonesian cybersecurity company with a researcher program portal and bug bounty. Operator: Redstorm Information Security Pte. Ltd. (HQ Singapore, Jakarta operations). Program covers RedStorm own web platform; rewards P1 IDR 2,000,000 to P5 points per indexed program page (direct read pending bot-wall)."
   },
   {
     "id": "sg-singapore-govtech-vdp",
@@ -559,10 +516,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Observe-and-report only: testing/exploiting is prohibited and no safe harbor is stated; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting.",
-      "id": "⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak."
-    }
+    "notes": "⚠️ Observe-and-report only: testing/exploiting is prohibited and no safe harbor is stated; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting."
   },
   {
     "id": "sg-trust-bank-vulnerability-disclosure-policy",
@@ -588,10 +542,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Digital bank VDP. Testing is limited to accounts and services you own, and the policy states Trust Bank provides no protection or immunity from civil or criminal liability and no reward.",
-      "id": "VDP bank digital. Pengujian terbatas pada akun dan layanan milik Anda sendiri, dan kebijakan menyatakan Trust Bank tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata maupun pidana serta tidak memberi imbalan."
-    },
+    "notes": "Digital bank VDP. Testing is limited to accounts and services you own, and the policy states Trust Bank provides no protection or immunity from civil or criminal liability and no reward.",
     "featured_beginner": false,
     "country_code": "SG",
     "pgp_key_url": null,
@@ -625,10 +576,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Group-wide VDP open to customers, researchers and partners. The policy prohibits exploitation and public disclosure and offers no reward. The report form runs on a YesWeHack-powered VDP portal on UOB's own domain.",
-      "id": "VDP tingkat grup yang terbuka bagi nasabah, peneliti, dan mitra. Kebijakan melarang eksploitasi dan pengungkapan publik serta tidak menawarkan imbalan. Formulir laporan berjalan di portal VDP bertenaga YesWeHack pada domain milik UOB sendiri."
-    },
+    "notes": "Group-wide VDP open to customers, researchers and partners. The policy prohibits exploitation and public disclosure and offers no reward. The report form runs on a YesWeHack-powered VDP portal on UOB's own domain.",
     "featured_beginner": false,
     "country_code": "SG",
     "pgp_key_url": null,
@@ -670,9 +618,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "automated scanners banned; own accounts only",
-      "id": "scanner otomatis dilarang; akun sendiri saja"
-    }
+    "notes": "automated scanners banned; own accounts only"
   }
 ]

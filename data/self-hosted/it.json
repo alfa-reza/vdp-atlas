@@ -35,10 +35,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "AgID security.txt lists the CERT-AgID contact info@cert-agid.gov.it for reporting; the file in evidence expired on 2026-07-11. This is a reporting channel only and does not authorize security testing.",
-      "id": "security.txt AgID mencantumkan kontak CERT-AgID info@cert-agid.gov.it untuk pelaporan; berkas dalam evidence kedaluwarsa pada 2026-07-11. Ini hanya kanal pelaporan dan tidak mengizinkan pengujian keamanan."
-    }
+    "notes": "AgID security.txt lists the CERT-AgID contact info@cert-agid.gov.it for reporting; the file in evidence expired on 2026-07-11. This is a reporting channel only and does not authorize security testing."
   },
   {
     "id": "it-aimag",
@@ -72,10 +69,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian multi-utility company. Its vulnerability disclosure policy invites reports on publicly accessible systems to cybersecurity@aimag.it under coordinated disclosure, states no legal action against ethical researchers who follow the policy, and states there is currently no bug bounty reward.",
-      "id": "Perusahaan multi-utilitas Italia. Policy vulnerability disclosure-nya mengundang laporan atas sistem yang dapat diakses publik ke cybersecurity@aimag.it dalam coordinated disclosure, menyatakan tidak ada tindakan hukum terhadap peneliti etis yang mengikuti policy, dan menyatakan saat ini tidak ada hadiah bug bounty."
-    }
+    "notes": "Italian multi-utility company. Its vulnerability disclosure policy invites reports on publicly accessible systems to cybersecurity@aimag.it under coordinated disclosure, states no legal action against ethical researchers who follow the policy, and states there is currently no bug bounty reward."
   },
   {
     "id": "it-aldolat",
@@ -111,10 +105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian personal site. Its signed security.txt lists aldolat@gmail.com with a PGP key, valid to 2030-12-31. Reporting channel only; no testing authorization is stated.",
-      "id": "Situs personal Italia. security.txt bertanda tangannya mencantumkan aldolat@gmail.com dengan kunci PGP, berlaku sampai 2030-12-31. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Italian personal site. Its signed security.txt lists aldolat@gmail.com with a PGP key, valid to 2030-12-31. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "it-arcigay",
@@ -149,10 +140,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian LGBTQIA+ association. Its security.txt lists fabrizio.sorbara@arcigay.it with a PGP key (expired 2025-12-31). Reporting channel only; no testing authorization is stated.",
-      "id": "Asosiasi LGBTQIA+ Italia. security.txt-nya mencantumkan fabrizio.sorbara@arcigay.it dengan kunci PGP (kedaluwarsa 2025-12-31). Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Italian LGBTQIA+ association. Its security.txt lists fabrizio.sorbara@arcigay.it with a PGP key (expired 2025-12-31). Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "it-arduino",
@@ -186,10 +174,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian open-source hardware company headquartered in Monza, Italy, with a security page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Perusahaan perangkat keras open source asal Italia yang berkantor pusat di Monza, Italia, dengan halaman keamanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
+    "notes": "Italian open-source hardware company headquartered in Monza, Italy, with a security page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "it-bed-and-breakfast",
@@ -225,10 +210,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian bed and breakfast booking portal. Its security.txt points only to its support ticket page. Reporting channel only; no testing authorization is stated.",
-      "id": "Portal pemesanan bed and breakfast Italia. security.txt-nya hanya menunjuk halaman tiket dukungannya. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Italian bed and breakfast booking portal. Its security.txt points only to its support ticket page. Reporting channel only; no testing authorization is stated."
   },
   {
     "category": "university",
@@ -251,10 +233,7 @@
       "EN"
     ],
     "name": "Bocconi University",
-    "notes": {
-      "en": "Bocconi publishes a three-page vulnerability disclosure PDF linked from its security.txt. It sets a 3-business-day response target, bans physical, social-engineering, DoS, brute-force and spam techniques, and states the university offers no legal protection against claims from third-party providers. No reward or safe harbor is offered. Scope is *.unibocconi.it and *.sdabocconi.it.",
-      "id": "Bocconi menerbitkan PDF pengungkapan kerentanan tiga halaman yang ditautkan dari security.txt. Isinya menetapkan target respons 3 hari kerja, melarang teknik fisik, social engineering, DoS, brute force, dan spam, serta menyatakan universitas tidak memberi perlindungan hukum terhadap klaim dari penyedia pihak ketiga. Tidak ada imbalan atau safe harbor. Cakupannya *.unibocconi.it dan *.sdabocconi.it."
-    },
+    "notes": "Bocconi publishes a three-page vulnerability disclosure PDF linked from its security.txt. It sets a 3-business-day response target, bans physical, social-engineering, DoS, brute-force and spam techniques, and states the university offers no legal protection against claims from third-party providers. No reward or safe harbor is offered. Scope is *.unibocconi.it and *.sdabocconi.it.",
     "official_url": "https://www.unibocconi.it/",
     "pgp_key_url": null,
     "policy_url": "https://unibocconi.it/security/vulnerability-disclosure",
@@ -307,10 +286,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian stock exchange operator in the Euronext group. Its security.txt lists Euronext group contacts security.incident@euronext.com and infosecdefensecsirt@euronext.com. Reporting channel only; no testing authorization is stated.",
-      "id": "Operator bursa Italia dalam grup Euronext. security.txt-nya mencantumkan kontak grup Euronext security.incident@euronext.com dan infosecdefensecsirt@euronext.com. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Italian stock exchange operator in the Euronext group. Its security.txt lists Euronext group contacts security.incident@euronext.com and infosecdefensecsirt@euronext.com. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "it-cert-rafvg",
@@ -345,10 +321,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional CERT of Friuli Venezia Giulia, active since 2005 and delivered with Insiel S.p.A. The official contact page gives cert-rafvg@regione.fvg.it and the site lists reactive services (alerts, incident handling), proactive services (technology watch, audits, intrusion detection) and security consulting. No testing rules or safe harbor are published.",
-      "id": "CERT regional Friuli Venezia Giulia, aktif sejak 2005 dan dijalankan bersama Insiel S.p.A. Halaman kontak resmi mencantumkan cert-rafvg@regione.fvg.it dan situs berisi layanan reaktif (peringatan, penanganan insiden), proaktif (pemantauan teknologi, audit, deteksi intrusi), serta konsultasi keamanan. Tidak ada aturan pengujian atau safe harbor."
-    }
+    "notes": "Regional CERT of Friuli Venezia Giulia, active since 2005 and delivered with Insiel S.p.A. The official contact page gives cert-rafvg@regione.fvg.it and the site lists reactive services (alerts, incident handling), proactive services (technology watch, audits, intrusion detection) and security consulting. No testing rules or safe harbor are published."
   },
   {
     "id": "it-cert-unibo-universit-di-bologna",
@@ -383,10 +356,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; campus CSIRT cert@unibo.it (named staff, PGP published); permission-first",
-      "id": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT kampus cert@unibo.it (staf bernama, PGP terbit); izin-dulu"
-    }
+    "notes": "no recognition promised; passive-findings channel; campus CSIRT cert@unibo.it (named staff, PGP published); permission-first"
   },
   {
     "id": "it-claypaky",
@@ -422,10 +392,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian professional lighting manufacturer. Its vulnerability disclosure policy supports coordinated disclosure, encourages responsible vulnerability testing, and asks for reports in English to security@claypaky.it, encrypted with its PGP key.",
-      "id": "Produsen pencahayaan profesional Italia. Policy vulnerability disclosure-nya mendukung coordinated disclosure, mendorong responsible vulnerability testing, dan meminta laporan dalam bahasa Inggris ke security@claypaky.it, terenkripsi dengan kunci PGP-nya."
-    }
+    "notes": "Italian professional lighting manufacturer. Its vulnerability disclosure policy supports coordinated disclosure, encourages responsible vulnerability testing, and asks for reports in English to security@claypaky.it, encrypted with its PGP key."
   },
   {
     "id": "it-clipperz",
@@ -459,10 +426,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian online password manager; the .is domain is a domain hack, not Iceland. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Pengelola kata sandi daring Italia; domain .is hanyalah hack domain, bukan Islandia."
-    }
+    "notes": "Italian online password manager; the .is domain is a domain hack, not Iceland. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "it-comune-di-torino",
@@ -497,10 +461,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The City of Turin's infrastructure and cybersecurity service within the IT systems division is responsible for protecting municipal digital infrastructure. The page publishes the office's email and phone (011 011 30501) plus the municipal assistance portal. It states no disclosure policy, testing rules or safe harbor.",
-      "id": "Layanan infrastruktur dan keamanan siber Kota Turin di divisi sistem informasi bertanggung jawab melindungi infrastruktur digital kota. Halaman mencantumkan email dan telepon kantor (011 011 30501) serta portal bantuan kota. Tidak ada kebijakan pengungkapan, aturan pengujian, atau safe harbor."
-    }
+    "notes": "The City of Turin's infrastructure and cybersecurity service within the IT systems division is responsible for protecting municipal digital infrastructure. The page publishes the office's email and phone (011 011 30501) plus the municipal assistance portal. It states no disclosure policy, testing rules or safe harbor."
   },
   {
     "id": "it-csi-piemonte",
@@ -534,10 +495,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Report to csirt@csi.it (PGP available). \"If you have followed the instructions above, we will not take any legal action against you concerning the report.\" Response within 10 business days; 90-day confidentiality; pseudonymous or anonymous reporting possible. Scope: projects directly developed or maintained by CSI Piemonte on AS2594. \"We do not offer bounties for valid submissions.\"",
-      "id": "Lapor ke csirt@csi.it (PGP tersedia). \"If you have followed the instructions above, we will not take any legal action against you concerning the report.\" Respons dalam 10 hari kerja; kerahasiaan 90 hari; pelaporan dengan nama samaran atau anonim dimungkinkan. Cakupan: proyek yang dikembangkan/dikelola langsung oleh CSI Piemonte di AS2594. \"We do not offer bounties for valid submissions.\""
-    }
+    "notes": "Report to csirt@csi.it (PGP available). \"If you have followed the instructions above, we will not take any legal action against you concerning the report.\" Response within 10 business days; 90-day confidentiality; pseudonymous or anonymous reporting possible. Scope: projects directly developed or maintained by CSI Piemonte on AS2594. \"We do not offer bounties for valid submissions.\""
   },
   {
     "id": "it-csirt-abruzzo",
@@ -571,10 +529,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; RFC 2350 dated Jun 2026 (freshest in Italy), supports local public administrations; csirt@regione.abruzzo.it; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; RFC 2350 bertanggal Jun 2026 (tersegar di Italia), mendukung administrasi publik lokal; csirt@regione.abruzzo.it; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; RFC 2350 dated Jun 2026 (freshest in Italy), supports local public administrations; csirt@regione.abruzzo.it; passive-findings channel"
   },
   {
     "id": "it-csirt-alto-adige",
@@ -610,10 +565,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional CSIRT of the Autonomous Province of Bolzano/Alto Adige, set up under provincial resolution n. 370 of 9 May and operated with Informatica Alto Adige. The RFC 2350 profile gives CSIRT-aa@siag.it as the relay mailbox (24/7 operations, monitored in working hours) and PGP fingerprint B60ED78199DAA36F52353550F982668E0536C704. It describes no testing rules or safe harbor.",
-      "id": "CSIRT regional Provinsi Otonom Bolzano/Alto Adige, dibentuk dengan resolusi provinsi n. 370 tanggal 9 Mei dan dioperasikan bersama Informatica Alto Adige. Profil RFC 2350 mencantumkan CSIRT-aa@siag.it sebagai kotak surat relay (operasi 24/7, dipantau pada jam kerja) dan fingerprint PGP B60ED78199DAA36F52353550F982668E0536C704. Tidak dijelaskan aturan pengujian atau safe harbor."
-    }
+    "notes": "Regional CSIRT of the Autonomous Province of Bolzano/Alto Adige, set up under provincial resolution n. 370 of 9 May and operated with Informatica Alto Adige. The RFC 2350 profile gives CSIRT-aa@siag.it as the relay mailbox (24/7 operations, monitored in working hours) and PGP fingerprint B60ED78199DAA36F52353550F982668E0536C704. It describes no testing rules or safe harbor."
   },
   {
     "id": "it-csirt-italia-acn",
@@ -647,10 +599,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. National CVD policy adopted by ACN (Oct 2026): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor stated; platform URL on csirt.gov.it needs live check; info@csirt.gov.it.",
-      "id": "Terbuka untuk peneliti internasional. Kebijakan CVD nasional yang diadopsi ACN (Okt 2026): laporkan kerentanan zero-day ke CSIRT Italia via platform khusus ACN (anonim atas permintaan); CSIRT mengoordinasikan mitigasi dengan vendor sebelum pengungkapan publik; tanpa safe harbor tertulis; URL platform di csirt.gov.it perlu cek langsung; info@csirt.gov.it."
-    }
+    "notes": "Open to international researchers. National CVD policy adopted by ACN (Oct 2026): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor stated; platform URL on csirt.gov.it needs live check; info@csirt.gov.it."
   },
   {
     "id": "it-csirt-provincia-autonoma-di-trento",
@@ -686,10 +635,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Provincial CSIRT of the Autonomous Province of Trento, funded under NRRP M1C1 investment 1.5 and delivered with Trentino Digitale. Its services (event and incident management, vulnerability management, situational awareness) are being extended to the whole Trentino public system. Contact for the ICT and digital transformation office: serv.ICT-TrasformazioneDigitale@provincia.tn.it (PEC serv.ICT-TrasformazioneDigitale@pec.provincia.tn.it). No testing rules or safe harbor are published.",
-      "id": "CSIRT provinsi Provinsi Otonom Trento, didanai melalui PNRR M1C1 investasi 1.5 dan dijalankan bersama Trentino Digitale. Layanannya (manajemen peristiwa dan insiden, manajemen kerentanan, kesadaran situasional) diperluas ke seluruh sistem publik Trentino. Kontak kantor ICT dan transformasi digital: serv.ICT-TrasformazioneDigitale@provincia.tn.it (PEC serv.ICT-TrasformazioneDigitale@pec.provincia.tn.it). Tidak ada aturan pengujian atau safe harbor."
-    }
+    "notes": "Provincial CSIRT of the Autonomous Province of Trento, funded under NRRP M1C1 investment 1.5 and delivered with Trentino Digitale. Its services (event and incident management, vulnerability management, situational awareness) are being extended to the whole Trentino public system. Contact for the ICT and digital transformation office: serv.ICT-TrasformazioneDigitale@provincia.tn.it (PEC serv.ICT-TrasformazioneDigitale@pec.provincia.tn.it). No testing rules or safe harbor are published."
   },
   {
     "id": "it-csirt-puglia",
@@ -723,10 +669,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; regional CSIRT for 200+ RUPAR local administrations, incl. vulnerability-assessment services; info@csirt.puglia.it; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT regional untuk 200+ administrasi lokal RUPAR, termasuk layanan penilaian kerentanan; info@csirt.puglia.it; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; regional CSIRT for 200+ RUPAR local administrations, incl. vulnerability-assessment services; info@csirt.puglia.it; passive-findings channel"
   },
   {
     "id": "it-csirt-regione-calabria",
@@ -760,10 +703,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; regional CSIRT affiliated with CSIRT Italia; CSIRT@regione.calabria.it; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT regional terafiliasi CSIRT Italia; CSIRT@regione.calabria.it; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; regional CSIRT affiliated with CSIRT Italia; CSIRT@regione.calabria.it; passive-findings channel"
   },
   {
     "id": "it-csirt-regione-campania",
@@ -798,10 +738,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no recognition promised; young regional CSIRT (2024) with fresh RFC 2350; csirt@regione.campania.it (PGP published); passive-findings channel",
-      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan yang dijanjikan; CSIRT regional muda (2024) dengan RFC 2350 segar; csirt@regione.campania.it (PGP terpublikasi); kanal temuan pasif"
-    }
+    "notes": "Open to international researchers. no recognition promised; young regional CSIRT (2024) with fresh RFC 2350; csirt@regione.campania.it (PGP published); passive-findings channel"
   },
   {
     "id": "it-csirt-regione-emilia-romagna-lepida",
@@ -835,10 +772,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; oldest regional CSIRT at check time (2022); no public researcher email on the landing page; escalate via CSIRT Italia if no direct contact is found; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT regional tertua saat pengecekan (2022); tidak ada email peneliti publik di halaman landing; eskalasi via CSIRT Italia bila kontak langsung tidak ditemukan; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; oldest regional CSIRT at check time (2022); no public researcher email on the landing page; escalate via CSIRT Italia if no direct contact is found; passive-findings channel"
   },
   {
     "id": "it-csirt-regione-lombardia",
@@ -872,10 +806,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; regional CSIRT via Aria S.p.A.; cybersoc@ariaspa.it; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT regional via Aria S.p.A.; cybersoc@ariaspa.it; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; regional CSIRT via Aria S.p.A.; cybersoc@ariaspa.it; passive-findings channel"
   },
   {
     "id": "it-csirt-toscana",
@@ -909,10 +840,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; third-party contact form sits behind account registration; foreign registration eligibility unverified; escalate via CSIRT Italia if registration fails; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; formulir kontak pihak ketiga di balik registrasi akun; kelayakan pendaftar asing belum terverifikasi; eskalasi via CSIRT Italia bila registrasi gagal; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; third-party contact form sits behind account registration; foreign registration eligibility unverified; escalate via CSIRT Italia if registration fails; passive-findings channel"
   },
   {
     "id": "it-csirt-umbria",
@@ -946,10 +874,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; regional CSIRT supporting local administrations; csirt@regione.umbria.it + \"Segnalazioni\" module; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT regional pendukung administrasi lokal; csirt@regione.umbria.it + modul \"Segnalazioni\"; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; regional CSIRT supporting local administrations; csirt@regione.umbria.it + \"Segnalazioni\" module; passive-findings channel"
   },
   {
     "id": "it-csirt-veneto",
@@ -984,10 +909,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional CSIRT of the Veneto Region, run by the ICT and Digital Agenda directorate. The contact page lists info@cert.veneto.it, PEC ictagendadigitale@pec.regione.veneto.it and phone 041 279.2202-2204. It describes no testing rules or safe harbor.",
-      "id": "CSIRT regional Veneto, dijalankan direktorat ICT dan Agenda Digital. Halaman kontak mencantumkan info@cert.veneto.it, PEC ictagendadigitale@pec.regione.veneto.it, dan telepon 041 279.2202-2204. Tidak dijelaskan aturan pengujian atau safe harbor."
-    }
+    "notes": "Regional CSIRT of the Veneto Region, run by the ICT and Digital Agenda directorate. The contact page lists info@cert.veneto.it, PEC ictagendadigitale@pec.regione.veneto.it and phone 041 279.2202-2204. It describes no testing rules or safe harbor."
   },
   {
     "id": "it-digital360",
@@ -1030,10 +952,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian Digital360 media group. Eight of its publication sites publish an identical security.txt listing security@ctmobi.it as the contact. Reporting channel only; no testing authorization is stated.",
-      "id": "Grup media Digital360 Italia. Delapan situs publikasinya menerbitkan security.txt identik dengan kontak security@ctmobi.it. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Italian Digital360 media group. Eight of its publication sites publish an identical security.txt listing security@ctmobi.it as the contact. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "it-doctorsa",
@@ -1069,10 +988,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Small Italian health-booking platform with an LLM booking agent/MCP API (findapi.doctorsa.com). Scope and PHI rules written directly in security.txt; do not touch real patient data. No participant limit.",
-      "id": "Platform pemesanan kesehatan kecil asal Italia dengan agen pemesanan LLM/API MCP (findapi.doctorsa.com). Ruang lingkup dan aturan PHI tertulis di security.txt; jangan menyentuh data pasien nyata. Tanpa batas peserta."
-    }
+    "notes": "Small Italian health-booking platform with an LLM booking agent/MCP API (findapi.doctorsa.com). Scope and PHI rules written directly in security.txt; do not touch real patient data. No participant limit."
   },
   {
     "id": "it-enav",
@@ -1109,10 +1025,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ENAV, the Italian air navigation service provider, publishes a security.txt listing cert@enav.it. This is a reporting channel only and does not authorize security testing.",
-      "id": "ENAV, penyedia layanan navigasi udara Italia, menerbitkan security.txt yang mencantumkan cert@enav.it. Ini hanya kanal pelaporan dan tidak mengizinkan pengujian keamanan."
-    }
+    "notes": "ENAV, the Italian air navigation service provider, publishes a security.txt listing cert@enav.it. This is a reporting channel only and does not authorize security testing."
   },
   {
     "id": "it-fastweb",
@@ -1146,10 +1059,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian telecommunications provider Fastweb. Listed in diodb as full safe harbor (unverified).",
-      "id": "Penyedia telekomunikasi Italia Fastweb. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
-    }
+    "notes": "Italian telecommunications provider Fastweb. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "it-gay-it",
@@ -1184,10 +1094,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian media site with a security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Situs media Italia dengan kontak pelaporan security.txt saja. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Italian media site with a security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "it-item",
@@ -1215,25 +1122,18 @@
       "thanks"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "ITEM does not offer financial rewards for reports.",
-      "id": "ITEM tidak menawarkan imbalan finansial untuk laporan."
-    },
+    "reward_details": "ITEM does not offer financial rewards for reports.",
     "languages": [
       "IT",
       "EN"
     ],
     "restriction": {
       "type": "other",
-      "en": "Test only on equipment you own or are authorised to test, never on systems installed at customer sites.",
-      "id": "Pengujian hanya pada peralatan milik sendiri atau yang berizin untuk diuji, tidak pernah pada sistem yang terpasang di lokasi pelanggan."
+      "description": "Test only on equipment you own or are authorised to test, never on systems installed at customer sites."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ITEM welcomes good-faith research on its products and website, credits reporters in security advisories unless they prefer anonymity, and offers no financial rewards.",
-      "id": "ITEM menyambut riset beritikad baik pada produk dan situsnya, memberi kredit kepada pelapor di advisory keamanan kecuali bila memilih anonim, dan tidak menawarkan imbalan finansial."
-    }
+    "notes": "ITEM welcomes good-faith research on its products and website, credits reporters in security advisories unless they prefer anonymity, and offers no financial rewards."
   },
   {
     "id": "it-lazio-csirt",
@@ -1268,10 +1168,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional CSIRT of Regione Lazio serving entities and organisations of the Sistema Regionale Laziale. The page publishes an email contact and a PGP public key for reports; it does not describe testing rules or safe harbor.",
-      "id": "CSIRT regional Lazio yang melayani entitas dan organisasi Sistema Regionale Laziale. Halaman ini mencantumkan kontak email dan kunci publik PGP untuk laporan; tidak menjelaskan aturan pengujian atau safe harbor."
-    }
+    "notes": "Regional CSIRT of Regione Lazio serving entities and organisations of the Sistema Regionale Laziale. The page publishes an email contact and a PGP public key for reports; it does not describe testing rules or safe harbor."
   },
   {
     "id": "it-liguria-csirt",
@@ -1306,10 +1203,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CSIRT of Regione Liguria, established by decree n. 7835 of 30 October 2025 and run with Liguria Digitale and the entities of the regional SIIR community network. Reports go to csirt@regione.liguria.it or the PEC CSIRT.liguria@cert.regione.liguria.it; an RFC 2350 profile and PGP key are linked. No testing rules or safe harbor are published.",
-      "id": "CSIRT Regione Liguria, dibentuk dengan dekret n. 7835 tanggal 30 Oktober 2025 dan dijalankan bersama Liguria Digitale serta entitas jaringan komunitas SIIR regional. Laporan dikirim ke csirt@regione.liguria.it atau PEC CSIRT.liguria@cert.regione.liguria.it; tersedia tautan profil RFC 2350 dan kunci PGP. Tidak ada aturan pengujian atau safe harbor yang dipublikasikan."
-    }
+    "notes": "CSIRT of Regione Liguria, established by decree n. 7835 of 30 October 2025 and run with Liguria Digitale and the entities of the regional SIIR community network. Reports go to csirt@regione.liguria.it or the PEC CSIRT.liguria@cert.regione.liguria.it; an RFC 2350 profile and PGP key are linked. No testing rules or safe harbor are published."
   },
   {
     "id": "it-macitynet",
@@ -1344,10 +1238,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian technology news site whose security.txt points to its own contact page only. No testing authorization is stated.",
-      "id": "Situs berita teknologi Italia yang security.txt-nya hanya menunjuk halaman kontaknya sendiri. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Italian technology news site whose security.txt points to its own contact page only. No testing authorization is stated."
   },
   {
     "id": "it-marche-csirt",
@@ -1382,10 +1273,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional CSIRT of Regione Marche, being activated under PNRR Investment 1.5 and the ACN guidelines (DGR 1637 of 28 October 2024). It serves regional structures, associated municipalities, regional health bodies and entities hosted in regional data centres. The page publishes the digital transition sector contacts segreteria.sisinf@regione.marche.it and PEC regione.marche.informatica@emarche.it; it describes vulnerability management activities but no testing rules or safe harbor.",
-      "id": "CSIRT regional Regione Marche, sedang diaktifkan di bawah Investasi PNRR 1.5 dan pedoman ACN (DGR 1637 tanggal 28 Oktober 2024). Melayani struktur regional, kota yang berkonvensi, badan kesehatan regional, dan entitas yang dihosting di pusat data regional. Halaman mencantumkan kontak sektor transisi digital segreteria.sisinf@regione.marche.it dan PEC regione.marche.informatica@emarche.it; menjelaskan kegiatan manajemen kerentanan tetapi tidak memuat aturan pengujian atau safe harbor."
-    }
+    "notes": "Regional CSIRT of Regione Marche, being activated under PNRR Investment 1.5 and the ACN guidelines (DGR 1637 of 28 October 2024). It serves regional structures, associated municipalities, regional health bodies and entities hosted in regional data centres. The page publishes the digital transition sector contacts segreteria.sisinf@regione.marche.it and PEC regione.marche.informatica@emarche.it; it describes vulnerability management activities but no testing rules or safe harbor."
   },
   {
     "id": "it-meteo-trentino",
@@ -1420,10 +1308,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Weather service of the Autonomous Province of Trento. Its security.txt lists segnalazione_ext@tndigit.it at Trentino Digitale, expired 2024-05-31. Reporting channel only; no testing authorization is stated.",
-      "id": "Layanan cuaca Provinsi Otonom Trento. security.txt-nya mencantumkan segnalazione_ext@tndigit.it di Trentino Digitale, kedaluwarsa 2024-05-31. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Weather service of the Autonomous Province of Trento. Its security.txt lists segnalazione_ext@tndigit.it at Trentino Digitale, expired 2024-05-31. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "it-movieplayer",
@@ -1459,10 +1344,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian film and TV site with a security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Situs film dan TV Italia dengan kontak pelaporan security.txt saja. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Italian film and TV site with a security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "policy_url": null,
@@ -1498,10 +1380,7 @@
     "category": "company",
     "program_type": "passive",
     "official_url": "https://openfiber.it/",
-    "notes": {
-      "en": "Italian fiber network operator. A verified security.txt lists a cybersecurity contact and PGP key; the linked disclosure policy was not reachable in the evidence, so this is a reporting channel only with no permission to test.",
-      "id": "Operator jaringan fiber Italia. Security.txt terverifikasi mencantumkan kontak cybersecurity dan kunci PGP; policy pengungkapan yang ditautkan tidak terjangkau dalam evidence, jadi ini hanya kanal pelaporan tanpa izin pengujian."
-    }
+    "notes": "Italian fiber network operator. A verified security.txt lists a cybersecurity contact and PGP key; the linked disclosure policy was not reachable in the evidence, so this is a reporting channel only with no permission to test."
   },
   {
     "id": "it-opencontent-stanza-del-cittadino",
@@ -1535,10 +1414,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hall of Fame for the first verified reporter; same non-prosecution template as PagoPA; response ≤7 workdays, 90-day embargo; security@opencontent.it; platform used by many comuni; confirm the bug is in the platform, not a single comune's content",
-      "id": "Hall of Fame untuk pelapor pertama yang terverifikasi; templat non-penuntutan yang sama seperti PagoPA; respons ≤7 hari kerja, embargo 90 hari; security@opencontent.it; platform dipakai banyak comuni; kompetisi diperkirakan terendah saat pengecekan; pastikan bug berasal dari platform, bukan konten satu comune"
-    }
+    "notes": "Hall of Fame for the first verified reporter; same non-prosecution template as PagoPA; response ≤7 workdays, 90-day embargo; security@opencontent.it; platform used by many comuni; confirm the bug is in the platform, not a single comune's content"
   },
   {
     "id": "it-pagopa-s-p-a-pagopa-io",
@@ -1572,10 +1448,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official policy notes Hall of Fame credit may be listed at PagoPA's discretion for first verified major issues (no dedicated HoF URL published). Response <=7 workdays; 90-day confidentiality; security@pagopa.it (PGP).",
-      "id": "Kebijakan resmi menyebut pencantuman Hall of Fame bersifat opsional atas diskresi PagoPA untuk pelapor pertama isu mayor terverifikasi (tautan HoF khusus tidak dipublikasikan). Respons <=7 hari kerja; kerahasiaan 90 hari; security@pagopa.it (PGP)."
-    }
+    "notes": "Official policy notes Hall of Fame credit may be listed at PagoPA's discretion for first verified major issues (no dedicated HoF URL published). Response <=7 workdays; 90-day confidentiality; security@pagopa.it (PGP)."
   },
   {
     "policy_url": "https://www.peacelink.it/peacelink/sicurezza",
@@ -1611,10 +1484,7 @@
     "category": "company",
     "program_type": "active",
     "official_url": "https://www.peacelink.it/peacelink/sicurezza",
-    "notes": {
-      "en": "Italian volunteer association running digital services for civil society. Its policy invites responsible vulnerability reports for peacelink.it, mailing lists and hosted collaborative platforms, offers public recognition, and states that no financial compensation is offered.",
-      "id": "Asosiasi relawan Italia yang menjalankan layanan digital untuk masyarakat sipil. Policynya mengundang laporan kerentanan yang bertanggung jawab untuk peacelink.it, mailing list, dan platform kolaboratif yang dihosting, menawarkan pengakuan publik, dan menyatakan tidak ada kompensasi finansial."
-    }
+    "notes": "Italian volunteer association running digital services for civil society. Its policy invites responsible vulnerability reports for peacelink.it, mailing lists and hosted collaborative platforms, offers public recognition, and states that no financial compensation is offered."
   },
   {
     "id": "it-pontificia-universita-gregoriana",
@@ -1650,10 +1520,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization is stated."
   },
   {
     "id": "it-preganziol",
@@ -1687,10 +1554,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. first-reporter HoF; response SLA 7 workdays; scope 6 services",
-      "id": "Terbuka untuk peneliti internasional. HoF pelapor pertama; SLA respons 7 hari kerja; scope 6 layanan"
-    }
+    "notes": "Open to international researchers. first-reporter HoF; response SLA 7 workdays; scope 6 services"
   },
   {
     "id": "it-prima",
@@ -1725,10 +1589,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Check the official policy for current scope and rules."
   },
   {
     "policy_url": null,
@@ -1764,10 +1625,7 @@
     "category": "company",
     "program_type": "passive",
     "official_url": "https://www.privacylab.it/",
-    "notes": {
-      "en": "Italian GDPR compliance service based in Reggio Emilia. A verified security.txt lists a support contact and PGP key; this is a reporting channel only with no permission to test.",
-      "id": "Layanan kepatuhan GDPR Italia yang berbasis di Reggio Emilia. Security.txt terverifikasi mencantumkan kontak support dan kunci PGP; ini hanya kanal pelaporan tanpa izin pengujian."
-    }
+    "notes": "Italian GDPR compliance service based in Reggio Emilia. A verified security.txt lists a support contact and PGP key; this is a reporting channel only with no permission to test."
   },
   {
     "id": "it-provincia-di-benevento",
@@ -1801,10 +1659,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. explicitly no bounties; response SLA 15 workdays; no HoF; ask for a thank-you letter",
-      "id": "Terbuka untuk peneliti internasional. eksplisit tanpa bounty; SLA respons 15 hari kerja; tanpa HoF; minta surat terima kasih"
-    }
+    "notes": "Open to international researchers. explicitly no bounties; response SLA 15 workdays; no HoF; ask for a thank-you letter"
   },
   {
     "id": "it-radio-radicale",
@@ -1839,10 +1694,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian political radio station. Its security.txt lists abuse@radioradicale.it as the security address, with no policy linked, so this is a reporting contact only with no testing authorization.",
-      "id": "Stasiun radio politik Italia. security.txt-nya mencantumkan abuse@radioradicale.it sebagai alamat keamanan, tanpa policy yang ditautkan, jadi ini hanya kontak pelaporan tanpa izin pengujian."
-    }
+    "notes": "Italian political radio station. Its security.txt lists abuse@radioradicale.it as the security address, with no policy linked, so this is a reporting contact only with no testing authorization."
   },
   {
     "id": "it-retano",
@@ -1876,10 +1728,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope is the Retano Shelfplan product within its support period; coordinated disclosure target is 90 days and no compensation is offered.",
-      "id": "Cakupannya produk Retano Shelfplan dalam masa dukungannya; target pengungkapan terkoordinasi 90 hari dan tidak ada kompensasi yang ditawarkan."
-    }
+    "notes": "Scope is the Retano Shelfplan product within its support period; coordinated disclosure target is 90 days and no compensation is offered."
   },
   {
     "policy_url": "https://www.rhoss.it/cyber-resilience-act/",
@@ -1914,10 +1763,7 @@
     "category": "company",
     "program_type": "passive",
     "official_url": "https://www.rhoss.it/cyber-resilience-act/",
-    "notes": {
-      "en": "Italian air conditioning and air handling manufacturer based in Codroipo. Its Cyber Resilience Act page directs product vulnerability reports to parent company NIBE Group, which manages responsible disclosure on behalf of Rhoss; this is a reporting channel only with no permission to test.",
-      "id": "Produsen pendingin udara dan penanganan udara Italia yang berbasis di Codroipo. Halaman Cyber Resilience Act-nya mengarahkan laporan kerentanan produk ke perusahaan induk NIBE Group, yang mengelola responsible disclosure atas nama Rhoss; ini hanya kanal pelaporan tanpa izin pengujian."
-    }
+    "notes": "Italian air conditioning and air handling manufacturer based in Codroipo. Its Cyber Resilience Act page directs product vulnerability reports to parent company NIBE Group, which manages responsible disclosure on behalf of Rhoss; this is a reporting channel only with no permission to test."
   },
   {
     "policy_url": null,
@@ -1953,10 +1799,7 @@
     "category": "company",
     "program_type": "passive",
     "official_url": "https://www.richslots.it/",
-    "notes": {
-      "en": "Italian online slot comparison site. A verified security.txt lists an admin contact on infadawork.ee; this is a reporting channel only with no permission to test.",
-      "id": "Situs perbandingan slot online Italia. Security.txt terverifikasi mencantumkan kontak admin di infadawork.ee; ini hanya kanal pelaporan tanpa izin pengujian."
-    }
+    "notes": "Italian online slot comparison site. A verified security.txt lists an admin contact on infadawork.ee; this is a reporting channel only with no permission to test."
   },
   {
     "policy_url": "https://www.riello-solartech.com/insight/vulnerability-and-incident-disclosure",
@@ -1992,10 +1835,7 @@
     "category": "company",
     "program_type": "active",
     "official_url": "https://www.riello-solartech.com/insight/vulnerability-and-incident-disclosure",
-    "notes": {
-      "en": "Italian solar inverter and energy storage brand of Riello. The RPS (Riello UPS) disclosure statement supports coordinated vulnerability disclosure, encourages responsible vulnerability testing, and asks for PGP encrypted email reports.",
-      "id": "Merek inverter surya dan penyimpanan energi Italia dari Riello. Pernyataan pengungkapan RPS (Riello UPS) mendukung coordinated vulnerability disclosure, mendorong pengujian kerentanan yang bertanggung jawab, dan meminta laporan email terenkripsi PGP."
-    }
+    "notes": "Italian solar inverter and energy storage brand of Riello. The RPS (Riello UPS) disclosure statement supports coordinated vulnerability disclosure, encourages responsible vulnerability testing, and asks for PGP encrypted email reports."
   },
   {
     "id": "it-riello-ups",
@@ -2033,10 +1873,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian UPS maker Riello UPS (RPS), part of the Riello Elettronica group, supports coordinated vulnerability disclosure and encourages responsible vulnerability testing, with reports by PGP encrypted email.",
-      "id": "Produsen UPS Italia Riello UPS (RPS), bagian dari grup Riello Elettronica, mendukung pengungkapan kerentanan terkoordinasi dan mendorong pengujian kerentanan yang bertanggung jawab, dengan laporan lewat email terenkripsi PGP."
-    }
+    "notes": "Italian UPS maker Riello UPS (RPS), part of the Riello Elettronica group, supports coordinated vulnerability disclosure and encourages responsible vulnerability testing, with reports by PGP encrypted email."
   },
   {
     "id": "it-roma-capitale-ufficio-minacce-vulnerabilita",
@@ -2070,10 +1907,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Contact page of the Roma Capitale cybersecurity department's threat and vulnerability management office. It lists segreteria.cybersecurity@comune.roma.it and the PEC protocollo.cybersecurity@pec.comune.roma.it, but publishes no public disclosure policy, testing rules or safe harbor.",
-      "id": "Halaman kontak kantor pengelolaan ancaman dan kerentanan departemen keamanan siber Roma Capitale. Tercantum segreteria.cybersecurity@comune.roma.it dan PEC protocollo.cybersecurity@pec.comune.roma.it, tetapi tidak ada kebijakan pengungkapan publik, aturan pengujian, atau safe harbor."
-    }
+    "notes": "Contact page of the Roma Capitale cybersecurity department's threat and vulnerability management office. It lists segreteria.cybersecurity@comune.roma.it and the PEC protocollo.cybersecurity@pec.comune.roma.it, but publishes no public disclosure policy, testing rules or safe harbor."
   },
   {
     "id": "it-sandenvendo",
@@ -2109,10 +1943,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian vending machine manufacturer. Its CRA security page supports coordinated vulnerability disclosure, encourages responsible vulnerability testing, and asks for reports in English to security@sandenvendo.it, with a PGP key available. No safe harbor statement was read, so safe harbor is recorded as unknown.",
-      "id": "Produsen mesin penjual otomatis Italia. Halaman CRA security-nya mendukung coordinated vulnerability disclosure, mendorong pengujian kerentanan yang bertanggung jawab, dan meminta laporan dalam bahasa Inggris ke security@sandenvendo.it, dengan kunci PGP tersedia. Tidak ada pernyataan safe harbor yang terbaca, jadi safe harbor dicatat unknown."
-    }
+    "notes": "Italian vending machine manufacturer. Its CRA security page supports coordinated vulnerability disclosure, encourages responsible vulnerability testing, and asks for reports in English to security@sandenvendo.it, with a PGP key available. No safe harbor statement was read, so safe harbor is recorded as unknown."
   },
   {
     "id": "it-sardegna-servizio-sicurezzait-settore-cert",
@@ -2146,10 +1977,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; regional CERT structure without a promoted public reporting channel; ldevola@regione.sardegna.it; main route remains CSIRT Italia; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; struktur CERT regional tanpa kanal laporan publik yang dipromosikan; ldevola@regione.sardegna.it; jalur utama tetap CSIRT Italia; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; regional CERT structure without a promoted public reporting channel; ldevola@regione.sardegna.it; main route remains CSIRT Italia; passive-findings channel"
   },
   {
     "policy_url": null,
@@ -2185,10 +2013,7 @@
     "category": "company",
     "program_type": "passive",
     "official_url": "https://www.seeweb.it/",
-    "notes": {
-      "en": "Italian cloud computing provider. A verified signed security.txt lists its SOC contact; this is a reporting channel only with no permission to test.",
-      "id": "Penyedia cloud computing Italia. Security.txt bertanda tangan yang terverifikasi mencantumkan kontak SOC-nya; ini hanya kanal pelaporan tanpa izin pengujian."
-    }
+    "notes": "Italian cloud computing provider. A verified signed security.txt lists its SOC contact; this is a reporting channel only with no permission to test."
   },
   {
     "policy_url": "https://www.gruppotim.it/en/footer/responsible-disclosure.html",
@@ -2224,10 +2049,7 @@
     "category": "company",
     "program_type": "active",
     "official_url": "https://www.gruppotim.it/en/footer/responsible-disclosure.html",
-    "notes": {
-      "en": "Italian telecommunications group. Its responsible disclosure policy covers TIM portals, mobile apps, TIM branded devices and network equipment, sets reporting rules including personal data and proof of concept details, and offers Hall of Fame listing with consent.",
-      "id": "Grup telekomunikasi Italia. Policy responsible disclosure-nya mencakup portal TIM, aplikasi mobile, perangkat bermerek TIM, dan peralatan jaringan, menetapkan aturan pelaporan termasuk data pribadi dan detail proof of concept, serta menawarkan pencantuman Hall of Fame dengan persetujuan."
-    }
+    "notes": "Italian telecommunications group. Its responsible disclosure policy covers TIM portals, mobile apps, TIM branded devices and network equipment, sets reporting rules including personal data and proof of concept details, and offers Hall of Fame listing with consent."
   },
   {
     "id": "it-unipegaso",
@@ -2262,10 +2084,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt, with the Multiversity group security mailbox as contact; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt, dengan kotak surat keamanan grup Multiversity sebagai kontak; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt, with the Multiversity group security mailbox as contact; no testing authorization is stated."
   },
   {
     "id": "it-universit-ca-foscari-venezia",
@@ -2301,10 +2120,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file.",
-      "id": "Kontak security@unive.it; berlaku hingga 2026-12-31. Tidak ada kebijakan atau aturan pengujian di file tersebut."
-    }
+    "notes": "Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file."
   },
   {
     "category": "university",
@@ -2326,10 +2142,7 @@
       "EN"
     ],
     "name": "Università degli Studi di Milano (Settore Cybersecurity)",
-    "notes": {
-      "en": "NIS2 page: the academic community must report vulnerabilities in its systems to sicurezza@unimi.it or via a SPOC ticket; the full vulnerability management plan is restricted to university staff. No public testing authorization.",
-      "id": "Halaman NIS2: komunitas akademik wajib melaporkan kerentanan pada sistem ke sicurezza@unimi.it atau lewat tiket SPOC; rencana pengelolaan kerentanan lengkap hanya untuk staf universitas. Tidak ada izin pengujian publik."
-    },
+    "notes": "NIS2 page: the academic community must report vulnerabilities in its systems to sicurezza@unimi.it or via a SPOC ticket; the full vulnerability management plan is restricted to university staff. No public testing authorization.",
     "official_url": "https://work.unimi.it/servizi/security_gdpr/135078.htm",
     "pgp_key_url": null,
     "policy_url": "https://work.unimi.it/servizi/security_gdpr/135078.htm",
@@ -2380,10 +2193,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The University of Genoa security.txt points to its Incident Response Team mailbox incidenti.ict@unige.it. The linked policy is an intranet page with the NIS2 computer-incident notification procedure: suspected cyber attacks or other IT incidents must be reported immediately to the IRT by a person, not through automated systems. No testing rules or safe harbor are published.",
-      "id": "security.txt Universitas Genova mengarah ke kotak surat Incident Response Team incidenti.ict@unige.it. Kebijakan yang ditautkan adalah halaman intranet berisi prosedur notifikasi insiden komputer NIS2: dugaan serangan siber atau insiden TI lain harus segera dilaporkan ke IRT oleh orang, bukan melalui sistem otomatis. Tidak ada aturan pengujian atau safe harbor."
-    }
+    "notes": "The University of Genoa security.txt points to its Incident Response Team mailbox incidenti.ict@unige.it. The linked policy is an intranet page with the NIS2 computer-incident notification procedure: suspected cyber attacks or other IT incidents must be reported immediately to the IRT by a person, not through automated systems. No testing rules or safe harbor are published."
   },
   {
     "id": "it-youmath",
@@ -2420,9 +2230,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization is stated."
   }
 ]

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BH"
+  },
+  "entries": {
+    "bh-bahrain-capital-muharraq-via-ncsc-bh": {
+      "notes": "cert@ncsc.gov.bh; temuan pasif saja; dewan Utara/Selatan dan lembaga rute yang sama; VOC stc Bahrain khusus bisnis (watchlist, bukan program publik)"
+    },
+    "bh-rain-responsible-disclosure": {
+      "notes": "Rain, bursa mata uang kripto yang berizin di Bahrain, menerbitkan kebijakan pengungkapan bertanggung jawab yang mencakup situs web, aplikasi seluler, dan infrastrukturnya. Temuan dilaporkan ke bugs@rain.com, dan Rain menjanjikan kompensasi yang wajar dalam BTC untuk temuan yang memenuhi syarat, tanpa jumlah yang dipublikasikan dan waktu respons minimal 30 hari kerja. Temuan pihak ketiga dan DDoS di luar cakupan.",
+      "reward_details": "Kompensasi yang wajar dalam BTC untuk temuan yang memenuhi syarat; tidak ada jumlah yang dipublikasikan. Peneliti harus menyertakan alamat BTC dalam laporan."
+    },
+    "bh-sirati": {
+      "notes": "Sirati, perusahaan AI enterprise asal Bahrain, menjalankan portal keamanan di security.sirati.bh dengan formulir pelaporan kerentanan, saluran terenkripsi, dan sistem pelacakan bug. Peneliti juga dapat mengirim email ke security@sirati.bh. Portal tersebut tidak menerbitkan ketentuan safe harbor, hadiah, atau pengakuan."
+    }
+  },
+  "_hashes": {
+    "bh-bahrain-capital-muharraq-via-ncsc-bh": {
+      "notes": "daa7d679"
+    },
+    "bh-rain-responsible-disclosure": {
+      "notes": "1d3ca986",
+      "reward_details": "b973c7d2"
+    },
+    "bh-sirati": {
+      "notes": "9b436815"
+    }
+  }
+}

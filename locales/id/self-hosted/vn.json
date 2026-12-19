@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "VN"
+  },
+  "entries": {
+    "vn-agiletech": {
+      "notes": "kredit atas permintaan (\"glad to credit you\"); akui ≤5 hari kerja; cakupan sempit (situs/sistem sendiri; sistem klien diteruskan); hello@agiletech.vn"
+    },
+    "vn-be-group-responsible-disclosure": {
+      "notes": "Be Group (BE GROUP JSC, Ho Chi Minh City), perusahaan ride-hailing dan pengiriman Vietnam, menerbitkan halaman pengungkapan yang bertanggung jawab. Laporan dikirim ke bsrc@be.com.vn dengan target respons 48 jam dan daftar masalah di luar cakupan. Tidak ada pernyataan safe harbor, imbalan, atau pengakuan."
+    },
+    "vn-bitcoinvn": {
+      "notes": "Enkripsi laporan dengan kunci PGP yang diterbitkan. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "vn-ctc-smart-tech-vulnerability-disclosure": {
+      "notes": "CTC Smart Tech, perusahaan layanan TI di Hanoi, menerbitkan halaman pengungkapan kerentanan. Laporan dikirim ke minh@smarttechctc.io; peneliti harus menghindari data pengguna asli, DoS, dan pelanggaran batas di luar PoC minimal, dan laporan yang valid dikonfirmasi dalam 48 jam. Tidak ada pernyataan safe harbor atau imbalan."
+    },
+    "vn-fpt-software-vulnerability-disclosure": {
+      "notes": "FPT Software, unit perangkat lunak FPT Corporation (Hanoi), menjalankan halaman pengungkapan kerentanan ini. Laporan dikirim lewat email ke security_report@fpt.com; FPT menyatakan menerbitkan advisory dan memakai milis security-announce untuk memberi kredit kepada pelapor. Halaman ini tidak menyatakan safe harbor dan tidak menawarkan imbalan."
+    },
+    "vn-ha-tinh-csirt-hotline": {
+      "notes": "Saluran darurat pelaporan insiden an toàn thông tin mạng cấp tỉnh Hà Tĩnh, dikelola Phòng An ninh mạng và phòng chống tội phạm công nghệ cao, Công an tỉnh. Kontak: telepon 069.292.6555, email anm.cat@hatinh.gov.vn, ponsel/Zalo/Telegram 099.338.6777."
+    },
+    "vn-hung-yen-province": {
+      "notes": "tanpa pengakuan yang dijanjikan; satu-satunya security.txt provinsi di Vietnam; kontak berupa Gmail pribadi (doanhuumanh@gmail.com); sinyal profesionalisme lemah; kanal temuan pasif"
+    },
+    "vn-ncsc-vietnam-vulnerability-warning-portal-canhbao-ncsc-gov-vn": {
+      "notes": "Portal National Cyber Security Monitoring Centre (NCSC, Cục An toàn thông tin). Menerima peringatan kerentanan untuk situs .vn mana pun yang pemiliknya tidak merespons, serta laporan phishing, insiden serangan, dan lainnya. Tidak ada safe harbor, Hall of Fame, atau hadiah."
+    },
+    "vn-nst-group-vulnerability-disclosure": {
+      "notes": "NST Group (National Security Technology JSC), perusahaan teknologi keamanan di Hanoi, menjalankan Pusat Pengungkapan Kerentanan untuk perangkat dan perangkat lunaknya. Halaman itu mencantumkan contact@nstgroup.vn, menjanjikan konfirmasi dalam 3 hari kerja dan penilaian awal dalam 7 hari kerja, serta memuat kelas keparahan dan tabel pengungkapan. Tidak ada pernyataan safe harbor atau imbalan."
+    },
+    "vn-vietnam-authority-of-information-security-ais-incident-reporting": {
+      "notes": "Halaman Cục An toàn thông tin (Kementerian Informasi dan Komunikasi) menyediakan pelaporan insiden keamanan informasi, berbagi IoC, penipuan identitas, malware, dan penipuan daring. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    },
+    "vn-vingroup-vdp": {
+      "notes": "VDP tingkat grup milik Vingroup yang dioperasikan oleh unit keamanan sibernya, VinSOC (Hanoi). Laporan dikirim ke vdp@vinsoc.vn. Kebijakan ini memberikan safe harbor hukum terbatas untuk riset niat baik yang sepenuhnya mematuhinya, hanya menerima laporan berkeparahan Tinggi atau Kritis (CVSS 7.0+), dan menyatakan bahwa ini bukan bug bounty; pengakuan dapat berupa pencantuman di Hall of Fame, kredit pada advisory, atau surat terima kasih.",
+      "restriction": "Hanya laporan dengan tingkat keparahan Tinggi atau Kritis (CVSS 7.0 ke atas) yang diterima."
+    },
+    "vn-vng-security-response-center-zalo": {
+      "notes": "HoF lama (halaman Zalo lama; verifikasi ulang langsung); safe harbor eksplisit tertulis di kebijakan; pengungkapan ≥90 hari; cakupan: seluruh aset digital VNG; vsrc@vng.com.vn."
+    },
+    "vn-z-soft-responsible-disclosure": {
+      "notes": "Z-SOFT adalah perusahaan perangkat lunak dan SaaS Vietnam. Halaman keamanannya meminta laporan ke security@z-soft.com.vn, menjanjikan konfirmasi dalam 72 jam, menyatakan tidak akan menempuh tindakan hukum terhadap peneliti niat baik yang mengikuti aturan, dan memberi kredit nama kepada pelapor bila diminta. Tidak ada pembayaran."
+    }
+  },
+  "_hashes": {
+    "vn-agiletech": {
+      "notes": "dc465ade"
+    },
+    "vn-be-group-responsible-disclosure": {
+      "notes": "7f28596e"
+    },
+    "vn-bitcoinvn": {
+      "notes": "51c05f96"
+    },
+    "vn-ctc-smart-tech-vulnerability-disclosure": {
+      "notes": "ba03214e"
+    },
+    "vn-fpt-software-vulnerability-disclosure": {
+      "notes": "28af24d0"
+    },
+    "vn-ha-tinh-csirt-hotline": {
+      "notes": "96091a67"
+    },
+    "vn-hung-yen-province": {
+      "notes": "cef1cea2"
+    },
+    "vn-ncsc-vietnam-vulnerability-warning-portal-canhbao-ncsc-gov-vn": {
+      "notes": "5a836668"
+    },
+    "vn-nst-group-vulnerability-disclosure": {
+      "notes": "2bea44ef"
+    },
+    "vn-vietnam-authority-of-information-security-ais-incident-reporting": {
+      "notes": "acb6abb0"
+    },
+    "vn-vingroup-vdp": {
+      "notes": "668ec33b",
+      "restriction": "b457d261"
+    },
+    "vn-vng-security-response-center-zalo": {
+      "notes": "9f2e07ee"
+    },
+    "vn-z-soft-responsible-disclosure": {
+      "notes": "e3c2598e"
+    }
+  }
+}

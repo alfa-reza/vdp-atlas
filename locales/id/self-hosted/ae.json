@@ -1,0 +1,151 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "AE"
+  },
+  "entries": {
+    "ae-abu-dhabi-police-aman": {
+      "notes": "Halaman kontak resmi mencantumkan Layanan Aman (telepon 8002626, aman@adpolice.gov.ae) untuk laporan keamanan dan kejahatan siber. Ini adalah saluran pelaporan insiden, bukan program pengujian kerentanan resmi."
+    },
+    "ae-alabrish-technologies": {
+      "notes": "Program pengungkapan bertanggung jawab dengan kredit publik."
+    },
+    "ae-careem": {
+      "notes": "Careem menjalankan Program Pengungkapan Kerentanan di security.careem.com yang mencakup *.careem.com, *.careem-engineering.com, *.careem-internal.com serta aplikasi Android dan iOS-nya. Laporan dikirim melalui formulir di situs tersebut, dan peneliti yang berkontribusi diakui di Hall of Fame. Tidak ada pernyataan hadiah atau safe harbor yang diterbitkan, dan pengungkapan publik memerlukan persetujuan tertulis sebelumnya dari Careem.",
+      "restriction": "Pengungkapan publik memerlukan persetujuan tertulis sebelumnya dari Careem, dan informasi yang dilaporkan harus tetap rahasia selama lima tahun."
+    },
+    "ae-cbuae-vdp": {
+      "notes": "Bank Sentral UEA menjalankan Program Pengungkapan Kerentanan yang mencakup *.centralbank.ae dan *.cbuae.gov.ae. Laporan dikirim ke information.security@cbuae.gov.ae atau formulir daring di halaman VDP, dengan tanda terima dalam tiga hari kerja. PDF kebijakan yang tertaut memberikan perlindungan hukum (safe harbor) untuk riset yang mengikuti aturannya; tidak ada hadiah atau pengakuan publik."
+    },
+    "ae-csc-national-vdp": {
+      "notes": "Kerangka pengungkapan kerentanan nasional UEA (September 2025, v1.0) yang dijalankan Cyber Security Council. Penguji mendaftar dan disetujui di platform VDP CSC (bugbounty.ae), lalu menguji entitas UEA yang terdaftar dengan aturan pengujian etis yang ketat; pengungkapan sepenuhnya atas kebijakan CSC dan entitas terdampak. Pengakuannya non-moneter.",
+      "restriction": "Hanya penguji yang memenuhi syarat dan disetujui serta terdaftar di platform VDP CSC yang boleh menguji entitas UEA yang terdaftar; pengujian di luar kebijakan ini ilegal menurut hukum kejahatan siber UEA. Imbalannya berupa pengakuan non-moneter."
+    },
+    "ae-dabs-security": {
+      "notes": "Kontak pelaporan di Ajman, Uni Emirat Arab. Ini bukan izin pengujian; pemindaian dan uji penetrasi memerlukan izin tertulis terlebih dahulu.",
+      "restriction": "Pemindaian kerentanan dan uji penetrasi memerlukan izin tertulis terlebih dahulu."
+    },
+    "ae-dubai-desc-incident-reporting": {
+      "notes": "Halaman pelaporan insiden Pemerintah Dubai. Kejahatan siber dilaporkan ke portal eCrime Kepolisian Dubai di ecrimehub.gov.ae; tidak ada cakupan pengujian kerentanan atau safe harbour. Portal itu sendiri tidak dapat dibuka oleh pemeriksa ini."
+    },
+    "ae-emirates-nbd-vdp": {
+      "notes": "Emirates NBD Group menerbitkan kebijakan pengungkapan keamanan untuk *.emiratesnbd.com, *.emiratetesislamic.com, dan domain lain yang dikelolanya, dengan laporan dikirim ke vdp@emiratesnbd.com; security.txt dengan kunci PGP juga tersedia. Bank menyatakan belum menawarkan bug bounty berbayar, dan pengungkapan publik memerlukan persetujuan tertulis sebelumnya. Riset yang sesuai kebijakan dinyatakan sebagai terotorisasi.",
+      "restriction": "Peneliti keamanan dilarang mengungkapkan kerentanan secara publik tanpa persetujuan tertulis sebelumnya dari tim Keamanan Emirates NBD."
+    },
+    "ae-etisalat": {
+      "notes": "e& (Etisalat UAE) menerbitkan security.txt RFC 9116 di eand.ae yang mengarahkan peneliti ke program pengungkapan kerentanan terkoordinasi di platform bug bounty nasional UEA (app.bugbounty.ae) dan ke info@bugbounty.ae. Halaman program tersebut adalah aplikasi berbasis JavaScript yang tidak dapat dibaca, sehingga cakupan, hadiah, dan ketentuan safe harbor-nya belum terkonfirmasi di sini."
+    },
+    "ae-gcgra-securitytxt": {
+      "notes": "Otoritas Regulasi Perjudian Komersial Umum UEA menerbitkan security.txt di salah satu host aplikasinya yang mencantumkan security@gcgra.gov.ae dan kunci PGP di gcgra.gov.ae. Kebijakan yang dicantumkan hanyalah kebijakan privasi otoritas tersebut. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan."
+    },
+    "ae-kerah": {
+      "notes": "Perusahaan rekayasa perangkat lunak UEA. Kebijakan penggunaan wajarnya menerima laporan kerentanan privat beritikad baik lewat email, tetapi menyatakan pelaporan tidak mengizinkan pengujian. Tidak ada izin pengujian; minta otorisasi tertulis terlebih dahulu.",
+      "restriction": "Pengujian aktif memerlukan otorisasi tertulis Kerah sebelumnya; publikasi temuan memerlukan perjanjian tertulis terpisah."
+    },
+    "ae-majid-al-futtaim": {
+      "notes": "Majid Al Futtaim, grup ritel dan gaya hidup asal Dubai, menjalankan kebijakan pengungkapan yang bertanggung jawab dan menawarkan bounty."
+    },
+    "ae-mowazaf": {
+      "notes": "kredit publik setelah perbaikan (atas permintaan); perusahaan uji sendiri saja"
+    },
+    "ae-namlcft-securitytxt": {
+      "notes": "security.txt milik sekretariat Komite Nasional Anti-Pencucian Uang dan Pendanaan Terorisme UEA mengarah ke INFO@AMLCTF.GOV.AE dan mencantumkan kebijakan privasi situs sebagai kebijakannya. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan."
+    },
+    "ae-noon": {
+      "notes": "noon menjalankan Kebijakan Pengungkapan yang Bertanggung Jawab untuk *.noon.com dan *.sivvi.com, tidak termasuk subdomain pihak ketiga. Laporan dikirim ke appsec@noon.com; bug dengan keparahan tinggi yang dapat direproduksi memenuhi syarat mendapat hadiah, laporan kritis atau tinggi yang valid dapat memperoleh undangan HackerOne privat, dan peneliti dapat dicantumkan di Hall of Fame publik. Kebijakan menyatakan noon dapat menempuh jalur hukum atas eksploitasi yang melanggar hukum dan tidak menerbitkan pernyataan safe harbor.",
+      "reward_details": "Bug yang dapat direproduksi dengan tingkat keparahan tinggi atau lebih memenuhi syarat untuk hadiah; tingkat sedang dan lebih rendah dinilai kasus per kasus. Jumlahnya tidak diterbitkan.",
+      "restriction": "Temuan harus tetap rahasia sampai noon memiliki waktu untuk menyelesaikannya, dan pengakuan publik hanya dilakukan dengan izin peneliti."
+    },
+    "ae-novalink": {
+      "notes": "HoF publik + surat rekomendasi LinkedIn + koordinasi CVE; bounty berbayar direncanakan Q1 2027"
+    },
+    "ae-pwned-labs": {
+      "notes": "Pwned Labs adalah platform pelatihan keamanan cloud dengan kebijakan pengungkapan, safe harbor, dan kredit temuan; tanpa bounty berbayar."
+    },
+    "ae-tdra-aecert-incident": {
+      "notes": "aeCERT adalah tim tanggap darurat komputer nasional UEA yang dijalankan TDRA dan menawarkan remediasi insiden, analisis IoC, serta bantuan penurunan situs web penipuan atau berbahaya. Insiden dilaporkan melalui portal digital TDRA dengan UAE Pass, atau dengan menelepon 800 12. Layanan daring ini ditujukan untuk entitas pemerintah, dan tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah yang dipublikasikan di halaman yang dibaca.",
+      "restriction": "Layanan respons insiden siber ini hanya untuk entitas pemerintah dan memerlukan login UAE Pass."
+    },
+    "ae-wio-bank-vdp": {
+      "notes": "Wio Bank PJSC, bank digital yang berkantor pusat di Abu Dhabi, menerbitkan VDP yang mencakup *.wio.io dan aplikasi selulernya yang resmi. Laporan dikirim ke RVD@wio.io atau formulir HackerOne yang tertanam; bank menyatakan tidak ada hadiah dan berjanji tidak menempuh tindakan hukum untuk riset yang sesuai kebijakan. Pengungkapan publik sebaiknya ditunggu hingga perbaikan dikomunikasikan kepada pelanggan yang terdampak.",
+      "restriction": "Tidak ada pengungkapan publik sampai perbaikan tersedia dan dikomunikasikan kepada pelanggan yang terdampak."
+    },
+    "ae-zand-bank-vdp": {
+      "notes": "Zand Bank PJSC, bank digital dari UEA, menerbitkan kebijakan pengungkapan kerentanan untuk situs web *.zand.ae, portal, API, dan aplikasi seluler, dengan laporan dikirim ke security@zand.ae. Kebijakan ini memiliki bagian Safe Harbor khusus dan menyatakan belum ada bug bounty berbayar, meski kontributor diakui melalui email. Pengungkapan publik memerlukan otorisasi tertulis dari bank.",
+      "restriction": "Tidak ada pengungkapan publik tanpa otorisasi tertulis eksplisit dari ZAND Bank dan jadwal pengungkapan terkoordinasi yang disepakati."
+    }
+  },
+  "_hashes": {
+    "ae-abu-dhabi-police-aman": {
+      "notes": "374de0e9"
+    },
+    "ae-alabrish-technologies": {
+      "notes": "e4005bb8"
+    },
+    "ae-careem": {
+      "notes": "789f81c9",
+      "restriction": "5f28b0c4"
+    },
+    "ae-cbuae-vdp": {
+      "notes": "c89601a6"
+    },
+    "ae-csc-national-vdp": {
+      "notes": "2a60056e",
+      "restriction": "bbe5ace2"
+    },
+    "ae-dabs-security": {
+      "notes": "9a1be62a",
+      "restriction": "996f752b"
+    },
+    "ae-dubai-desc-incident-reporting": {
+      "notes": "be7f6991"
+    },
+    "ae-emirates-nbd-vdp": {
+      "notes": "2c041a75",
+      "restriction": "db1c5b63"
+    },
+    "ae-etisalat": {
+      "notes": "d0a370dc"
+    },
+    "ae-gcgra-securitytxt": {
+      "notes": "e19869c2"
+    },
+    "ae-kerah": {
+      "notes": "1aff87fa",
+      "restriction": "ab30fc0f"
+    },
+    "ae-majid-al-futtaim": {
+      "notes": "123ace36"
+    },
+    "ae-mowazaf": {
+      "notes": "76dc684c"
+    },
+    "ae-namlcft-securitytxt": {
+      "notes": "8342a875"
+    },
+    "ae-noon": {
+      "notes": "0d3ea7ed",
+      "reward_details": "066d3d5e",
+      "restriction": "c210e560"
+    },
+    "ae-novalink": {
+      "notes": "747c16f3"
+    },
+    "ae-pwned-labs": {
+      "notes": "ec27ea3a"
+    },
+    "ae-tdra-aecert-incident": {
+      "notes": "ab8166e6",
+      "restriction": "304717ba"
+    },
+    "ae-wio-bank-vdp": {
+      "notes": "046f2b62",
+      "restriction": "b759296a"
+    },
+    "ae-zand-bank-vdp": {
+      "notes": "6f85555d",
+      "restriction": "288b1ccc"
+    }
+  }
+}

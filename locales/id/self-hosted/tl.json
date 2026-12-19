@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "TL"
+  },
+  "entries": {
+    "tl-tic-timor": {
+      "notes": "Tanpa pengakuan yang dijanjikan; info@tic.gov.tl; mengelola jaringan/data center pemerintah dengan unit keamanan siber; situs resmi perlu diverifikasi langsung di browser; kanal temuan pasif."
+    }
+  },
+  "_hashes": {
+    "tl-tic-timor": {
+      "notes": "dc84b1e9"
+    }
+  }
+}

@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CERT.TJ is the national computer emergency response team for the Tajik Internet segment. Its official site asks incidents to be reported by e-mail to info@cert.tj and lists phone +992 44 610 53 53. No disclosure policy, reward or safe-harbor statement is published.",
-      "id": "CERT.TJ adalah tim tanggap darurat komputer nasional untuk segmen internet Tajikistan. Situs resminya meminta insiden dilaporkan melalui e-mail ke info@cert.tj dan mencantumkan telepon +992 44 610 53 53. Tidak ada kebijakan pengungkapan, imbalan, atau pernyataan safe harbor yang dipublikasikan."
-    },
+    "notes": "CERT.TJ is the national computer emergency response team for the Tajik Internet segment. Its official site asks incidents to be reported by e-mail to info@cert.tj and lists phone +992 44 610 53 53. No disclosure policy, reward or safe-harbor statement is published.",
     "program_type": "passive"
   }
 ]

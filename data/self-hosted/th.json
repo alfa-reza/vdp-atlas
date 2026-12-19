@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "vague recognition promise (\"recognize your generosity\"); request a written acknowledgment; official CVD of Thailand's largest operator; vulnerability scanners explicitly banned; manual, minimal testing only; PGP requested; named reports only (no anonymity); vulnerability@ais.co.th",
-      "id": "janji pengakuan samar (\"recognize your generosity\"); minta pengakuan tertulis; CVD resmi operator terbesar Thailand; pemindai kerentanan eksplisit dilarang; pengujian manual minimal saja; PGP diminta; laporan wajib bernama (tidak anonim); vulnerability@ais.co.th"
-    }
+    "notes": "vague recognition promise (\"recognize your generosity\"); request a written acknowledgment; official CVD of Thailand's largest operator; vulnerability scanners explicitly banned; manual, minimal testing only; PGP requested; named reports only (no anonymity); vulnerability@ais.co.th"
   },
   {
     "id": "th-arpon-sao",
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Website security policy of Arphon subdistrict administrative organization (Surin province) with a responsible disclosure section. Reports go to saraban_06321306@dla.go.th, the LINE account @assystem or phone 044-558959. No scope, bounty or safe-harbor terms are stated.",
-      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Arphon (provinsi Surin) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06321306@dla.go.th, akun LINE @assystem atau telepon 044-558959. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
-    }
+    "notes": "Website security policy of Arphon subdistrict administrative organization (Surin province) with a responsible disclosure section. Reports go to saraban_06321306@dla.go.th, the LINE account @assystem or phone 044-558959. No scope, bounty or safe-harbor terms are stated."
   },
   {
     "id": "th-bandong-sao",
@@ -107,10 +101,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Website security policy of Ban Dong subdistrict administrative organization (Phitsanulok province) with a responsible disclosure section. Reports go to saraban_06650306@dla.go.th, the LINE account @assystem or phone 055-009-820. No scope, bounty or safe-harbor terms are stated.",
-      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Ban Dong (provinsi Phitsanulok) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06650306@dla.go.th, akun LINE @assystem atau telepon 055-009-820. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
-    }
+    "notes": "Website security policy of Ban Dong subdistrict administrative organization (Phitsanulok province) with a responsible disclosure section. Reports go to saraban_06650306@dla.go.th, the LINE account @assystem or phone 055-009-820. No scope, bounty or safe-harbor terms are stated."
   },
   {
     "id": "th-chomsa-at-municipality",
@@ -145,10 +136,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Website security policy of Chom Sa-at subdistrict municipality (Roi Et province) with a responsible disclosure section. Reports go to saraban_05451503@dla.go.th, the LINE account @assystem or phone 043-577330. No scope, bounty or safe-harbor terms are stated.",
-      "id": "Kebijakan keamanan situs web kotamadya kecamatan Chom Sa-at (provinsi Roi Et) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_05451503@dla.go.th, akun LINE @assystem atau telepon 043-577330. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
-    }
+    "notes": "Website security policy of Chom Sa-at subdistrict municipality (Roi Et province) with a responsible disclosure section. Reports go to saraban_05451503@dla.go.th, the LINE account @assystem or phone 043-577330. No scope, bounty or safe-harbor terms are stated."
   },
   {
     "id": "th-dot-knowledge",
@@ -180,10 +168,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; security.txt contact security@dot.go.th (aggregator-sourced; verify live); passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kontak security.txt security@dot.go.th (sumber agregator; verifikasi live); kanal temuan pasif"
-    }
+    "notes": "no recognition promised; security.txt contact security@dot.go.th (aggregator-sourced; verify live); passive-findings channel"
   },
   {
     "id": "th-etda-security-txt",
@@ -209,10 +194,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "ETDA is Thailand's Electronic Transactions Development Agency, a government agency under MDES. Its security.txt sits on the legacy path and its Expires date (2026-01-01) has passed; it lists helpdesk@etda.or.th and points to the agency's Information Security Policy. No safe-harbor or reward statement.",
-      "id": "ETDA adalah Badan Pengembangan Transaksi Elektronik Thailand, lembaga pemerintah di bawah MDES. security.txt-nya berada di jalur lama dan tanggal Expires-nya (2026-01-01) sudah lewat; isinya helpdesk@etda.or.th dan tautan ke Kebijakan Keamanan Informasi lembaga tersebut. Tidak ada pernyataan safe harbor atau imbalan."
-    },
+    "notes": "ETDA is Thailand's Electronic Transactions Development Agency, a government agency under MDES. Its security.txt sits on the legacy path and its Expires date (2026-01-01) has passed; it lists helpdesk@etda.or.th and points to the agency's Information Security Policy. No safe-harbor or reward statement.",
     "featured_beginner": false,
     "country_code": "TH",
     "pgp_key_url": null,
@@ -254,10 +236,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Funding Societies Thailand publishes a public VDP for website, cloud and mobile assets and accepts reports directly by email. It offers email acknowledgement and optional Hall of Fame recognition, but publishes no safe-harbor legal promise and no bounty.",
-      "id": "Funding Societies Thailand menerbitkan VDP publik untuk aset situs web, cloud, dan mobile serta menerima laporan langsung melalui email. Program memberi konfirmasi melalui email dan pengakuan Hall of Fame opsional, tetapi tidak menerbitkan janji safe harbor hukum atau bounty."
-    }
+    "notes": "Funding Societies Thailand publishes a public VDP for website, cloud and mobile assets and accepts reports directly by email. It offers email acknowledgement and optional Hall of Fame recognition, but publishes no safe-harbor legal promise and no bounty."
   },
   {
     "id": "th-itue-municipality",
@@ -292,10 +271,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Website security policy of Itue subdistrict municipality (Kalasin province) with a responsible disclosure section. Reports go to saraban@itue.go.th, the LINE account @assystem or phone 043840637. No scope, bounty or safe-harbor terms are stated.",
-      "id": "Kebijakan keamanan situs web kotamadya kecamatan Itue (provinsi Kalasin) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban@itue.go.th, akun LINE @assystem atau telepon 043840637. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
-    }
+    "notes": "Website security policy of Itue subdistrict municipality (Kalasin province) with a responsible disclosure section. Reports go to saraban@itue.go.th, the LINE account @assystem or phone 043840637. No scope, bounty or safe-harbor terms are stated."
   },
   {
     "id": "th-naanloei-municipality",
@@ -330,10 +306,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Website security policy of Na An subdistrict municipality (Loei province) with a responsible disclosure section. Reports go to saraban_05420107@dla.go.th, the LINE account @assystem or phone 042-833514; the page promises a response within 24-48 hours. No scope, bounty or safe-harbor terms are stated.",
-      "id": "Kebijakan keamanan situs web kotamadya kecamatan Na An (provinsi Loei) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_05420107@dla.go.th, akun LINE @assystem atau telepon 042-833514; halaman menjanjikan respons dalam 24-48 jam. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
-    }
+    "notes": "Website security policy of Na An subdistrict municipality (Loei province) with a responsible disclosure section. Reports go to saraban_05420107@dla.go.th, the LINE account @assystem or phone 042-833514; the page promises a response within 24-48 hours. No scope, bounty or safe-harbor terms are stated."
   },
   {
     "id": "th-nabc-national-agricultural-big-data-center",
@@ -367,10 +340,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; privacy policy explicitly instructs vulnerability reports to nabc@oae.go.th; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kebijakan privasi secara eksplisit menginstruksikan laporan kerentanan ke nabc@oae.go.th; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; privacy policy explicitly instructs vulnerability reports to nabc@oae.go.th; passive-findings channel"
   },
   {
     "id": "th-nadong-sao",
@@ -405,10 +375,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Website security policy of Na Dong subdistrict administrative organization (Bueng Kan province) with a responsible disclosure section. Reports go to saraban_06380505@dla.go.th, the LINE account @assystem or phone 042-490-864. No scope, bounty or safe-harbor terms are stated.",
-      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Na Dong (provinsi Bueng Kan) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06380505@dla.go.th, akun LINE @assystem atau telepon 042-490-864. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
-    }
+    "notes": "Website security policy of Na Dong subdistrict administrative organization (Bueng Kan province) with a responsible disclosure section. Reports go to saraban_06380505@dla.go.th, the LINE account @assystem or phone 042-490-864. No scope, bounty or safe-harbor terms are stated."
   },
   {
     "id": "th-phitsanulok-municipality",
@@ -444,10 +411,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "webmaster@phsmun.go.th; passive findings only",
-      "id": "webmaster@phsmun.go.th; temuan pasif saja"
-    }
+    "notes": "webmaster@phsmun.go.th; passive findings only"
   },
   {
     "category": "university",
@@ -469,10 +433,7 @@
       "EN"
     ],
     "name": "Prince of Songkla University (PSU)",
-    "notes": {
-      "en": "PSU's data-governance page publishes its Cyber Security and Information Security Policy B.E. 2567 (2024) and a \"แจ้งเหตุเกี่ยวกับ CyberSecurity\" (report cybersecurity incidents) section: Tel 0 7428 2241-43, Email dpo@psu.ac.th. No VDP or safe harbour statement is published.",
-      "id": "Halaman tata kelola data PSU menerbitkan Kebijakan Keamanan Siber dan Keamanan Informasi B.E. 2567 (2024) serta bagian \"แจ้งเหตุเกี่ยวกับ CyberSecurity\" (lapor insiden keamanan siber): Tel 0 7428 2241-43, Email dpo@psu.ac.th. Tidak ada VDP atau pernyataan safe harbour yang dipublikasikan."
-    },
+    "notes": "PSU's data-governance page publishes its Cyber Security and Information Security Policy B.E. 2567 (2024) and a \"แจ้งเหตุเกี่ยวกับ CyberSecurity\" (report cybersecurity incidents) section: Tel 0 7428 2241-43, Email dpo@psu.ac.th. No VDP or safe harbour statement is published.",
     "official_url": "https://dg.psu.ac.th/index.php/cybersecurity",
     "pgp_key_url": null,
     "policy_url": "https://dg.psu.ac.th/index.php/cybersecurity",
@@ -513,10 +474,7 @@
       "none"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "amount not published; per SCBX Group Bug Bounty Program guidelines",
-      "id": "nominal tidak dipublikasikan sesuai panduan SCBX Group Bug Bounty"
-    },
+    "reward_details": "amount not published; per SCBX Group Bug Bounty Program guidelines",
     "languages": [
       "EN",
       "TH"
@@ -524,10 +482,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Covers all SCB products and services and third-party components; excludes phishing, social engineering, physical security and DoS. Reports are made through the form on the Vulnerability Disclosure Policy platform. Only new, valid reports are rewarded, and one reward per vulnerability across SCBX Group. No explicit legal safe-harbor clause or public HoF is stated on the page.",
-      "id": "Mencakup seluruh produk dan layanan SCB serta komponen pihak ketiga; tidak termasuk phishing, social engineering, keamanan fisik, dan DoS. Laporan melalui formulir pada platform Vulnerability Disclosure Policy. Hanya laporan baru yang valid yang diberi hadiah, dan satu hadiah per kerentanan di seluruh SCBX Group. Tidak ada klausul safe harbor hukum eksplisit atau Hall of Fame publik di halaman tersebut."
-    }
+    "notes": "Covers all SCB products and services and third-party components; excludes phishing, social engineering, physical security and DoS. Reports are made through the form on the Vulnerability Disclosure Policy platform. Only new, valid reports are rewarded, and one reward per vulnerability across SCBX Group. No explicit legal safe-harbor clause or public HoF is stated on the page."
   },
   {
     "id": "th-thaicert-ncert-incident-coordination",
@@ -562,10 +517,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CERT under NCSA. Contact thaicert@ncsa.or.th, hotline 0-2114-3531, LINE official and THCert HelpDesk app. Handles incident reports and coordination. No VDP terms, safe harbor, HoF or reward are published.",
-      "id": "CERT nasional di bawah NCSA. Kontak thaicert@ncsa.or.th, hotline 0-2114-3531, LINE resmi, dan aplikasi THCert HelpDesk. Menangani laporan insiden dan koordinasi. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
-    }
+    "notes": "National CERT under NCSA. Contact thaicert@ncsa.or.th, hotline 0-2114-3531, LINE official and THCert HelpDesk app. Handles incident reports and coordination. No VDP terms, safe harbor, HoF or reward are published."
   },
   {
     "id": "th-thasongkhon-sao",
@@ -600,10 +552,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Website security policy of Tha Song Khon subdistrict administrative organization (Maha Sarakham province) with a responsible disclosure section. Reports go to saraban_06440106@dla.go.th, the LINE account @assystem or phone 043-758099. No scope, bounty or safe-harbor terms are stated.",
-      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Tha Song Khon (provinsi Maha Sarakham) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06440106@dla.go.th, akun LINE @assystem atau telepon 043-758099. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
-    }
+    "notes": "Website security policy of Tha Song Khon subdistrict administrative organization (Maha Sarakham province) with a responsible disclosure section. Reports go to saraban_06440106@dla.go.th, the LINE account @assystem or phone 043-758099. No scope, bounty or safe-harbor terms are stated."
   },
   {
     "id": "th-tklsao",
@@ -638,10 +587,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Website security policy of Thung Khao Luang subdistrict administrative organization (Roi Et province) with a responsible disclosure section. Reports go to saraban_06452001@dla.go.th, the LINE account @assystem or phone 043-658044. No scope, bounty or safe-harbor terms are stated.",
-      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Thung Khao Luang (provinsi Roi Et) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06452001@dla.go.th, akun LINE @assystem atau telepon 043-658044. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
-    }
+    "notes": "Website security policy of Thung Khao Luang subdistrict administrative organization (Roi Et province) with a responsible disclosure section. Reports go to saraban_06452001@dla.go.th, the LINE account @assystem or phone 043-658044. No scope, bounty or safe-harbor terms are stated."
   },
   {
     "id": "th-trang-city",
@@ -675,10 +621,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "personal Gmail contact; passive findings only",
-      "id": "kontak Gmail pribadi; temuan pasif saja"
-    }
+    "notes": "personal Gmail contact; passive findings only"
   },
   {
     "id": "th-uob-thailand",
@@ -713,10 +656,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition; ⚠️ weak class: reporters waive any incentive expectation and assign all rights in the vulnerability; passive findings only in practice",
-      "id": "tanpa pengakuan; ⚠️ kelas lemah: pelapor melepaskan ekspektasi insentif apa pun dan mengalihkan seluruh hak atas kerentanan; dalam praktik hanya temuan pasif"
-    }
+    "notes": "no recognition; ⚠️ weak class: reporters waive any incentive expectation and assign all rights in the vulnerability; passive findings only in practice"
   },
   {
     "id": "th-uthai-thani-city",
@@ -751,10 +691,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "explicit responsible-disclosure policy + SLA (first contact 3 workdays, fix/roadmap 30 days); security@uthaicity.go.th; no HoF; request a written reply",
-      "id": "kebijakan responsible disclosure eksplisit + SLA (kontak pertama 3 hari kerja, perbaikan/roadmap 30 hari); security@uthaicity.go.th; tanpa HoF; minta balasan tertulis"
-    }
+    "notes": "explicit responsible-disclosure policy + SLA (first contact 3 workdays, fix/roadmap 30 days); security@uthaicity.go.th; no HoF; request a written reply"
   },
   {
     "id": "th-wongnai-line-man-wongnai",
@@ -782,10 +719,7 @@
       "thanks"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Wongnai (part of LINE MAN Wongnai, Bangkok) publishes its own responsible disclosure policy. Reports go to security@lmwn.com; scope covers wongnai.com and subdomains plus the Wongnai apps. The page lists credited researchers in a Hall of Fame and states that whitehat testing is permitted, with a list of prohibited actions. No reward is offered.",
-      "id": "Wongnai (bagian dari LINE MAN Wongnai, Bangkok) menerbitkan kebijakan pengungkapan yang bertanggung jawab miliknya sendiri. Laporan dikirim ke security@lmwn.com; cakupannya meliputi wongnai.com dan subdomainnya serta aplikasi Wongnai. Halaman itu mencantumkan peneliti yang diberi kredit di Hall of Fame dan menyatakan pengujian whitehat diizinkan, dengan daftar tindakan yang dilarang. Tidak ada imbalan yang ditawarkan."
-    },
+    "notes": "Wongnai (part of LINE MAN Wongnai, Bangkok) publishes its own responsible disclosure policy. Reports go to security@lmwn.com; scope covers wongnai.com and subdomains plus the Wongnai apps. The page lists credited researchers in a Hall of Fame and states that whitehat testing is permitted, with a list of prohibited actions. No reward is offered.",
     "featured_beginner": false,
     "country_code": "TH",
     "pgp_key_url": null,

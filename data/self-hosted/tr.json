@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
-      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
-    }
+    "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
     "id": "tr-ak-ansa",
@@ -71,10 +68,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated.",
-      "id": "Produsen semen (JV Heidelberg Materials / Sabancı). security.txt dan kunci PGP dipublikasikan. Konfirmasi 3 hari kerja, triase 7 hari, remediasi 7-30 hari berdasar CVSS, embargo 90 hari. Tanpa batas peserta."
-    }
+    "notes": "Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated."
   },
   {
     "id": "tr-ak-yatirim",
@@ -110,10 +104,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
-      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
-    }
+    "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
     "id": "tr-ankara-film-festivali",
@@ -148,10 +139,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt; no testing authorization stated, reporting only.",
-      "id": "Kontak keamanan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
-    }
+    "notes": "Security contact published in security.txt; no testing authorization stated, reporting only."
   },
   {
     "id": "tr-appcircle",
@@ -187,10 +175,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No monetary or merchandise rewards; Critical findings listed in Hall of Fame.",
-      "id": "Tidak ada reward uang atau merchandise; temuan Critical dicantumkan di Hall of Fame."
-    }
+    "notes": "No monetary or merchandise rewards; Critical findings listed in Hall of Fame."
   },
   {
     "id": "tr-bahcesehir-university",
@@ -227,10 +212,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
-      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
-    }
+    "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
     "id": "tr-bildirim-io",
@@ -264,10 +246,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "thanks-list credit; SSRF/tenant-isolation/API-key surface",
-      "id": "kredit thanks list; permukaan SSRF/isolasi tenant/API keys"
-    }
+    "notes": "thanks-list credit; SSRF/tenant-isolation/API-key surface"
   },
   {
     "id": "tr-boyner",
@@ -302,10 +281,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
-      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
-    }
+    "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
     "id": "tr-brandefense",
@@ -341,10 +317,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope is Brandefense-owned systems; test only with own accounts and stop once confirmed.",
-      "id": "Scope sistem milik Brandefense; uji hanya dengan akun sendiri dan berhenti setelah terkonfirmasi."
-    }
+    "notes": "Scope is Brandefense-owned systems; test only with own accounts and stop once confirmed."
   },
   {
     "id": "tr-btcturk",
@@ -380,10 +353,7 @@
     "restriction": null,
     "source": "public-bugbounty-programs",
     "featured_beginner": false,
-    "notes": {
-      "en": "BtcTurk publishes a reward program page; reports reach security@btcturk.com via its security.txt.",
-      "id": "BtcTurk menerbitkan halaman program imbalan; laporan disampaikan ke security@btcturk.com melalui security.txt-nya."
-    }
+    "notes": "BtcTurk publishes a reward program page; reports reach security@btcturk.com via its security.txt."
   },
   {
     "id": "tr-cagalogluhamami",
@@ -419,10 +389,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "tr-denizbank",
@@ -457,10 +424,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap.",
-      "id": "Bank Türkiye (grup Emirates NBD). Cakupan: aplikasi web/mobile, API, web/mobile Wina dan Moskwa, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Daftar di luar cakupan panjang. Tanpa SLA atau hadiah yang dipublikasikan. Tanpa batas peserta."
-    }
+    "notes": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap."
   },
   {
     "id": "tr-denktas",
@@ -497,10 +461,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted.",
-      "id": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
-    }
+    "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
     "id": "tr-dream-games",
@@ -536,10 +497,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes a cybersecurity contact email only; no policy, scope or safe-harbour statement is published.",
-      "id": "security.txt hanya memuat email kontak keamanan siber; tidak ada kebijakan, cakupan, atau pernyataan safe harbour."
-    }
+    "notes": "security.txt publishes a cybersecurity contact email only; no policy, scope or safe-harbour statement is published."
   },
   {
     "id": "tr-elle",
@@ -574,10 +532,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt; no testing authorization stated, reporting only.",
-      "id": "Kontak keamanan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
-    }
+    "notes": "Security contact published in security.txt; no testing authorization stated, reporting only."
   },
   {
     "id": "tr-emko-elektronik",
@@ -612,10 +567,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Industrial electronics PSIRT. Scope: supported product firmware/software, mobile apps, web portals, APIs, cloud backends, update/signing infrastructure. Acknowledgement 3 business days; risk-based triage/fix; harmonized reporting for actively exploited issues. No participant limit.",
-      "id": "PSIRT elektronik industri. Cakupan: firmware/perangkat lunak produk yang didukung, aplikasi mobile, portal web, API, backend cloud, infrastruktur pembaruan/tanda tangan. Konfirmasi 3 hari kerja; triase/perbaikan berbasis risiko; pelaporan terharmonisasi untuk eksploitasi aktif. Tanpa batas peserta."
-    }
+    "notes": "Industrial electronics PSIRT. Scope: supported product firmware/software, mobile apps, web portals, APIs, cloud backends, update/signing infrastructure. Acknowledgement 3 business days; risk-based triage/fix; harmonized reporting for actively exploited issues. No participant limit."
   },
   {
     "id": "tr-erdem-hastahanesi",
@@ -650,10 +602,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt; no testing authorization stated, reporting only.",
-      "id": "Kontak keamanan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
-    }
+    "notes": "Security contact published in security.txt; no testing authorization stated, reporting only."
   },
   {
     "id": "tr-global-menkul-degerler",
@@ -689,10 +638,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt points to a disclosure report portal with an acknowledgments page; no testing authorization stated, reporting only.",
-      "id": "Security.txt mengarah ke portal laporan disclosure dengan halaman acknowledgments; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
-    }
+    "notes": "Security.txt points to a disclosure report portal with an acknowledgments page; no testing authorization stated, reporting only."
   },
   {
     "id": "tr-hopi",
@@ -720,10 +666,7 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Reports are rewarded as per Hopi's own reward policy; amounts are not stated in security.txt.",
-      "id": "Laporan diberi imbalan sesuai kebijakan imbalan Hopi sendiri; nominal tidak dinyatakan di security.txt."
-    },
+    "reward_details": "Reports are rewarded as per Hopi's own reward policy; amounts are not stated in security.txt.",
     "languages": [
       "TR",
       "EN"
@@ -731,10 +674,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt invites bounty hunters to forward vulnerabilities found in Hopi systems and states reports are rewarded per its own reward policy; no safe harbor stated.",
-      "id": "security.txt mengundang bounty hunter meneruskan kerentanan yang ditemukan di sistem Hopi dan menyatakan laporan diberi imbalan sesuai kebijakan imbalannya; safe harbor tidak dinyatakan."
-    }
+    "notes": "security.txt invites bounty hunters to forward vulnerabilities found in Hopi systems and states reports are rewarded per its own reward policy; no safe harbor stated."
   },
   {
     "id": "tr-i-stanbul-b-y-k-ehir-belediyesi-i-bb",
@@ -768,10 +708,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Checked IBB and major municipalities: none publishes a VDP or security.txt, only general information-security policies. Passive reporting via USOM only; do not test.",
-      "id": "Pemeriksaan IBB dan sejumlah pemda besar tidak menemukan VDP maupun security.txt resmi, hanya kebijakan keamanan informasi umum. Pelaporan pasif lewat USOM saja; jangan menguji."
-    }
+    "notes": "Checked IBB and major municipalities: none publishes a VDP or security.txt, only general information-security policies. Passive reporting via USOM only; do not test."
   },
   {
     "id": "tr-ifade-ozgurlugu-dernegi",
@@ -807,10 +744,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a general contact email only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan email kontak umum; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a general contact email only; no testing permission is stated."
   },
   {
     "id": "tr-ihlas-haber-ajansi",
@@ -846,10 +780,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists sysadmin contacts (also serhat.umar@iha.com.tr); the linked security-policy page returned 404 and no testing permission is stated.",
-      "id": "security.txt mencantumkan kontak sysadmin (juga serhat.umar@iha.com.tr); halaman security-policy yang ditautkan mengembalikan 404 dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists sysadmin contacts (also serhat.umar@iha.com.tr); the linked security-policy page returned 404 and no testing permission is stated."
   },
   {
     "id": "tr-marka-studio",
@@ -885,10 +816,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy asks reporters to email noticed vulnerabilities and states there is no paid bug bounty; no testing permission is stated.",
-      "id": "Kebijakan responsible disclosure meminta pelapor mengirim email tentang kerentanan yang disadari dan menyatakan tidak ada bug bounty berbayar; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Responsible disclosure policy asks reporters to email noticed vulnerabilities and states there is no paid bug bounty; no testing permission is stated."
   },
   {
     "id": "tr-milli-piyango-sisal-ans",
@@ -922,10 +850,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National lottery operator. Acknowledgement within 3 business days. No scope list, no fix SLA, no safe harbor stated. Passive reporting channel only.",
-      "id": "Operator lotre nasional. Konfirmasi 3 hari kerja. Tanpa daftar cakupan, SLA perbaikan, atau safe harbor tertulis. Hanya kanal pelaporan pasif."
-    }
+    "notes": "National lottery operator. Acknowledgement within 3 business days. No scope list, no fix SLA, no safe harbor stated. Passive reporting channel only."
   },
   {
     "id": "tr-ongsec",
@@ -962,10 +887,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Corporate security disclosure policy offering acknowledgements and CVE credit.",
-      "id": "Kebijakan pengungkapan keamanan perusahaan yang menawarkan pengakuan dan kredit CVE."
-    }
+    "notes": "Corporate security disclosure policy offering acknowledgements and CVE credit."
   },
   {
     "id": "tr-pistar-turkiye",
@@ -1000,10 +922,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Privacy and security policy lists info@pistar.com.tr for security notifications; no testing authorization is stated, report findings only.",
-      "id": "Kebijakan privasi dan keamanan mencantumkan info@pistar.com.tr untuk notifikasi keamanan; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
-    }
+    "notes": "Privacy and security policy lists info@pistar.com.tr for security notifications; no testing authorization is stated, report findings only."
   },
   {
     "id": "tr-pona-teknoloji",
@@ -1039,10 +958,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "acknowledgments list (2026 empty) + written letter on request; confirm scope by email first",
-      "id": "daftar pengakuan (2026 kosong) + surat terima kasih tertulis atas permintaan; konfirmasi scope via email dulu"
-    }
+    "notes": "acknowledgments list (2026 empty) + written letter on request; confirm scope by email first"
   },
   {
     "id": "tr-rumeli-universitesi",
@@ -1078,10 +994,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Istanbul Rumeli University; security.txt expired 2025-12-01. Security contact published via security.txt only; no testing authorization is stated, report findings only.",
-      "id": "Universitas Rumeli Istanbul; security.txt kedaluwarsa 2025-12-01. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
-    }
+    "notes": "Istanbul Rumeli University; security.txt expired 2025-12-01. Security contact published via security.txt only; no testing authorization is stated, report findings only."
   },
   {
     "id": "tr-tekirdag-namik-kemal-university",
@@ -1117,10 +1030,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists the university IT department contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak unit IT universitas; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists the university IT department contact only; no testing permission is stated."
   },
   {
     "id": "tr-tekno-borsa",
@@ -1156,10 +1066,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "B2B electronics marketplace. Scope: teknoborsa.com and subdomains, api/app mobile web, Android/iOS com.teknoborsa.app, admin (own account only). First response 24 h, triage 7 days, remediation 7-90 days by CVSS, embargo 90+30 days. No foreign-researcher limit stated. No AI rules stated.",
-      "id": "Marketplace elektronik B2B. Cakupan: teknoborsa.com dan subdomain, api/app mobile web, Android/iOS com.teknoborsa.app, admin (hanya akun sendiri). Respons pertama 24 jam, triase 7 hari, remediasi 7-90 hari berdasar CVSS, embargo 90+30 hari. Tidak ada batas peneliti asing. Belum ada aturan AI."
-    }
+    "notes": "B2B electronics marketplace. Scope: teknoborsa.com and subdomains, api/app mobile web, Android/iOS com.teknoborsa.app, admin (own account only). First response 24 h, triage 7 days, remediation 7-90 days by CVSS, embargo 90+30 days. No foreign-researcher limit stated. No AI rules stated."
   },
   {
     "id": "tr-togg",
@@ -1195,10 +1102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "tr-turkey",
@@ -1232,10 +1136,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "trcert@usom.gov.tr; report form https://www.usom.gov.tr/ihbar-bildir.html; USOM functions sit under Siber Guvenlik Baskanligi; passive findings only; TESKI/SASKI are vendor Nextcloud instances.",
-      "id": "trcert@usom.gov.tr; formulir https://www.usom.gov.tr/ihbar-bildir.html; fungsi USOM berada di bawah Siber Guvenlik Baskanligi; hanya temuan pasif; TESKI/SASKI adalah instans vendor Nextcloud."
-    }
+    "notes": "trcert@usom.gov.tr; report form https://www.usom.gov.tr/ihbar-bildir.html; USOM functions sit under Siber Guvenlik Baskanligi; passive findings only; TESKI/SASKI are vendor Nextcloud instances."
   },
   {
     "id": "tr-turmob",
@@ -1271,10 +1172,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "tr-ufuk-universitesi",
@@ -1310,10 +1208,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif universitas melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "University passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "tr-urly",
@@ -1349,10 +1244,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Link management platform with a disclosure policy permitting good-faith testing within limits and an explicit safe harbor.",
-      "id": "Platform manajemen tautan dengan kebijakan pengungkapan yang mengizinkan pengujian good faith dalam batas dan safe harbor eksplisit."
-    }
+    "notes": "Link management platform with a disclosure policy permitting good-faith testing within limits and an explicit safe harbor."
   },
   {
     "id": "tr-yerebatan-sarn-c-basilica-cistern",
@@ -1387,9 +1279,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "municipal asset contact",
-      "id": "kontak aset pemkot"
-    }
+    "notes": "municipal asset contact"
   }
 ]

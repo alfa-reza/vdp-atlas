@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "ZM"
+  },
+  "entries": {
+    "zm-devosec": {
+      "notes": "tanpa pengakuan yang dijanjikan; ack 3 hari kerja; sistem klien memerlukan izin tertulis klien"
+    },
+    "zm-zcsa-cirt": {
+      "notes": "Terbuka untuk peneliti internasional. layanan Vulnerability Coordination formal: bila peneliti atau publik menemukan kerentanan di sistem Zambia, ZCSA memfasilitasi responsible disclosure sebagai perantara tepercaya dengan organisasi terdampak; incidents@csa.gov.zm"
+    }
+  },
+  "_hashes": {
+    "zm-devosec": {
+      "notes": "49c5ad9f"
+    },
+    "zm-zcsa-cirt": {
+      "notes": "158693b4"
+    }
+  }
+}

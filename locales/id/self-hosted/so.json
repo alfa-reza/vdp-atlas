@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SO"
+  },
+  "entries": {
+    "so-somcirt": {
+      "notes": "tanpa pengakuan yang dijanjikan; baru diluncurkan di bawah NCA; verifikasi URL/kontak resmi secara live; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "so-somcirt": {
+      "notes": "b4b17720"
+    }
+  }
+}

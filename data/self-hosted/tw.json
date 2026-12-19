@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. active monthly Hall of Fame (±50 names/year, incl. Indonesian researchers); responsible-reporting rules without a written non-prosecution promise; ack ≤3 workdays; compensation explicitly not considered; manual analysis + PoC required; tool-only reports are deprioritized",
-      "id": "Terbuka untuk peneliti internasional. Hall of Fame bulanan aktif (±50 nama/tahun, termasuk peneliti Indonesia); aturan responsible reporting tanpa janji anti-penuntutan tertulis; akui ≤3 hari kerja; kompensasi eksplisit tidak dipertimbangkan; analisis manual + PoC wajib; laporan murni tool dideprioritaskan"
-    }
+    "notes": "Open to international researchers. active monthly Hall of Fame (±50 names/year, incl. Indonesian researchers); responsible-reporting rules without a written non-prosecution promise; ack ≤3 workdays; compensation explicitly not considered; manual analysis + PoC required; tool-only reports are deprioritized"
   },
   {
     "id": "tw-auo-display-plus",
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. advisory + CVE credit + HoF; anonymous reports accepted; policy v1.0 Nov 2026",
-      "id": "Terbuka untuk peneliti internasional. kredit advisory + CVE + HoF; laporan anonim diterima; kebijakan v1.0 Nov 2026"
-    }
+    "notes": "Open to international researchers. advisory + CVE credit + HoF; anonymous reports accepted; policy v1.0 Nov 2026"
   },
   {
     "id": "tw-britemed",
@@ -99,10 +93,7 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Reward amount is set by the BriteMED reward committee based on complexity, severity, and affected users.",
-      "id": "Jumlah imbalan ditetapkan komite imbalan BriteMED berdasarkan kompleksitas, tingkat keparahan, dan pengguna terdampak."
-    },
+    "reward_details": "Reward amount is set by the BriteMED reward committee based on complexity, severity, and affected users.",
     "languages": [
       "EN",
       "ZH"
@@ -110,10 +101,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security bounty for BriteMED products and system software. Encrypt reports with the PGP key on the official page. Safe harbor is not stated.",
-      "id": "Bounty keamanan untuk produk dan perangkat lunak sistem BriteMED. Enkripsi laporan dengan kunci PGP di halaman resmi. Safe harbor tidak dinyatakan."
-    }
+    "notes": "Security bounty for BriteMED products and system software. Encrypt reports with the PGP key on the official page. Safe harbor is not stated."
   },
   {
     "id": "tw-d-link-security",
@@ -147,10 +135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit; security@dlink.com",
-      "id": "advisory dengan referensi pelapor/CVE (pola lama); kanal lemah, halaman kebijakan terkini belum terverifikasi; lebih baik laporkan kerentanan produk D-Link via TWCERT/CC untuk kredit CVE/TVN; security@dlink.com"
-    }
+    "notes": "advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit; security@dlink.com"
   },
   {
     "id": "tw-fisac",
@@ -184,10 +169,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Established by Taiwan's Financial Supervisory Commission in 2017, F-ISAC shares cyber threat intelligence with member banks, securities and insurance firms. Public contacts are service@fisac.tw and the intelligence sharing/reporting mailbox notice@fisac.tw.",
-      "id": "Didirikan oleh Komisi Pengawas Keuangan Taiwan pada 2017, F-ISAC berbagi intelijen ancaman siber dengan lembaga keuangan anggota dari sektor perbankan, sekuritas, dan asuransi. Kontak publiknya service@fisac.tw dan kotak surat berbagi intelijen/pelaporan notice@fisac.tw."
-    },
+    "notes": "Established by Taiwan's Financial Supervisory Commission in 2017, F-ISAC shares cyber threat intelligence with member banks, securities and insurance firms. Public contacts are service@fisac.tw and the intelligence sharing/reporting mailbox notice@fisac.tw.",
     "program_type": "passive"
   },
   {
@@ -223,10 +205,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition",
-      "id": "perantara tepercaya situs pemerintah termasuk kota; publikasi terbuka + ID ZD-xxxx; kompetisi tinggi"
-    }
+    "notes": "trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition"
   },
   {
     "id": "tw-htc",
@@ -260,10 +239,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Taiwanese consumer electronics maker with a product security page.",
-      "id": "Produsen elektronik konsumen asal Taiwan dengan halaman keamanan produk."
-    }
+    "notes": "Taiwanese consumer electronics maker with a product security page."
   },
   {
     "id": "tw-ite-tech-psirt",
@@ -297,10 +273,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "product advisories still empty (\"TBA\"); first-reporter opportunity; Taiwan PSIRT with explicit safe harbor; PSIRT@ite.com.tw, PGP published, ISO 29147/30111; verify the exact policy wording directly in a browser before reporting",
-      "id": "advisory produk masih kosong (\"TBA\"); peluang pelapor pertama; PSIRT Taiwan dengan safe harbor eksplisit; PSIRT@ite.com.tw, PGP diterbitkan, ISO 29147/30111; verifikasi redaksi kebijakan langsung di browser sebelum melapor"
-    }
+    "notes": "product advisories still empty (\"TBA\"); first-reporter opportunity; Taiwan PSIRT with explicit safe harbor; PSIRT@ite.com.tw, PGP published, ISO 29147/30111; verify the exact policy wording directly in a browser before reporting"
   },
   {
     "id": "tw-lilin-psirt",
@@ -334,10 +307,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public Security Bulletins; reporter credit not promised; reply ≤72h; camera/NVR/VMS niche; confirm the reporting email directly on the live page",
-      "id": "Security Bulletins publik; kredit pelapor tidak dijanjikan; balas ≤72 jam; niche kamera/NVR/VMS; konfirmasi email pelaporan langsung di halaman resmi"
-    }
+    "notes": "public Security Bulletins; reporter credit not promised; reply ≤72h; camera/NVR/VMS niche; confirm the reporting email directly on the live page"
   },
   {
     "id": "tw-mediatek-product-security",
@@ -371,10 +341,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Acknowledgements page + monthly bulletins marking report source (mostly External); disclosure-policy page unverified; high competition and a steep chipset-research barrier; low priority for an early public credit",
-      "id": "halaman Acknowledgements + buletin bulanan mencantumkan sumber laporan (mayoritas External); halaman kebijakan disclosure belum terverifikasi; kompetisi tinggi dan hambatan riset chipset besar; prioritas rendah untuk kredit publik awal"
-    }
+    "notes": "Acknowledgements page + monthly bulletins marking report source (mostly External); disclosure-policy page unverified; high competition and a steep chipset-research barrier; low priority for an early public credit"
   },
   {
     "id": "tw-ntu-information-security-center",
@@ -407,10 +374,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National Taiwan University's Information Security Center lists security@ntu.edu.tw and abuse@ntu.edu.tw plus a phone number for security incident reports. The isms.ntu.edu.tw page documents the reporting procedure via scyteam@ntu.edu.tw. No VDP policy or safe harbor statement was found.",
-      "id": "Pusat Keamanan Informasi Universitas Nasional Taiwan mencantumkan security@ntu.edu.tw dan abuse@ntu.edu.tw beserta nomor telepon untuk pelaporan insiden keamanan. Halaman isms.ntu.edu.tw menjelaskan prosedur pelaporan melalui scyteam@ntu.edu.tw. Tidak ditemukan kebijakan VDP maupun pernyataan safe harbor."
-    },
+    "notes": "National Taiwan University's Information Security Center lists security@ntu.edu.tw and abuse@ntu.edu.tw plus a phone number for security incident reports. The isms.ntu.edu.tw page documents the reporting procedure via scyteam@ntu.edu.tw. No VDP policy or safe harbor statement was found.",
     "program_type": "passive"
   },
   {
@@ -447,10 +411,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy with a defined testing scope for the main domain and subdomains; reports go through Instagram DM. No reward is stated.",
-      "id": "Kebijakan responsible disclosure dengan scope pengujian untuk domain utama dan subdomain; laporan melalui DM Instagram. Imbalan tidak dinyatakan."
-    }
+    "notes": "Responsible disclosure policy with a defined testing scope for the main domain and subdomains; reports go through Instagram DM. No reward is stated."
   },
   {
     "id": "tw-super-8-studio",
@@ -485,10 +446,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "SUPER 8 Studio is an enterprise AI platform whose security.txt lists reporting contacts. Reporting channel only; no permission to test is stated.",
-      "id": "SUPER 8 Studio adalah platform AI enterprise yang security.txt-nya mencantumkan kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "SUPER 8 Studio is an enterprise AI platform whose security.txt lists reporting contacts. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "tw-synology",
@@ -522,10 +480,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Taiwanese NAS and storage vendor with a security bounty program.",
-      "id": "Vendor penyimpanan dan NAS asal Taiwan dengan program bounty keamanan."
-    }
+    "notes": "Taiwanese NAS and storage vendor with a security bounty program."
   },
   {
     "id": "tw-taipei-city-cybersecurity-center",
@@ -560,10 +515,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official contact page of the Taipei City cybersecurity team; reachable by phone through the 1999 hotline or 02-27208889 (security center extension 51501). Internal incident reporting only, no public vulnerability intake is published.",
-      "id": "Halaman kontak resmi tim keamanan siber Pemerintah Kota Taipei; dapat dihubungi melalui hotline 1999 atau 02-27208889 (ekstensi pusat keamanan 51501). Hanya pelaporan insiden internal, tidak ada saluran publik untuk melaporkan kerentanan."
-    }
+    "notes": "Official contact page of the Taipei City cybersecurity team; reachable by phone through the 1999 hotline or 02-27208889 (security center extension 51501). Internal incident reporting only, no public vulnerability intake is published."
   },
   {
     "id": "tw-tanet-cert",
@@ -597,10 +549,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; education-network CERT that forwards TWCERT/CC alerts to campuses; report campus-site findings to the campus itself and request a written reply; service@cert.tanet.edu.tw; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CERT jaringan pendidikan yang meneruskan alert TWCERT/CC ke kampus; laporkan temuan situs kampus ke kampus terkait dan minta balasan tertulis; service@cert.tanet.edu.tw; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; education-network CERT that forwards TWCERT/CC alerts to campuses; report campus-site findings to the campus itself and request a written reply; service@cert.tanet.edu.tw; passive-findings channel"
   },
   {
     "id": "tw-twcert-cc-coordinated-vulnerability-disclosure",
@@ -636,10 +585,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. official CVE credit (CNA since 2018) + Taiwan Vulnerability Note publication naming the reporter (nickname/organisation allowed, anonymous on request); publish ≤90 calendar days; scope is product vulnerabilities within CNA scope; website/SaaS-only findings receive no CVE; test products you own, government sites go via HITCON ZeroDay; cve@cert.org.tw (PGP)",
-      "id": "Terbuka untuk peneliti internasional. kredit CVE resmi (CNA sejak 2018) + publikasi Taiwan Vulnerability Note mencantumkan pelapor; publikasi ≤90 hari kalender; CVD produk saja; uji produk milik sendiri, situs pemerintah lewat HITCON ZeroDay; kerentanan situs web/SaaS tidak diterbitkan CVE; cve@cert.org.tw (PGP)"
-    }
+    "notes": "Open to international researchers. official CVE credit (CNA since 2018) + Taiwan Vulnerability Note publication naming the reporter (nickname/organisation allowed, anonymous on request); publish ≤90 calendar days; scope is product vulnerabilities within CNA scope; website/SaaS-only findings receive no CVE; test products you own, government sites go via HITCON ZeroDay; cve@cert.org.tw (PGP)"
   },
   {
     "id": "tw-zytemp-radiant-innovation",
@@ -673,10 +619,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition stated; scope covers websites + products + services, so web findings need no hardware; lean/new-looking program, very low competition; inbound-psirt-v26@radiantek.com.tw",
-      "id": "pengakuan tidak dinyatakan; cakupan mencakup websites + products + services sehingga temuan web tanpa perangkat keras; program ramping/tampak baru, kompetisi sangat rendah; inbound-psirt-v26@radiantek.com.tw"
-    }
+    "notes": "no recognition stated; scope covers websites + products + services, so web findings need no hardware; lean/new-looking program, very low competition; inbound-psirt-v26@radiantek.com.tw"
   },
   {
     "id": "tw-zyxel-psirt",
@@ -710,9 +653,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed); security@zyxel.com.tw",
-      "id": "advisory keamanan publik; kredit pelapor belum terkonfirmasi; tanyakan saat melapor; eksplisit tanpa bug bounty/reward; laporan wajib Bahasa Inggris dan didemonstrasikan pada perangkat fisik dengan firmware terbaru (emulasi/analisis statis saja tidak dinilai); security@zyxel.com.tw"
-    }
+    "notes": "public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed); security@zyxel.com.tw"
   }
 ]

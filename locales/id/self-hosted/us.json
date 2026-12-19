@@ -1,0 +1,2685 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "US"
+  },
+  "entries": {
+    "us-4leggedit": {
+      "notes": "Hall of Fame rinci (narasi temuan + tindakan korektif; pengujian baik non-kerentanan dikreditkan sebagai Security Contributions); target ack ≤3 hari kerja, triase ≤7; volume laporan tinggi; temuan kelas header habis, gali lebih dalam; ambil email laporan persis dari halaman live"
+    },
+    "us-abbott": {
+      "notes": "Perusahaan produk kesehatan asal Amerika Serikat dengan kebijakan pengungkapan produk terkoordinasi."
+    },
+    "us-abundera": {
+      "notes": "Halaman keamanan dan security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    },
+    "us-achieva-credit-union": {
+      "notes": "Credit union Florida; ruang lingkup www.achievacu.com. Aturan data ketat (hentikan pengujian saat menemukan PII/PHI). Tanpa batas peserta."
+    },
+    "us-ada-oh-securitytxt": {
+      "notes": "security.txt bertanda tangan PGP mencantumkan kontak keamanan penyedia situs desa, Muni-Link; tidak ada halaman kebijakan publik."
+    },
+    "us-adafruit": {
+      "notes": "Pembuat elektronika dan perangkat keras sumber terbuka asal Amerika Serikat dengan halaman pelaporan masalah keamanan."
+    },
+    "us-agent-legend": {
+      "notes": "Perusahaan perangkat lunak pemasaran asal Amerika Serikat dengan kebijakan pengungkapan kerentanan khusus."
+    },
+    "us-aims360": {
+      "notes": "Vendor perangkat lunak perusahaan asal Amerika Serikat untuk bisnis mode dan pakaian dengan halaman respons kerentanan."
+    },
+    "us-alaska-air": {
+      "notes": "Maskapai penerbangan Amerika Serikat dengan halaman pelaporan masalah keamanan."
+    },
+    "us-alsco": {
+      "notes": "Perusahaan jasa linen dan seragam asal Amerika Serikat dengan halaman pelaporan bug; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-amber": {
+      "notes": "Halaman keamanan memuat bagian Report a Vulnerability dan kontak keamanan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    },
+    "us-amd": {
+      "notes": "Perusahaan semikonduktor asal Amerika Serikat dengan halaman tanggap insiden keamanan produk."
+    },
+    "us-american-battle-monuments-commission": {
+      "notes": "Badan federal AS yang mengelola pemakaman dan monumen militer di luar negeri."
+    },
+    "us-amtrust-financial-services": {
+      "notes": "Terbuka untuk peneliti internasional. Hall of Fame; akun uji saja; konfirmasi aset cakupan melalui email terlebih dahulu. Catatan: URL GetFile.aspx lama mengembalikan 404; PDF aktif ada di AmtrustFinancial/files/95/."
+    },
+    "us-analog-devices": {
+      "notes": "Produsen semikonduktor asal AS yang berkantor pusat di Wilmington, Massachusetts, dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-andreessen-horowitz": {
+      "notes": "Firma modal ventura asal AS yang berkantor pusat di Menlo Park, California, dengan kebijakan keamanan dan security.txt. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-anne-arundel-county": {
+      "notes": "Terbuka untuk peneliti internasional. kredit HackerOne; scope wildcard *.aacounty.org, safe harbor template federal; SLA portal HackerOne perlu cek live"
+    },
+    "us-anomali": {
+      "notes": "SaaS intelijen keamanan asal AS yang berkantor pusat di Redwood City, California, dengan halaman keamanan."
+    },
+    "us-apex-nc-securitytxt": {
+      "notes": "security.txt mencantumkan email staf Town sebagai kontak keamanan; tidak ada kebijakan publik atau aturan pengujian yang tertaut."
+    },
+    "us-aptible": {
+      "notes": "Perusahaan PaaS dan keamanan asal AS dengan halaman pengungkapan bertanggung jawab."
+    },
+    "us-arizona-cyber-command": {
+      "notes": "Arizona Cyber Command mengoperasikan pusat operasi keamanan negara bagian untuk deteksi, pelaporan, dan respons terpusat atas insiden dan pelanggaran keamanan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "us-artsy": {
+      "notes": "Marketplace seni asal AS yang berkantor pusat di New York dengan halaman keamanan."
+    },
+    "us-ashby": {
+      "notes": "SaaS rekrutmen asal AS yang berkantor pusat di San Francisco dengan halaman pengungkapan kerentanan."
+    },
+    "us-audere": {
+      "notes": "Organisasi nirlaba perangkat lunak kesehatan global asal AS yang berkantor pusat di Seattle, Washington, dengan halaman keamanan."
+    },
+    "us-authentik": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "us-automox": {
+      "notes": "SaaS operasi IT asal AS yang berkantor pusat di Boulder, Colorado, dengan halaman pengungkapan bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-avalara": {
+      "notes": "SaaS perangkat lunak pajak asal AS yang berkantor pusat di Seattle, Washington, dengan halaman pengungkapan bertanggung jawab."
+    },
+    "us-avanade": {
+      "notes": "Konsultan IT asal AS yang berkantor pusat di Seattle, Washington, dengan halaman pengungkapan bertanggung jawab."
+    },
+    "us-axiommsl": {
+      "notes": "Perusahaan perangkat lunak keuangan asal AS yang berkantor pusat di New York dengan halaman pengungkapan bertanggung jawab."
+    },
+    "us-axon": {
+      "notes": "Perusahaan teknologi penegakan hukum asal AS yang berkantor pusat di Scottsdale, Arizona, dengan halaman pengungkapan kerentanan."
+    },
+    "us-backblaze": {
+      "notes": "Penyedia cadangan dan penyimpanan cloud AS yang berkantor pusat di San Mateo, California."
+    },
+    "us-baker-donelson": {
+      "notes": "Firma hukum AS yang berkantor pusat di Memphis, Tennessee, dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "us-bankerly": {
+      "notes": "Bagian responsible disclosure menerima laporan dengan detail reproduksi, berkomitmen mengonfirmasi dalam dua hari kerja, dan berjanji tidak mengejar peneliti beritikad baik."
+    },
+    "us-basecamp": {
+      "notes": "SaaS manajemen proyek AS dari 37signals yang berkantor pusat di Chicago, Illinois."
+    },
+    "us-baxter": {
+      "notes": "Perusahaan produk medis AS yang berkantor pusat di Deerfield, Illinois, dengan halaman keamanan produk."
+    },
+    "us-bazaarvoice": {
+      "notes": "SaaS konten buatan pengguna AS yang berkantor pusat di Austin, Texas; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-bd": {
+      "notes": "Perusahaan teknologi medis AS Becton Dickinson dengan halaman pengungkapan kerentanan keamanan siber."
+    },
+    "us-beanstalk": {
+      "notes": "Layanan Git dan deployment terkelola AS dari Wildbit di Philadelphia."
+    },
+    "us-beckman-coulter": {
+      "notes": "Perusahaan diagnostik medis AS yang berkantor pusat di Brea, California."
+    },
+    "us-belkin": {
+      "notes": "Produsen elektronik konsumen AS yang berkantor pusat di El Segundo, California."
+    },
+    "us-bentley": {
+      "notes": "Perusahaan perangkat lunak infrastruktur AS yang berkantor pusat di Exton, Pennsylvania; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-best-buy": {
+      "notes": "Peritel elektronik AS yang berkantor pusat di Richfield, Minnesota; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-beyond-trust": {
+      "notes": "Perusahaan perangkat lunak keamanan AS yang berkantor pusat di Johns Creek, Georgia."
+    },
+    "us-bishop-fox": {
+      "notes": "Konsultan keamanan ofensif AS yang berkantor pusat di Tempe, Arizona."
+    },
+    "us-bitgo": {
+      "notes": "Perusahaan kustodian mata uang kripto AS yang berkantor pusat di San Francisco, California."
+    },
+    "us-bitpay": {
+      "notes": "Perusahaan pembayaran mata uang kripto AS yang berkantor pusat di Atlanta, Georgia; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-bizmerlin": {
+      "notes": "Perusahaan perangkat lunak HR AS BizMerlinHR (kini ClayHR) yang berkantor pusat di Reston, Virginia."
+    },
+    "us-blackboard": {
+      "notes": "Vendor EdTech/LMS. Kiriman anonim diterima tetapi tanpa pembaruan/pengakuan bila tanpa kontak. Hanya kerentanan reproducible dengan PoC; hasil scanner ditolak. Tanpa batas peserta."
+    },
+    "us-blackline": {
+      "notes": "Perusahaan layanan IT AS berkantor pusat di Naperville, Illinois; kebijakan mencakup blackline.ai dan layanannya, sistem klien di luar cakupan, dan tidak ada bug bounty berbayar."
+    },
+    "us-blinkforhome": {
+      "notes": "Merek kamera keamanan rumah AS Blink yang dimiliki Amazon; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-block-sender": {
+      "notes": "Alat produktivitas email AS dari Unstack Software; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-blockchain-technology-research-innovations-corpora": {
+      "notes": "Blockchain Technology Research Innovations Corporation yang berkantor pusat di Forked River, New Jersey, AS; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-blockfi": {
+      "notes": "Pemberi pinjaman kripto AS yang berkantor pusat di Jersey City, New Jersey; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-bloomscape": {
+      "notes": "Bloomscape adalah pengecer tanaman online asal Amerika Serikat yang menerbitkan kebijakan keamanan di jalur standar."
+    },
+    "us-blue-canvas": {
+      "notes": "SaaS DevOps Salesforce AS yang berkantor pusat di San Francisco, California; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-bluescape": {
+      "notes": "SaaS kolaborasi visual AS; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-board-of-governors-of-the-federal-reserve": {
+      "notes": "Bank sentral AS dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-boardgamegeek": {
+      "notes": "Situs komunitas permainan papan AS; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-boeing": {
+      "notes": "Security Hall of Fame (6 entri, diskresioner); ack ≤3 hari kerja; scope kedirgantaraan sangat sensitif; temuan pasif saja; verifikasi email laporan lengkap secara live; cadangan perusahaan besar"
+    },
+    "us-booksy": {
+      "notes": "Terbuka untuk peneliti internasional. Hall of Fame untuk kerentanan berdampak tinggi; laporkan melalui Intigriti; tidak memiliki lencana Safe harbour tingkat program."
+    },
+    "us-bose": {
+      "notes": "Bose adalah produsen perangkat audio asal Amerika Serikat yang menerbitkan kebijakan respons kerentanan keamanan produk. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-boston-scientific": {
+      "notes": "Boston Scientific adalah perusahaan perangkat medis asal Amerika Serikat dengan kebijakan pengungkapan bertanggung jawab untuk keamanan produk."
+    },
+    "us-brevard-county-supervisor-of-elections": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt votebrevard.gov; sistem pemilu, temuan pasif saja"
+    },
+    "us-broussard-la-vdp": {
+      "reward_details": "Kota tidak memberikan hadiah."
+    },
+    "us-burna-ai": {
+      "notes": "Kebijakan platform riset klinis ini mencakup burna.ai, ctcae.ai dan Protocol Studio, dengan konfirmasi dalam 2 hari kerja dan kredit Hall of Fame sebagai satu-satunya pengakuan."
+    },
+    "us-burton-mi-securitytxt": {
+      "notes": "security.txt mencantumkan webmaster situs kota sebagai kontak; baris Contact kedua tidak valid. Tidak ada halaman kebijakan."
+    },
+    "us-california-cdt-securitytxt": {
+      "notes": "security.txt di portal negara bagian mencantumkan kontak situs CA.gov dan mengarah ke indeks kebijakan SIMM 5300; VDP aktif negara bagian dihosting di Bugcrowd, jadi hanya kanal kontak resmi ini yang dicatat."
+    },
+    "us-california-lottery": {
+      "notes": "Terbuka untuk peneliti internasional. Secara eksplisit tidak dibayar; anonim diizinkan; safe harbor penuh disertakan."
+    },
+    "us-cape-coral-fl-security": {
+      "notes": "Halaman ini memberikan panduan pelaporan dan meminta pelapor tidak mempublikasikan masalah sebelum perbaikan, tetapi tidak menyatakan ruang lingkup pengujian atau safe harbor."
+    },
+    "us-capterra": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "us-card-com": {
+      "notes": "card.com adalah penyedia kartu prabayar asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "us-careevolution": {
+      "notes": "CareEvolution adalah perusahaan perangkat lunak TI kesehatan AS yang melayani sistem kesehatan Amerika; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-caressource": {
+      "notes": "CareSource adalah perusahaan asuransi kesehatan managed care nirlaba AS yang berkantor di Dayton, Ohio."
+    },
+    "us-carey-oh-securitytxt": {
+      "notes": "security.txt bertanda tangan PGP mencantumkan kontak keamanan penyedia situs kota, Muni-Link; tidak ada halaman kebijakan publik."
+    },
+    "us-caterpillar": {
+      "notes": "Caterpillar adalah produsen peralatan berat multinasional AS; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-cava": {
+      "notes": "CAVA hanya menerbitkan security.txt yang mencantumkan cybersecurity@cava.com sebagai kontak keamanannya dalam bahasa Inggris, tanpa teks kebijakan pengungkapan atau tawaran imbalan."
+    },
+    "us-centers-for-medicare-medicaid-services": {
+      "notes": "Badan federal AS yang mengelola Medicare dan Medicaid."
+    },
+    "us-central-bank": {
+      "notes": "Central Bank adalah bank komunitas AS yang berkantor pusat di Missouri."
+    },
+    "us-cert-cc": {
+      "notes": "CERT/CC adalah tim tanggap darurat komputer nasional Amerika Serikat yang dioperasikan di Carnegie Mellon University."
+    },
+    "us-champaign-county": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt champaigncountyil.gov; baca live sebelum memakai"
+    },
+    "us-chase": {
+      "notes": "Chase adalah merek perbankan konsumen AS milik JPMorgan Chase yang berkantor di New York."
+    },
+    "us-chemung-ny-vdp": {
+      "notes": "Kebijakan ini dihosting di situs web kota dan dikelola melalui vendor situs webnya, Zehr.net."
+    },
+    "us-choice-hotel": {
+      "notes": "Choice Hotels adalah jaringan hotel AS yang berkantor di Rockville, Maryland; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-cigna-healthcare": {
+      "notes": "Asuransi kesehatan; hanya aplikasi buatan Cigna dan afiliasinya; kunci PGP tersedia; konfirmasi 7 hari kerja. Tanpa batas peserta."
+    },
+    "us-citigroup": {
+      "notes": "Citigroup adalah bank multinasional Amerika Serikat yang menyediakan saluran pelaporan kerentanan melalui Citi Online."
+    },
+    "us-city-data-com": {
+      "notes": "City-Data.com adalah situs data lokal Amerika Serikat yang menjalankan program bug bounty. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-city-of-el-paso-texas": {
+      "notes": "Berkas security.txt mencantumkan email keamanan, kunci PGP, dan URL kebijakan (https://www.elpasotexas.gov/disclosure) yang mengembalikan HTTP 404 saat diperiksa pada 2026-12-10."
+    },
+    "us-city-of-o-fallon": {
+      "notes": "Terbuka untuk peneliti internasional. pengakuan tertulis atas permintaan, tanpa HoF; kota kecil, 18 domain in-scope, ack ≤3 hari kerja, laporan anonim diterima"
+    },
+    "us-city-of-santa-ana-california": {
+      "notes": "Berkas security.txt mencantumkan URL kontak pada vendor situs Kota (proudcity.com/report-vulnerability) bukan kebijakan yang dihosting Kota; tidak ada halaman kebijakan di santa-ana.org."
+    },
+    "us-clackamas-county-oregon": {
+      "notes": "Berkas security.txt mencantumkan kontak manajemen kerentanan tanpa halaman kebijakan."
+    },
+    "us-clazar": {
+      "notes": "In scope *.clazar.io; laporan valid diakui di Security Hall of Fame; scanning otomatis tanpa koordinasi di luar scope."
+    },
+    "us-clean-email": {
+      "notes": "Clean Email adalah aplikasi pengelolaan kotak masuk asal Amerika Serikat dengan halaman pengungkapan kerentanan."
+    },
+    "us-cleric": {
+      "notes": "Agentik, Inc. beroperasi sebagai Cleric, San Francisco; tanpa bug bounty atau pembayaran, pelapor valid dicantumkan di acknowledgements dengan izin."
+    },
+    "us-clubhouse": {
+      "notes": "ClubHouse, kini bernama Shortcut, adalah alat manajemen proyek untuk tim perangkat lunak yang berbasis di New York."
+    },
+    "us-cnote": {
+      "notes": "CNote adalah platform investasi berdampak asal Amerika Serikat yang berkantor di California; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-coalfire": {
+      "notes": "Perusahaan layanan keamanan siber asal Amerika Serikat dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-coffee-bagel-brands": {
+      "notes": "Jaringan kedai kopi dan bagel asal Amerika Serikat dengan halaman pengungkapan bertanggung jawab."
+    },
+    "us-colorado-oit": {
+      "notes": "OIT Colorado menerbitkan panduan keamanan siber dan jalur pelaporan insiden (OIT Service Desk, infosec@state.co.us). Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "us-comcast": {
+      "notes": "Comcast adalah perusahaan telekomunikasi dan media Amerika Serikat dengan halaman pelaporan kerentanan."
+    },
+    "us-commodity-futures-trading-commission": {
+      "notes": "Regulator derivatif federal AS dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-commonspirit-health": {
+      "notes": "Sistem kesehatan Katolik nirlaba; konfirmasi 5 hari kerja; penanganan PHI ketat (hentikan riset dan hapus data bila menemukan data pasien). Tanpa batas peserta."
+    },
+    "us-compass": {
+      "notes": "Compass adalah perusahaan agen properti dan teknologi Amerika Serikat dengan halaman pengungkapan bertanggung jawab."
+    },
+    "us-compliance-everywhere": {
+      "notes": "Riset good faith dalam cakupan diotorisasi menurut kebijakan operator."
+    },
+    "us-consumer-financial-protection-bureau": {
+      "notes": "Regulator keuangan konsumen federal AS dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-consumer-product-safety-commission": {
+      "notes": "Regulator keselamatan produk federal AS dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-coosada-al-securitytxt": {
+      "notes": "security.txt memuat kebijakan keamanan singkat: laporkan kerentanan ke technical@coosadaal.gov dan beri waktu hingga 7 hari kerja untuk respons awal; tidak ada izin pengujian atau janji safe harbor, jadi ini hanya kanal temuan pasif."
+    },
+    "us-council-of-the-inspectors-general-on-integrity-and": {
+      "notes": "Dewan inspektur jenderal federal AS dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-coursewise": {
+      "notes": "Hall of Fame ditambah cendera mata dan surat penghargaan tertulis; platform data pendidikan/siswa."
+    },
+    "us-court-services-and-offender-supervision-agency": {
+      "notes": "Badan federal AS yang mengawasi pelanggar di Washington, DC, dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-courtyard": {
+      "notes": "Marketplace koleksi dengan kartu fisik tersimpan di vault. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "us-covermymeds": {
+      "notes": "CoverMyMeds adalah perusahaan teknologi kesehatan Amerika Serikat dengan program pengungkapan bertanggung jawab."
+    },
+    "us-cox-com": {
+      "notes": "Cox adalah perusahaan telekomunikasi dan media Amerika Serikat dengan kebijakan pengungkapan bertanggung jawab."
+    },
+    "us-craftquest": {
+      "notes": "Halaman policy 404 dan security.txt kedaluwarsa 2026-12-16; verifikasi kanal dulu. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "us-crestline-federal-credit-union": {
+      "notes": "Credit union kecil AS. Laporan harus lengkap dan rahasia; tanpa DoS atau gangguan data. Tanpa batas peserta."
+    },
+    "us-crossell": {
+      "notes": "Bagian responsible disclosure di halaman security; produk tahap awal belum ISO 27001 atau SOC 2."
+    },
+    "us-cruise": {
+      "notes": "Cruise adalah perusahaan kendaraan otonom Amerika Serikat dengan halaman keamanan."
+    },
+    "us-ctfd": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "us-cuyahoga-county-vulnerability-disclosure-policy": {
+      "notes": "Cakupan *.cuyahogacounty.us dan *.cuyahogacounty.gov; pengecualian efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (cakupan diperbarui 5/12/2026). Safe harbor eksplisit tertulis di kebijakan untuk riset iktikad baik. County mengakui pelapor pertama kerentanan unik bila laporan memicu perubahan kode/konfigurasi. Tidak ada bug bounty. Laporan anonim diperbolehkan; konfirmasi 3 hari kerja; pengungkapan terkoordinasi 90-120 hari. Email resmi salah ketik \"secruity@\" di halaman resmi."
+    },
+    "us-cvs-health": {
+      "notes": "CVS Health menjalankan program pengungkapan kerentanan tanpa bounty di situsnya sendiri dengan formulir pelaporan dan panduan itikad baik yang membatasi pengujian proof-of-concept pada sistem produksi."
+    },
+    "us-dagsboro-de-security-txt": {
+      "notes": "security.txt mengarah ke formulir pengungkapan bertanggung jawab Negara Bagian Delaware."
+    },
+    "us-dc-octo": {
+      "notes": "Terbuka untuk peneliti internasional. pengakuan tertulis atas permintaan, tanpa HoF; divulgación bertanggung jawab distrik-wide, ack ≤3 hari kerja; halaman ringkas lebih lemah dari kebijakan formal 2021; mulai konservatif dan minta konfirmasi tertulis"
+    },
+    "us-def-con": {
+      "notes": "DEF CON adalah konferensi peretas asal Amerika Serikat yang menerbitkan halaman kebijakan yang relevan untuk riset keamanan."
+    },
+    "us-defense-nuclear-facilities-safety-board": {
+      "notes": "Dewan keselamatan nuklir federal AS dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-defiant": {
+      "notes": "Defiant adalah perusahaan keamanan WordPress asal Amerika Serikat yang berkantor pusat di Seattle dengan halaman keamanan khusus."
+    },
+    "us-definity-inc": {
+      "notes": "Definity Inc. menjalankan program bug bounty dan hall of fame di definityinc.com; lokasi kantor pusatnya belum dapat dipastikan."
+    },
+    "us-delaware": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa komitmen respons; pemindaian otomatis dilarang"
+    },
+    "us-democracy-live": {
+      "notes": "Democracy Live adalah perusahaan teknologi pemilihan asal Amerika Serikat dengan kebijakan pengungkapan."
+    },
+    "us-denali-commission": {
+      "notes": "Komisi federal AS untuk pembangunan Alaska dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-dennis-babkin": {
+      "notes": "Dennis Babkin adalah pengembang perangkat lunak independen dengan halaman pelaporan keamanan."
+    },
+    "us-dentrix": {
+      "notes": "Dentrix adalah merek perangkat lunak praktik gigi asal Amerika Serikat (Henry Schein One) yang menjalankan program bug bounty."
+    },
+    "us-department-of-commerce": {
+      "notes": "Badan federal AS dengan kebijakan pengungkapan kerentanan yang dipublikasikan."
+    },
+    "us-department-of-education": {
+      "notes": "Badan federal AS dengan kebijakan pengungkapan kerentanan yang dipublikasikan."
+    },
+    "us-department-of-health-and-human-services": {
+      "notes": "Badan federal AS dengan kebijakan pengungkapan kerentanan yang dipublikasikan."
+    },
+    "us-department-of-homeland-security": {
+      "notes": "Badan federal AS dengan kebijakan pengungkapan kerentanan yang dipublikasikan."
+    },
+    "us-department-of-housing-and-urban-development": {
+      "notes": "Kebijakan pengungkapan kerentanan lembaga perumahan federal AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-department-of-justice": {
+      "notes": "Kebijakan pengungkapan kerentanan Departemen Kehakiman AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-department-of-labor": {
+      "notes": "Kebijakan pengungkapan kerentanan Departemen Tenaga Kerja AS."
+    },
+    "us-department-of-state": {
+      "notes": "Kebijakan pengungkapan kerentanan Departemen Luar Negeri AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-department-of-the-interior": {
+      "notes": "Kebijakan pengungkapan kerentanan Departemen Dalam Negeri AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-department-of-the-treasury": {
+      "notes": "Kebijakan pengungkapan kerentanan Departemen Keuangan AS."
+    },
+    "us-department-of-transportation": {
+      "notes": "Kebijakan pengungkapan kerentanan Departemen Perhubungan AS."
+    },
+    "us-department-of-veterans-affairs": {
+      "notes": "Kebijakan pengungkapan kerentanan Departemen Urusan Veteran AS."
+    },
+    "us-disclose-io": {
+      "notes": "VDP dengan aset dalam scope, formulir laporan dan email; tanpa Hall of Fame atau kompensasi finansial."
+    },
+    "us-douglas-county": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt douglascountyor.gov; baca live sebelum memakai"
+    },
+    "us-doulado": {
+      "notes": "Policy mengundang laporan dan mengarahkan pengujian ke test.doulado.co, bukan aplikasi live; kredit publik dengan izin."
+    },
+    "us-drexel-university": {
+      "notes": "surat CISO + HoF temuan high-risk tervalidasi; XSS/clickjacking tidak lagi dikreditkan"
+    },
+    "us-duke-university": {
+      "notes": "izin tertulis wajib untuk scanning"
+    },
+    "us-early-warning": {
+      "notes": "Early Warning adalah perusahaan teknologi pembayaran Amerika Serikat di balik Zelle dengan program pengungkapan yang bertanggung jawab."
+    },
+    "us-eastern-illinois-university": {
+      "notes": "Berkas security.txt mencantumkan alamat kontak keamanan tanpa halaman kebijakan."
+    },
+    "us-easyaudit": {
+      "notes": "Tidak ada bug bounty berbayar; surat apresiasi ditawarkan. Riset sesuai kebijakan dianggap terotorisasi."
+    },
+    "us-ec-council": {
+      "notes": "EC-Council adalah organisasi sertifikasi dan pelatihan keamanan siber Amerika Serikat dengan halaman bug bounty."
+    },
+    "us-eclinicalworks": {
+      "notes": "eClinicalWorks adalah perusahaan perangkat lunak kesehatan asal Amerika Serikat yang menerbitkan kebijakan pengungkapan bertanggung jawab."
+    },
+    "us-edas": {
+      "notes": "EDAS Conference Services adalah perusahaan asal Amerika Serikat di New Jersey yang menerbitkan kebijakan pengungkapan."
+    },
+    "us-edelman-financial-engines": {
+      "notes": "Edelman Financial Engines adalah firma penasihat keuangan Amerika Serikat dengan kebijakan pengungkapan kerentanan dan tercatat sebagai safe harbor sebagian di diodb (belum diverifikasi)."
+    },
+    "us-edwards": {
+      "notes": "Edwards Lifesciences adalah perusahaan perangkat medis Amerika Serikat dengan halaman keamanan produk."
+    },
+    "us-election-assistance-commission": {
+      "notes": "Kebijakan pengungkapan kerentanan lembaga pemilihan federal AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-election-systems-software": {
+      "notes": "Election Systems & Software adalah pembuat peralatan pemilu Amerika Serikat dengan kebijakan pengungkapan kerentanan dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
+    },
+    "us-electroneek-com": {
+      "notes": "ElectroNeek adalah perusahaan perangkat lunak RPA yang berbasis di Amerika Serikat dan menerbitkan kebijakan pengungkapan."
+    },
+    "us-electronic-arts": {
+      "notes": "Electronic Arts adalah perusahaan video gim Amerika Serikat dengan halaman pengungkapan keamanan."
+    },
+    "us-electronic-frontier-foundation": {
+      "notes": "Electronic Frontier Foundation adalah organisasi nirlaba hak digital Amerika Serikat dengan halaman pelaporan keamanan dan tercatat sebagai safe harbor sebagian di diodb (belum diverifikasi)."
+    },
+    "us-elektra-labs": {
+      "notes": "Elektra Labs adalah perusahaan teknologi kesehatan Amerika Serikat dengan halaman pengungkapan keamanan dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
+    },
+    "us-elementk12": {
+      "notes": "tanpa pengakuan dijanjikan; minta izin terlebih dahulu; hanya temuan pasif; vendor edtech K-12, security@elementk12.com"
+    },
+    "us-eligible": {
+      "notes": "Eligible adalah perusahaan pembayaran layanan kesehatan Amerika Serikat dengan program pengungkapan yang bertanggung jawab."
+    },
+    "us-environmental-protection-agency": {
+      "notes": "Kebijakan pengungkapan kerentanan Badan Perlindungan Lingkungan AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-epistemic-ai": {
+      "notes": "Hanya kontak pelaporan; tidak ada bug bounty dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "us-equal-employment-opportunity-commission": {
+      "notes": "Kebijakan pengungkapan kerentanan Komisi Kesempatan Kerja Setara AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-erin-ny-vdp": {
+      "notes": "Kebijakan ini dihosting di situs web kota dan dikelola melalui vendor situs webnya, Zehr.net."
+    },
+    "us-everflow": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang menyatakan apa yang boleh diuji, dengan bagian safe harbor dan hadiah."
+    },
+    "us-exabeam-com": {
+      "notes": "Vendor analitik keamanan asal AS, Exabeam, menyediakan kanal security.txt untuk laporan kerentanan."
+    },
+    "us-expo": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "us-export-import-bank-of-the-united-states": {
+      "notes": "Kebijakan pengungkapan kerentanan Bank Ekspor-Impor AS."
+    },
+    "us-fair": {
+      "notes": "Fair menyelenggarakan program bug bounty di situs webnya."
+    },
+    "us-fairfax-county-public-schools-vulnerability-disclosure-program": {
+      "notes": "Cakupan seluruh sistem/layanan FCPS yang dapat diakses publik via internet, termasuk FCPS.edu dan fcpsschools.net. Laporan harus sampai ke FCPS IT Security Office dalam 72 jam. Kepatuhan membuat aktivitas \"authorized\" dan FCPS tidak akan memprakarsai/merekomendasikan tindakan hukum. Dilarang menguji dari jaringan FCPS. Pengungkapan publik hanya dengan izin tertulis. Konfirmasi tiga hari kerja; identitas pelapor tidak dibagikan tanpa izin. Tidak ada hadiah atau hall of fame."
+    },
+    "us-fannie-mae": {
+      "notes": "Fannie Mae menyediakan saluran untuk melaporkan kerentanan teknologi pada sistemnya."
+    },
+    "us-farm-credit-administration": {
+      "notes": "Kebijakan pengungkapan kerentanan Administrasi Kredit Pertanian AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-farm-credit-system-insurance-corporation": {
+      "notes": "Kebijakan pengungkapan kerentanan Korporasi Asuransi Sistem Kredit Pertanian AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-farmbot": {
+      "notes": "FarmBot menerbitkan kebijakan pengungkapan bertanggung jawab untuk platform robotika pertaniannya."
+    },
+    "us-favor": {
+      "notes": "Favor menyelenggarakan program pengungkapan keamanan untuk platform pengantarannya."
+    },
+    "us-federal-communications-commission": {
+      "notes": "Kebijakan pengungkapan kerentanan Komisi Komunikasi Federal AS."
+    },
+    "us-federal-energy-regulatory-commission": {
+      "notes": "Kebijakan pengungkapan kerentanan Komisi Regulasi Energi Federal AS."
+    },
+    "us-federal-housing-finance-agency": {
+      "notes": "Kebijakan pengungkapan kerentanan Badan Pembiayaan Perumahan Federal AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-federal-labor-relations-authority": {
+      "notes": "Kebijakan pengungkapan kerentanan Otoritas Hubungan Tenaga Kerja Federal AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-federal-mediation-and-conciliation-service": {
+      "notes": "Kebijakan pengungkapan kerentanan Layanan Mediasi dan Konsiliasi Federal AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-federal-retirement-thrift-investment-board": {
+      "notes": "Kebijakan pengungkapan kerentanan Dewan Investasi Tabungan Pensiun Federal AS. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "us-federal-trade-commission": {
+      "notes": "Kebijakan pengungkapan kerentanan Komisi Perdagangan Federal AS."
+    },
+    "us-fermi-laboratory": {
+      "notes": "Kebijakan pengungkapan kerentanan Laboratorium Akselerator Nasional Fermi."
+    },
+    "us-fido": {
+      "notes": "Kontak keamanan diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan dalam teks kebijakan yang tertangkap."
+    },
+    "us-finstory": {
+      "notes": "Dalam cakupan: finstory.ai, app.finstory.ai dan mcp.finstory.ai. Gunakan akun atau data uji sendiri."
+    },
+    "us-florida-flds-csoc-incident-reporting": {
+      "notes": "Florida Digital Service menjalankan halaman pelaporan insiden keamanan siber untuk pemerintah negara bagian dan pemerintah lokal. Laporan dikirim ke Cybersecurity Operations Center melalui surel (CSOC@digital.fl.gov), telepon, atau formulir web, dan FLDS meneruskan informasi tersebut ke Florida Department of Law Enforcement. Berdasarkan Florida Statutes 282.318 dan 282.3185, pemerintah negara bagian dan lokal wajib melaporkan insiden ransomware dan insiden keamanan siber level 3 sampai 5 dalam 12 jam sejak ditemukan, dengan laporan tindak lanjut dalam satu minggu setelah remediasi. Halaman ini adalah kanal pelaporan insiden untuk pemerintah; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10."
+    },
+    "us-fluxx": {
+      "notes": "VDP yang mengundang peneliti, mencakup endpoint aplikasi manajemen hibah Fluxx."
+    },
+    "us-follow-up-boss": {
+      "notes": "Follow Up Boss adalah CRM real estat asal Amerika Serikat dengan kebijakan pengungkapan kerentanan. Terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-forcepoint": {
+      "notes": "Perusahaan keamanan siber asal AS, Forcepoint, menyediakan halaman pelaporan keamanan produk."
+    },
+    "us-fotoforensics": {
+      "notes": "Layanan forensik gambar asal AS dari Hacker Factor dengan halaman FAQ keamanan."
+    },
+    "us-fountain": {
+      "notes": "Fountain adalah platform manajemen tenaga kerja asal Amerika Serikat dengan halaman keamanan dan kontak pelaporan."
+    },
+    "us-franconnect": {
+      "notes": "FranConnect adalah SaaS manajemen waralaba asal Amerika Serikat dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-garmin": {
+      "notes": "Garmin adalah perusahaan elektronik konsumen multinasional yang berkantor pusat di Olathe, Kansas, Amerika Serikat."
+    },
+    "us-garofalo": {
+      "notes": "Garofalo Enterprises adalah perusahaan perangkat lunak hunian mahasiswa yang berbasis di San Diego di balik ResLife Portal dengan program pengungkapan kerentanan di Zendesk."
+    },
+    "us-general-electric": {
+      "notes": "Konglomerat industri Amerika Serikat yang halaman keamanannya mencakup pelaporan kerentanan."
+    },
+    "us-general-electric-healthcare": {
+      "notes": "Perusahaan teknologi medis Amerika Serikat yang menerbitkan proses pengungkapan kerentanan terkoordinasi."
+    },
+    "us-geocodio": {
+      "notes": "Kebijakan responsible disclosure dengan aturan bagi peneliti dan Hall of Fame; tanpa kompensasi tunai."
+    },
+    "us-georgetown-de-vulnerability-reporting": {
+      "notes": "Kota meminta pelapor untuk tidak membagikan atau mempublikasikan kerentanan yang ditemukan."
+    },
+    "us-georgia-sog-vdp": {
+      "notes": "SOG VDP mengizinkan riset keamanan dengan itikad baik pada domain instansi negara bagian cabang eksekutif dan aplikasi web publik, menurut kebijakan PS-21-001. Entitas negara bagian berkomitmen beroperasi dengan itikad baik terhadap peneliti yang mengirim laporan melalui program ini.",
+      "restriction": "Keanggotaan peneliti hanya dengan undangan; peserta harus terdaftar pada vendor yang disetujui Office of Information Security dan memiliki Memorandum of Understanding yang ditandatangani."
+    },
+    "us-georgia-tech": {
+      "notes": "izin dulu; tanpa pengakuan dijanjikan"
+    },
+    "us-gigamon": {
+      "notes": "Vendor keamanan jaringan Amerika Serikat yang menerbitkan kebijakan pengungkapan keamanan."
+    },
+    "us-give-align": {
+      "notes": "Hall of Fame diskresi penuh, eksplisit tidak dijamin (saat ini kosong); ack 3 hari kerja; negosiasikan pengakuan tertulis sejak awal; ⚠️ data donor/ledger pembayaran; bukti minimal saja"
+    },
+    "us-global-ai": {
+      "notes": "Kontak pelaporan dengan pengungkapan terkoordinasi; tidak ada izin pengujian yang dinyatakan. Kunci PGP atas permintaan."
+    },
+    "us-groupize": {
+      "notes": "Cakupannya aplikasi utama di groupize.com/gz; situs pemasaran termasuk groupize.ai dikecualikan. Akun uji tidak disediakan.",
+      "reward_details": "Kompensasi wajar untuk kerentanan yang memenuhi syarat di aplikasi utama; imbalan thevendry.com bersifat diskresioner dan tidak dijamin."
+    },
+    "us-gsa-vdp": {
+      "notes": "Cakupan adalah sistem yang tercantum di VDP Platform; laporan melalui email atau CISA VDP Platform. GSA meminta peneliti menjaga kerahasiaan temuan hingga 90 hari."
+    },
+    "us-guardian-life": {
+      "notes": "pengakuan publik bila disepakati bersama (negosiasikan saat diterima); ack ≤5 hari kerja; laporan diterima dari siapa pun; permukaan unauthenticated realistis untuk peneliti asing"
+    },
+    "us-guernsey-county-oh-boe-vdp": {
+      "notes": "Ruang lingkup adalah *.boe.guernseycounty.gov."
+    },
+    "us-gwinnett-county-georgia": {
+      "notes": "Berkas security.txt menyatakan Testing-Consent: None dan bahwa keberadaannya tidak berarti persetujuan untuk melakukan pengujian keamanan terhadap www.gwinnettcounty.com."
+    },
+    "us-hackhq": {
+      "notes": "Kebijakan responsible disclosure dengan scope; tanpa bug bounty berbayar atau hadiah uang, terima kasih dan pengakuan tertulis bila sesuai."
+    },
+    "us-hart-intercivic": {
+      "notes": "Perusahaan teknologi pemilu asal Amerika Serikat dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-harvard-university": {
+      "notes": "Standar pelaporan kerentanan bertanggung jawab Harvard HUIT mewajibkan laporan lewat formulirnya dengan aturan ketat dan hanya menawarkan kemungkinan surat apresiasi untuk temuan dalam cakupan, tanpa pembayaran."
+    },
+    "us-hasbro": {
+      "notes": "Perusahaan mainan dan hiburan asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "us-hawaii-dot-security-txt": {
+      "notes": "security.txt yang diterbitkan kedaluwarsa pada 2024-12-31 dan hanya mencantumkan kontak email."
+    },
+    "us-hca-healthcare": {
+      "notes": "HCA Healthcare adalah operator rumah sakit AS; halaman legalnya memuat bagian pengungkapan kerentanan yang bertanggung jawab."
+    },
+    "us-hewlett-packard-enterprise": {
+      "notes": "Perusahaan teknologi perusahaan asal Amerika Serikat dengan halaman kerentanan keamanan."
+    },
+    "us-hid": {
+      "notes": "Perusahaan identitas dan akses asal Amerika Serikat dengan halaman pusat keamanan."
+    },
+    "us-hocking-county-oh-security-txt": {
+      "notes": "security.txt kedaluwarsa pada 2025-05-31 dan hanya mencantumkan kontak email."
+    },
+    "us-honeywell": {
+      "notes": "Honeywell adalah perusahaan teknologi industri multinasional yang berbasis di Amerika Serikat dan menyediakan saluran pelaporan kerentanan keamanan produk."
+    },
+    "us-humble-texas": {
+      "notes": "Terbuka untuk peneliti internasional. Saluran pelaporan pasif tanpa izin pengujian eksplisit."
+    },
+    "us-hyundai": {
+      "notes": "Hyundai Motor America menjalankan program pengungkapan kerentanan untuk situs webnya di Amerika Serikat."
+    },
+    "us-icann": {
+      "notes": "ICANN adalah organisasi nirlaba koordinasi nama domain internet yang berbasis di Amerika Serikat dengan halaman pelaporan kerentanan."
+    },
+    "us-idaho-secretary-of-state": {
+      "notes": "Terbuka untuk peneliti internasional. ack ≤1 hari, validasi ≤5 hari"
+    },
+    "us-ifixit": {
+      "notes": "iFixit adalah perusahaan reparasi AS dengan halaman pengungkapan kerentanan yang bertanggung jawab."
+    },
+    "us-indiana-iot-isac": {
+      "notes": "Hukum Indiana mewajibkan entitas sektor publik melaporkan insiden keamanan siber, termasuk eksploitasi kerentanan, ke Indiana Office of Technology melalui formulir pelaporan insidennya. Panduan negara bagian juga mengarahkan county, kotamadya, township, korporasi sekolah dan entitas lokal lain untuk melaporkan insiden seperti ransomware atau kerentanan yang dieksploitasi ke IN-ISAC dalam 48 jam sejak ditemukan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "us-indiana-university": {
+      "notes": "Panduan publik yang terbuka bagi peneliti luar: \"Responsible researchers - whether students, staff, faculty, affiliates of IU, or members of the public - are welcome to provide constructive and well-intentioned reports.\" Laporan dikirim melalui formulir intake UISO/UIPO; peneliti diminta menjaga kerahasiaan temuan setidaknya 90 hari. Uji fisik, social engineering, dan DoS tidak diizinkan. Kredit atas nama diberikan bila diminta.",
+      "reward_details": "IU tidak memiliki program Bug Bounty dan tidak memberikan imbalan uang atau materi apa pun untuk pelaporan kerentanan."
+    },
+    "us-innovative-emergency-management": {
+      "notes": "Perusahaan manajemen darurat AS dengan pedoman pengungkapan kerentanan yang dipublikasikan."
+    },
+    "us-inqura": {
+      "notes": "Dioperasikan oleh JE Vectors LLC. Pengungkapan terkoordinasi dengan safe harbor eksplisit untuk inqura.ai, app.inqura.ai dan app.nquiry.ai; deployment AWS pelanggan di luar cakupan. Tanpa bounty; kredit nama atau handle atas permintaan."
+    },
+    "us-institute-of-museum-and-library-services": {
+      "notes": "Kebijakan pengungkapan kerentanan lembaga kebudayaan federal AS."
+    },
+    "us-instructure-canvas": {
+      "notes": "Vendor LMS Canvas. Peneliti harus mengirim email ke security@instructure.com dengan username Bugcrowd untuk ditambahkan ke tim riset. Target berbayar sekunder; pembayaran butuh akun Bugcrowd dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta.",
+      "reward_details": "bug bounty Bugcrowd; nominal belum terverifikasi"
+    },
+    "us-insulet": {
+      "notes": "Insulet adalah produsen perangkat medis asal Amerika Serikat yang menjalankan program keamanan produk untuk sistem insulin Omnipod."
+    },
+    "us-internachi": {
+      "notes": "Asosiasi inspektur rumah asal AS yang menjalankan program bug bounty di situsnya sendiri."
+    },
+    "us-interviewing": {
+      "notes": "Instruksi pelaporan dan jenis isu dalam scope diterbitkan di dalam security.txt. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "us-iowa-courts-securitytxt": {
+      "notes": "security.txt situs cabang yudikatif Iowa mencantumkan it.security@iowacourts.gov yang kedaluwarsa 2040-12-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "us-iowa-secretary-of-state": {
+      "notes": "VDP sekretaris negara bagian dengan safe harbor."
+    },
+    "us-iowa-state-security-txt": {
+      "notes": "security.txt kedaluwarsa pada 2025-12-10. Berkas ini mencantumkan email SOC dan formulir web sebagai kontak."
+    },
+    "us-ipswitch": {
+      "notes": "IpSwitch adalah vendor perangkat lunak perusahaan asal Amerika Serikat yang menerbitkan kebijakan pengungkapan kerentanan."
+    },
+    "us-ironwood": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt ironwoodmi.gov; baca live sebelum memakai"
+    },
+    "us-james-madison-memorial-fellowship-foundation": {
+      "notes": "Kebijakan pengungkapan kerentanan yayasan beasiswa federal AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-jcpenney": {
+      "notes": "JCPenney adalah jaringan ritel asal Amerika Serikat dengan program pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "us-jefferson-bank": {
+      "notes": "Jefferson Bank adalah bank komunitas asal Amerika Serikat dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "us-johnson-johnson": {
+      "notes": "Johnson & Johnson adalah perusahaan kesehatan asal Amerika Serikat dengan portal keamanan produk."
+    },
+    "us-joyus": {
+      "notes": "Joyus adalah perusahaan belanja video asal Amerika Serikat yang kebijakan pengungkapan bertanggung jawabnya dihosting di pusat bantuan Zendesk."
+    },
+    "us-juno-wealth": {
+      "notes": "Dioperasikan oleh thenevercompany.ai Inc. untuk perencana dan penasihat keuangan; safe harbour eksplisit untuk app.junowealth.ai, layanan Juno dan situs web, pengujian hanya dengan akun sendiri. Kredit publik atas permintaan; reward tidak dinyatakan."
+    },
+    "us-kansas-kiso-incident-reporting": {
+      "notes": "Kansas Information Security Office menerbitkan halaman pelaporan insiden dengan formulir laporan dan jalur telepon 24/7 (785-296-6069). Berdasarkan KSA 75-7244, entitas publik Kansas wajib melaporkan insiden keamanan siber signifikan dalam 12 jam sejak ditemukan dan kontraktor pemerintah dalam 72 jam (12 jam bila sistem negara bagian terdampak langsung). Halaman ini adalah kanal pelaporan insiden untuk entitas publik dan kontraktor; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10."
+    },
+    "us-kayiq": {
+      "notes": "Halaman keamanan KayIQ Inc. hanya mengundang laporan kerentanan lewat email. Tidak ada izin pengujian, cakupan, safe harbor, reward atau pengakuan yang dinyatakan; jangan menguji tanpa izin terpisah."
+    },
+    "us-kent-county-de-responsible-disclosure": {
+      "notes": "Halaman ini menyediakan formulir pelaporan kerentanan konten digital."
+    },
+    "us-kenton-county-ky-vdp": {
+      "notes": "County hanya menerima laporan melalui formulirnya dan tidak mencantumkan alamat email langsung."
+    },
+    "us-kingman-az-securitytxt": {
+      "notes": "security.txt mencantumkan kotak surat TI kota (it@cityofkingman.gov) yang kedaluwarsa 2035-07-01; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "us-kiss-investments": {
+      "notes": "Perusahaan penasihat investasi dan ulasan teknologi yang berbasis di Houston dengan halaman pengungkapan bertanggung jawab."
+    },
+    "us-kpa": {
+      "notes": "Kebijakan responsible disclosure dengan komitmen safe harbor dan tanpa program hadiah finansial."
+    },
+    "us-kroger": {
+      "notes": "Kroger adalah peritel bahan makanan asal Amerika Serikat yang menyediakan kontak keamanan untuk laporan kerentanan."
+    },
+    "us-layerv": {
+      "notes": "Halaman pengungkapan bertanggung jawab LayerV, Inc. meminta laporan kerentanan lewat email dengan panduan dasar. Tidak ada izin pengujian, cakupan, safe harbor, reward atau pengakuan yang dinyatakan; jangan menguji tanpa izin terpisah."
+    },
+    "us-ledyard-ct-securitytxt": {
+      "notes": "security.txt mencantumkan dua kontak staf kota kecil (justind@ledyardct.gov dan kirkl@ledyardct.gov) yang kedaluwarsa 2029-03-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "us-level-four": {
+      "notes": "Level Four LLC, perusahaan terbatas Florida. Riset beritikad baik disambut di l4is.ai dan subdomainnya; sistem klien dan pihak ketiga di luar cakupan. Tanpa bounty; kredit publik atas permintaan."
+    },
+    "us-library-of-congress": {
+      "notes": "Ruang lingkup *.loc.gov dan banyak properti .gov terkait (Congress.gov, Copyright.gov, dll.); bioguide.congress.gov dikecualikan; koordinasi 90 hari; konfirmasi penerimaan satu hari kerja. Tanpa batas peserta."
+    },
+    "us-lmcu-lake-michigan-credit-union": {
+      "notes": "Terbuka untuk peneliti internasional. hanya reputasi HackerOne; divulgación publik dapat ditolak; kredit publik terbatas; baca teks safe harbor HackerOne yang mengikat live sebelum pengujian aktif"
+    },
+    "us-lyft": {
+      "notes": "Lyft adalah perusahaan transportasi daring asal Amerika Serikat dengan halaman keamanan untuk pelaporan kerentanan."
+    },
+    "us-maryland": {
+      "notes": "VDP pemerintah negara bagian di Bugcrowd."
+    },
+    "us-massachusetts-institute-of-technology": {
+      "notes": "MIT menjalankan program bug bounty di bounty.mit.edu untuk komunitas kampusnya."
+    },
+    "us-mayo-clinic": {
+      "notes": "Sistem rumah sakit besar AS; ruang lingkup semua aplikasi, situs, subdomain, perangkat lunak atau perangkat milik Mayo. Hasil scanner otomatis, laporan best-practice dan DoS di luar lingkup. Pengungkapan terkoordinasi sebelum publikasi. Tanpa batas peserta."
+    },
+    "us-mbta-massachusetts-bay-transportation-authority": {
+      "notes": "Terbuka untuk peneliti internasional. Kredit publik eksplisit setelah validasi/perbaikan; respons dalam 5 hari kerja."
+    },
+    "us-mediaura": {
+      "notes": "Kebijakan vulnerability disclosure dengan scope, safe harbor, kredit publik, dan tanpa hadiah moneter."
+    },
+    "us-medina-county-board-of-elections": {
+      "notes": "Terbuka untuk peneliti internasional. kredit proses EI-ISAC, tanpa HoF; pola EI-ISAC sama seperti Wayne County; kehati-hatian data pemilih"
+    },
+    "us-medisao": {
+      "notes": "MedISAO, perusahaan Medcrypt yang berbasis di Irvine, California, menjalankan program pengungkapan kerentanan terkoordinasi untuk produsen perangkat medis."
+    },
+    "us-meet-fabric": {
+      "notes": "Fabric by Gerber Life menerbitkan kebijakan keamanan untuk pelaporan kerentanan pada platform asuransinya, tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-merit-systems-protection-board": {
+      "notes": "Badan Perlindungan Sistem Merit Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk mspb.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-merkle-inc": {
+      "notes": "Merkle menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk pelaporan masalah keamanan, tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-michigan-mc3": {
+      "notes": "MC3 mengoordinasikan respons darurat siber di Michigan dan menerima laporan insiden dari bisnis, organisasi nirlaba, entitas publik, dan infrastruktur kritis di mc3@michigan.gov. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "us-millennium-challenge-corporation": {
+      "notes": "Millennium Challenge Corporation, badan federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk mcc.gov."
+    },
+    "us-mimosa": {
+      "notes": "Mimosa Networks menerbitkan kebijakan pengungkapan kerentanan untuk produk broadband nirkabelnya, tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-minnesota-mnit-vdp": {
+      "reward_details": "Negara bagian Minnesota maupun MNIT tidak menawarkan hadiah uang."
+    },
+    "us-minnesota-secretary-of-state": {
+      "notes": "Terbuka untuk peneliti internasional. ack ≤7 hari, remediasi 120 hari; scope pemilu/bisnis"
+    },
+    "us-mississippi-its-incident-reporting": {
+      "notes": "Formulir laporan insiden keamanan siber enterprise; badan negara bagian wajib melapor paling lambat akhir hari kerja berikutnya. Otoritas pemerintahan lokal dapat berpartisipasi secara sukarela."
+    },
+    "us-mlaify": {
+      "notes": "Studio perangkat lunak berbasis AI kecil di Wylie, Texas, dengan halaman pelaporan keamanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-morgan-county-oh-boe-vdp": {
+      "notes": "Ruang lingkup adalah www.boe.ohio.gov/morgan dan domainnya, tidak termasuk alamat email."
+    },
+    "us-morris-k-udall-and-stewart-l-udall-foundation": {
+      "notes": "Yayasan Morris K. Udall dan Stewart L. Udall, yayasan federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk udall.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-motorola": {
+      "notes": "Motorola adalah produsen elektronik dan komunikasi yang berbasis di Amerika Serikat dengan halaman pelaporan kerentanan keamanan."
+    },
+    "us-musl-powerball": {
+      "notes": "VDP perusahaan untuk lotere dengan safe harbor."
+    },
+    "us-nasa": {
+      "notes": "Kebijakan vulnerability disclosure untuk *.nasa.gov; hanya surat pengakuan, tanpa kompensasi finansial."
+    },
+    "us-nashville-davidson-metro-government": {
+      "notes": "Terbuka untuk peneliti internasional. metroitshelpdesk@nashville.gov; konfirmasi dalam 5 hari kerja."
+    },
+    "us-national-archives-and-records-administration": {
+      "notes": "Arsip Nasional Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk nara.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-national-capital-planning-commission": {
+      "notes": "Komisi Perencanaan Ibu Kota Nasional Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk ncpc.gov."
+    },
+    "us-national-credit-union-administration": {
+      "notes": "Kebijakan vulnerability disclosure untuk sistem publik NCUA."
+    },
+    "us-national-endowment-for-the-arts": {
+      "notes": "National Endowment for the Arts Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk arts.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-national-endowment-for-the-humanities": {
+      "notes": "National Endowment for the Humanities Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk neh.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-national-labor-relations-board": {
+      "notes": "Dewan Hubungan Tenaga Kerja Nasional Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk nlrb.gov."
+    },
+    "us-national-science-foundation": {
+      "notes": "Yayasan Sains Nasional Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk nsf.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-nds-systems": {
+      "notes": "NDS Systems, yang mengoperasikan cyncsoftware.com, menerbitkan kebijakan pengungkapan kerentanan."
+    },
+    "us-netapp": {
+      "notes": "NetApp menyediakan saluran kontak keamanan di security.netapp.com untuk melaporkan kerentanan pada produknya."
+    },
+    "us-netgate": {
+      "notes": "Perusahaan jaringan asal AS di balik pfSense dengan halaman keamanan di domainnya sendiri."
+    },
+    "us-new-hampshire-secretary-of-state-vdp": {
+      "notes": "VDP publik dengan safe harbor bersyarat dan ruang lingkup pengujian sempit (sistem dalam cakupan termasuk *.sos.nh.gov, NHVRD, dan SVRS). Laporan dikirim lewat email ke vdp.security@sos.nh.gov; minta klarifikasi aktivitas yang diizinkan ke vdp.program@sos.nh.gov sebelum menguji."
+    },
+    "us-new-mexico-doit-cybersecurity": {
+      "notes": "Kantor Keamanan Siber tingkat negara bagian menyediakan hotline insiden (833-42-CYBER) dan email untuk pelaporan insiden berdasarkan CISO Order 2025-01; badan dan subdivisi politik wajib melaporkan insiden."
+    },
+    "us-new-york-city": {
+      "notes": "VDP munisipal di Synack ResponsibleDisclosure.com dengan klausul non-tindakan bersyarat dalam Ketentuan Layanan Synack dan Hall of Fame."
+    },
+    "us-new-york-state-its-vdp": {
+      "notes": "VDP seluruh negara bagian dengan ketentuan safe harbor eksplisit."
+    },
+    "us-new-york-times-company": {
+      "notes": "Perusahaan media Amerika Serikat yang menerbitkan kebijakan pengungkapan kerentanan untuk produk dan layanannya."
+    },
+    "us-newcastle-municipal-services-commission": {
+      "notes": "Terbuka untuk peneliti internasional. pengakuan tertulis atas permintaan, tanpa HoF; utilitas listrik/air kota dengan VDP tertulis penuh (v1.0 Jun 2025), ack ≤3 hari kerja; hanya web/portal pembayaran; jangan sentuh OT"
+    },
+    "us-nexcess": {
+      "notes": "Penyedia hosting terkelola asal Amerika Serikat yang dimiliki Liquid Web dan menjalankan program bug bounty."
+    },
+    "us-nexflow": {
+      "notes": "NexFlow adalah firma layanan otomasi yang dioperasikan Bridge Base LLC dengan kebijakan keamanan dan safe harbour."
+    },
+    "us-nike": {
+      "notes": "Perusahaan pakaian olahraga Amerika Serikat dengan program pengungkapan bertanggung jawab untuk properti digitalnya."
+    },
+    "us-njccic-vdp-new-jersey": {
+      "notes": "Terbuka untuk peneliti internasional. halaman Acknowledgements, 7 nama; kompetisi sangat rendah"
+    },
+    "us-north-carolina-statewide-vdp-standard": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; standar 2025 mewajibkan tiap agensi negara bagian menjalankan VDP yang tidak menuntut iktikad baik; temukan dan konfirmasi kebijakan pengungkapan agensi target dulu (permission-first)"
+    },
+    "us-north-dakota-ndit": {
+      "notes": "NDIT menerbitkan halaman pelaporan insiden keamanan siber untuk potensi masalah yang membahayakan sistem, data, atau layanan negara bagian. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "us-north-riverside-il-police-vulnerability-reporting": {
+      "notes": "Departemen menyambut penelitian dengan itikad baik dan mengotorisasi pelaporan melalui salurannya, tetapi tidak menyatakan safe harbor hukum."
+    },
+    "us-northwestern-mutual": {
+      "notes": "Perusahaan jasa keuangan dan asuransi Amerika Serikat dengan kebijakan pengungkapan bertanggung jawab. Terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "us-ntsb-vdp": {
+      "notes": "Cakupan adalah *.ntsb.gov; laporan melalui formulir web, anonim diperbolehkan. Tidak ada hadiah.",
+      "reward_details": "NTSB tidak memberikan pembayaran kepada pelapor kerentanan."
+    },
+    "us-nuclear-regulatory-commission": {
+      "notes": "Komisi Pengaturan Nuklir Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk nrc.gov."
+    },
+    "us-nuclear-waste-technical-review-board": {
+      "notes": "Dewan Peninjau Teknis Limbah Nuklir Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk nwtrb.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-nullify": {
+      "notes": "Riset dengan itikad baik sesuai kebijakan dianggap berizin; kredit ditawarkan bila pelapor ingin diakui. Tidak ada imbalan yang dinyatakan."
+    },
+    "us-occupational-safety-and-health-review-commission": {
+      "notes": "Komisi Peninjau Keselamatan dan Kesehatan Kerja Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk oshrc.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-ocean-county-board-of-social-services": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt ocbssnj.gov; data layanan sosial sensitif, temuan pasif saja"
+    },
+    "us-offensive-security": {
+      "notes": "Offensive Security, perusahaan pelatihan keamanan siber AS yang berbasis di New York, menjalankan program bug bounty ini."
+    },
+    "us-office-of-government-ethics": {
+      "notes": "Kantor Etika Pemerintah Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk oge.gov."
+    },
+    "us-office-of-navajo-and-hopi-indian-relocation": {
+      "notes": "Kantor Relokasi Indian Navajo dan Hopi, kantor federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk onhir.gov."
+    },
+    "us-ohio-jfs-vulnerability-reporting": {
+      "notes": "Formulir laporan kerentanan publik; tidak perlu masuk dan email bersifat opsional. Tidak ada cakupan atau pernyataan safe harbor yang dipublikasikan."
+    },
+    "us-ohio-secretary-of-state": {
+      "notes": "VDP sekretaris negara bagian yang dihosting langsung di ohiosos.gov dengan safe harbor eksplisit."
+    },
+    "us-ohio-state-university-chrr": {
+      "notes": "Center for Human Resource Research (CHRR) menerbitkan kebijakan pengungkapan kerentanan sendiri yang hanya mencakup situs dan aplikasi publiknya; pengiriman anonim diterima di vulnerability-disclosure@chrr.osu.edu. DoS, uji fisik, dan social engineering dikecualikan. Ini kebijakan tingkat unit, bukan program OSU untuk seluruh universitas."
+    },
+    "us-ojai-ca-vulnerability-reporting": {
+      "notes": "Halaman ini menyediakan saluran pelaporan email tetapi tidak menerbitkan ruang lingkup pengujian atau pernyataan otorisasi."
+    },
+    "us-olympus": {
+      "notes": "Anak perusahaan teknologi medis Olympus di Amerika Serikat dengan halaman keamanan produk."
+    },
+    "us-optum": {
+      "notes": "Perusahaan layanan kesehatan Amerika Serikat yang menyediakan halaman pelaporan kerentanan."
+    },
+    "us-orange-city-fl-securitytxt": {
+      "notes": "security.txt mencantumkan dua kontak staf kota (mplace@orangecityfl.gov dan djohnson@orangecityfl.gov) yang kedaluwarsa 2035-01-01; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "us-oregon-eis-css-soc": {
+      "notes": "CSS SOC Oregon menjalankan program respons insiden se-negara bagian dan menerbitkan panduan notifikasi insiden (hotline SOC 503-378-5930). Kanal pelaporan berfokus instansi; tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "us-ourfabriq": {
+      "notes": "Perusahaan aplikasi kebugaran sosial yang berbasis di Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "us-overtheroad-ai": {
+      "notes": "Layanan yang menghadap AS, kebijakannya merujuk undang-undang notifikasi pelanggaran data negara bagian, jadi ditempatkan di US. Laporan ke security@overtheroad.ai tanpa hadiah, dan pengujian keamanan secara eksplisit tidak diizinkan tanpa izin tertulis, jadi tidak ada izin pengujian.",
+      "restriction": "Pengujian keamanan tidak diizinkan tanpa izin tertulis dari OverTheRoad.AI."
+    },
+    "us-pa-department-of-state": {
+      "notes": "Departemen Luar Negeri Pennsylvania menjalankan program pengungkapan yang bertanggung jawab untuk situs keamanan pemilihannya."
+    },
+    "us-palo-alto-networks": {
+      "notes": "Palo Alto Networks, vendor keamanan siber AS yang berbasis di Santa Clara, menggunakan halaman pelaporan PSIRT ini."
+    },
+    "us-palos-heights-il-police-vulnerability-form": {
+      "notes": "Departemen Kepolisian menyediakan formulir pelaporan kerentanan tetapi halaman tersebut tidak menyatakan ruang lingkup pengujian atau safe harbor."
+    },
+    "us-parkhub-com": {
+      "notes": "Perusahaan teknologi parkir asal AS dengan kontak keamanan dan berkas kebijakan."
+    },
+    "us-patrocinium": {
+      "notes": "Perusahaan perangkat lunak keselamatan asal Amerika Serikat dengan portal keamanan dan kontak pelaporan kerentanan."
+    },
+    "us-peace-corps": {
+      "notes": "Peace Corps, badan federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk peacecorps.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-pennsylvania-cybercom": {
+      "notes": "PA CyberCom mendorong bisnis dan instansi pemerintah Pennsylvania untuk melaporkan insiden siber secara sukarela dan mengoordinasikan respons insiden atas permintaan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "us-pension-benefit-guaranty-corporation": {
+      "notes": "Pension Benefit Guaranty Corporation, korporasi federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk pbgc.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-pg-e-pacific-gas-and-electric-company-vulnerability-disclosure-poli": {
+      "notes": "Investor-owned utility. Scope: pge.com plus guide.pge.com, recreation.pge.com, esft.pge.com, lyncdiscover.pge.com, safetyactioncenter.pge.com, wbt.firstresponder.pge.com and *.pge.com. Good-faith compliance means the research is authorized and PG&E will not recommend legal action. No payment expectation; the submitter waives future pay claims. No recognition program is visible in the policy. Do not test vendor systems without the vendor's authorization."
+    },
+    "us-pierce": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt piercecolo.gov; baca live sebelum memakai"
+    },
+    "us-pjm-interconnection-vulnerability-disclosure-policy": {
+      "notes": "Organisasi transmisi regional sistem tenaga listrik. Cakupan: sistem PJM yang dapat diakses publik, termasuk www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Safe harbor eksplisit tertulis di kebijakan untuk riset iktikad baik. Embargo 180 hari; konfirmasi lima hari kerja; peneliti dapat diakui publik atas permintaan. Tidak ada pembayaran."
+    },
+    "us-playcode": {
+      "notes": "Playcode adalah pembangun aplikasi AI. Playcode tidak mengotorisasi pengujian keamanan sistemnya dan tidak membayar laporan kerentanan; kontak ini hanya untuk pelaporan."
+    },
+    "us-pnc": {
+      "notes": "Bank Amerika Serikat dengan program pengungkapan yang bertanggung jawab."
+    },
+    "us-polk-county-or-vdp": {
+      "notes": "Laporan ditangani bersama EI-ISAC. Kebijakan meminta peneliti tidak mengirim informasi sensitif melalui email.",
+      "reward_details": "Polk County menyatakan bahwa pelapor tidak mengharapkan pembayaran dan melepaskan klaim pembayaran di masa depan."
+    },
+    "us-port-lavaca-tx-vdp": {
+      "notes": "Pengujian sistem yang terhubung CJIS memerlukan otorisasi tertulis sebelumnya dari Departemen.",
+      "reward_details": "Departemen tidak memberikan kompensasi, hadiah, atau pembayaran bounty."
+    },
+    "us-portal26": {
+      "notes": "Uji hanya dalam cakupan dan pada akun atau data sendiri; laporan anonim diterima; tidak ada imbalan uang."
+    },
+    "us-postal-regulatory-commission": {
+      "notes": "Komisi Pengaturan Pos Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk prc.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-presidio-trust": {
+      "notes": "Badan federal yang berbasis di San Francisco. Laporan melalui formulir di halaman; tidak ada pembayaran."
+    },
+    "us-privacy-and-civil-liberties-oversight-board": {
+      "notes": "Dewan Pengawasan Privasi dan Kebebasan Sipil, badan federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk pclob.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-qualcomm": {
+      "notes": "Perusahaan semikonduktor asal Amerika Serikat dengan halaman pelaporan bug keamanan produk."
+    },
+    "us-realtor": {
+      "notes": "Realtor.com adalah marketplace properti Amerika Serikat milik Move, Inc.; terdaftar di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-redlands-ca-securitytxt": {
+      "notes": "security.txt mencantumkan kotak surat keamanan khusus (security@redlands.gov) yang kedaluwarsa 2027-08-01; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "us-regions": {
+      "notes": "Regions Bank adalah bank regional Amerika Serikat dengan program pengungkapan kerentanan; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-resmed": {
+      "notes": "Perusahaan perangkat medis yang berbasis di AS dengan halaman keamanan korporat."
+    },
+    "us-rhode-island-security-txt": {
+      "notes": "security.txt di situs Departemen Kesehatan Rhode Island mengarah ke halaman kontak ETSS tingkat negara bagian dan pencarian kebijakan RI.gov."
+    },
+    "us-rocksurance-solutions": {
+      "notes": "Penyedia perangkat lunak pemasaran asuransi yang berbasis di AS dengan halaman pengungkapan kerentanan. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-rogue-credit-union": {
+      "notes": "Terbuka untuk peneliti internasional. Hall of Fame; cakupan tanpa otentikasi saja; perbankan online di luar cakupan."
+    },
+    "us-ryan-finnie": {
+      "notes": "Situs pribadi pengembang Ryan Finnie yang berbasis di AS dengan halaman pelaporan kerentanan untuk proyek-proyeknya."
+    },
+    "us-s-ee": {
+      "notes": "Formulir kontak diterbitkan di security.txt untuk layanan berbagi tautan dan berkas yang dioperasikan dari Amerika Serikat; hanya kanal pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "us-sam-houston-state-university": {
+      "notes": "Berkas security.txt mengarah ke halaman pelaporan insiden keamanan TI."
+    },
+    "us-sciex": {
+      "notes": "Perusahaan ilmu hayati dan spektrometri massa dengan kebijakan pengungkapan kerentanan terkoordinasi."
+    },
+    "us-seadrift-tx-police-vdp": {
+      "notes": "Kebijakan ini mencakup sistem yang memproses Informasi Peradilan Pidana dan meminta pelapor bertindak dengan itikad baik serta mematuhi hukum yang berlaku."
+    },
+    "us-seattle": {
+      "notes": "Terbuka untuk peneliti internasional. ack ≤3 hari kerja; scope *.seattle.gov"
+    },
+    "us-sec": {
+      "notes": "Komisi Sekuritas dan Bursa Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk sec.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-seenra": {
+      "notes": "HoF + swag (belum ada nama); konfirmasi scope aset dulu"
+    },
+    "us-selective-service-system": {
+      "notes": "Sistem Dinas Selektif Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk sss.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-seneca-county-oh-boe-vdp": {
+      "notes": "Ruang lingkup adalah www.boe.ohio.gov/seneca dan subdomainnya, tidak termasuk alamat email."
+    },
+    "us-seton-hall-university": {
+      "notes": "Terbuka untuk peneliti internasional. peneliti eksternal eksplisit tercakup"
+    },
+    "us-setpoint": {
+      "notes": "Perusahaan kendali proses asal Amerika Serikat di Baton Rouge, Louisiana, anak perusahaan Pon Holdings, dengan halaman pengungkapan kerentanan."
+    },
+    "us-silversight": {
+      "notes": "Riset dengan itikad baik pada aset milik Silversight diterima dan kredit ditawarkan; tidak ada bounty berbayar dan safe harbor tidak dinyatakan."
+    },
+    "us-simmons-clinic": {
+      "notes": "Klinik kedokteran keluarga di Alabama, Amerika Serikat, dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "us-skillmonster": {
+      "notes": "Hall of Fame hanya untuk temuan signifikan; ⚠️ data anak COPPA; temuan pasif saja sampai safe harbor tertulis terkonfirmasi; prioritas rendah"
+    },
+    "us-skylight-digital": {
+      "notes": "Konsultan layanan digital Amerika Serikat yang bekerja dengan lembaga pemerintah dan memiliki kebijakan pengungkapan kerentanan."
+    },
+    "us-small-business-administration": {
+      "notes": "Kebijakan pengungkapan kerentanan Small Business Administration AS. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-smithsonian-institution": {
+      "notes": "Ruang lingkup *.si.edu; lapor dalam 72 jam; tunggu 100 hari sebelum publikasi; laporan anonim diterima; konfirmasi 5 hari kerja. Tanpa batas peserta."
+    },
+    "us-social-security-administration": {
+      "notes": "Kebijakan pengungkapan kerentanan Administrasi Jaminan Sosial AS yang mencakup layanan daring publiknya."
+    },
+    "us-sonoma-county-california": {
+      "notes": "Terbuka untuk peneliti internasional. kanal security.txt (terverifikasi sebagian; konfirmasi live)"
+    },
+    "us-south-carolina-election-commission": {
+      "notes": "VDP komisi pemilihan yang dikoordinasikan melalui EI-ISAC."
+    },
+    "us-southwest-airlines": {
+      "notes": "Maskapai penerbangan Amerika Serikat dengan berkas kebijakan peneliti keamanan."
+    },
+    "us-spokeo": {
+      "notes": "Layanan pencarian orang asal Amerika Serikat dengan halaman bug bounty. Tercatat di diodb sebagai perlindungan safe harbor sebagian (belum diverifikasi)."
+    },
+    "us-sproutready": {
+      "notes": "tanpa HoF disebut; vendor edtech K-12; laporan iktikad baik \"will not be pursued\", ack ≤3 hari kerja; kehati-hatian data siswa"
+    },
+    "us-sproutvideo": {
+      "notes": "Pengujian, pemindaian atau probing tanpa diminta secara eksplisit tidak diizinkan; tidak ada hadiah uang, ada kredit publik opsional. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "us-standard": {
+      "notes": "Grup asuransi dan jasa keuangan asal Amerika Serikat dengan program pengungkapan bertanggung jawab."
+    },
+    "us-stanford-university": {
+      "notes": "Halaman menyatakan Program Pengungkapan Kerentanan bukan undangan untuk memindai jaringan atau sistem Stanford. Safe harbor berlaku untuk riset yang dilakukan sesuai ketentuan program.",
+      "restriction": "Izin tertulis dari pemilik sistem dan jaringan diperlukan sebelum memindai sistem Stanford secara aktif."
+    },
+    "us-stanley-black-decker": {
+      "notes": "Produsen industri asal Amerika Serikat dengan halaman keamanan. Tercatat di diodb sebagai perlindungan safe harbor sebagian (belum diverifikasi)."
+    },
+    "us-state-farm": {
+      "notes": "Perusahaan asuransi Amerika Serikat yang menerbitkan kebijakan pengungkapan kerentanan di halaman keamanannya."
+    },
+    "us-state-of-delaware": {
+      "notes": "Kebijakan vulnerability disclosure untuk delaware.gov dan subdomainnya (versi 1.0, 2023)."
+    },
+    "us-storehouses": {
+      "notes": "Hanya kanal pelaporan: emailkan temuan; jangan menguji akun produksi, jadi tidak ada izin pengujian. Tidak ada bug bounty atau imbalan."
+    },
+    "us-stryker": {
+      "notes": "Produsen perangkat medis Amerika Serikat dengan halaman pengungkapan keamanan siber. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    },
+    "us-student-doctor-network": {
+      "notes": "Komunitas mahasiswa nonprofit asal AS dengan halaman kebijakan keamanan khusus."
+    },
+    "us-stutsman-county": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt stutsmancounty.gov; baca Contact/Expires/Policy live sebelum memakai"
+    },
+    "us-suhul-llc": {
+      "notes": "SUHUL LLC menerbitkan kebijakan pengungkapan kerentanan untuk suhul.us dengan tenggat pengungkapan 90 hari. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "us-target": {
+      "notes": "Jaringan ritel Amerika Serikat dengan program pengungkapan kerentanan khusus. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
+    },
+    "us-td-ameritrade": {
+      "notes": "Perusahaan pialang Amerika Serikat dengan halaman pelaporan kerentanan keamanan."
+    },
+    "us-texas-a-m-system": {
+      "notes": "Secara eksplisit tidak ada hadiah uang atau sertifikat; otorisasi riset eksplisit dan pernyataan pembelaan pihak ketiga disertakan."
+    },
+    "us-texas-comptroller-vdp": {
+      "notes": "Halaman ini menyediakan saluran email untuk laporan kerentanan tetapi tidak menerbitkan ruang lingkup pengujian atau pernyataan otorisasi."
+    },
+    "us-texas-dir-incident-reporting": {
+      "notes": "Texas Department of Information Resources menerbitkan panduan manajemen dan pelaporan insiden keamanan siber untuk lembaga negara bagian Texas, institusi pendidikan tinggi, pemerintah lokal, dan distrik sekolah. Lembaga negara bagian melaporkan insiden mendesak melalui portal SPECTRIM, sebaiknya dalam 24 jam; sejak 1 September 2023 pemerintah lokal wajib melaporkan insiden keamanan ke DIR dalam 48 jam sejak ditemukan melalui formulir web aman Archer Engage, dan distrik sekolah melaporkan berdasarkan Education Code section 11.175. Halaman ini adalah kanal pelaporan insiden untuk entitas publik Texas; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10."
+    },
+    "us-texas-state-university": {
+      "notes": "Berkas security.txt mengarah ke halaman insiden keamanan informasi universitas."
+    },
+    "us-the-atlantic": {
+      "notes": "Penerbit majalah asal AS dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "us-the-librarian": {
+      "notes": "Scope mencakup thelibrarian.io, aplikasi mobile, ekstensi browser dan API backend; tidak ada bounty berbayar, pelapor diakui di release notes."
+    },
+    "us-thumbtack": {
+      "notes": "Marketplace layanan asal AS dengan artikel kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "us-tidepool": {
+      "notes": "Organisasi teknologi diabetes nirlaba Amerika Serikat yang menerbitkan halaman keamanan untuk laporan kerentanan."
+    },
+    "us-timeoff-manager": {
+      "notes": "Halaman security meminta siapa pun yang menemukan kerentanan atau insiden menghubungi kontak keamanan lewat email. Pencatatan ini tidak memberi izin pengujian."
+    },
+    "us-tjhsst": {
+      "notes": "Thomas Jefferson High School for Science and Technology adalah sekolah magnet negeri di Virginia dengan kebijakan keamanan."
+    },
+    "us-town-of-hampden-maine": {
+      "notes": "Terbuka untuk peneliti internasional. Situs kota kecil; konfirmasi dalam 3 sampai 5 hari kerja."
+    },
+    "us-town-of-islip": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt islipny.gov; baca live sebelum memakai"
+    },
+    "us-trevel": {
+      "notes": "Aplikasi concierge lokal yang berbasis di AS dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "us-trumbull-county-board-of-elections": {
+      "notes": "Terbuka untuk peneliti internasional. Selaras dengan EI-ISAC; konfirmasi dalam 1 hari kerja."
+    },
+    "us-tuscarawas-county-board-of-elections": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa HoF; scope jelas (mesin voting/pollbook/registrasi pemilih eksplisit out-of-scope); teks otorisasi penuh wajib dibaca live di PDF sebelum pengujian aktif"
+    },
+    "us-txdmv": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; buka halaman resmi di browser untuk mendapatkan email Security Office"
+    },
+    "us-u-s-department-of-energy-office-of-scientific-and": {
+      "notes": "OSTI di bawah Departemen Energi AS adalah lembaga federal informasi ilmiah dan teknis yang menyediakan kanal pengungkapan kerentanan melalui security.txt."
+    },
+    "us-u-s-national-park-service-nps": {
+      "notes": "Terbuka untuk peneliti internasional. kebijakan mengizinkan pengujian beritikad baik atas *.nps.gov (\"Anda BOLEH menguji…\"); laporan via Bugcrowd (laporan anonim diperbolehkan); tanpa pengakuan terjanji (konfirmasi kredit profil Bugcrowd); ack ≤3 hari kerja; ⚠️ pembuatan akun uji dilarang; hanya pengujian unauthenticated di *.nps.gov; berhenti dan lapor segera bila menemukan paparan data nonpublik"
+    },
+    "us-ubiquiti": {
+      "notes": "Vendor perangkat jaringan asal AS dengan program penghargaan keamanan."
+    },
+    "us-uc-berkeley": {
+      "notes": "Universitas California, Berkeley, dengan halaman pelaporan kerentanan keamanan."
+    },
+    "us-ummc": {
+      "notes": "acknowledgment + kemungkinan ringkasan terkoordinasi; kesehatan; ekstra hati-hati data pasien"
+    },
+    "us-unisyn-voting-solutions": {
+      "notes": "Vendor teknologi pemilu asal AS; terdaftar di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "us-united-states-access-board": {
+      "notes": "United States Access Board adalah lembaga federal AS dengan kebijakan pengungkapan kerentanan tersendiri."
+    },
+    "us-united-states-agency-for-international-development": {
+      "notes": "USAID adalah lembaga pembangunan federal AS yang menerbitkan kebijakan pengungkapan kerentanan."
+    },
+    "us-united-states-commission-on-civil-rights": {
+      "notes": "Komisi Hak Sipil Amerika Serikat adalah komisi federal dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-united-states-department-of-agriculture": {
+      "notes": "Departemen Pertanian Amerika Serikat adalah departemen federal yang menerbitkan kebijakan pengungkapan kerentanan."
+    },
+    "us-united-states-international-trade-commission": {
+      "notes": "Komisi Perdagangan Internasional Amerika Serikat adalah lembaga federal dengan kebijakan pengungkapan kerentanan."
+    },
+    "us-university-of-california-santa-cruz": {
+      "notes": "Berkas security.txt mencantumkan tiga alamat kontak UCSC (raknight@ucsc.edu, jchafin@ucsc.edu, ttran34@ucsc.edu) tanpa halaman kebijakan."
+    },
+    "us-university-of-illinois": {
+      "notes": "kredit publik eksternal terbukti; berhenti setelah temuan pertama"
+    },
+    "us-university-of-minnesota": {
+      "notes": "UMN meminta anggota komunitas melaporkan kerentanan ke Keamanan Informasi Universitas dan tidak mengungkapkannya secara publik atau mengakses data melebihi yang diperlukan untuk menunjukkan masalah. Peringatannya: \"does not authorize automated scans of the University network. If unsanctioned scans are detected, they will be investigated and may be subject to limitation or termination of user privileges, appropriate disciplinary action, and/or legal action.\" Tidak ada jaminan safe harbor.",
+      "reward_details": "Universitas menyatakan bahwa kewajiban pelaporan kerentanan tidak diberi imbalan (bukan bug bounty).",
+      "restriction": "Kewajiban pelaporan hanya berlaku bagi anggota komunitas Universitas; halaman menyatakan \"does not apply to external parties.\" Pemindaian otomatis tidak diizinkan."
+    },
+    "us-university-of-nebraska-vulnerability-disclosure-program": {
+      "notes": "Scope *.nebraska.edu, *.unk.edu, *.unl.edu, *.unomaha.edu; vendor-hosted platforms excluded unless a University-specific misconfiguration is shown. Good-faith research is authorized and the university will not recommend or pursue legal action; it will make the authorization known if a third party sues. Anonymous reports accepted; acknowledgement within 3 business days; Hall of Fame updated within 10 business days of acknowledgement. No monetary rewards; digital badges. Medical data/services prohibited."
+    },
+    "us-university-of-pennsylvania": {
+      "notes": "Penn secara eksplisit melarang pengujian: \"The University of Pennsylvania does not permit unauthorized analysis or testing of its systems for security vulnerabilities.\" Laporan pihak ketiga tetap diterima melalui email di security@isc.upenn.edu. Juga tercatat di dnt.json.",
+      "reward_details": "Penn menyatakan tidak memiliki program bug bounty dan tidak memberikan kompensasi atau pengakuan atas kerentanan yang dilaporkan."
+    },
+    "us-university-of-virginia": {
+      "notes": "Standar Pengungkapan Bertanggung Jawab UVA (direvisi 2026-01-07, berlaku untuk Divisi Akademik) mengakui pengujian yang disengaja hanya setelah persetujuan tertulis, dan mewajibkan temuan tak sengaja dilaporkan dalam 24 jam. Ketidakpatuhan dapat menyebabkan kehilangan akses dan tindakan disipliner hingga pemutusan hubungan atau ekspulsi. Tidak ada jaminan safe harbor atau imbalan yang dinyatakan.",
+      "restriction": "Pengujian memerlukan pemberitahuan email sebelumnya dan persetujuan tertulis dari Keamanan Informasi UVA; pengujian tanpa izin dianggap pengungkapan yang tidak bertanggung jawab."
+    },
+    "us-unlv": {
+      "notes": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental; pemindaian aktif atau pentest dilarang"
+    },
+    "us-usa-cisa-cvd-program": {
+      "notes": "Terbuka untuk peneliti internasional. lapor via VINCE; scope infrastruktur kritis (ICS/OT) dan vendor; pengakuan CVE/advisory; uji produk sendiri, bukan menguji operator infrastruktur kritis"
+    },
+    "us-ut-austin": {
+      "notes": "Hall of Fame yang sangat aktif sejak 2021; hubungi tim keamanan sebelum melakukan pengujian."
+    },
+    "us-utah-cyber-center-report-breach": {
+      "notes": "Formulir notifikasi pelanggaran data untuk entitas pemerintah Utah, lembaga pendidikan lokal dan entitas non-pemerintah; penyelesaian formulir memenuhi kewajiban notifikasi ke Jaksa Agung dan Cyber Center."
+    },
+    "us-vantio": {
+      "notes": "Pengungkapan terkoordinasi untuk vantio.ai, dokumentasi, portal, API publik, dan produk Vantio; kredit ditawarkan, belum ada bug bounty berbayar."
+    },
+    "us-voicethread": {
+      "notes": "VoiceThread adalah perusahaan teknologi pendidikan asal Amerika Serikat dengan halaman FAQ keamanan."
+    },
+    "us-wagwalking": {
+      "notes": "Marketplace layanan hewan peliharaan asal Amerika Serikat dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "us-washington-secretary-of-state": {
+      "notes": "Berkas security.txt mencantumkan kontak keamanan dan tanggal kedaluwarsa tanpa halaman kebijakan."
+    },
+    "us-washington-watech-ocs": {
+      "notes": "Office of Cybersecurity WaTech menerbitkan kontak pelaporan insiden siber instansi negara bagian (SOC@watech.wa.gov, security@watech.wa.gov). Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "us-wastevision": {
+      "notes": "Responsible disclosure untuk platform WasteVision, portal cloud, dan API; pengakuan ditawarkan bila diinginkan."
+    },
+    "us-wayne-county-board-of-elections": {
+      "notes": "Terbuka untuk peneliti internasional. kredit proses EI-ISAC, tanpa HoF; ack ≤1 hari kerja, validasi ≤5 hari kerja, pseudonim boleh; data pemilih; PoC minimal saja"
+    },
+    "us-wells-fargo": {
+      "notes": "Bank AS dengan program pengungkapan yang bertanggung jawab. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)."
+    },
+    "us-western-digital": {
+      "notes": "Produsen perangkat penyimpanan AS dengan halaman keamanan produk."
+    },
+    "us-wisconsin-lottery": {
+      "notes": "Berkas security.txt memberikan kontak pengembangan dan halaman kontak Lotere; tidak ada kebijakan pengungkapan yang dirujuk."
+    },
+    "us-xerox": {
+      "notes": "Xerox adalah perusahaan teknologi kantor Amerika Serikat yang formulir permintaan keamanan produknya menjadi saluran pelaporan kerentanan."
+    },
+    "us-zelle": {
+      "notes": "Zelle adalah jaringan pembayaran antarpribadi Amerika Serikat yang dioperasikan Early Warning Services dan memiliki program pengungkapan bertanggung jawab."
+    },
+    "us-zero-waste-sonoma": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt zerowastesonoma.gov; periksa tumpang tindih scope dengan entri Sonoma County eksisting"
+    },
+    "us-ziprecruiter": {
+      "notes": "Program bug bounty privat khusus undangan yang dijalankan ZipRecruiter, mencakup JobBoard.io.",
+      "restriction": "Program bug bounty privat; kirim email ke security@ziprecruiter.com untuk diundang."
+    }
+  },
+  "_hashes": {
+    "us-4leggedit": {
+      "notes": "e4d55266"
+    },
+    "us-abbott": {
+      "notes": "ce1a3d21"
+    },
+    "us-abundera": {
+      "notes": "2f8d090c"
+    },
+    "us-achieva-credit-union": {
+      "notes": "86a151bb"
+    },
+    "us-ada-oh-securitytxt": {
+      "notes": "1c55d864"
+    },
+    "us-adafruit": {
+      "notes": "ff5f258c"
+    },
+    "us-agent-legend": {
+      "notes": "5f83b279"
+    },
+    "us-aims360": {
+      "notes": "7f5ce24c"
+    },
+    "us-alaska-air": {
+      "notes": "84a5698a"
+    },
+    "us-alsco": {
+      "notes": "2a67334e"
+    },
+    "us-amber": {
+      "notes": "39491f45"
+    },
+    "us-amd": {
+      "notes": "a5bd1a69"
+    },
+    "us-american-battle-monuments-commission": {
+      "notes": "350cf7b6"
+    },
+    "us-amtrust-financial-services": {
+      "notes": "96f931af"
+    },
+    "us-analog-devices": {
+      "notes": "6dc987c1"
+    },
+    "us-andreessen-horowitz": {
+      "notes": "fe561abe"
+    },
+    "us-anne-arundel-county": {
+      "notes": "503cb21a"
+    },
+    "us-anomali": {
+      "notes": "3a18989f"
+    },
+    "us-apex-nc-securitytxt": {
+      "notes": "4b37b516"
+    },
+    "us-aptible": {
+      "notes": "b907fc5c"
+    },
+    "us-arizona-cyber-command": {
+      "notes": "0ee68d0d"
+    },
+    "us-artsy": {
+      "notes": "6ec03b2e"
+    },
+    "us-ashby": {
+      "notes": "f838f980"
+    },
+    "us-audere": {
+      "notes": "a7e5bdbc"
+    },
+    "us-authentik": {
+      "notes": "976a4329"
+    },
+    "us-automox": {
+      "notes": "b78c432b"
+    },
+    "us-avalara": {
+      "notes": "ca806166"
+    },
+    "us-avanade": {
+      "notes": "42828261"
+    },
+    "us-axiommsl": {
+      "notes": "33f2f5b0"
+    },
+    "us-axon": {
+      "notes": "5d2b0884"
+    },
+    "us-backblaze": {
+      "notes": "50a7c309"
+    },
+    "us-baker-donelson": {
+      "notes": "a40867d5"
+    },
+    "us-bankerly": {
+      "notes": "2030e450"
+    },
+    "us-basecamp": {
+      "notes": "d1829fab"
+    },
+    "us-baxter": {
+      "notes": "39080763"
+    },
+    "us-bazaarvoice": {
+      "notes": "927a9dde"
+    },
+    "us-bd": {
+      "notes": "afae4514"
+    },
+    "us-beanstalk": {
+      "notes": "179e8a78"
+    },
+    "us-beckman-coulter": {
+      "notes": "94ff406d"
+    },
+    "us-belkin": {
+      "notes": "8e4f3e41"
+    },
+    "us-bentley": {
+      "notes": "1466cfe8"
+    },
+    "us-best-buy": {
+      "notes": "618e66a3"
+    },
+    "us-beyond-trust": {
+      "notes": "6ee81936"
+    },
+    "us-bishop-fox": {
+      "notes": "6f3074ec"
+    },
+    "us-bitgo": {
+      "notes": "97e08560"
+    },
+    "us-bitpay": {
+      "notes": "afcc3ea1"
+    },
+    "us-bizmerlin": {
+      "notes": "e65c6050"
+    },
+    "us-blackboard": {
+      "notes": "d953fd83"
+    },
+    "us-blackline": {
+      "notes": "0a3a4fa7"
+    },
+    "us-blinkforhome": {
+      "notes": "43bca205"
+    },
+    "us-block-sender": {
+      "notes": "f5a19ec1"
+    },
+    "us-blockchain-technology-research-innovations-corpora": {
+      "notes": "23213991"
+    },
+    "us-blockfi": {
+      "notes": "fe6d616a"
+    },
+    "us-bloomscape": {
+      "notes": "5819a6bb"
+    },
+    "us-blue-canvas": {
+      "notes": "e8ec743c"
+    },
+    "us-bluescape": {
+      "notes": "329b8faa"
+    },
+    "us-board-of-governors-of-the-federal-reserve": {
+      "notes": "6d4a3dfa"
+    },
+    "us-boardgamegeek": {
+      "notes": "c66a4be5"
+    },
+    "us-boeing": {
+      "notes": "786b3da5"
+    },
+    "us-booksy": {
+      "notes": "d6085b49"
+    },
+    "us-bose": {
+      "notes": "14487287"
+    },
+    "us-boston-scientific": {
+      "notes": "e62c4ddf"
+    },
+    "us-brevard-county-supervisor-of-elections": {
+      "notes": "359f79f0"
+    },
+    "us-broussard-la-vdp": {
+      "reward_details": "a3a16e93"
+    },
+    "us-burna-ai": {
+      "notes": "cd97757f"
+    },
+    "us-burton-mi-securitytxt": {
+      "notes": "26515507"
+    },
+    "us-california-cdt-securitytxt": {
+      "notes": "cc19a792"
+    },
+    "us-california-lottery": {
+      "notes": "d0671b4d"
+    },
+    "us-cape-coral-fl-security": {
+      "notes": "ea9bb99f"
+    },
+    "us-capterra": {
+      "notes": "2c4da64f"
+    },
+    "us-card-com": {
+      "notes": "318e2c78"
+    },
+    "us-careevolution": {
+      "notes": "42eccb57"
+    },
+    "us-caressource": {
+      "notes": "b5f816ce"
+    },
+    "us-carey-oh-securitytxt": {
+      "notes": "a00ea3e8"
+    },
+    "us-caterpillar": {
+      "notes": "0556110c"
+    },
+    "us-cava": {
+      "notes": "8fccc8f0"
+    },
+    "us-centers-for-medicare-medicaid-services": {
+      "notes": "9d2ff5f5"
+    },
+    "us-central-bank": {
+      "notes": "875c5fd5"
+    },
+    "us-cert-cc": {
+      "notes": "bcc328c7"
+    },
+    "us-champaign-county": {
+      "notes": "8584ec27"
+    },
+    "us-chase": {
+      "notes": "1038475f"
+    },
+    "us-chemung-ny-vdp": {
+      "notes": "438d2b44"
+    },
+    "us-choice-hotel": {
+      "notes": "708a39b1"
+    },
+    "us-cigna-healthcare": {
+      "notes": "a8c80a01"
+    },
+    "us-citigroup": {
+      "notes": "aad15ffb"
+    },
+    "us-city-data-com": {
+      "notes": "57afe68b"
+    },
+    "us-city-of-el-paso-texas": {
+      "notes": "0d140fef"
+    },
+    "us-city-of-o-fallon": {
+      "notes": "c9ad2c92"
+    },
+    "us-city-of-santa-ana-california": {
+      "notes": "ce2f0961"
+    },
+    "us-clackamas-county-oregon": {
+      "notes": "7ccc2908"
+    },
+    "us-clazar": {
+      "notes": "2f9be038"
+    },
+    "us-clean-email": {
+      "notes": "eb3d4598"
+    },
+    "us-cleric": {
+      "notes": "144c4a2b"
+    },
+    "us-clubhouse": {
+      "notes": "6b9073cd"
+    },
+    "us-cnote": {
+      "notes": "cb6c22ec"
+    },
+    "us-coalfire": {
+      "notes": "f3afc866"
+    },
+    "us-coffee-bagel-brands": {
+      "notes": "59f3286f"
+    },
+    "us-colorado-oit": {
+      "notes": "76b3a720"
+    },
+    "us-comcast": {
+      "notes": "6b270717"
+    },
+    "us-commodity-futures-trading-commission": {
+      "notes": "1bcf850a"
+    },
+    "us-commonspirit-health": {
+      "notes": "1d9aa54e"
+    },
+    "us-compass": {
+      "notes": "63606735"
+    },
+    "us-compliance-everywhere": {
+      "notes": "f4ef0cfa"
+    },
+    "us-consumer-financial-protection-bureau": {
+      "notes": "b6734133"
+    },
+    "us-consumer-product-safety-commission": {
+      "notes": "15618955"
+    },
+    "us-coosada-al-securitytxt": {
+      "notes": "cd58ce30"
+    },
+    "us-council-of-the-inspectors-general-on-integrity-and": {
+      "notes": "01334eed"
+    },
+    "us-coursewise": {
+      "notes": "90bbfcb0"
+    },
+    "us-court-services-and-offender-supervision-agency": {
+      "notes": "c4c1c512"
+    },
+    "us-courtyard": {
+      "notes": "a1633692"
+    },
+    "us-covermymeds": {
+      "notes": "a01e7529"
+    },
+    "us-cox-com": {
+      "notes": "310618e0"
+    },
+    "us-craftquest": {
+      "notes": "7f709a51"
+    },
+    "us-crestline-federal-credit-union": {
+      "notes": "30501d43"
+    },
+    "us-crossell": {
+      "notes": "3976f789"
+    },
+    "us-cruise": {
+      "notes": "ad83112e"
+    },
+    "us-ctfd": {
+      "notes": "976a4329"
+    },
+    "us-cuyahoga-county-vulnerability-disclosure-policy": {
+      "notes": "7a39f258"
+    },
+    "us-cvs-health": {
+      "notes": "37bf89a4"
+    },
+    "us-dagsboro-de-security-txt": {
+      "notes": "61194bb4"
+    },
+    "us-dc-octo": {
+      "notes": "587082f5"
+    },
+    "us-def-con": {
+      "notes": "30c242bc"
+    },
+    "us-defense-nuclear-facilities-safety-board": {
+      "notes": "95ed2423"
+    },
+    "us-defiant": {
+      "notes": "3081b968"
+    },
+    "us-definity-inc": {
+      "notes": "a8d0976c"
+    },
+    "us-delaware": {
+      "notes": "4a45b34f"
+    },
+    "us-democracy-live": {
+      "notes": "70f3ac9c"
+    },
+    "us-denali-commission": {
+      "notes": "19d74f96"
+    },
+    "us-dennis-babkin": {
+      "notes": "743aa082"
+    },
+    "us-dentrix": {
+      "notes": "cb2df47d"
+    },
+    "us-department-of-commerce": {
+      "notes": "93d3d998"
+    },
+    "us-department-of-education": {
+      "notes": "93d3d998"
+    },
+    "us-department-of-health-and-human-services": {
+      "notes": "93d3d998"
+    },
+    "us-department-of-homeland-security": {
+      "notes": "93d3d998"
+    },
+    "us-department-of-housing-and-urban-development": {
+      "notes": "c0aa0ad1"
+    },
+    "us-department-of-justice": {
+      "notes": "f5441d3b"
+    },
+    "us-department-of-labor": {
+      "notes": "c370d562"
+    },
+    "us-department-of-state": {
+      "notes": "b11122a0"
+    },
+    "us-department-of-the-interior": {
+      "notes": "2a28f97f"
+    },
+    "us-department-of-the-treasury": {
+      "notes": "91b2cc5f"
+    },
+    "us-department-of-transportation": {
+      "notes": "dd192045"
+    },
+    "us-department-of-veterans-affairs": {
+      "notes": "d995c050"
+    },
+    "us-disclose-io": {
+      "notes": "6c40cc2e"
+    },
+    "us-douglas-county": {
+      "notes": "b697566e"
+    },
+    "us-doulado": {
+      "notes": "1f8bbf07"
+    },
+    "us-drexel-university": {
+      "notes": "382152e2"
+    },
+    "us-duke-university": {
+      "notes": "a4013ed7"
+    },
+    "us-early-warning": {
+      "notes": "b2eab175"
+    },
+    "us-eastern-illinois-university": {
+      "notes": "38ce7801"
+    },
+    "us-easyaudit": {
+      "notes": "77154563"
+    },
+    "us-ec-council": {
+      "notes": "5c3f8717"
+    },
+    "us-eclinicalworks": {
+      "notes": "d14c556a"
+    },
+    "us-edas": {
+      "notes": "d938c8d2"
+    },
+    "us-edelman-financial-engines": {
+      "notes": "1a6c60e7"
+    },
+    "us-edwards": {
+      "notes": "93faf43b"
+    },
+    "us-election-assistance-commission": {
+      "notes": "0320c2c5"
+    },
+    "us-election-systems-software": {
+      "notes": "80b690a3"
+    },
+    "us-electroneek-com": {
+      "notes": "4e55bcfc"
+    },
+    "us-electronic-arts": {
+      "notes": "9ab0607f"
+    },
+    "us-electronic-frontier-foundation": {
+      "notes": "1b48b3cf"
+    },
+    "us-elektra-labs": {
+      "notes": "dcffa312"
+    },
+    "us-elementk12": {
+      "notes": "9a7dc2a7"
+    },
+    "us-eligible": {
+      "notes": "f2efc47b"
+    },
+    "us-environmental-protection-agency": {
+      "notes": "64f31b0a"
+    },
+    "us-epistemic-ai": {
+      "notes": "b1977097"
+    },
+    "us-equal-employment-opportunity-commission": {
+      "notes": "84ba76d9"
+    },
+    "us-erin-ny-vdp": {
+      "notes": "438d2b44"
+    },
+    "us-everflow": {
+      "notes": "9e3f75b7"
+    },
+    "us-exabeam-com": {
+      "notes": "469e0e3a"
+    },
+    "us-expo": {
+      "notes": "976a4329"
+    },
+    "us-export-import-bank-of-the-united-states": {
+      "notes": "e375fed6"
+    },
+    "us-fair": {
+      "notes": "14f10b96"
+    },
+    "us-fairfax-county-public-schools-vulnerability-disclosure-program": {
+      "notes": "87f8f692"
+    },
+    "us-fannie-mae": {
+      "notes": "7fab6c26"
+    },
+    "us-farm-credit-administration": {
+      "notes": "7c342c8f"
+    },
+    "us-farm-credit-system-insurance-corporation": {
+      "notes": "2398da89"
+    },
+    "us-farmbot": {
+      "notes": "6929d749"
+    },
+    "us-favor": {
+      "notes": "b41cefab"
+    },
+    "us-federal-communications-commission": {
+      "notes": "f3ff1496"
+    },
+    "us-federal-energy-regulatory-commission": {
+      "notes": "5e4584f3"
+    },
+    "us-federal-housing-finance-agency": {
+      "notes": "4c8d5811"
+    },
+    "us-federal-labor-relations-authority": {
+      "notes": "5bd7c3cf"
+    },
+    "us-federal-mediation-and-conciliation-service": {
+      "notes": "233e13fb"
+    },
+    "us-federal-retirement-thrift-investment-board": {
+      "notes": "e90d3903"
+    },
+    "us-federal-trade-commission": {
+      "notes": "56c6a606"
+    },
+    "us-fermi-laboratory": {
+      "notes": "77dbb783"
+    },
+    "us-fido": {
+      "notes": "608b1f52"
+    },
+    "us-finstory": {
+      "notes": "dc01f52a"
+    },
+    "us-florida-flds-csoc-incident-reporting": {
+      "notes": "287de8de"
+    },
+    "us-fluxx": {
+      "notes": "9b84a93b"
+    },
+    "us-follow-up-boss": {
+      "notes": "e2beb852"
+    },
+    "us-forcepoint": {
+      "notes": "50c50d5b"
+    },
+    "us-fotoforensics": {
+      "notes": "ca7c0a8a"
+    },
+    "us-fountain": {
+      "notes": "2fb5e0f8"
+    },
+    "us-franconnect": {
+      "notes": "f5c10cfe"
+    },
+    "us-garmin": {
+      "notes": "6f2cf36b"
+    },
+    "us-garofalo": {
+      "notes": "c64ade5e"
+    },
+    "us-general-electric": {
+      "notes": "690e4a3e"
+    },
+    "us-general-electric-healthcare": {
+      "notes": "7d17d960"
+    },
+    "us-geocodio": {
+      "notes": "1a9b2ace"
+    },
+    "us-georgetown-de-vulnerability-reporting": {
+      "notes": "557ab465"
+    },
+    "us-georgia-sog-vdp": {
+      "notes": "f01624e1",
+      "restriction": "f705dba0"
+    },
+    "us-georgia-tech": {
+      "notes": "53458050"
+    },
+    "us-gigamon": {
+      "notes": "3aa6cda2"
+    },
+    "us-give-align": {
+      "notes": "94b2b6d4"
+    },
+    "us-global-ai": {
+      "notes": "958159aa"
+    },
+    "us-groupize": {
+      "notes": "7408909b",
+      "reward_details": "d550a696"
+    },
+    "us-gsa-vdp": {
+      "notes": "1946fe94"
+    },
+    "us-guardian-life": {
+      "notes": "2fb4a0e1"
+    },
+    "us-guernsey-county-oh-boe-vdp": {
+      "notes": "94c62267"
+    },
+    "us-gwinnett-county-georgia": {
+      "notes": "6c86a446"
+    },
+    "us-hackhq": {
+      "notes": "037d75a5"
+    },
+    "us-hart-intercivic": {
+      "notes": "81c73ecd"
+    },
+    "us-harvard-university": {
+      "notes": "ca9b37fc"
+    },
+    "us-hasbro": {
+      "notes": "729910d4"
+    },
+    "us-hawaii-dot-security-txt": {
+      "notes": "eded69a7"
+    },
+    "us-hca-healthcare": {
+      "notes": "269f2929"
+    },
+    "us-hewlett-packard-enterprise": {
+      "notes": "ea92541b"
+    },
+    "us-hid": {
+      "notes": "023247fd"
+    },
+    "us-hocking-county-oh-security-txt": {
+      "notes": "c15ebd82"
+    },
+    "us-honeywell": {
+      "notes": "83f33f32"
+    },
+    "us-humble-texas": {
+      "notes": "dc919451"
+    },
+    "us-hyundai": {
+      "notes": "f4bb8b42"
+    },
+    "us-icann": {
+      "notes": "f41a25a4"
+    },
+    "us-idaho-secretary-of-state": {
+      "notes": "f658e280"
+    },
+    "us-ifixit": {
+      "notes": "d574ed93"
+    },
+    "us-indiana-iot-isac": {
+      "notes": "1eebbc3b"
+    },
+    "us-indiana-university": {
+      "notes": "649e5242",
+      "reward_details": "91c7f2d6"
+    },
+    "us-innovative-emergency-management": {
+      "notes": "64943d5e"
+    },
+    "us-inqura": {
+      "notes": "21d53303"
+    },
+    "us-institute-of-museum-and-library-services": {
+      "notes": "405d708f"
+    },
+    "us-instructure-canvas": {
+      "notes": "dc5b7fcf",
+      "reward_details": "f22fc515"
+    },
+    "us-insulet": {
+      "notes": "0041c7e4"
+    },
+    "us-internachi": {
+      "notes": "f65c5aaf"
+    },
+    "us-interviewing": {
+      "notes": "3f84cd4c"
+    },
+    "us-iowa-courts-securitytxt": {
+      "notes": "8b94923e"
+    },
+    "us-iowa-secretary-of-state": {
+      "notes": "0933f6c7"
+    },
+    "us-iowa-state-security-txt": {
+      "notes": "9fee1cac"
+    },
+    "us-ipswitch": {
+      "notes": "1ac6fcf9"
+    },
+    "us-ironwood": {
+      "notes": "d922f7c8"
+    },
+    "us-james-madison-memorial-fellowship-foundation": {
+      "notes": "51936a26"
+    },
+    "us-jcpenney": {
+      "notes": "be7d9f45"
+    },
+    "us-jefferson-bank": {
+      "notes": "589e9047"
+    },
+    "us-johnson-johnson": {
+      "notes": "da5b8817"
+    },
+    "us-joyus": {
+      "notes": "03f23f05"
+    },
+    "us-juno-wealth": {
+      "notes": "e64d85b7"
+    },
+    "us-kansas-kiso-incident-reporting": {
+      "notes": "133cc5f6"
+    },
+    "us-kayiq": {
+      "notes": "799676b9"
+    },
+    "us-kent-county-de-responsible-disclosure": {
+      "notes": "9d13a029"
+    },
+    "us-kenton-county-ky-vdp": {
+      "notes": "d224a56a"
+    },
+    "us-kingman-az-securitytxt": {
+      "notes": "ce51b181"
+    },
+    "us-kiss-investments": {
+      "notes": "8330570e"
+    },
+    "us-kpa": {
+      "notes": "ea2c483d"
+    },
+    "us-kroger": {
+      "notes": "e759ae84"
+    },
+    "us-layerv": {
+      "notes": "3956ff11"
+    },
+    "us-ledyard-ct-securitytxt": {
+      "notes": "02b60f1f"
+    },
+    "us-level-four": {
+      "notes": "7ebddef1"
+    },
+    "us-library-of-congress": {
+      "notes": "ecb02e46"
+    },
+    "us-lmcu-lake-michigan-credit-union": {
+      "notes": "35480453"
+    },
+    "us-lyft": {
+      "notes": "3ca11d23"
+    },
+    "us-maryland": {
+      "notes": "ba5204ea"
+    },
+    "us-massachusetts-institute-of-technology": {
+      "notes": "c1b2c8b3"
+    },
+    "us-mayo-clinic": {
+      "notes": "3b20b09a"
+    },
+    "us-mbta-massachusetts-bay-transportation-authority": {
+      "notes": "54f1748b"
+    },
+    "us-mediaura": {
+      "notes": "e0735922"
+    },
+    "us-medina-county-board-of-elections": {
+      "notes": "66985c13"
+    },
+    "us-medisao": {
+      "notes": "131d146b"
+    },
+    "us-meet-fabric": {
+      "notes": "75de254a"
+    },
+    "us-merit-systems-protection-board": {
+      "notes": "4a54d2c1"
+    },
+    "us-merkle-inc": {
+      "notes": "82e00b16"
+    },
+    "us-michigan-mc3": {
+      "notes": "3c1d1987"
+    },
+    "us-millennium-challenge-corporation": {
+      "notes": "d4c09b60"
+    },
+    "us-mimosa": {
+      "notes": "903843ea"
+    },
+    "us-minnesota-mnit-vdp": {
+      "reward_details": "1d5d0cee"
+    },
+    "us-minnesota-secretary-of-state": {
+      "notes": "b6277d67"
+    },
+    "us-mississippi-its-incident-reporting": {
+      "notes": "f4683c0f"
+    },
+    "us-mlaify": {
+      "notes": "a8703fda"
+    },
+    "us-morgan-county-oh-boe-vdp": {
+      "notes": "cd976c7d"
+    },
+    "us-morris-k-udall-and-stewart-l-udall-foundation": {
+      "notes": "6a68e99e"
+    },
+    "us-motorola": {
+      "notes": "3cf8e9f8"
+    },
+    "us-musl-powerball": {
+      "notes": "8e99b752"
+    },
+    "us-nasa": {
+      "notes": "5711d1fe"
+    },
+    "us-nashville-davidson-metro-government": {
+      "notes": "0476f59a"
+    },
+    "us-national-archives-and-records-administration": {
+      "notes": "efa0cbbc"
+    },
+    "us-national-capital-planning-commission": {
+      "notes": "e53f870f"
+    },
+    "us-national-credit-union-administration": {
+      "notes": "9de83f6c"
+    },
+    "us-national-endowment-for-the-arts": {
+      "notes": "c3d07865"
+    },
+    "us-national-endowment-for-the-humanities": {
+      "notes": "39f7ed71"
+    },
+    "us-national-labor-relations-board": {
+      "notes": "93ad9a3e"
+    },
+    "us-national-science-foundation": {
+      "notes": "4e093c66"
+    },
+    "us-nds-systems": {
+      "notes": "d6db3695"
+    },
+    "us-netapp": {
+      "notes": "193c3e20"
+    },
+    "us-netgate": {
+      "notes": "197be22c"
+    },
+    "us-new-hampshire-secretary-of-state-vdp": {
+      "notes": "88fd2176"
+    },
+    "us-new-mexico-doit-cybersecurity": {
+      "notes": "9e1eb71a"
+    },
+    "us-new-york-city": {
+      "notes": "ccec9978"
+    },
+    "us-new-york-state-its-vdp": {
+      "notes": "48a35088"
+    },
+    "us-new-york-times-company": {
+      "notes": "8c50a306"
+    },
+    "us-newcastle-municipal-services-commission": {
+      "notes": "a397f7fd"
+    },
+    "us-nexcess": {
+      "notes": "acc2f2e5"
+    },
+    "us-nexflow": {
+      "notes": "cd3f311f"
+    },
+    "us-nike": {
+      "notes": "0b7cb55b"
+    },
+    "us-njccic-vdp-new-jersey": {
+      "notes": "5ff6d2fe"
+    },
+    "us-north-carolina-statewide-vdp-standard": {
+      "notes": "35ea4371"
+    },
+    "us-north-dakota-ndit": {
+      "notes": "1b739e45"
+    },
+    "us-north-riverside-il-police-vulnerability-reporting": {
+      "notes": "79be305a"
+    },
+    "us-northwestern-mutual": {
+      "notes": "65060f54"
+    },
+    "us-ntsb-vdp": {
+      "notes": "8bf235a6",
+      "reward_details": "ab156612"
+    },
+    "us-nuclear-regulatory-commission": {
+      "notes": "0a3755ae"
+    },
+    "us-nuclear-waste-technical-review-board": {
+      "notes": "8398c41a"
+    },
+    "us-nullify": {
+      "notes": "f4f5dcb2"
+    },
+    "us-occupational-safety-and-health-review-commission": {
+      "notes": "b3848ac5"
+    },
+    "us-ocean-county-board-of-social-services": {
+      "notes": "0624c5f2"
+    },
+    "us-offensive-security": {
+      "notes": "ee04fec7"
+    },
+    "us-office-of-government-ethics": {
+      "notes": "071e67b7"
+    },
+    "us-office-of-navajo-and-hopi-indian-relocation": {
+      "notes": "194a7b6c"
+    },
+    "us-ohio-jfs-vulnerability-reporting": {
+      "notes": "e77a1365"
+    },
+    "us-ohio-secretary-of-state": {
+      "notes": "1d69898f"
+    },
+    "us-ohio-state-university-chrr": {
+      "notes": "a5ca88b0"
+    },
+    "us-ojai-ca-vulnerability-reporting": {
+      "notes": "c20d6d88"
+    },
+    "us-olympus": {
+      "notes": "f5965a47"
+    },
+    "us-optum": {
+      "notes": "285d84d7"
+    },
+    "us-orange-city-fl-securitytxt": {
+      "notes": "244284a3"
+    },
+    "us-oregon-eis-css-soc": {
+      "notes": "2aee5084"
+    },
+    "us-ourfabriq": {
+      "notes": "288f563b"
+    },
+    "us-overtheroad-ai": {
+      "notes": "6a7aef7f",
+      "restriction": "0c1982de"
+    },
+    "us-pa-department-of-state": {
+      "notes": "0f7aeb96"
+    },
+    "us-palo-alto-networks": {
+      "notes": "42ead6ad"
+    },
+    "us-palos-heights-il-police-vulnerability-form": {
+      "notes": "0e396120"
+    },
+    "us-parkhub-com": {
+      "notes": "74ee59d3"
+    },
+    "us-patrocinium": {
+      "notes": "cba7fa57"
+    },
+    "us-peace-corps": {
+      "notes": "017f94f0"
+    },
+    "us-pennsylvania-cybercom": {
+      "notes": "0fd291e7"
+    },
+    "us-pension-benefit-guaranty-corporation": {
+      "notes": "7ffee815"
+    },
+    "us-pg-e-pacific-gas-and-electric-company-vulnerability-disclosure-poli": {
+      "notes": "72bacc8d"
+    },
+    "us-pierce": {
+      "notes": "7d724734"
+    },
+    "us-pjm-interconnection-vulnerability-disclosure-policy": {
+      "notes": "b4b4c533"
+    },
+    "us-playcode": {
+      "notes": "c8bea09a"
+    },
+    "us-pnc": {
+      "notes": "24dab335"
+    },
+    "us-polk-county-or-vdp": {
+      "notes": "7b6e0d25",
+      "reward_details": "d7fe9700"
+    },
+    "us-port-lavaca-tx-vdp": {
+      "notes": "07877284",
+      "reward_details": "3a0ed298"
+    },
+    "us-portal26": {
+      "notes": "43aa81c6"
+    },
+    "us-postal-regulatory-commission": {
+      "notes": "8d32ccaa"
+    },
+    "us-presidio-trust": {
+      "notes": "b9ec7349"
+    },
+    "us-privacy-and-civil-liberties-oversight-board": {
+      "notes": "559b1e21"
+    },
+    "us-qualcomm": {
+      "notes": "4b3a541e"
+    },
+    "us-realtor": {
+      "notes": "1884b7c3"
+    },
+    "us-redlands-ca-securitytxt": {
+      "notes": "223b82c7"
+    },
+    "us-regions": {
+      "notes": "63c7238f"
+    },
+    "us-resmed": {
+      "notes": "5c4bc306"
+    },
+    "us-rhode-island-security-txt": {
+      "notes": "69679bc6"
+    },
+    "us-rocksurance-solutions": {
+      "notes": "b8562822"
+    },
+    "us-rogue-credit-union": {
+      "notes": "ba52675d"
+    },
+    "us-ryan-finnie": {
+      "notes": "42b1be46"
+    },
+    "us-s-ee": {
+      "notes": "4b07d92d"
+    },
+    "us-sam-houston-state-university": {
+      "notes": "b6599bda"
+    },
+    "us-sciex": {
+      "notes": "8f6a349f"
+    },
+    "us-seadrift-tx-police-vdp": {
+      "notes": "da7d035b"
+    },
+    "us-seattle": {
+      "notes": "e7010561"
+    },
+    "us-sec": {
+      "notes": "3ac77011"
+    },
+    "us-seenra": {
+      "notes": "a15a94ab"
+    },
+    "us-selective-service-system": {
+      "notes": "c4124adc"
+    },
+    "us-seneca-county-oh-boe-vdp": {
+      "notes": "0c472409"
+    },
+    "us-seton-hall-university": {
+      "notes": "2fa72a7f"
+    },
+    "us-setpoint": {
+      "notes": "ee6504eb"
+    },
+    "us-silversight": {
+      "notes": "bfd1c035"
+    },
+    "us-simmons-clinic": {
+      "notes": "17f0eedc"
+    },
+    "us-skillmonster": {
+      "notes": "a3d2cd93"
+    },
+    "us-skylight-digital": {
+      "notes": "fc071cad"
+    },
+    "us-small-business-administration": {
+      "notes": "783cb7c2"
+    },
+    "us-smithsonian-institution": {
+      "notes": "713f648c"
+    },
+    "us-social-security-administration": {
+      "notes": "485a7d4e"
+    },
+    "us-sonoma-county-california": {
+      "notes": "192a068e"
+    },
+    "us-south-carolina-election-commission": {
+      "notes": "9868149c"
+    },
+    "us-southwest-airlines": {
+      "notes": "c0f143c5"
+    },
+    "us-spokeo": {
+      "notes": "11c021f5"
+    },
+    "us-sproutready": {
+      "notes": "0d57f121"
+    },
+    "us-sproutvideo": {
+      "notes": "02294b09"
+    },
+    "us-standard": {
+      "notes": "f1ff7487"
+    },
+    "us-stanford-university": {
+      "notes": "93099c3b",
+      "restriction": "1a21a033"
+    },
+    "us-stanley-black-decker": {
+      "notes": "365d5801"
+    },
+    "us-state-farm": {
+      "notes": "86658aaa"
+    },
+    "us-state-of-delaware": {
+      "notes": "80e631b6"
+    },
+    "us-storehouses": {
+      "notes": "657dbff5"
+    },
+    "us-stryker": {
+      "notes": "1a863abb"
+    },
+    "us-student-doctor-network": {
+      "notes": "063c9518"
+    },
+    "us-stutsman-county": {
+      "notes": "6ff750ec"
+    },
+    "us-suhul-llc": {
+      "notes": "3af021ce"
+    },
+    "us-target": {
+      "notes": "7e9c0cf4"
+    },
+    "us-td-ameritrade": {
+      "notes": "eb047573"
+    },
+    "us-texas-a-m-system": {
+      "notes": "3103788b"
+    },
+    "us-texas-comptroller-vdp": {
+      "notes": "89ab4a7d"
+    },
+    "us-texas-dir-incident-reporting": {
+      "notes": "728f6993"
+    },
+    "us-texas-state-university": {
+      "notes": "229bf99e"
+    },
+    "us-the-atlantic": {
+      "notes": "ac4f562a"
+    },
+    "us-the-librarian": {
+      "notes": "2ef2f1b5"
+    },
+    "us-thumbtack": {
+      "notes": "59ef93f6"
+    },
+    "us-tidepool": {
+      "notes": "9f3ec808"
+    },
+    "us-timeoff-manager": {
+      "notes": "92db7ca9"
+    },
+    "us-tjhsst": {
+      "notes": "9dd645dc"
+    },
+    "us-town-of-hampden-maine": {
+      "notes": "2649e660"
+    },
+    "us-town-of-islip": {
+      "notes": "fd3fc1ef"
+    },
+    "us-trevel": {
+      "notes": "f1cb8401"
+    },
+    "us-trumbull-county-board-of-elections": {
+      "notes": "1ba5806b"
+    },
+    "us-tuscarawas-county-board-of-elections": {
+      "notes": "de39965f"
+    },
+    "us-txdmv": {
+      "notes": "c306894a"
+    },
+    "us-u-s-department-of-energy-office-of-scientific-and": {
+      "notes": "4f716e37"
+    },
+    "us-u-s-national-park-service-nps": {
+      "notes": "3440e28a"
+    },
+    "us-ubiquiti": {
+      "notes": "113bf995"
+    },
+    "us-uc-berkeley": {
+      "notes": "d75cb5c8"
+    },
+    "us-ummc": {
+      "notes": "ddd9141e"
+    },
+    "us-unisyn-voting-solutions": {
+      "notes": "60025a9b"
+    },
+    "us-united-states-access-board": {
+      "notes": "c4232633"
+    },
+    "us-united-states-agency-for-international-development": {
+      "notes": "b4656b8b"
+    },
+    "us-united-states-commission-on-civil-rights": {
+      "notes": "715b5a7b"
+    },
+    "us-united-states-department-of-agriculture": {
+      "notes": "9a7bfac6"
+    },
+    "us-united-states-international-trade-commission": {
+      "notes": "ea6a94c2"
+    },
+    "us-university-of-california-santa-cruz": {
+      "notes": "1b5ae918"
+    },
+    "us-university-of-illinois": {
+      "notes": "c5be43ff"
+    },
+    "us-university-of-minnesota": {
+      "notes": "cb3b73d5",
+      "reward_details": "0d3c3e47",
+      "restriction": "c973c040"
+    },
+    "us-university-of-nebraska-vulnerability-disclosure-program": {
+      "notes": "9a322491"
+    },
+    "us-university-of-pennsylvania": {
+      "notes": "5b78c980",
+      "reward_details": "3aa3a0ed"
+    },
+    "us-university-of-virginia": {
+      "notes": "cc220de9",
+      "restriction": "78168497"
+    },
+    "us-unlv": {
+      "notes": "35d1b2d1"
+    },
+    "us-usa-cisa-cvd-program": {
+      "notes": "5a0f6998"
+    },
+    "us-ut-austin": {
+      "notes": "4c714f6d"
+    },
+    "us-utah-cyber-center-report-breach": {
+      "notes": "b558c4f2"
+    },
+    "us-vantio": {
+      "notes": "d82e6cd0"
+    },
+    "us-voicethread": {
+      "notes": "274339d9"
+    },
+    "us-wagwalking": {
+      "notes": "624af2eb"
+    },
+    "us-washington-secretary-of-state": {
+      "notes": "b6743686"
+    },
+    "us-washington-watech-ocs": {
+      "notes": "29cacc06"
+    },
+    "us-wastevision": {
+      "notes": "58a4bbb6"
+    },
+    "us-wayne-county-board-of-elections": {
+      "notes": "f31e349a"
+    },
+    "us-wells-fargo": {
+      "notes": "26e13fbc"
+    },
+    "us-western-digital": {
+      "notes": "efe87a71"
+    },
+    "us-wisconsin-lottery": {
+      "notes": "73bd6082"
+    },
+    "us-xerox": {
+      "notes": "7170f8bc"
+    },
+    "us-zelle": {
+      "notes": "633bbdbc"
+    },
+    "us-zero-waste-sonoma": {
+      "notes": "2828c617"
+    },
+    "us-ziprecruiter": {
+      "notes": "732bb45e",
+      "restriction": "2ad5cd3b"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "PY"
+  },
+  "entries": {
+    "py-cert-py": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; layanan manajemen insiden eksplisit terbuka untuk siapa pun termasuk organisasi asing yang melaporkan insiden pada ekosistem digital Paraguay"
+    },
+    "py-infodoc": {
+      "notes": "tanpa pengakuan dijanjikan; permission-first: hanya undangan melapor, tanpa safe harbor/HoF/SLA dijanjikan"
+    },
+    "py-nova-labs": {
+      "notes": "Perusahaan AI dan perangkat lunak Paraguay di Asuncion. Menerbitkan kanal pelaporan kerentanan dengan itikad baik beserta security.txt RFC 9116. Halaman menyatakan kanal ini bukan program hadiah dan bukan otorisasi untuk mengakses informasi atau sistem, sehingga tidak ada pemberian safe harbor.",
+      "reward_details": "Kanal ini bukan program hadiah."
+    }
+  },
+  "_hashes": {
+    "py-cert-py": {
+      "notes": "859e8393"
+    },
+    "py-infodoc": {
+      "notes": "57de02db"
+    },
+    "py-nova-labs": {
+      "notes": "86ddf324",
+      "reward_details": "87c5ff94"
+    }
+  }
+}

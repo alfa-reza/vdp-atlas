@@ -38,10 +38,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish media group; security.txt gives a contact for reporting possible vulnerabilities on its listed sites. Reporting channel only; no permission to test is stated.",
-      "id": "Grup media Finlandia; security.txt memberikan kontak untuk melaporkan kemungkinan kerentanan di situs-situs yang tercantum. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish media group; security.txt gives a contact for reporting possible vulnerabilities on its listed sites. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-aktia-bank",
@@ -76,10 +73,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish bank/asset manager/insurer. SLA: first response 2 business days, triage 2 business days. Duplicates: first fully reproducible report wins. No participant limit.",
-      "id": "Bank/manajer aset/asuransi Finlandia. SLA: respons pertama 2 hari kerja, triase 2 hari kerja. Duplikat: laporan pertama yang sepenuhnya reproducible menang. Tanpa batas peserta."
-    }
+    "notes": "Finnish bank/asset manager/insurer. SLA: first response 2 business days, triage 2 business days. Duplicates: first fully reproducible report wins. No participant limit."
   },
   {
     "id": "fi-aves-netsec",
@@ -113,10 +107,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish cybersecurity company headquartered in Espoo with a security page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Perusahaan keamanan siber asal Finlandia yang berkantor pusat di Espoo dengan halaman keamanan. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "Finnish cybersecurity company headquartered in Espoo with a security page. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "fi-casambi",
@@ -151,10 +142,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy of Casambi Technologies Oy, placed in Finland rather than the United States. Scope covers listed casambi.com services and apps, not the marketing or support sites.",
-      "id": "Kebijakan Casambi Technologies Oy, ditempatkan di Finlandia, bukan Amerika Serikat. Cakupan meliputi layanan casambi.com yang tercantum dan aplikasi, bukan situs pemasaran atau dukungan."
-    }
+    "notes": "Policy of Casambi Technologies Oy, placed in Finland rather than the United States. Scope covers listed casambi.com services and apps, not the marketing or support sites."
   },
   {
     "id": "fi-castren-snellman",
@@ -190,10 +178,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish law firm; its own policy text welcomes security reports, states there is no bug bounty program, and asks reporters not to do potentially destructive testing. Reporting channel only; no permission to test is stated.",
-      "id": "Firma hukum Finlandia; teks kebijakannya sendiri menyambut laporan keamanan, menyatakan tidak ada program bug bounty, dan meminta pelapor tidak melakukan pengujian yang berpotensi destruktif. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish law firm; its own policy text welcomes security reports, states there is no bug bounty program, and asks reporters not to do potentially destructive testing. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-city-of-helsinki",
@@ -234,10 +219,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for the City of Helsinki and its services; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Kota Helsinki dan layanannya; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for the City of Helsinki and its services; no testing authorization stated."
   },
   {
     "id": "fi-coronaria",
@@ -272,10 +254,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish health and rehabilitation services provider; security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
-      "id": "Penyedia layanan kesehatan dan rehabilitasi Finlandia; security.txt mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish health and rehabilitation services provider; security.txt lists a security contact. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-csc",
@@ -312,10 +291,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish research and education IT provider owned by the Finnish Government and higher education institutions; security.txt lists a security contact, and the linked page is a corporate security policy rather than a disclosure invitation. Reporting channel only; no permission to test is stated.",
-      "id": "Penyedia IT riset dan pendidikan Finlandia milik Pemerintah Finlandia dan institusi pendidikan tinggi; security.txt mencantumkan kontak keamanan, dan halaman tertaut adalah kebijakan keamanan korporat, bukan undangan pengungkapan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish research and education IT provider owned by the Finnish Government and higher education institutions; security.txt lists a security contact, and the linked page is a corporate security policy rather than a disclosure invitation. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-digitoimisto-dude",
@@ -350,10 +326,7 @@
       "unknown"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "Bounty amount is at the operator's discretion, usually USD 10 to 50, paid via PayPal.",
-      "id": "Jumlah bounty menurut kebijakan operator, biasanya USD 10 sampai 50, dibayar via PayPal."
-    },
+    "reward_details": "Bounty amount is at the operator's discretion, usually USD 10 to 50, paid via PayPal.",
     "languages": [
       "EN",
       "FI"
@@ -361,10 +334,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish hosting provider; its handbook policy asks that security issues on client sites be reported directly to Dude, with a discretionary bounty. Reporting channel only; no permission to test is stated.",
-      "id": "Penyedia hosting Finlandia; kebijakan handbook-nya meminta isu keamanan di situs klien dilaporkan langsung ke Dude, dengan bounty diskresioner. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish hosting provider; its handbook policy asks that security issues on client sites be reported directly to Dude, with a discretionary bounty. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-dna",
@@ -400,10 +370,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish telecom operator; security.txt lists a security contact email only. Reporting channel only; no permission to test is stated.",
-      "id": "Operator telekomunikasi Finlandia; security.txt hanya mencantumkan email kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish telecom operator; security.txt lists a security contact email only. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-doria-national-library",
@@ -439,10 +406,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National Library of Finland repository service; security.txt lists the library security contact. Reporting channel only; no permission to test is stated.",
-      "id": "Layanan repositori Perpustakaan Nasional Finlandia; security.txt mencantumkan kontak keamanan perpustakaan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "National Library of Finland repository service; security.txt lists the library security contact. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-elenia",
@@ -478,10 +442,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish electricity network company; security.txt lists an information security contact. Reporting channel only; no permission to test is stated.",
-      "id": "Perusahaan jaringan listrik Finlandia; security.txt mencantumkan kontak keamanan informasi. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish electricity network company; security.txt lists an information security contact. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-elisa",
@@ -518,10 +479,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish telecom operator; security.txt points to a vulnerabilities contact page and an abuse email, with no testing invitation in the evidence. Reporting channel only; no permission to test is stated.",
-      "id": "Operator telekomunikasi Finlandia; security.txt mengarah ke halaman kontak kerentanan dan email abuse, tanpa undangan pengujian dalam bukti. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish telecom operator; security.txt points to a vulnerabilities contact page and an abuse email, with no testing invitation in the evidence. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-fennia",
@@ -557,10 +515,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish insurance group; security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
-      "id": "Grup asuransi Finlandia; security.txt mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish insurance group; security.txt lists a security contact. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-finavia",
@@ -596,10 +551,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish airport operator; security.txt points to a secure mail contact form only. Reporting channel only; no permission to test is stated.",
-      "id": "Operator bandara Finlandia; security.txt hanya mengarah ke formulir kontak secure mail. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish airport operator; security.txt points to a secure mail contact form only. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-finhockey",
@@ -636,10 +588,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish ice hockey federation; finhockey.fi and leijonat.fi publish security.txt files with the same contact email. Reporting channel only; no permission to test is stated.",
-      "id": "Federasi hoki es Finlandia; finhockey.fi dan leijonat.fi menerbitkan security.txt dengan email kontak yang sama. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish ice hockey federation; finhockey.fi and leijonat.fi publish security.txt files with the same contact email. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-fortum",
@@ -677,10 +626,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Fortum; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Fortum; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Fortum; no testing authorization stated."
   },
   {
     "id": "fi-helsinki",
@@ -713,10 +659,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. contact-only; passive findings. The previously listed csirt@hel.fi could not be confirmed on hel.fi; the city's official information-security situation address is kaskotietoturvatilanne@hel.fi (data-protection: tietosuoja@hel.fi). https://www.hel.fi/data-breach serves breach victims, not researchers; no public researcher security page found",
-      "id": "Terbuka untuk peneliti internasional. contact-only; temuan pasif. csirt@hel.fi yang sebelumnya tercantum tidak terkonfirmasi di hel.fi; alamat resmi situasi keamanan informasi kota adalah kaskotietoturvatilanne@hel.fi (perlindungan data: tietosuoja@hel.fi). https://www.hel.fi/data-breach ditujukan bagi korban kebocoran data, bukan peneliti; tidak ada halaman keamanan peneliti publik"
-    }
+    "notes": "Open to international researchers. contact-only; passive findings. The previously listed csirt@hel.fi could not be confirmed on hel.fi; the city's official information-security situation address is kaskotietoturvatilanne@hel.fi (data-protection: tietosuoja@hel.fi). https://www.hel.fi/data-breach serves breach victims, not researchers; no public researcher security page found"
   },
   {
     "id": "fi-hintaopas",
@@ -751,10 +694,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "fi-huoltovarmuuskeskus",
@@ -789,10 +729,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; the file shows an expiry date in 2025 but is still published. No testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; berkasnya menunjukkan tanggal kedaluwarsa pada 2025 tetapi masih diterbitkan. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; the file shows an expiry date in 2025 but is still published. No testing authorization stated."
   },
   {
     "id": "fi-hus",
@@ -829,10 +766,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "fi-kapsi",
@@ -868,10 +802,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
     "id": "fi-kela",
@@ -908,10 +839,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Kela situation centre contact covering kela.fi and the Kanta services domain kanta.fi. Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pusat situasi Kela mencakup kela.fi dan domain layanan Kanta kanta.fi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Kela situation centre contact covering kela.fi and the Kanta services domain kanta.fi. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fi-kesko",
@@ -954,10 +882,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "fi-kone-cvd",
@@ -991,10 +916,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finland-based lift and escalator company. Its official CVD policy accepts anonymous reports to security@kone.com and provides conditional legal safe harbor for good-faith research; reporter credit may appear in advisories. KONE says its bounty program is separate and is not required for CVD reporting.",
-      "id": "Perusahaan lift dan eskalator berbasis di Finlandia. Kebijakan CVD resminya menerima laporan anonim ke security@kone.com dan memberi safe harbor hukum bersyarat untuk riset beriktikad baik; kredit pelapor dapat dicantumkan dalam advisori. KONE menyatakan program bounty terpisah dan tidak diwajibkan untuk pelaporan CVD."
-    }
+    "notes": "Finland-based lift and escalator company. Its official CVD policy accepts anonymous reports to security@kone.com and provides conditional legal safe harbor for good-faith research; reporter credit may appear in advisories. KONE says its bounty program is separate and is not required for CVD reporting."
   },
   {
     "id": "fi-kuntarahoitus",
@@ -1030,10 +952,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
     "id": "fi-lahitapiola",
@@ -1068,10 +987,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
     "id": "fi-liquidium",
@@ -1106,10 +1022,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
     "id": "fi-lynex",
@@ -1144,10 +1057,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
     "id": "fi-lyyti",
@@ -1184,10 +1094,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
     "id": "fi-mnx",
@@ -1215,20 +1122,14 @@
       "thanks"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "USD 5,000 to 100,000 per distinct vulnerability, paid in USDC. Critical findings pay the greater of USD 25,000 and 10% of directly affected funds, capped at USD 100,000.",
-      "id": "USD 5.000 sampai 100.000 per kerentanan berbeda, dibayar dalam USDC. Temuan kritis dibayar yang lebih besar antara USD 25.000 dan 10% dana yang terdampak langsung, maksimal USD 100.000."
-    },
+    "reward_details": "USD 5,000 to 100,000 per distinct vulnerability, paid in USDC. Critical findings pay the greater of USD 25,000 and 10% of directly affected funds, capped at USD 100,000.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Paid bug bounty for vulnerabilities in mainnet smart contracts and MNX-controlled systems that can lose or freeze funds or grant unauthorized production access. Check the official policy for current scope and rules.",
-      "id": "Bug bounty berbayar untuk kerentanan smart contract mainnet dan sistem MNX yang dapat menghilangkan atau membekukan dana atau memberi akses produksi tanpa izin. Periksa policy resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Paid bug bounty for vulnerabilities in mainnet smart contracts and MNX-controlled systems that can lose or freeze funds or grant unauthorized production access. Check the official policy for current scope and rules."
   },
   {
     "id": "fi-motonet",
@@ -1264,10 +1165,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via security.txt. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
     "id": "fi-ncsc-fi-vulnerability-coordination",
@@ -1303,10 +1201,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. formal vulnerability-coordination service (Traficom/NCSC-FI): report here when the service owner has no channel, does not respond, or you want anonymity; NCSC-FI helps find the right contacts and coordinates handling; free e-service \"Report vulnerabilities\"; VulnCoord@traficom.fi (PGP); no safe harbor; stop testing once a vulnerability is confirmed and follow the target organisation's own program",
-      "id": "Terbuka untuk peneliti internasional. layanan koordinasi kerentanan formal (Traficom/NCSC-FI): lapor ke sini bila pemilik layanan tidak punya kanal, tidak merespons, atau Anda ingin anonim; NCSC-FI membantu menemukan kontak yang tepat dan mengoordinasikan penanganan; e-service gratis \"Report vulnerabilities\"; VulnCoord@traficom.fi (PGP); tanpa safe harbor; berhenti menguji begitu kerentanan terkonfirmasi dan ikuti program organisasi target"
-    }
+    "notes": "Open to international researchers. formal vulnerability-coordination service (Traficom/NCSC-FI): report here when the service owner has no channel, does not respond, or you want anonymity; NCSC-FI helps find the right contacts and coordinates handling; free e-service \"Report vulnerabilities\"; VulnCoord@traficom.fi (PGP); no safe harbor; stop testing once a vulnerability is confirmed and follow the target organisation's own program"
   },
   {
     "id": "fi-omasp",
@@ -1341,10 +1236,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists security@generaxion.fi as the reporting contact. Reporting channel only; no testing authorization is published.",
-      "id": "security.txt mencantumkan security@generaxion.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "security.txt lists security@generaxion.fi as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-palloliitto",
@@ -1381,10 +1273,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists abuse@palloliitto.fi as the reporting contact. Reporting channel only; no testing authorization is published.",
-      "id": "security.txt mencantumkan abuse@palloliitto.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "security.txt lists abuse@palloliitto.fi as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-pori",
@@ -1421,10 +1310,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "City of Pori security.txt, also published on the Pori Art Museum domain, lists security@pori.fi. Reporting channel only; no testing authorization is published.",
-      "id": "security.txt Kota Pori, yang juga diterbitkan di domain Museum Seni Pori, mencantumkan security@pori.fi. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "City of Pori security.txt, also published on the Pori Art Museum domain, lists security@pori.fi. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-prasos-coinmotion",
@@ -1463,10 +1349,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish crypto group; the shared security.txt lists canonical domains for the group and points to the Coinmotion contact page. Reporting channel only; no permission to test is stated.",
-      "id": "Grup kripto Finlandia; security.txt bersama mencantumkan domain kanonis grup dan mengarah ke halaman kontak Coinmotion. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Finnish crypto group; the shared security.txt lists canonical domains for the group and points to the Coinmotion contact page. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-proagria",
@@ -1503,10 +1386,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists services@agencyleroy.com as the reporting contact; the linked policy page returned 404 when checked. Reporting channel only; no testing authorization is published.",
-      "id": "security.txt mencantumkan services@agencyleroy.com sebagai kontak pelaporan; halaman kebijakan yang tertaut mengembalikan 404 saat dicek. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "security.txt lists services@agencyleroy.com as the reporting contact; the linked policy page returned 404 when checked. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-rakennustieto",
@@ -1542,10 +1422,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists asiakaspalvelu@rakennustieto.fi as the reporting contact. Reporting channel only; no testing authorization is published.",
-      "id": "security.txt mencantumkan asiakaspalvelu@rakennustieto.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "security.txt lists asiakaspalvelu@rakennustieto.fi as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-rakentaja",
@@ -1581,10 +1458,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists tekniikka@rakentaja.fi as the reporting contact. Reporting channel only; no testing authorization is published.",
-      "id": "security.txt mencantumkan tekniikka@rakentaja.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "security.txt lists tekniikka@rakentaja.fi as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-sanoma",
@@ -1633,10 +1507,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Acknowledgement target 3 days. Check the official policy for current scope and rules.",
-      "id": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Acknowledgement target 3 days. Check the official policy for current scope and rules."
   },
   {
     "id": "fi-seravo",
@@ -1672,10 +1543,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists security@seravo.com as the reporting contact, with a PGP key. Reporting channel only; no testing authorization is published.",
-      "id": "security.txt mencantumkan security@seravo.com sebagai kontak pelaporan, dengan kunci PGP. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "security.txt lists security@seravo.com as the reporting contact, with a PGP key. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-solita",
@@ -1710,10 +1578,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy text says there is no bug bounty program but security reports are welcome by email. Reporting channel only; no testing authorization is published.",
-      "id": "Teks kebijakan menyatakan tidak ada program bug bounty tetapi laporan keamanan diterima via email. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "Policy text says there is no bug bounty program but security reports are welcome by email. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-summarum",
@@ -1749,10 +1614,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists anssi.hautaviita@summarum.fi and asiakaspalvelu@summarum.fi as reporting contacts. Reporting channel only; no testing authorization is published.",
-      "id": "security.txt mencantumkan anssi.hautaviita@summarum.fi dan asiakaspalvelu@summarum.fi sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "security.txt lists anssi.hautaviita@summarum.fi and asiakaspalvelu@summarum.fi as reporting contacts. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-suomi-fi",
@@ -1788,10 +1650,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Suomi.fi security.txt lists turvallisuus@dvv.fi, the Digital and Population Data Services Agency, as the reporting contact. Reporting channel only; no testing authorization is published.",
-      "id": "security.txt Suomi.fi mencantumkan turvallisuus@dvv.fi, Badan Layanan Data Digital dan Kependudukan, sebagai kontak pelaporan. Kanal pelaporan saja; tidak ada izin pengujian yang diterbitkan."
-    }
+    "notes": "Suomi.fi security.txt lists turvallisuus@dvv.fi, the Digital and Population Data Services Agency, as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
     "id": "fi-supercell",
@@ -1826,10 +1685,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability coordination contact published in security.txt.",
-      "id": "Kontak koordinasi kerentanan diterbitkan di security.txt."
-    }
+    "notes": "Vulnerability coordination contact published in security.txt."
   },
   {
     "id": "fi-svenska-teatern",
@@ -1866,10 +1722,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "fi-tampere-university",
@@ -1906,10 +1759,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Contact sec-report@tuni.fi with PGP key; the file's Expires date has passed, so the contact may be stale. No policy or testing permission in the file.",
-      "id": "Kontak sec-report@tuni.fi dengan kunci PGP; tanggal Expires telah lewat, jadi kontak mungkin sudah usang. Tidak ada kebijakan atau izin pengujian di file tersebut."
-    }
+    "notes": "Contact sec-report@tuni.fi with PGP key; the file's Expires date has passed, so the contact may be stale. No policy or testing permission in the file."
   },
   {
     "id": "fi-traficom",
@@ -1946,10 +1796,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "fi-turva",
@@ -1984,10 +1831,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt on turva.fi, with the contact at lahitapiola.fi; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt di turva.fi, dengan kontak di lahitapiola.fi; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt on turva.fi, with the contact at lahitapiola.fi; no testing authorization stated."
   },
   {
     "id": "fi-ulkoministerio",
@@ -2024,10 +1868,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "fi-university-of-helsinki",
@@ -2062,10 +1903,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no recognition promised; passive-findings channel; outsiders explicitly expected to report security deviations (tietoturva@helsinki.fi)",
-      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan terjanji; kanal temuan pasif; pihak luar eksplisit diharapkan melapor deviasi keamanan (tietoturva@helsinki.fi)"
-    }
+    "notes": "Open to international researchers. no recognition promised; passive-findings channel; outsiders explicitly expected to report security deviations (tietoturva@helsinki.fi)"
   },
   {
     "id": "fi-university-of-oulu",
@@ -2101,10 +1939,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "fi-university-of-turku",
@@ -2139,10 +1974,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "\"General cybersecurity contact and vulnerability reports: security@utu.fi\". Public acknowledgements page (https://security.utu.fi/acknowledgements.html) credits researchers by year (2023-2025), so recognition exists in practice, but no testing rules or legal safe-harbor text are published.",
-      "id": "\"General cybersecurity contact and vulnerability reports: security@utu.fi\". Halaman ucapan terima kasih publik (https://security.utu.fi/acknowledgements.html) mencantumkan peneliti per tahun (2023-2025), jadi pengakuan ada dalam praktik, tetapi tidak ada aturan pengujian atau teks safe harbor hukum yang dipublikasikan."
-    }
+    "notes": "\"General cybersecurity contact and vulnerability reports: security@utu.fi\". Public acknowledgements page (https://security.utu.fi/acknowledgements.html) credits researchers by year (2023-2025), so recognition exists in practice, but no testing rules or legal safe-harbor text are published."
   },
   {
     "id": "fi-ursa",
@@ -2178,10 +2010,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Astronomy association Ursa publishes the Tähdet ja avaruus site; security.txt lists its admin contact. Reporting channel only; no permission to test is stated.",
-      "id": "Asosiasi astronomi Ursa menerbitkan situs Tähdet ja avaruus; security.txt mencantumkan kontak adminnya. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Astronomy association Ursa publishes the Tähdet ja avaruus site; security.txt lists its admin contact. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "fi-valio",
@@ -2216,10 +2045,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "fi-valtiolle",
@@ -2256,10 +2082,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt, with the contact at palkeet.fi; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt, dengan kontak di palkeet.fi; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt, with the contact at palkeet.fi; no testing authorization stated."
   },
   {
     "id": "fi-veikkaus",
@@ -2287,10 +2110,7 @@
       "thanks"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "Reports are submitted without expectation of financial compensation, reward, or other benefit unless explicitly agreed otherwise by Veikkaus.",
-      "id": "Laporan disampaikan tanpa harapan kompensasi finansial, imbalan, atau manfaat lain kecuali disepakati lain secara eksplisit oleh Veikkaus."
-    },
+    "reward_details": "Reports are submitted without expectation of financial compensation, reward, or other benefit unless explicitly agreed otherwise by Veikkaus.",
     "languages": [
       "FI",
       "EN"
@@ -2298,10 +2118,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active vulnerability disclosure policy authorising good-faith security research under its rules; stop testing and notify Veikkaus if personal data or disruption risk is encountered. No financial reward.",
-      "id": "Kebijakan pengungkapan kerentanan aktif yang mengizinkan riset keamanan beritikad baik menurut aturannya; hentikan pengujian dan beri tahu Veikkaus bila menemukan data pribadi atau risiko gangguan. Tidak ada imbalan finansial."
-    }
+    "notes": "Active vulnerability disclosure policy authorising good-faith security research under its rules; stop testing and notify Veikkaus if personal data or disruption risk is encountered. No financial reward."
   },
   {
     "id": "fi-verisure",
@@ -2336,10 +2153,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Home-alarm/monitoring company operating in several European countries. No participant limit stated.",
-      "id": "Perusahaan alarm/pemantauan rumah yang beroperasi di beberapa negara Eropa. Tidak ada batas peserta."
-    }
+    "notes": "Home-alarm/monitoring company operating in several European countries. No participant limit stated."
   },
   {
     "id": "fi-verohallinto",
@@ -2376,10 +2190,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt pointing to the vdp.vero.fi portal; no testing authorization stated in the evidence read.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt yang menunjuk portal vdp.vero.fi; tidak ada izin pengujian yang dinyatakan dalam evidence yang dibaca."
-    }
+    "notes": "Passive security reporting channel via security.txt pointing to the vdp.vero.fi portal; no testing authorization stated in the evidence read."
   },
   {
     "id": "fi-viestimedia",
@@ -2416,10 +2227,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Viestimedia Oy security contact covering koneviesti.fi and maaseuduntulevaisuus.fi. Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak keamanan Viestimedia Oy mencakup koneviesti.fi dan maaseuduntulevaisuus.fi. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Viestimedia Oy security contact covering koneviesti.fi and maaseuduntulevaisuus.fi. Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "fi-visit-pori",
@@ -2457,10 +2265,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt, with the City of Pori contact security@pori.fi; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt, dengan kontak Kota Pori security@pori.fi; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt, with the City of Pori contact security@pori.fi; no testing authorization stated."
   },
   {
     "id": "fi-vr",
@@ -2497,10 +2302,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "fi-yle",
@@ -2538,10 +2340,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive group security reporting channel via security.txt on Yle domains; no testing authorization stated.",
-      "id": "Saluran laporan keamanan grup pasif melalui security.txt di domain Yle; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive group security reporting channel via security.txt on Yle domains; no testing authorization stated."
   },
   {
     "id": "fi-zef",
@@ -2577,10 +2376,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "fi-zone-media",
@@ -2617,9 +2413,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Finnish hosting provider Zone Media Oy; security.txt lists an obfuscated security contact at zone.ee with a PGP fingerprint. Reporting channel only; no permission to test, safe harbor, or expiry is stated.",
-      "id": "Penyedia hosting Finlandia Zone Media Oy; security.txt mencantumkan kontak keamanan terobfuskasi di zone.ee dengan sidik jari PGP. Kanal pelaporan saja; tidak ada izin pengujian, safe harbor, atau tanggal kedaluwarsa yang dinyatakan."
-    }
+    "notes": "Finnish hosting provider Zone Media Oy; security.txt lists an obfuscated security contact at zone.ee with a PGP fingerprint. Reporting channel only; no permission to test, safe harbor, or expiry is stated."
   }
 ]

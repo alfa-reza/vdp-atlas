@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "PG"
+  },
+  "entries": {
+    "pg-png-national-cyber-security-centre-ncsc-incident-reporting": {
+      "notes": "Formulir laporan insiden daring untuk email mencurigakan, aktivitas akun, gangguan layanan, perubahan tanpa izin, dan kehilangan data; pelapor dapat meminta kerahasiaan. Kontak info@ncsc.gov.pg, +675 3250171. NCSC berada di bawah Department of Information & Communications Technology; PNGCERT tercatat terpisah. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    },
+    "pg-pngcert": {
+      "notes": "tanpa pengakuan yang dijanjikan; report@pngcert.org.pg; situs basi sejak Feb 2021; ekspektasi balasan rendah; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "pg-png-national-cyber-security-centre-ncsc-incident-reporting": {
+      "notes": "85a6e228"
+    },
+    "pg-pngcert": {
+      "notes": "0e05950a"
+    }
+  }
+}

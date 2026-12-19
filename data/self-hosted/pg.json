@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Online incident report form for suspicious emails, account activity, outages, unauthorized changes and data loss; reporters may request confidentiality. Contact info@ncsc.gov.pg, +675 3250171. The NCSC is run under the Department of Information & Communications Technology; PNGCERT is catalogued separately. No VDP terms, safe harbor, HoF or rewards are published.",
-      "id": "Formulir laporan insiden daring untuk email mencurigakan, aktivitas akun, gangguan layanan, perubahan tanpa izin, dan kehilangan data; pelapor dapat meminta kerahasiaan. Kontak info@ncsc.gov.pg, +675 3250171. NCSC berada di bawah Department of Information & Communications Technology; PNGCERT tercatat terpisah. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
-    }
+    "notes": "Online incident report form for suspicious emails, account activity, outages, unauthorized changes and data loss; reporters may request confidentiality. Contact info@ncsc.gov.pg, +675 3250171. The NCSC is run under the Department of Information & Communications Technology; PNGCERT is catalogued separately. No VDP terms, safe harbor, HoF or rewards are published."
   },
   {
     "id": "pg-pngcert",
@@ -69,9 +66,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; report@pngcert.org.pg; site stale since Feb 2021; low reply expectation; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; report@pngcert.org.pg; situs basi sejak Feb 2021; ekspektasi balasan rendah; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; report@pngcert.org.pg; site stale since Feb 2021; low reply expectation; passive-findings channel"
   }
 ]

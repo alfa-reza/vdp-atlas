@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "LA"
+  },
+  "entries": {
+    "la-laocert-department-of-cybersecurity": {
+      "notes": "Kanal pelaporan CERT nasional dan departemen siber; kontak respons insiden; mekanisme temuan pasif."
+    }
+  },
+  "_hashes": {
+    "la-laocert-department-of-cybersecurity": {
+      "notes": "eaa926b6"
+    }
+  }
+}

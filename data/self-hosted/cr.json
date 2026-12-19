@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; csirt@micitt.go.cr, RFC 2350 constituency is public sector / strategic systems",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; csirt@micitt.go.cr, konstituensi RFC 2350 sektor publik / sistem strategis"
-    }
+    "notes": "no recognition promised; passive-findings channel; csirt@micitt.go.cr, RFC 2350 constituency is public sector / strategic systems"
   },
   {
     "id": "cr-csirt-ice-instituto-costarricense-de-electricidad",
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CSIRT of Costa Rica's state-owned electricity and telecommunications company, with a 24/7 incident contact (csirt@ice.go.cr; slico@ice.go.cr outside office hours), an inline PGP key and an RFC 2350 profile. No safe harbor or reward is stated.",
-      "id": "CSIRT perusahaan listrik dan telekomunikasi milik negara Kosta Rika, dengan kontak insiden 24/7 (csirt@ice.go.cr; slico@ice.go.cr di luar jam kerja), kunci PGP dan profil RFC 2350. Tidak ada pernyataan safe harbor atau hadiah."
-    },
+    "notes": "CSIRT of Costa Rica's state-owned electricity and telecommunications company, with a 24/7 incident contact (csirt@ice.go.cr; slico@ice.go.cr outside office hours), an inline PGP key and an RFC 2350 profile. No safe harbor or reward is stated.",
     "program_type": "passive"
   },
   {
@@ -107,9 +101,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "permission first",
-      "id": "izin dulu"
-    }
+    "notes": "permission first"
   }
 ]

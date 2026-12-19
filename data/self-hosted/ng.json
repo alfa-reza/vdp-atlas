@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "very new program (Oct-Nov 2026); check the official page live for the exact email",
-      "id": "program sangat baru (Okt-Nov 2026); cek halaman resmi live untuk email persis"
-    }
+    "notes": "very new program (Oct-Nov 2026); check the official page live for the exact email"
   },
   {
     "id": "ng-ceva-efl-nigeria-responsible-disclosure",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Logistics subsidiary of CEVA Logistics/CMA CGM. In scope: efl.africa and subdomains, efl.ng, myEFL customer portal. CEVA Logistics and CMA CGM Group systems are covered by the group programme at vdp.cma-cgm.com (group-level, not counted here). Use own accounts/data only; no DoS, high-volume automated tests, social engineering or physical attacks; give reasonable time before public sharing. Reports are acknowledged and tracked. No participant limit stated.",
-      "id": "Logistics subsidiary of CEVA Logistics/CMA CGM. In scope: efl.africa and subdomains, efl.ng, myEFL customer portal. CEVA Logistics and CMA CGM Group systems are covered by the group programme at vdp.cma-cgm.com (group-level, not counted here). Use own accounts/data only; no DoS, high-volume automated tests, social engineering or physical attacks; give reasonable time before public sharing. Reports are acknowledged and tracked. No participant limit stated."
-    }
+    "notes": "Logistics subsidiary of CEVA Logistics/CMA CGM. In scope: efl.africa and subdomains, efl.ng, myEFL customer portal. CEVA Logistics and CMA CGM Group systems are covered by the group programme at vdp.cma-cgm.com (group-level, not counted here). Use own accounts/data only; no DoS, high-volume automated tests, social engineering or physical attacks; give reasonable time before public sharing. Reports are acknowledged and tracked. No participant limit stated."
   },
   {
     "id": "ng-covenant-university",
@@ -105,10 +99,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "permission first",
-      "id": "izin dulu"
-    }
+    "notes": "permission first"
   },
   {
     "id": "ng-devwalls-security",
@@ -142,10 +133,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Digital services platform security contact; vulnerability reporting channel; operational security coordination.",
-      "id": "Kontak keamanan platform layanan digital; kanal pelaporan kerentanan; koordinasi keamanan operasional."
-    }
+    "notes": "Digital services platform security contact; vulnerability reporting channel; operational security coordination."
   },
   {
     "id": "ng-jiji",
@@ -179,10 +167,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Jiji marketplace in Nigeria. Its security.txt names security@jijiafrica.com and a vulnerability disclosure policy at jiji.ng/vdp.txt; the policy is behind a Cloudflare challenge, so its text and safe harbor could not be read.",
-      "id": "Marketplace Jiji di Nigeria. security.txt mencantumkan security@jijiafrica.com dan kebijakan pengungkapan kerentanan di jiji.ng/vdp.txt; kebijakan tersebut terlindung tantangan Cloudflare sehingga teks dan safe harbor-nya tidak dapat dibaca."
-    },
+    "notes": "Jiji marketplace in Nigeria. Its security.txt names security@jijiafrica.com and a vulnerability disclosure policy at jiji.ng/vdp.txt; the policy is behind a Cloudflare challenge, so its text and safe harbor could not be read.",
     "program_type": "passive"
   },
   {
@@ -217,10 +202,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated.",
-      "id": "Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated."
-    }
+    "notes": "Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated."
   },
   {
     "id": "ng-kuda",
@@ -246,20 +228,14 @@
       "discretionary"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "No guaranteed bug bounty program. Any reward or recognition is at Kuda's sole discretion, based on severity, report quality and impact.",
-      "id": "Tidak ada program bug bounty yang dijamin. Setiap hadiah atau pengakuan diberikan sepenuhnya atas kebijaksanaan Kuda, berdasarkan tingkat keparahan, kualitas laporan, dan dampaknya."
-    },
+    "reward_details": "No guaranteed bug bounty program. Any reward or recognition is at Kuda's sole discretion, based on severity, report quality and impact.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Public vulnerability disclosure policy published in the Policies page: report to disclosure@kuda.com, scope *.kuda.com, strict non-disclosure (public disclosure never permitted, even after resolution), discretionary rewards.",
-      "id": "Kebijakan pengungkapan kerentanan publik di halaman Policies: laporkan ke disclosure@kuda.com, cakupan *.kuda.com, non-disklosur ketat (pengungkapan publik tidak pernah diizinkan, bahkan setelah selesai), hadiah bersifat diskresioner."
-    },
+    "notes": "Public vulnerability disclosure policy published in the Policies page: report to disclosure@kuda.com, scope *.kuda.com, strict non-disclosure (public disclosure never permitted, even after resolution), discretionary rewards.",
     "program_type": "active"
   },
   {
@@ -294,10 +270,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Fintech. Policy lists prohibited actions (no exploitation, no destructive scanning, no DoS, no social engineering), confidentiality requirement, response/timeline promise. Submission goes directly to their HackerOne program. No geographic restriction stated.",
-      "id": "Fintech. Policy lists prohibited actions (no exploitation, no destructive scanning, no DoS, no social engineering), confidentiality requirement, response/timeline promise. Submission goes directly to their HackerOne program. No geographic restriction stated."
-    }
+    "notes": "Fintech. Policy lists prohibited actions (no exploitation, no destructive scanning, no DoS, no social engineering), confidentiality requirement, response/timeline promise. Submission goes directly to their HackerOne program. No geographic restriction stated."
   },
   {
     "id": "ng-ncc-csirt",
@@ -334,10 +307,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Telecommunications-sector CSIRT of the Nigerian Communications Commission. Public intake: incident report form, vulnerability report form, incident@csirt.ncc.gov.ng, +234-9-624-4000 (incident line) and published PGP keys. The pages read contain no safe-harbor statement.",
-      "id": "CSIRT sektor telekomunikasi dari Komisi Komunikasi Nigeria. Saluran publik: formulir laporan insiden, formulir laporan kerentanan, incident@csirt.ncc.gov.ng, +234-9-624-4000 (saluran insiden), dan kunci PGP yang dipublikasikan. Halaman yang dibaca tidak memuat pernyataan safe harbor."
-    },
+    "notes": "Telecommunications-sector CSIRT of the Nigerian Communications Commission. Public intake: incident report form, vulnerability report form, incident@csirt.ncc.gov.ng, +234-9-624-4000 (incident line) and published PGP keys. The pages read contain no safe-harbor statement.",
     "program_type": "passive"
   },
   {
@@ -373,10 +343,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499. Additional official link: (and /corporate)",
-      "id": "Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499."
-    }
+    "notes": "Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499. Additional official link: (and /corporate)"
   },
   {
     "id": "ng-nitda-cerrt",
@@ -413,10 +380,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "NITDA's government-sector CERT for federal public institutions. It runs a 24/7 incident hotline (+234 817 877 4580), a public incident report form covering phishing, malware, ransomware, unauthorized access, data breach and defacement, and publishes a PGP key. No public safe-harbor statement on the pages read.",
-      "id": "CERT sektor pemerintah milik NITDA untuk institusi publik federal. Menyediakan hotline insiden 24/7 (+234 817 877 4580), formulir laporan insiden publik untuk phishing, malware, ransomware, akses tidak sah, kebocoran data, dan defacement, serta kunci PGP. Tidak ada pernyataan safe harbor publik di halaman yang dibaca."
-    },
+    "notes": "NITDA's government-sector CERT for federal public institutions. It runs a 24/7 incident hotline (+234 817 877 4580), a public incident report form covering phishing, malware, ransomware, unauthorized access, data breach and defacement, and publishes a PGP key. No public safe-harbor statement on the pages read.",
     "program_type": "passive"
   },
   {
@@ -450,15 +414,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Probing, scanning or testing vulnerabilities without authorisation is prohibited; report discovered vulnerabilities to security@osprenigeria.gov.ng.",
-      "id": "Probing, pemindaian, atau pengujian kerentanan tanpa otorisasi dilarang; laporkan kerentanan yang ditemukan ke security@osprenigeria.gov.ng."
+      "description": "Probing, scanning or testing vulnerabilities without authorisation is prohibited; report discovered vulnerabilities to security@osprenigeria.gov.ng."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Federal Government of Nigeria initiative under National Centre for Early Warning and Response Coordination. The Acceptable Use Policy (effective 1 July 2026, last updated 3 July 2026) includes a Responsible Security Disclosure section. Explicit safe harbor: 'Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.' Prohibited: probing, scanning or testing vulnerabilities without authorisation. Reporting: security@osprenigeria.gov.ng. Emergency hotline: 0800-OSPRE-1 (toll-free, 24/7). No probe/scans allowed - passive in practice only.",
-      "id": "Federal Government of Nigeria initiative under National Centre for Early Warning and Response Coordination. The Acceptable Use Policy (effective 1 July 2026, last updated 3 July 2026) includes a Responsible Security Disclosure section. Explicit safe harbor: 'Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.' Prohibited: probing, scanning or testing vulnerabilities without authorisation. Reporting: security@osprenigeria.gov.ng. Emergency hotline: 0800-OSPRE-1 (toll-free, 24/7). No probe/scans allowed - passive in practice only."
-    }
+    "notes": "Federal Government of Nigeria initiative under National Centre for Early Warning and Response Coordination. The Acceptable Use Policy (effective 1 July 2026, last updated 3 July 2026) includes a Responsible Security Disclosure section. Explicit safe harbor: 'Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.' Prohibited: probing, scanning or testing vulnerabilities without authorisation. Reporting: security@osprenigeria.gov.ng. Emergency hotline: 0800-OSPRE-1 (toll-free, 24/7). No probe/scans allowed - passive in practice only."
   },
   {
     "id": "ng-whitehat-ng",
@@ -493,10 +453,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Community CERT/ISAC for Nigeria's cyberspace with a public coordinated vulnerability disclosure program. Accepts reports affecting Nigerian government, critical infrastructure and partner organizations; valid reports may be acknowledged in advisories with permission. Partners with ngCERT and the Nigeria Police National Cyber Crime Center.",
-      "id": "CERT/ISAC komunitas untuk ruang siber Nigeria dengan program pengungkapan kerentanan terkoordinasi yang publik. Menerima laporan yang berdampak pada pemerintah Nigeria, infrastruktur kritis, dan organisasi mitra; laporan valid dapat diakui di advisory dengan izin. Bermitra dengan ngCERT dan Pusat Kejahatan Siber Nasional Kepolisian Nigeria."
-    },
+    "notes": "Community CERT/ISAC for Nigeria's cyberspace with a public coordinated vulnerability disclosure program. Accepts reports affecting Nigerian government, critical infrastructure and partner organizations; valid reports may be acknowledged in advisories with permission. Partners with ngCERT and the Nigeria Police National Cyber Crime Center.",
     "program_type": "passive"
   }
 ]

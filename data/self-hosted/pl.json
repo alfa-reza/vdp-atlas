@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "official Centre for Information Security contact page (AGH CSIRT is TF-CSIRT-listed since 29 Jun 2026; also bezpieczenstwo@agh.edu.pl). Permission first: an aggregator claims a self-hosted disclosure program scoped to agh.edu.pl, but that is unconfirmed on official pages; verify live before treating this as a testing-allowed VDP",
-      "id": "halaman kontak resmi Centre for Information Security (AGH CSIRT terdaftar TF-CSIRT sejak 29 Jun 2026; juga bezpieczenstwo@agh.edu.pl). Izin dulu: agregator mengklaim program disclosure self-hosted scope agh.edu.pl, tetapi belum terkonfirmasi di halaman resmi; verifikasi live sebelum memperlakukannya sebagai VDP yang mengizinkan pengujian"
-    }
+    "notes": "official Centre for Information Security contact page (AGH CSIRT is TF-CSIRT-listed since 29 Jun 2026; also bezpieczenstwo@agh.edu.pl). Permission first: an aggregator claims a self-hosted disclosure program scoped to agh.edu.pl, but that is unconfirmed on official pages; verify live before treating this as a testing-allowed VDP"
   },
   {
     "id": "pl-android-com-pl",
@@ -63,10 +60,7 @@
       "discretionary"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No financial rewards; recognition at the operator's discretion.",
-      "id": "Tidak ada hadiah finansial; pengakuan atas kebijakan operator."
-    },
+    "reward_details": "No financial rewards; recognition at the operator's discretion.",
     "languages": [
       "EN",
       "PL"
@@ -74,10 +68,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy welcomes vulnerability reports with proof of concept but does not authorize testing and offers no financial rewards.",
-      "id": "Kebijakan menerima laporan kerentanan dengan proof of concept tetapi tidak memberi izin pengujian dan tidak menawarkan hadiah finansial."
-    }
+    "notes": "Policy welcomes vulnerability reports with proof of concept but does not authorize testing and offers no financial rewards."
   },
   {
     "id": "pl-atomstore",
@@ -113,10 +104,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact only; no testing authorization is stated.",
-      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-avlab",
@@ -152,10 +140,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact only; no testing authorization is stated.",
-      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-bielsko-biala",
@@ -190,10 +175,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional portal for Bielsko-Biala. Security.txt contact only; no testing authorization is stated.",
-      "id": "Portal regional Bielsko-Biala. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Regional portal for Bielsko-Biala. Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-bitcoin-pl",
@@ -229,10 +211,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact only; no testing authorization is stated.",
-      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-bookero",
@@ -260,10 +239,7 @@
       "thanks"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No monetary reward program; reporters may be named in the fixed-vulnerability notice on request.",
-      "id": "Tidak ada program hadiah uang; pelapor dapat disebutkan dalam pemberitahuan perbaikan atas permintaan."
-    },
+    "reward_details": "No monetary reward program; reporters may be named in the fixed-vulnerability notice on request.",
     "languages": [
       "PL",
       "EN"
@@ -271,10 +247,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Coordinated disclosure policy invites safe searching on the public plugin code, own installation or own account, with a no-claims assurance limited to SAFI STUDIO.",
-      "id": "Kebijakan coordinated disclosure mengundang pencarian aman pada kode plugin publik, instalasi sendiri, atau akun sendiri, dengan jaminan tanpa tuntutan yang terbatas pada SAFI STUDIO."
-    }
+    "notes": "Coordinated disclosure policy invites safe searching on the public plugin code, own installation or own account, with a no-claims assurance limited to SAFI STUDIO."
   },
   {
     "id": "pl-bricoman",
@@ -310,10 +283,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact only; no testing authorization is stated.",
-      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-bugbug",
@@ -349,10 +319,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Info inbox listed in security.txt. Reporting contact only; no testing permission is stated.",
-      "id": "Inbox info tercantum di security.txt. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Info inbox listed in security.txt. Reporting contact only; no testing permission is stated."
   },
   {
     "id": "pl-busko-zdroj",
@@ -387,10 +354,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact only; no testing authorization is stated.",
-      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-cdrinfo",
@@ -425,10 +389,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact only; no testing authorization is stated.",
-      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-ceneo",
@@ -464,10 +425,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Published security.txt expired in 2023 but the contacts remain listed. Security.txt contact only; no testing authorization is stated.",
-      "id": "Security.txt yang diterbitkan kedaluwarsa pada 2023 tetapi kontaknya tetap tercantum. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Published security.txt expired in 2023 but the contacts remain listed. Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-ceo-com-pl",
@@ -502,10 +460,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact only; no testing authorization is stated.",
-      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-certum",
@@ -541,10 +496,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy authorizes good-faith security research on listed SimplySign and SmartSign systems, with explicit safe harbor and form reporting.",
-      "id": "Kebijakan pengungkapan kerentanan mengizinkan riset keamanan beritikad baik pada sistem SimplySign dan SmartSign yang tercantum, dengan safe harbor eksplisit dan pelaporan via formulir."
-    }
+    "notes": "Vulnerability disclosure policy authorizes good-faith security research on listed SimplySign and SmartSign systems, with explicit safe harbor and form reporting."
   },
   {
     "id": "pl-chata-zagadek",
@@ -579,10 +531,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact only; no testing authorization is stated.",
-      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-columbus-energy",
@@ -618,10 +567,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact only; no testing authorization is stated.",
-      "id": "Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-empik",
@@ -660,10 +606,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Empik group IT security contact on Empik Bilety. Security.txt contact only; no testing authorization is stated.",
-      "id": "Kontak keamanan TI grup Empik di Empik Bilety. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Empik group IT security contact on Empik Bilety. Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-enp",
@@ -700,10 +643,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shared disclosure contact for Avans and Electro.pl. Security.txt contact only; no testing authorization is stated.",
-      "id": "Kontak disclosure bersama untuk Avans dan Electro.pl. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Shared disclosure contact for Avans and Electro.pl. Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-esky",
@@ -741,10 +681,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "eSky publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "eSky menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "eSky publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
     "id": "pl-forbes-polska",
@@ -780,10 +717,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Forbes Polska security.txt lists the Ringier Axel Springer Polska abuse contact. No policy inviting security testing was found, so no testing authorization is stated.",
-      "id": "security.txt Forbes Polska mencantumkan kontak abuse Ringier Axel Springer Polska. Tidak ditemukan kebijakan yang mengundang pengujian keamanan, sehingga tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Forbes Polska security.txt lists the Ringier Axel Springer Polska abuse contact. No policy inviting security testing was found, so no testing authorization is stated."
   },
   {
     "id": "pl-fundigic",
@@ -820,10 +754,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Fundigic, a managed security provider, asks external teams and researchers to report threats or vulnerabilities affecting its clients to security@fundigic.com. Reporting channel only; no testing authorization is stated.",
-      "id": "Fundigic, penyedia keamanan terkelola, meminta tim eksternal dan peneliti melaporkan ancaman atau kerentanan yang memengaruhi kliennya ke security@fundigic.com. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Fundigic, a managed security provider, asks external teams and researchers to report threats or vulnerabilities affecting its clients to security@fundigic.com. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "pl-gmina-w-adys-awowo-via-cert-polska",
@@ -852,24 +783,17 @@
       "swag"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "PLN 1,000,000 pool",
-      "id": "total hadiah PLN 1.000.000"
-    },
+    "reward_details": "PLN 1,000,000 pool",
     "languages": [
       "PL"
     ],
     "restriction": {
       "type": "id_required",
-      "en": "residents only (PESEL + Polish tax residency + Polish bank account required)",
-      "id": "khusus residen (wajib PESEL + residensi pajak Polandia + rekening bank Polandia)"
+      "description": "residents only (PESEL + Polish tax residency + Polish bank account required)"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Municipal bug bounty run via CERT Polska platform hack.cert.pl with PLN 1M reward pool.",
-      "id": "Bug bounty municipal yang dijalankan melalui platform CERT Polska hack.cert.pl dengan total hadiah 1 juta PLN."
-    }
+    "notes": "Municipal bug bounty run via CERT Polska platform hack.cert.pl with PLN 1M reward pool."
   },
   {
     "id": "pl-grupa-wp",
@@ -912,10 +836,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Grupa WP security.txt reporting contact only, reached via penzion.cz; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt Grupa WP, dicapai melalui penzion.cz; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Grupa WP security.txt reporting contact only, reached via penzion.cz; no testing authorization is stated."
   },
   {
     "id": "pl-gust",
@@ -951,10 +872,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Polish TeX Users Group security.txt contact; the file expiry date 2026-03-31 has passed. No policy inviting security testing was found, so no testing authorization is stated.",
-      "id": "Kontak security.txt Polska Grupa Użytkowników Systemu TeX; tanggal kedaluwarsa berkas 2026-03-31 telah lewat. Tidak ditemukan kebijakan yang mengundang pengujian keamanan, sehingga tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Polish TeX Users Group security.txt contact; the file expiry date 2026-03-31 has passed. No policy inviting security testing was found, so no testing authorization is stated."
   },
   {
     "id": "pl-helion",
@@ -993,10 +911,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shared Helion security contact on Bezdroza and Ebookpoint. Security.txt contact only; no testing authorization is stated.",
-      "id": "Kontak keamanan bersama Helion di Bezdroza dan Ebookpoint. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Shared Helion security contact on Bezdroza and Ebookpoint. Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-home-pl",
@@ -1032,10 +947,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "home.pl hosting provider security.txt contact. No policy inviting security testing was found, so no testing authorization is stated.",
-      "id": "Kontak security.txt penyedia hosting home.pl. Tidak ditemukan kebijakan yang mengundang pengujian keamanan, sehingga tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "home.pl hosting provider security.txt contact. No policy inviting security testing was found, so no testing authorization is stated."
   },
   {
     "id": "pl-jakdojade",
@@ -1071,10 +983,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Jakdojade publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "Jakdojade menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Jakdojade publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
     "id": "pl-kalbi",
@@ -1110,10 +1019,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
-      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
     "id": "pl-kn-white-hats-wroc-aw-university-of-science-and-technology",
@@ -1147,10 +1053,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Student security group reporting channel (kn.whitehats@pwr.edu.pl). Asks for affected URL, discovery time, evidence and PoC; can forward anonymously; the reporter may be named to the responsible portal if they wish. No testing authorization or safe-harbor statement.",
-      "id": "Saluran pelaporan grup keamanan mahasiswa (kn.whitehats@pwr.edu.pl). Meminta URL terdampak, waktu penemuan, bukti dan PoC; dapat diteruskan anonim; pelapor boleh disebutkan ke portal terkait jika mau. Tidak ada izin pengujian atau pernyataan safe harbor."
-    }
+    "notes": "Student security group reporting channel (kn.whitehats@pwr.edu.pl). Asks for affected URL, discovery time, evidence and PoC; can forward anonymously; the reporter may be named to the responsible portal if they wish. No testing authorization or safe-harbor statement."
   },
   {
     "id": "pl-koleo",
@@ -1186,10 +1089,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "KOLEO publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "KOLEO menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "KOLEO publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
     "id": "pl-kostbet",
@@ -1224,10 +1124,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
-      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
     "id": "pl-kupbilecik",
@@ -1263,10 +1160,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
-      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
     "id": "pl-mapa-turystyczna",
@@ -1301,10 +1195,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
-      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
     "id": "pl-mbank",
@@ -1341,10 +1232,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CERT mBank reporting contact published in security.txt with an RFC 2350 profile. No permission to test is stated in the readable evidence.",
-      "id": "Kontak pelaporan CERT mBank diterbitkan di security.txt dengan profil RFC 2350. Tidak ada izin pengujian yang dinyatakan dalam evidence yang terbaca."
-    }
+    "notes": "CERT mBank reporting contact published in security.txt with an RFC 2350 profile. No permission to test is stated in the readable evidence."
   },
   {
     "id": "pl-media-expert",
@@ -1380,10 +1268,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
-      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
     "id": "pl-muzeum-historii-polski",
@@ -1419,10 +1304,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
-      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
     "id": "pl-najlepsi-bukmacherzy",
@@ -1458,10 +1340,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt only. No permission to test is stated.",
-      "id": "Kontak pelaporan diterbitkan hanya di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
     "id": "pl-nask",
@@ -1498,10 +1377,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "NASK operates the .pl domain registry at dns.pl. Security.txt contact only; no testing authorization is stated.",
-      "id": "NASK mengoperasikan registry domain .pl di dns.pl. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "NASK operates the .pl domain registry at dns.pl. Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-neonet",
@@ -1537,10 +1413,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact at parent x-kom published in security.txt. No permission to test is stated.",
-      "id": "Kontak pelaporan di induk x-kom diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact at parent x-kom published in security.txt. No permission to test is stated."
   },
   {
     "id": "pl-niebezpiecznik",
@@ -1575,10 +1448,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Niebezpiecznik.pl publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "Niebezpiecznik.pl menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Niebezpiecznik.pl publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
     "id": "pl-nodea",
@@ -1614,10 +1484,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Nodea is a Polish cloud provider whose security.txt lists a security contact. Reporting channel only; no permission to test is stated.",
-      "id": "Nodea adalah penyedia cloud Polandia yang security.txt-nya mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Nodea is a Polish cloud provider whose security.txt lists a security contact. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "pl-opi-pib",
@@ -1653,10 +1520,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "State research institute page asking anyone who noticed a vulnerability in its systems to email the security team. No testing permission is stated.",
-      "id": "Halaman institut riset negara yang meminta siapa pun yang menemukan kerentanan di sistemnya untuk mengirim email ke tim keamanan. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "State research institute page asking anyone who noticed a vulnerability in its systems to email the security team. No testing permission is stated."
   },
   {
     "id": "pl-pcpm",
@@ -1692,10 +1556,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact for the Polish Center for International Aid foundation. No testing permission is stated.",
-      "id": "Kontak pelaporan security.txt untuk yayasan Polish Center for International Aid. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact for the Polish Center for International Aid foundation. No testing permission is stated."
   },
   {
     "id": "pl-pesa",
@@ -1731,10 +1592,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure programme encourages researchers to report vulnerabilities in PESA products, with security testing authorized only for products explicitly in the policy scope.",
-      "id": "Program pengungkapan kerentanan mendorong peneliti melaporkan kerentanan produk PESA, dengan pengujian keamanan hanya diizinkan untuk produk yang eksplisit dalam scope kebijakan."
-    }
+    "notes": "Vulnerability disclosure programme encourages researchers to report vulnerabilities in PESA products, with security testing authorized only for products explicitly in the policy scope."
   },
   {
     "id": "pl-poland-cert-polska-cvd",
@@ -1770,10 +1628,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "coordination; CVE possible for multi-system software",
-      "id": "koordinasi; CVE dimungkinkan untuk perangkat lunak multi-sistem"
-    }
+    "notes": "coordination; CVE possible for multi-system software"
   },
   {
     "id": "pl-polska-press",
@@ -1843,10 +1698,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shared Polska Press security contact across its regional news sites; published security.txt expired at the end of 2025. Security.txt contact only; no testing authorization is stated.",
-      "id": "Kontak keamanan bersama Polska Press di situs berita regionalnya; security.txt yang diterbitkan kedaluwarsa pada akhir 2025. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Shared Polska Press security contact across its regional news sites; published security.txt expired at the end of 2025. Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-pozna-university-of-technology-hackpp",
@@ -1880,10 +1732,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Rewards are risk-based; a 3-month internship is offered to PUT students for serious bugs. First reporter only; testing limited to PUT systems/domains; DoS, social engineering, brute force and data extraction prohibited; no public disclosure without approval. Reports to hackpp@put.poznan.pl (24/7).",
-      "id": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Hadiah berdasarkan risiko; mahasiswa PUT dapat magang 3 bulan untuk bug serius. Hanya pelapor pertama; pengujian terbatas pada sistem/domain PUT; DoS, social engineering, brute force dan ekstraksi data dilarang; tidak boleh mengungkap publik tanpa persetujuan. Laporan ke hackpp@put.poznan.pl (24/7)."
-    }
+    "notes": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Rewards are risk-based; a 3-month internship is offered to PUT students for serious bugs. First reporter only; testing limited to PUT systems/domains; DoS, social engineering, brute force and data extraction prohibited; no public disclosure without approval. Reports to hackpp@put.poznan.pl (24/7)."
   },
   {
     "id": "pl-radio-wroclaw",
@@ -1921,10 +1770,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact for Radio Wrocław and Radio RAM. No testing permission is stated.",
-      "id": "Kontak pelaporan security.txt untuk Radio Wrocław dan Radio RAM. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact for Radio Wrocław and Radio RAM. No testing permission is stated."
   },
   {
     "id": "pl-rankomat",
@@ -1960,10 +1806,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Rankomat.pl publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "Rankomat.pl menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Rankomat.pl publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
     "id": "pl-ringier-axel-springer-polska",
@@ -2011,10 +1854,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Shared group security contact for Auto Swiat and Business Insider Polska. Security.txt contact only; no testing authorization is stated.",
-      "id": "Kontak keamanan bersama grup untuk Auto Swiat dan Business Insider Polska. Hanya kontak security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Shared group security contact for Auto Swiat and Business Insider Polska. Security.txt contact only; no testing authorization is stated."
   },
   {
     "id": "pl-rmf",
@@ -2053,10 +1893,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "RMF security policy text gives contacts for technical issues and states that no bug bounty or vulnerability disclosure policy is offered. No testing permission is stated.",
-      "id": "Teks kebijakan keamanan RMF memberikan kontak untuk masalah teknis dan menyatakan tidak ada bug bounty atau kebijakan pengungkapan kerentanan yang ditawarkan. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "RMF security policy text gives contacts for technical issues and states that no bug bounty or vulnerability disclosure policy is offered. No testing permission is stated."
   },
   {
     "id": "pl-saascity",
@@ -2092,10 +1929,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "SaaSCity is a SaaS directory with a vulnerability reporting policy, safe harbor for good faith research, and credit; no paid bounty.",
-      "id": "SaaSCity adalah direktori SaaS dengan kebijakan pelaporan kerentanan, safe harbor untuk riset good faith, dan kredit; tanpa bounty berbayar."
-    }
+    "notes": "SaaSCity is a SaaS directory with a vulnerability reporting policy, safe harbor for good faith research, and credit; no paid bounty."
   },
   {
     "id": "pl-skupszop",
@@ -2130,10 +1964,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt incident reporting contact for the SkupSzop.pl bookshop. No testing permission is stated.",
-      "id": "Kontak pelaporan insiden security.txt untuk toko buku SkupSzop.pl. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt incident reporting contact for the SkupSzop.pl bookshop. No testing permission is stated."
   },
   {
     "id": "pl-swiat-czytnikow",
@@ -2169,10 +2000,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization is stated."
   },
   {
     "id": "pl-syskonf",
@@ -2208,10 +2036,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt invites vulnerability reports for Syskonf services and applications by email; no testing authorization is stated.",
-      "id": "Security.txt mengundang laporan kerentanan untuk layanan dan aplikasi Syskonf melalui email; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt invites vulnerability reports for Syskonf services and applications by email; no testing authorization is stated."
   },
   {
     "id": "pl-tatara",
@@ -2247,10 +2072,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Tatara publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "Tatara menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Tatara publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
     "id": "pl-the-software-house",
@@ -2286,10 +2108,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No testing authorization is stated; report only findings you already have. A web testing contact is published in security.txt.",
-      "id": "Kontak web testing diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
-    }
+    "notes": "No testing authorization is stated; report only findings you already have. A web testing contact is published in security.txt."
   },
   {
     "id": "pl-tim",
@@ -2325,10 +2144,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "TIM publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "TIM menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "TIM publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
     "id": "pl-university-of-cz-stochowa-land",
@@ -2363,10 +2179,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "acknowledgment publishable with consent; very new institution",
-      "id": "acknowledgment dapat diterbitkan dengan persetujuan; institusi sangat baru"
-    }
+    "notes": "acknowledgment publishable with consent; very new institution"
   },
   {
     "id": "pl-uokik",
@@ -2403,10 +2216,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UOKiK security.txt lists a general webmaster contact and directs IT incidents to CSIRT GOV (incydent@csirt.gov.pl); no testing authorization is stated.",
-      "id": "Security.txt UOKiK mencantumkan kontak webmaster umum dan mengarahkan insiden IT ke CSIRT GOV (incydent@csirt.gov.pl); tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "UOKiK security.txt lists a general webmaster contact and directs IT incidents to CSIRT GOV (incydent@csirt.gov.pl); no testing authorization is stated."
   },
   {
     "id": "pl-urbanity",
@@ -2441,10 +2251,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Urbanity.pl publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "Urbanity.pl menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Urbanity.pl publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
     "id": "pl-verseo",
@@ -2480,10 +2287,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization is stated."
   },
   {
     "id": "pl-webdisk",
@@ -2520,10 +2324,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope covers webdisk.pl, webdisk.io, panels and applications; customer data and services are out of scope and no monetary rewards are paid.",
-      "id": "Scope mencakup webdisk.pl, webdisk.io, panel dan aplikasi; data dan layanan pelanggan di luar scope dan tidak ada hadiah uang."
-    }
+    "notes": "Scope covers webdisk.pl, webdisk.io, panels and applications; customer data and services are out of scope and no monetary rewards are paid."
   },
   {
     "id": "pl-x-kom",
@@ -2559,10 +2360,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "x-kom publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "x-kom menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "x-kom publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
     "id": "pl-zaufana-trzecia-strona",
@@ -2598,10 +2396,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt with a PGP key; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt dengan kunci PGP; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt with a PGP key; no testing authorization is stated."
   },
   {
     "id": "pl-zory",
@@ -2636,9 +2431,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Miasto Żory publishes a security.txt reporting contact. No testing authorization is stated.",
-      "id": "Miasto Żory menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Miasto Żory publishes a security.txt reporting contact. No testing authorization is stated."
   }
 ]

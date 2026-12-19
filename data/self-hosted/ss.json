@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; only local government security.txt found; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; satu-satunya security.txt pemerintah lokal yang ditemukan; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; only local government security.txt found; passive-findings channel"
   },
   {
     "id": "ss-ss-cirt",
@@ -68,9 +65,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National computer incident response team contact; vulnerability reporting channel; operational incident management.",
-      "id": "Kontak tim respons insiden komputer nasional; kanal pelaporan kerentanan; manajemen insiden operasional."
-    }
+    "notes": "National computer incident response team contact; vulnerability reporting channel; operational incident management."
   }
 ]

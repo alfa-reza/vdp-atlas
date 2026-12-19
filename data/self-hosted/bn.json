@@ -25,13 +25,9 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Only test accounts you own or have explicit permission to use.",
-      "id": "Hanya uji akun yang Anda miliki atau yang telah Anda dapatkan izin tegas untuk menggunakannya."
+      "description": "Only test accounts you own or have explicit permission to use."
     },
-    "notes": {
-      "en": "VDP of Brunei's national member-driven cybersecurity association. It acknowledges reports within 5 working days, offers public credit on request, runs no paid bounty, and publishes an RFC 9116 security.txt.",
-      "id": "VDP asosiasi keamanan siber nasional Brunei yang berbasis anggota. Laporan dikonfirmasi dalam 5 hari kerja, tersedia pengakuan publik bila diminta, tidak ada bounty berbayar, dan menerbitkan security.txt sesuai RFC 9116."
-    },
+    "notes": "VDP of Brunei's national member-driven cybersecurity association. It acknowledges reports within 5 working days, offers public credit on request, runs no paid bounty, and publishes an RFC 9116 security.txt.",
     "featured_beginner": false,
     "country_code": "BN",
     "pgp_key_url": null,
@@ -73,9 +69,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; cert@brucert.org.bn; national CERT since 2004 (APCERT/FIRST/OIC-CERT); passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; cert@brucert.org.bn; CERT nasional sejak 2004 (APCERT/FIRST/OIC-CERT); kanal temuan pasif"
-    }
+    "notes": "no recognition promised; cert@brucert.org.bn; national CERT since 2004 (APCERT/FIRST/OIC-CERT); passive-findings channel"
   }
 ]

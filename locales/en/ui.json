@@ -1,0 +1,122 @@
+{
+  "_meta": {
+    "lang": "en",
+    "schema_version": "1",
+    "native_name": "English",
+    "english_name": "English"
+  },
+  "number_thousands_sep": ",",
+  "icons": {
+    "coins": "Monetary bounty",
+    "shield": "Safe harbor: stated/partial (as stated, not verified)",
+    "shield-check": "Safe harbor: explicit (verified)",
+    "trophy": "Hall of Fame",
+    "certificate": "Certificate",
+    "award": "Public credit",
+    "mail": "Appreciation letter",
+    "gift": "Swag / token reward",
+    "lock": "Restricted or invite-only (see text)",
+    "inbox": "Passive reporting only, no testing authorization",
+    "badge-check": "CVE credit",
+    "chart-column": "Leaderboard"
+  },
+  "recognition": {
+    "hall_of_fame": "Hall of Fame",
+    "thanks": "Thank-you credit",
+    "letter": "Appreciation letter",
+    "certificate": "Certificate",
+    "cve": "CVE credit",
+    "leaderboard": "Leaderboard",
+    "swag": "Swag",
+    "discretionary": "Discretionary recognition"
+  },
+  "reward": {
+    "paid": "Paid bounty",
+    "token": "Swag / points",
+    "discretionary": "Discretionary reward"
+  },
+  "safe_harbor": {
+    "explicit": "Explicit",
+    "partial": "Partial"
+  },
+  "categories": {
+    "national_government": "National government",
+    "subnational_government": "Subnational governments",
+    "company": "Companies & platforms",
+    "university": "Universities & institutions",
+    "open_source": "Open-source & infrastructure"
+  },
+  "dnt_groups": {
+    "active_incident": "Active Incidents - Do Not Test",
+    "testing_prohibited": "Testing Explicitly Prohibited",
+    "no_safe_harbor": "No Safe Harbor / Restrictive Policy",
+    "closed_channel": "Closed, Paused, Invite-Only, or Non-Institutional Channels"
+  },
+  "labels": {
+    "icon_legend_title": "Icon legend",
+    "icon_legend_note": "*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*",
+    "partial_tag": "(partial)",
+    "passive_tag": "(passive)",
+    "back_to_home": "Back to Home",
+    "back_to_home_lang": "Back to Home (EN)",
+    "guide": "Guide",
+    "researcher_guide": "Researcher Guide",
+    "other_language": "Bahasa Indonesia",
+    "active": "active",
+    "passive": "passive",
+    "active_col": "Active",
+    "passive_col": "Passive",
+    "country_col": "Country",
+    "passive_reporting_col": "Passive reporting"
+  },
+  "pages": {
+    "do_not_test": {
+      "title": "Do-Not-Test & High-Risk Targets",
+      "caution_body": "**Do not perform active testing against any entity listed below.** Entries reflect explicit prohibitions, active security incidents, restrictive policies lacking safe harbor, or closed channels verified against public sources.",
+      "last_reviewed_suffix": " (last reviewed **{last_checked}**).",
+      "table_header": "| Entity (Source) | Country | Reason |",
+      "auto_notice": "*Auto-generated from [`data/`](../data/) and validated against primary sources. See [CONTRIBUTING.md](../CONTRIBUTING.md) to suggest updates.*"
+    },
+    "country": {
+      "active_stat": "active VDPs/bounties",
+      "passive_stat": "passive reporting channels",
+      "passive_heading": "Passive reporting channels",
+      "passive_warning": "> [!WARNING]\n> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.",
+      "empty_message": "No programs or reporting channels currently listed.",
+      "auto_notice": "*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*"
+    },
+    "country_index": {
+      "title": "Self-hosted programs by country",
+      "global_link": "Global & Multi-Country Programs",
+      "active_heading": "Countries with active programs",
+      "passive_heading": "Passive-only countries ({count}): reporting contacts only",
+      "passive_note": "*Contact details for reporting passively observed issues only; never authorization for active testing.*",
+      "auto_notice": "*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*"
+    },
+    "readme": {
+      "tagline": "An open dataset of vulnerability disclosure programs, bug bounties, and security reporting channels across {num_countries} countries and global platforms.",
+      "directory_heading": "Directory",
+      "table_dataset_col": "Dataset",
+      "table_records_col": "Records",
+      "row_self_active": "Self-hosted active programs",
+      "row_self_passive": "Passive reporting channels",
+      "row_hosted": "Platform-hosted programs",
+      "row_external": "External references",
+      "row_total": "Total",
+      "link_browse_by_country": "Browse by Country",
+      "link_global_programs": "Global Programs",
+      "link_hosted_platforms": "Hosted Platforms",
+      "link_external_references": "External References",
+      "counts_disclaimer": "Counts represent records, not unique organizations or authorized testing targets. Passive channels and external references do not grant testing authorization.",
+      "dataset_heading": "Dataset",
+      "link_json_data": "JSON data",
+      "link_schema": "Schema",
+      "link_export_docs": "Export documentation",
+      "latest_platform_sync": "Latest platform sync: `{date}`",
+      "resources_heading": "Resources",
+      "link_contributing": "Contributing",
+      "caution_body": "Being listed here does not grant permission to test. Always read the live official policy, stay within scope, and stop if in doubt.",
+      "license_heading": "License"
+    }
+  }
+}

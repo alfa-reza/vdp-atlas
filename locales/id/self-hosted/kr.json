@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "KR"
+  },
+  "entries": {
+    "kr-kisa-programs": {
+      "notes": "Skema imbalan kerentanan perangkat lunak resmi daripada VDP pengujian layanan langsung.",
+      "restriction": "khusus warga negara"
+    },
+    "kr-lg-uplus-bug-bounty": {
+      "notes": "Kebijakan bug bounty yang diterbitkan sendiri di domain resmi LG U+. Laporan diterima melalui portal kerentanan KISA (publik) atau HackerOne (undangan privat).",
+      "reward_details": "Hadiah uang dibayarkan setiap kuartal; besaran ditetapkan menurut kriteria penilaian internal LG U+ dan tidak dipublikasikan.",
+      "restriction": "Pembayaran hadiah dapat dibatasi bagi penduduk yurisdiksi tertentu sesuai hukum yang berlaku; jalur HackerOne hanya melalui undangan privat, sedangkan portal KISA terbuka untuk umum."
+    },
+    "kr-naver-bug-bounty": {
+      "notes": "Portal bug bounty publik milik NAVER mencakup layanan NAVER utama seperti Naver Pay, Blog, Cafe, Shopping, dan Webtoon. Program ini terpisah dari program Naver Whale yang sudah terdaftar.",
+      "reward_details": "Hadiah diberikan menurut tingkat keparahan. Contoh yang dipublikasikan di halaman resmi: pengambilalihan akun melalui bypass autentikasi hingga sekitar USD 20.000; eksekusi kode jarak jauh sekitar USD 5.000; SQL injection sekitar USD 3.000; XSS sekitar USD 500; bug logika sekitar USD 500; kerentanan lain sekitar USD 500.",
+      "restriction": "Peserta harus berusia 18 tahun ke atas, mampu berkomunikasi dalam bahasa Korea atau Inggris, dan tidak berdomisili di negara yang dikenai sanksi; karyawan serta mantan karyawan yang belum 2 tahun keluar tidak diperbolehkan."
+    },
+    "kr-naver-whale": {
+      "notes": "Naver Whale menjalankan program bug bounty untuk peramban web berbasis Chromium miliknya."
+    },
+    "kr-postech-cert": {
+      "notes": "Tim dukungan TI POSTECH menjalankan POSTECH-CERT dan halaman publik untuk melaporkan insiden keamanan. Dinyatakan bahwa data pribadi dan sistem yang dikumpulkan hanya dipakai untuk analisis insiden dan tidak dibagikan ke pihak ketiga. Kontak: hemos@postech.ac.kr, telepon 054-279-2513. Tidak ada safe harbour atau imbalan yang dinyatakan."
+    },
+    "kr-samsung": {
+      "notes": "Portal pelaporan kerentanan Samsung Electronics yang mencakup produk dan layanannya."
+    },
+    "kr-samsung-smarttv": {
+      "notes": "Program bug bounty Samsung Smart TV dengan situs pelaporan khusus."
+    },
+    "kr-sk-telecom-security-center": {
+      "notes": "Pusat keamanan resmi SK Telecom mencantumkan securityreport@sktelecom.com sebagai saluran pelaporan kerentanan keamanan. Program Bug Bounty SK Telecom terpisah dan bersifat tertutup: hanya untuk peserta yang diundang dan wajib menandatangani NDA."
+    },
+    "kr-skku-sungkyunkwan-university-program": {
+      "notes": "Kompetisi berkala yang dibatasi untuk anggota universitas.",
+      "restriction": "khusus mahasiswa dan staf SKKU"
+    },
+    "kr-snu-cert": {
+      "notes": "Halaman Pusat Teknologi Informasi Universitas Nasional Seoul mencantumkan snucert@snu.ac.kr sebagai kontak keamanan, dan alamat yang sama muncul di subdomain SNUCERT. Tidak ditemukan kebijakan VDP publik maupun pernyataan safe harbor."
+    },
+    "kr-wiznet": {
+      "notes": "Scope mencakup silikon, modul, firmware dan library resmi WIZnet serta wiznet.io; tidak ada bug bounty, kredit dengan izin."
+    },
+    "kr-yonsei-university-security-team": {
+      "notes": "Halaman keamanan TI resmi Universitas Yonsei mencantumkan security@yonsei.ac.kr sebagai kontak tim keamanan informasi, yang juga menangani pemantauan dan respons insiden penyusupan. Tidak ditemukan kebijakan VDP publik maupun pernyataan safe harbor."
+    }
+  },
+  "_hashes": {
+    "kr-kisa-programs": {
+      "notes": "7826bd3d",
+      "restriction": "1428aecb"
+    },
+    "kr-lg-uplus-bug-bounty": {
+      "notes": "b9317ea6",
+      "reward_details": "879649ef",
+      "restriction": "21940356"
+    },
+    "kr-naver-bug-bounty": {
+      "notes": "517c79f9",
+      "reward_details": "b427fb43",
+      "restriction": "7e5f097a"
+    },
+    "kr-naver-whale": {
+      "notes": "e835cff1"
+    },
+    "kr-postech-cert": {
+      "notes": "15983005"
+    },
+    "kr-samsung": {
+      "notes": "1e4fce41"
+    },
+    "kr-samsung-smarttv": {
+      "notes": "9b84440d"
+    },
+    "kr-sk-telecom-security-center": {
+      "notes": "f213f668"
+    },
+    "kr-skku-sungkyunkwan-university-program": {
+      "notes": "0624f2c8",
+      "restriction": "4f063f32"
+    },
+    "kr-snu-cert": {
+      "notes": "f68d6602"
+    },
+    "kr-wiznet": {
+      "notes": "379ad70f"
+    },
+    "kr-yonsei-university-security-team": {
+      "notes": "77918470"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "KG"
+  },
+  "entries": {
+    "kg-cert-kg": {
+      "notes": "tanpa pengakuan yang dijanjikan; info@cert.gov.kg; di bawah Komite Negara untuk Keamanan Nasional (GKNB); temuan pasif saja; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "kg-cert-kg": {
+      "notes": "4abc5564"
+    }
+  }
+}

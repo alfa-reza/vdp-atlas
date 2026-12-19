@@ -19,10 +19,7 @@
       "EN"
     ],
     "name": "AUTH-CERT (Aristotle University of Thessaloniki)",
-    "notes": {
-      "en": "The page is an incident-handling service description: report security breach incidents to abuse@auth.gr, general CERT inquiries to cert@auth.gr. No testing policy or safe harbor is stated.",
-      "id": "Halaman ini menjelaskan layanan penanganan insiden: laporkan insiden pelanggaran keamanan ke abuse@auth.gr, pertanyaan umum CERT ke cert@auth.gr. Tidak ada kebijakan pengujian atau safe harbor."
-    },
+    "notes": "The page is an incident-handling service description: report security breach incidents to abuse@auth.gr, general CERT inquiries to cert@auth.gr. No testing policy or safe harbor is stated.",
     "official_url": "https://it.auth.gr/en/service/cert-en/",
     "pgp_key_url": null,
     "policy_url": null,
@@ -72,10 +69,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "gr-epikaira",
@@ -110,10 +104,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact points to the site homepage; no testing authorization stated, reporting only.",
-      "id": "Kontak security.txt mengarah ke homepage situs; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
-    }
+    "notes": "Security.txt contact points to the site homepage; no testing authorization stated, reporting only."
   },
   {
     "id": "gr-galinos",
@@ -150,10 +141,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "gr-grnet-cert-cert-gr",
@@ -188,10 +176,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National research and education CERT of Greece (GRNET). Public incident reporting page with email contact cert@grnet.gr and PGP key fingerprint AB282D0F01688D2938E5470AEF9BCF8F79CD0710. No safe harbor statement on the page.",
-      "id": "CERT nasional untuk jaringan riset dan pendidikan Yunani (GRNET). Halaman pelaporan insiden publik dengan kontak email cert@grnet.gr dan sidik jari kunci PGP AB282D0F01688D2938E5470AEF9BCF8F79CD0710. Tidak ada pernyataan safe harbor di halaman tersebut."
-    },
+    "notes": "National research and education CERT of Greece (GRNET). Public incident reporting page with email contact cert@grnet.gr and PGP key fingerprint AB282D0F01688D2938E5470AEF9BCF8F79CD0710. No safe harbor statement on the page.",
     "program_type": "passive"
   },
   {
@@ -228,10 +213,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a security contact email only (its expiry date has passed but the file is still served); no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan email kontak keamanan (tanggal kedaluwarsanya sudah lewat tetapi berkasnya masih disajikan); tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a security contact email only (its expiry date has passed but the file is still served); no testing permission is stated."
   },
   {
     "id": "gr-metakomiseis-24",
@@ -267,10 +249,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a contact email only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan email kontak; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a contact email only; no testing permission is stated."
   },
   {
     "id": "gr-municipality-of-athens",
@@ -306,10 +285,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt published by the Municipality of Athens: Contact mailto:noc@noc.cityofathens.gr, Expires 2030-01-01, Preferred-Languages en, el. It names no policy and makes no safe harbor statement.",
-      "id": "security.txt yang diterbitkan Pemerintah Kota Athena: Contact mailto:noc@noc.cityofathens.gr, Expires 2030-01-01, Preferred-Languages en, el. Tidak menyebut kebijakan dan tidak ada pernyataan safe harbor."
-    }
+    "notes": "security.txt published by the Municipality of Athens: Contact mailto:noc@noc.cityofathens.gr, Expires 2030-01-01, Preferred-Languages en, el. It names no policy and makes no safe harbor statement."
   },
   {
     "id": "gr-ncsa",
@@ -344,10 +320,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; competent security authority; municipal obligations recently extended; passive-findings channel. The csirt@cyber.gov.gr / info@cyber.gov.gr contacts come from secondary sources; confirm live on official portal before sending",
-      "id": "tanpa pengakuan yang dijanjikan; otoritas keamanan kompeten; kewajiban baru diperluas; kanal temuan pasif. Kontak csirt@cyber.gov.gr / info@cyber.gov.gr berasal dari sumber sekunder; konfirmasi live di portal resmi sebelum mengirim"
-    }
+    "notes": "no recognition promised; competent security authority; municipal obligations recently extended; passive-findings channel. The csirt@cyber.gov.gr / info@cyber.gov.gr contacts come from secondary sources; confirm live on official portal before sending"
   },
   {
     "id": "gr-opeka",
@@ -383,10 +356,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Greek national welfare benefits organization. Security contact published via security.txt only; no testing authorization is stated, report findings only.",
-      "id": "Organisasi tunjangan kesejahteraan nasional Yunani. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
-    }
+    "notes": "Greek national welfare benefits organization. Security contact published via security.txt only; no testing authorization is stated, report findings only."
   },
   {
     "id": "gr-phantec",
@@ -421,10 +391,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PhanTec Aircraft Solutions; site under maintenance when checked. Security contact published via security.txt only; no testing authorization is stated, report findings only.",
-      "id": "PhanTec Aircraft Solutions; situs dalam pemeliharaan saat dicek. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
-    }
+    "notes": "PhanTec Aircraft Solutions; site under maintenance when checked. Security contact published via security.txt only; no testing authorization is stated, report findings only."
   },
   {
     "id": "gr-secnews",
@@ -460,10 +427,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Anonymous incident and vulnerability reporting portal; no testing authorization is stated.",
-      "id": "Portal pelaporan insiden dan kerentanan anonim; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Anonymous incident and vulnerability reporting portal; no testing authorization is stated."
   },
   {
     "id": "gr-skywalker",
@@ -499,10 +463,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published via security.txt only; no testing authorization is stated, report findings only.",
-      "id": "Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
-    }
+    "notes": "Security contact published via security.txt only; no testing authorization is stated, report findings only."
   },
   {
     "id": "gr-ticket-services",
@@ -530,25 +491,18 @@
       "unknown"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No monetary rewards for unsolicited or low-impact reports.",
-      "id": "Tidak ada hadiah uang untuk laporan yang tidak diminta atau berdampak rendah."
-    },
+    "reward_details": "No monetary rewards for unsolicited or low-impact reports.",
     "languages": [
       "EN",
       "EL"
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Do not run any tests against the infrastructure without prior permission.",
-      "id": "Jangan menjalankan pengujian apa pun terhadap infrastruktur tanpa izin sebelumnya."
+      "description": "Do not run any tests against the infrastructure without prior permission."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive reporting channel via security.txt; testing without prior permission is not authorized.",
-      "id": "Saluran laporan pasif melalui security.txt; pengujian tanpa izin sebelumnya tidak diizinkan."
-    }
+    "notes": "Passive reporting channel via security.txt; testing without prior permission is not authorized."
   },
   {
     "id": "gr-viva-com",
@@ -581,10 +535,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Greek payments technology company (Athens). Responsible Vulnerability Disclosure programme with a submission form on the page. The policy asks researchers to act in good faith, requests 60-90 days before public disclosure, and states that viva.com will not pursue claims in response to a report. No reward is mentioned.",
-      "id": "Perusahaan teknologi pembayaran Yunani (Athena). Program Responsible Vulnerability Disclosure dengan formulir pengiriman di halaman tersebut. Kebijakan meminta peneliti bertindak dengan itikad baik, meminta waktu 60-90 hari sebelum pengungkapan publik, dan menyatakan viva.com tidak akan menuntut atas laporan yang dikirim. Tidak disebutkan adanya hadiah."
-    },
+    "notes": "Greek payments technology company (Athens). Responsible Vulnerability Disclosure programme with a submission form on the page. The policy asks researchers to act in good faith, requests 60-90 days before public disclosure, and states that viva.com will not pursue claims in response to a report. No reward is mentioned.",
     "program_type": "active"
   },
   {
@@ -621,9 +572,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive reporting contact via security.txt, which had expired in the evidence; no testing authorization stated.",
-      "id": "Kontak laporan pasif melalui security.txt, yang sudah kedaluwarsa dalam bukti; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive reporting contact via security.txt, which had expired in the evidence; no testing authorization stated."
   }
 ]

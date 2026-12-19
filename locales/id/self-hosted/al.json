@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "AL"
+  },
+  "entries": {
+    "al-aksk": {
+      "notes": "Terbuka untuk peneliti internasional. Koordinator CVD nasional: menerima laporan kerentanan, melindungi anonimitas pelapor, mengoordinasikan dengan pemilik produk/sistem, pengungkapan publik hanya setelah mitigasi; info@aksk.gov.al (PGP dianjurkan); tanpa safe harbor tertulis; bukti non-agresif saja."
+    },
+    "al-k-shilli-i-qarkut-elbasan": {
+      "notes": "tidak diketahui; satu-satunya pemerintah regional Albania dengan security.txt, tetapi kontaknya Gmail perorangan (pola vendor); verifikasi kepemilikan via kanal resmi dewan sebelum mengirim detail; security.txt perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "al-aksk": {
+      "notes": "3f228e16"
+    },
+    "al-k-shilli-i-qarkut-elbasan": {
+      "notes": "06debc55"
+    }
+  }
+}

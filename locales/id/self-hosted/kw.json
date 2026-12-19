@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "KW"
+  },
+  "entries": {
+    "kw-alshaya-group": {
+      "notes": "Operator waralaba ritel berkantor pusat di Kuwait. Cakupan terbuka atas 184 aset; respons pertama 1 hari, triase 3-5 hari; 160 laporan diselesaikan dan 159 hacker diberi terima kasih. Tanpa batas peserta dan tanpa aturan AI."
+    },
+    "kw-citra-cybersecurity": {
+      "notes": "CITRA adalah regulator komunikasi dan TI Kuwait dan menyatakan di halaman ini bahwa mereka menjalankan tugas keamanan siber serta tanggap darurat nasional untuk individu, sektor publik, dan sektor swasta. Kontak keamanan sibernya adalah cs@citra.gov.kw (telepon 125, WhatsApp 22330125). Peringatan keamanan dan materi kesadaran dipublikasikan, tetapi tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah."
+    },
+    "kw-gulf-bank": {
+      "notes": "Bank Kuwait. Formulir VDP untuk deklarasi; bug bounty perlu akun YesWeHack dengan KYC, lalu email bugbounty@gulfbank.com.kw beserta UserID. Diluncurkan Juli 2025. Syarat: usia legal, pelapor pertama, bukan staf. SLA/cakupan tidak dipublikasikan; peneliti asing boleh ikut dengan KYC.",
+      "reward_details": "opsional berdasarkan tingkat keparahan; nominal tidak dipublikasikan"
+    },
+    "kw-kuwait-visa": {
+      "notes": "Kontak layanan visa dan portal resmi; kanal pelaporan keamanan untuk platform resmi; kontak kerentanan operasional."
+    }
+  },
+  "_hashes": {
+    "kw-alshaya-group": {
+      "notes": "8ed76ad5"
+    },
+    "kw-citra-cybersecurity": {
+      "notes": "95480072"
+    },
+    "kw-gulf-bank": {
+      "notes": "25b5fd8d",
+      "reward_details": "deae503b"
+    },
+    "kw-kuwait-visa": {
+      "notes": "83caf132"
+    }
+  }
+}

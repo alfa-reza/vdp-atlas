@@ -1,0 +1,1023 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CZ"
+  },
+  "entries": {
+    "cz-100mega": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-1url": {
+      "notes": "Policy meminta masukan keamanan dan menyatakan tanpa kompensasi uang; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-active24": {
+      "notes": "Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan."
+    },
+    "cz-affilbox": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-agel": {
+      "notes": "Hanya kontak pelaporan security.txt dan sudah kedaluwarsa pada 2023; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-aiken": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-airbank": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-aktin": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-allwyn": {
+      "notes": "Kebijakan responsible disclosure menerima laporan kerentanan lewat email dengan proof of concept; tidak ada undangan pengujian atau safe harbor, dan tidak ada imbalan."
+    },
+    "cz-atlaso": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-autorevue": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-bellarose": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-betano-kasino": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-bezpecnyinternet": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-biano": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-byznysweb": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-casd": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-casopisstavebnictvi": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-cdv": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-celnisprava": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-ceska-posta-postsignum": {
+      "notes": "Kontak pelaporan security.txt untuk Česká pošta; halaman kebijakan terkait terblokir dalam evidence, jadi tidak ada izin pengujian yang terverifikasi."
+    },
+    "cz-ceska-sporitelna": {
+      "notes": "Hanya security.txt (Kontak cdc@csas.cz, Expires 2099-12-31) tanpa tautan kebijakan; dicatat sebagai saluran pasif ke pusat pertahanan siber bank."
+    },
+    "cz-ceskatelevize": {
+      "notes": "Security.txt menghargai responsible disclosure dan menyatakan tanpa kompensasi finansial; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-ceskestavby": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-cesky-rozhlas": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-cesnet": {
+      "notes": "CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan."
+    },
+    "cz-cestolino": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-charles-university-prague": {
+      "notes": "pengakuan peneliti terbukti (program security.txt); kanal temuan pasif; ⚠️ SENSITIF: insiden SIS Nov 2026 dalam investigasi; jangan pengujian aktif; abuse@cuni.cz; halaman kebijakan resmi belum terverifikasi"
+    },
+    "cz-comgate": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-crew": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-csfd": {
+      "notes": "Basis data film Ceko yang halaman pengembangnya memuat informasi kontak keamanan bagi peneliti."
+    },
+    "cz-csirt-cz": {
+      "notes": "CSIRT nasional Republik Ceko yang dioperasikan oleh CZ.NIC. Menerima laporan insiden dari publik dan entitas non-regulasi melalui formulir publik dan menyediakan security.txt (kontak abuse@nic.cz)."
+    },
+    "cz-csob": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-csob-hypotecni-banka": {
+      "notes": "Bank hipotek Ceko ČSOB Hypoteční banka. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-csobpoj": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-czu": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-datove-schranky": {
+      "notes": "Sistem informasi kotak data Ceko, bermigrasi dari mojedatovaschranka.cz ke datovka.gov.cz; laporan via email ke alamat di security.txt, PGP dianjurkan."
+    },
+    "cz-denikn": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-donio": {
+      "notes": "Platform crowdfunding Ceko Donio. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-doubleshot": {
+      "notes": "Penyangrai kopi spesialti Ceko doubleshot; security.txt menunjuk ke halaman kontaknya. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-easit": {
+      "notes": "Policy responsible disclosure operator Ceko EASIT, ditautkan dari security.txt eTIPOS, mengundang laporan kerentanan dengan perlindungan hukum bersyarat."
+    },
+    "cz-eberry": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-ecn": {
+      "notes": "Situs Ceko ecn.cz. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-emkei": {
+      "notes": "Situs fake mailer Emkei. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-energozrouti": {
+      "notes": "Situs energi, mobilitas, dan teknologi Ceko EnergoZrouti.cz. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-eshop-rychle": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-eta": {
+      "notes": "Kebijakan pengungkapan kerentanan terkoordinasi ETA mencakup produknya dengan elemen digital, firmware, aplikasi, dan layanan cloud terhubung, dengan linimasa pelaporan dan pengungkapan terkoordinasi; ini saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-etnetera": {
+      "notes": "Perusahaan perangkat lunak Ceko Etnetera. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-faceup": {
+      "notes": "Hanya kontak pelaporan security.txt (file kedaluwarsa 2026-09-01); tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-farmarske-trziste": {
+      "notes": "Situs pasar petani Ceko Farmářské tržiště. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-fg-forrest": {
+      "notes": "Agensi digital Ceko FG Forrest. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-fnusa": {
+      "notes": "Rumah Sakit Universitas St. Anne di Brno. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-footshop": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-forendors": {
+      "notes": "Platform kreator Ceko Forendors. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-fortuna-prehledove-weby": {
+      "notes": "Situs ulasan independen Ceko tentang Fortuna Casino yang berbagi satu operator dan templat security.txt; tidak dioperasikan Fortuna Game. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-freelo": {
+      "notes": "Aplikasi manajemen tugas Ceko Freelo; security.txt menunjuk ke halaman kontaknya. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-glami": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-global-wines": {
+      "notes": "Pedagang anggur Ceko Global Wines; security.txt juga mencantumkan agensi webnya. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-gov": {
+      "notes": "Portal administrasi publik Ceko gov.cz. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-grizly": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-herni-kupony": {
+      "notes": "Toko voucer gim Ceko Herní-kupony.cz. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-hudy": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-ifortuna": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-iir": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-imago": {
+      "notes": "Toko fantasi dan fiksi ilmiah Ceko imago. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-indian-tv": {
+      "notes": "Majalah gim Ceko INDIAN, dioperasikan FiolaSoft. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-innogy": {
+      "notes": "Halaman pelaporan innogy Ceko meminta peneliti menghormati privasi pengguna, menghindari akses data pengguna dan gangguan layanan, serta memberi waktu verifikasi dan perbaikan sebelum pengungkapan; bila aturan itu diikuti, innogy berjanji tidak mengambil langkah hukum."
+    },
+    "cz-internet-info": {
+      "notes": "Operator Internet Info; satu entri mencakup Lupa.cz dan Měšec.cz. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-iprima": {
+      "notes": "Situs streaming penyiar Ceko Prima. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-it-trade": {
+      "notes": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-jablonec-nad-nisou": {
+      "notes": "Situs resmi kota; mailbox kontak berada di vendor situs. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-jenprace": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-karlovarsky-kraj": {
+      "notes": "Situs resmi pemerintah region. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-karlovy-vary": {
+      "notes": "Situs resmi kota; homepage terblokir bot pada evidence. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-kasarnakarlin": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-kiwi-com": {
+      "notes": "Agen travel online Ceko. Target berbayar sekunder; pembayaran HackerOne butuh akun dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta.",
+      "reward_details": "bug bounty HackerOne; nominal belum terverifikasi"
+    },
+    "cz-knihy-dobrovsky": {
+      "notes": "Mailbox khusus di vendor situs. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-komercni-banka": {
+      "notes": "Hanya security.txt (Kontak itsoc@kb.cz, Expires 2030-12-31) tanpa tautan kebijakan; dicatat sebagai saluran pasif ke pusat operasi keamanan IT bank."
+    },
+    "cz-konverzky": {
+      "notes": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-korado": {
+      "notes": "Form kontak vendor terisi awal untuk melaporkan bug keamanan situs. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-kosik": {
+      "notes": "Field Policy di security.txt menunjuk halaman privasi, bukan policy keamanan. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-kralupy-nad-vltavou": {
+      "notes": "Situs resmi kota dengan halaman acknowledgments yang ditautkan dari security.txt. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-krimi-plzen": {
+      "notes": "Kontak adalah mailbox pengembang situs. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-letakomat": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-letuska": {
+      "notes": "Operator Asiana; halaman policy yang ditautkan dari security.txt mengembalikan 404 pada evidence. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-livesport": {
+      "notes": "Aturan bug bounty Livesport mencakup Flashscore dan situs lokal seperti eFotbal.cz, proyek khusus, jaringan 24 Sport, dan aplikasi seluler, dengan poin, imbalan uang, dan hall of fame. Periksa aturan resmi untuk cakupan dan pengecualian.",
+      "reward_details": "Hingga $2.000 untuk temuan kritis, $1.000 untuk tinggi, $500 untuk sedang, dan $200 untuk rendah, plus poin."
+    },
+    "cz-luzanky": {
+      "notes": "Pusat kegiatan waktu luang kota di Brno. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-magistra": {
+      "notes": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-manboxeo": {
+      "notes": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-masaryk-university": {
+      "notes": "praktis terbatas komunitas; konfirmasi kelayakan asing"
+    },
+    "cz-meditorial-prolekare": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-megapixel": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-metroweb": {
+      "notes": "Situs penggemar metro Praha. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-ministerstvo-pro-mistni-rozvoj": {
+      "notes": "Portal Kementerian Pembangunan Daerah Ceko berbagi satu kontak keamanan; security.txt juga menautkan formulir pelaporan. Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-mioweb": {
+      "notes": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-mironet": {
+      "notes": "security.txt kedaluwarsa pada 2025-12-31 tetapi masih terbaca pada evidence. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-mobil-pohotovost": {
+      "notes": "Kontak operator di olc.cz tercantum di security.txt. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-modio": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-mojeid": {
+      "notes": "Operator CZ.NIC. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-moneta-money-bank": {
+      "notes": "Pembayaran terpublikasi hingga EUR 2.000. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi.",
+      "reward_details": "EUR up to 2.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "cz-mozilla-cz": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-msmt": {
+      "notes": "Entri kementerian mencakup msmt.gov.cz dan msmt.cz. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-mydreams": {
+      "notes": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-nakluky": {
+      "notes": "Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-narodni-technicka-knihovna": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Národní technická knihovna; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-navolnenoze": {
+      "notes": "Field Policy di security.txt menunjuk halaman privasi, bukan policy keamanan. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-nethost": {
+      "notes": "Kebijakan security.txt mengundang riset dengan itikad baik pada domain yang dioperasikan Nethost, menyatakan riset terotorisasi dan tidak ada tindakan hukum, serta menawarkan bounty, kredit publik, dan surat rekomendasi. Server pelanggan di luar ruang lingkup.",
+      "reward_details": "Kerentanan terkonfirmasi diberi imbalan berdasarkan tingkat keparahan dan dampak (CVSS); bounty dapat dibayar secara anonim."
+    },
+    "cz-notino": {
+      "notes": "Program disclosure kerentanan aktif dengan aturan pengujian dan pengakuan; laporkan melalui email."
+    },
+    "cz-npi-mojeedu-national-pedagogical-institute-of-the-czech-republic": {
+      "notes": "File RFC 9116: \"Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below.\" Kontak security@npi.cz; berlaku hingga 2027-06-11. Tidak ada kebijakan atau izin pengujian."
+    },
+    "cz-nppodyji": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-nukib": {
+      "notes": "Otoritas keamanan siber nasional dan markas CERT pemerintah yang menjadi koordinator nasional pengungkapan kerentanan terkoordinasi. Kebijakan CVD untuk nukib.gov.cz menyediakan safe harbor; formulir portal publik dan cvd@nukib.gov.cz menerima laporan kerentanan untuk sistem apa pun, bahkan secara anonim.",
+      "restriction": "Otorisasi pengujian dalam kebijakan CVD mencakup situs nukib.gov.cz; kerentanan pada sistem lain dapat dilaporkan ke koordinator CVD nasional."
+    },
+    "cz-nuov": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-o2-czech-republic-cert": {
+      "notes": "CERT milik operator telekomunikasi yang terakreditasi Trusted Introducer sejak 2013. Laporan insiden dikirim ke abuse@o2.cz, masalah routing ke router@o2.cz, dan komunikasi keamanan lainnya ke cert@o2.cz (didukung PGP); deskripsi tim RFC 2350 tersedia. Program bug bounty O2 terpisah berjalan di HackerOne dan tidak dicantumkan di sini."
+    },
+    "cz-onlineshop": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-osa": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-ostravska-univerzita": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-paladix": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-pamatkovykatalog": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-patria": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-phoca": {
+      "notes": "Kebijakan keamanan proyek FOSS sukarelawan meminta laporan kerentanan melalui email; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-pilulka": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-prague-stock-exchange": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-profimodel": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-raiffeisenbank": {
+      "notes": "Kebijakan Coordinated Vulnerability Disclosure Raiffeisenbank Ceko. Laporan melalui email ke alamat CSIRT di security.txt. Dijanjikan konfirmasi dalam 8 hari kerja dan penilaian dalam 30 hari kerja; NUKIB disebut sebagai koordinator CVD. Tidak ada bug bounty.",
+      "reward_details": "Tidak ada imbalan finansial (bug bounty); pengakuan personal diberikan untuk temuan tinggi dan kritis (CVSS >= 7.0).",
+      "restriction": "Pengujian terbatas pada aplikasi seluler bank sendiri dan API-nya; sistem pihak ketiga dan cloud di luar cakupan."
+    },
+    "cz-railsformers": {
+      "notes": "Policy operator Railsformers yang dicapai via security.txt konstrukce.cz; scope mencakup layanan Reservatic, Hedurio, Sucto, Per-rollam, dan Rainbow Tours; acknowledgment dalam 7 hari, kredit hall of fame, bukan bug bounty berbayar."
+    },
+    "cz-raynet": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-recenzer": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-redbit-simpleshop": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-rlp-ans": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-rohlik": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-rosa-centrum": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke ROSA centrum; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-sazka-promo": {
+      "notes": "Situs promo dan ulasan independen dengan templat kontak pelaporan security.txt bersama; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-seznam": {
+      "notes": "Temuan tingkat aplikasi dapat dikirim ke bug.bounty@firma.seznam.cz; laporan lain ke alamat di security.txt. Cakupan meliputi domain terdaftar Seznam.cz, a.s. dan rentang IP 2a02:0598::/32 serta 77.75.72.0/20.",
+      "reward_details": "Pengakuan atas semua kontribusi dan kemungkinan imbalan untuk isu tinggi atau kritis, sesuai kebijakan Seznam."
+    },
+    "cz-shoptet": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-skip-pay": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "cz-slevomat": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-spa": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Spa.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-spravazeleznic": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-srovnejto": {
+      "notes": "Policy resmi menyatakan tidak ada program bug bounty atau vulnerability disclosure policy; laporan dapat dikirim ke kontak keamanan, tanpa izin pengujian keamanan."
+    },
+    "cz-statut-rn-m-sto-brno": {
+      "notes": "Kontak kybez@brno.cz (unit keamanan siber kota); file sudah kedaluwarsa, jadi kontak bersifat best-effort. Tidak ada kebijakan atau izin pengujian."
+    },
+    "cz-stormware": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke STORMWARE; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-subreg": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Subreg.CZ; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-synot-interactive": {
+      "notes": "Kebijakan responsible disclosure SYNOT Interactive secara aktif mengundang laporan kerentanan dengan proof of concept dan safe harbor eksplisit bagi pelapor yang patuh."
+    },
+    "cz-t-mobile-czech-republic": {
+      "notes": "Bug bounty T-Mobile Czech Republic berbahasa Ceko mencakup www.t-mobile.cz dan muj.t-mobile.cz, membayar hingga CZK 40.000 untuk SQL injection atau RCE yang dapat dieksploitasi dan hingga CZK 20.000 untuk CSRF terautentikasi, dengan laporan melalui email dan hall of fame."
+    },
+    "cz-techmania": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-tipsport-bonus": {
+      "notes": "Kontak keamanan diterbitkan di situs-situs tinjauan perjudian independen terkait untuk melaporkan masalah; situs ini bukan situs operator perjudian dan tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-toprecepty": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Toprecepty.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-turris": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Turris; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-ulekare": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke uLékaře.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-umprum": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Vysoká škola uměleckoprůmyslová v Praze; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-usetreno": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Ušetřeno.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-v-clav-havel-airport-prague-leti-t-praha": {
+      "notes": "Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta."
+    },
+    "cz-vas-hosting": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Váš-Hosting; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-vedos": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke VEDOS; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-velke-mezirici": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-vse": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Vysoká škola ekonomická v Praze; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-vspj": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Vysoká škola polytechnická Jihlava; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-vyplnto": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "cz-web4u": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Web4U; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-webareal": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Webareal; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-wikyhracky": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke WikyHračky; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-xzone": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Xzone.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-zdrojak": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Zdroják.cz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-zlataky": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Zlaťáky; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-znamost": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Známost; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "cz-zoner-regzone": {
+      "notes": "Hanya kontak pelaporan security.txt (file kedaluwarsa 2025-03-30); tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "cz-100mega": {
+      "notes": "dd156717"
+    },
+    "cz-1url": {
+      "notes": "8d7ad1fd"
+    },
+    "cz-active24": {
+      "notes": "482e9a36"
+    },
+    "cz-affilbox": {
+      "notes": "dd156717"
+    },
+    "cz-agel": {
+      "notes": "a74b3bda"
+    },
+    "cz-aiken": {
+      "notes": "dd156717"
+    },
+    "cz-airbank": {
+      "notes": "dd156717"
+    },
+    "cz-aktin": {
+      "notes": "8a6d0319"
+    },
+    "cz-allwyn": {
+      "notes": "159ec01d"
+    },
+    "cz-atlaso": {
+      "notes": "8a6d0319"
+    },
+    "cz-autorevue": {
+      "notes": "dd156717"
+    },
+    "cz-bellarose": {
+      "notes": "dd156717"
+    },
+    "cz-betano-kasino": {
+      "notes": "dd156717"
+    },
+    "cz-bezpecnyinternet": {
+      "notes": "dd156717"
+    },
+    "cz-biano": {
+      "notes": "8a6d0319"
+    },
+    "cz-byznysweb": {
+      "notes": "dd156717"
+    },
+    "cz-casd": {
+      "notes": "dd156717"
+    },
+    "cz-casopisstavebnictvi": {
+      "notes": "dd156717"
+    },
+    "cz-cdv": {
+      "notes": "dd156717"
+    },
+    "cz-celnisprava": {
+      "notes": "8a6d0319"
+    },
+    "cz-ceska-posta-postsignum": {
+      "notes": "84d7de5f"
+    },
+    "cz-ceska-sporitelna": {
+      "notes": "784b10d1"
+    },
+    "cz-ceskatelevize": {
+      "notes": "82f1e27c"
+    },
+    "cz-ceskestavby": {
+      "notes": "dd156717"
+    },
+    "cz-cesky-rozhlas": {
+      "notes": "dd156717"
+    },
+    "cz-cesnet": {
+      "notes": "068d8b89"
+    },
+    "cz-cestolino": {
+      "notes": "dd156717"
+    },
+    "cz-charles-university-prague": {
+      "notes": "1f0d063a"
+    },
+    "cz-comgate": {
+      "notes": "dd156717"
+    },
+    "cz-crew": {
+      "notes": "dd156717"
+    },
+    "cz-csfd": {
+      "notes": "2ecd78b0"
+    },
+    "cz-csirt-cz": {
+      "notes": "2044dde4"
+    },
+    "cz-csob": {
+      "notes": "dd156717"
+    },
+    "cz-csob-hypotecni-banka": {
+      "notes": "cd648782"
+    },
+    "cz-csobpoj": {
+      "notes": "dd156717"
+    },
+    "cz-czu": {
+      "notes": "dd156717"
+    },
+    "cz-datove-schranky": {
+      "notes": "37c72f0f"
+    },
+    "cz-denikn": {
+      "notes": "dd156717"
+    },
+    "cz-donio": {
+      "notes": "69cf136b"
+    },
+    "cz-doubleshot": {
+      "notes": "6fd7bdb4"
+    },
+    "cz-easit": {
+      "notes": "d3d7673b"
+    },
+    "cz-eberry": {
+      "notes": "8a6d0319"
+    },
+    "cz-ecn": {
+      "notes": "b353afc2"
+    },
+    "cz-emkei": {
+      "notes": "ec74673b"
+    },
+    "cz-energozrouti": {
+      "notes": "60bb2bf9"
+    },
+    "cz-eshop-rychle": {
+      "notes": "8a6d0319"
+    },
+    "cz-eta": {
+      "notes": "65a70120"
+    },
+    "cz-etnetera": {
+      "notes": "475ba1b5"
+    },
+    "cz-faceup": {
+      "notes": "972d2519"
+    },
+    "cz-farmarske-trziste": {
+      "notes": "412f325c"
+    },
+    "cz-fg-forrest": {
+      "notes": "5c910a0c"
+    },
+    "cz-fnusa": {
+      "notes": "199abe11"
+    },
+    "cz-footshop": {
+      "notes": "8a6d0319"
+    },
+    "cz-forendors": {
+      "notes": "3bd5fdfb"
+    },
+    "cz-fortuna-prehledove-weby": {
+      "notes": "638a9cc8"
+    },
+    "cz-freelo": {
+      "notes": "2ef5e7f9"
+    },
+    "cz-glami": {
+      "notes": "8a6d0319"
+    },
+    "cz-global-wines": {
+      "notes": "a67e1ef7"
+    },
+    "cz-gov": {
+      "notes": "1554ff7a"
+    },
+    "cz-grizly": {
+      "notes": "8a6d0319"
+    },
+    "cz-herni-kupony": {
+      "notes": "7394c3f1"
+    },
+    "cz-hudy": {
+      "notes": "8a6d0319"
+    },
+    "cz-ifortuna": {
+      "notes": "8a6d0319"
+    },
+    "cz-iir": {
+      "notes": "8a6d0319"
+    },
+    "cz-imago": {
+      "notes": "1281aec6"
+    },
+    "cz-indian-tv": {
+      "notes": "dee78371"
+    },
+    "cz-innogy": {
+      "notes": "a09cbb58"
+    },
+    "cz-internet-info": {
+      "notes": "af3435f5"
+    },
+    "cz-iprima": {
+      "notes": "3b82cc09"
+    },
+    "cz-it-trade": {
+      "notes": "d7def859"
+    },
+    "cz-jablonec-nad-nisou": {
+      "notes": "e09ec208"
+    },
+    "cz-jenprace": {
+      "notes": "8a6d0319"
+    },
+    "cz-karlovarsky-kraj": {
+      "notes": "7a762cbe"
+    },
+    "cz-karlovy-vary": {
+      "notes": "9f130776"
+    },
+    "cz-kasarnakarlin": {
+      "notes": "8a6d0319"
+    },
+    "cz-kiwi-com": {
+      "notes": "3b5827de",
+      "reward_details": "83d032a8"
+    },
+    "cz-knihy-dobrovsky": {
+      "notes": "0fd606b9"
+    },
+    "cz-komercni-banka": {
+      "notes": "cff9a871"
+    },
+    "cz-konverzky": {
+      "notes": "d7def859"
+    },
+    "cz-korado": {
+      "notes": "cb1892be"
+    },
+    "cz-kosik": {
+      "notes": "98bd3ede"
+    },
+    "cz-kralupy-nad-vltavou": {
+      "notes": "145cdfdc"
+    },
+    "cz-krimi-plzen": {
+      "notes": "fce5ca03"
+    },
+    "cz-letakomat": {
+      "notes": "8a6d0319"
+    },
+    "cz-letuska": {
+      "notes": "45ba21cb"
+    },
+    "cz-livesport": {
+      "notes": "5c181ecb",
+      "reward_details": "f545d684"
+    },
+    "cz-luzanky": {
+      "notes": "8eda09b9"
+    },
+    "cz-magistra": {
+      "notes": "d7def859"
+    },
+    "cz-manboxeo": {
+      "notes": "d7def859"
+    },
+    "cz-masaryk-university": {
+      "notes": "b08c0f90"
+    },
+    "cz-meditorial-prolekare": {
+      "notes": "dd156717"
+    },
+    "cz-megapixel": {
+      "notes": "8a6d0319"
+    },
+    "cz-metroweb": {
+      "notes": "118de98d"
+    },
+    "cz-ministerstvo-pro-mistni-rozvoj": {
+      "notes": "e0044de3"
+    },
+    "cz-mioweb": {
+      "notes": "d7def859"
+    },
+    "cz-mironet": {
+      "notes": "2336fb9c"
+    },
+    "cz-mobil-pohotovost": {
+      "notes": "5c243c65"
+    },
+    "cz-modio": {
+      "notes": "8a6d0319"
+    },
+    "cz-mojeid": {
+      "notes": "de799d02"
+    },
+    "cz-moneta-money-bank": {
+      "notes": "d347d4af",
+      "reward_details": "c96cc6f0"
+    },
+    "cz-mozilla-cz": {
+      "notes": "8a6d0319"
+    },
+    "cz-msmt": {
+      "notes": "825a14da"
+    },
+    "cz-mydreams": {
+      "notes": "d7def859"
+    },
+    "cz-nakluky": {
+      "notes": "d7def859"
+    },
+    "cz-narodni-technicka-knihovna": {
+      "notes": "a60e0b71"
+    },
+    "cz-navolnenoze": {
+      "notes": "98bd3ede"
+    },
+    "cz-nethost": {
+      "notes": "939d531d",
+      "reward_details": "7cb44478"
+    },
+    "cz-notino": {
+      "notes": "cdf846c5"
+    },
+    "cz-npi-mojeedu-national-pedagogical-institute-of-the-czech-republic": {
+      "notes": "fd6fbb0c"
+    },
+    "cz-nppodyji": {
+      "notes": "8a6d0319"
+    },
+    "cz-nukib": {
+      "notes": "28dc36ef",
+      "restriction": "813eb41e"
+    },
+    "cz-nuov": {
+      "notes": "8a6d0319"
+    },
+    "cz-o2-czech-republic-cert": {
+      "notes": "589e25a9"
+    },
+    "cz-onlineshop": {
+      "notes": "8a6d0319"
+    },
+    "cz-osa": {
+      "notes": "dd156717"
+    },
+    "cz-ostravska-univerzita": {
+      "notes": "dd156717"
+    },
+    "cz-paladix": {
+      "notes": "dd156717"
+    },
+    "cz-pamatkovykatalog": {
+      "notes": "8a6d0319"
+    },
+    "cz-patria": {
+      "notes": "dd156717"
+    },
+    "cz-phoca": {
+      "notes": "4e4baab3"
+    },
+    "cz-pilulka": {
+      "notes": "dd156717"
+    },
+    "cz-prague-stock-exchange": {
+      "notes": "dd156717"
+    },
+    "cz-profimodel": {
+      "notes": "dd156717"
+    },
+    "cz-raiffeisenbank": {
+      "notes": "c721310f",
+      "reward_details": "3e300f66",
+      "restriction": "099a0e44"
+    },
+    "cz-railsformers": {
+      "notes": "a64db9e3"
+    },
+    "cz-raynet": {
+      "notes": "dd156717"
+    },
+    "cz-recenzer": {
+      "notes": "dd156717"
+    },
+    "cz-redbit-simpleshop": {
+      "notes": "dd156717"
+    },
+    "cz-rlp-ans": {
+      "notes": "dd156717"
+    },
+    "cz-rohlik": {
+      "notes": "8a6d0319"
+    },
+    "cz-rosa-centrum": {
+      "notes": "82c12193"
+    },
+    "cz-sazka-promo": {
+      "notes": "7ec34d71"
+    },
+    "cz-seznam": {
+      "notes": "0b400331",
+      "reward_details": "d4405b89"
+    },
+    "cz-shoptet": {
+      "notes": "dd156717"
+    },
+    "cz-skip-pay": {
+      "notes": "dd156717"
+    },
+    "cz-slevomat": {
+      "notes": "8a6d0319"
+    },
+    "cz-spa": {
+      "notes": "1038e591"
+    },
+    "cz-spravazeleznic": {
+      "notes": "8a6d0319"
+    },
+    "cz-srovnejto": {
+      "notes": "6abdbc45"
+    },
+    "cz-statut-rn-m-sto-brno": {
+      "notes": "0f859cd8"
+    },
+    "cz-stormware": {
+      "notes": "5beb2c6b"
+    },
+    "cz-subreg": {
+      "notes": "96e5f6f5"
+    },
+    "cz-synot-interactive": {
+      "notes": "3e74038b"
+    },
+    "cz-t-mobile-czech-republic": {
+      "notes": "a4e89892"
+    },
+    "cz-techmania": {
+      "notes": "8a6d0319"
+    },
+    "cz-tipsport-bonus": {
+      "notes": "833c9c67"
+    },
+    "cz-toprecepty": {
+      "notes": "697c1a06"
+    },
+    "cz-turris": {
+      "notes": "3e2c6cf3"
+    },
+    "cz-ulekare": {
+      "notes": "e9e16c77"
+    },
+    "cz-umprum": {
+      "notes": "2609ccd4"
+    },
+    "cz-usetreno": {
+      "notes": "41f8383e"
+    },
+    "cz-v-clav-havel-airport-prague-leti-t-praha": {
+      "notes": "f0b58858"
+    },
+    "cz-vas-hosting": {
+      "notes": "80dee2f7"
+    },
+    "cz-vedos": {
+      "notes": "3080b420"
+    },
+    "cz-velke-mezirici": {
+      "notes": "8a6d0319"
+    },
+    "cz-vse": {
+      "notes": "e2a2f913"
+    },
+    "cz-vspj": {
+      "notes": "ab03bd78"
+    },
+    "cz-vyplnto": {
+      "notes": "8a6d0319"
+    },
+    "cz-web4u": {
+      "notes": "abd18503"
+    },
+    "cz-webareal": {
+      "notes": "c91a033b"
+    },
+    "cz-wikyhracky": {
+      "notes": "0509aacf"
+    },
+    "cz-xzone": {
+      "notes": "d1b59f17"
+    },
+    "cz-zdrojak": {
+      "notes": "050b28af"
+    },
+    "cz-zlataky": {
+      "notes": "f3fca637"
+    },
+    "cz-znamost": {
+      "notes": "25d899ee"
+    },
+    "cz-zoner-regzone": {
+      "notes": "5256210e"
+    }
+  }
+}

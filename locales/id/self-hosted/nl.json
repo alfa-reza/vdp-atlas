@@ -1,0 +1,2991 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "NL"
+  },
+  "entries": {
+    "nl-013-poppodium-tilburg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-1001hry": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt, dioperasikan Admeen B.V. Belanda; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-123inkt": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-abn-amro": {
+      "notes": "Bank Belanda dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "nl-achmea": {
+      "notes": "Grup asuransi Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "nl-aedes": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-afas-software": {
+      "notes": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-agroberichten-buitenland": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-ahold-delhaize": {
+      "notes": "Peritel bahan makanan asal Belanda-Belgia yang menerbitkan halaman keamanan dan kebijakan pengungkapan."
+    },
+    "nl-air-miles": {
+      "notes": "Program loyalitas Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "nl-aivd": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-ajax": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-algemene-rekenkamer": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-alkmaar": {
+      "notes": "halaman responsible disclosure resmi; safe harbor eksplisit; eksplisit tanpa reward uang; scope sangat ketat (hanya kerentanan baru berdampak substansial; CVE dikenal dan absennya DNSSEC/SPF/DKIM/DMARC ditolak); ack 5 hari, target respons/solusi 60 hari"
+    },
+    "nl-alliander": {
+      "notes": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-allianz": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-almere": {
+      "notes": "security.txt dibaca langsung di domain resmi; file menyebut almere.nl sebagai titik pelaporan pusat untuk kerentanan dan insiden pada situs web yang dikelola gemeente; hanya kontak, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file; kanal temuan pasif"
+    },
+    "nl-alzheimer-nederland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-amnesty-international": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-amsterdam": {
+      "notes": "Hall of Fame IBD; balasan pertama ≤5 hari kerja"
+    },
+    "nl-amsterdam-umc": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-amsterdam-university-of-applied-sciences-auas": {
+      "notes": "Terbuka untuk peneliti internasional. halaman CVD resmi: laporan via formulir Zerocopter; respons ≤5 hari; reward gift card; Hall of Fame 9 nama termasuk peneliti India & Nepal; kelayakan asing terbukti dalam praktik. Tanpa komitmen anti-tuntutan eksplisit (hanya kerahasiaan penanganan); konfirmasi syarat sebelum uji aktif"
+    },
+    "nl-antagonist": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-anthura": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-anwb": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-apeldoorn": {
+      "notes": "halaman CVD resmi menjanjikan tidak mengambil tindakan hukum bila semua syarat terpenuhi; token apresiasi diskresioner (\"dankjewel\") sampai maks €300, hanya untuk temuan serius yang belum diketahui; temuan risiko rendah/accepted-risk tidak dibayar; ack ≤1 hari kerja, asesmen pertama ≤3 hari kerja, target perbaikan ≤30 hari; tanpa pengakuan publik"
+    },
+    "nl-apptimate-academy": {
+      "notes": "Hall of Fame diskresioner (\"may acknowledge\"); kebijakan efektif 15 Nov 2026 (sangat baru); upaya ack 5 hari kerja; konfirmasi scope aset tertulis dulu"
+    },
+    "nl-arboportaal": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-architectenweb": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-arnhem": {
+      "notes": "Halaman CVD resmi De Connectie dibaca langsung; De Connectie adalah kemitraan ICT Arnhem, Renkum dan Rheden dan security.txt arnhem.nl menunjuk ke sana; safe harbor eksplisit; laporan ke cert@connectie.nl, unggah via Zivver ditawarkan; demonstrasi dibatasi pada yang diperlukan, directory listing disebut sebagai alternatif menyalin data"
+    },
+    "nl-artez": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-artis": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-asn-bank": {
+      "notes": "Bank ritel Belanda (bagian dari de Volksbank) dengan halaman pengungkapan kerentanan."
+    },
+    "nl-asr": {
+      "notes": "Saluran laporan keamanan pasif melalui kontak yang diterbitkan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-asterict": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-at5": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-atlas-leefomgeving": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-autoriteit-consument-en-markt": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-autoriteit-persoonsgegevens": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-avans-uas": {
+      "notes": "kebijakan responsible disclosure resmi (NL: https://www.avans.nl/over-avans/responsible-disclosure); menahan diri dari tindakan hukum untuk laporan yang patuh; penemu disebut atas permintaan; kontak ≤5 hari kerja; larangan berbagi info <3 bulan setelah laporan"
+    },
+    "nl-avrotros": {
+      "notes": "AVROTROS menerbitkan kebijakan responsible disclosure dalam bahasa Belanda yang mengundang laporan kelemahan ICT melalui email, menjanjikan tidak ada konsekuensi hukum untuk laporan yang sesuai aturan, dan imbalan yang disepakati dengan pelapor."
+    },
+    "nl-bdo-netherlands": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-belgie-vakantiehuis": {
+      "notes": "Kontak pelaporan security.txt di operator Belanda; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-belsimpel": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-berenschot": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif.",
+      "reward_details": "Imbalan untuk masalah keamanan yang belum diketahui; besarnya bergantung pada keparahan dan kualitas laporan."
+    },
+    "nl-beverwijk": {
+      "notes": "HoF dijanjikan untuk laporan valid, tampak kosong; ack 2 hari kerja"
+    },
+    "nl-bevolkingsonderzoek-nederland": {
+      "notes": "Saluran laporan kerentanan yang ditemukan; kebijakan secara eksplisit bukan undangan pemindaian aktif ekstensif. Voucer untuk temuan unik atau kritis."
+    },
+    "nl-bhic": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dengan kontak privasi; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-big-register": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-bigspark": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-bij12": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-bit": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-bitonic": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui security@bitonic.nl.",
+      "reward_details": "Imbalan diskresioner dibayar dalam Bitcoin hanya untuk pemilik akun terverifikasi.",
+      "restriction": "Beloning hanya untuk pemilik akun Bitonic terverifikasi; pelaporan terbuka."
+    },
+    "nl-bitsoffreedom": {
+      "notes": "Organisasi hak digital Belanda dengan halaman pengungkapan kerentanan terkoordinasi."
+    },
+    "nl-bol-com": {
+      "notes": "bol.com adalah pengecer e-commerce terkemuka Belanda dengan halaman pelaporan kerentanan."
+    },
+    "nl-booking-experts": {
+      "notes": "Trust center dan kontak security.txt operator yang melayani situs klien taman liburan. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-brabant-water": {
+      "notes": "tanpa pengakuan publik terjanji; ⚠️ penyalahgunaan dapat berujung laporan polisi; temuan pasif saja; pelaporan hanya via formulir; kontak ≤5 hari kerja"
+    },
+    "nl-brandweer-nederland": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-breda": {
+      "notes": "halaman resmi \"Kwetsbaarheid melden\"; safe harbor eksplisit (tidak ada langkah pidana bila syarat terpenuhi); respons 5 hari; tidak ada janji Hall of Fame/pengakuan di halaman"
+    },
+    "nl-buckaroo": {
+      "notes": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-bunq": {
+      "notes": "Bunq (HQ Belanda) adalah neobank digital Eropa yang beroperasi di beberapa negara; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "nl-business-gov-nl": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-cak": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-canon-europe": {
+      "notes": "Canon Europe adalah cabang Canon untuk EMEA yang beroperasi dari Amstelveen, Belanda, tempat kebijakan VDP ini diterbitkan."
+    },
+    "nl-casinonieuws": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-catharina-ziekenhuis": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-centric": {
+      "notes": "Target konfirmasi 3 hari. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    },
+    "nl-cert-wm": {
+      "notes": "kebijakan CVD resmi CERT sektor air Belanda: safe harbor eksplisit (tidak ada laporan polisi untuk laporan yang patuh aturan); ack ≤3 hari kerja, respons substantif ≤30 hari kerja; Hall of Fame berperingkat sektor air (21 waterschappen) di https://www.cert-wm.nl/coordinated-vulnerability-disclosure-cvd-hall-of-fame; reward bertingkat (terima kasih → gift), uang hanya untuk kerentanan besar berdampak seluruh domain"
+    },
+    "nl-cito": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif.",
+      "reward_details": "Imbalan untuk masalah yang belum diketahui; pada prinsipnya tanpa kompensasi finansial."
+    },
+    "nl-ciz": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-cjib": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-closure": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui security@closure.nl.",
+      "reward_details": "Imbalan uang dapat ditawarkan, kisaran umum 30 sampai 300 euro menurut keparahan."
+    },
+    "nl-clubcollect": {
+      "notes": "ClubCollect adalah platform manajemen klub dan pembayaran yang berbasis di Amsterdam, Belanda."
+    },
+    "nl-coa": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-college-ter-beoordeling-van-geneesmiddelen": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-college-voor-de-rechten-van-de-mens": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-commercive": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-conclusion": {
+      "notes": "Konsultan TI Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "nl-coolblue": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-corendon": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-coret-genealogy": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "nl-creds": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif.",
+      "reward_details": "Imbalan minimum berupa voucer hadiah 50 euro untuk masalah keamanan yang belum diketahui."
+    },
+    "nl-cybermarqt": {
+      "notes": "Marketplace keamanan siber asal Belanda dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "nl-cz": {
+      "notes": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-d-reizen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-d66": {
+      "notes": "Partai politik Belanda D66 menerbitkan kebijakan responsible disclosure dalam bahasa Belanda, menerima laporan di digitaal@d66.nl, menjanjikan tidak ada langkah hukum jika aturan diikuti, dan menawarkan imbalan minimal voucher EUR 25 untuk isu yang belum diketahui."
+    },
+    "nl-dagjeweg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-das": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-datarotonde": {
+      "notes": "Saluran laporan keamanan pasif melalui kontak yang diterbitkan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-dds": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-de-correspondent": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-de-fryske-marren": {
+      "notes": "halaman responsible disclosure resmi; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 7 hari"
+    },
+    "nl-de-hypotheker": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-de-online-drogist": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui rdp@deonlinedrogist.nl."
+    },
+    "nl-de-rechtspraak": {
+      "notes": "Halaman responsible disclosure peradilan Belanda mengarahkan laporan ke formulir CVD NCSC-NL, menjanjikan konfirmasi dalam satu hari kerja, dan menawarkan hadiah kecil, bukan bounty uang tunai, untuk laporan yang membantu."
+    },
+    "nl-decos": {
+      "notes": "Decos adalah perusahaan perangkat lunak Belanda yang halaman keamanannya menjelaskan cara melaporkan kerentanan."
+    },
+    "nl-deltares": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-denederlandschebank": {
+      "notes": "Bank sentral Belanda dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "nl-diabetes-fonds": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-dienst-justitiele-inrichtingen": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-digid": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-digital-trust-center": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-digitale-overheid": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-digitoegankelijk": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-doornroosje": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-dovendi": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakannya mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif.",
+      "reward_details": "Bergantung pada kontribusinya, kue dan izin untuk referensi online."
+    },
+    "nl-drenthe-province": {
+      "notes": "Kanal pelaporan pasif: provinsi meminta pelapor tidak mencari lebih jauh pada kecurigaan sekecil apa pun (\"bij het geringste vermoeden niet verder te zoeken\") dan melaporkan temuan insidental lewat formulir kontak umum atau secara anonim via NCSC. Kalimat hukumnya cacat sebagaimana diterbitkan (menyatakan konsekuensi hukum pada prinsipnya akan melekat pada laporan), sehingga tidak ada safe harbor yang dicatat; jangan melakukan pengujian. Tanda terima kasih yang layak dapat diberikan."
+    },
+    "nl-dsw-zorgverzekeraar": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-easyhosting": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-easytoys": {
+      "notes": "Security.txt mengundang laporan temuan masalah ke kontak grup EQOM. Hanya kanal pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-eerste-kamer-der-staten-generaal": {
+      "notes": "Kebijakan CVD Senat Belanda dalam bahasa Belanda menerima laporan di security@eerstekamer.nl, secara tegas tidak mengundang pemindaian aktif, dan menyatakan imbalan diskresioner dapat diberikan tanpa hak yang dijamin."
+    },
+    "nl-eherkenning": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-emmen": {
+      "notes": "halaman CVD resmi; safe harbor eksplisit; penyebutan nama atas persetujuan (tanpa janji Hall of Fame); ack 1 hari, penilaian 3 hari"
+    },
+    "nl-encyclo": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-eneco-group": {
+      "notes": "Eneco, perusahaan energi asal Belanda, menerbitkan kebijakan pengungkapan kerentanan di domainnya sendiri. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "nl-enexis-netbeheer": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt dan formulir laporan resmi; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-enschede": {
+      "notes": "halaman responsible disclosure resmi; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 3 hari"
+    },
+    "nl-eo": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-epe": {
+      "notes": "eksplisit tanpa beloning + jaminan HoF IBD untuk laporan valid; ack 1 hari kerja"
+    },
+    "nl-erasmus-university-rotterdam": {
+      "notes": "Halaman responsible disclosure resmi: safe harbor eksplisit tertulis di kebijakan; imbalan hadiah; penyebutan kontributor; penilaian ≤3 hari."
+    },
+    "nl-erdee-media-groep": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-fd-mediagroep": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-filmfestival-rotterdam": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-firda": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-fixpart": {
+      "notes": "Kontak pelaporan security.txt untuk grup FixPart Belanda; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-fl-media": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-fletcher-hotels": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-flevoland-province": {
+      "notes": "halaman resmi \"Zwakke plek informatiesystemen\" dengan formulir di halaman; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 5 hari"
+    },
+    "nl-follow-the-money": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-fontys": {
+      "notes": "Wall of Fame sejak 2018; balasan ≤5 hari kerja"
+    },
+    "nl-forcyd": {
+      "notes": "Forcyd adalah konsultan teknologi hukum dan forensik siber yang berbasis di Amsterdam dengan halaman pengungkapan kerentanan."
+    },
+    "nl-fox-it": {
+      "notes": "Fox-IT adalah perusahaan keamanan siber Belanda dengan kebijakan pengungkapan kerentanan."
+    },
+    "nl-frysl-n-province": {
+      "notes": "bagian CVD tertanam di halaman resmi \"Over deze site\"; safe harbor eksplisit (tidak ada konsekuensi hukum bila syarat terpenuhi); nama disebut atas persetujuan; ack 1 hari, penilaian 3 hari; security.txt provinsi dilaporkan kedaluwarsa"
+    },
+    "nl-gamma": {
+      "notes": "Halaman pengungkapan yang bertanggung jawab peritel perbaikan rumah Belanda Gamma."
+    },
+    "nl-garantibank-international": {
+      "notes": "GarantiBank International N.V., yang beroperasi sebagai Garanti BBVA International, adalah bank yang berkantor pusat di Amsterdam, Belanda."
+    },
+    "nl-gasunie": {
+      "notes": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-gelderland-province": {
+      "notes": "halaman resmi \"Informatiebeveiliging\" dengan bagian Responsible Disclosure (Inggris: https://www.gelderland.nl/en/informatiebeveiliging); buka bagian lipat Responsible Disclosure di browser untuk membaca prosedur pelaporan dan mengonfirmasi redaksi safe harbor sebelum uji aktif"
+    },
+    "nl-geldersch-landschap-kasteelen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-gemeente-alphen-aan-den-rijn-kwetsbaarheid": {
+      "notes": "Coordinated Responsible disclosure. Sertakan deskripsi, langkah reproduksi dan alamat IP atau URL. Respons dalam 3 hari kerja.",
+      "reward_details": "Imbalan mulai dari ucapan terima kasih hingga sejumlah uang dapat diberikan, tergantung tingkat keparahan."
+    },
+    "nl-gemeente-amersfoort-responsible-disclosure": {
+      "notes": "Bagian responsible disclosure di situs kota. Pemerintah kota menjanjikan respons dalam 3 hari dan penanganan rahasia atas laporan yang dikirim ke servicedesk@amersfoort.nl."
+    },
+    "nl-gemeente-amstelveen-cvd": {
+      "notes": "Laporan dikirim melalui sistem email aman Zivver. Konfirmasi dalam 2 hari kerja, penilaian dalam 3 hari kerja.",
+      "reward_details": "Imbalan dapat diberikan tergantung tingkat keparahan masalah yang belum diketahui dan kualitas laporan."
+    },
+    "nl-gemeente-delft": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-gemeente-den-haag": {
+      "notes": "\"onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden.\" Hadiah per laporan, berdasarkan keparahan dan kualitas. Laporan anonim diterima (tetapi tidak mungkin dihubungi). Penanganan rahasia; nama samaran diperbolehkan."
+    },
+    "nl-gemeente-deventer-responsible-disclosure": {
+      "notes": "Laporkan temuan ke ciso@dowr.nl. Malware, brute force, social engineering, DDoS dan modifikasi data dilarang. Laporan dibagikan ke IBD.",
+      "reward_details": "Imbalan diskresioner diberikan tergantung tingkat keparahan masalah dan kualitas laporan."
+    },
+    "nl-gemeente-dordrecht-cvd": {
+      "notes": "Perjanjian Coordinated Vulnerability Disclosure. Pemerintah kota menargetkan perbaikan dalam 90 hari.",
+      "reward_details": "Imbalan dapat diberikan tergantung tingkat keparahan masalah dan kualitas laporan, hanya untuk masalah keamanan serius yang belum diketahui."
+    },
+    "nl-gemeente-ede": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "nl-gemeente-eindhoven": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-gemeente-gouda-responsible-disclosure": {
+      "notes": "Laporkan celah atau kebocoran data ke gemeente@gouda.nl. CISO merespons dalam 3 hari kerja. Laporan dibagikan ke IBD."
+    },
+    "nl-gemeente-haarlemmermeer": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-gemeente-heerlen-cvd": {
+      "notes": "Kirim temuan ke informatiebeveiliging@heerlen.nl, terenkripsi via Cryptshare jika memungkinkan. Pemerintah kota menargetkan perbaikan dalam 30 hari."
+    },
+    "nl-gemeente-helmond": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-gemeente-hengelo": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "nl-gemeente-hilversum-securitytxt": {
+      "notes": "security.txt bertanda tangan PGP. Laporan juga dapat dikirim ke incident@IBDgemeenten.nl, layanan insiden bersama pemerintah kota."
+    },
+    "nl-gemeente-leeuwarden-responsible-disclosure": {
+      "notes": "Kirim temuan ke wittehoed@leeuwarden.nl, sebaiknya melalui tautan transfer file aman. Pemerintah kota menargetkan penyelesaian dalam 90 hari."
+    },
+    "nl-gemeente-raalte": {
+      "notes": "Formulir kontak / CISO. \"Als dank voor je hulp kun je van ons een passende beloning krijgen\" tergantung keparahan dan kualitas; pajak/biaya menjadi tanggungan penerima. Anonimitas dimungkinkan. Ketentuan responsible disclosure standar; tidak ada kalimat tegas tanpa tindakan hukum yang diambil."
+    },
+    "nl-gemeente-s-hertogenbosch": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-gemeente-schiedam": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif.",
+      "reward_details": "Kemungkinan tanda terima kasih untuk laporan valid; tanpa imbalan finansial standar."
+    },
+    "nl-gemeente-sittard-geleen-responsible-disclosure": {
+      "notes": "Laporan dikirim melalui formulir kerentanan pemerintah kota. Respons dalam 5 hari kerja."
+    },
+    "nl-gemeente-sluis": {
+      "notes": "Hadiah bervariasi dari cendera mata hingga voucher tergantung keparahan dan kualitas laporan; harus masalah serius yang belum diketahui. Ketentuan mewajibkan publikasi terkoordinasi dan tanpa penyalahgunaan data. Tidak ada kalimat tegas tanpa tindakan hukum dalam teks yang diambil."
+    },
+    "nl-gemeente-waalwijk": {
+      "notes": "Hadiah berupa \"een typisch Waalwijks presentje\"; tanpa kompensasi finansial. Hanya pelapor pertama. Tidak ada kalimat tegas tanpa tindakan hukum dalam teks yang diambil; berlaku ketentuan responsible disclosure standar."
+    },
+    "nl-gemeente-wageningen": {
+      "notes": "\"Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen.\" Kemungkinan hadiah tergantung keparahan. Social engineering hanya bila benar-benar diperlukan untuk membuktikan."
+    },
+    "nl-gemeente-zoetermeer": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-gezondheidsraad": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-gomibo-mobielwerkt-bv": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "nl-government-of-netherlands": {
+      "notes": "Halaman pengungkapan yang bertanggung jawab pemerintah Belanda di government.nl. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "nl-groningen-city": {
+      "notes": "dokumen kebijakan responsible disclosure resmi; safe harbor eksplisit; ack 1 hari, penilaian 3 hari; catatan halaman disclaimer gemeente menunjuk formulir kontak; email dokumen kebijakan adalah kanal utama"
+    },
+    "nl-groningen-province": {
+      "notes": "halaman responsible disclosure resmi provinsi (versi Inggris tertaut); safe harbor eksplisit; ack 1 hari, penilaian 3 hari"
+    },
+    "nl-groningen-seaports": {
+      "notes": "Hanya paragraf singkat responsible disclosure; tanpa detail kebijakan, SLA, atau teks safe harbor. Kanal pasif."
+    },
+    "nl-guardian360": {
+      "notes": "Perusahaan keamanan siber asal Belanda dengan halaman pengungkapan kerentanan terkoordinasi."
+    },
+    "nl-hadrian": {
+      "notes": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-han-uas": {
+      "notes": "Halaman responsible disclosure resmi; safe harbor eksplisit tertulis di kebijakan; reward diskresioner berdasarkan keparahan/risiko/kualitas; penemu disebut atas permintaan; respons 5 hari kerja; scan otomatis bukan undangan; konfirmasi redaksi persis langsung di browser."
+    },
+    "nl-hanze-university-groningen": {
+      "notes": "Hanze CSIRT menerbitkan security.txt bertanda tangan dan kebijakan CVD berbahasa Belanda/Inggris. Kebijakan menyatakan universitas tidak akan menempuh langkah hukum bila syaratnya dipenuhi, namun kejaksaan tetap dapat memutuskan menuntut. Kebijakan juga menegaskan ini bukan ajakan memindai jaringan secara aktif."
+    },
+    "nl-hcc": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-het-koninklijk-huis": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-het-waterschapshuis": {
+      "notes": "Organisasi ICT koordinasi untuk 21 dewan air Belanda. Hadiah: \"Een gepast gebaar (cadeaubon), afhankelijk van de volledigheid van de melding en de omvang van de kwetsbaarheid.\" Periode pengungkapan 60 hari. Tanpa hall of fame; anonimitas ditawarkan. Tidak ada janji tegas tanpa tindakan hukum yang diambil."
+    },
+    "nl-hiltermann-lease": {
+      "notes": "Perusahaan leasing Belanda Hiltermann Lease (xpos.nl). Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    },
+    "nl-hoasted": {
+      "notes": "Hoasted adalah penyedia hosting web Belanda di Amsterdam dengan kebijakan pengungkapan kerentanan khusus. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    },
+    "nl-hogeschool-rotterdam": {
+      "notes": "Halaman keamanan resmi: safe harbor eksplisit tertulis di kebijakan; reward diskresioner per kasus (staf & mahasiswa HR dikecualikan dari reward); penemu disebut atas permintaan; respons ≤5 hari kerja."
+    },
+    "nl-holland-controls": {
+      "notes": "Holland-Controls adalah spesialis sistem kontrol turbin gas yang berbasis di Hengelo, Belanda, dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "nl-hoogheemraadschap-van-rijnland": {
+      "notes": "Titik pelaporan kerentanan: \"Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding.\" Tidak ada aturan pengujian atau janji tanpa tindakan hukum yang diambil; anggap sebagai saluran pelaporan."
+    },
+    "nl-hoorn": {
+      "notes": "Terbuka untuk peneliti internasional. halaman responsible disclosure resmi; safe harbor eksplisit; HoF ramai (±25 nama); membuktikan kelayakan asing, bukan target sepi; respons 3 hari"
+    },
+    "nl-hostfact": {
+      "notes": "Halaman pengungkapan yang bertanggung jawab vendor perangkat lunak hosting Belanda HostFact. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "nl-hosting2go": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-htm": {
+      "notes": "Daftar Hall of Fame pengungkapan bertanggung jawab untuk operator angkutan umum HTM."
+    },
+    "nl-huurcommissie": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-hyva": {
+      "notes": "Email keamanan diterbitkan di security.txt; halaman tertaut adalah pernyataan privasi, bukan kebijakan disclosure. Hanya kanal pelaporan. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "nl-hz-university-of-applied-sciences": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ics": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-iculture": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ideal": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-idfa": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ihc": {
+      "notes": "IHC adalah perusahaan induk investasi di Abu Dhabi dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    },
+    "nl-iknl": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-ilionx": {
+      "notes": "Target konfirmasi 3 hari. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    },
+    "nl-ind": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-independer": {
+      "notes": "Halaman pengungkapan yang bertanggung jawab situs perbandingan asuransi Belanda Independer. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "nl-informatiebeveiliging": {
+      "notes": "Kebijakan responsible disclosure (Belanda); pengakuan opsional bagi pelapor."
+    },
+    "nl-informatiepunt-leefomgeving": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-ing": {
+      "notes": "Bank multinasional Belanda dengan halaman keamanan dan pengungkapan kerentanan."
+    },
+    "nl-inholland-uas": {
+      "notes": "halaman responsible disclosure resmi (NL: https://www.inholland.nl/responsible-disclosure/); Wall of Fame (±31 nama); reward token diskresioner; respons 5 hari kerja; konfirmasi redaksi safe harbor langsung di browser"
+    },
+    "nl-inschrijven": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-inspectie-gezondheidszorg-en-jeugd": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-inspectie-leefomgeving-en-transport": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-inspectie-van-het-onderwijs": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-instituut-nederlandse-taal": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-internet-standards-platform-internet-nl": {
+      "notes": "Halaman Pengungkapan Kerentanan Terkoordinasi Internet.nl menerima laporan lewat email ke question@internet.nl atau GitHub security advisory, menjanjikan tidak ada tuntutan hukum untuk penemuan tidak sengaja beriktikad baik, dan menawarkan kaos serta kredit nama."
+    },
+    "nl-internetconsultatie": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-intratuin": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ivn": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-jaarbeurs": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-jeito": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-jeroen-bosch-ziekenhuis": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui cvd@z-cert.nl."
+    },
+    "nl-jeugdfonds-sport-cultuur": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-jouwweb": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-justis": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-kaartje2go": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-kabk": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-kadaster": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-kamer-van-koophandel": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-kanker-nl": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-kansspelautoriteit": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-kb-nationale-bibliotheek": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-keeping-nl": {
+      "notes": "Perusahaan Belanda Keeping (305.nl) dengan bagian keamanan dalam ketentuannya."
+    },
+    "nl-kennisnet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-kersten-hulpmiddelen": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, security_txt."
+    },
+    "nl-kiesraad": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-kiwa": {
+      "notes": "Kiwa adalah perusahaan pengujian dan sertifikasi asal Belanda yang menerbitkan kebijakan pengungkapan kerentanan."
+    },
+    "nl-knab": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui security@knab.nl.",
+      "reward_details": "Imbalan non-uang diskresioner yang diputuskan per kasus."
+    },
+    "nl-knb-nl": {
+      "notes": "Halaman pengungkapan yang bertanggung jawab organisasi Belanda KNB."
+    },
+    "nl-kngf-geleidehonden": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-knmp": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-knrm": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-koninklijk-conservatorium-den-haag": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-koninklijk-paleis-amsterdam": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-kpn": {
+      "notes": "Penyedia telekomunikasi Belanda dengan halaman khusus untuk melaporkan kerentanan keamanan."
+    },
+    "nl-kro-ncrv": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui form, security_txt."
+    },
+    "nl-landelijk-register-kinderopvang": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-leiden": {
+      "notes": "halaman responsible disclosure resmi; safe harbor eksplisit; reward dari sekadar \"dankjewel\" sampai nominal uang yang ditentukan kemudian, untuk masalah serius yang belum diketahui; berpotensi berbayar; ack 1 hari, penilaian 3 hari; formulir dilaporkan sedang gangguan saat crawl"
+    },
+    "nl-leiden-university": {
+      "notes": "Halaman staf resmi \"Report vulnerabilities in the systems\" dengan kebijakan yang dapat diunduh (PDF EN: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); safe harbor bersyarat tertulis di kebijakan; penemu bisa disebut di pemberitaan; respons 5 hari; security.txt leidenuniv.nl dilaporkan kedaluwarsa; halaman staf dan PDF kebijakan tetap hidup."
+    },
+    "nl-lets-serve": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya.",
+      "reward_details": "Kadang tanda terima kasih kecil; tidak ada hak atas imbalan."
+    },
+    "nl-limburg-province": {
+      "notes": "kebijakan responsible disclosure resmi provinsi (PDF; halaman induk https://www.limburg.nl/algemeen/informatieveiligheid/); safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 5 hari"
+    },
+    "nl-linqhost": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "nl-logius": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-loket-gezond-leven": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-longfonds": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-lumc": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-lumero": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-maas-schilderwerken": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-maasdriel": {
+      "notes": "halaman CVD resmi (versi Inggris tersedia); safe harbor eksplisit; laporan valid dinominasikan ke Hall of Fame IBD; reward diskresioner; ack 1 hari kerja; tanpa daftar penemu publik"
+    },
+    "nl-maastricht": {
+      "notes": "Kebijakan CVD resmi dibaca langsung; bagian safe harbor eksplisit; scope mencakup semua aset digital yang dimiliki, dioperasikan atau dikelola gemeente; laporan ke cvd@cert-gm.net dengan PGP diutamakan; tanda terima dalam 5 hari kerja; jendela disclosure 90 hari; bug bounty tidak didukung"
+    },
+    "nl-maastricht-umc": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-maastricht-university": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-managementboek": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-mediawijzer-net": {
+      "notes": "Mediawijzer.net adalah organisasi literasi media Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk situs Media Ukkie Dagen."
+    },
+    "nl-meld-misdaad-anoniem": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-menzis": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-mijndomein": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui securitybugs@mdmail.nl."
+    },
+    "nl-mijnwebwinkel": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ministerie-van-defensie": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-mmc": {
+      "notes": "Hall of Fame (1 nama pada 2026; pseudonim boleh); respons dalam 2 minggu; ⚠️ data rumah sakit/pasien; password zip terenkripsi via telepon Belanda; usulkan alternatif PGP di email pertama"
+    },
+    "nl-moerdijk": {
+      "notes": "halaman responsible disclosure resmi (di subdomain werkenbij); safe harbor eksplisit; Hall of Fame atas permintaan; reward diskresioner; respons 5 hari; scope ketat (daftar in/out-of-scope panjang, scan otomatis tanpa konsultasi dilarang, publikasi tidak boleh <30 hari setelah perbaikan tanpa izin tertulis)"
+    },
+    "nl-movisie": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-myclusters": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
+    },
+    "nl-nationaal-archief": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-nationale-ombudsman": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-naturalis": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "nl-natuurmonumenten": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nautadutilh": {
+      "notes": "NautaDutilh adalah firma hukum Belanda yang menerbitkan kebijakan pengungkapan kerentanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    },
+    "nl-nctv": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-nedap": {
+      "notes": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-nederlands-dagblad": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nederlands-jeugdinstituut": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-nederlandse-arbeidsinspectie": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-nederlandse-omroep-stichting-nos": {
+      "notes": "Kebijakan coordinated disclosure NOS mencakup web app/API *.nos.nl dan aplikasi selulernya, memberikan kekebalan hukum bagi peneliti beritikad baik, dan menawarkan kaus kolektor alih-alih uang tunai."
+    },
+    "nl-nederlandse-zorgautoriteit": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-nederlandwereldwijd": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-netherlands-and-you": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-netherlands-cancer-institute": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif.",
+      "reward_details": "Dalam kasus luar biasa imbalan dapat diberikan bergantung pada sifat laporan."
+    },
+    "nl-netherlands-dutch-tax-fiod-toeslagen-cvd": {
+      "notes": "HoF; laporan terbaik bisa menerima surat atau Trofi Pajak"
+    },
+    "nl-netherlands-ncsc-nl-cvd": {
+      "notes": "Wall of Fame tahunan; kaos s.d. gift certificate untuk temuan serius; kemungkinan CVE"
+    },
+    "nl-netherlands-space-agency": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-new-scientist-nederland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nh-nieuws": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nierstichting": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nijmegen": {
+      "notes": "Halaman responsible disclosure resmi dibaca langsung; safe harbor eksplisit; laporan via formulir dengan enkripsi PGP, laporan anonim dimungkinkan; respons dalam 3 hari dengan penilaian dan perkiraan tanggal solusi; wall of fame di halaman mencantumkan penemu dari 2016 hingga 2026; tidak ada reward uang yang dinyatakan"
+    },
+    "nl-nipv": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya.",
+      "reward_details": "Imbalan non-uang berdasarkan keparahan, dampak, dan kualitas laporan; tidak pernah dalam bentuk uang."
+    },
+    "nl-nivel": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang riset beritikad baik sesuai aturannya; laporkan melalui security@nivel.nl."
+    },
+    "nl-nl-times": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nlnet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nlnet-labs": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-nluug": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nn-group": {
+      "notes": "Pengiriman responsible disclosure dijeda sejak 2026-11-09, kecuali kerentanan kritis. Periksa halaman resmi untuk status terkini."
+    },
+    "nl-noord-brabant-province": {
+      "notes": "halaman responsible disclosure resmi provinsi; safe harbor eksplisit; penemu bisa disebut; ack 2 hari, respons 5 hari, perbaikan ≤90 hari"
+    },
+    "nl-noord-holland-province": {
+      "notes": "nama penemu atas kesepakatan; tercepat: ack ≤1 hari, penilaian ≤3 hari, perbaikan ≤90 hari"
+    },
+    "nl-npo": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ns-nederlandse-spoorwegen": {
+      "notes": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-ntr": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ntvg": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "nl-nuffic": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nvb": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-nvwa": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-nwb-bank": {
+      "notes": "NWB Bank adalah bank grosir Belanda dengan halaman pengungkapan kerentanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    },
+    "nl-nwo": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-nxp": {
+      "notes": "NXP adalah perusahaan semikonduktor yang berbasis di Belanda dengan halaman pelaporan kerentanan PSIRT."
+    },
+    "nl-nyenrode-business-universiteit": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-odido": {
+      "notes": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-officiele-bekendmakingen": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-omgevingsdienst-zuidoost-brabant": {
+      "notes": "dokumen CVD resmi (PDF) dinas lingkungan regional; safe harbor eksplisit; nama disebut atas persetujuan; ack 3 hari, penilaian 5 hari, target perbaikan ≤30 hari"
+    },
+    "nl-omroep-brabant": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-omroep-gelderland": {
+      "notes": "menunggu verifikasi URL kebijakan pengungkapan bertanggung jawab resmi"
+    },
+    "nl-omroep-max": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya."
+    },
+    "nl-on2it": {
+      "notes": "Perusahaan keamanan siber Belanda ON2IT menerbitkan kebijakan pengungkapan bertanggung jawab ini tanpa hadiah."
+    },
+    "nl-onderzoeksraad-voor-veiligheid": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-online-casino-ground": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-onvz": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, security_txt."
+    },
+    "nl-openbaar-ministerie": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-oranje-fonds": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ov-chipkaart-translink": {
+      "notes": "Hall of Fame (23 nama); respons awal ≤2 hari kerja; token \"appropriate reward\" diskresioner untuk pelapor pertama (tanpa tabel payout; perlakukan tanpa bayaran + token); peralatan stasiun/kendaraan di luar scope"
+    },
+    "nl-overbetuwe": {
+      "notes": "halaman responsible disclosure resmi; safe harbor eksplisit; reward berupa hadiah khas Overbetuwe (\"presentje\"); tidak ada janji penyebutan nama/Hall of Fame; respons 5 hari"
+    },
+    "nl-overheid-nl": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-overijssel-province": {
+      "notes": "halaman resmi \"Informatiebeveiliging\" (security.txt kanonis: https://overijssel.nl/.well-known/security.txt); buka bagian CVD di browser untuk membaca detail lengkap dan mengonfirmasi redaksi safe harbor sebelum uji aktif"
+    },
+    "nl-partij-voor-de-dieren": {
+      "notes": "Kebijakan coordinated vulnerability disclosure menetapkan aturan penelitian dan pelaporan dengan itikad baik; laporkan melalui saluran resmi."
+    },
+    "nl-patientenfederatie-nederland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-pay": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya.",
+      "reward_details": "Imbalan berdasarkan risiko dan dampak, dari kaus sampai imbalan uang."
+    },
+    "nl-pdok": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-petities": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-pggm": {
+      "notes": "Halaman responsible disclosure milik PGGM mengarahkan laporan kerentanan ICT lewat tautan portal Zerocopter-nya, berjanji tidak menuntut peneliti yang patuh, dan tidak menyebut reward."
+    },
+    "nl-philips": {
+      "notes": "Philips adalah perusahaan teknologi kesehatan multinasional Belanda dengan halaman pengungkapan terkoordinasi; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "nl-pianoo": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-picnic": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-pixelbar": {
+      "notes": "Pixelbar adalah komunitas hackerspace Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "nl-ploi": {
+      "notes": "Ploi adalah alat manajemen server yang security.txt-nya mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-politie": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-pon-cat": {
+      "notes": "Pon Cat adalah dealer peralatan Caterpillar di Belanda yang menerbitkan kebijakan pengungkapan bertanggung jawab."
+    },
+    "nl-pon-holdings": {
+      "notes": "Pon Holdings adalah perusahaan multinasional Belanda yang anak perusahaannya, A-T Controls, mengelola halaman pengungkapan bertanggung jawab ini."
+    },
+    "nl-port-of-amsterdam": {
+      "notes": "penyebutan penemu dalam info publik; respons ≤5 hari kerja; daftar out-of-scope rinci; output scanner tanpa PoC ditolak"
+    },
+    "nl-port-of-rotterdam-authority": {
+      "notes": "penyebutan penemu dalam info publik + bagian HoF (tampak kosong; cek visual); respons ≤5 hari kerja; konfirmasi kanal laporan langsung di halaman resmi; infrastruktur kritis; web publik saja"
+    },
+    "nl-portbase": {
+      "notes": "penyebutan penemu dalam pemberitaan bila diinginkan; kebijakan efektif 14 Agu 2026 (sangat baru, sepi); ack ≤3 hari kerja; platform komunitas pelabuhan Rotterdam-Amsterdam"
+    },
+    "nl-postnl": {
+      "notes": "Halaman responsible disclosure PostNL menjanjikan tidak ada tindakan hukum bagi laporan yang mematuhi aturan, penyebutan di hall of fame dan goodies untuk temuan risiko sedang/tinggi, dengan laporan dinilai melalui Zerocopter."
+    },
+    "nl-primera": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-prorail": {
+      "notes": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-psv": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-pwn": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-raad-van-state": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-rabobank": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "nl-radboud-university": {
+      "notes": "nama penemu di info publik; kontak CERT dulu sebelum scanning aktif"
+    },
+    "nl-radboudumc": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif.",
+      "reward_details": "Imbalan dapat diberikan per kasus; bentuk dan jumlahnya tidak ditetapkan di awal."
+    },
+    "nl-rdw": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, security_txt."
+    },
+    "nl-regelhulp": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-regiogroei": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-rendement-uitgeverij": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ret": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-rid-utrecht": {
+      "notes": "halaman responsible disclosure resmi; safe harbor eksplisit; reward yang pantas untuk setiap laporan masalah yang belum diketahui; nama disebut atas persetujuan; satu pintu untuk banyak gemeente regio Utrecht; ack 1 hari, penilaian 3 hari"
+    },
+    "nl-rijksdienst-voor-het-cultureel-erfgoed": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-rijksinspectie-digitale-infrastructuur": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-rijksoverheid": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-rijksvaccinatieprogramma": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-rijksvastgoedbedrijf": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-rijkswaterstaat": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-rivm": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-robeco": {
+      "notes": "Manajer aset yang berbasis di Belanda dengan halaman pengungkapan bertanggung jawab. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "nl-roc-midden-nederland": {
+      "notes": "kredit penemu + HoF; balasan ≤3 hari; reward diskresioner mungkin"
+    },
+    "nl-roc-van-amsterdam": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-rotterdam": {
+      "notes": "nama penemu dalam pemberitaan bila diinginkan; anonim bisa"
+    },
+    "nl-rotterdam-university-of-applied-sciences": {
+      "notes": "Kanal pelaporan CERT; pemindaian tidak diundang dan imbalan mungkin ditawarkan secara diskresioner."
+    },
+    "nl-royal-schiphol-group": {
+      "notes": "Kanal pelaporan pasif: Schiphol menerima laporan celah yang ditemukan lewat email tetapi tidak menawarkan safe harbor; halamannya memperingatkan bahwa meneliti sistemnya dapat melanggar hukum Belanda atau internasional dan meminta pelapor tidak mengambil tindakan lebih lanjut untuk membuktikan masalah. Jangan melakukan pengujian."
+    },
+    "nl-rtv-oost": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-ruimtelijkeplannen-nl": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-rvo": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-s-dwest-frysl-n": {
+      "notes": "HoF resmi masih kosong; ack 1 hari kerja, penilaian 3 hari"
+    },
+    "nl-s-heeren-loo": {
+      "notes": "Saluran laporan pasif melalui CERT sektor kesehatan yang disebut di security.txt; tidak ada izin pengujian yang dinyatakan dalam bukti."
+    },
+    "nl-sansec": {
+      "notes": "Sansec adalah firma keamanan eCommerce di Belanda; bug bounty-nya tutup dan laporan dikirim ke kontak support. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-saxion": {
+      "notes": "HoF (4 nama); respons 5 hari; konfirmasi email kontak di halaman resmi"
+    },
+    "nl-sbb": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya.",
+      "reward_details": "Imbalan untuk masalah keamanan yang belum diketahui, minimum voucer hadiah 50 euro."
+    },
+    "nl-sc-heerenveen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-schuberg-philis": {
+      "notes": "Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi."
+    },
+    "nl-secudoc": {
+      "notes": "Perusahaan Belanda yang policy keamanannya menyambut pengujian keamanan yang bertanggung jawab dalam scope terbatas pada secudoc.nl, www.secudoc.nl, dan secudoc.app; etalase Belgia secudoc.be tidak termasuk scope."
+    },
+    "nl-secura": {
+      "notes": "Perusahaan keamanan siber Belanda yang berkantor pusat di Eindhoven dengan kebijakan pengungkapan kerentanan."
+    },
+    "nl-sgp": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-sidn": {
+      "notes": "SIDN, pengelola registry .nl, meminta laporan kerentanan ke cvd@sidn.nl dengan konfirmasi penerimaan dalam satu hari kerja, mencantumkan isu di luar ruang lingkup, menerbitkan security.txt, dan hanya menyebut nama penemu atas persetujuan mereka."
+    },
+    "nl-signify": {
+      "notes": "Perusahaan pencahayaan Belanda yang berkantor pusat di Belanda dengan halaman keamanan produk."
+    },
+    "nl-sitearchief": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-skg-collect": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-slachtofferhulp-nederland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-slimster": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-slo": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-sociaal-en-cultureel-planbureau": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-solcon": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-solvari": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-solvinity": {
+      "notes": "Coordinated vulnerability disclosure; hanya ucapan terima kasih, tanpa bounty. PGP tersedia."
+    },
+    "nl-somi": {
+      "notes": "Kebijakan coordinated vulnerability disclosure menetapkan aturan penelitian dan pelaporan dengan itikad baik; laporkan melalui saluran resmi."
+    },
+    "nl-spar-nederland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-sqills": {
+      "notes": "Vendor perangkat lunak perkeretaapian asal Belanda dengan kebijakan pengungkapan bertanggung jawab."
+    },
+    "nl-sron": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-staatsbosbeheer": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-statistics-netherlands-cbs": {
+      "notes": "Statistics Netherlands menerbitkan kebijakan CVD yang mengikuti aturan pemerintah pusat Belanda, dengan laporan ke cert@cbs.nl, target penyelesaian 60 hari, dan pilihan pencantuman nama pelapor secara publik."
+    },
+    "nl-stedin": {
+      "notes": "daftar publik kerentanan teratasi dengan nama penemu + LinkedIn/X (60+ entri sejak 2017; lebih kompetitif); respons ≤5 hari kerja; kirim via Zerocopter (cek syarat platform live)"
+    },
+    "nl-steunactie": {
+      "notes": "Platform donasi Belanda dengan situs Belgia; security.txt kedaluwarsa pada 2025-12-25 sedangkan situsnya masih hidup. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-studiekeuze123": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-surf": {
+      "notes": "Hall of Fame pengungkapan kerentanan terkoordinasi koperasi SURF dengan tautan profil LinkedIn."
+    },
+    "nl-taxi2airport-transferz": {
+      "notes": "penyebutan penemu dalam info publik; respons ≤10 hari kerja; kebijakan diperbarui Mei 2026, reward uang dihentikan"
+    },
+    "nl-tenderned": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-terre-des-hommes": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-the-dutch-security-cluster": {
+      "notes": "Organisasi klaster keamanan Belanda di Den Haag dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "nl-thuisarts": {
+      "notes": "Kebijakan coordinated vulnerability disclosure NHG untuk sistem Thuisarts yang memiliki berkas security.txt; hanya pelaporan, voucer minimal 50 euro untuk laporan yang memenuhi syarat."
+    },
+    "nl-ticketswap": {
+      "notes": "Marketplace tiket yang berbasis di Amsterdam dengan halaman pengungkapan yang bertanggung jawab. Terdaftar di diodb sebagai partial safe harbor (belum terverifikasi)."
+    },
+    "nl-tilburg": {
+      "notes": "halaman responsible disclosure resmi (bagian disclaimer); tanpa janji safe harbor (hanya kerahasiaan); reward berupa hadiah khas Tilburg (\"presentje\"); respons 5 hari; cek akses formulir tanpa DigiD"
+    },
+    "nl-tilburg-university": {
+      "notes": "penyebutan di publikasi disclosure; XSS eksplisit diterima"
+    },
+    "nl-topicus": {
+      "notes": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-touch-incentive": {
+      "notes": "Halaman responsible disclosure berbahasa Belanda milik Touch Network B.V. membayar EUR 25 untuk setiap kerentanan yang sebelumnya tidak diketahui dan perbaikan usulannya diterapkan, menerima laporan di privacy@touchincentive.com, menjamin tidak ada langkah hukum bila syarat dipatuhi dan hanya menyebut nama penemu bila dikehendaki."
+    },
+    "nl-transip": {
+      "notes": "Penyedia hosting dan cloud Belanda yang berkantor pusat di Leiden dengan halaman pengungkapan keamanan."
+    },
+    "nl-trimbos-instituut": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-triodos-bank": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-triple": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-tu-delft": {
+      "notes": "Halaman responsible disclosure resmi; safe harbor eksplisit tertulis di kebijakan; Hall of Fame setelah laporan valid dan serius; HoF sangat ramai (115+ entri), kompetitif; respons ≤3 hari kerja; bukan undangan scan aktif; daftar out-of-scope rinci (404, clickjacking, SPF/DKIM/DMARC, versi usang tanpa PoC); laporan \"beg bounty\" tidak diproses."
+    },
+    "nl-tu-e-eindhoven": {
+      "notes": "HoF bertautan profil; respons 5-7 hari kerja; 6 pelapor/10 laporan pada 2026"
+    },
+    "nl-tweede-kamer": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-umc-utrecht": {
+      "notes": "Saluran laporan pasif melalui CERT sektor kesehatan yang disebut di security.txt; tidak ada izin pengujian yang dinyatakan dalam bukti."
+    },
+    "nl-unive": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-university-of-amsterdam": {
+      "notes": "token gift cards; HoF (4 nama); verifikasi syarat Zerocopter"
+    },
+    "nl-university-of-groningen": {
+      "notes": "tempat HoF mungkin; respons ≤5 hari kerja"
+    },
+    "nl-university-of-twente": {
+      "notes": "HoF + tautan profil; respons ≤5 hari kerja; langkah reproduksi wajib di body email (lampiran PDF/DOC dibuang)"
+    },
+    "nl-utrecht-province": {
+      "notes": "halaman responsible disclosure resmi provinsi; tanpa janji safe harbor eksplisit (langkah hukum dicadangkan bila syarat dilanggar); penemu boleh disebut namanya; ack 1 hari, penilaian 3 hari"
+    },
+    "nl-utrecht-university": {
+      "notes": "HoF + peluang surat CISO; respons 5 hari; pseudonim boleh"
+    },
+    "nl-uwv": {
+      "notes": "Saluran laporan coordinated vulnerability disclosure; kebijakan mengundang laporan kerentanan yang ditemukan dan tidak mengundang pengujian aktif."
+    },
+    "nl-van-abbemuseum": {
+      "notes": "Saluran laporan keamanan pasif melalui kontak yang diterbitkan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-van-gogh-museum": {
+      "notes": "Museum Amsterdam. Diminta templat laporan rinci (URL, tipe, langkah, risiko). Tanpa malware, tanpa menyalin/mengubah/menghapus data. Tanpa batas peserta."
+    },
+    "nl-van-lanschot-kempen": {
+      "notes": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-vanmoof": {
+      "notes": "Produsen sepeda listrik Belanda dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "nl-veenendaal": {
+      "notes": "halaman resmi \"Kwetsbaarheid melden\": tidak ada langkah hukum bila syarat terpenuhi; laporan valid mendapat penyebutan nama di Hall of Fame gemeente sendiri; penilaian pertama ≤5 hari kerja"
+    },
+    "nl-veere": {
+      "notes": "Bedankpagina publik membuktikan kredit diberikan (12 entri, terakhir Jan 2024; antrean sepi); ack 1 hari kerja"
+    },
+    "nl-veiligheidnl": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-veiligheidsregio-ijsselland": {
+      "notes": "halaman resmi \"Kwetsbaarheid melden\"; safe harbor eksplisit (tidak ada laporan pidana atau perkara perdata untuk laporan yang patuh); eksplisit tidak pernah reward finansial; pelapor valid dimuat di Hall of Fame minimal setahun (satu nama tercatat); pelaporan anonim bisa; reaksi ≤4 minggu; pedoman disclosure 60 hari"
+    },
+    "nl-veiligheidsregio-rotterdam-rijnmond": {
+      "notes": "regio keamanan; pengakuan tidak dijanjikan; temuan pasif paling cocok"
+    },
+    "nl-veiligheidsregio-zeeland": {
+      "notes": "halaman resmi \"Melden kwetsbaarheden\"; tanpa safe harbor eksplisit (penyalahgunaan dapat berujung laporan polisi; eksplisit bukan undangan scan aktif); tanpa janji pengakuan; kontak balik ≤2 hari kerja"
+    },
+    "nl-veiliginternetten": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-velsen": {
+      "notes": "halaman CVD resmi; safe harbor eksplisit; reward diskresioner untuk masalah serius yang belum diketahui; ack 3 hari kerja; subjek laporan \"Kwetsbaarheidsmelding\""
+    },
+    "nl-vi-company": {
+      "notes": "VI Company adalah perusahaan perangkat lunak Belanda dengan kebijakan responsible disclosure."
+    },
+    "nl-viktor": {
+      "notes": "Hanya kanal pelaporan: emailkan kerentanan yang ditemukan dan jangan mengeksploitasinya; kebijakan tidak mengundang pengujian, jadi tidak ada izin pengujian. Nama penemu diterbitkan kecuali ditolak."
+    },
+    "nl-vimexx": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya.",
+      "reward_details": "Imbalan bounty untuk laporan yang diterima melalui portal pengiriman yang disebut dalam kebijakan."
+    },
+    "nl-visit-friesland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-vitens": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-vluchtelingenwerk-nederland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-vng": {
+      "notes": "Halaman responsible disclosure Asosiasi Kotamadya Belanda menerima laporan lewat email ke redactie@vng.nl, menjanjikan tidak ada pengaduan pidana atau perkara perdata bila syarat terpenuhi, membagikan laporan dengan IBD kotamadya, dan hanya menyebut nama penemu atas kesepakatan dan bila dikehendaki, tanpa pembayaran."
+    },
+    "nl-vno-ncw-mkb-nederland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-vodafone-netherlands": {
+      "notes": "Laporkan masalah keamanan atau kerentanan melalui formulir di halaman privasi dan disclaimer; pelaporan anonim dimungkinkan."
+    },
+    "nl-volkshuisvesting-nederland": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-voordekunst": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-vopak": {
+      "notes": "Perusahaan penyimpanan tangki dan logistik asal Belanda dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "nl-voys": {
+      "notes": "Voys adalah perusahaan telekomunikasi Belanda dengan kebijakan responsible disclosure."
+    },
+    "nl-vu-amsterdam": {
+      "notes": "Kebijakan pengungkapan kerentanan terkoordinasi dengan safe harbor parsial tertulis di halaman dan Hall of Fame."
+    },
+    "nl-vzinfo": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-wageningen-wur": {
+      "notes": "HoF (23 entri 2026); responsif, lebih kompetitif"
+    },
+    "nl-waternet": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-waterschap-hollandse-delta": {
+      "notes": "Kerentanan dilaporkan melalui CERT-WM (Computer Emergency Response Team - Watermanagement), CERT sektoral; halaman ini adalah rujukan, bukan program pengujian mandiri."
+    },
+    "nl-waterschap-limburg": {
+      "notes": "penyebutan penemu dalam pemberitaan bila diinginkan; ack ≤1 hari kerja (tercepat di sektor); bukan undangan scanning aktif ekstensif; ambil email persis dari halaman live"
+    },
+    "nl-waterschap-noorderzijlvest": {
+      "notes": "\"gestur pantas\" terima kasih (token, tanpa HoF; minta kredit tertulis); ack ≤3 hari kerja, penilaian ≤7, target perbaikan ≤60 hari (software)"
+    },
+    "nl-waterschap-rijn-en-ijssel": {
+      "notes": "Saluran pelaporan dewan air: \"Bij iedere melding verrassen we je graag met een leuke beloning!\" Halaman tidak mengajak pemindaian aktif dan tidak menyatakan izin pengujian atau jaminan tanpa tindakan hukum."
+    },
+    "nl-wbso-aanvraag": {
+      "notes": "Pengungkapan terkoordinasi untuk situs, portal, dan API mengikuti panduan NCSC Belanda; tidak ada bug bounty, kredit penemu atas permintaan."
+    },
+    "nl-webcambabes": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-webmethod": {
+      "notes": "Perusahaan Belanda Webmethod dengan halaman pengungkapan bertanggung jawab."
+    },
+    "nl-webok": {
+      "notes": "HoF publik (\"belum ada entri\") + surat terima kasih; ack 3 hari kerja"
+    },
+    "nl-websec": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan dengan itikad baik menurut aturan yang dinyatakan melalui email, form, security_txt."
+    },
+    "nl-wefact": {
+      "notes": "Wefact adalah perusahaan perangkat lunak Belanda dengan halaman keamanan yang menangani laporan kerentanan."
+    },
+    "nl-wehkamp": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-werk-aan-de-muur": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-werken-voor-nederland": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-werkspot": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-windesheim-uas": {
+      "notes": "kebijakan responsible disclosure resmi; tidak ada langkah hukum untuk laporan yang patuh; penemu disebut atas permintaan; pelaporan anonim/pseudonim bisa; respons ≤5 hari kerja; kontak security.txt security@windesheim.nl (kedaluwarsa 2027-02-07)"
+    },
+    "nl-wintersport": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-wodc": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-wooting": {
+      "notes": "Siapa pun dapat melaporkan kerentanan ke email keamanan; laporan terenkripsi dengan kunci age yang diterbitkan diminta. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "nl-wrr": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-xel": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-youngcapital": {
+      "notes": "Kebijakan responsible disclosure YoungCapital Belanda menghargai riset etis sesuai pedomannya, tidak menawarkan reward, dan menyatakan safe harbor eksplisit."
+    },
+    "nl-yourhosting": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-z-cert": {
+      "notes": "Z-Cert adalah yayasan CERT layanan kesehatan Belanda yang menerbitkan kebijakan responsible disclosure."
+    },
+    "nl-zaanstad": {
+      "notes": "laporan via Zerocopter (https://app.zerocopter.com/nl/cvd/359de5f7-50df-4d56-96d2-50bcba8065cc); safe harbor eksplisit; eksplisit tanpa reward; pengakuan publik dipertimbangkan per kasus; respons 5 hari"
+    },
+    "nl-zaltbommel": {
+      "notes": "halaman CVD resmi menjanjikan tidak ada konsekuensi hukum bila syarat terpenuhi; laporan valid dinominasikan ke Hall of Fame IBD; reward diskresioner (dankjewel/t-shirt/cadeaubon); ack 1 hari kerja; tanpa daftar penemu publik"
+    },
+    "nl-zeeland-province": {
+      "notes": "halaman responsible disclosure resmi provinsi; safe harbor eksplisit; hadiah relasi diskresioner (\"relatiegeschenk\"); tanpa janji penyebutan nama; perbaikan ≤60 hari; laporan umum dulu, lalu tautan upload aman menyusul"
+    },
+    "nl-zenya": {
+      "notes": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "nl-zonnet": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-zoover": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-zorg-voor-beter": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-zorginstituut-nederland": {
+      "notes": "Coordinated vulnerability disclosure pemerintah pusat Belanda melalui NCSC, dengan syarat riset, imbalan token, dan wall of fame; kebijakan NCSC tidak menyatakan safe harbor hukum eksplisit."
+    },
+    "nl-zuid-holland-province": {
+      "notes": "tanpa tuntutan bila syarat dipenuhi; balasan ≤5 hari kerja"
+    },
+    "nl-zutphen": {
+      "notes": "halaman CVD resmi; safe harbor eksplisit; nama disebut atas persetujuan (bukan Hall of Fame); ack 1 hari, penilaian 5 hari"
+    },
+    "nl-zuyd": {
+      "notes": "HoF tahunan; ack 1 hari, penilaian 3 hari"
+    },
+    "nl-zwemwater": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "nl-zwolle": {
+      "notes": "halaman Inggris https://www.zwolle.nl/report-vulnerability-cvd; safe harbor eksplisit; penemu disebut atas permintaan; reward diskresioner; ack 2 hari, penilaian 5 hari"
+    }
+  },
+  "_hashes": {
+    "nl-013-poppodium-tilburg": {
+      "notes": "2c4da64f"
+    },
+    "nl-1001hry": {
+      "notes": "6290a636"
+    },
+    "nl-123inkt": {
+      "notes": "2c4da64f"
+    },
+    "nl-abn-amro": {
+      "notes": "e348c7c0"
+    },
+    "nl-achmea": {
+      "notes": "59dbad3f"
+    },
+    "nl-aedes": {
+      "notes": "2c4da64f"
+    },
+    "nl-afas-software": {
+      "notes": "5558f091"
+    },
+    "nl-agroberichten-buitenland": {
+      "notes": "9c57c832"
+    },
+    "nl-ahold-delhaize": {
+      "notes": "c827e929"
+    },
+    "nl-air-miles": {
+      "notes": "c530bb96"
+    },
+    "nl-aivd": {
+      "notes": "9c57c832"
+    },
+    "nl-ajax": {
+      "notes": "2c4da64f"
+    },
+    "nl-algemene-rekenkamer": {
+      "notes": "9c57c832"
+    },
+    "nl-alkmaar": {
+      "notes": "afe0a405"
+    },
+    "nl-alliander": {
+      "notes": "9ca38d4e"
+    },
+    "nl-allianz": {
+      "notes": "2c4da64f"
+    },
+    "nl-almere": {
+      "notes": "dd66f446"
+    },
+    "nl-alzheimer-nederland": {
+      "notes": "2c4da64f"
+    },
+    "nl-amnesty-international": {
+      "notes": "2c4da64f"
+    },
+    "nl-amsterdam": {
+      "notes": "de33c551"
+    },
+    "nl-amsterdam-umc": {
+      "notes": "1c73a47b"
+    },
+    "nl-amsterdam-university-of-applied-sciences-auas": {
+      "notes": "d105d9b7"
+    },
+    "nl-antagonist": {
+      "notes": "1c73a47b"
+    },
+    "nl-anthura": {
+      "notes": "2c4da64f"
+    },
+    "nl-anwb": {
+      "notes": "1c73a47b"
+    },
+    "nl-apeldoorn": {
+      "notes": "35426b49"
+    },
+    "nl-apptimate-academy": {
+      "notes": "7b036560"
+    },
+    "nl-arboportaal": {
+      "notes": "9c57c832"
+    },
+    "nl-architectenweb": {
+      "notes": "2c4da64f"
+    },
+    "nl-arnhem": {
+      "notes": "55881392"
+    },
+    "nl-artez": {
+      "notes": "2c4da64f"
+    },
+    "nl-artis": {
+      "notes": "2c4da64f"
+    },
+    "nl-asn-bank": {
+      "notes": "71bded2f"
+    },
+    "nl-asr": {
+      "notes": "ebc33cf5"
+    },
+    "nl-asterict": {
+      "notes": "2c4da64f"
+    },
+    "nl-at5": {
+      "notes": "2c4da64f"
+    },
+    "nl-atlas-leefomgeving": {
+      "notes": "9c57c832"
+    },
+    "nl-autoriteit-consument-en-markt": {
+      "notes": "9c57c832"
+    },
+    "nl-autoriteit-persoonsgegevens": {
+      "notes": "9c57c832"
+    },
+    "nl-avans-uas": {
+      "notes": "f9e446b7"
+    },
+    "nl-avrotros": {
+      "notes": "1809eb94"
+    },
+    "nl-bdo-netherlands": {
+      "notes": "1c73a47b"
+    },
+    "nl-belgie-vakantiehuis": {
+      "notes": "ab9ab0be"
+    },
+    "nl-belsimpel": {
+      "notes": "2c4da64f"
+    },
+    "nl-berenschot": {
+      "notes": "1c73a47b",
+      "reward_details": "3e5f3cdf"
+    },
+    "nl-beverwijk": {
+      "notes": "3c31bad3"
+    },
+    "nl-bevolkingsonderzoek-nederland": {
+      "notes": "e1e9d76c"
+    },
+    "nl-bhic": {
+      "notes": "93ec01ab"
+    },
+    "nl-big-register": {
+      "notes": "9c57c832"
+    },
+    "nl-bigspark": {
+      "notes": "2c4da64f"
+    },
+    "nl-bij12": {
+      "notes": "2c4da64f"
+    },
+    "nl-bit": {
+      "notes": "1c73a47b"
+    },
+    "nl-bitonic": {
+      "notes": "1d198167",
+      "reward_details": "e19df138",
+      "restriction": "be777c1b"
+    },
+    "nl-bitsoffreedom": {
+      "notes": "799f3a91"
+    },
+    "nl-bol-com": {
+      "notes": "f185d2e7"
+    },
+    "nl-booking-experts": {
+      "notes": "d8a81d9f"
+    },
+    "nl-brabant-water": {
+      "notes": "be8ebd91"
+    },
+    "nl-brandweer-nederland": {
+      "notes": "1c73a47b"
+    },
+    "nl-breda": {
+      "notes": "270bf18f"
+    },
+    "nl-buckaroo": {
+      "notes": "ad8b26f4"
+    },
+    "nl-bunq": {
+      "notes": "0285388d"
+    },
+    "nl-business-gov-nl": {
+      "notes": "9c57c832"
+    },
+    "nl-cak": {
+      "notes": "1c73a47b"
+    },
+    "nl-canon-europe": {
+      "notes": "6f0930a8"
+    },
+    "nl-casinonieuws": {
+      "notes": "2c4da64f"
+    },
+    "nl-catharina-ziekenhuis": {
+      "notes": "2c4da64f"
+    },
+    "nl-centric": {
+      "notes": "b846e799"
+    },
+    "nl-cert-wm": {
+      "notes": "a68702ef"
+    },
+    "nl-cito": {
+      "notes": "1c73a47b",
+      "reward_details": "b5abbe21"
+    },
+    "nl-ciz": {
+      "notes": "2c4da64f"
+    },
+    "nl-cjib": {
+      "notes": "9c57c832"
+    },
+    "nl-closure": {
+      "notes": "496d42c4",
+      "reward_details": "946099d8"
+    },
+    "nl-clubcollect": {
+      "notes": "72390b6a"
+    },
+    "nl-coa": {
+      "notes": "9c57c832"
+    },
+    "nl-college-ter-beoordeling-van-geneesmiddelen": {
+      "notes": "9c57c832"
+    },
+    "nl-college-voor-de-rechten-van-de-mens": {
+      "notes": "9c57c832"
+    },
+    "nl-commercive": {
+      "notes": "2c4da64f"
+    },
+    "nl-conclusion": {
+      "notes": "3543b452"
+    },
+    "nl-coolblue": {
+      "notes": "2c4da64f"
+    },
+    "nl-corendon": {
+      "notes": "2c4da64f"
+    },
+    "nl-coret-genealogy": {
+      "notes": "1e1976c9"
+    },
+    "nl-creds": {
+      "notes": "1c73a47b",
+      "reward_details": "24bddb50"
+    },
+    "nl-cybermarqt": {
+      "notes": "d3b31d89"
+    },
+    "nl-cz": {
+      "notes": "ad8b26f4"
+    },
+    "nl-d-reizen": {
+      "notes": "2c4da64f"
+    },
+    "nl-d66": {
+      "notes": "d8795a95"
+    },
+    "nl-dagjeweg": {
+      "notes": "2c4da64f"
+    },
+    "nl-das": {
+      "notes": "1c73a47b"
+    },
+    "nl-datarotonde": {
+      "notes": "ebc33cf5"
+    },
+    "nl-dds": {
+      "notes": "2c4da64f"
+    },
+    "nl-de-correspondent": {
+      "notes": "2c4da64f"
+    },
+    "nl-de-fryske-marren": {
+      "notes": "b4e8732c"
+    },
+    "nl-de-hypotheker": {
+      "notes": "2c4da64f"
+    },
+    "nl-de-online-drogist": {
+      "notes": "377d036f"
+    },
+    "nl-de-rechtspraak": {
+      "notes": "f37d124c"
+    },
+    "nl-decos": {
+      "notes": "04334876"
+    },
+    "nl-deltares": {
+      "notes": "2c4da64f"
+    },
+    "nl-denederlandschebank": {
+      "notes": "ab9facc2"
+    },
+    "nl-diabetes-fonds": {
+      "notes": "2c4da64f"
+    },
+    "nl-dienst-justitiele-inrichtingen": {
+      "notes": "9c57c832"
+    },
+    "nl-digid": {
+      "notes": "9c57c832"
+    },
+    "nl-digital-trust-center": {
+      "notes": "9c57c832"
+    },
+    "nl-digitale-overheid": {
+      "notes": "9c57c832"
+    },
+    "nl-digitoegankelijk": {
+      "notes": "9c57c832"
+    },
+    "nl-doornroosje": {
+      "notes": "2c4da64f"
+    },
+    "nl-dovendi": {
+      "notes": "1c73a47b",
+      "reward_details": "abba48c7"
+    },
+    "nl-drenthe-province": {
+      "notes": "a26eabc5"
+    },
+    "nl-dsw-zorgverzekeraar": {
+      "notes": "2c4da64f"
+    },
+    "nl-easyhosting": {
+      "notes": "2c4da64f"
+    },
+    "nl-easytoys": {
+      "notes": "9891c80b"
+    },
+    "nl-eerste-kamer-der-staten-generaal": {
+      "notes": "afbddd4e"
+    },
+    "nl-eherkenning": {
+      "notes": "9c57c832"
+    },
+    "nl-emmen": {
+      "notes": "2c691870"
+    },
+    "nl-encyclo": {
+      "notes": "2c4da64f"
+    },
+    "nl-eneco-group": {
+      "notes": "5b5218bc"
+    },
+    "nl-enexis-netbeheer": {
+      "notes": "fe1d3c3c"
+    },
+    "nl-enschede": {
+      "notes": "a5704e21"
+    },
+    "nl-eo": {
+      "notes": "2c4da64f"
+    },
+    "nl-epe": {
+      "notes": "3c8a5105"
+    },
+    "nl-erasmus-university-rotterdam": {
+      "notes": "0f9a7624"
+    },
+    "nl-erdee-media-groep": {
+      "notes": "1c73a47b"
+    },
+    "nl-fd-mediagroep": {
+      "notes": "2c4da64f"
+    },
+    "nl-filmfestival-rotterdam": {
+      "notes": "2c4da64f"
+    },
+    "nl-firda": {
+      "notes": "2c4da64f"
+    },
+    "nl-fixpart": {
+      "notes": "e8fca14b"
+    },
+    "nl-fl-media": {
+      "notes": "2c4da64f"
+    },
+    "nl-fletcher-hotels": {
+      "notes": "2c4da64f"
+    },
+    "nl-flevoland-province": {
+      "notes": "3624c9fe"
+    },
+    "nl-follow-the-money": {
+      "notes": "2c4da64f"
+    },
+    "nl-fontys": {
+      "notes": "65e2652e"
+    },
+    "nl-forcyd": {
+      "notes": "0716186b"
+    },
+    "nl-fox-it": {
+      "notes": "5bdca2dc"
+    },
+    "nl-frysl-n-province": {
+      "notes": "779e2aa5"
+    },
+    "nl-gamma": {
+      "notes": "92265c55"
+    },
+    "nl-garantibank-international": {
+      "notes": "0fe0bc37"
+    },
+    "nl-gasunie": {
+      "notes": "9ca38d4e"
+    },
+    "nl-gelderland-province": {
+      "notes": "8f1427a3"
+    },
+    "nl-geldersch-landschap-kasteelen": {
+      "notes": "2c4da64f"
+    },
+    "nl-gemeente-alphen-aan-den-rijn-kwetsbaarheid": {
+      "notes": "6948e9b5",
+      "reward_details": "e3aa2021"
+    },
+    "nl-gemeente-amersfoort-responsible-disclosure": {
+      "notes": "c386ada8"
+    },
+    "nl-gemeente-amstelveen-cvd": {
+      "notes": "4ce238d0",
+      "reward_details": "6ded7be7"
+    },
+    "nl-gemeente-delft": {
+      "notes": "2c4da64f"
+    },
+    "nl-gemeente-den-haag": {
+      "notes": "3a16c987"
+    },
+    "nl-gemeente-deventer-responsible-disclosure": {
+      "notes": "ae3f1eb7",
+      "reward_details": "86014758"
+    },
+    "nl-gemeente-dordrecht-cvd": {
+      "notes": "ae82a639",
+      "reward_details": "119ab94e"
+    },
+    "nl-gemeente-ede": {
+      "notes": "1e1976c9"
+    },
+    "nl-gemeente-eindhoven": {
+      "notes": "2c4da64f"
+    },
+    "nl-gemeente-gouda-responsible-disclosure": {
+      "notes": "e40b835e"
+    },
+    "nl-gemeente-haarlemmermeer": {
+      "notes": "2c4da64f"
+    },
+    "nl-gemeente-heerlen-cvd": {
+      "notes": "6e3f6bf7"
+    },
+    "nl-gemeente-helmond": {
+      "notes": "2c4da64f"
+    },
+    "nl-gemeente-hengelo": {
+      "notes": "1e1976c9"
+    },
+    "nl-gemeente-hilversum-securitytxt": {
+      "notes": "f6e0b470"
+    },
+    "nl-gemeente-leeuwarden-responsible-disclosure": {
+      "notes": "a1be16af"
+    },
+    "nl-gemeente-raalte": {
+      "notes": "c4a49489"
+    },
+    "nl-gemeente-s-hertogenbosch": {
+      "notes": "1c73a47b"
+    },
+    "nl-gemeente-schiedam": {
+      "notes": "1c73a47b",
+      "reward_details": "b77f6c7e"
+    },
+    "nl-gemeente-sittard-geleen-responsible-disclosure": {
+      "notes": "b4e820a5"
+    },
+    "nl-gemeente-sluis": {
+      "notes": "05de3f59"
+    },
+    "nl-gemeente-waalwijk": {
+      "notes": "9a6d7576"
+    },
+    "nl-gemeente-wageningen": {
+      "notes": "47d57a81"
+    },
+    "nl-gemeente-zoetermeer": {
+      "notes": "2c4da64f"
+    },
+    "nl-gezondheidsraad": {
+      "notes": "9c57c832"
+    },
+    "nl-gomibo-mobielwerkt-bv": {
+      "notes": "8a6d0319"
+    },
+    "nl-government-of-netherlands": {
+      "notes": "8258c2f6"
+    },
+    "nl-groningen-city": {
+      "notes": "d094a79b"
+    },
+    "nl-groningen-province": {
+      "notes": "d30018d0"
+    },
+    "nl-groningen-seaports": {
+      "notes": "f5e6e0ad"
+    },
+    "nl-guardian360": {
+      "notes": "fdae8af3"
+    },
+    "nl-hadrian": {
+      "notes": "9ca38d4e"
+    },
+    "nl-han-uas": {
+      "notes": "a8f2f848"
+    },
+    "nl-hanze-university-groningen": {
+      "notes": "bd6bde4b"
+    },
+    "nl-hcc": {
+      "notes": "2c4da64f"
+    },
+    "nl-het-koninklijk-huis": {
+      "notes": "9c57c832"
+    },
+    "nl-het-waterschapshuis": {
+      "notes": "4eab1a96"
+    },
+    "nl-hiltermann-lease": {
+      "notes": "c002a848"
+    },
+    "nl-hoasted": {
+      "notes": "f2031f71"
+    },
+    "nl-hogeschool-rotterdam": {
+      "notes": "efd26a7e"
+    },
+    "nl-holland-controls": {
+      "notes": "a6cfbdc5"
+    },
+    "nl-hoogheemraadschap-van-rijnland": {
+      "notes": "a11972b4"
+    },
+    "nl-hoorn": {
+      "notes": "3e0cabac"
+    },
+    "nl-hostfact": {
+      "notes": "4b8e9c6a"
+    },
+    "nl-hosting2go": {
+      "notes": "2c4da64f"
+    },
+    "nl-htm": {
+      "notes": "eae5f7f6"
+    },
+    "nl-huurcommissie": {
+      "notes": "9c57c832"
+    },
+    "nl-hyva": {
+      "notes": "61ec7219"
+    },
+    "nl-hz-university-of-applied-sciences": {
+      "notes": "2c4da64f"
+    },
+    "nl-ics": {
+      "notes": "2c4da64f"
+    },
+    "nl-iculture": {
+      "notes": "2c4da64f"
+    },
+    "nl-ideal": {
+      "notes": "2c4da64f"
+    },
+    "nl-idfa": {
+      "notes": "2c4da64f"
+    },
+    "nl-ihc": {
+      "notes": "65307860"
+    },
+    "nl-iknl": {
+      "notes": "1c73a47b"
+    },
+    "nl-ilionx": {
+      "notes": "b846e799"
+    },
+    "nl-ind": {
+      "notes": "9c57c832"
+    },
+    "nl-independer": {
+      "notes": "a4a828cd"
+    },
+    "nl-informatiebeveiliging": {
+      "notes": "f1304e03"
+    },
+    "nl-informatiepunt-leefomgeving": {
+      "notes": "9c57c832"
+    },
+    "nl-ing": {
+      "notes": "10e1d66e"
+    },
+    "nl-inholland-uas": {
+      "notes": "cb8ac50f"
+    },
+    "nl-inschrijven": {
+      "notes": "2c4da64f"
+    },
+    "nl-inspectie-gezondheidszorg-en-jeugd": {
+      "notes": "9c57c832"
+    },
+    "nl-inspectie-leefomgeving-en-transport": {
+      "notes": "9c57c832"
+    },
+    "nl-inspectie-van-het-onderwijs": {
+      "notes": "9c57c832"
+    },
+    "nl-instituut-nederlandse-taal": {
+      "notes": "2c4da64f"
+    },
+    "nl-internet-standards-platform-internet-nl": {
+      "notes": "58d47150"
+    },
+    "nl-internetconsultatie": {
+      "notes": "9c57c832"
+    },
+    "nl-intratuin": {
+      "notes": "2c4da64f"
+    },
+    "nl-ivn": {
+      "notes": "2c4da64f"
+    },
+    "nl-jaarbeurs": {
+      "notes": "2c4da64f"
+    },
+    "nl-jeito": {
+      "notes": "2c4da64f"
+    },
+    "nl-jeroen-bosch-ziekenhuis": {
+      "notes": "58faf3ec"
+    },
+    "nl-jeugdfonds-sport-cultuur": {
+      "notes": "2c4da64f"
+    },
+    "nl-jouwweb": {
+      "notes": "2c4da64f"
+    },
+    "nl-justis": {
+      "notes": "9c57c832"
+    },
+    "nl-kaartje2go": {
+      "notes": "2c4da64f"
+    },
+    "nl-kabk": {
+      "notes": "2c4da64f"
+    },
+    "nl-kadaster": {
+      "notes": "9c57c832"
+    },
+    "nl-kamer-van-koophandel": {
+      "notes": "9c57c832"
+    },
+    "nl-kanker-nl": {
+      "notes": "2c4da64f"
+    },
+    "nl-kansspelautoriteit": {
+      "notes": "9c57c832"
+    },
+    "nl-kb-nationale-bibliotheek": {
+      "notes": "2c4da64f"
+    },
+    "nl-keeping-nl": {
+      "notes": "d72fe996"
+    },
+    "nl-kennisnet": {
+      "notes": "2c4da64f"
+    },
+    "nl-kersten-hulpmiddelen": {
+      "notes": "66fd2e9d"
+    },
+    "nl-kiesraad": {
+      "notes": "9c57c832"
+    },
+    "nl-kiwa": {
+      "notes": "91bdc67b"
+    },
+    "nl-knab": {
+      "notes": "1691f46d",
+      "reward_details": "7cdbc2ca"
+    },
+    "nl-knb-nl": {
+      "notes": "b9049ce3"
+    },
+    "nl-kngf-geleidehonden": {
+      "notes": "2c4da64f"
+    },
+    "nl-knmp": {
+      "notes": "2c4da64f"
+    },
+    "nl-knrm": {
+      "notes": "2c4da64f"
+    },
+    "nl-koninklijk-conservatorium-den-haag": {
+      "notes": "2c4da64f"
+    },
+    "nl-koninklijk-paleis-amsterdam": {
+      "notes": "2c4da64f"
+    },
+    "nl-kpn": {
+      "notes": "65375b78"
+    },
+    "nl-kro-ncrv": {
+      "notes": "81871d2f"
+    },
+    "nl-landelijk-register-kinderopvang": {
+      "notes": "9c57c832"
+    },
+    "nl-leiden": {
+      "notes": "9c770972"
+    },
+    "nl-leiden-university": {
+      "notes": "8da92059"
+    },
+    "nl-lets-serve": {
+      "notes": "43398e6d",
+      "reward_details": "4c268524"
+    },
+    "nl-limburg-province": {
+      "notes": "17e20ea3"
+    },
+    "nl-linqhost": {
+      "notes": "1e1976c9"
+    },
+    "nl-logius": {
+      "notes": "9c57c832"
+    },
+    "nl-loket-gezond-leven": {
+      "notes": "9c57c832"
+    },
+    "nl-longfonds": {
+      "notes": "2c4da64f"
+    },
+    "nl-lumc": {
+      "notes": "1c73a47b"
+    },
+    "nl-lumero": {
+      "notes": "1c73a47b"
+    },
+    "nl-maas-schilderwerken": {
+      "notes": "2c4da64f"
+    },
+    "nl-maasdriel": {
+      "notes": "5330a67e"
+    },
+    "nl-maastricht": {
+      "notes": "67583ee3"
+    },
+    "nl-maastricht-umc": {
+      "notes": "2c4da64f"
+    },
+    "nl-maastricht-university": {
+      "notes": "2c4da64f"
+    },
+    "nl-managementboek": {
+      "notes": "2c4da64f"
+    },
+    "nl-mediawijzer-net": {
+      "notes": "a923da98"
+    },
+    "nl-meld-misdaad-anoniem": {
+      "notes": "2c4da64f"
+    },
+    "nl-menzis": {
+      "notes": "1c73a47b"
+    },
+    "nl-mijndomein": {
+      "notes": "c9945e22"
+    },
+    "nl-mijnwebwinkel": {
+      "notes": "2c4da64f"
+    },
+    "nl-ministerie-van-defensie": {
+      "notes": "9c57c832"
+    },
+    "nl-mmc": {
+      "notes": "3ea9e41f"
+    },
+    "nl-moerdijk": {
+      "notes": "3d03f7f4"
+    },
+    "nl-movisie": {
+      "notes": "2c4da64f"
+    },
+    "nl-myclusters": {
+      "notes": "43398e6d"
+    },
+    "nl-nationaal-archief": {
+      "notes": "9c57c832"
+    },
+    "nl-nationale-ombudsman": {
+      "notes": "9c57c832"
+    },
+    "nl-naturalis": {
+      "notes": "1e1976c9"
+    },
+    "nl-natuurmonumenten": {
+      "notes": "2c4da64f"
+    },
+    "nl-nautadutilh": {
+      "notes": "37ed333c"
+    },
+    "nl-nctv": {
+      "notes": "9c57c832"
+    },
+    "nl-nedap": {
+      "notes": "9ca38d4e"
+    },
+    "nl-nederlands-dagblad": {
+      "notes": "2c4da64f"
+    },
+    "nl-nederlands-jeugdinstituut": {
+      "notes": "9c57c832"
+    },
+    "nl-nederlandse-arbeidsinspectie": {
+      "notes": "9c57c832"
+    },
+    "nl-nederlandse-omroep-stichting-nos": {
+      "notes": "6205db7d"
+    },
+    "nl-nederlandse-zorgautoriteit": {
+      "notes": "9c57c832"
+    },
+    "nl-nederlandwereldwijd": {
+      "notes": "9c57c832"
+    },
+    "nl-netherlands-and-you": {
+      "notes": "9c57c832"
+    },
+    "nl-netherlands-cancer-institute": {
+      "notes": "1c73a47b",
+      "reward_details": "2230fce6"
+    },
+    "nl-netherlands-dutch-tax-fiod-toeslagen-cvd": {
+      "notes": "20d59846"
+    },
+    "nl-netherlands-ncsc-nl-cvd": {
+      "notes": "582c27f2"
+    },
+    "nl-netherlands-space-agency": {
+      "notes": "9c57c832"
+    },
+    "nl-new-scientist-nederland": {
+      "notes": "2c4da64f"
+    },
+    "nl-nh-nieuws": {
+      "notes": "2c4da64f"
+    },
+    "nl-nierstichting": {
+      "notes": "2c4da64f"
+    },
+    "nl-nijmegen": {
+      "notes": "2ce2dfe7"
+    },
+    "nl-nipv": {
+      "notes": "43398e6d",
+      "reward_details": "4050e188"
+    },
+    "nl-nivel": {
+      "notes": "588b0499"
+    },
+    "nl-nl-times": {
+      "notes": "2c4da64f"
+    },
+    "nl-nlnet": {
+      "notes": "2c4da64f"
+    },
+    "nl-nlnet-labs": {
+      "notes": "1c73a47b"
+    },
+    "nl-nluug": {
+      "notes": "2c4da64f"
+    },
+    "nl-nn-group": {
+      "notes": "34443939"
+    },
+    "nl-noord-brabant-province": {
+      "notes": "2147cb7e"
+    },
+    "nl-noord-holland-province": {
+      "notes": "ecbb463e"
+    },
+    "nl-npo": {
+      "notes": "2c4da64f"
+    },
+    "nl-ns-nederlandse-spoorwegen": {
+      "notes": "ad8b26f4"
+    },
+    "nl-ntr": {
+      "notes": "2c4da64f"
+    },
+    "nl-ntvg": {
+      "notes": "1e1976c9"
+    },
+    "nl-nuffic": {
+      "notes": "2c4da64f"
+    },
+    "nl-nvb": {
+      "notes": "2c4da64f"
+    },
+    "nl-nvwa": {
+      "notes": "9c57c832"
+    },
+    "nl-nwb-bank": {
+      "notes": "40820f3a"
+    },
+    "nl-nwo": {
+      "notes": "1c73a47b"
+    },
+    "nl-nxp": {
+      "notes": "4e187293"
+    },
+    "nl-nyenrode-business-universiteit": {
+      "notes": "2c4da64f"
+    },
+    "nl-odido": {
+      "notes": "5558f091"
+    },
+    "nl-officiele-bekendmakingen": {
+      "notes": "9c57c832"
+    },
+    "nl-omgevingsdienst-zuidoost-brabant": {
+      "notes": "08484b3e"
+    },
+    "nl-omroep-brabant": {
+      "notes": "2c4da64f"
+    },
+    "nl-omroep-gelderland": {
+      "notes": "4af0825b"
+    },
+    "nl-omroep-max": {
+      "notes": "43398e6d"
+    },
+    "nl-on2it": {
+      "notes": "63fea759"
+    },
+    "nl-onderzoeksraad-voor-veiligheid": {
+      "notes": "9c57c832"
+    },
+    "nl-online-casino-ground": {
+      "notes": "2c4da64f"
+    },
+    "nl-onvz": {
+      "notes": "66fd2e9d"
+    },
+    "nl-openbaar-ministerie": {
+      "notes": "9c57c832"
+    },
+    "nl-oranje-fonds": {
+      "notes": "2c4da64f"
+    },
+    "nl-ov-chipkaart-translink": {
+      "notes": "dc7bff78"
+    },
+    "nl-overbetuwe": {
+      "notes": "4f1b1db4"
+    },
+    "nl-overheid-nl": {
+      "notes": "9c57c832"
+    },
+    "nl-overijssel-province": {
+      "notes": "e86d165a"
+    },
+    "nl-partij-voor-de-dieren": {
+      "notes": "8441d153"
+    },
+    "nl-patientenfederatie-nederland": {
+      "notes": "2c4da64f"
+    },
+    "nl-pay": {
+      "notes": "43398e6d",
+      "reward_details": "e07e7477"
+    },
+    "nl-pdok": {
+      "notes": "9c57c832"
+    },
+    "nl-petities": {
+      "notes": "2c4da64f"
+    },
+    "nl-pggm": {
+      "notes": "5a6ac1a3"
+    },
+    "nl-philips": {
+      "notes": "aa7a567b"
+    },
+    "nl-pianoo": {
+      "notes": "9c57c832"
+    },
+    "nl-picnic": {
+      "notes": "57839149"
+    },
+    "nl-pixelbar": {
+      "notes": "fc9b699a"
+    },
+    "nl-ploi": {
+      "notes": "40e85030"
+    },
+    "nl-politie": {
+      "notes": "9c57c832"
+    },
+    "nl-pon-cat": {
+      "notes": "ece33d0d"
+    },
+    "nl-pon-holdings": {
+      "notes": "988c28b7"
+    },
+    "nl-port-of-amsterdam": {
+      "notes": "b682c9e4"
+    },
+    "nl-port-of-rotterdam-authority": {
+      "notes": "1be375db"
+    },
+    "nl-portbase": {
+      "notes": "900eff4a"
+    },
+    "nl-postnl": {
+      "notes": "221b6261"
+    },
+    "nl-primera": {
+      "notes": "2c4da64f"
+    },
+    "nl-prorail": {
+      "notes": "5558f091"
+    },
+    "nl-psv": {
+      "notes": "2c4da64f"
+    },
+    "nl-pwn": {
+      "notes": "2c4da64f"
+    },
+    "nl-raad-van-state": {
+      "notes": "9c57c832"
+    },
+    "nl-rabobank": {
+      "notes": "1e1976c9"
+    },
+    "nl-radboud-university": {
+      "notes": "3dbd2141"
+    },
+    "nl-radboudumc": {
+      "notes": "1c73a47b",
+      "reward_details": "8d26d6e1"
+    },
+    "nl-rdw": {
+      "notes": "66fd2e9d"
+    },
+    "nl-regelhulp": {
+      "notes": "9c57c832"
+    },
+    "nl-regiogroei": {
+      "notes": "1c73a47b"
+    },
+    "nl-rendement-uitgeverij": {
+      "notes": "2c4da64f"
+    },
+    "nl-ret": {
+      "notes": "2c4da64f"
+    },
+    "nl-rid-utrecht": {
+      "notes": "23f4e9ae"
+    },
+    "nl-rijksdienst-voor-het-cultureel-erfgoed": {
+      "notes": "9c57c832"
+    },
+    "nl-rijksinspectie-digitale-infrastructuur": {
+      "notes": "9c57c832"
+    },
+    "nl-rijksoverheid": {
+      "notes": "9c57c832"
+    },
+    "nl-rijksvaccinatieprogramma": {
+      "notes": "9c57c832"
+    },
+    "nl-rijksvastgoedbedrijf": {
+      "notes": "9c57c832"
+    },
+    "nl-rijkswaterstaat": {
+      "notes": "9c57c832"
+    },
+    "nl-rivm": {
+      "notes": "9c57c832"
+    },
+    "nl-robeco": {
+      "notes": "52c4869e"
+    },
+    "nl-roc-midden-nederland": {
+      "notes": "3cb0a14d"
+    },
+    "nl-roc-van-amsterdam": {
+      "notes": "2c4da64f"
+    },
+    "nl-rotterdam": {
+      "notes": "9d97bae6"
+    },
+    "nl-rotterdam-university-of-applied-sciences": {
+      "notes": "93440914"
+    },
+    "nl-royal-schiphol-group": {
+      "notes": "9fc408cb"
+    },
+    "nl-rtv-oost": {
+      "notes": "2c4da64f"
+    },
+    "nl-ruimtelijkeplannen-nl": {
+      "notes": "9c57c832"
+    },
+    "nl-rvo": {
+      "notes": "9c57c832"
+    },
+    "nl-s-dwest-frysl-n": {
+      "notes": "1efcd7a5"
+    },
+    "nl-s-heeren-loo": {
+      "notes": "58983671"
+    },
+    "nl-sansec": {
+      "notes": "9c4492a1"
+    },
+    "nl-saxion": {
+      "notes": "8a030719"
+    },
+    "nl-sbb": {
+      "notes": "43398e6d",
+      "reward_details": "224197c4"
+    },
+    "nl-sc-heerenveen": {
+      "notes": "2c4da64f"
+    },
+    "nl-schuberg-philis": {
+      "notes": "49d7a602"
+    },
+    "nl-secudoc": {
+      "notes": "095a7fe5"
+    },
+    "nl-secura": {
+      "notes": "d2cac8c0"
+    },
+    "nl-sgp": {
+      "notes": "2c4da64f"
+    },
+    "nl-sidn": {
+      "notes": "51c781be"
+    },
+    "nl-signify": {
+      "notes": "6c5cf65f"
+    },
+    "nl-sitearchief": {
+      "notes": "9c57c832"
+    },
+    "nl-skg-collect": {
+      "notes": "1c73a47b"
+    },
+    "nl-slachtofferhulp-nederland": {
+      "notes": "2c4da64f"
+    },
+    "nl-slimster": {
+      "notes": "2c4da64f"
+    },
+    "nl-slo": {
+      "notes": "2c4da64f"
+    },
+    "nl-sociaal-en-cultureel-planbureau": {
+      "notes": "9c57c832"
+    },
+    "nl-solcon": {
+      "notes": "2c4da64f"
+    },
+    "nl-solvari": {
+      "notes": "2c4da64f"
+    },
+    "nl-solvinity": {
+      "notes": "edbeba72"
+    },
+    "nl-somi": {
+      "notes": "8441d153"
+    },
+    "nl-spar-nederland": {
+      "notes": "2c4da64f"
+    },
+    "nl-sqills": {
+      "notes": "50d0c013"
+    },
+    "nl-sron": {
+      "notes": "2c4da64f"
+    },
+    "nl-staatsbosbeheer": {
+      "notes": "2c4da64f"
+    },
+    "nl-statistics-netherlands-cbs": {
+      "notes": "4ef5c9cc"
+    },
+    "nl-stedin": {
+      "notes": "9ea22c3d"
+    },
+    "nl-steunactie": {
+      "notes": "a8e64e54"
+    },
+    "nl-studiekeuze123": {
+      "notes": "2c4da64f"
+    },
+    "nl-surf": {
+      "notes": "27bb8c3c"
+    },
+    "nl-taxi2airport-transferz": {
+      "notes": "edc5379c"
+    },
+    "nl-tenderned": {
+      "notes": "9c57c832"
+    },
+    "nl-terre-des-hommes": {
+      "notes": "2c4da64f"
+    },
+    "nl-the-dutch-security-cluster": {
+      "notes": "94fce0f8"
+    },
+    "nl-thuisarts": {
+      "notes": "ec0d386c"
+    },
+    "nl-ticketswap": {
+      "notes": "2211502e"
+    },
+    "nl-tilburg": {
+      "notes": "ae98fdc6"
+    },
+    "nl-tilburg-university": {
+      "notes": "79dba6bb"
+    },
+    "nl-topicus": {
+      "notes": "5558f091"
+    },
+    "nl-touch-incentive": {
+      "notes": "9ea3c3b6"
+    },
+    "nl-transip": {
+      "notes": "170a2aba"
+    },
+    "nl-trimbos-instituut": {
+      "notes": "2c4da64f"
+    },
+    "nl-triodos-bank": {
+      "notes": "2c4da64f"
+    },
+    "nl-triple": {
+      "notes": "2c4da64f"
+    },
+    "nl-tu-delft": {
+      "notes": "7ed254ab"
+    },
+    "nl-tu-e-eindhoven": {
+      "notes": "a3c5c451"
+    },
+    "nl-tweede-kamer": {
+      "notes": "9c57c832"
+    },
+    "nl-umc-utrecht": {
+      "notes": "58983671"
+    },
+    "nl-unive": {
+      "notes": "1c73a47b"
+    },
+    "nl-university-of-amsterdam": {
+      "notes": "a848cefb"
+    },
+    "nl-university-of-groningen": {
+      "notes": "dbfe9ee9"
+    },
+    "nl-university-of-twente": {
+      "notes": "0e1bab1e"
+    },
+    "nl-utrecht-province": {
+      "notes": "98cebf9e"
+    },
+    "nl-utrecht-university": {
+      "notes": "e0b4c660"
+    },
+    "nl-uwv": {
+      "notes": "1c73a47b"
+    },
+    "nl-van-abbemuseum": {
+      "notes": "ebc33cf5"
+    },
+    "nl-van-gogh-museum": {
+      "notes": "ae400b31"
+    },
+    "nl-van-lanschot-kempen": {
+      "notes": "ad8b26f4"
+    },
+    "nl-vanmoof": {
+      "notes": "a55f06f2"
+    },
+    "nl-veenendaal": {
+      "notes": "701f6af5"
+    },
+    "nl-veere": {
+      "notes": "5adff02e"
+    },
+    "nl-veiligheidnl": {
+      "notes": "2c4da64f"
+    },
+    "nl-veiligheidsregio-ijsselland": {
+      "notes": "a7555661"
+    },
+    "nl-veiligheidsregio-rotterdam-rijnmond": {
+      "notes": "1755e2fc"
+    },
+    "nl-veiligheidsregio-zeeland": {
+      "notes": "d51be0f1"
+    },
+    "nl-veiliginternetten": {
+      "notes": "2c4da64f"
+    },
+    "nl-velsen": {
+      "notes": "c61be6ee"
+    },
+    "nl-vi-company": {
+      "notes": "6e8bb98a"
+    },
+    "nl-viktor": {
+      "notes": "7a4c4d91"
+    },
+    "nl-vimexx": {
+      "notes": "43398e6d",
+      "reward_details": "70ec57f7"
+    },
+    "nl-visit-friesland": {
+      "notes": "2c4da64f"
+    },
+    "nl-vitens": {
+      "notes": "2c4da64f"
+    },
+    "nl-vluchtelingenwerk-nederland": {
+      "notes": "2c4da64f"
+    },
+    "nl-vng": {
+      "notes": "04781c97"
+    },
+    "nl-vno-ncw-mkb-nederland": {
+      "notes": "2c4da64f"
+    },
+    "nl-vodafone-netherlands": {
+      "notes": "0414923d"
+    },
+    "nl-volkshuisvesting-nederland": {
+      "notes": "9c57c832"
+    },
+    "nl-voordekunst": {
+      "notes": "2c4da64f"
+    },
+    "nl-vopak": {
+      "notes": "37db23ed"
+    },
+    "nl-voys": {
+      "notes": "fd5db6b5"
+    },
+    "nl-vu-amsterdam": {
+      "notes": "c30b5ae1"
+    },
+    "nl-vzinfo": {
+      "notes": "9c57c832"
+    },
+    "nl-wageningen-wur": {
+      "notes": "04f8425b"
+    },
+    "nl-waternet": {
+      "notes": "57839149"
+    },
+    "nl-waterschap-hollandse-delta": {
+      "notes": "9825f1ee"
+    },
+    "nl-waterschap-limburg": {
+      "notes": "85f83e9e"
+    },
+    "nl-waterschap-noorderzijlvest": {
+      "notes": "86473206"
+    },
+    "nl-waterschap-rijn-en-ijssel": {
+      "notes": "5a122ac6"
+    },
+    "nl-wbso-aanvraag": {
+      "notes": "cc8d9a1b"
+    },
+    "nl-webcambabes": {
+      "notes": "2c4da64f"
+    },
+    "nl-webmethod": {
+      "notes": "f393a04b"
+    },
+    "nl-webok": {
+      "notes": "7532fb8f"
+    },
+    "nl-websec": {
+      "notes": "7f45beec"
+    },
+    "nl-wefact": {
+      "notes": "bdfe34f0"
+    },
+    "nl-wehkamp": {
+      "notes": "2c4da64f"
+    },
+    "nl-werk-aan-de-muur": {
+      "notes": "2c4da64f"
+    },
+    "nl-werken-voor-nederland": {
+      "notes": "9c57c832"
+    },
+    "nl-werkspot": {
+      "notes": "2c4da64f"
+    },
+    "nl-windesheim-uas": {
+      "notes": "7df13c0f"
+    },
+    "nl-wintersport": {
+      "notes": "2c4da64f"
+    },
+    "nl-wodc": {
+      "notes": "9c57c832"
+    },
+    "nl-wooting": {
+      "notes": "d8b52387"
+    },
+    "nl-wrr": {
+      "notes": "9c57c832"
+    },
+    "nl-xel": {
+      "notes": "2c4da64f"
+    },
+    "nl-youngcapital": {
+      "notes": "e6942b82"
+    },
+    "nl-yourhosting": {
+      "notes": "2c4da64f"
+    },
+    "nl-z-cert": {
+      "notes": "e3b40e85"
+    },
+    "nl-zaanstad": {
+      "notes": "35312f96"
+    },
+    "nl-zaltbommel": {
+      "notes": "3f2ab115"
+    },
+    "nl-zeeland-province": {
+      "notes": "01e47a04"
+    },
+    "nl-zenya": {
+      "notes": "9ca38d4e"
+    },
+    "nl-zonnet": {
+      "notes": "2c4da64f"
+    },
+    "nl-zoover": {
+      "notes": "2c4da64f"
+    },
+    "nl-zorg-voor-beter": {
+      "notes": "2c4da64f"
+    },
+    "nl-zorginstituut-nederland": {
+      "notes": "9c57c832"
+    },
+    "nl-zuid-holland-province": {
+      "notes": "e3d6d12c"
+    },
+    "nl-zutphen": {
+      "notes": "37fd2f6d"
+    },
+    "nl-zuyd": {
+      "notes": "7bb7d637"
+    },
+    "nl-zwemwater": {
+      "notes": "2c4da64f"
+    },
+    "nl-zwolle": {
+      "notes": "aa336fbd"
+    }
+  }
+}

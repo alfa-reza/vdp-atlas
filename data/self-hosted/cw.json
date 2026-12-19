@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; RFC 2350 profile, reporting email hidden behind contact form",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; profil RFC 2350, email pelaporan tersembunyi di balik formulir kontak"
-    }
+    "notes": "no recognition promised; passive-findings channel; RFC 2350 profile, reporting email hidden behind contact form"
   },
   {
     "id": "cw-slotslv",
@@ -62,23 +59,16 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Payouts are made only for Medium severity and above; Informational and Low severity issues are not paid.",
-      "id": "Pembayaran hanya untuk tingkat keparahan Medium ke atas; temuan Informational dan Low tidak dibayar."
-    },
+    "reward_details": "Payouts are made only for Medium severity and above; Informational and Low severity issues are not paid.",
     "languages": [
       "EN"
     ],
     "restriction": {
       "type": "other",
-      "en": "Employees and business partners are excluded; automated tools and AI agents that send traffic on their own must not be used.",
-      "id": "Karyawan dan mitra bisnis dikecualikan; alat otomatis dan agen AI yang mengirim trafik sendiri tidak boleh digunakan."
+      "description": "Employees and business partners are excluded; automated tools and AI agents that send traffic on their own must not be used."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bug bounty program of SlotsLV, operated by Arbol Media B.V. incorporated in Curacao. Reports go by email to security@slots.lv under the published scope and rules; no safe harbor commitment is stated.",
-      "id": "Program bug bounty SlotsLV yang dioperasikan Arbol Media B.V. berbadan hukum di Curacao. Laporan dikirim lewat email ke security@slots.lv sesuai scope dan aturan yang diterbitkan; tidak ada komitmen safe harbor yang dinyatakan."
-    }
+    "notes": "Bug bounty program of SlotsLV, operated by Arbol Media B.V. incorporated in Curacao. Reports go by email to security@slots.lv under the published scope and rules; no safe harbor commitment is stated."
   }
 ]

@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CW"
+  },
+  "entries": {
+    "cw-caricert": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; profil RFC 2350, email pelaporan tersembunyi di balik formulir kontak"
+    },
+    "cw-slotslv": {
+      "notes": "Program bug bounty SlotsLV yang dioperasikan Arbol Media B.V. berbadan hukum di Curacao. Laporan dikirim lewat email ke security@slots.lv sesuai scope dan aturan yang diterbitkan; tidak ada komitmen safe harbor yang dinyatakan.",
+      "reward_details": "Pembayaran hanya untuk tingkat keparahan Medium ke atas; temuan Informational dan Low tidak dibayar.",
+      "restriction": "Karyawan dan mitra bisnis dikecualikan; alat otomatis dan agen AI yang mengirim trafik sendiri tidak boleh digunakan."
+    }
+  },
+  "_hashes": {
+    "cw-caricert": {
+      "notes": "ac8e4eda"
+    },
+    "cw-slotslv": {
+      "notes": "7bea0952",
+      "reward_details": "dc1f3478",
+      "restriction": "84e621bd"
+    }
+  }
+}

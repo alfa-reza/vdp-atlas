@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MX"
+  },
+  "entries": {
+    "mx-cert-mx": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; cert-mx@gn.gob.mx (satu sumber menulis cert-mx@gn.cert.gob.mx; konfirmasi langsung), hotline 088, hanya eskalasi insiden"
+    },
+    "mx-cudi-csirt": {
+      "notes": "CSIRT sektoral jaringan riset dan pendidikan nasional Meksiko (RNIE) yang melayani institusi pendidikan tinggi dan riset anggota CUDI. Profil RFC 2350 dan halaman kontak mencantumkan csirt@cudi.edu.mx untuk laporan kerentanan dan insiden. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "mx-ensep-escuela-normal-superior-del-estado-de-puebla-responsible-vuln": {
+      "notes": "Undangan pengungkapan bertanggung jawab yang eksplisit untuk portal institusi. Laporan harus memuat alamat terdampak, deskripsi, langkah reproduksi minimal, perkiraan dampak, bukti tanpa kata sandi/data pribadi, dan kontak. Tidak ada hadiah, pengakuan, atau safe harbor hukum. VDP eksplisit yang langka di pendidikan publik Meksiko."
+    },
+    "mx-kueski": {
+      "notes": "program disclosure terkoordinasi resmi, halaman publik minimal; email minta aturan program + otorisasi dulu"
+    },
+    "mx-primero-seguros": {
+      "notes": "Hall of Fame (4 nama); konfirmasi scope aset via email dulu"
+    },
+    "mx-uady-csirt": {
+      "notes": "CSIRT-UADY adalah tim tanggap insiden keamanan siber Universitas Autónoma de Yucatán. Profil RFC 2350 mereka mencantumkan csirt@correo.uady.mx untuk laporan insiden dan seguridad@correo.uady.mx untuk informasi umum, disertai kunci PGP. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "mx-unam-cert": {
+      "notes": "\"semua laporan ditangani\"; izin dulu"
+    },
+    "mx-uv-csirt": {
+      "notes": "UV-CSIRT adalah departemen penanganan insiden keamanan siber Universidad Veracruzana. Halaman pelaporan menyebut layanan ini tersedia bagi \"a los usuarios de la comunidad universitaria\" (pengguna komunitas universitas) untuk melaporkan insiden pada sistem atau layanan TI institusional, melalui email contactocsirt@uv.mx atau formulir web. Profil RFC 2350 menyatakan tim melayani koordinator regional dan pimpinan unit akademik universitas. Tidak ada safe harbor atau hadiah yang dinyatakan.",
+      "restriction": "Layanan pelaporan insiden disebutkan tersedia bagi pengguna komunitas Universidad Veracruzana, dan CSIRT melayani unit akademik universitas tersebut."
+    }
+  },
+  "_hashes": {
+    "mx-cert-mx": {
+      "notes": "6a81c018"
+    },
+    "mx-cudi-csirt": {
+      "notes": "40ca70e4"
+    },
+    "mx-ensep-escuela-normal-superior-del-estado-de-puebla-responsible-vuln": {
+      "notes": "91dca809"
+    },
+    "mx-kueski": {
+      "notes": "ff0f9a35"
+    },
+    "mx-primero-seguros": {
+      "notes": "212e7178"
+    },
+    "mx-uady-csirt": {
+      "notes": "e8e23ed8"
+    },
+    "mx-unam-cert": {
+      "notes": "5e7e1a9e"
+    },
+    "mx-uv-csirt": {
+      "notes": "0f634445",
+      "restriction": "320cf032"
+    }
+  }
+}

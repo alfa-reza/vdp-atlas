@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "LY"
+  },
+  "entries": {
+    "ly-nissa-libyacert": {
+      "notes": "tanpa pengakuan yang dijanjikan; ⚠️ konteks konflik, tanpa kanal laporan di homepage; cadangan pasif lemah saja; kanal temuan pasif"
+    },
+    "ly-otit": {
+      "notes": "terima kasih diskresioner saja; eksplisit tanpa reward uang; ⚠️ konteks konflik; minta otorisasi tertulis via email dulu, PoC minimal"
+    }
+  },
+  "_hashes": {
+    "ly-nissa-libyacert": {
+      "notes": "92a4ba15"
+    },
+    "ly-otit": {
+      "notes": "302337ca"
+    }
+  }
+}

@@ -33,10 +33,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found.",
-      "id": "Departemen Informasi dan Keamanan Siber dari Badan Regulasi dan Pengembangan Pasar Keuangan menjalankan KZ-FinCERT untuk sektor keuangan Kazakhstan. Halaman resminya mencantumkan e-mail kontak cyberalarm@finreg.kz dan telepon +7 (727) 237-10-28. Tidak ditemukan VDP publik, imbalan, atau pernyataan safe harbor."
-    },
+    "notes": "The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found.",
     "program_type": "passive"
   },
   {
@@ -72,10 +69,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "KaR-Tel LLP operates the Beeline brand in Kazakhstan. Its security.txt points to a responsible disclosure policy that accepts reports at security@beeline.kz, states it will not take legal action when the rules are followed, offers no monetary reward, and thanks past reporters.",
-      "id": "KaR-Tel LLP mengoperasikan merek Beeline di Kazakhstan. security.txt miliknya mengarah ke kebijakan pengungkapan bertanggung jawab yang menerima laporan di security@beeline.kz, menyatakan tidak akan menempuh jalur hukum bila aturan dipatuhi, tidak memberikan imbalan uang, dan berterima kasih kepada pelapor sebelumnya."
-    },
+    "notes": "KaR-Tel LLP operates the Beeline brand in Kazakhstan. Its security.txt points to a responsible disclosure policy that accepts reports at security@beeline.kz, states it will not take legal action when the rules are followed, offers no monetary reward, and thanks past reporters.",
     "program_type": "active"
   },
   {
@@ -111,10 +105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling.",
-      "id": "Kanal pelaporan kerentanan lembaga keuangan; kontak keamanan dan pedoman pengungkapan terkoordinasi; penanganan kerentanan operasional."
-    }
+    "notes": "Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling."
   },
   {
     "id": "kz-gamechanger-responsible-disclosure",
@@ -150,10 +141,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Detailed policy with scope, prohibited actions and AI/prompt-injection rules. It explicitly says it does not grant permission for acts prohibited by Kazakh law and does not override legislation.",
-      "id": "Kebijakan terperinci dengan cakupan, tindakan terlarang, dan aturan AI/prompt injection. Dinyatakan secara eksplisit bahwa kebijakan tidak memberi izin atas tindakan yang dilarang hukum Kazakhstan dan tidak menggantikan peraturan perundang-undangan."
-    }
+    "notes": "Detailed policy with scope, prohibited actions and AI/prompt-injection rules. It explicitly says it does not grant permission for acts prohibited by Kazakh law and does not override legislation."
   },
   {
     "id": "kz-kazakhstan-invest-gov-kz-cluster",
@@ -188,10 +176,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; security.txt cluster on government investment sites, security@kazinsys.kz; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; klaster security.txt situs investasi pemerintah, security@kazinsys.kz; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; security.txt cluster on government investment sites, security@kazinsys.kz; passive-findings channel"
   },
   {
     "id": "kz-kz-cert",
@@ -225,10 +210,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; team@cert.gov.kz, Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID); passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; team@cert.gov.kz, Telegram @kzcert, hotline 1400; kerentanan situs pemerintah lewat TumarOne (lihat PAID); kanal temuan pasif"
-    }
+    "notes": "no recognition promised; team@cert.gov.kz, Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID); passive-findings channel"
   },
   {
     "id": "kz-presidential-affairs-medical-center-securitytxt",
@@ -265,10 +247,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "State hospital; its security.txt is maintained with developer Kazinsys and has no policy page.",
-      "id": "Rumah sakit negara; security.txt-nya dikelola bersama pengembang Kazinsys dan tidak memiliki halaman kebijakan."
-    }
+    "notes": "State hospital; its security.txt is maintained with developer Kazinsys and has no policy page."
   },
   {
     "id": "kz-tumar-one-bug-bounty-platform-bugbounty-kz-bugbounty-kg",
@@ -295,10 +274,7 @@
       "hall_of_fame"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "per program; platform quotes an average payout of USD 1,840 over the last 30 days",
-      "id": "per program; platform quotes an average payout of USD 1,840 over the last 30 days"
-    },
+    "reward_details": "per program; platform quotes an average payout of USD 1,840 over the last 30 days",
     "languages": [
       "EN",
       "RU"
@@ -306,9 +282,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Secondary, paid platform (not an unpaid VDP). Operated by KazHackStan LLP, Astana; the same platform runs bugbounty.kz and bugbounty.kg (Kyrgyzstan). Public programs are advertised for Kaspi, eGov, MBank, Kcell and others; \"wall of fame\" for top 10 each season. Programs are contractual, which authorizes testing, but no public safe-harbor statement was found in the public offer excerpt I read. Researchers worldwide are addressed.",
-      "id": "Sekunder, platform berbayar (bukan VDP tanpa hadiah). Dioperasikan KazHackStan LLP, Astana; platform yang sama menjalankan bugbounty.kz dan bugbounty.kg (Kyrgyzstan). Program publik diiklankan untuk Kaspi, eGov, MBank, Kcell, dan lainnya; \"wall of fame\" untuk 10 teratas tiap musim. Program bersifat kontraktual sehingga pengujian diotorisasi, tetapi tidak ditemukan pernyataan safe harbor publik pada kutipan public offer yang saya baca. Peneliti seluruh dunia dituju."
-    }
+    "notes": "Secondary, paid platform (not an unpaid VDP). Operated by KazHackStan LLP, Astana; the same platform runs bugbounty.kz and bugbounty.kg (Kyrgyzstan). Public programs are advertised for Kaspi, eGov, MBank, Kcell and others; \"wall of fame\" for top 10 each season. Programs are contractual, which authorizes testing, but no public safe-harbor statement was found in the public offer excerpt I read. Researchers worldwide are addressed."
   }
 ]

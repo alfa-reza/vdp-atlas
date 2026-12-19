@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "GN"
+  },
+  "entries": {
+    "gn-gn-cert-anssi": {
+      "notes": "tanpa pengakuan yang dijanjikan; incident.gncert@anssi.gov.gn, platform DjamaSutura; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "gn-gn-cert-anssi": {
+      "notes": "e32bdc40"
+    }
+  }
+}

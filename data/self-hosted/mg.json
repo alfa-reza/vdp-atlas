@@ -32,9 +32,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "RFC 2350 profile (v1.0, Mar 2026) lists a proactive vulnerability-disclosure coordination service between security researchers and publishers/operators; report via https://www.cirt.mg/signaler or incident@cirt.mg; constituency is Madagascar institutions/operators/citizens, no explicit nationality bar for researchers",
-      "id": "profil RFC 2350 (v1.0, Mar 2026) mencantumkan layanan proaktif koordinasi disclosure kerentanan antara peneliti keamanan dan penerbit/operator; lapor via https://www.cirt.mg/signaler atau incident@cirt.mg; konstituensi institusi/operator/warga Madagaskar, tanpa batasan kewarganegaraan eksplisit bagi peneliti"
-    }
+    "notes": "RFC 2350 profile (v1.0, Mar 2026) lists a proactive vulnerability-disclosure coordination service between security researchers and publishers/operators; report via https://www.cirt.mg/signaler or incident@cirt.mg; constituency is Madagascar institutions/operators/citizens, no explicit nationality bar for researchers"
   }
 ]

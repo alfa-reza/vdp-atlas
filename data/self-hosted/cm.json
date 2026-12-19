@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; 24/7, alerts@cirt.cm; also does digital forensics; passive findings only; report-incident page requires direct browser verification; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; 24/7, alerts@cirt.cm; juga melakukan forensik digital; temuan pasif saja; halaman pelaporan insiden perlu diverifikasi langsung di browser; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; 24/7, alerts@cirt.cm; also does digital forensics; passive findings only; report-incident page requires direct browser verification; passive-findings channel"
   },
   {
     "id": "cm-grace-technologie",
@@ -67,15 +64,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "The responsible disclosure programme is described as open to accredited security researchers.",
-      "id": "Program pengungkapan bertanggung jawab disebut terbuka hanya bagi peneliti keamanan terakreditasi."
+      "description": "The responsible disclosure programme is described as open to accredited security researchers."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Technology company in Cameroon. Its security page describes a responsible disclosure programme with reports sent to security@gracetechnologie.com. No disclosure policy details, reward amounts or safe harbor statement are published.",
-      "id": "Perusahaan teknologi di Kamerun. Halaman keamanannya menjelaskan program pengungkapan bertanggung jawab dengan laporan dikirim ke security@gracetechnologie.com. Tidak ada rincian kebijakan divulgasi, nominal imbalan, atau pernyataan safe harbor yang dipublikasikan."
-    },
+    "notes": "Technology company in Cameroon. Its security page describes a responsible disclosure programme with reports sent to security@gracetechnologie.com. No disclosure policy details, reward amounts or safe harbor statement are published.",
     "program_type": "passive"
   },
   {
@@ -110,9 +103,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "thanks to good-faith reporters; ack 2 workdays; confirm exact email live (Cloudflare-masked); passive-findings channel",
-      "id": "terima kasih untuk pelapor beritikad baik; ack 2 hari kerja; konfirmasi email pasti secara live (ter-mask Cloudflare); kanal temuan pasif"
-    }
+    "notes": "thanks to good-faith reporters; ack 2 workdays; confirm exact email live (Cloudflare-masked); passive-findings channel"
   }
 ]

@@ -2,3 +2,6 @@
 /data/platforms/ @alfa-reza
 /.github/workflows/ @alfa-reza
 /.circleci/ @alfa-reza
+
+# Locale maintainers
+/locales/id/ @alfa-reza

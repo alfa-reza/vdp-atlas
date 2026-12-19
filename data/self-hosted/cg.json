@@ -30,10 +30,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National cybersecurity authority of the Republic of Congo. Its official contact page accepts cybersecurity incident reports by email or phone; it publishes no safe harbor or reward terms.",
-      "id": "Otoritas keamanan siber nasional Republik Kongo. Halaman kontak resminya menerima laporan insiden keamanan siber melalui email atau telepon; tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan."
-    },
+    "notes": "National cybersecurity authority of the Republic of Congo. Its official contact page accepts cybersecurity incident reports by email or phone; it publishes no safe harbor or reward terms.",
     "program_type": "passive"
   },
   {
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; local contact, no policy; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kontak lokal, tanpa kebijakan; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; local contact, no policy; passive-findings channel"
   },
   {
     "id": "cg-pssn-congo-vulnerability-reporting",
@@ -105,9 +99,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PSSN (Plateforme de Sensibilisation sur la Sécurité Numérique) is the national awareness/reporting platform; its footer names CIRAS (Centre d'Informatique et de Recherche de l'Armée et de la Sécurité, ciras.cg). The digital ministry describes a national SOC and CERT (numerique.gouv.cg), and ANSSI Congo (anssi.cg) is the national cybersecurity authority. The vulnerability form asks for reporter identity/contact and details, and promises confidentiality of identity and report. No scope, SLA, safe harbor or reward is published.",
-      "id": "PSSN (Plateforme de Sensibilisation sur la Sécurité Numérique) is the national awareness/reporting platform; its footer names CIRAS (Centre d'Informatique et de Recherche de l'Armée et de la Sécurité, ciras.cg). The digital ministry describes a national SOC and CERT (numerique.gouv.cg), and ANSSI Congo (anssi.cg) is the national cybersecurity authority. The vulnerability form asks for reporter identity/contact and details, and promises confidentiality of identity and report. No scope, SLA, safe harbor or reward is published."
-    }
+    "notes": "PSSN (Plateforme de Sensibilisation sur la Sécurité Numérique) is the national awareness/reporting platform; its footer names CIRAS (Centre d'Informatique et de Recherche de l'Armée et de la Sécurité, ciras.cg). The digital ministry describes a national SOC and CERT (numerique.gouv.cg), and ANSSI Congo (anssi.cg) is the national cybersecurity authority. The vulnerability form asks for reporter identity/contact and details, and promises confidentiality of identity and report. No scope, SLA, safe harbor or reward is published."
   }
 ]

@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BO"
+  },
+  "entries": {
+    "bo-agetic-csirt": {
+      "notes": "Terbuka untuk peneliti internasional. Mekanisme kerentanan resmi \"Muro de la Fama\" (CGII/AGETIC): formulir menerima kategori \"Vulnerabilidades\" dari pelapor eksternal, PoC/mekanisme verifikasi wajib, CGII memvalidasi laporan dan memberi poin per tipe kerentanan dengan ranking publik (alias, avatar, total poin/laporan); terbuka bagi semua orang yang berminat; tanpa safe harbor eksplisit tertulis."
+    },
+    "bo-gadsc-santa-cruz": {
+      "notes": "Portal keamanan GADSC Santa Cruz dengan cakupan terdefinisi, HoF, dan constancia tertulis, tetapi tanpa klausul safe harbor tertulis."
+    },
+    "bo-senamhi": {
+      "notes": "Layanan meteorologi dan hidrologi nasional Bolivia. Menerbitkan security.txt RFC 9116 di akar situs dengan kontak dirmethi@senamhi.gob.bo, tetapi URL kebijakan yang dirujuk (https://www.senamhi.gob.bo/politica-seguridad) mengembalikan 404, sehingga teks kebijakan atau safe harbor tidak dapat dibaca."
+    }
+  },
+  "_hashes": {
+    "bo-agetic-csirt": {
+      "notes": "94264386"
+    },
+    "bo-gadsc-santa-cruz": {
+      "notes": "15a5f042"
+    },
+    "bo-senamhi": {
+      "notes": "23c53c27"
+    }
+  }
+}

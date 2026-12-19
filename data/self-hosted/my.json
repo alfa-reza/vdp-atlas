@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; dozens of bnm.gov.my subdomains, csdstu@bnm.gov.my (representative URL, aggregator-sourced; verify live); central bank = critical financial infrastructure, passive findings only; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; puluhan subdomain bnm.gov.my, csdstu@bnm.gov.my (URL representatif, sumber agregator; verifikasi live); bank sentral = infrastruktur keuangan kritis, temuan pasif saja; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; dozens of bnm.gov.my subdomains, csdstu@bnm.gov.my (representative URL, aggregator-sourced; verify live); central bank = critical financial infrastructure, passive findings only; passive-findings channel"
   },
   {
     "id": "my-cybersarawak-incident-report",
@@ -61,10 +58,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "CyberSarawak Helpdesk incident report form run by the Sarawak Multimedia Authority (SMA) Cyber Security Unit under the Sarawak state government; the form includes 'Vulnerabilities Report' among the incident types. No safe-harbour or testing authorisation is stated.",
-      "id": "Formulir pelaporan insiden Helpdesk CyberSarawak yang dikelola Unit Keamanan Siber Sarawak Multimedia Authority (SMA) di bawah pemerintah negara bagian Sarawak; formulir mencantumkan 'Vulnerabilities Report' sebagai salah satu jenis insiden. Tidak ada pernyataan safe harbour atau izin pengujian."
-    },
+    "notes": "CyberSarawak Helpdesk incident report form run by the Sarawak Multimedia Authority (SMA) Cyber Security Unit under the Sarawak state government; the form includes 'Vulnerabilities Report' among the incident types. No safe-harbour or testing authorisation is stated.",
     "featured_beginner": false,
     "country_code": "MY",
     "pgp_key_url": null,
@@ -107,10 +101,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; security.txt contact webmaster@dof.gov.my; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kontak security.txt webmaster@dof.gov.my; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; security.txt contact webmaster@dof.gov.my; passive-findings channel"
   },
   {
     "id": "my-funding-societies-malaysia",
@@ -144,10 +135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hall of Fame for substantial contributors; sibling of Modalku Indonesia.",
-      "id": "Hall of Fame untuk kontributor substansial; saudara dari Modalku Indonesia."
-    }
+    "notes": "Hall of Fame for substantial contributors; sibling of Modalku Indonesia."
   },
   {
     "id": "my-idataraya",
@@ -181,10 +169,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Discretionary recognition only; partial safe harbor stated in policy (read live policy for scope and third-party terms); ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live.",
-      "id": "Pengakuan hanya diskresioner; safe harbor bersyarat tertulis di kebijakan (baca kebijakan langsung untuk cakupan dan ketentuan pihak ketiga); konfirmasi ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan langsung."
-    }
+    "notes": "Discretionary recognition only; partial safe harbor stated in policy (read live policy for scope and third-party terms); ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live."
   },
   {
     "id": "my-integraxor-scada",
@@ -218,10 +203,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "IntegraXor, a SCADA product from Malaysia-based Ecava, publishes a dedicated bug bounty program page.",
-      "id": "IntegraXor, produk SCADA dari Ecava yang berbasis di Malaysia, menyediakan halaman program bug bounty khusus."
-    }
+    "notes": "IntegraXor, a SCADA product from Malaysia-based Ecava, publishes a dedicated bug bounty program page."
   },
   {
     "id": "my-jakoa",
@@ -256,10 +238,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; security.txt contact webmaster@jakoa.gov.my; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kontak security.txt webmaster@jakoa.gov.my; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; security.txt contact webmaster@jakoa.gov.my; passive-findings channel"
   },
   {
     "id": "my-jmg-csirt-department-of-mineral-and-geoscience-malaysia-incident-re",
@@ -294,10 +273,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Incidents involving JMG systems, accounts, websites and apps are reported to helpdesk@jmg.gov.my. No vulnerability disclosure terms, safe harbor, HoF or reward are stated; this is an incident-response contact.",
-      "id": "Insiden pada sistem, akun, situs, dan aplikasi JMG dilaporkan ke helpdesk@jmg.gov.my. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah; ini kanal respons insiden."
-    }
+    "notes": "Incidents involving JMG systems, accounts, websites and apps are reported to helpdesk@jmg.gov.my. No vulnerability disclosure terms, safe harbor, HoF or reward are stated; this is an incident-response contact."
   },
   {
     "id": "my-lumos-srkk",
@@ -331,10 +307,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. security acknowledgements \"planned for GA\"; first-name opportunity; AI-safety vulnerability classes explicitly in scope (prompt injection, output-validation bypass, Atlas grounding bypass); explicitly not a paid bounty; anonymous reports accepted (no credit); security@srkk.com",
-      "id": "Terbuka untuk peneliti internasional. security acknowledgements \"planned for GA\"; peluang nama pertama; kelas kerentanan keamanan AI eksplisit dalam cakupan (prompt injection, output-validation bypass, Atlas grounding bypass); eksplisit bukan bounty berbayar; laporan anonim diterima (tanpa kredit); security@srkk.com"
-    }
+    "notes": "Open to international researchers. security acknowledgements \"planned for GA\"; first-name opportunity; AI-safety vulnerability classes explicitly in scope (prompt injection, output-validation bypass, Atlas grounding bypass); explicitly not a paid bounty; anonymous reports accepted (no credit); security@srkk.com"
   },
   {
     "id": "my-mycert-coordinated-vulnerability-disclosure-cvd",
@@ -368,10 +341,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CERT (CyberSecurity Malaysia) coordinated disclosure. Reports go to cvd@cybersecurity.my with product/vendor details and an optional PGP key. No bounty, no safe-harbor statement and no HoF are published on this page; reporters may opt in or out of being named.",
-      "id": "Pengungkapan terkoordinasi oleh CERT nasional (CyberSecurity Malaysia). Laporan ke cvd@cybersecurity.my dengan detail produk/vendor dan PGP opsional. Tidak ada bounty, pernyataan safe harbor, atau Hall of Fame di halaman ini; pelapor dapat memilih dicantumkan namanya atau tidak."
-    }
+    "notes": "National CERT (CyberSecurity Malaysia) coordinated disclosure. Reports go to cvd@cybersecurity.my with product/vendor details and an optional PGP key. No bounty, no safe-harbor statement and no HoF are published on this page; reporters may opt in or out of being named."
   },
   {
     "id": "my-nacsa-incident-reporting",
@@ -397,10 +367,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Official incident report form of Malaysia's National Cyber Security Agency (NACSA) for non-NCII agencies; NCII agencies must report through the NC4 Portal. The site Security Policy states that attempts to break into or hack the portal are prohibited and an offence under the Computer Crimes Act 1997, so no testing authorisation is claimed.",
-      "id": "Formulir resmi pelaporan insiden Badan Keamanan Siber Nasional Malaysia (NACSA) untuk instansi non-NCII; instansi NCII wajib melapor melalui Portal NC4. Kebijakan Keamanan situs menyatakan bahwa upaya membobol atau meretas portal dilarang dan merupakan tindak pidana menurut Undang-Undang Kejahatan Komputer 1997, sehingga tidak ada klaim izin pengujian."
-    },
+    "notes": "Official incident report form of Malaysia's National Cyber Security Agency (NACSA) for non-NCII agencies; NCII agencies must report through the NC4 Portal. The site Security Policy states that attempts to break into or hack the portal are prohibited and an offence under the Computer Crimes Act 1997, so no testing authorisation is claimed.",
     "featured_beginner": false,
     "country_code": "MY",
     "pgp_key_url": null,
@@ -434,10 +401,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Policy published on OCBC Bank (Malaysia) Berhad's own site and covering OCBC Bank (Malaysia) Berhad and OCBC Al-Amin Bank Berhad; the report form redirects to the Bank's appointed vendor at vdp.ocbc.com. The policy lists restricted actions and states reports are made without expectation of reward.",
-      "id": "Kebijakan diterbitkan di situs resmi OCBC Bank (Malaysia) Berhad dan mencakup OCBC Bank (Malaysia) Berhad serta OCBC Al-Amin Bank Berhad; formulir laporan dialihkan ke vendor yang ditunjuk Bank di vdp.ocbc.com. Kebijakan mencantumkan tindakan terlarang dan menyatakan laporan dibuat tanpa mengharapkan imbalan."
-    },
+    "notes": "Policy published on OCBC Bank (Malaysia) Berhad's own site and covering OCBC Bank (Malaysia) Berhad and OCBC Al-Amin Bank Berhad; the report form redirects to the Bank's appointed vendor at vdp.ocbc.com. The policy lists restricted actions and states reports are made without expectation of reward.",
     "featured_beginner": false,
     "country_code": "MY",
     "pgp_key_url": null,
@@ -479,10 +443,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Cyber Security Incident Response Team of the Pahang state government. Incident reports are emailed to csirt@pahang.gov.my and recorded in the state ICT security system at cert.pahang.gov.my. No vulnerability disclosure policy or safe-harbor statement is published.",
-      "id": "Tim Tanggap Insiden Keamanan Siber pemerintah negara bagian Pahang. Laporan insiden dikirim ke csirt@pahang.gov.my dan dicatat di sistem keamanan ICT negara bagian cert.pahang.gov.my. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
-    }
+    "notes": "Cyber Security Incident Response Team of the Pahang state government. Incident reports are emailed to csirt@pahang.gov.my and recorded in the state ICT security system at cert.pahang.gov.my. No vulnerability disclosure policy or safe-harbor statement is published."
   },
   {
     "id": "my-peripamo",
@@ -516,10 +477,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "\"Hall of thanks: to be populated\"; still empty, credit at fix release; ack ≤3 workdays, triage ≤10 workdays; scanner-only reports without exploitable impact are out of scope; confirm the reporting email directly on the live page",
-      "id": "\"Hall of thanks: to be populated\"; masih kosong, kredit saat perbaikan dirilis; akui ≤3 hari kerja, triase ≤10 hari kerja; laporan murni pemindai tanpa dampak yang dapat dieksploitasi di luar cakupan; konfirmasi email pelaporan langsung di halaman resmi"
-    }
+    "notes": "\"Hall of thanks: to be populated\"; still empty, credit at fix release; ack ≤3 workdays, triage ≤10 workdays; scanner-only reports without exploitable impact are out of scope; confirm the reporting email directly on the live page"
   },
   {
     "id": "my-sabah-davetsa",
@@ -555,10 +513,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "dvsskie@sabah.gov.my; passive findings only",
-      "id": "dvsskie@sabah.gov.my; temuan pasif saja"
-    }
+    "notes": "dvsskie@sabah.gov.my; passive findings only"
   },
   {
     "id": "my-sgcsirt-sabah-government-cyber-security-incident-response-team",
@@ -593,10 +548,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Sabah state CSIRT under the Sabah Digital Technology and Innovation Department; handles incidents, vulnerabilities and artifacts for the state public sector. Reports to Keselamatan.JTDI@sabah.gov.my or +06 088 368890. No public VDP policy, safe harbor, HoF or reward.",
-      "id": "CSIRT negara bagian Sabah di bawah Sabah Digital Technology and Innovation Department; menangani insiden, kerentanan, dan artifak untuk sektor publik negara bagian. Laporan ke Keselamatan.JTDI@sabah.gov.my atau +06 088 368890. Tidak ada kebijakan VDP publik, safe harbor, Hall of Fame, atau hadiah."
-    }
+    "notes": "Sabah state CSIRT under the Sabah Digital Technology and Innovation Department; handles incidents, vulnerabilities and artifacts for the state public sector. Reports to Keselamatan.JTDI@sabah.gov.my or +06 088 368890. No public VDP policy, safe harbor, HoF or reward."
   },
   {
     "id": "my-tvh-responsible-disclosure",
@@ -628,10 +580,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "TVH Malaysia publishes a public responsible disclosure policy that asks researchers to email findings directly, promises not to take legal action when the rules are followed, and offers Hall of Fame recognition.",
-      "id": "TVH Malaysia menerbitkan kebijakan responsible disclosure publik yang meminta peneliti mengirim temuan langsung melalui email, berjanji tidak menempuh tindakan hukum bila aturan dipatuhi, dan menawarkan pengakuan di Hall of Fame."
-    }
+    "notes": "TVH Malaysia publishes a public responsible disclosure policy that asks researchers to email findings directly, promises not to take legal action when the rules are followed, and offers Hall of Fame recognition."
   },
   {
     "id": "my-u-mobile",
@@ -665,10 +614,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; ⚠️ weak class: report rights assigned and even disclosing that you reported is banned; response not guaranteed; passive findings only in practice; Bugreport@u.com.my (official URL slug is misleading; page content verified as the VDP)",
-      "id": "tanpa pengakuan yang dijanjikan; ⚠️ kelas lemah: hak atas laporan dialihkan dan bahkan mengungkap fakta telah melapor dilarang; respons tidak dijamin; dalam praktik hanya temuan pasif; Bugreport@u.com.my (slug URL resmi menyesatkan; isi halaman terverifikasi sebagai VDP)"
-    }
+    "notes": "no recognition promised; ⚠️ weak class: report rights assigned and even disclosing that you reported is banned; response not guaranteed; passive findings only in practice; Bugreport@u.com.my (official URL slug is misleading; page content verified as the VDP)"
   },
   {
     "id": "my-um-umcert-incident-reporting",
@@ -694,10 +640,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "UMCert reporting channel from University of Malaya's Department of Digital Technology: ICT security incidents must be reported by email to ictsecurity@um.edu.my with details of the incident. No VDP, reward or safe-harbour statement.",
-      "id": "Saluran pelaporan UMCert dari Departemen Teknologi Digital University of Malaya: insiden keamanan ICT harus dilaporkan melalui email ke ictsecurity@um.edu.my dengan rincian insiden. Tidak ada VDP, imbalan, atau pernyataan safe harbour."
-    },
+    "notes": "UMCert reporting channel from University of Malaya's Department of Digital Technology: ICT security incidents must be reported by email to ictsecurity@um.edu.my with details of the incident. No VDP, reward or safe-harbour statement.",
     "featured_beginner": false,
     "country_code": "MY",
     "pgp_key_url": null,
@@ -731,10 +674,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "RFC 9116 security.txt with Contact mailto:webmaster@utm.my, Expires 2027-11-01, Preferred-Languages en, ms and Canonical https://www.utm.my/.well-known/security.txt. No Policy field and no safe-harbour statement; the contact is a general webmaster mailbox.",
-      "id": "security.txt sesuai RFC 9116 dengan Contact mailto:webmaster@utm.my, Expires 2027-11-01, Preferred-Languages en, ms, dan Canonical https://www.utm.my/.well-known/security.txt. Tidak ada kolom Policy dan tidak ada pernyataan safe harbour; kontaknya adalah kotak surat webmaster umum."
-    },
+    "notes": "RFC 9116 security.txt with Contact mailto:webmaster@utm.my, Expires 2027-11-01, Preferred-Languages en, ms and Canonical https://www.utm.my/.well-known/security.txt. No Policy field and no safe-harbour statement; the contact is a general webmaster mailbox.",
     "featured_beginner": false,
     "country_code": "MY",
     "pgp_key_url": null,

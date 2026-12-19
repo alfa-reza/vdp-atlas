@@ -1,0 +1,425 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "AU"
+  },
+  "entries": {
+    "au-abc": {
+      "notes": "security.txt mencantumkan kontak keamanan dan Pedoman Pengungkapan Bertanggung Jawab. Halaman pedoman berada di balik tantangan bot saat diperiksa, sehingga ketentuannya tidak dapat dibaca."
+    },
+    "au-act-government-vdp": {
+      "notes": "VDP Pemerintah ACT untuk berbagi temuan dengan Hall of Fame opsional; secara eksplisit tidak mengizinkan pengujian penetrasi atau memberikan safe harbor."
+    },
+    "au-airtasker": {
+      "notes": "security.txt memuat alamat kontak keamanan. Kolom Expires sudah lewat, sehingga berkas mungkin kedaluwarsa."
+    },
+    "au-airwallex": {
+      "notes": "Cakupan pada dasarnya semua layanan web milik Airwallex di *.airwallex.com yang menangani data pengguna sensitif. Pemindai otomatis, DoS, rekayasa sosial, dan temuan berdampak rendah yang tercantum dikecualikan.",
+      "reward_details": "Hadiah uang sesuai kebijakan panel hadiah; jumlahnya bervariasi menurut tingkat keparahan dan orisinalitas."
+    },
+    "au-alcova": {
+      "notes": "Kebijakan Alcova Software Pty Ltd mencakup produknya sendiri, menetapkan aturan pengujian, dan hanya menawarkan pengakuan publik tanpa bounty uang."
+    },
+    "au-asd-acsc": {
+      "notes": "intake CVD formal ASD: formulir \"Report a vulnerability\" di cyber.gov.au menerima kerentanan sistem/produk Australia berdampak tinggi yang belum diketahui vendor (scope produk/sistem; bukan lisensi umum menguji sistem pemerintah; agency menjalankan VDP mereka sendiri di bawah kerangka ini); tanpa kredit publik dijanjikan"
+    },
+    "au-asic": {
+      "notes": "Program Pengungkapan Kerentanan ASIC menerima laporan lewat email vulnerability.disclosures@asic.gov.au. Tidak ada kompensasi; ASIC mencantumkan nama atau alias pelapor atas permintaan. Cakupan mencakup asic.gov.au, moneysmart.gov.au, dan layanan ASIC lainnya."
+    },
+    "au-athena-home-loans": {
+      "notes": "security.txt mencantumkan email keamanan dan kunci PGP; tidak ada halaman kebijakan yang dipublikasikan."
+    },
+    "au-ausgrid": {
+      "notes": "Operator distribusi listrik (NSW). Akses fisik, eksfiltrasi data, social engineering dan DoS dilarang. Karyawan dan kontraktor yang terlibat dikecualikan. Tanpa batas peserta untuk publik."
+    },
+    "au-aussie-broadband": {
+      "notes": "Hall of Fame (2 nama); eksplisit tanpa kompensasi moneter"
+    },
+    "au-australia-post": {
+      "notes": "pengakuan publik di halaman resmi (daftar tampak kosong; verifikasi live); kontak awal ≤72 jam; scanner otomatis dilarang dan laporan scanner ditolak; hanya akun sendiri"
+    },
+    "au-banksa": {
+      "notes": "Bank Australia (grup Westpac) dengan halaman pengungkapan yang bertanggung jawab."
+    },
+    "au-bendigo-bank": {
+      "notes": "VDP Bendigo Bank di Bugcrowd dengan Ketentuan Pengungkapan Standar Bugcrowd; tidak memiliki lencana Safe Harbor eksplisit."
+    },
+    "au-bupa-australia": {
+      "notes": "Terbuka untuk peneliti internasional. HoF Bugcrowd; tanpa reward moneter; non-disclosure ketat; ⚠️ data kesehatan"
+    },
+    "au-cenet-limited": {
+      "notes": "pengakuan dijanjikan, daftar kosong; email izin dulu"
+    },
+    "au-city-of-bendigo": {
+      "notes": "security.txt memuat alamat email pelaporan kerentanan untuk dewan kota. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour."
+    },
+    "au-commbank": {
+      "notes": "Program pengungkapan kerentanan yang diterbitkan sendiri. Laporan dikirim lewat email ke vulnerability@cba.com.au (tersedia kunci PGP). Halaman ini memuat daftar aktivitas riset yang dilarang dan menyatakan CommBank tidak melepaskan haknya; mereka berterima kasih tetapi tidak memberi kompensasi."
+    },
+    "au-cricket-australia": {
+      "notes": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Register pengakuan publik (38 nama, peneliti internasional terbukti); program tidak mengizinkan pengujian aktif; laporkan temuan insidental saja atau minta izin tertulis dulu; ack ≤5 hari kerja"
+    },
+    "au-department-of-health-disability-and-ageing": {
+      "notes": "Terbuka untuk peneliti internasional. kebijakan disclosure tersendiri di bawah kerangka ACSC: akses sah dengan itikad baik, tanpa eksploitasi/exfiltration; kredit penemu terbukti (daftar 30+ nama); laporan via formulir ASD/ACSC; ⚠️ layanan kredit publik kesehatan; PoC minimal"
+    },
+    "au-department-of-home-affairs": {
+      "notes": "Program Pengungkapan Kerentanan Departemen Home Affairs: email VulnerabilityDisclosure@homeaffairs.gov.au. Departemen tidak membayar laporan dan menerbitkan ucapan terima kasih dengan izin. Tanggal kedaluwarsa security.txt sudah lewat saat penelitian, tetapi halaman VDP masih aktif."
+    },
+    "au-digital-surge": {
+      "notes": "Program yang dijalankan sendiri, tanpa platform. Cakupan: digitalsurge.com.au, app.digitalsurge.com.au, mcp.digitalsurge.com.au dan aplikasi iOS/Android terbaru. Uji dengan akun sendiri; laporan lewat email dengan subjek diawali 'Security report'.",
+      "reward_details": "Hadiah dibayarkan dalam USDT di Ethereum untuk temuan valid, belum diketahui sebelumnya, dan dalam cakupan, dinilai berdasarkan keparahan dan dampak nyata."
+    },
+    "au-dopetech": {
+      "notes": "Pengungkapan terkoordinasi untuk situs produksi DopeTech di Australia. Tidak ada program imbalan tunai yang diiklankan. Gunakan hanya akun uji sendiri."
+    },
+    "au-education-services-australia": {
+      "notes": "Temuan non-invasif saja; tidak ada safe harbor formal."
+    },
+    "au-finder": {
+      "notes": "Kebijakan pengungkapan kerentanan situs perbandingan Australia Finder. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "au-flatmates": {
+      "notes": "Platform berbagi rumah asal Australia milik REA Group yang memakai halaman pengungkapan keamanan REA. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "au-frollo": {
+      "notes": "Kebijakan pengungkapan kerentanan Frollo dengan Hall of Fame untuk isu signifikan, tetapi tanpa janji safe harbor."
+    },
+    "au-grok-learning": {
+      "notes": "Platform pendidikan daring asal Australia dengan halaman kebijakan keamanan."
+    },
+    "au-halaxy": {
+      "notes": "security.txt hanya memuat email kontak keamanan."
+    },
+    "au-healthengine": {
+      "notes": "security.txt bertanda tangan dengan alamat kontak keamanan dan referensi kunci PGP."
+    },
+    "au-heidi-health": {
+      "notes": "Platform kesehatan/AI medical scribe. Termasuk lingkup: prompt injection dan manipulasi model AI, persistensi AI. Target triase 5 hari kerja, pengungkapan terkoordinasi maksimal 90 hari. Tanpa batas peserta."
+    },
+    "au-lake-macquarie-city-council": {
+      "notes": "security.txt mengarah ke formulir 'Bug or vulnerability report' di security.lakemac.com.au. Formulir memerlukan JavaScript, sehingga ketentuannya tidak dapat dibaca; tidak ada halaman kebijakan."
+    },
+    "au-lectrum": {
+      "notes": "Produsen Australia dalam OPIE Manufacturing Group. Kebijakan OPIE Platform menerima pengungkapan bertanggung jawab untuk situs dan layanan yang dapat diakses publik, meminta peneliti berhenti setelah kerentanan terkonfirmasi, dan mengecualikan sistem pelanggan, pihak ketiga, dan pemasok."
+    },
+    "au-macquarie-university": {
+      "notes": "izin dulu"
+    },
+    "au-megaport": {
+      "notes": "security.txt menyediakan alamat email pengungkapan kerentanan dan kunci PGP."
+    },
+    "au-member-hub": {
+      "notes": "Platform Australia untuk tim tanggap darurat. Kebijakan pengungkapan bertanggung jawabnya menerima laporan beritikad baik lewat email, tetapi menyatakan bukan undangan terbuka untuk memindai atau menyerang sistemnya. Tidak ada izin pengujian tanpa persetujuan tertulis sebelumnya.",
+      "restriction": "Minta persetujuan tertulis yang menetapkan cakupan dan batas sebelum pengujian keamanan aktif."
+    },
+    "au-monash-university": {
+      "notes": "Monash menjalankan Vulnerability Disclosure Program dan Bug Bounty Program. Laporan dikirim melalui formulir Monash atau kontak security.txt; MON-CSIRT menyatakan tidak memberikan imbalan untuk laporan lewat email.",
+      "reward_details": "Monash menjalankan Program Bug Bounty melalui Bugcrowd di samping VDP-nya; imbalan tidak diberikan untuk pengiriman melalui email."
+    },
+    "au-museum-of-australian-democracy": {
+      "notes": "Museum di Old Parliament House, Canberra. Mencakup sistem miliknya dan layanan pihak ketiga yang dipakai; tanpa scanner otomatis, reverse engineering, atau eksfiltrasi data. Respons awal 4 hari kerja. Tanpa batas peserta."
+    },
+    "au-myob": {
+      "notes": "MYOB adalah penyedia perangkat lunak bisnis Australia yang menerbitkan panduan pelaporan kerentanan."
+    },
+    "au-nsw-department-of-customer-service-vdp": {
+      "notes": "Halaman VDP pilot resmi dibaca langsung; mengundang peneliti keamanan profesional dan publik untuk melaporkan potensi kerentanan pada domain DCS yang terdaftar, dengan Bugcrowd mengelola pengiriman di bawah kebijakan yang diterbitkan sendiri; pengakuan opsional di Hall of Thanks bila laporan menghasilkan perbaikan; tidak ada janji safe harbor yang dipublikasikan, aktivitas harus tetap dalam hukum Australia",
+      "restriction": "Scope pilot terbatas pada domain DCS yang terdaftar di bagian target formulir pengiriman; jangan mengakses, mengubah atau menghapus data yang bukan milik Anda; hindari pengujian yang dapat berdampak pada layanan atau pengguna seperti spam atau DDoS"
+    },
+    "au-openbook-clinical": {
+      "notes": "VDP OpenBook Clinical yang menawarkan safe harbor dan pengakuan Hall of Fame."
+    },
+    "au-oz-lotteries": {
+      "notes": "Operator lotere digital Australia Jumbo Interactive dengan halaman pelaporan keamanan."
+    },
+    "au-prospa": {
+      "notes": "security.txt hanya memuat alamat email pengungkapan kerentanan."
+    },
+    "au-queensland": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa tindakan hukum untuk riset good-faith yang patuh; kontak ≤3 hari kerja"
+    },
+    "au-qut-queensland-university-of-technology": {
+      "notes": "Pernyataan pengungkapan kerentanan QUT yang memberikan safe harbor eksplisit dan mematuhi ISO/IEC 29147."
+    },
+    "au-service-nsw": {
+      "notes": "Mencakup aset milik Service NSW termasuk situs service.nsw.gov.au dan aplikasi Service NSW. Formulir pengiriman di situs resmi; daftar pengakuan dipublikasikan."
+    },
+    "au-servicem8": {
+      "notes": "security.txt hanya memuat email kontak keamanan."
+    },
+    "au-services-australia-mygov": {
+      "notes": "Kebijakan Pengungkapan Risiko Sistem Keamanan Siber untuk Centrelink, Medicare, Child Support, dan myGov. Laporan dikirim ke public.disclosure@servicesaustralia.gov.au; halaman ini menjanjikan konfirmasi dalam 5 hari kerja, balasan dalam 21 hari kerja bila risiko terkonfirmasi, kredit publik yang bersifat opsional, dan menyatakan tidak ada kompensasi.",
+      "restriction": "Kebijakan ini tidak mengizinkan pengujian terhadap sistem Services Australia. Potensi risiko dilaporkan lewat email tanpa melakukan pengujian atau mencoba mengakses sistem."
+    },
+    "au-shell-energy-powershop": {
+      "notes": "pengakuan publik kasus per kasus, tanpa reward; target ack ≤3 hari kerja; minta konfirmasi tertulis sebelum uji aktif; scanning otomatis agresif dilarang"
+    },
+    "au-south-australia": {
+      "notes": "Terbuka untuk peneliti internasional. kebijakan v1.1 (Nov 2025); tanpa SLA"
+    },
+    "au-southern-cross-university": {
+      "notes": "Southern Cross University menerbitkan security.txt RFC 9116 yang ditandatangani PGP, mengarahkan laporan ke csec-reports+bugbounty@scu.edu.au. Tidak ada halaman kebijakan publik yang dirujuk dalam berkas tersebut."
+    },
+    "au-st-george": {
+      "notes": "Bank Australia St. George menjalankan program pengungkapan bertanggung jawab melalui pusat keamanannya."
+    },
+    "au-stirling-city-of-stirling": {
+      "notes": "Proses Pengungkapan Kerentanan dipublikasikan di halaman privasi dewan. Cakupan stirling.wa.gov.au dan subdomainnya serta stirling.net.au. Laporan hanya dalam bahasa Inggris. Tidak ada kompensasi."
+    },
+    "au-tasmania-department-of-education": {
+      "notes": "Kebijakan pengungkapan bertanggung jawab Tasmania DoE yang menawarkan perlindungan safe harbor dari tindakan hukum."
+    },
+    "au-the-card-network": {
+      "notes": "Hanya kanal pelaporan melalui tautan kebijakan responsible disclosure InComm. Pencatatan ini tidak memberi izin pengujian."
+    },
+    "au-tpg-telecom": {
+      "notes": "Saluran pasif: TPG Telecom menerbitkan security.txt sesuai RFC 9116 di tpgtelecom.com.au/.well-known/security.txt (terverifikasi aktif, berlaku hingga 2027-01-01) dengan kontak keamanan vulnerability@tpgtelecom.com.au. Tidak ada tautan kebijakan publik atau teks safe harbor di dalamnya."
+    },
+    "au-treasury": {
+      "notes": "security.txt Perbendaharaan Pemerintah Australia mencantumkan itsecurity@treasury.gov.au sebagai kontak. Tanggal kedaluwarsa (2026-06-30) sudah lewat saat penelitian, jadi kontaknya mungkin tidak lagi aktif."
+    },
+    "au-university-of-melbourne": {
+      "notes": "Bugcrowd; HoF (100+ nama); konfirmasi URL engagement persis live"
+    },
+    "au-university-of-sydney": {
+      "notes": "Halaman keamanan siber University of Sydney mengundang pelaporan aktivitas mencurigakan. Masyarakat umum diarahkan ke ict.askcyber@sydney.edu.au, sedangkan staf, mahasiswa, afiliasi, dan kontraktor menggunakan ict.support@sydney.edu.au. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbour yang dipublikasikan."
+    },
+    "au-university-of-western-australia": {
+      "notes": "security.txt UWA mencantumkan hostmaster@uwa.edu.au, nomor telepon, dan halaman keamanan siber sebagai kontak. Tautan Policy-nya mengarah ke perpustakaan kebijakan umum universitas, bukan VDP khusus."
+    },
+    "au-victoria-api-platform": {
+      "notes": "Terbuka untuk peneliti internasional. kredit penemu; respons ≤5 hari kerja; scope API saja"
+    },
+    "au-victorian-chamber-of-commerce-and-industry-vcci": {
+      "notes": "Kebijakan pengungkapan kerentanan VCCI yang menampilkan kredit kontributor publik, tanpa safe harbor hukum tertulis."
+    },
+    "au-volkis": {
+      "notes": "Volkis adalah konsultan keamanan Australia yang menjalankan program pengungkapan kerentanan dengan hall of fame."
+    },
+    "au-western-australia-cits": {
+      "notes": "Terbuka untuk peneliti internasional. kredit penemu; scope budaya/pariwisata/museum/perpustakaan"
+    },
+    "au-western-australia-department-of-education": {
+      "notes": "Mendorong peneliti melaporkan kerentanan pada empat situs dalam cakupan melalui formulir resmi. Tidak ada kompensasi. Tidak ada pernyataan safe harbour yang dipublikasikan."
+    },
+    "au-western-australia-dtmi-transport": {
+      "notes": "Terbuka untuk peneliti internasional. kredit penemu; ack ≤5 hari; scope transportasi luas"
+    },
+    "au-westpac": {
+      "notes": "Halaman pengungkapan bertanggung jawab di situs Westpac sendiri. Masalah teknis dapat dikirim ke VulnDisclosure@westpac.com.au atau melalui formulir pengungkapan kerentanan yang ditautkan (dikelola di Bugcrowd). Halaman ini tidak memuat pernyataan safe harbor dan tidak menyebut imbalan."
+    },
+    "au-wisetech-global": {
+      "notes": "security.txt bertanda tangan yang mengarah ke alamat email CSIRT, dengan salinan kanonik di wisetechglobal.com dan cargowise.com."
+    }
+  },
+  "_hashes": {
+    "au-abc": {
+      "notes": "3f7c37b9"
+    },
+    "au-act-government-vdp": {
+      "notes": "70a8d1b6"
+    },
+    "au-airtasker": {
+      "notes": "e28814e0"
+    },
+    "au-airwallex": {
+      "notes": "c6013b9d",
+      "reward_details": "4a82b160"
+    },
+    "au-alcova": {
+      "notes": "8d2d4423"
+    },
+    "au-asd-acsc": {
+      "notes": "96ae615a"
+    },
+    "au-asic": {
+      "notes": "1683ac8a"
+    },
+    "au-athena-home-loans": {
+      "notes": "e4a3ee3e"
+    },
+    "au-ausgrid": {
+      "notes": "d8a9d5c9"
+    },
+    "au-aussie-broadband": {
+      "notes": "6efa636e"
+    },
+    "au-australia-post": {
+      "notes": "65ee600f"
+    },
+    "au-banksa": {
+      "notes": "a4077d1b"
+    },
+    "au-bendigo-bank": {
+      "notes": "fe09467b"
+    },
+    "au-bupa-australia": {
+      "notes": "56d341c4"
+    },
+    "au-cenet-limited": {
+      "notes": "9b3c6413"
+    },
+    "au-city-of-bendigo": {
+      "notes": "b460d690"
+    },
+    "au-commbank": {
+      "notes": "2d48aeb4"
+    },
+    "au-cricket-australia": {
+      "notes": "8581f1f5"
+    },
+    "au-department-of-health-disability-and-ageing": {
+      "notes": "4f44baf9"
+    },
+    "au-department-of-home-affairs": {
+      "notes": "07a99d73"
+    },
+    "au-digital-surge": {
+      "notes": "a7cae1e6",
+      "reward_details": "05583451"
+    },
+    "au-dopetech": {
+      "notes": "d75cd2c9"
+    },
+    "au-education-services-australia": {
+      "notes": "e0fb6f81"
+    },
+    "au-finder": {
+      "notes": "64ac5859"
+    },
+    "au-flatmates": {
+      "notes": "8a2038b5"
+    },
+    "au-frollo": {
+      "notes": "131bbab7"
+    },
+    "au-grok-learning": {
+      "notes": "a5613764"
+    },
+    "au-halaxy": {
+      "notes": "fc2588ca"
+    },
+    "au-healthengine": {
+      "notes": "8627076c"
+    },
+    "au-heidi-health": {
+      "notes": "3eb169b6"
+    },
+    "au-lake-macquarie-city-council": {
+      "notes": "c58022b3"
+    },
+    "au-lectrum": {
+      "notes": "b57026be"
+    },
+    "au-macquarie-university": {
+      "notes": "40d4acf8"
+    },
+    "au-megaport": {
+      "notes": "f5b6516a"
+    },
+    "au-member-hub": {
+      "notes": "4a294fa2",
+      "restriction": "3cbfdc06"
+    },
+    "au-monash-university": {
+      "notes": "205e41f9",
+      "reward_details": "d30c5ce0"
+    },
+    "au-museum-of-australian-democracy": {
+      "notes": "aa8053a9"
+    },
+    "au-myob": {
+      "notes": "f91cd757"
+    },
+    "au-nsw-department-of-customer-service-vdp": {
+      "notes": "00a940cb",
+      "restriction": "221dc7ee"
+    },
+    "au-openbook-clinical": {
+      "notes": "1de0e897"
+    },
+    "au-oz-lotteries": {
+      "notes": "29366d7a"
+    },
+    "au-prospa": {
+      "notes": "f0e8d3dd"
+    },
+    "au-queensland": {
+      "notes": "32a712cf"
+    },
+    "au-qut-queensland-university-of-technology": {
+      "notes": "330bc9e8"
+    },
+    "au-service-nsw": {
+      "notes": "7e377366"
+    },
+    "au-servicem8": {
+      "notes": "fc2588ca"
+    },
+    "au-services-australia-mygov": {
+      "notes": "73e3644c",
+      "restriction": "aced6148"
+    },
+    "au-shell-energy-powershop": {
+      "notes": "5f6ae0e9"
+    },
+    "au-south-australia": {
+      "notes": "4ae9d3e5"
+    },
+    "au-southern-cross-university": {
+      "notes": "a6cc8e57"
+    },
+    "au-st-george": {
+      "notes": "ca82c1e3"
+    },
+    "au-stirling-city-of-stirling": {
+      "notes": "d9b4004c"
+    },
+    "au-tasmania-department-of-education": {
+      "notes": "63f13d57"
+    },
+    "au-the-card-network": {
+      "notes": "dce64ce4"
+    },
+    "au-tpg-telecom": {
+      "notes": "32b7cd8c"
+    },
+    "au-treasury": {
+      "notes": "a1574789"
+    },
+    "au-university-of-melbourne": {
+      "notes": "9a52643e"
+    },
+    "au-university-of-sydney": {
+      "notes": "bf06a25d"
+    },
+    "au-university-of-western-australia": {
+      "notes": "c3d29acb"
+    },
+    "au-victoria-api-platform": {
+      "notes": "75266170"
+    },
+    "au-victorian-chamber-of-commerce-and-industry-vcci": {
+      "notes": "fdb9ea3b"
+    },
+    "au-volkis": {
+      "notes": "3ec0deca"
+    },
+    "au-western-australia-cits": {
+      "notes": "9c332aa6"
+    },
+    "au-western-australia-department-of-education": {
+      "notes": "5511a23b"
+    },
+    "au-western-australia-dtmi-transport": {
+      "notes": "628fc01f"
+    },
+    "au-westpac": {
+      "notes": "4ec2c586"
+    },
+    "au-wisetech-global": {
+      "notes": "cf20ebf6"
+    }
+  }
+}

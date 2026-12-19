@@ -1,0 +1,303 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "ES"
+  },
+  "entries": {
+    "es-albastar": {
+      "notes": "security.txt mencantumkan itsecurity@albastar.es dengan kunci PGP. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-andaluc-a-soc-andaluc-acert": {
+      "notes": "tanpa pengakuan yang dijanjikan; SOC regional untuk sistem Junta; incidentes.soc@juntadeandalucia.es; kanal temuan pasif"
+    },
+    "es-arsys": {
+      "notes": "Penyedia hosting Spanyol dalam grup IONOS. Kebijakan divulgación responsable-nya menetapkan scope, mendorong peneliti etis melaporkan temuan dalam scope ke security@arsys.es, dan mengakui temuan relevan di hall of fame IONOS. Dinyatakan tidak ada program hadiah bug bounty resmi, dan Arsys tidak akan menuntut peneliti keamanan yang melapor dengan itikad baik sesuai kebijakan."
+    },
+    "es-athento": {
+      "notes": "Perusahaan perangkat lunak manajemen dokumen asal Spanyol yang berkantor pusat di Madrid dengan artikel pengungkapan di Zendesk."
+    },
+    "es-ayuntamiento-de-adeje": {
+      "notes": "security.txt pemerintah kota mencantumkan it@externos.adeje.es sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-banco-de-espana-csirt": {
+      "notes": "Kanal pelaporan passive: security.txt bertanda tangan di sepaesp.es menunjuk CSIRT Banco de España dan halaman pengungkapan kerentanan terkoordinasinya. Tidak ada undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-bigmat": {
+      "notes": "security.txt mencantumkan halaman kontak Spanyol sebagai kanal pelaporan, bahasa pilihan Spanyol dan Portugis. tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-canarias-csirt-can-cibercentro": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT bersama untuk 95 entitas lokal (cabildos/ayuntamientos), operasi 24/7; cibercentro@gobiernodecanarias.org; kanal temuan pasif"
+    },
+    "es-casa-asia": {
+      "notes": "Konsorsium publik; security.txt hanya mencantumkan nomor telepon +34 93 368 08 36 dan menautkan kebijakan privasi, bukan kebijakan keamanan. Berkas kedaluwarsa 2025-11-05 tetapi masih disajikan. tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-catalonia-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT Generalitat (anggota FIRST); cert@ciberseguretat.cat; bug bounty akses terkontrol terpisah di PAID; kanal temuan pasif"
+    },
+    "es-catalunyapress": {
+      "notes": "security.txt mencantumkan alamat dukungan operator soporte@bigpress.net sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-ccn-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; CERT sektor publik Spanyol (CNI); koordinasi CVD Spanyol berada di INCIBE-CERT; isi halaman RFC 2350 perlu verifikasi langsung; incidentes@ccncert.cni.es; kanal temuan pasif"
+    },
+    "es-city-of-madrid": {
+      "notes": "VDP munisipal dengan safe harbor eksplisit dan hall of fame."
+    },
+    "es-comunidad-madrid-csirt": {
+      "notes": "Agensi siber regional dan CSIRT Comunidad de Madrid, yang dibentuk oleh Ley 14/2023. Agencia de Ciberseguridad mengoordinasi keamanan siber regional dan menjalankan CSIRT untuk administrasi publik dan dukungan kepada entitas lokal. Kontak insiden dan keamanan siber: agencia@cibermad.com. Halaman publik tidak mempublikasikan aturan pengujian atau safe harbor.",
+      "restriction": "Layanan CSIRT dan koordinasi Agencia de Ciberseguridad de la Comunidad de Madrid ditujukan kepada administrasi publik dan entitas lokal di Comunidad de Madrid."
+    },
+    "es-consell-insular-de-formentera": {
+      "notes": "Security.txt platform pariwisata Consell Insular de Formentera meminta siapa pun yang menemukan celah keamanan di situsnya untuk menulis. Tidak ada izin pengujian yang dinyatakan, jadi ini hanya kontak pelaporan."
+    },
+    "es-crazytime": {
+      "notes": "Security.txt mencantumkan info@crazytime.es untuk laporan keamanan. Tidak ditemukan kebijakan pengungkapan kerentanan dan tidak ada izin pengujian, jadi ini hanya kontak pelaporan."
+    },
+    "es-csirt-gal-amtega": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT Galicia yang mencakup administrasi lokal; tidak ditemukan email peneliti langsung; gunakan 012@xunta.gal dengan subjek CSIRT.gal yang jelas; kanal temuan pasif"
+    },
+    "es-cyberzaintza-basque-country": {
+      "notes": "Kebijakan pengungkapan badan siber regional dengan pengakuan."
+    },
+    "es-dacoruna": {
+      "notes": "Security.txt mencantumkan seguridade@dacoruna.gal dan sistemas@dacoruna.gal sebagai kontak keamanan. Tidak ditemukan kebijakan pengungkapan dan tidak ada izin pengujian, jadi ini hanya kontak pelaporan."
+    },
+    "es-devuego": {
+      "notes": "Basis data video game Spanyol. security.txt-nya mencantumkan admin@devuego.es sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-didit": {
+      "notes": "Ditempatkan di Spanyol berdasarkan pendiri dari Barcelona dan pelaporan Inggris atau Spanyol, meski memakai domain .me. Uji hanya dengan akun dan data yang dibuat sendiri.",
+      "reward_details": "Didit dapat menawarkan imbalan atas kebijakannya berdasarkan dampak dan kualitas laporan."
+    },
+    "es-ecam": {
+      "notes": "Security.txt sekolah film ini mencantumkan informatica@ecam.es untuk laporan keamanan. Tidak ditemukan kebijakan pengungkapan dan tidak ada izin pengujian, jadi ini hanya kontak pelaporan."
+    },
+    "es-educamadrid-007": {
+      "notes": "Pelaporan kerentanan platform pendidikan dengan hall of fame."
+    },
+    "es-flanks": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-illes-balears-ib-digital-consell-de-mallorca": {
+      "notes": "tanpa pengakuan yang dijanjikan; strategi keamanan siber Balearic baru (€20,5 jt, Jun 2026); tahap 2 memperluas layanan ke administrasi lokal; belum ada kontak peneliti, pantau 2027; Consell de Mallorca mengelola 37 situs municipio; kanal temuan pasif"
+    },
+    "es-im-medico": {
+      "notes": "Publimas Digital menerbitkan kontak pelaporan security.txt untuk IM Médico; halaman policy yang ditautkan hanya membahas perlindungan data. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-laliga": {
+      "notes": "LALIGA menerbitkan policy pelaporan kerentanan untuk aplikasi web dan selulernya dan menghargai pemberitahuan bertanggung jawab oleh peneliti keamanan; tidak ada izin pengujian yang dinyatakan dalam teks policy yang terbaca."
+    },
+    "es-m-laga": {
+      "notes": "halaman CVD tipis"
+    },
+    "es-navarra-cybersecurity-center-navcc": {
+      "notes": "Pusat keamanan siber Pemerintah Navarra, dijalankan layanan Telekomunikasi, Infrastruktur, dan Keamanan Siber. Halaman kontak mencantumkan info@navcc.es. Tidak ada kebijakan pengungkapan kerentanan, aturan pengujian, atau safe harbor."
+    },
+    "es-objetivo-castilla-la-mancha": {
+      "notes": "Kanal pelaporan passive: security.txt situs berita Castilla-La Mancha ini mencantumkan kontak webmaster. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-pccomponentes": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk organisasi PcComponentes asal Spanyol, terlihat di etalase Portugisnya; tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-plexicus": {
+      "notes": "Kebijakan pengungkapan terkoordinasi untuk perangkat lunak yang dapat dipasang menurut EU Cyber Resilience Act; staging memerlukan izin tertulis dan pengujian produksi tidak pernah diizinkan.",
+      "restriction": "Staging hanya boleh diuji dengan izin tertulis sebelumnya dari security@plexicus.ai; produksi tidak pernah diizinkan untuk pengujian. Salinan yang dipasang sendiri boleh diuji."
+    },
+    "es-pressdigital": {
+      "notes": "Surat kabar digital Spanyol. security.txt-nya mencantumkan alamat dukungan operator soporte@bigpress.net sebagai kontak, kontak operator yang sama dengan CatalunyaPress. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-real-academia-espanola": {
+      "notes": "Kanal pelaporan passive: security.txt akademi bahasa Spanyol ini mencantumkan kontak keamanan. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-spain-incibe-cert-cvd": {
+      "notes": "⚠️ Scope Spanyol; kebijakan mencakup organisasi dan peneliti Spanyol serta produk ICS/IT/IoT Spanyol; peneliti asing tidak dibahas eksplisit, tanpa safe harbor tertulis. CNA (Root CNA untuk ICS Spanyol) dengan penetapan CVE dan Hall of Fame program CVE; koordinasi produk, bukan izin menguji situs pemerintah; incidents@incibe-cert.es."
+    },
+    "es-talaia-csirt-cv": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT regional Valencia; csirtcv@gva.es; kanal temuan pasif"
+    },
+    "es-teatro-real": {
+      "notes": "Kanal pelaporan passive: security.txt gedung opera Madrid ini mencantumkan kontak keamanan. Tidak ada policy yang mengundang pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-tombola": {
+      "notes": "security.txt tombola.es mencantumkan security@tombola.com sebagai kontak, dengan bahasa Inggris sebagai bahasa pilihan. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "es-trovit": {
+      "notes": "security.txt trovit.es mencantumkan bugbounty@lifullconnect.com, kontak perusahaan induk, untuk pelaporan. Tidak ada teks kebijakan yang diterbitkan dalam bukti. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "es-ultima-hora": {
+      "notes": "Grup surat kabar Balearik yang mencakup Última Hora dan Periódico de Ibiza; kedua domain menerbitkan security.txt identik yang mencantumkan tomeu@ultimahora.es dan sebuah alamat Gmail. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-universidad-san-jorge": {
+      "notes": "security.txt usj.es mengarah ke formulir kotak saran universitas; tanggal kedaluwarsa berkas adalah 2025-08-31, jadi pastikan salurannya sebelum melapor. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "es-universitat-politecnica-de-valencia": {
+      "notes": "security.txt UPV mencantumkan direccion.ciberseguridad@upv.es dan meja layanan CAU untuk anggota, dengan tautan kebijakan. Kebijakan menyatakan UPV tidak mengizinkan pemindaian kerentanan tanpa otorisasi tertulis sebelumnya dan hanya meminta laporan insidental, tanpa pengujian keamanan apa pun, pada domain terisolasi *.webs.upv.es. Tersedia pengakuan publik tetapi tanpa hadiah, karena administrasi publik Spanyol tidak dapat menjalankan program hadiah.",
+      "restriction": "Pengujian kerentanan pada sistem UPV memerlukan otorisasi tertulis sebelumnya; hanya temuan insidental, tanpa pengujian keamanan, yang diterima."
+    },
+    "es-upc-escert": {
+      "notes": "Profil RFC 2350 mencantumkan cert@escert.upc.edu sebagai kontak, mendukung PGP, dan menyediakan formulir insiden di halaman kontak. Tidak ada pernyataan izin pengujian.",
+      "restriction": "Sasaran layanan adalah komunitas UPC, dengan dukungan sebagian untuk komunitas internet Spanyol; layanan penyelesaian hanya untuk sistem UPC di lokasi."
+    },
+    "es-vademecum": {
+      "notes": "security.txt vademecum.es mencantumkan soporte@vademecum.com sebagai kontak, dengan bahasa Spanyol, Inggris, dan Prancis sebagai bahasa pilihan. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "es-vila-viniteca": {
+      "notes": "security.txt vilaviniteca.es mencantumkan stecnic@vilaviniteca.es sebagai kontak, dengan bahasa Spanyol sebagai bahasa pilihan. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "es-werstreamt": {
+      "notes": "Situs panduan streaming Spanyol. security.txt-nya mencantumkan service@werstreamt.es sebagai kontak. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "es-xygeni": {
+      "notes": "Perusahaan keamanan aplikasi yang berkantor pusat di Spanyol. Halaman keamanannya meminta kerentanan dilaporkan secara privat lewat email beserta detail reproduksi. Hanya kontak pelaporan, tanpa izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "es-albastar": {
+      "notes": "2100e278"
+    },
+    "es-andaluc-a-soc-andaluc-acert": {
+      "notes": "20fc55e5"
+    },
+    "es-arsys": {
+      "notes": "760789f8"
+    },
+    "es-athento": {
+      "notes": "b83747d6"
+    },
+    "es-ayuntamiento-de-adeje": {
+      "notes": "92ae3977"
+    },
+    "es-banco-de-espana-csirt": {
+      "notes": "c9959795"
+    },
+    "es-bigmat": {
+      "notes": "79c40874"
+    },
+    "es-canarias-csirt-can-cibercentro": {
+      "notes": "b517b83d"
+    },
+    "es-casa-asia": {
+      "notes": "95eb1676"
+    },
+    "es-catalonia-cert": {
+      "notes": "63e63966"
+    },
+    "es-catalunyapress": {
+      "notes": "558c4925"
+    },
+    "es-ccn-cert": {
+      "notes": "96bb30ea"
+    },
+    "es-city-of-madrid": {
+      "notes": "fc6ca0e6"
+    },
+    "es-comunidad-madrid-csirt": {
+      "notes": "b1a15dcc",
+      "restriction": "a5fbc1a6"
+    },
+    "es-consell-insular-de-formentera": {
+      "notes": "d9d4eff1"
+    },
+    "es-crazytime": {
+      "notes": "f8222858"
+    },
+    "es-csirt-gal-amtega": {
+      "notes": "3142de66"
+    },
+    "es-cyberzaintza-basque-country": {
+      "notes": "2219793e"
+    },
+    "es-dacoruna": {
+      "notes": "9dd0be8e"
+    },
+    "es-devuego": {
+      "notes": "2b200363"
+    },
+    "es-didit": {
+      "notes": "bbc4c071",
+      "reward_details": "7a36ce71"
+    },
+    "es-ecam": {
+      "notes": "a8728668"
+    },
+    "es-educamadrid-007": {
+      "notes": "a6045f8b"
+    },
+    "es-flanks": {
+      "notes": "976a4329"
+    },
+    "es-illes-balears-ib-digital-consell-de-mallorca": {
+      "notes": "c2b3bc3c"
+    },
+    "es-im-medico": {
+      "notes": "5e834395"
+    },
+    "es-laliga": {
+      "notes": "4820b201"
+    },
+    "es-m-laga": {
+      "notes": "1d0e09fc"
+    },
+    "es-navarra-cybersecurity-center-navcc": {
+      "notes": "f61efaec"
+    },
+    "es-objetivo-castilla-la-mancha": {
+      "notes": "bf5a23db"
+    },
+    "es-pccomponentes": {
+      "notes": "ccc8386c"
+    },
+    "es-plexicus": {
+      "notes": "d6659fab",
+      "restriction": "9cd8e29e"
+    },
+    "es-pressdigital": {
+      "notes": "444b426a"
+    },
+    "es-real-academia-espanola": {
+      "notes": "157b7d07"
+    },
+    "es-spain-incibe-cert-cvd": {
+      "notes": "9085f906"
+    },
+    "es-talaia-csirt-cv": {
+      "notes": "1c1e96a3"
+    },
+    "es-teatro-real": {
+      "notes": "ed9d5340"
+    },
+    "es-tombola": {
+      "notes": "2befbcdb"
+    },
+    "es-trovit": {
+      "notes": "079038ee"
+    },
+    "es-ultima-hora": {
+      "notes": "4dc2fd15"
+    },
+    "es-universidad-san-jorge": {
+      "notes": "31938b57"
+    },
+    "es-universitat-politecnica-de-valencia": {
+      "notes": "c022827b",
+      "restriction": "f881e082"
+    },
+    "es-upc-escert": {
+      "notes": "a47c4b22",
+      "restriction": "23022ed4"
+    },
+    "es-vademecum": {
+      "notes": "9066248e"
+    },
+    "es-vila-viniteca": {
+      "notes": "0fbc0be1"
+    },
+    "es-werstreamt": {
+      "notes": "2306c4d4"
+    },
+    "es-xygeni": {
+      "notes": "4be215f6"
+    }
+  }
+}

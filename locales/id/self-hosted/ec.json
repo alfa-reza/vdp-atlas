@@ -1,0 +1,55 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "EC"
+  },
+  "entries": {
+    "ec-cedia-csirt": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; CSIRT jaringan universitas untuk institusi anggota; hanya rujukan koordinasi, dengan izin pemilik aset"
+    },
+    "ec-cert-radical": {
+      "notes": "Perusahaan keamanan siber Ekuador yang berkantor pusat di Quito. CERT Radical menerbitkan kebijakan RFC 2350, kunci PGP, dan formulir pelaporan insiden yang terbuka untuk publik. Komunitasnya disebut mencakup lembaga komersial, publik dan swasta, instansi pemerintah, infrastruktur kritis, dan UKM, baik nasional maupun internasional. Tidak ada pernyataan otorisasi pengujian atau hadiah."
+    },
+    "ec-ecucert": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; incidente@ecucert.gob.ec; pedoman siber mensyaratkan persetujuan eksplisit; permission-first mutlak"
+    },
+    "ec-miboleto-ec": {
+      "notes": "tanpa pengakuan dijanjikan; perlindungan bersyarat sempit; permission-first; pedoman keamanan digital mensyaratkan persetujuan eksplisit untuk pengujian"
+    },
+    "ec-prendy": {
+      "notes": "Pengecer mode daring Ekuador yang dioperasikan VENDLY S.A.S. Menerbitkan program pengungkapan bertanggung jawab (lingkup: prendy.ec dan subdomainnya, endpoint publik /api/*, aplikasi seluler) serta security.txt RFC 9116. Kontaknya security@prendy.ec. Tidak ada hadiah atau hall of fame, tetapi ada komitmen tegas untuk tidak menempuh jalur hukum bagi peneliti yang mengikuti aturan.",
+      "reward_details": "Tidak ada hadiah atau hall of fame; laporan dibaca, dijawab, diperbaiki, dan diberi ucapan terima kasih."
+    },
+    "ec-uta": {
+      "notes": "⚠️ Pedoman keamanan digital mewajibkan persetujuan tegas; tanya dulu"
+    },
+    "ec-utpl": {
+      "notes": "Halaman pengungkapan kerentanan CSIRT UTPL yang memerlukan otorisasi sebelumnya untuk pengujian aktif."
+    }
+  },
+  "_hashes": {
+    "ec-cedia-csirt": {
+      "notes": "a3666f6d"
+    },
+    "ec-cert-radical": {
+      "notes": "0e028708"
+    },
+    "ec-ecucert": {
+      "notes": "ddcf2cdf"
+    },
+    "ec-miboleto-ec": {
+      "notes": "f551e566"
+    },
+    "ec-prendy": {
+      "notes": "a042d878",
+      "reward_details": "81d2d9ee"
+    },
+    "ec-uta": {
+      "notes": "e66b77cb"
+    },
+    "ec-utpl": {
+      "notes": "68b4907d"
+    }
+  }
+}

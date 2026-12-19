@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "LS"
+  },
+  "entries": {
+    "ls-ls-comcsirt": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT nasional interim diluncurkan Jul 2026, anggota FIRST, advisory same/next-day; kanal temuan pasif"
+    },
+    "ls-vodacom-lesotho-m-pesa-bug-bounty": {
+      "notes": "Covers M-PESA products/services. Out-of-scope subdomains: Uat, Oat, Mat, Dev, Jenkins, Sandpit, Nonprodss, Test. Public disclosure is not permitted. Reports go by email first; strong HackerOne reputation may earn a private-program invite. International payout is via HackerOne (subject to its sanctions/eligibility checks), not directly by Vodacom Lesotho.",
+      "reward_details": "nominal tidak dipublikasikan (program privat HackerOne)",
+      "restriction": "karyawan/kontraktor aktif maupun mantan (dalam 3 tahun) Safaricom, Vodacom, dan Vodafone tidak memenuhi syarat"
+    }
+  },
+  "_hashes": {
+    "ls-ls-comcsirt": {
+      "notes": "3a4ae37c"
+    },
+    "ls-vodacom-lesotho-m-pesa-bug-bounty": {
+      "notes": "3168385c",
+      "reward_details": "b7c91ab4",
+      "restriction": "4294b950"
+    }
+  }
+}

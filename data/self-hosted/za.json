@@ -33,10 +33,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Aquilla Training (part of Aquilla Group, education/training company) has a verified Responsible Disclosure Policy page at aquilla.co.za/disclosure-policy/. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact form on website. No monetary rewards. Hall of Fame not mentioned. Contact not specified separately from general contact. Policy last updated 20/11/2018. Sister company Aquilla Wellness Solutions has separate but similar policy at aquillasa.co.za/disclosure-policy.",
-      "id": "Aquilla Training (part of Aquilla Group, education/training company) has a verified Responsible Disclosure Policy page at aquilla.co.za/disclosure-policy/. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact form on website. No monetary rewards. Hall of Fame not mentioned. Contact not specified separately from general contact. Policy last updated 20/11/2018. Sister company Aquilla Wellness Solutions has separate but similar policy at aquillasa.co.za/disclosure-policy."
-    }
+    "notes": "Aquilla Training (part of Aquilla Group, education/training company) has a verified Responsible Disclosure Policy page at aquilla.co.za/disclosure-policy/. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact form on website. No monetary rewards. Hall of Fame not mentioned. Contact not specified separately from general contact. Policy last updated 20/11/2018. Sister company Aquilla Wellness Solutions has separate but similar policy at aquillasa.co.za/disclosure-policy."
   },
   {
     "id": "za-aquilla-wellness-vdp",
@@ -72,10 +69,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Aquilla Wellness Solutions (Pty) Ltd (AWS) - wellness/counselling company, part of Aquilla Group. Has verified Responsible Disclosure Policy page at aquillasa.co.za/disclosure-policy. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact on website. No monetary rewards. Policy last updated 30 August 2020. Sister company Aquilla Training has separate but similar policy at aquilla.co.za/disclosure-policy.",
-      "id": "Aquilla Wellness Solutions (Pty) Ltd (AWS) - wellness/counselling company, part of Aquilla Group. Has verified Responsible Disclosure Policy page at aquillasa.co.za/disclosure-policy. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact on website. No monetary rewards. Policy last updated 30 August 2020. Sister company Aquilla Training has separate but similar policy at aquilla.co.za/disclosure-policy."
-    }
+    "notes": "Aquilla Wellness Solutions (Pty) Ltd (AWS) - wellness/counselling company, part of Aquilla Group. Has verified Responsible Disclosure Policy page at aquillasa.co.za/disclosure-policy. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact on website. No monetary rewards. Policy last updated 30 August 2020. Sister company Aquilla Training has separate but similar policy at aquilla.co.za/disclosure-policy."
   },
   {
     "id": "za-bkb-vdp",
@@ -111,10 +105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "BKB Limited (agriculture company - beef, livestock, wool, mohair, dairy) has a RFC 9116-compliant security.txt at bkb.co.za/.well-known/security.txt with Contact mailto:security@bkb.co.za, Expires 2027-08-19, Preferred-Languages: en, af (Afrikaans). No policy page, no safe harbor statement found. Basic security.txt-only disclosure channel - passive classification.",
-      "id": "BKB Limited (agriculture company - beef, livestock, wool, mohair, dairy) has a RFC 9116-compliant security.txt at bkb.co.za/.well-known/security.txt with Contact mailto:security@bkb.co.za, Expires 2027-08-19, Preferred-Languages: en, af (Afrikaans). No policy page, no safe harbor statement found. Basic security.txt-only disclosure channel - passive classification."
-    }
+    "notes": "BKB Limited (agriculture company - beef, livestock, wool, mohair, dairy) has a RFC 9116-compliant security.txt at bkb.co.za/.well-known/security.txt with Contact mailto:security@bkb.co.za, Expires 2027-08-19, Preferred-Languages: en, af (Afrikaans). No policy page, no safe harbor statement found. Basic security.txt-only disclosure channel - passive classification."
   },
   {
     "id": "za-bob-shop-bidorbuy",
@@ -149,10 +140,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bob Shop (formerly bidorbuy), a South African marketplace run by Bob Group. The security.txt served at bidorbuy.co.za names tech+vulnerability@bobshop.co.za, a PGP key and a vulnerability disclosure policy on bobshop.co.za; the policy page sits behind a bot wall, so safe harbor could not be read.",
-      "id": "Bob Shop (dahulu bidorbuy), marketplace Afrika Selatan yang dikelola Bob Group. security.txt di bidorbuy.co.za mencantumkan tech+vulnerability@bobshop.co.za, kunci PGP, dan kebijakan pengungkapan kerentanan di bobshop.co.za; halaman kebijakan terlindung dari bot sehingga safe harbor tidak dapat dibaca."
-    },
+    "notes": "Bob Shop (formerly bidorbuy), a South African marketplace run by Bob Group. The security.txt served at bidorbuy.co.za names tech+vulnerability@bobshop.co.za, a PGP key and a vulnerability disclosure policy on bobshop.co.za; the policy page sits behind a bot wall, so safe harbor could not be read.",
     "program_type": "passive"
   },
   {
@@ -189,10 +177,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "City of Cape Town metro police and emergency services. Public Emergency Communication Centre: 021 480 7700 (24 hours). City App allows reporting of by-law and criminal acts in 17 sub-categories. Has Open Data Policy and Disaster Risk Management Plan but no public vulnerability disclosure channel for external researchers.",
-      "id": "City of Cape Town metro police and emergency services. Public Emergency Communication Centre: 021 480 7700 (24 hours). City App allows reporting of by-law and criminal acts in 17 sub-categories. Has Open Data Policy and Disaster Risk Management Plan but no public vulnerability disclosure channel for external researchers."
-    }
+    "notes": "City of Cape Town metro police and emergency services. Public Emergency Communication Centre: 021 480 7700 (24 hours). City App allows reporting of by-law and criminal acts in 17 sub-categories. Has Open Data Policy and Disaster Risk Management Plan but no public vulnerability disclosure channel for external researchers."
   },
   {
     "id": "za-capitec-vulnerability-disclosure-policy",
@@ -226,10 +211,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated.",
-      "id": "Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated."
-    }
+    "notes": "Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated."
   },
   {
     "id": "za-cshub-csirt-report-an-incident",
@@ -263,10 +245,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "South Africa's national CSIRT (Cybersecurity Hub). Coordinates incidents for constituents; some support levels are defined in MOUs. No VDP policy, scope, reward or safe harbor is published. Passive channel.",
-      "id": "CSIRT nasional Afrika Selatan (Cybersecurity Hub). Mengoordinasikan insiden untuk konstituen; beberapa tingkat dukungan didefinisikan dalam MOU. Tanpa kebijakan VDP, cakupan, imbalan, atau safe harbor yang dipublikasikan. Kanal pasif."
-    }
+    "notes": "South Africa's national CSIRT (Cybersecurity Hub). Coordinates incidents for constituents; some support levels are defined in MOUs. No VDP policy, scope, reward or safe harbor is published. Passive channel."
   },
   {
     "id": "za-electrum",
@@ -301,10 +280,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "recognition unstated; request credit explicitly (full policy PDF unread); public payment-tech surface; customer-device testing needs customer permission; very low competition",
-      "id": "pengakuan tidak dinyatakan; minta kredit eksplisit (PDF kebijakan penuh belum dibaca); permukaan teknologi pembayaran publik; pengujian perangkat pelanggan butuh izin pelanggan; kompetisi sangat rendah"
-    }
+    "notes": "recognition unstated; request credit explicitly (full policy PDF unread); public payment-tech surface; customer-device testing needs customer permission; very low competition"
   },
   {
     "id": "za-gauteng-hotline",
@@ -341,10 +317,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Gauteng Provincial Government hotline for reporting issues including security concerns. Departments have internal IT security policies but no public VDP found. Premier's office contact: 0800 22 88 27. Department of e-Government has R1.7 billion budget for cybersecurity including Provincial Cybersecurity Strategy and Gauteng Security Operations Centre. info.gdcs@gauteng.gov.za for Department of Community Safety.",
-      "id": "Gauteng Provincial Government hotline for reporting issues including security concerns. Departments have internal IT security policies but no public VDP found. Premier's office contact: 0800 22 88 27. Department of e-Government has R1.7 billion budget for cybersecurity including Provincial Cybersecurity Strategy and Gauteng Security Operations Centre. info.gdcs@gauteng.gov.za for Department of Community Safety."
-    }
+    "notes": "Gauteng Provincial Government hotline for reporting issues including security concerns. Departments have internal IT security policies but no public VDP found. Premier's office contact: 0800 22 88 27. Department of e-Government has R1.7 billion budget for cybersecurity including Provincial Cybersecurity Strategy and Gauteng Security Operations Centre. info.gdcs@gauteng.gov.za for Department of Community Safety."
   },
   {
     "id": "za-hozit",
@@ -378,10 +351,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hozit Domain Hosting in Sandton publishes a responsible vulnerability disclosure policy with testing guidelines, prohibited activities and an email intake at security@hozit.co.za. A security.txt points to the policy. The policy sets conditions for research and does not grant a legal safe harbour; it explicitly does not authorise unlawful access.",
-      "id": "Hozit Domain Hosting di Sandton menerbitkan kebijakan pengungkapan kerentanan yang bertanggung jawab dengan panduan pengujian, aktivitas terlarang, dan kanal email security@hozit.co.za. security.txt mengarah ke kebijakan tersebut. Kebijakan ini menetapkan syarat riset dan tidak memberikan safe harbour hukum; akses tidak sah secara tegas tidak diotorisasi."
-    },
+    "notes": "Hozit Domain Hosting in Sandton publishes a responsible vulnerability disclosure policy with testing guidelines, prohibited activities and an email intake at security@hozit.co.za. A security.txt points to the policy. The policy sets conditions for research and does not grant a legal safe harbour; it explicitly does not authorise unlawful access.",
     "program_type": "active"
   },
   {
@@ -417,10 +387,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "HoF + letter of appreciation + premium account; ⚠️ child data; stop at minimal proof.",
-      "id": "HoF + surat apresiasi + akun premium; ⚠️ data anak; berhenti di bukti minimal."
-    }
+    "notes": "HoF + letter of appreciation + premium account; ⚠️ child data; stop at minimal proof."
   },
   {
     "id": "za-multichoice-responsible-disclosure-policy",
@@ -454,10 +421,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "DStv/MultiChoice (pan-African broadcaster, South African HQ). Only own accounts may be tested; no DoS, malware or third-party services. MultiChoice commits to acknowledge, give an estimated resolution timetable and notify when fixed. No participant limit stated.",
-      "id": "DStv/MultiChoice (pan-African broadcaster, South African HQ). Only own accounts may be tested; no DoS, malware or third-party services. MultiChoice commits to acknowledge, give an estimated resolution timetable and notify when fixed. No participant limit stated."
-    }
+    "notes": "DStv/MultiChoice (pan-African broadcaster, South African HQ). Only own accounts may be tested; no DoS, malware or third-party services. MultiChoice commits to acknowledge, give an estimated resolution timetable and notify when fixed. No participant limit stated."
   },
   {
     "id": "za-naspers-responsible-disclosure",
@@ -491,10 +455,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Media/tech group. Security contacts listed for subsidiaries: Prosus, Takealot, Superbalist, Mr D, Media24, Property24, Autotrader. Reports via Bugcrowd disclosure form or cyber@naspers.com. No geographic restriction stated.",
-      "id": "Media/tech group. Security contacts listed for subsidiaries: Prosus, Takealot, Superbalist, Mr D, Media24, Property24, Autotrader. Reports via Bugcrowd disclosure form or cyber@naspers.com. No geographic restriction stated."
-    }
+    "notes": "Media/tech group. Security contacts listed for subsidiaries: Prosus, Takealot, Superbalist, Mr D, Media24, Property24, Autotrader. Reports via Bugcrowd disclosure form or cyber@naspers.com. No geographic restriction stated."
   },
   {
     "id": "za-ndlambe-local-municipality",
@@ -528,10 +489,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security contact",
-      "id": "kontak keamanan"
-    }
+    "notes": "security contact"
   },
   {
     "id": "za-paystack",
@@ -566,10 +524,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Public VDP hosted on HackerOne with clear terms.",
-      "id": "VDP publik di HackerOne dengan ketentuan yang jelas."
-    }
+    "notes": "Public VDP hosted on HackerOne with clear terms."
   },
   {
     "id": "za-penlabs",
@@ -602,10 +557,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "South African security company Penlabs publishes a responsible disclosure policy for its own website and systems. Reports go by email to security@penlabs.co.za, with acknowledgement targeted within 3 business days. No monetary rewards; credit is offered with permission. The published text still contains a few template placeholders, but the safe harbour section is explicit. The policy mentions a security.txt, which could not be read from outside.",
-      "id": "Perusahaan keamanan Afrika Selatan Penlabs menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk situs dan sistemnya sendiri. Laporan dikirim lewat email ke security@penlabs.co.za, dengan target konfirmasi 3 hari kerja. Tidak ada hadiah uang; kredit diberikan dengan izin. Teks yang terbit masih memuat beberapa placeholder templat, tetapi bagian safe harbour-nya eksplisit. Kebijakan menyebut adanya security.txt, yang tidak dapat dibaca dari luar."
-    },
+    "notes": "South African security company Penlabs publishes a responsible disclosure policy for its own website and systems. Reports go by email to security@penlabs.co.za, with acknowledgement targeted within 3 business days. No monetary rewards; credit is offered with permission. The published text still contains a few template placeholders, but the safe harbour section is explicit. The policy mentions a security.txt, which could not be read from outside.",
     "program_type": "active"
   },
   {
@@ -641,10 +593,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Pepkor Holdings (retail group: Pep, Cascade, Ackermans, Budget Clothing, Markdoen, Jambos, etc.) has a security.txt at pepkor.co.za/.well-known/security.txt with contact infosec@pepkor.co.za, policy URL to public VDP PDF, acknowledgment URL to hall-of-fame page, Preferred-Languages: en. VDP PDF could not be opened (PDF rejection by webfetch). No safe harbor language confirmed. Acknowledgment via hall-of-fame page. No PGP encryption supported.",
-      "id": "Pepkor Holdings (retail group: Pep, Cascade, Ackermans, Budget Clothing, Markdoen, Jambos, etc.) has a security.txt at pepkor.co.za/.well-known/security.txt with contact infosec@pepkor.co.za, policy URL to public VDP PDF, acknowledgment URL to hall-of-fame page, Preferred-Languages: en. VDP PDF could not be opened (PDF rejection by webfetch). No safe harbor language confirmed. Acknowledgment via hall-of-fame page. No PGP encryption supported."
-    }
+    "notes": "Pepkor Holdings (retail group: Pep, Cascade, Ackermans, Budget Clothing, Markdoen, Jambos, etc.) has a security.txt at pepkor.co.za/.well-known/security.txt with contact infosec@pepkor.co.za, policy URL to public VDP PDF, acknowledgment URL to hall-of-fame page, Preferred-Languages: en. VDP PDF could not be opened (PDF rejection by webfetch). No safe harbor language confirmed. Acknowledgment via hall-of-fame page. No PGP encryption supported."
   },
   {
     "id": "za-sanren-csirt-tenet-south-africa",
@@ -679,10 +628,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "education-network coordination channel (not open testing); RFC 2350 at https://csirt.ac.za/rfc_2350/ (charter v2.4, updated 2026-04-20); csirt@sanren.ac.za for proactive matters, csirt@tenet.ac.za for incident response; the previously noted expired-2024 security.txt is superseded by the active CSIRT site; passive-findings channel",
-      "id": "kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); RFC 2350 di https://csirt.ac.za/rfc_2350/ (charter v2.4, diperbarui 2026-04-20); csirt@sanren.ac.za untuk urusan proaktif, csirt@tenet.ac.za untuk respons insiden; security.txt kedaluwarsa 2024 yang sebelumnya dicatat sudah tergantikan situs CSIRT yang aktif; kanal temuan pasif"
-    }
+    "notes": "education-network coordination channel (not open testing); RFC 2350 at https://csirt.ac.za/rfc_2350/ (charter v2.4, updated 2026-04-20); csirt@sanren.ac.za for proactive matters, csirt@tenet.ac.za for incident response; the previously noted expired-2024 security.txt is superseded by the active CSIRT site; passive-findings channel"
   },
   {
     "id": "za-skillsyms",
@@ -717,10 +663,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hall of Fame + letter of appreciation on request; ack 24h",
-      "id": "Hall of Fame + surat apresiasi atas permintaan; ack 24 jam"
-    }
+    "notes": "Hall of Fame + letter of appreciation on request; ack 24h"
   },
   {
     "id": "za-small-enterprise-foundation",
@@ -754,10 +697,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public Security Hall of Fame (still empty); microfinance NGO; verify report channel, safe harbor, scope + SLA on program page before active testing",
-      "id": "Security Hall of Fame publik (masih kosong); NGO microfinance; verifikasi kanal laporan, safe harbor, scope + SLA di halaman program sebelum pengujian aktif"
-    }
+    "notes": "public Security Hall of Fame (still empty); microfinance NGO; verify report channel, safe harbor, scope + SLA on program page before active testing"
   },
   {
     "id": "za-take-a-lot",
@@ -791,10 +731,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "South African e-commerce retailer with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Pengecer e-commerce asal Afrika Selatan dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
-    }
+    "notes": "South African e-commerce retailer with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "za-uct-csirt-university-of-cape-town",
@@ -828,10 +765,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; FIRST-member campus CSIRT (PGP published); constituency staff/students/approved affiliates; permission-first",
-      "id": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT kampus anggota FIRST (PGP terbit); konstituensi staf/mahasiswa/afiliasi disetujui; izin-dulu"
-    }
+    "notes": "no recognition promised; passive-findings channel; FIRST-member campus CSIRT (PGP published); constituency staff/students/approved affiliates; permission-first"
   },
   {
     "id": "za-walter-sisulu-university-brandshop-responsible-disclosure",
@@ -865,10 +799,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy effective July 2026, issued by WSU BrandShop (retail channel of Walter Sisulu University). Acknowledgement within 5 business days; remediation timeline shared confidentially. No participant limit stated.",
-      "id": "Policy effective July 2026, issued by WSU BrandShop (retail channel of Walter Sisulu University). Acknowledgement within 5 business days; remediation timeline shared confidentially. No participant limit stated."
-    }
+    "notes": "Policy effective July 2026, issued by WSU BrandShop (retail channel of Walter Sisulu University). Acknowledgement within 5 business days; remediation timeline shared confidentially. No participant limit stated."
   },
   {
     "id": "za-westerncape-vdp",
@@ -902,10 +833,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Email-only disclosure channel for provincial government systems. UNVERIFIED - policy_url null, contact_email assumed. WCG has internal Information Security Incident and Vulnerability Management Policy (Ref: 8/7/2/1/6/9, Version 3.0, 15/12/2021) found via eTenders, but this is not a public VDP. ictpolicies@westerncape.gov.za is the policy contact.",
-      "id": "Email-only disclosure channel for provincial government systems. UNVERIFIED - policy_url null, contact_email assumed. WCG has internal Information Security Incident and Vulnerability Management Policy (Ref: 8/7/2/1/6/9, Version 3.0, 15/12/2021) found via eTenders, but this is not a public VDP. ictpolicies@westerncape.gov.za is the policy contact."
-    }
+    "notes": "Email-only disclosure channel for provincial government systems. UNVERIFIED - policy_url null, contact_email assumed. WCG has internal Information Security Incident and Vulnerability Management Policy (Ref: 8/7/2/1/6/9, Version 3.0, 15/12/2021) found via eTenders, but this is not a public VDP. ictpolicies@westerncape.gov.za is the policy contact."
   },
   {
     "id": "za-yoco",
@@ -939,10 +867,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Yoco is a South African card payments company. Its RFC 9116 security.txt lists security-tracker@yoco.com and an OpenPGP key at /.well-known/pgp-key.txt. No policy page, scope or safe harbour statement is published in the file.",
-      "id": "Yoco adalah perusahaan pembayaran kartu asal Afrika Selatan. security.txt sesuai RFC 9116 mencantumkan security-tracker@yoco.com dan kunci OpenPGP di /.well-known/pgp-key.txt. Tidak ada halaman kebijakan, ruang lingkup, atau pernyataan safe harbour dalam berkas tersebut."
-    },
+    "notes": "Yoco is a South African card payments company. Its RFC 9116 security.txt lists security-tracker@yoco.com and an OpenPGP key at /.well-known/pgp-key.txt. No policy page, scope or safe harbour statement is published in the file.",
     "program_type": "passive"
   }
 ]

@@ -1,0 +1,2415 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "DE"
+  },
+  "entries": {
+    "de-1blu": {
+      "notes": "Saluran laporan keamanan pasif untuk 1blu melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-1und1": {
+      "notes": "Saluran laporan kerentanan pasif untuk 1&1 menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-abgeordnetenwatch": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk abgeordnetenwatch.de; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-about-you": {
+      "notes": "Program bug bounty privat khusus undangan diumumkan di security.txt; minta undangan sebelum pengujian. Pemindaian dan fuzzing otomatis tidak diizinkan.",
+      "restriction": "Program bug bounty privat; hubungi untuk meminta undangan. Pemindaian dan fuzzing otomatis tidak diizinkan."
+    },
+    "de-activemind": {
+      "notes": "Kebijakan keamanan mengizinkan pengujian dengan cakupan minimal pada situs dan sistem activeMind, dengan safe harbor eksplisit untuk laporan yang mematuhi kebijakan. Tidak ada program bug bounty."
+    },
+    "de-adesso": {
+      "notes": "Saluran laporan keamanan pasif untuk adesso SE melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-aditus": {
+      "notes": "Saluran laporan kerentanan pasif untuk ADITUS menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-adminforge": {
+      "notes": "security.txt mencantumkan kontakt@adminforge.de sebagai kontak pelaporan untuk adminForge. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-aerzte-ohne-grenzen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-afterbuy": {
+      "notes": "Saluran laporan keamanan pasif untuk Afterbuy (ecommerce one) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ahk-dihk": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-akdb": {
+      "notes": "Portal pelaporan kerentanan AKDB untuk temuan pasif tanpa safe harbor atau pengakuan."
+    },
+    "de-albert-schweitzer-stiftung": {
+      "notes": "security.txt mencantumkan kontakt@albert-schweitzer-stiftung.de sebagai kontak pelaporan untuk Albert Schweitzer Stiftung. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-allianz-direct": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ard": {
+      "notes": "Saluran laporan keamanan pasif untuk ARD melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-aubi-plus": {
+      "notes": "Saluran laporan keamanan pasif untuk AUBI-plus melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-audi": {
+      "notes": "Produsen mobil Jerman dengan saluran pelaporan kerentanan keamanan siber."
+    },
+    "de-autobahn": {
+      "notes": "security.txt mencantumkan it+autobahn@tpwd.de sebagai kontak pelaporan untuk Die Autobahn GmbH des Bundes. Alamat kontak berada di tpwd. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-avira": {
+      "notes": "Perusahaan perangkat lunak keamanan asal Jerman yang berkantor pusat di Tettnang dengan halaman dukungan kerentanan."
+    },
+    "de-avm": {
+      "notes": "AVM adalah produsen router Jerman (FRITZ!) yang menerbitkan info keamanan, kunci PGP, dan hall of fame untuk laporan."
+    },
+    "de-avocadostore": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-aware7": {
+      "notes": "Halaman pelaporan kerentanan pasif; tidak ada izin pengujian yang dinyatakan dalam bukti."
+    },
+    "de-awi": {
+      "notes": "Saluran laporan keamanan pasif untuk Alfred-Wegener-Institut (AWI) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-axton": {
+      "notes": "Saluran laporan kerentanan pasif untuk AXTON menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-baden-baden": {
+      "notes": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Baden-Baden. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-badische-zeitung": {
+      "notes": "Saluran laporan keamanan pasif untuk Badische Zeitung melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bamf-federal-office-for-migration-and-refugees": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa Hall of Fame yang dinyatakan; kebijakan CVD 30 Sep 2026 mencakup 7 situs BAMF (laporan DE/EN diterima); balasan ≤3 hari kerja, PGP via security.txt; temuan alat otomatis wajib verifikasi manual; topik migrasi sensitif; PoC minimal, jangan sentuh data pengguna"
+    },
+    "de-barmeniagothaer": {
+      "notes": "security.txt mencantumkan informationssicherheit@gothaer.de sebagai kontak pelaporan untuk BarmeniaGothaer. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-barmer": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-basf": {
+      "notes": "Perusahaan kimia multinasional asal Jerman yang berkantor pusat di Ludwigshafen dengan pernyataan pengungkapan bertanggung jawab."
+    },
+    "de-bauhaus": {
+      "notes": "Domain grup BAUHAUS untuk Slovenia menerbitkan kontak keamanan pusat grup BAHAG dalam security.txt-nya. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bauhaus-universitaet-weimar": {
+      "notes": "Saluran laporan keamanan pasif untuk Bauhaus-Universität Weimar melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bayerische-staatsbibliothek": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bayerischer-landesbeauftragter-datenschutz": {
+      "notes": "Saluran laporan keamanan pasif untuk Der Bayerische Landesbeauftragte für den Datenschutz melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bayern-cert-lsi-bayern": {
+      "notes": "cert@bayern.de; konstituensi otoritas Bayern; temuan pasif/koordinasi saja"
+    },
+    "de-beckhoff": {
+      "notes": "Perusahaan otomasi industri Jerman yang berkantor pusat di Verl."
+    },
+    "de-beiersdorf": {
+      "notes": "Saluran coordinated vulnerability disclosure untuk Beiersdorf; ikuti aturan dan ruang lingkup kebijakan yang diterbitkan sebelum pengujian apa pun."
+    },
+    "de-berlin": {
+      "notes": "Dankesseite publik (deskripsi + nama/alias); anti-tuntutan eksplisit; kebijakan diperbarui Agu 2025"
+    },
+    "de-berliner-verlag": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Berliner Verlag GmbH; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-betway": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bg-kliniken": {
+      "notes": "Saluran laporan keamanan pasif untuk BG Kliniken melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bht-berlin": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Berliner Hochschule für Technik (BHT); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bibb": {
+      "notes": "security.txt mencantumkan isb@bibb.de sebagai kontak pelaporan untuk Bundesinstitut für Berufsbildung (BIBB). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-billiger-de": {
+      "notes": "Kanal pelaporan billiger.de di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-billiger-mietwagen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk billiger-mietwagen.de; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bitcoin-de": {
+      "notes": "Bursa kripto Jerman dengan program bug bounty."
+    },
+    "de-bkm-kulturstaatsminister": {
+      "notes": "Saluran laporan keamanan pasif untuk Der Beauftragte der Bundesregierung für Kultur und Medien (BKM) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bmw": {
+      "notes": "Produsen mobil Jerman yang berkantor pusat di Munich dengan halaman pelaporan keamanan."
+    },
+    "de-bosch": {
+      "notes": "Perusahaan teknik dan teknologi Jerman yang berkantor pusat di Gerlingen; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "de-braunschweig": {
+      "notes": "security.txt mencantumkan it-sicherheit@braunschweig.de sebagai kontak pelaporan untuk Stadt Braunschweig. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-brie": {
+      "notes": "Layanan video chat yang dioperasikan dari Jerman; security.txt meminta laporan privat dan menyatakan tidak ada bug bounty atau hadiah. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bundesagentur-fuer-arbeit": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Bundesagentur für Arbeit; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bundesamt-soziale-sicherung": {
+      "notes": "Saluran laporan keamanan pasif untuk Bundesamt für Soziale Sicherung melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bundesdruckerei": {
+      "notes": "Saluran laporan kerentanan pasif untuk Bundesdruckerei menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-bundespolizei": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Bundespolizei; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bundesportal": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-bundeswehr": {
+      "notes": "Saluran laporan kerentanan pasif untuk Bundeswehr menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-caspar-health-com": {
+      "notes": "Caspar Health adalah platform rehabilitasi digital yang berbasis di Berlin dengan halaman pengungkapan kerentanan."
+    },
+    "de-ccc": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Chaos Computer Club (CCC); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-cert-brandenburg-zit-bb": {
+      "notes": "Halaman layanan CERT-Brandenburg yang menerima laporan kerentanan pasif tanpa safe harbor."
+    },
+    "de-cert-mv": {
+      "notes": "Tim tanggap darurat komputer untuk badan kota dan negara bagian di Mecklenburg-Vorpommern. Kunci PGP dan deskripsi RFC2350 diterbitkan."
+    },
+    "de-cert-nord": {
+      "notes": "CERT untuk administrasi negara bagian Schleswig-Holstein, Hamburg, Bremen dan Sachsen-Anhalt, dioperasikan di Dataport. Laporan insiden via email atau telepon; formulir pelaporan tersedia dalam PDF."
+    },
+    "de-cert-nrw": {
+      "notes": "CERT administrasi negara bagian Nordrhein-Westfalen. Menerbitkan kebijakan pengungkapan terkoordinasi dan dapat dihubungi di cert@it.nrw.de."
+    },
+    "de-cert-rlp": {
+      "notes": "CERT administrasi negara bagian Rheinland-Pfalz. RFC2350 mencantumkan soc@cert.rlp.de; security.txt rlp.de mencantumkan security@cert.rlp.de sebagai kontak."
+    },
+    "de-cewe": {
+      "notes": "Saluran laporan keamanan pasif untuk CEWE melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-chaosdorf-ccc-duesseldorf": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Chaosdorf (CCC Düsseldorf); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-chaospott-ccc-essen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Chaospott (CCC Essen); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-charite": {
+      "notes": "security.txt mencantumkan it-sicherheit@charite.de sebagai kontak pelaporan untuk Charité – Universitätsmedizin Berlin. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-cherry": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk CHERRY; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-chip": {
+      "notes": "Grup media Jerman BurdaForward, operator chip.de, dengan halaman keamanan untuk laporan kerentanan."
+    },
+    "de-codecentric": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk codecentric AG; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-computerbase": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-conrad": {
+      "notes": "Policy induk Jerman terverifikasi lewat evidence gap menerima laporan kerentanan aset digital Conrad Electronic lewat formulir web; teks policy tidak secara eksplisit mengundang pengujian. Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-creditreform": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-cure53": {
+      "notes": "Saluran laporan keamanan pasif untuk Cure53 melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-daad": {
+      "notes": "security.txt mencantumkan infosec@daad.de sebagai kontak pelaporan untuk Deutscher Akademischer Austauschdienst (DAAD). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-dataport-cert-nord": {
+      "notes": "Security.txt Dataport yang menyediakan kontak pelaporan pasif tanpa ketentuan safe harbor."
+    },
+    "de-datawrapper": {
+      "notes": "Saluran laporan keamanan pasif untuk Datawrapper melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-datenschutz-berlin": {
+      "notes": "security.txt mencantumkan infosec@datenschutz-berlin.de sebagai kontak pelaporan untuk Berliner Beauftragte für Datenschutz und Informationsfreiheit. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-datev": {
+      "notes": "Saluran pelaporan pasif melalui security.txt, email dan formulir, dengan halaman pengakuan keamanan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-dena": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsche Energie-Agentur GmbH (dena); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-denic": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "de-denx": {
+      "notes": "Saluran laporan keamanan pasif untuk DENX Software Engineering melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-desy": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsches Elektronen-Synchrotron (DESY); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-deutsche-bahn": {
+      "notes": "Saluran laporan keamanan pasif untuk Deutsche Bahn melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-deutsche-bank": {
+      "notes": "Deutsche Bank adalah bank Jerman yang menerbitkan proses pengungkapan yang bertanggung jawab dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
+    },
+    "de-deutsche-bundesbank": {
+      "notes": "Saluran laporan keamanan pasif untuk Deutsche Bundesbank melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-deutsche-rentenversicherung-bund": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsche Rentenversicherung Bund; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-deutscher-caritasverband": {
+      "notes": "Halaman kebijakan menjelaskan cara melaporkan masalah keamanan ke Deutscher Caritasverband melalui email. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-deutsches-jugendinstitut": {
+      "notes": "security.txt mencantumkan helpdesk@dji.de sebagai kontak pelaporan untuk Deutsches Jugendinstitut. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-dfb": {
+      "notes": "Saluran coordinated vulnerability disclosure untuk Deutscher Fußball-Bund (DFB); ikuti aturan dan ruang lingkup kebijakan yang diterbitkan sebelum pengujian apa pun."
+    },
+    "de-dfs": {
+      "notes": "security.txt mencantumkan isb@chamaeleon.de sebagai kontak pelaporan untuk DFS Deutsche Flugsicherung. Kontak keamanan adalah alamat petugas keamanan informasi eksternal. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-dguv": {
+      "notes": "security.txt mencantumkan isb@dguv.de sebagai kontak pelaporan untuk Deutsche Gesetzliche Unfallversicherung (DGUV). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-dhbw": {
+      "notes": "security.txt mencantumkan infosec@dhbw.de sebagai kontak pelaporan untuk Duale Hochschule Baden-Württemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-dhbw-stuttgart": {
+      "notes": "Saluran laporan keamanan pasif untuk DHBW Stuttgart melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-die-rheinpfalz": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Masa berlaku security.txt 2025-12-30 telah lewat tetapi berkas dan kontak masih tersaji dalam bukti."
+    },
+    "de-dihk": {
+      "notes": "Saluran laporan keamanan pasif untuk Deutsche Industrie- und Handelskammer (DIHK) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-dkb": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-dkfz": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsches Krebsforschungszentrum (DKFZ); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-dlr": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Deutsches Zentrum für Luft- und Raumfahrt (DLR); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-dm-drogerie-markt": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk dm-drogerie markt; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "Tidak ada program bug bounty; kemungkinan imbalan diputuskan per kasus."
+    },
+    "de-docmorris": {
+      "notes": "Saluran laporan kerentanan pasif untuk DocMorris; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-domainfactory": {
+      "notes": "DomainFactory adalah perusahaan hosting asal Jerman yang berkantor pusat di Munich dengan halaman kebijakan whitehat."
+    },
+    "de-dpa": {
+      "notes": "Saluran laporan keamanan pasif untuk dpa Deutsche Presse-Agentur melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-dwds": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-eco-verband": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk eco - Verband der Internetwirtschaft e. V.; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ekd": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Evangelische Kirche in Deutschland (EKD); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ekomi": {
+      "notes": "security.txt mencantumkan hostmaster@ekomi.de sebagai kontak pelaporan untuk eKomi. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-elevatry": {
+      "notes": "HoF atas permintaan; kebijakan 31 Okt 2026"
+    },
+    "de-eon": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk E.ON; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ernst-klett-verlag": {
+      "notes": "Saluran laporan keamanan pasif untuk Ernst Klett Verlag melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-esslingen": {
+      "notes": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Esslingen am Neckar. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-eventim": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-expert": {
+      "notes": "Saluran laporan kerentanan pasif untuk expert; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-fachhochschule-potsdam": {
+      "notes": "Kanal pelaporan Fachhochschule Potsdam di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-fairexa-institut": {
+      "notes": "Program fairEXA Institut gGmbH di Jerman. Kebijakan mengundang riset keamanan dengan itikad baik dalam ruang lingkup dan aturan yang dinyatakan."
+    },
+    "de-fau": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Friedrich-Alexander-Universität Erlangen-Nürnberg; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-feg-deutschland": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Bund Freier evangelischer Gemeinden (FeG Deutschland); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-fh-aachen": {
+      "notes": "izin dulu"
+    },
+    "de-fh-dortmund": {
+      "notes": "security.txt mencantumkan it-sicherheitsvorfall@fh-dortmund.de sebagai kontak pelaporan untuk Fachhochschule Dortmund. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-fh-m-nster": {
+      "notes": "HoF atau surat terima kasih"
+    },
+    "de-fh-suedwestfalen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Fachhochschule Südwestfalen; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-filmmakers-europe": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "de-finanzen-net": {
+      "notes": "Kebijakan bug bounty secara tegas mengizinkan riset dalam cakupan dengan syaratnya, termasuk finanzen.ch; periksa kebijakan resmi untuk cakupan, header, dan aturan kerahasiaan."
+    },
+    "de-fischer": {
+      "notes": "security.txt mencantumkan it-security@fischer.de sebagai kontak pelaporan untuk fischer. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-fiz-karlsruhe": {
+      "notes": "security.txt mencantumkan it-security@fiz-karlsruhe.de sebagai kontak pelaporan untuk FIZ Karlsruhe. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-foerderdatenbank": {
+      "notes": "security.txt mencantumkan it-sibe@bmwe.bund.de sebagai kontak pelaporan untuk Förderdatenbank des Bundes. Kontak berada di Kementerian Federal Urusan Ekonomi dan Energi (BMWE). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-foodsharing": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "de-forgejo": {
+      "notes": "Pelaporan keamanan Forgejo melalui email dengan penerbitan CVE untuk temuan instance lokal yang valid."
+    },
+    "de-fosbury-tech": {
+      "notes": "Program Fosbury Tech GmbH di Jerman. Kebijakan mengundang riset keamanan dengan itikad baik dalam ruang lingkup dan aturan yang dinyatakan.",
+      "reward_details": "Tidak ada program bug bounty dan tidak ada hak atas pembayaran; penemu dapat disebut atas permintaan."
+    },
+    "de-fragdenstaat": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-fraunhofer-irb": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-freelancermap": {
+      "notes": "Kanal pelaporan freelancermap GmbH di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-freenet": {
+      "notes": "Saluran laporan keamanan pasif untuk freenet melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-fridays-for-future": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-friedrich-ebert-stiftung": {
+      "notes": "Kanal pelaporan Friedrich-Ebert-Stiftung di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "security.txt menyatakan yayasan nirlaba ini tidak menawarkan program bug bounty."
+    },
+    "de-fu-berlin": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Freie Universität Berlin; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-fulda-uas": {
+      "notes": "surat terima kasih untuk vuln qualified; eksplisit unpaid"
+    },
+    "de-funke-mediengruppe": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk FUNKE Mediengruppe; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-g-data": {
+      "notes": "G DATA adalah vendor keamanan siber asal Jerman dengan halaman pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    },
+    "de-gameswelt": {
+      "notes": "Saluran laporan keamanan pasif untuk Gameswelt (EMG AG) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-gelsenkirchen": {
+      "notes": "security.txt mencantumkan gkd@gkd-el.de sebagai kontak pelaporan untuk Stadt Gelsenkirchen. Kontak penerimaan berada di GKD Emscher-Lippe, penyedia TI pemerintah daerah. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-germany-bsi-cert-bund-cvd": {
+      "notes": "Terbuka untuk peneliti internasional. Pedoman CVD BSI untuk sistem pemerintah Jerman: formulir CVD terenkripsi; BSI bertindak sebagai koordinator CVD nasional dan perantara tepercaya; safe harbor eksplisit tertulis di kebijakan; PoC + CWE + CVSS wajib (laporan pemindai otomatis mentah tidak valid); umpan balik tiap laporan, Hall of Fame/pengakuan atas permintaan; vulnerability@bsi.bund.de."
+    },
+    "de-giant-swarm": {
+      "notes": "Pernyataan responsible disclosure berfokus pada platform; kredit publik dan swag, tanpa bounty uang.",
+      "reward_details": "Tanpa bounty uang; kredit publik dan swag untuk temuan baru."
+    },
+    "de-giessen": {
+      "notes": "security.txt mencantumkan it-sicherheit@giessen.de sebagai kontak pelaporan untuk Stadt Gießen. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-gira": {
+      "notes": "Saluran laporan kerentanan pasif untuk Gira menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-gmx": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "de-goethe-institut": {
+      "notes": "security.txt mencantumkan it-sicherheit@goethe.de sebagai kontak pelaporan untuk Goethe-Institut. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-goethe-universit-t-frankfurt": {
+      "notes": "Kontak it-sicherheit@uni-frankfurt.de; file ditandatangani. Tidak ada kebijakan atau izin pengujian di file itu sendiri."
+    },
+    "de-golem": {
+      "notes": "Kanal pelaporan Golem.de di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-goneo": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk goneo; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-govdata": {
+      "notes": "security.txt mencantumkan it-sicherheit@fitko.de sebagai kontak pelaporan untuk GovData. Kontak berada di FITKO, yang mengoperasikan portal untuk pemerintah federal dan negara bagian. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-greenbone": {
+      "notes": "Perusahaan perangkat lunak keamanan asal Jerman dengan halaman pengungkapan kerentanan yang bertanggung jawab."
+    },
+    "de-greenmark-it-do-de": {
+      "notes": "Jangka pengungkapan 90 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "de-gruene-bundestag": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Bündnis 90/Die Grünen Bundestagsfraktion; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-gsi": {
+      "notes": "security.txt mencantumkan it-security@gsi.de sebagai kontak pelaporan untuk GSI Helmholtzzentrum für Schwerionenforschung. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-gwdg": {
+      "notes": "Kanal pelaporan GWDG di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-h-brs": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Hochschule Bonn-Rhein-Sieg (H-BRS); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hagebau": {
+      "notes": "Kanal pelaporan hagebau di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hanno-boeck": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Hanno Böck; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hannover-airport": {
+      "notes": "security.txt mencantumkan incident@splone.de sebagai kontak pelaporan untuk Hannover Airport. Kontak insiden berada di splone. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-hansemerkur": {
+      "notes": "Kanal pelaporan HanseMerkur di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hansestadt-wismar": {
+      "notes": "Saluran laporan keamanan pasif untuk Hansestadt Wismar melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-heidelberg": {
+      "notes": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Heidelberg. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-heise": {
+      "notes": "Saluran laporan kerentanan pasif untuk heise medien; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-helios": {
+      "notes": "Grup rumah sakit Jerman Helios Gesundheit dengan halaman bug bounty khusus."
+    },
+    "de-helmholtz-hzi": {
+      "notes": "Kanal pelaporan Helmholtz-Zentrum für Infektionsforschung (HZI) di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "Pusat riset yang didanai publik ini menyatakan tidak dapat menawarkan bug bounty atau imbalan uang."
+    },
+    "de-henkel": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Henkel AG & Co. KGaA; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hermle": {
+      "notes": "Saluran laporan kerentanan pasif untuk HERMLE menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-hmbbfdi-hamburg": {
+      "notes": "Saluran laporan keamanan pasif untuk Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit (HmbBfDI) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hochschule-bremen": {
+      "notes": "Hochschule Bremen menerbitkan kebijakan pengungkapan dengan Hall of Fame dan kunci OpenPGP. Kebijakan menjanjikan tidak akan memulai proses pidana untuk laporan yang mengikuti aturan dan hanya mengecualikan niat kriminal yang jelas terlihat."
+    },
+    "de-hochschule-koblenz": {
+      "notes": "Kanal pelaporan Hochschule Koblenz di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hochschule-niederrhein": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hochschule-trier": {
+      "notes": "security.txt mencantumkan informationssicherheit@hochschule-trier.de sebagai kontak pelaporan untuk Hochschule Trier. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-hochschulstart": {
+      "notes": "security.txt mencantumkan it-sicherheit@hochschulstart.de sebagai kontak pelaporan untuk Stiftung für Hochschulzulassung (hochschulstart.de). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-hornbach": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hotel-bayerischer-hof": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hpi": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Hasso-Plattner-Institut; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-hs-coburg": {
+      "notes": "security.txt mencantumkan it-service@hs-coburg.de sebagai kontak pelaporan untuk Hochschule Coburg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-hs-furtwangen": {
+      "notes": "security.txt mencantumkan isb@hs-furtwangen.de sebagai kontak pelaporan untuk Hochschule Furtwangen. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-hs-heilbronn": {
+      "notes": "security.txt mencantumkan isb@hs-heilbronn.de sebagai kontak pelaporan untuk Hochschule Heilbronn. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-hu-berlin": {
+      "notes": "Kebijakan keamanan informasi HU dibaca lengkap: menerima laporan kerentanan di vulnerability@hu-berlin.de (dukungan S/MIME), meminta URL, dampak, dan langkah reproduksi yang konkret, menerima laporan anonim, serta melarang penyalahgunaan, DoS, social engineering, spam, dan kiriman hasil pemindaian otomatis tanpa dokumentasi. Tidak ada pernyataan perlindungan hukum (safe harbor).",
+      "reward_details": "Universitas menyatakan tidak dapat membayar premi untuk penemuan dan pelaporan kerentanan."
+    },
+    "de-hybridclaw": {
+      "notes": "Kebijakan responsible disclosure berbahasa Jerman dan Inggris dengan safe harbor dan pencantuman hall of fame opsional."
+    },
+    "de-hzdr": {
+      "notes": "security.txt mencantumkan itsecurity@hzdr.de sebagai kontak pelaporan untuk Helmholtz-Zentrum Dresden-Rossendorf (HZDR). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-ibbw": {
+      "notes": "Kanal pelaporan Institut für Bildungsanalysen Baden-Württemberg (IBBW) di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ihk-cert": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk IHK-CERT (IHK-GfI); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-immobilienscout24": {
+      "notes": "Kanal pelaporan ImmobilienScout24 di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "security.txt menyatakan pelapor kerentanan platform akan diundang ke program bug bounty.",
+      "restriction": "Partisipasi bug bounty hanya dengan undangan setelah laporan awal ke kontak keamanan."
+    },
+    "de-immowelt": {
+      "notes": "Saluran laporan keamanan pasif untuk Immowelt (AVIV Group) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-in-berlin": {
+      "notes": "security.txt mencantumkan insecure@in-berlin.de sebagai kontak pelaporan untuk Individual Network Berlin. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-inside-digital": {
+      "notes": "Saluran laporan keamanan pasif untuk inside digital (beebuzz media) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-internetwache": {
+      "notes": "Internetwache adalah perusahaan riset keamanan asal Berlin dengan halaman pengungkapan keamanan khusus. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "de-iserv": {
+      "notes": "Kanal pelaporan IServ di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-it-recht-kanzlei": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-iu-internationale-hochschule": {
+      "notes": "Kanal pelaporan IU Internationale Hochschule di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-izzysoft": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk IzzySoft; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-jameda": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk jameda; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-jochen-schweizer-mydays-group": {
+      "notes": "Bug bounty berakhir 2026-11-23 menurut security.txt resmi; laporan keamanan tetap diterima tanpa imbalan finansial.",
+      "reward_details": "EUR up to 500 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "de-jpberlin": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk JPBerlin; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-jtl-software": {
+      "notes": "Kanal pelaporan JTL-Software di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-juris": {
+      "notes": "Kanal pelaporan juris di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-kaiserkraft-europa": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-kbb-berlin": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-kit-cert": {
+      "notes": "KIT-CERT menerima laporan kerentanan lewat email dan menyediakan security.txt; PDF kebijakannya hanya kerangka singkat, rincian penerimaan ada di dokumen organisasi.",
+      "reward_details": "Tidak ada kompensasi uang atau materi; diberikan surat pengakuan.",
+      "restriction": "Sasaran layanan adalah komunitas KIT (mahasiswa, pegawai, profesor) ditambah tamu dan mitra."
+    },
+    "de-kkh": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk KKH; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-komoot": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-konstanz": {
+      "notes": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Konstanz. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-korrektur": {
+      "notes": "security.txt mencantumkan kontakt@korrektur.de sebagai kontak pelaporan untuk Korrektur.de. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-krautreporter": {
+      "notes": "security.txt mencantumkan gregory.igelmund@krautreporter.de sebagai kontak pelaporan untuk Krautreporter. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-kuketz-blog": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Kuketz-Blog; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-kvb": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-lancom-systems": {
+      "notes": "Kanal pelaporan LANCOM Systems di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-landkreis-miltenberg": {
+      "notes": "HoF atas permintaan (ambang tinggi); \"laporan langsung kami periksa\""
+    },
+    "de-landkreis-vogelsbergkreis": {
+      "notes": "Halaman pelaporan kerentanan pasif; tidak ada izin pengujian yang dinyatakan dalam bukti."
+    },
+    "de-landwirtschaft-bw": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan. Masa berlaku security.txt 2025-01-31 telah lewat tetapi berkas dan kontak masih tersaji dalam bukti."
+    },
+    "de-leibniz-universitaet-hannover": {
+      "notes": "Kanal pelaporan Leibniz Universität Hannover di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-leica-biosystems": {
+      "notes": "Perusahaan alat medis dan patologi yang berkantor pusat di Nussloch, Jerman, dengan halaman keamanan produk."
+    },
+    "de-lichtblick": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk LichtBlick; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-lidl": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Lidl; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-lionshome": {
+      "notes": "LionsHome menerbitkan security.txt dengan kontak pelaporan sendiri; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-lmu-munich": {
+      "notes": "security.txt di lmu.de (kedaluwarsa 2026-12-16, Preferred-Languages de,en,be,uk) mencantumkan it.security@verwaltung.uni-muenchen.de dan abuse@lrz.de. Halaman IT-Sicherheit LMU telah dibaca; isinya panduan kata sandi, phishing, dan perlindungan data bagi pengguna, tanpa VDP atau izin pengujian."
+    },
+    "de-ludwigsburg": {
+      "notes": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Ludwigsburg. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-lvr": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Landschaftsverband Rheinland (LVR); tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-mail-com": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "de-main-kinzig-kreis": {
+      "notes": "Ucapan terima kasih atas permintaan, tanpa Hall of Fame; pedoman CVD resmi, eksplisit tanpa imbalan; kebijakan mencantumkan komitmen untuk laporan iktikad baik namun menyatakan bukan jaminan mengikat; it-sicherheit@mkk.de."
+    },
+    "de-mainz": {
+      "notes": "HoF nama/alias + referensi; anonim/pseudonim boleh"
+    },
+    "de-max-delbrueck-center": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-medatixx": {
+      "notes": "Kanal pelaporan medatixx di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-medpex": {
+      "notes": "Saluran laporan kerentanan pasif untuk medpex; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-mercedes-benz": {
+      "notes": "Mercedes-Benz menerbitkan pedoman pengungkapan terkoordinasi bagi peneliti keamanan."
+    },
+    "de-metro-ag": {
+      "notes": "Kebijakan pelaporan kerentanan METRO mengundang pengujian dalam cakupan yang diizinkan; laporan hanya lewat formulir platform yang disebut dalam kebijakan. Imbalan uang dapat diberikan untuk kerentanan kritis dan tinggi."
+    },
+    "de-mg-bayern": {
+      "notes": "Saluran laporan keamanan pasif untuk MG Bayern melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-mindfactory": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-mister-spex": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-mittwald": {
+      "notes": "Kanal pelaporan mittwald di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-moia": {
+      "notes": "MOIA adalah perusahaan mobilitas yang security.txt-nya mencantumkan kontak keamanan. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-mtu-aero-engines": {
+      "notes": "Saluran laporan kerentanan pasif untuk MTU Aero Engines menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-mum": {
+      "notes": "security.txt grup Jerman mencantumkan kontak PSIRT dan compliance untuk laporan kerentanan produk; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-munich": {
+      "notes": "eksplisit bukan bug bounty; tanpa pengakuan; ack ≤3 hari kerja; pemindaian otomatis dilarang"
+    },
+    "de-mvv-energie": {
+      "notes": "Saluran laporan keamanan pasif untuk MVV Energie AG melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-myhammer": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ndr": {
+      "notes": "Kebijakan pengungkapan kerentanan NDR mencakup ndr.de, ard.de, mdr.de, sportschau.de dan tagesschau.de, dengan safe harbor eksplisit untuk riset beritikad baik. Tidak ada bounty; peneliti dimasukkan ke daftar apresiasi.",
+      "reward_details": "Tidak ada pembayaran atau bounty; peneliti yang membantu dimasukkan ke daftar apresiasi."
+    },
+    "de-neoshare": {
+      "notes": "Program responsible disclosure mendorong peneliti keamanan melaporkan kerentanan di portal dan situs neoshare, dengan aturan perilaku dan hall of fame. Tidak ditemukan pernyataan safe harbor dalam teks kebijakan."
+    },
+    "de-netto-marken-discount": {
+      "notes": "Kanal pelaporan Netto Marken-Discount di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-neurocheck": {
+      "notes": "Kanal pelaporan NeuroCheck di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-nius": {
+      "notes": "security.txt mencantumkan kontakt@nius.de sebagai kontak pelaporan untuk NIUS. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-nospamproxy": {
+      "notes": "Vendor keamanan email Jerman NoSpamProxy. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    },
+    "de-novotechnik": {
+      "notes": "Saluran laporan kerentanan pasif untuk Novotechnik menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-nrw-bank": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-nuernberger": {
+      "notes": "security.txt mencantumkan itcert@nuernberger.de sebagai kontak pelaporan untuk NÜRNBERGER Versicherung. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-oberhausen": {
+      "notes": "HoF temuan signifikan + kemungkinan pengakuan dewan kota; program terlacak sejak Nov 2026, 0 CVE publik"
+    },
+    "de-ohb": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk OHB; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-openjur": {
+      "notes": "Kanal pelaporan openJur di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-osnabrueck": {
+      "notes": "security.txt mencantumkan it-sicherheit@osnabrueck.de sebagai kontak pelaporan untuk Stadt Osnabrück. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-ovgu-magdeburg": {
+      "notes": "Kanal pelaporan Otto-von-Guericke-Universität Magdeburg di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "security.txt bertanda tangan menyatakan email beg bounty tidak dijawab."
+    },
+    "de-parship": {
+      "notes": "Kanal pelaporan Parship di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-password-depot": {
+      "notes": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "de-paymill": {
+      "notes": "Paymill adalah penyedia pembayaran asal Jerman yang menerbitkan standar keamanan developer dan kontak keamanan."
+    },
+    "de-pegasus-spiele": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ph-freiburg": {
+      "notes": "security.txt mencantumkan ismt@ph-freiburg.de sebagai kontak pelaporan untuk Pädagogische Hochschule Freiburg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-philipps-universitaet-marburg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-phpmyfaq": {
+      "notes": "Kanal pelaporan phpMyFAQ di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-phpunit": {
+      "notes": "Saluran laporan kerentanan pasif untuk PHPUnit menurut kebijakan yang diterbitkan; tidak ada izin pengujian yang dinyatakan dalam bukti yang ditinjau."
+    },
+    "de-pincamp": {
+      "notes": "Kanal pelaporan PiNCAMP by ADAC di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-pixum": {
+      "notes": "security.txt mencantumkan it-security@pixum.com sebagai kontak pelaporan untuk Pixum. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-poppen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-porsche": {
+      "notes": "Kanal pelaporan Dr. Ing. h.c. F. Porsche AG di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-queer": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ragsuite": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "de-raidboxes": {
+      "notes": "Perusahaan hosting WordPress terkelola asal Jerman dengan program pengungkapan kerentanan dan hall of fame."
+    },
+    "de-ravensburg": {
+      "notes": "ringkasan Inggris untuk peneliti internasional; ack ≤3 hari, target perbaikan ≤90 hari; daftar pengakuan: 3 nama"
+    },
+    "de-rebaze": {
+      "notes": "Program rebaze GmbH di Jerman. Kebijakan mengundang riset keamanan dengan itikad baik dalam ruang lingkup dan aturan yang dinyatakan."
+    },
+    "de-rebuy": {
+      "notes": "Kanal pelaporan rebuy di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-regensburg": {
+      "notes": "security.txt mencantumkan it-sicherheit@regensburg.de sebagai kontak pelaporan untuk Stadt Regensburg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-rewe": {
+      "notes": "Kanal pelaporan REWE di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-rki": {
+      "notes": "Saluran laporan keamanan pasif untuk Robert Koch-Institut (RKI) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-rnd": {
+      "notes": "Kanal pelaporan RedaktionsNetzwerk Deutschland (RND) di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-rootsektor": {
+      "notes": "Kanal pelaporan Rootsektor IT-Security GmbH di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-rossmann": {
+      "notes": "Kanal pelaporan Rossmann di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ruhr-nachrichten": {
+      "notes": "Kanal pelaporan Ruhr Nachrichten di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ruhr-universitaet-bochum": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Ruhr-Universität Bochum; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-rwth-aachen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-s-chsische-staatskanzlei": {
+      "notes": "Kebijakan CVD Kanselir Negara Bagian Sachsen yang memberikan jaminan safe harbor eksplisit."
+    },
+    "de-s-communication-services": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "de-sachsen-cert-securitytxt": {
+      "notes": "security.txt Negara Bagian Sachsen untuk kontak respons insiden, termasuk nomor telepon."
+    },
+    "de-sana-kliniken": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-schmorpforge": {
+      "notes": "Saluran laporan keamanan pasif untuk Schmorpforge melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-schufa": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-securepoint": {
+      "notes": "Kanal pelaporan Securepoint di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-service-bw": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-sevdesk": {
+      "notes": "Kanal pelaporan sevdesk di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-siemens": {
+      "notes": "Konglomerat industri dan teknologi Jerman dengan proses kerentanan CERT khusus; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    },
+    "de-sipgate": {
+      "notes": "Kanal pelaporan sipgate di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-slub-dresden": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-sma": {
+      "notes": "Halaman kebijakan menjelaskan cara melaporkan masalah keamanan ke SMA Solar Technology melalui email. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-snafu": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-soscisurvey": {
+      "notes": "Kebijakan keamanan dan pengungkapan kerentanan aktif dengan cakupan yang ditetapkan (www.soscisurvey.de), pelaporan melalui email dan bug bounty berbayar. Periksa kebijakan untuk aturan terkini sebelum menguji.",
+      "reward_details": "Bounty umumnya berkisar 25 sampai 250 euro, ditetapkan perusahaan menurut tingkat keparahan dan kualitas laporan; jumlah lebih tinggi dimungkinkan untuk kerentanan kritis."
+    },
+    "de-spreadshirt": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-srlabs": {
+      "notes": "security.txt mencantumkan hello@srlabs.de sebagai kontak pelaporan untuk Security Research Labs. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-stadt-aachen-securitytxt": {
+      "notes": "security.txt Kota Aachen. Penerimaan laporan ditangani KomCERT dari regio iT, penyedia TI pemerintah daerah, dengan kunci PGP yang diterbitkan."
+    },
+    "de-stadt-aschaffenburg": {
+      "notes": "Saluran laporan keamanan pasif untuk Stadt Aschaffenburg melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stadt-augsburg-securitytxt": {
+      "notes": "security.txt Kota Augsburg dengan alamat kontak keamanan TI sendiri."
+    },
+    "de-stadt-darmstadt-securitytxt": {
+      "notes": "security.txt Kota Darmstadt dengan alamat kontak abuse."
+    },
+    "de-stadt-flensburg": {
+      "notes": "Saluran laporan keamanan pasif untuk Stadt Flensburg melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stadt-freiburg-securitytxt": {
+      "notes": "security.txt Kota Freiburg. Penerimaan laporan ditangani tim respons insiden komm.one, penyedia TI pemerintah kota Baden-Wuerttemberg."
+    },
+    "de-stadt-fuerth": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stadt-heilbronn": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Stadt Heilbronn; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stadt-ingolstadt": {
+      "notes": "Kanal pelaporan Stadt Ingolstadt di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stadt-kaiserslautern": {
+      "notes": "Kanal pelaporan Stadt Kaiserslautern di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stadt-koeln-securitytxt": {
+      "notes": "security.txt Kota Köln dengan kontak teknis untuk laporan keamanan."
+    },
+    "de-stadt-leipzig-securitytxt": {
+      "notes": "security.txt Kota Leipzig yang menunjuk ke kontak keamanan informasinya."
+    },
+    "de-stadt-lindau": {
+      "notes": "Saluran laporan keamanan pasif untuk Stadt Lindau melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stadt-ulm": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stadt-waltrop": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Stadt Waltrop; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stadt-wiesbaden-securitytxt": {
+      "notes": "security.txt ibu kota negara bagian Hessen, Wiesbaden, dengan kontak keamanan TI kota."
+    },
+    "de-stadtwerke-bielefeld-gruppe": {
+      "notes": "Kebijakan PDF mencakup seluruh grup Stadtwerke Bielefeld termasuk anak perusahaan. Laporan via formulir web di stadtwerke-bielefeld.de (IT security notices). \"Sofern die Meldung in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten.\" Tidak ada kewajiban memberi remunerasi atau bonus; pengakuan atas kebijaksanaan perusahaan terdampak."
+    },
+    "de-stadtwerke-m-nchen-swm": {
+      "notes": "Kontak security@swm.de; berlaku hingga 2027-01-26. Perusahaan utilitas Kota Munich; file hanya saluran kontak. Berbeda dari entri Kota Munich yang sudah ada di katalog."
+    },
+    "de-staedteregion-aachen": {
+      "notes": "security.txt mencantumkan komcert@regioit.de sebagai kontak pelaporan untuk StädteRegion Aachen. Penerimaan laporan ditangani KomCERT dari regio iT, penyedia TI pemerintah daerah. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-statistikportal": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Statistikportal.de; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-strato": {
+      "notes": "Target konfirmasi 1 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "de-stroeer-media-brands": {
+      "notes": "Kanal pelaporan Ströer Media Brands di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-stuttgart": {
+      "notes": "Terbuka untuk peneliti internasional. kontak security.txt saja; temuan pasif"
+    },
+    "de-suchhelden": {
+      "notes": "security.txt mencantumkan info@suchhelden.de sebagai kontak pelaporan untuk Suchhelden. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-swr": {
+      "notes": "security.txt mencantumkan it-sicherheit@swr.de sebagai kontak pelaporan untuk Südwestrundfunk (SWR). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-tagesspiegel": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-taskcards": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk TaskCards; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-tchibo": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-techniker-krankenkasse": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-tengen": {
+      "notes": "security.txt mencantumkan irt-ext@komm.one sebagai kontak pelaporan untuk Stadt Tengen. Penerimaan laporan ditangani tim respons insiden komm.one untuk pemerintah kota di Baden-Wuerttemberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-testberichte": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-th-deg": {
+      "notes": "security.txt mencantumkan informationssicherheit@th-deg.de sebagai kontak pelaporan untuk Technische Hochschule Deggendorf. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-th-wildau": {
+      "notes": "security.txt mencantumkan isicherheit@th-wildau.de sebagai kontak pelaporan untuk Technische Hochschule Wildau. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-tha-augsburg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-thi-ingolstadt": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-thomann": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "de-thueringen-cert": {
+      "notes": "CERT administrasi negara bagian Thüringen di Thüringer Landesrechenzentrum. Laporan eksternal dapat dikirim ke cert@tlrz.thueringen.de."
+    },
+    "de-thws": {
+      "notes": "daftar White Hat Heroes (pseudonim ditolak); 7 entri 2025"
+    },
+    "de-titanic-magazin": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-toom": {
+      "notes": "Saluran pelaporan pasif melalui security.txt, email dan portal vdp.toom.de; tidak ada izin pengujian yang dinyatakan dalam bukti."
+    },
+    "de-truma": {
+      "notes": "Kebijakan responsible disclosure aktif untuk produk dan layanan digital Truma, mencakup domain merek Alde, dengan pelaporan melalui email dan aturan pengujian yang bertanggung jawab."
+    },
+    "de-trusted-shops": {
+      "notes": "Kebijakan coordinated vulnerability disclosure mengundang laporan beritikad baik melalui email; periksa kebijakan untuk cakupan dan aturannya.",
+      "reward_details": "Pengakuan atau imbalan dapat diberikan atas kebijakan Trusted Shops untuk laporan yang sangat bernilai."
+    },
+    "de-tu-bergakademie-freiberg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-tu-braunschweig": {
+      "notes": "HoF (9 entri, terbaru Okt 2026); tanpa tindakan hukum bila patuh; laporan utuh di body email"
+    },
+    "de-tu-dortmund": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-tu-dresden": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Technische Universität Dresden; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-tu-ilmenau": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-tu-munich": {
+      "notes": "security.txt di tum.de (kedaluwarsa 2026-12-31) mencantumkan it-sicherheit@tum.de sebagai kontak. Halaman keamanan IT TUM (it.tum.de) telah dibaca dan berisi panduan keamanan umum; tidak ditemukan kebijakan pengungkapan kerentanan publik atau aturan pengujian."
+    },
+    "de-tuev-nord": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk TÜV NORD; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-tuhh": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "security.txt menyatakan tidak ada anggaran untuk temuan keamanan."
+    },
+    "de-tui": {
+      "notes": "Kebijakan pengungkapan kerentanan TUI mendorong pelaporan lewat formulirnya, tanpa harapan imbalan; kebijakan ini tidak mengundang pengujian."
+    },
+    "de-uestra": {
+      "notes": "security.txt mencantumkan it-sicherheitsmanagement@uestra.de sebagai kontak pelaporan untuk ÜSTRA Hannoversche Verkehrsbetriebe. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-uld-schleswig-holstein": {
+      "notes": "Saluran laporan keamanan pasif untuk Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD) melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-ulrich-brunner": {
+      "notes": "Saluran laporan kerentanan pasif untuk Ulrich Brunner GmbH; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-united-domains": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universit-t-augsburg": {
+      "notes": "Kontak abuse@uni-augsburg.de; merujuk halaman keamanan universitas (https://www.uni-augsburg.de/sicherheit) dan kebijakan privasi. Tidak ada izin pengujian di file tersebut."
+    },
+    "de-universit-t-stuttgart-rus-cert": {
+      "notes": "mail@cert.uni-stuttgart.de. Aturan melarang mengunduh/mengunggah/mengubah/menghapus data, eksekusi kode, DoS, social engineering, spam. \"Wir können leider keine finanziellen Belohnungen (Bug Bounty) anbieten.\" \"Dankesschreiben\" (surat terima kasih) dapat diterbitkan untuk kerentanan berkualitas atas permintaan. Tidak ada janji eksplisit tanpa tindakan hukum."
+    },
+    "de-universit-t-zu-k-ln": {
+      "notes": "Kontak it-sicherheit@uni-koeln.de plus halaman ITCC security operations; sertifikat S/MIME disediakan untuk email terenkripsi. Hanya saluran pelaporan."
+    },
+    "de-universitaet-bamberg": {
+      "notes": "security.txt mencantumkan it-sicherheit@uni-bamberg.de sebagai kontak pelaporan untuk Otto-Friedrich-Universität Bamberg. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-universitaet-bonn": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-der-bundeswehr-muenchen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-duisburg-essen": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Universität Duisburg-Essen; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-freiburg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-greifswald": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-jena": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-kassel": {
+      "notes": "security.txt mencantumkan ism@uni-kassel.de sebagai kontak pelaporan untuk Universität Kassel. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-universitaet-koblenz": {
+      "notes": "Halaman kebijakan menjelaskan cara melaporkan masalah keamanan ke Universität Koblenz melalui email. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-universitaet-oldenburg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-osnabrueck": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Universität Osnabrück; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-paderborn": {
+      "notes": "Halaman kebijakan menjelaskan cara melaporkan masalah keamanan ke Universität Paderborn melalui email. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-universitaet-ulm": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Universität Ulm; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-vechta": {
+      "notes": "Saluran laporan keamanan pasif untuk Universität Vechta melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-wuppertal": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Universität Wuppertal; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-universitaet-zu-luebeck": {
+      "notes": "security.txt mencantumkan itsc.security@uni-luebeck.de sebagai kontak pelaporan untuk Universität zu Lübeck. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-university-of-m-nster": {
+      "notes": "daftar acknowledgments bertanggal; entri terbaru 23 Nov 2026"
+    },
+    "de-usd-ag": {
+      "notes": "Saluran laporan kerentanan pasif untuk usd AG; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-verdi": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-vikunja": {
+      "notes": "Manajer tugas open source; kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "de-vogel-communications-group": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-vonovia": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Vonovia; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-vorwerk": {
+      "notes": "Vorwerk hanya menerbitkan kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-vzbv": {
+      "notes": "File security.txt di portal yang dioperasikan vzbv mencantumkan it-entwicklung@vzbv.de sebagai kontak pelaporan. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-wallstein-verlag": {
+      "notes": "security.txt mencantumkan info@wallstein-verlag.de sebagai kontak pelaporan untuk Wallstein Verlag. Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-web-de": {
+      "notes": "Halaman bug bounty WEB.DE berbahasa Inggris mencakup aplikasi web terautentikasi yang memproses data pelanggan di WEB.DE, GMX dan mail.com sebagai satu produk, membayar jumlah bergantung dampak ke report@bugbounty.web.de berdasarkan aturan responsible disclosure, dan tidak memuat pernyataan safe harbor."
+    },
+    "de-welthungerhilfe": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Welthungerhilfe; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-westsachsische-hochschule-zwickau": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-wias-berlin": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-winfuture": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-wirmachendruck": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk WIRmachenDRUCK GmbH; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-wirtschaftswoche": {
+      "notes": "Kanal pelaporan WirtschaftsWoche di Jerman. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-workwise": {
+      "notes": "Kontak keamanan diterbitkan di security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
+    },
+    "de-wuppertal": {
+      "notes": "surat terima kasih resmi (Dankesschreiben) untuk temuan relevan"
+    },
+    "de-xing": {
+      "notes": "Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350."
+    },
+    "de-z0r": {
+      "notes": "Saluran laporan keamanan pasif untuk z0r.de melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-zdf": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "de-zdh": {
+      "notes": "security.txt mencantumkan isb@zdh.de sebagai kontak pelaporan untuk Zentralverband des Deutschen Handwerks (ZDH). Tidak ditemukan izin pengujian publik; perlakukan ini hanya sebagai saluran pelaporan."
+    },
+    "de-zendis-opencode": {
+      "notes": "Saluran coordinated vulnerability disclosure untuk ZenDiS (openCode); ikuti aturan dan ruang lingkup kebijakan yang diterbitkan sebelum pengujian apa pun."
+    }
+  },
+  "_hashes": {
+    "de-1blu": {
+      "notes": "de40bac5"
+    },
+    "de-1und1": {
+      "notes": "47ee5399"
+    },
+    "de-abgeordnetenwatch": {
+      "notes": "4d4287cd"
+    },
+    "de-about-you": {
+      "notes": "a5758e60",
+      "restriction": "c2d8c0bb"
+    },
+    "de-activemind": {
+      "notes": "0033a8e5"
+    },
+    "de-adesso": {
+      "notes": "7335e968"
+    },
+    "de-aditus": {
+      "notes": "79a62cd5"
+    },
+    "de-adminforge": {
+      "notes": "6e0be7ef"
+    },
+    "de-aerzte-ohne-grenzen": {
+      "notes": "2c4da64f"
+    },
+    "de-afterbuy": {
+      "notes": "b403a5f6"
+    },
+    "de-ahk-dihk": {
+      "notes": "2c4da64f"
+    },
+    "de-akdb": {
+      "notes": "974c1f4b"
+    },
+    "de-albert-schweitzer-stiftung": {
+      "notes": "8a787fc3"
+    },
+    "de-allianz-direct": {
+      "notes": "2c4da64f"
+    },
+    "de-ard": {
+      "notes": "3363f803"
+    },
+    "de-aubi-plus": {
+      "notes": "3287518c"
+    },
+    "de-audi": {
+      "notes": "9385698f"
+    },
+    "de-autobahn": {
+      "notes": "92aa5203"
+    },
+    "de-avira": {
+      "notes": "f710a309"
+    },
+    "de-avm": {
+      "notes": "9cc6f6ab"
+    },
+    "de-avocadostore": {
+      "notes": "2c4da64f"
+    },
+    "de-aware7": {
+      "notes": "cf8ba51a"
+    },
+    "de-awi": {
+      "notes": "1f3fc869"
+    },
+    "de-axton": {
+      "notes": "f3094664"
+    },
+    "de-baden-baden": {
+      "notes": "9eb3d008"
+    },
+    "de-badische-zeitung": {
+      "notes": "2c9be386"
+    },
+    "de-bamf-federal-office-for-migration-and-refugees": {
+      "notes": "99a2bf12"
+    },
+    "de-barmeniagothaer": {
+      "notes": "2b8edf06"
+    },
+    "de-barmer": {
+      "notes": "2c4da64f"
+    },
+    "de-basf": {
+      "notes": "2b1bbe52"
+    },
+    "de-bauhaus": {
+      "notes": "c37c9d22"
+    },
+    "de-bauhaus-universitaet-weimar": {
+      "notes": "0c59068a"
+    },
+    "de-bayerische-staatsbibliothek": {
+      "notes": "2c4da64f"
+    },
+    "de-bayerischer-landesbeauftragter-datenschutz": {
+      "notes": "c9f4fcc3"
+    },
+    "de-bayern-cert-lsi-bayern": {
+      "notes": "e5095943"
+    },
+    "de-beckhoff": {
+      "notes": "9d0adf6d"
+    },
+    "de-beiersdorf": {
+      "notes": "753cbb9a"
+    },
+    "de-berlin": {
+      "notes": "ae93f306"
+    },
+    "de-berliner-verlag": {
+      "notes": "c35e935c"
+    },
+    "de-betway": {
+      "notes": "2c4da64f"
+    },
+    "de-bg-kliniken": {
+      "notes": "3548065d"
+    },
+    "de-bht-berlin": {
+      "notes": "4c30b338"
+    },
+    "de-bibb": {
+      "notes": "70181ff3"
+    },
+    "de-billiger-de": {
+      "notes": "77211f54"
+    },
+    "de-billiger-mietwagen": {
+      "notes": "4ad6a173"
+    },
+    "de-bitcoin-de": {
+      "notes": "dace5d21"
+    },
+    "de-bkm-kulturstaatsminister": {
+      "notes": "7cead7ae"
+    },
+    "de-bmw": {
+      "notes": "498d3632"
+    },
+    "de-bosch": {
+      "notes": "c6dd5b1a"
+    },
+    "de-braunschweig": {
+      "notes": "818990ac"
+    },
+    "de-brie": {
+      "notes": "a1c5efae"
+    },
+    "de-bundesagentur-fuer-arbeit": {
+      "notes": "c2b9e7ee"
+    },
+    "de-bundesamt-soziale-sicherung": {
+      "notes": "75795875"
+    },
+    "de-bundesdruckerei": {
+      "notes": "7a02e9af"
+    },
+    "de-bundespolizei": {
+      "notes": "2eb5deee"
+    },
+    "de-bundesportal": {
+      "notes": "2c4da64f"
+    },
+    "de-bundeswehr": {
+      "notes": "3a4a0c5b"
+    },
+    "de-caspar-health-com": {
+      "notes": "a8c52124"
+    },
+    "de-ccc": {
+      "notes": "715488bb"
+    },
+    "de-cert-brandenburg-zit-bb": {
+      "notes": "d820565f"
+    },
+    "de-cert-mv": {
+      "notes": "6cf9b5f4"
+    },
+    "de-cert-nord": {
+      "notes": "5d2b67eb"
+    },
+    "de-cert-nrw": {
+      "notes": "f21c7716"
+    },
+    "de-cert-rlp": {
+      "notes": "abb9d8b8"
+    },
+    "de-cewe": {
+      "notes": "2e44fa85"
+    },
+    "de-chaosdorf-ccc-duesseldorf": {
+      "notes": "3ce672c9"
+    },
+    "de-chaospott-ccc-essen": {
+      "notes": "30809717"
+    },
+    "de-charite": {
+      "notes": "5e0f971a"
+    },
+    "de-cherry": {
+      "notes": "f1acb4d8"
+    },
+    "de-chip": {
+      "notes": "04ab7072"
+    },
+    "de-codecentric": {
+      "notes": "2677f809"
+    },
+    "de-computerbase": {
+      "notes": "2c4da64f"
+    },
+    "de-conrad": {
+      "notes": "92bdae29"
+    },
+    "de-creditreform": {
+      "notes": "2c4da64f"
+    },
+    "de-cure53": {
+      "notes": "8e054fee"
+    },
+    "de-daad": {
+      "notes": "247f3f60"
+    },
+    "de-dataport-cert-nord": {
+      "notes": "81ac6100"
+    },
+    "de-datawrapper": {
+      "notes": "77b5d44a"
+    },
+    "de-datenschutz-berlin": {
+      "notes": "064781ad"
+    },
+    "de-datev": {
+      "notes": "60ce3f61"
+    },
+    "de-dena": {
+      "notes": "08100643"
+    },
+    "de-denic": {
+      "notes": "1e1976c9"
+    },
+    "de-denx": {
+      "notes": "326006c2"
+    },
+    "de-desy": {
+      "notes": "2d42fd3d"
+    },
+    "de-deutsche-bahn": {
+      "notes": "f8da5d9b"
+    },
+    "de-deutsche-bank": {
+      "notes": "4f01c8c5"
+    },
+    "de-deutsche-bundesbank": {
+      "notes": "b05f6a86"
+    },
+    "de-deutsche-rentenversicherung-bund": {
+      "notes": "7ccb2c57"
+    },
+    "de-deutscher-caritasverband": {
+      "notes": "67ff7e23"
+    },
+    "de-deutsches-jugendinstitut": {
+      "notes": "be3601b2"
+    },
+    "de-dfb": {
+      "notes": "1da686fd"
+    },
+    "de-dfs": {
+      "notes": "6ffdca9c"
+    },
+    "de-dguv": {
+      "notes": "cc3faa3c"
+    },
+    "de-dhbw": {
+      "notes": "4e0e0d5b"
+    },
+    "de-dhbw-stuttgart": {
+      "notes": "45cf4051"
+    },
+    "de-die-rheinpfalz": {
+      "notes": "e1dccd27"
+    },
+    "de-dihk": {
+      "notes": "6653c856"
+    },
+    "de-dkb": {
+      "notes": "2c4da64f"
+    },
+    "de-dkfz": {
+      "notes": "70d665f4"
+    },
+    "de-dlr": {
+      "notes": "bb194cc8"
+    },
+    "de-dm-drogerie-markt": {
+      "notes": "9eb23597",
+      "reward_details": "1e17444d"
+    },
+    "de-docmorris": {
+      "notes": "7239473f"
+    },
+    "de-domainfactory": {
+      "notes": "9e55e503"
+    },
+    "de-dpa": {
+      "notes": "a9db42d4"
+    },
+    "de-dwds": {
+      "notes": "2c4da64f"
+    },
+    "de-eco-verband": {
+      "notes": "8643290d"
+    },
+    "de-ekd": {
+      "notes": "3307e16f"
+    },
+    "de-ekomi": {
+      "notes": "9d3dcaf6"
+    },
+    "de-elevatry": {
+      "notes": "1b15d139"
+    },
+    "de-eon": {
+      "notes": "7f80c334"
+    },
+    "de-ernst-klett-verlag": {
+      "notes": "509716f6"
+    },
+    "de-esslingen": {
+      "notes": "7908f088"
+    },
+    "de-eventim": {
+      "notes": "2c4da64f"
+    },
+    "de-expert": {
+      "notes": "cb81148a"
+    },
+    "de-fachhochschule-potsdam": {
+      "notes": "d14d5eb6"
+    },
+    "de-fairexa-institut": {
+      "notes": "ef9ab3b0"
+    },
+    "de-fau": {
+      "notes": "705a21e4"
+    },
+    "de-feg-deutschland": {
+      "notes": "74a8560d"
+    },
+    "de-fh-aachen": {
+      "notes": "40d4acf8"
+    },
+    "de-fh-dortmund": {
+      "notes": "7a358483"
+    },
+    "de-fh-m-nster": {
+      "notes": "c69c96f6"
+    },
+    "de-fh-suedwestfalen": {
+      "notes": "b338d137"
+    },
+    "de-filmmakers-europe": {
+      "notes": "1e1976c9"
+    },
+    "de-finanzen-net": {
+      "notes": "645731fd"
+    },
+    "de-fischer": {
+      "notes": "8b0f07a3"
+    },
+    "de-fiz-karlsruhe": {
+      "notes": "dd3a49c4"
+    },
+    "de-foerderdatenbank": {
+      "notes": "39438aee"
+    },
+    "de-foodsharing": {
+      "notes": "1e1976c9"
+    },
+    "de-forgejo": {
+      "notes": "f90f191d"
+    },
+    "de-fosbury-tech": {
+      "notes": "bc2bd0b8",
+      "reward_details": "700b7c52"
+    },
+    "de-fragdenstaat": {
+      "notes": "2c4da64f"
+    },
+    "de-fraunhofer-irb": {
+      "notes": "2c4da64f"
+    },
+    "de-freelancermap": {
+      "notes": "ceee3134"
+    },
+    "de-freenet": {
+      "notes": "e84a14ae"
+    },
+    "de-fridays-for-future": {
+      "notes": "2c4da64f"
+    },
+    "de-friedrich-ebert-stiftung": {
+      "notes": "66e59aea",
+      "reward_details": "aaf31945"
+    },
+    "de-fu-berlin": {
+      "notes": "2ce69620"
+    },
+    "de-fulda-uas": {
+      "notes": "9eb62e83"
+    },
+    "de-funke-mediengruppe": {
+      "notes": "30e479d7"
+    },
+    "de-g-data": {
+      "notes": "29c3a07c"
+    },
+    "de-gameswelt": {
+      "notes": "d9b6f6be"
+    },
+    "de-gelsenkirchen": {
+      "notes": "22315631"
+    },
+    "de-germany-bsi-cert-bund-cvd": {
+      "notes": "5c550d4e"
+    },
+    "de-giant-swarm": {
+      "notes": "558a88f3",
+      "reward_details": "d4e71251"
+    },
+    "de-giessen": {
+      "notes": "52a716ac"
+    },
+    "de-gira": {
+      "notes": "cf5884ff"
+    },
+    "de-gmx": {
+      "notes": "57839149"
+    },
+    "de-goethe-institut": {
+      "notes": "7d6991af"
+    },
+    "de-goethe-universit-t-frankfurt": {
+      "notes": "dfc6adca"
+    },
+    "de-golem": {
+      "notes": "09787714"
+    },
+    "de-goneo": {
+      "notes": "eacb2662"
+    },
+    "de-govdata": {
+      "notes": "5a1a16c9"
+    },
+    "de-greenbone": {
+      "notes": "c4c36aa5"
+    },
+    "de-greenmark-it-do-de": {
+      "notes": "829d7411"
+    },
+    "de-gruene-bundestag": {
+      "notes": "a05ff232"
+    },
+    "de-gsi": {
+      "notes": "ec401712"
+    },
+    "de-gwdg": {
+      "notes": "35c338ad"
+    },
+    "de-h-brs": {
+      "notes": "76bae38d"
+    },
+    "de-hagebau": {
+      "notes": "fe0adc16"
+    },
+    "de-hanno-boeck": {
+      "notes": "eea9306f"
+    },
+    "de-hannover-airport": {
+      "notes": "558f54f2"
+    },
+    "de-hansemerkur": {
+      "notes": "ecaa17e7"
+    },
+    "de-hansestadt-wismar": {
+      "notes": "aa4d3175"
+    },
+    "de-heidelberg": {
+      "notes": "7891ccb5"
+    },
+    "de-heise": {
+      "notes": "06d7f8b7"
+    },
+    "de-helios": {
+      "notes": "1ad25f81"
+    },
+    "de-helmholtz-hzi": {
+      "notes": "21c647a5",
+      "reward_details": "f15f0307"
+    },
+    "de-henkel": {
+      "notes": "9d16f569"
+    },
+    "de-hermle": {
+      "notes": "fbb59379"
+    },
+    "de-hmbbfdi-hamburg": {
+      "notes": "1fb75500"
+    },
+    "de-hochschule-bremen": {
+      "notes": "4eb5ba3d"
+    },
+    "de-hochschule-koblenz": {
+      "notes": "509de635"
+    },
+    "de-hochschule-niederrhein": {
+      "notes": "2c4da64f"
+    },
+    "de-hochschule-trier": {
+      "notes": "11c7c89d"
+    },
+    "de-hochschulstart": {
+      "notes": "96a9c456"
+    },
+    "de-hornbach": {
+      "notes": "2c4da64f"
+    },
+    "de-hotel-bayerischer-hof": {
+      "notes": "2c4da64f"
+    },
+    "de-hpi": {
+      "notes": "8e4f32dc"
+    },
+    "de-hs-coburg": {
+      "notes": "06e074e7"
+    },
+    "de-hs-furtwangen": {
+      "notes": "7fd5df9d"
+    },
+    "de-hs-heilbronn": {
+      "notes": "0b50e4a4"
+    },
+    "de-hu-berlin": {
+      "notes": "1e2a49ce",
+      "reward_details": "1754aaa2"
+    },
+    "de-hybridclaw": {
+      "notes": "6e2a466f"
+    },
+    "de-hzdr": {
+      "notes": "58a6287b"
+    },
+    "de-ibbw": {
+      "notes": "8bfdf0d6"
+    },
+    "de-ihk-cert": {
+      "notes": "7b036df3"
+    },
+    "de-immobilienscout24": {
+      "notes": "8a2a937f",
+      "reward_details": "1979fe45",
+      "restriction": "2fc7d1da"
+    },
+    "de-immowelt": {
+      "notes": "0782b603"
+    },
+    "de-in-berlin": {
+      "notes": "55cf8716"
+    },
+    "de-inside-digital": {
+      "notes": "c14a53bb"
+    },
+    "de-internetwache": {
+      "notes": "831cfc7a"
+    },
+    "de-iserv": {
+      "notes": "5f2729f8"
+    },
+    "de-it-recht-kanzlei": {
+      "notes": "2c4da64f"
+    },
+    "de-iu-internationale-hochschule": {
+      "notes": "afe0ab07"
+    },
+    "de-izzysoft": {
+      "notes": "f6178895"
+    },
+    "de-jameda": {
+      "notes": "172bb54b"
+    },
+    "de-jochen-schweizer-mydays-group": {
+      "notes": "78ecc19c",
+      "reward_details": "a192a9d3"
+    },
+    "de-jpberlin": {
+      "notes": "b8506c3b"
+    },
+    "de-jtl-software": {
+      "notes": "0d68755d"
+    },
+    "de-juris": {
+      "notes": "fc9b4363"
+    },
+    "de-kaiserkraft-europa": {
+      "notes": "fbce2a08"
+    },
+    "de-kbb-berlin": {
+      "notes": "2c4da64f"
+    },
+    "de-kit-cert": {
+      "notes": "6937a222",
+      "reward_details": "4a82e1ea",
+      "restriction": "878e1665"
+    },
+    "de-kkh": {
+      "notes": "b8909c3f"
+    },
+    "de-komoot": {
+      "notes": "2c4da64f"
+    },
+    "de-konstanz": {
+      "notes": "5202ff79"
+    },
+    "de-korrektur": {
+      "notes": "4ac8a638"
+    },
+    "de-krautreporter": {
+      "notes": "d7cd3b6f"
+    },
+    "de-kuketz-blog": {
+      "notes": "e83088d9"
+    },
+    "de-kvb": {
+      "notes": "2c4da64f"
+    },
+    "de-lancom-systems": {
+      "notes": "41b0473b"
+    },
+    "de-landkreis-miltenberg": {
+      "notes": "7bc55b8a"
+    },
+    "de-landkreis-vogelsbergkreis": {
+      "notes": "cf8ba51a"
+    },
+    "de-landwirtschaft-bw": {
+      "notes": "e58c41e2"
+    },
+    "de-leibniz-universitaet-hannover": {
+      "notes": "c1d489c1"
+    },
+    "de-leica-biosystems": {
+      "notes": "b6fd27cf"
+    },
+    "de-lichtblick": {
+      "notes": "386c0aff"
+    },
+    "de-lidl": {
+      "notes": "42cc43f7"
+    },
+    "de-lionshome": {
+      "notes": "06c5ba61"
+    },
+    "de-lmu-munich": {
+      "notes": "97ea7a67"
+    },
+    "de-ludwigsburg": {
+      "notes": "68c27d4e"
+    },
+    "de-lvr": {
+      "notes": "46efc210"
+    },
+    "de-mail-com": {
+      "notes": "57839149"
+    },
+    "de-main-kinzig-kreis": {
+      "notes": "d374a0dd"
+    },
+    "de-mainz": {
+      "notes": "9a049b87"
+    },
+    "de-max-delbrueck-center": {
+      "notes": "2c4da64f"
+    },
+    "de-medatixx": {
+      "notes": "4f1388af"
+    },
+    "de-medpex": {
+      "notes": "69eefcd9"
+    },
+    "de-mercedes-benz": {
+      "notes": "673a5310"
+    },
+    "de-metro-ag": {
+      "notes": "d9a6d1d8"
+    },
+    "de-mg-bayern": {
+      "notes": "c20073fa"
+    },
+    "de-mindfactory": {
+      "notes": "2c4da64f"
+    },
+    "de-mister-spex": {
+      "notes": "2c4da64f"
+    },
+    "de-mittwald": {
+      "notes": "9b803d24"
+    },
+    "de-moia": {
+      "notes": "892e1937"
+    },
+    "de-mtu-aero-engines": {
+      "notes": "3e7337b8"
+    },
+    "de-mum": {
+      "notes": "96e98ccc"
+    },
+    "de-munich": {
+      "notes": "300c84eb"
+    },
+    "de-mvv-energie": {
+      "notes": "09c78cfc"
+    },
+    "de-myhammer": {
+      "notes": "2c4da64f"
+    },
+    "de-ndr": {
+      "notes": "32d357f8",
+      "reward_details": "46ac7ce8"
+    },
+    "de-neoshare": {
+      "notes": "8e5eff89"
+    },
+    "de-netto-marken-discount": {
+      "notes": "8daed853"
+    },
+    "de-neurocheck": {
+      "notes": "10d9dfa7"
+    },
+    "de-nius": {
+      "notes": "7b579a70"
+    },
+    "de-nospamproxy": {
+      "notes": "971b028b"
+    },
+    "de-novotechnik": {
+      "notes": "90d48d59"
+    },
+    "de-nrw-bank": {
+      "notes": "2c4da64f"
+    },
+    "de-nuernberger": {
+      "notes": "eb904d6d"
+    },
+    "de-oberhausen": {
+      "notes": "510a4adf"
+    },
+    "de-ohb": {
+      "notes": "3dd82334"
+    },
+    "de-openjur": {
+      "notes": "bdd19a74"
+    },
+    "de-osnabrueck": {
+      "notes": "6922d56b"
+    },
+    "de-ovgu-magdeburg": {
+      "notes": "edb5c49d",
+      "reward_details": "8e00e60b"
+    },
+    "de-parship": {
+      "notes": "4d019b41"
+    },
+    "de-password-depot": {
+      "notes": "ad8b26f4"
+    },
+    "de-paymill": {
+      "notes": "19dfacbf"
+    },
+    "de-pegasus-spiele": {
+      "notes": "2c4da64f"
+    },
+    "de-ph-freiburg": {
+      "notes": "c55be264"
+    },
+    "de-philipps-universitaet-marburg": {
+      "notes": "2c4da64f"
+    },
+    "de-phpmyfaq": {
+      "notes": "f3acea55"
+    },
+    "de-phpunit": {
+      "notes": "3a6f47e5"
+    },
+    "de-pincamp": {
+      "notes": "675dc478"
+    },
+    "de-pixum": {
+      "notes": "7c3e60a4"
+    },
+    "de-poppen": {
+      "notes": "2c4da64f"
+    },
+    "de-porsche": {
+      "notes": "f86a3406"
+    },
+    "de-queer": {
+      "notes": "2c4da64f"
+    },
+    "de-ragsuite": {
+      "notes": "1e1976c9"
+    },
+    "de-raidboxes": {
+      "notes": "ab236e30"
+    },
+    "de-ravensburg": {
+      "notes": "84e719b3"
+    },
+    "de-rebaze": {
+      "notes": "07435814"
+    },
+    "de-rebuy": {
+      "notes": "a711f02d"
+    },
+    "de-regensburg": {
+      "notes": "4a0420c7"
+    },
+    "de-rewe": {
+      "notes": "43b80db4"
+    },
+    "de-rki": {
+      "notes": "2d4b9e39"
+    },
+    "de-rnd": {
+      "notes": "5b786dae"
+    },
+    "de-rootsektor": {
+      "notes": "3e8b7935"
+    },
+    "de-rossmann": {
+      "notes": "584f8c04"
+    },
+    "de-ruhr-nachrichten": {
+      "notes": "a6ccbcc3"
+    },
+    "de-ruhr-universitaet-bochum": {
+      "notes": "154ab78d"
+    },
+    "de-rwth-aachen": {
+      "notes": "2c4da64f"
+    },
+    "de-s-chsische-staatskanzlei": {
+      "notes": "d933e0ee"
+    },
+    "de-s-communication-services": {
+      "notes": "57839149"
+    },
+    "de-sachsen-cert-securitytxt": {
+      "notes": "e7ab98c0"
+    },
+    "de-sana-kliniken": {
+      "notes": "2c4da64f"
+    },
+    "de-schmorpforge": {
+      "notes": "f25abfbd"
+    },
+    "de-schufa": {
+      "notes": "2c4da64f"
+    },
+    "de-securepoint": {
+      "notes": "b9375f59"
+    },
+    "de-service-bw": {
+      "notes": "2c4da64f"
+    },
+    "de-sevdesk": {
+      "notes": "87982d38"
+    },
+    "de-siemens": {
+      "notes": "4b837bd8"
+    },
+    "de-sipgate": {
+      "notes": "f5d5c597"
+    },
+    "de-slub-dresden": {
+      "notes": "2c4da64f"
+    },
+    "de-sma": {
+      "notes": "7faf8cbc"
+    },
+    "de-snafu": {
+      "notes": "2c4da64f"
+    },
+    "de-soscisurvey": {
+      "notes": "de360ebe",
+      "reward_details": "1543f38f"
+    },
+    "de-spreadshirt": {
+      "notes": "2c4da64f"
+    },
+    "de-srlabs": {
+      "notes": "92eb881b"
+    },
+    "de-stadt-aachen-securitytxt": {
+      "notes": "c4b67195"
+    },
+    "de-stadt-aschaffenburg": {
+      "notes": "9ec06645"
+    },
+    "de-stadt-augsburg-securitytxt": {
+      "notes": "addb7f7a"
+    },
+    "de-stadt-darmstadt-securitytxt": {
+      "notes": "ed42454b"
+    },
+    "de-stadt-flensburg": {
+      "notes": "1871b69b"
+    },
+    "de-stadt-freiburg-securitytxt": {
+      "notes": "6ef85381"
+    },
+    "de-stadt-fuerth": {
+      "notes": "2c4da64f"
+    },
+    "de-stadt-heilbronn": {
+      "notes": "735c301c"
+    },
+    "de-stadt-ingolstadt": {
+      "notes": "863ec467"
+    },
+    "de-stadt-kaiserslautern": {
+      "notes": "42bf20b4"
+    },
+    "de-stadt-koeln-securitytxt": {
+      "notes": "60793209"
+    },
+    "de-stadt-leipzig-securitytxt": {
+      "notes": "20d47bef"
+    },
+    "de-stadt-lindau": {
+      "notes": "4fd310af"
+    },
+    "de-stadt-ulm": {
+      "notes": "2c4da64f"
+    },
+    "de-stadt-waltrop": {
+      "notes": "f4fa034e"
+    },
+    "de-stadt-wiesbaden-securitytxt": {
+      "notes": "d09edef5"
+    },
+    "de-stadtwerke-bielefeld-gruppe": {
+      "notes": "f7165013"
+    },
+    "de-stadtwerke-m-nchen-swm": {
+      "notes": "b8878ec3"
+    },
+    "de-staedteregion-aachen": {
+      "notes": "3b11ec61"
+    },
+    "de-statistikportal": {
+      "notes": "43c96a70"
+    },
+    "de-strato": {
+      "notes": "45283960"
+    },
+    "de-stroeer-media-brands": {
+      "notes": "30250067"
+    },
+    "de-stuttgart": {
+      "notes": "8f909ce8"
+    },
+    "de-suchhelden": {
+      "notes": "b61ad7fd"
+    },
+    "de-swr": {
+      "notes": "2d403bfa"
+    },
+    "de-tagesspiegel": {
+      "notes": "2c4da64f"
+    },
+    "de-taskcards": {
+      "notes": "ce4794d1"
+    },
+    "de-tchibo": {
+      "notes": "2c4da64f"
+    },
+    "de-techniker-krankenkasse": {
+      "notes": "2c4da64f"
+    },
+    "de-tengen": {
+      "notes": "2b1694d5"
+    },
+    "de-testberichte": {
+      "notes": "2c4da64f"
+    },
+    "de-th-deg": {
+      "notes": "dba001be"
+    },
+    "de-th-wildau": {
+      "notes": "42e44dae"
+    },
+    "de-tha-augsburg": {
+      "notes": "2c4da64f"
+    },
+    "de-thi-ingolstadt": {
+      "notes": "2c4da64f"
+    },
+    "de-thomann": {
+      "notes": "1e1976c9"
+    },
+    "de-thueringen-cert": {
+      "notes": "03b4f12b"
+    },
+    "de-thws": {
+      "notes": "40dd5c1c"
+    },
+    "de-titanic-magazin": {
+      "notes": "2c4da64f"
+    },
+    "de-toom": {
+      "notes": "5bc0d588"
+    },
+    "de-truma": {
+      "notes": "63d2e9a3"
+    },
+    "de-trusted-shops": {
+      "notes": "43398e6d",
+      "reward_details": "b13794bb"
+    },
+    "de-tu-bergakademie-freiberg": {
+      "notes": "2c4da64f"
+    },
+    "de-tu-braunschweig": {
+      "notes": "c7dcb73b"
+    },
+    "de-tu-dortmund": {
+      "notes": "2c4da64f"
+    },
+    "de-tu-dresden": {
+      "notes": "8f8c440b"
+    },
+    "de-tu-ilmenau": {
+      "notes": "2c4da64f"
+    },
+    "de-tu-munich": {
+      "notes": "fd321a61"
+    },
+    "de-tuev-nord": {
+      "notes": "5350abb4"
+    },
+    "de-tuhh": {
+      "notes": "2c4da64f",
+      "reward_details": "bd576026"
+    },
+    "de-tui": {
+      "notes": "4792aa1c"
+    },
+    "de-uestra": {
+      "notes": "e6b44563"
+    },
+    "de-uld-schleswig-holstein": {
+      "notes": "ac357ca1"
+    },
+    "de-ulrich-brunner": {
+      "notes": "b3f17df8"
+    },
+    "de-united-domains": {
+      "notes": "2c4da64f"
+    },
+    "de-universit-t-augsburg": {
+      "notes": "e40e0946"
+    },
+    "de-universit-t-stuttgart-rus-cert": {
+      "notes": "a00eaa4c"
+    },
+    "de-universit-t-zu-k-ln": {
+      "notes": "10d4fdf8"
+    },
+    "de-universitaet-bamberg": {
+      "notes": "6c8de5b7"
+    },
+    "de-universitaet-bonn": {
+      "notes": "2c4da64f"
+    },
+    "de-universitaet-der-bundeswehr-muenchen": {
+      "notes": "2c4da64f"
+    },
+    "de-universitaet-duisburg-essen": {
+      "notes": "ae5d8756"
+    },
+    "de-universitaet-freiburg": {
+      "notes": "2c4da64f"
+    },
+    "de-universitaet-greifswald": {
+      "notes": "2c4da64f"
+    },
+    "de-universitaet-jena": {
+      "notes": "2c4da64f"
+    },
+    "de-universitaet-kassel": {
+      "notes": "fe82421d"
+    },
+    "de-universitaet-koblenz": {
+      "notes": "e39c7f3b"
+    },
+    "de-universitaet-oldenburg": {
+      "notes": "2c4da64f"
+    },
+    "de-universitaet-osnabrueck": {
+      "notes": "5a184ca8"
+    },
+    "de-universitaet-paderborn": {
+      "notes": "49826739"
+    },
+    "de-universitaet-ulm": {
+      "notes": "e9cc583c"
+    },
+    "de-universitaet-vechta": {
+      "notes": "bbb6a168"
+    },
+    "de-universitaet-wuppertal": {
+      "notes": "e414041f"
+    },
+    "de-universitaet-zu-luebeck": {
+      "notes": "6a9eb46c"
+    },
+    "de-university-of-m-nster": {
+      "notes": "242a05a0"
+    },
+    "de-usd-ag": {
+      "notes": "8ccb7037"
+    },
+    "de-verdi": {
+      "notes": "2c4da64f"
+    },
+    "de-vikunja": {
+      "notes": "aea7ae30"
+    },
+    "de-vogel-communications-group": {
+      "notes": "2c4da64f"
+    },
+    "de-vonovia": {
+      "notes": "26400492"
+    },
+    "de-vorwerk": {
+      "notes": "1ee02e97"
+    },
+    "de-vzbv": {
+      "notes": "ff41fd44"
+    },
+    "de-wallstein-verlag": {
+      "notes": "c342ac1a"
+    },
+    "de-web-de": {
+      "notes": "b766f615"
+    },
+    "de-welthungerhilfe": {
+      "notes": "edb8d7ee"
+    },
+    "de-westsachsische-hochschule-zwickau": {
+      "notes": "2c4da64f"
+    },
+    "de-wias-berlin": {
+      "notes": "2c4da64f"
+    },
+    "de-winfuture": {
+      "notes": "2c4da64f"
+    },
+    "de-wirmachendruck": {
+      "notes": "2f6811d6"
+    },
+    "de-wirtschaftswoche": {
+      "notes": "97d7e6c6"
+    },
+    "de-workwise": {
+      "notes": "29ed51f7"
+    },
+    "de-wuppertal": {
+      "notes": "6b71da22"
+    },
+    "de-xing": {
+      "notes": "00f5d92d"
+    },
+    "de-z0r": {
+      "notes": "e5060376"
+    },
+    "de-zdf": {
+      "notes": "2c4da64f"
+    },
+    "de-zdh": {
+      "notes": "d99a422a"
+    },
+    "de-zendis-opencode": {
+      "notes": "2cb2a361"
+    }
+  }
+}

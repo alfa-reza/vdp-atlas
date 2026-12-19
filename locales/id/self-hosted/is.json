@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "IS"
+  },
+  "entries": {
+    "is-cert-is": {
+      "notes": "is membutuhkan eID Islandia; cert@cert.is adalah satu-satunya jalur cadangan, tanpa pengakuan yang dijanjikan; konstituensi operator telekomunikasi + kementerian; kanal temuan pasif",
+      "restriction": "formulir laporan membutuhkan eID Islandia"
+    },
+    "is-defend-iceland-hackpod-vdp": {
+      "notes": "pengakuan per program; tier VDP gratis dengan kebijakan keamanan + templat safe harbor terpublikasi untuk SME/badan pemerintah Islandia peserta; enumerasi daftar program dan kelayakan asing di portal sebelum menyentuh target apa pun; hindari bank peserta pada awal; pendanaan proyek berakhir 21 Okt 2026; cek kelanjutan"
+    },
+    "is-eve-online": {
+      "notes": "Studio game asal Islandia, CCP Games, menerbitkan kebijakan pengungkapan bertanggung jawab untuk EVE Online."
+    },
+    "is-islandsbanki": {
+      "notes": "Íslandsbanki menerbitkan security.txt sesuai RFC 9116 dengan kotak surel SecOps langsung (secops@islandsbanki.is), halaman ucapan terima kasih publik yang mencantumkan pengungkapan bertanggung jawab, serta preferensi bahasa Islandia/Inggris. Kolom BugBounty mengarah ke platform Defend Iceland; tidak ditemukan halaman kebijakan sendiri dengan ketentuan safe harbor."
+    },
+    "is-isnic-is-registry": {
+      "notes": "kredit publik di situs web + media sosial, eksplisit tanpa kompensasi uang; kebijakan sangat ringkas pola RFPolicy 2.0 (beri tahu, beri waktu, koordinasikan linimasa); isnic@isnic.is; temuan pasif/minimal saja, koordinasikan linimasa dulu"
+    }
+  },
+  "_hashes": {
+    "is-cert-is": {
+      "notes": "b5c3e132",
+      "restriction": "a9893eaf"
+    },
+    "is-defend-iceland-hackpod-vdp": {
+      "notes": "08b65785"
+    },
+    "is-eve-online": {
+      "notes": "3cefb569"
+    },
+    "is-islandsbanki": {
+      "notes": "e306b9da"
+    },
+    "is-isnic-is-registry": {
+      "notes": "8fbd78c4"
+    }
+  }
+}

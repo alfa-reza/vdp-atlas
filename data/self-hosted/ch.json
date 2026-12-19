@@ -34,10 +34,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-aare-seeland-mobil",
@@ -73,10 +70,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-aargau-verkehr-ag",
@@ -111,10 +105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Regional rail/bus operator (AVA) and subsidiaries, Aargau. Swiss FADP data rules; no phishing, spam, brute force or DoS. Water/operational assets not mentioned. No participant limit stated.",
-      "id": "Operator kereta/bus regional (AVA) dan anak perusahaan, Aargau. Aturan data FADP Swiss; tanpa phishing, spam, brute force atau DoS. Tanpa batas peserta."
-    }
+    "notes": "Regional rail/bus operator (AVA) and subsidiaries, Aargau. Swiss FADP data rules; no phishing, spam, brute force or DoS. Water/operational assets not mentioned. No participant limit stated."
   },
   {
     "id": "ch-abraxas-informatik",
@@ -151,10 +142,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP for public-facing Abraxas systems with a hall of fame; check the official policy for scope and rules.",
-      "id": "VDP untuk sistem Abraxas yang dapat diakses publik dengan hall of fame; periksa kebijakan resmi untuk cakupan dan aturan."
-    }
+    "notes": "VDP for public-facing Abraxas systems with a hall of fame; check the official policy for scope and rules."
   },
   {
     "id": "ch-abuse-ch",
@@ -190,10 +178,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-adfinis",
@@ -229,10 +214,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-alpiq",
@@ -268,10 +250,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-antiphishing-ch",
@@ -310,10 +289,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-apfelkiste",
@@ -348,10 +324,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-asa-road-traffic-authorities",
@@ -390,10 +363,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-atzmaennig",
@@ -429,10 +399,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-authress",
@@ -467,10 +434,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Swiss authorization SaaS headquartered in Winterthur with a disclosure page and security.txt. Listed in diodb as partial safe harbor (unverified).",
-      "id": "SaaS otorisasi asal Swiss yang berkantor pusat di Winterthur dengan halaman pengungkapan dan security.txt. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
+    "notes": "Swiss authorization SaaS headquartered in Winterthur with a disclosure page and security.txt. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "ch-axa-versicherungen",
@@ -505,10 +469,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-baer-karrer",
@@ -545,10 +506,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-bauhaus-schweiz",
@@ -586,10 +544,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-bdo-schweiz",
@@ -626,10 +581,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "category": "university",
@@ -651,10 +603,7 @@
       "EN"
     ],
     "name": "Berner Fachhochschule (BFH)",
-    "notes": {
-      "en": "Coordinated vulnerability disclosure programme run by BFH; the policy promises no civil or criminal action for good-faith reports and states the programme currently offers no compensation.",
-      "id": "Program coordinated vulnerability disclosure yang dikelola BFH; kebijakannya menjanjikan tidak ada tuntutan perdata atau pidana untuk laporan dengan itikad baik dan menyatakan program ini saat ini tidak memberikan kompensasi."
-    },
+    "notes": "Coordinated vulnerability disclosure programme run by BFH; the policy promises no civil or criminal action for good-faith reports and states the programme currently offers no compensation.",
     "official_url": "https://www.bfh.ch/",
     "pgp_key_url": null,
     "policy_url": "https://www.bfh.ch/de/rechtliches/rechtliche-hinweise/vulnerability-disclosure-management/",
@@ -704,10 +653,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-bernmobil",
@@ -743,10 +689,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Disclosure policy is linked from the security.txt, but its text was not in the local evidence; treated as a reporting contact with no testing authorization stated.",
-      "id": "Kebijakan pengungkapan ditautkan dari security.txt, tetapi teksnya tidak ada dalam bukti lokal; diperlakukan sebagai kontak pelaporan tanpa izin pengujian yang dinyatakan."
-    }
+    "notes": "Disclosure policy is linked from the security.txt, but its text was not in the local evidence; treated as a reporting contact with no testing authorization stated."
   },
   {
     "id": "ch-bithawk",
@@ -782,10 +725,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-blkb",
@@ -821,10 +761,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-blt-baselland-transport",
@@ -860,10 +797,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-brack-alltron",
@@ -900,10 +834,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Group security.txt encourages reporting technical vulnerabilities to Brack.Alltron IT security; reporting only, no testing permission stated.",
-      "id": "security.txt grup mendorong pelaporan kerentanan teknis ke IT security Brack.Alltron; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Group security.txt encourages reporting technical vulnerabilities to Brack.Alltron IT security; reporting only, no testing permission stated."
   },
   {
     "id": "ch-canton-of-aargau",
@@ -937,10 +868,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Canton-level VDP welcoming international researchers.",
-      "id": "VDP tingkat kanton yang menyambut peneliti internasional."
-    }
+    "notes": "Canton-level VDP welcoming international researchers."
   },
   {
     "id": "ch-canton-of-bern-kaio",
@@ -974,10 +902,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. official KAIO CVD page with reporting form; rules page (…/rahmenbedingungen-und-regeln--cvd-.html): explicit safe harbor (no civil/criminal steps when the rules are followed), no compensation, anonymous allowed; fastest DACH SLA (ack ≤3 workdays, triage ≤5 workdays, solution coordination ≤60 days); no HoF",
-      "id": "Terbuka untuk peneliti internasional. halaman CVD resmi KAIO dengan formulir pelaporan; halaman aturan (…/rahmenbedingungen-und-regeln--cvd-.html): safe harbor eksplisit (tidak ada langkah perdata/pidana bila aturan dipatuhi), tanpa kompensasi, anonim boleh; SLA DACH tercepat (ack ≤3 hari kerja, triase ≤5 hari kerja, koordinasi solusi ≤60 hari); tanpa HoF"
-    }
+    "notes": "Open to international researchers. official KAIO CVD page with reporting form; rules page (…/rahmenbedingungen-und-regeln--cvd-.html): explicit safe harbor (no civil/criminal steps when the rules are followed), no compensation, anonymous allowed; fastest DACH SLA (ack ≤3 workdays, triage ≤5 workdays, solution coordination ≤60 days); no HoF"
   },
   {
     "id": "ch-canton-of-geneva",
@@ -1012,10 +937,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "official disclosure policy (FR: https://www.ge.ch/signaler-faille-securite/comment-signaler-vulnerabilite): allow a reasonable time to fix before disclosure, do not disclose to third parties before the fix; scope = Geneva cantonal administration services; aimed at cybersecurity specialists and vigilant citizens; acknowledgement with estimated processing time ≤3 workdays; no safe-harbor promise",
-      "id": "kebijakan disclosure resmi (FR: https://www.ge.ch/signaler-faille-securite/comment-signaler-vulnerabilite): beri waktu wajar untuk perbaikan sebelum disclosure, jangan ungkap ke pihak ketiga sebelum diperbaiki; scope = layanan administrasi kanton Jenewa; ditujukan bagi spesialis keamanan siber dan warga waspada; tanda terima dengan estimasi waktu pemrosesan ≤3 hari kerja; tanpa janji safe harbor"
-    }
+    "notes": "official disclosure policy (FR: https://www.ge.ch/signaler-faille-securite/comment-signaler-vulnerabilite): allow a reasonable time to fix before disclosure, do not disclose to third parties before the fix; scope = Geneva cantonal administration services; aimed at cybersecurity specialists and vigilant citizens; acknowledgement with estimated processing time ≤3 workdays; no safe-harbor promise"
   },
   {
     "id": "ch-canton-of-jura-rcju",
@@ -1051,10 +973,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Open to international researchers. name credit with consent + CVE coordination; formal bilingual CVD: ack ≤5 workdays, triage ≤10, remediation coordination ≤60 days; anonymous allowed; small French-speaking canton, very low competition; possible reward eligibility via Bug Bounty Switzerland (see PAID)",
-      "id": "Terbuka untuk peneliti internasional. kredit nama dengan persetujuan + koordinasi CVE; CVD formal dwibahasa: tanda terima ≤5 hari kerja, triase ≤10, koordinasi remediasi ≤60 hari; anonim diperbolehkan; kanton kecil berbahasa Prancis, kompetisi sangat rendah; kemungkinan kelayakan reward via Bug Bounty Switzerland (lihat PAID)"
-    }
+    "notes": "Open to international researchers. name credit with consent + CVE coordination; formal bilingual CVD: ack ≤5 workdays, triage ≤10, remediation coordination ≤60 days; anonymous allowed; small French-speaking canton, very low competition; possible reward eligibility via Bug Bounty Switzerland (see PAID)"
   },
   {
     "id": "ch-canton-of-valais",
@@ -1088,10 +1007,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no credit promised; ask explicitly; official VDP for all cantonal digital assets, 90-day publication embargo; security-incidents@vs.ch; test very conservatively, no non-prosecution clause",
-      "id": "Terbuka untuk peneliti internasional. tanpa kredit yang dijanjikan; minta secara eksplisit; VDP resmi untuk semua aset digital kanton, embargo publikasi 90 hari; security-incidents@vs.ch; uji sangat konservatif, tanpa klausul non-penuntutan"
-    }
+    "notes": "Open to international researchers. no credit promised; ask explicitly; official VDP for all cantonal digital assets, 90-day publication embargo; security-incidents@vs.ch; test very conservatively, no non-prosecution clause"
   },
   {
     "id": "ch-canton-ticino",
@@ -1129,10 +1045,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-caravan24",
@@ -1168,10 +1081,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt states no bounty programme and gives an email for vulnerability reports; no testing permission stated.",
-      "id": "security.txt menyatakan tidak ada program bounty dan memberi email untuk laporan kerentanan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt states no bounty programme and gives an email for vulnerability reports; no testing permission stated."
   },
   {
     "id": "ch-centre-patronal",
@@ -1207,10 +1117,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-cern",
@@ -1245,10 +1152,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Check the official policy for current scope and rules."
   },
   {
     "id": "ch-cg-jung-institut",
@@ -1283,10 +1187,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-chuv",
@@ -1322,10 +1223,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-city-geneva-securitytxt",
@@ -1362,10 +1260,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt published by the city with the contact of its information security officer.",
-      "id": "security.txt diterbitkan oleh kota dengan kontak petugas keamanan informasinya."
-    }
+    "notes": "security.txt published by the city with the contact of its information security officer."
   },
   {
     "id": "ch-city-lausanne-securitytxt",
@@ -1401,10 +1296,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt encourages reporting of technical vulnerabilities to the city IT security unit.",
-      "id": "security.txt mendorong pelaporan kerentanan teknis ke unit keamanan TI kota."
-    }
+    "notes": "security.txt encourages reporting of technical vulnerabilities to the city IT security unit."
   },
   {
     "id": "ch-city-of-z-rich",
@@ -1438,10 +1330,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Municipal VDP with explicit safe harbor stated in policy.",
-      "id": "VDP munisipal dengan safe harbor eksplisit tertulis di kebijakan."
-    }
+    "notes": "Municipal VDP with explicit safe harbor stated in policy."
   },
   {
     "id": "ch-ckw",
@@ -1477,10 +1366,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-cloudscale",
@@ -1516,10 +1402,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-concordia",
@@ -1557,10 +1440,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; the security.txt states there is no bug bounty programme or rewards, and no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; security.txt menyatakan tidak ada program bug bounty atau hadiah, dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; the security.txt states there is no bug bounty programme or rewards, and no testing authorization is stated."
   },
   {
     "id": "ch-coop-genossenschaft",
@@ -1598,10 +1478,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Group security.txt gives a Coop reporting contact and routes reports via a platform; no testing invitation in evidence, so no testing is authorised.",
-      "id": "security.txt grup memberi kontak pelaporan Coop dan mengarahkan laporan lewat platform; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Group security.txt gives a Coop reporting contact and routes reports via a platform; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-crans-montana-tourisme",
@@ -1637,10 +1514,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security policy welcomes good faith vulnerability reporting under stated rules; check the official policy for scope and limits.",
-      "id": "Kebijakan keamanan menyambut pelaporan kerentanan dengan itikad baik menurut aturan yang dinyatakan; periksa kebijakan resmi untuk cakupan dan batasannya."
-    }
+    "notes": "Security policy welcomes good faith vulnerability reporting under stated rules; check the official policy for scope and limits."
   },
   {
     "id": "ch-css-versicherung",
@@ -1676,10 +1550,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; the security.txt states there is no bug bounty programme or rewards, and no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; security.txt menyatakan tidak ada program bug bounty atau hadiah, dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; the security.txt states there is no bug bounty programme or rewards, and no testing authorization is stated."
   },
   {
     "id": "ch-cyon",
@@ -1715,10 +1586,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-dalle-molle-institute-for-artificial-intelligence-idsia-u",
@@ -1754,10 +1622,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-datenschutzpartner",
@@ -1793,10 +1658,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-digicomp-academy",
@@ -1833,10 +1695,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-digitale-gesellschaft",
@@ -1873,10 +1732,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-digitec-galaxus",
@@ -1912,10 +1768,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP inviting external researchers to test in-scope systems under the policy rules; no paid bug bounty, non-monetary recognition may be given.",
-      "id": "VDP yang mengundang peneliti eksternal untuk menguji sistem dalam cakupan menurut aturan kebijakan; tidak ada bug bounty berbayar, pengakuan nonmoneter dapat diberikan."
-    }
+    "notes": "VDP inviting external researchers to test in-scope systems under the policy rules; no paid bug bounty, non-monetary recognition may be given."
   },
   {
     "id": "ch-dnip",
@@ -1951,10 +1804,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-dq-solutions",
@@ -1990,10 +1840,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-ea-foundation-org",
@@ -2027,10 +1874,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "The Effective Altruism Foundation is a nonprofit headquartered in Basel, Switzerland. Listed in diodb as full safe harbor (unverified).",
-      "id": "Effective Altruism Foundation adalah organisasi nirlaba yang berkantor pusat di Basel, Swiss."
-    }
+    "notes": "The Effective Altruism Foundation is a nonprofit headquartered in Basel, Switzerland. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "ch-ebas",
@@ -2068,10 +1912,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-ebl",
@@ -2107,10 +1948,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Own CSIRT reporting contact only in this entry; no testing authorization is stated in the security.txt evidence.",
-      "id": "Hanya kontak pelaporan CSIRT sendiri dalam entri ini; tidak ada izin pengujian yang dinyatakan dalam bukti security.txt."
-    }
+    "notes": "Own CSIRT reporting contact only in this entry; no testing authorization is stated in the security.txt evidence."
   },
   {
     "id": "ch-educa",
@@ -2147,10 +1985,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-egk-gesundheitskasse",
@@ -2187,10 +2022,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-eidgen-ssische-finanzmarktaufsicht-finma",
@@ -2228,10 +2060,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-elca-group",
@@ -2269,10 +2098,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt states there is no formal bug bounty program yet and reports are assessed case by case. No testing invitation in evidence, so no testing is authorised.",
-      "id": "security.txt menyatakan belum ada program bug bounty formal dan laporan dinilai per kasus. Tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "security.txt states there is no formal bug bounty program yet and reports are assessed case by case. No testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-elektrizit-tswerk-der-stadt-z-rich-ewz",
@@ -2308,10 +2134,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-elektrizit-tswerke-des-kantons-z-rich-ekz",
@@ -2346,10 +2169,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-energie-360",
@@ -2385,10 +2205,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-enjoymedia",
@@ -2426,10 +2243,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt asks for responsible vulnerability reports to its own contact; no testing invitation stated.",
-      "id": "security.txt meminta laporan kerentanan yang bertanggung jawab ke kontaknya sendiri; tidak ada undangan pengujian yang dinyatakan."
-    }
+    "notes": "security.txt asks for responsible vulnerability reports to its own contact; no testing invitation stated."
   },
   {
     "category": "university",
@@ -2451,10 +2265,7 @@
       "FR"
     ],
     "name": "EPFL (École polytechnique fédérale de Lausanne)",
-    "notes": {
-      "en": "The IT security page is marked 'For community members only' and the EPFL security.txt publishes security@epfl.ch (Expires 2026-01-02). A 2016 EPFL news item mentioned a possible discretionary reward for first reports by EPFL students. No safe harbor statement found.",
-      "id": "Halaman keamanan IT ditandai 'For community members only' dan security.txt EPFL mencantumkan security@epfl.ch (kedaluwarsa 2026-01-02). Berita EPFL 2016 menyebut kemungkinan imbalan diskresioner untuk laporan pertama mahasiswa EPFL. Tidak ditemukan pernyataan safe harbor."
-    },
+    "notes": "The IT security page is marked 'For community members only' and the EPFL security.txt publishes security@epfl.ch (Expires 2026-01-02). A 2016 EPFL news item mentioned a possible discretionary reward for first reports by EPFL students. No safe harbor statement found.",
     "official_url": "https://www.epfl.ch/campus/services/en/it-services/security-it/",
     "pgp_key_url": null,
     "policy_url": null,
@@ -2503,10 +2314,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-ergon-informatik-ag",
@@ -2541,10 +2349,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-eta-sa-manufacture-horlog-re-suisse",
@@ -2579,10 +2384,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-etavis",
@@ -2618,10 +2420,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-eth-zurich",
@@ -2657,10 +2456,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "reclassified from passive: the official security.txt (expires 2028-01-31) invites reports (\"we encourage you to report it to us\") under a Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) run by the CISEC unit; explicitly no bug bounties and no accreditation offered. Confirm the policy's safe-harbor wording live before active testing",
-      "id": "direklasifikasi dari pasif: security.txt resmi (kedaluwarsa 2028-01-31) mengundang laporan (\"we encourage you to report it to us\") di bawah Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) yang dikelola unit CISEC; eksplisit tanpa bug bounty dan tanpa akreditasi. Konfirmasi redaksi safe harbor kebijakan live sebelum uji aktif"
-    }
+    "notes": "reclassified from passive: the official security.txt (expires 2028-01-31) invites reports (\"we encourage you to report it to us\") under a Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) run by the CISEC unit; explicitly no bug bounties and no accreditation offered. Confirm the policy's safe-harbor wording live before active testing"
   },
   {
     "id": "ch-etools",
@@ -2696,10 +2492,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-eve-rave",
@@ -2734,10 +2527,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-ewl-luzern",
@@ -2773,10 +2563,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-exoscale-ch",
@@ -2810,10 +2597,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Swiss cloud provider Exoscale maintains a security page for vulnerability reporting.",
-      "id": "Penyedia cloud asal Swiss, Exoscale, memiliki halaman keamanan untuk pelaporan kerentanan."
-    }
+    "notes": "Swiss cloud provider Exoscale maintains a security page for vulnerability reporting."
   },
   {
     "id": "ch-expertsuisse",
@@ -2849,10 +2633,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "category": "university",
@@ -2874,10 +2655,7 @@
       "EN"
     ],
     "name": "Fernfachhochschule Schweiz (FFHS)",
-    "notes": {
-      "en": "Signed security.txt from the Swiss Distance University of Applied Sciences pointing to its own CVD policy. The policy says it does not grant permission to conduct security testing against FFHS systems and that FFHS has no bug bounty and pays no financial reward.",
-      "id": "security.txt bertanda tangan dari Swiss Distance University of Applied Sciences yang menunjuk ke kebijakan CVD miliknya sendiri. Kebijakan menyatakan tidak memberi izin melakukan pengujian keamanan terhadap sistem FFHS dan bahwa FFHS tidak memiliki bug bounty serta tidak membayar imbalan uang."
-    },
+    "notes": "Signed security.txt from the Swiss Distance University of Applied Sciences pointing to its own CVD policy. The policy says it does not grant permission to conduct security testing against FFHS systems and that FFHS has no bug bounty and pays no financial reward.",
     "official_url": "https://www.ffhs.ch/",
     "pgp_key_url": null,
     "policy_url": "https://www.ffhs.ch/.well-known/vdp.txt",
@@ -2926,10 +2704,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-flumroc-ag",
@@ -2965,10 +2740,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-fondation-barry-du-grand-saint-bernard",
@@ -3006,10 +2778,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-fondation-beyeler",
@@ -3045,10 +2814,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-fundraiso",
@@ -3085,10 +2851,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-galaxus",
@@ -3124,10 +2887,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions.",
-      "id": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
-    }
+    "notes": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions."
   },
   {
     "id": "ch-galaxyweb",
@@ -3163,10 +2923,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-ghisler-software",
@@ -3202,10 +2959,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt gives an own support email and acknowledgements page; reporting only, no testing permission stated.",
-      "id": "security.txt memberi email support sendiri dan halaman acknowledgements; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt gives an own support email and acknowledgements page; reporting only, no testing permission stated."
   },
   {
     "id": "ch-gl-ckskette-swiss-solidarity",
@@ -3241,10 +2995,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-glamos-gletschermessnetz-schweiz",
@@ -3280,10 +3031,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-gr-ne-schweiz",
@@ -3320,10 +3068,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-grand-casino-baden",
@@ -3359,10 +3104,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-grande-dixence-sa",
@@ -3400,10 +3142,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-green-datacenter",
@@ -3438,15 +3177,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Penetration test scope and limitations must be defined in advance with Green; the policy welcomes customers to test parts of its infrastructure under those rules.",
-      "id": "Cakupan dan batasan penetration test harus ditetapkan lebih dulu bersama Green; kebijakan ini menyambut pelanggan menguji sebagian infrastrukturnya menurut aturan tersebut."
+      "description": "Penetration test scope and limitations must be defined in advance with Green; the policy welcomes customers to test parts of its infrastructure under those rules."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "External penetration testing policy welcomes customers to conduct security tests on parts of Green infrastructure, with scope defined in advance; check the official policy before any testing.",
-      "id": "Kebijakan penetration testing eksternal menyambut pelanggan melakukan pengujian keamanan pada sebagian infrastruktur Green, dengan cakupan ditetapkan lebih dulu; periksa kebijakan resmi sebelum pengujian apa pun."
-    }
+    "notes": "External penetration testing policy welcomes customers to conduct security tests on parts of Green infrastructure, with scope defined in advance; check the official policy before any testing."
   },
   {
     "id": "ch-haute-cole-p-dagogique-du-valais-hep-valais",
@@ -3482,10 +3217,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-health-info-net-ag-hin",
@@ -3523,10 +3255,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-helsana",
@@ -3562,10 +3291,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt states there is no bug bounty program and no bounty can be paid. No testing invitation in evidence, so no testing is authorised.",
-      "id": "security.txt menyatakan tidak ada program bug bounty dan bounty tidak dapat dibayar. Tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "security.txt states there is no bug bounty program and no bounty can be paid. No testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-hes-so-fribourg",
@@ -3604,10 +3330,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CVD policy covers reporting and thanks reporters, states no financial reward, and prohibits unauthorised penetration testing. No testing is authorised.",
-      "id": "Kebijakan CVD mengatur pelaporan dan berterima kasih kepada pelapor, menyatakan tidak ada imbalan finansial, dan melarang penetration testing tanpa izin. Pengujian tidak diizinkan."
-    }
+    "notes": "CVD policy covers reporting and thanks reporters, states no financial reward, and prohibits unauthorised penetration testing. No testing is authorised."
   },
   {
     "id": "ch-hochschule-luzern",
@@ -3642,10 +3365,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-hostpoint-ag",
@@ -3681,10 +3401,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official bug bounty page invites reports, promises no legal consequences for responsible reporting, and may pay a financial reward case by case.",
-      "id": "Halaman bug bounty resmi mengundang laporan, menjanjikan tidak ada konsekuensi hukum untuk pelaporan bertanggung jawab, dan dapat membayar imbalan finansial per kasus."
-    }
+    "notes": "Official bug bounty page invites reports, promises no legal consequences for responsible reporting, and may pay a financial reward case by case."
   },
   {
     "id": "ch-hotelleriesuisse",
@@ -3720,10 +3437,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-hotelplan",
@@ -3759,10 +3473,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-hypothekarbank-lenzburg-ag",
@@ -3798,10 +3509,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-immerda-ch",
@@ -3836,10 +3544,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-infoguard-ag",
@@ -3875,10 +3580,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-insel-gruppe-ag",
@@ -3915,10 +3617,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-ipng-networks",
@@ -3956,10 +3655,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-isolutions",
@@ -3995,10 +3691,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-iudexnc",
@@ -4037,10 +3730,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Decision-support software for legal-protection insurers; policy references Swiss law. Explicit safe harbour, 90-day coordinated disclosure window, no bounty, public credit on request. Test only own accounts and data; no test accounts provided.",
-      "id": "Perangkat lunak pendukung keputusan untuk asuransi perlindungan hukum; kebijakan merujuk hukum Swiss. Safe harbour eksplisit, jendela pengungkapan terkoordinasi 90 hari, tanpa bounty, kredit publik atas permintaan. Uji hanya akun dan data sendiri; akun uji tidak disediakan."
-    }
+    "notes": "Decision-support software for legal-protection insurers; policy references Swiss law. Explicit safe harbour, 90-day coordinated disclosure window, no bounty, public credit on request. Test only own accounts and data; no test accounts provided."
   },
   {
     "id": "ch-iway",
@@ -4076,10 +3766,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official security.txt welcomes responsible security research under its reporting guidelines; no bug bounty or monetary reward is offered.",
-      "id": "security.txt resmi menyambut riset keamanan yang bertanggung jawab menurut pedoman pelaporannya; tidak ada bug bounty atau reward uang."
-    }
+    "notes": "Official security.txt welcomes responsible security research under its reporting guidelines; no bug bounty or monetary reward is offered."
   },
   {
     "id": "ch-iwb",
@@ -4115,10 +3802,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2026-01-01; confirm the contact is still monitored.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2026-01-01; konfirmasi kontak masih dipantau."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2026-01-01; confirm the contact is still monitored."
   },
   {
     "id": "ch-jobcloud",
@@ -4155,10 +3839,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-kanton-basel-stadt",
@@ -4194,10 +3875,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt expired at the end of 2025; reporting contact only, no testing authorization is stated.",
-      "id": "Security.txt kedaluwarsa pada akhir 2025; hanya kontak pelaporan, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt expired at the end of 2025; reporting contact only, no testing authorization is stated."
   },
   {
     "id": "ch-kanton-freiburg-securitytxt",
@@ -4234,10 +3912,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt published by the canton with a security contact and a contact page.",
-      "id": "security.txt diterbitkan oleh kanton dengan kontak keamanan dan halaman kontak."
-    }
+    "notes": "security.txt published by the canton with a security contact and a contact page."
   },
   {
     "id": "ch-kanton-graubuenden-securitytxt",
@@ -4273,10 +3948,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt published by the canton with its own security contact address.",
-      "id": "security.txt diterbitkan oleh kanton dengan alamat kontak keamanan sendiri."
-    }
+    "notes": "security.txt published by the canton with its own security contact address."
   },
   {
     "id": "ch-kanton-luzern-vdp",
@@ -4314,10 +3986,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope covers publicly reachable systems under *.lu.ch, *.edulu.ch and *.sluz.ch. DoS, social engineering, brute force, data modification and bulk data extraction are prohibited.",
-      "id": "Cakupan meliputi sistem yang dapat diakses publik di bawah *.lu.ch, *.edulu.ch dan *.sluz.ch. DoS, social engineering, brute force, modifikasi data dan ekstraksi data massal dilarang."
-    }
+    "notes": "Scope covers publicly reachable systems under *.lu.ch, *.edulu.ch and *.sluz.ch. DoS, social engineering, brute force, data modification and bulk data extraction are prohibited."
   },
   {
     "id": "ch-kanton-neuchatel-securitytxt",
@@ -4352,10 +4021,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt points to a public PGP key and a hall of fame.",
-      "id": "security.txt menunjuk kunci PGP publik dan hall of fame."
-    }
+    "notes": "security.txt points to a public PGP key and a hall of fame."
   },
   {
     "id": "ch-kanton-schwyz",
@@ -4391,10 +4057,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no recognition promised; official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use; passive-findings channel",
-      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan yang dijanjikan; security.txt kanton resmi (incidents.afi@sz.ch), kedaluwarsa 2026-12-31; periksa ulang sebelum memakai; kanal temuan pasif"
-    }
+    "notes": "Open to international researchers. no recognition promised; official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use; passive-findings channel"
   },
   {
     "id": "ch-kanton-st-gallen",
@@ -4431,10 +4094,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; passive-findings channel; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with safe harbor terms: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html",
-      "id": "Terbuka untuk peneliti internasional. Apresiasi saja, eksplisit tanpa kompensasi moneter; security.txt kanton resmi (cms.sk@sg.ch), berlaku s.d. 2027-11-01; kanal temuan pasif; jalur security.txt ini tidak memberi izin pengujian dan tanpa safe harbor. Terpisah, kanton menjalankan program bug bounty berbayar untuk aplikasi kritis (mis. E-Login, suite VOTING via Abraxas) dengan ketentuan safe harbor: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html"
-    }
+    "notes": "Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; passive-findings channel; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with safe harbor terms: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html"
   },
   {
     "id": "ch-kanton-vaud-vdp",
@@ -4470,10 +4130,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt points to a VDP at vd.ch/vdp and to securite.ssi@vd.ch; the policy page could not be read by the crawler.",
-      "id": "security.txt menunjuk VDP di vd.ch/vdp dan securite.ssi@vd.ch; halaman kebijakan tidak dapat dibaca oleh crawler."
-    }
+    "notes": "security.txt points to a VDP at vd.ch/vdp and to securite.ssi@vd.ch; the policy page could not be read by the crawler."
   },
   {
     "id": "ch-kanton-zug-securitytxt",
@@ -4509,10 +4166,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt asks researchers to report technical vulnerabilities to the cantonal IT security organisation.",
-      "id": "security.txt meminta peneliti melaporkan kerentanan teknis ke organisasi keamanan TI kanton."
-    }
+    "notes": "security.txt asks researchers to report technical vulnerabilities to the cantonal IT security organisation."
   },
   {
     "id": "ch-kantonsspital-aarau",
@@ -4548,10 +4202,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-kantonsspital-baselland",
@@ -4587,10 +4238,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-kantonsspital-graubuenden",
@@ -4626,10 +4274,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-kantonsspital-winterthur",
@@ -4665,10 +4310,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-kibag",
@@ -4704,10 +4346,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-klett-und-balmer-verlag",
@@ -4742,10 +4381,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-konsumentenschutz",
@@ -4782,10 +4418,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-kraftwerke-oberhasli-ag",
@@ -4822,10 +4455,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-kuoni-reisen",
@@ -4862,10 +4492,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-label-schweizer-holz",
@@ -4902,10 +4529,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-lia-rumantscha",
@@ -4941,10 +4565,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-liip",
@@ -4973,10 +4594,7 @@
       "unknown"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "A bounty may be paid at Liip sole discretion; the programme creates no contractual claim to payment.",
-      "id": "Hadiah dapat dibayarkan atas kebijakan Liip semata; program ini tidak menimbulkan hak kontraktual atas pembayaran."
-    },
+    "reward_details": "A bounty may be paid at Liip sole discretion; the programme creates no contractual claim to payment.",
     "languages": [
       "EN",
       "DE",
@@ -4984,15 +4602,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Register by email and wait for written confirmation before any active testing; automated tools and AI agents need explicit approval.",
-      "id": "Daftar melalui email dan tunggu konfirmasi tertulis sebelum pengujian aktif apa pun; alat otomatis dan agen AI memerlukan persetujuan eksplisit."
+      "description": "Register by email and wait for written confirmation before any active testing; automated tools and AI agents need explicit approval."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bug bounty for registered and confirmed testing only; check the official policy for scope, rate limits and rules.",
-      "id": "Bug bounty hanya untuk pengujian yang terdaftar dan terkonfirmasi; periksa kebijakan resmi untuk cakupan, batas laju dan aturan."
-    }
+    "notes": "Bug bounty for registered and confirmed testing only; check the official policy for scope, rate limits and rules."
   },
   {
     "id": "ch-lindenhofgruppe",
@@ -5028,10 +4642,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting policy in security.txt with responsible-testing limits; it expressly grants no authorization or immunity from legal action, so no testing permission is stated.",
-      "id": "Policy pelaporan di security.txt dengan batasan pengujian bertanggung jawab; policy ini tegas tidak memberi otorisasi atau imunitas dari tindakan hukum, jadi tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting policy in security.txt with responsible-testing limits; it expressly grants no authorization or immunity from legal action, so no testing permission is stated."
   },
   {
     "id": "ch-locarno-festival",
@@ -5067,10 +4678,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-luzerner-kantonsspital",
@@ -5106,10 +4714,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-luzerner-psychiatrie",
@@ -5147,10 +4752,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2025-12-31; confirm the contact is still monitored.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2025-12-31; konfirmasi kontak masih dipantau."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2025-12-31; confirm the contact is still monitored."
   },
   {
     "id": "ch-medespoir",
@@ -5187,10 +4789,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-meteotest",
@@ -5226,10 +4825,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-migros",
@@ -5280,10 +4876,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Migros group IT security contact page listed in security.txt across group domains; no testing permission is stated in the evidence.",
-      "id": "Halaman kontak keamanan TI grup Migros tercantum di security.txt lintas domain grup; tidak ada izin pengujian yang dinyatakan di evidence."
-    }
+    "notes": "Migros group IT security contact page listed in security.txt across group domains; no testing permission is stated in the evidence."
   },
   {
     "id": "ch-migros-bank",
@@ -5318,10 +4911,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2025-12-31; confirm the contact is still monitored.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2025-12-31; konfirmasi kontak masih dipantau."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2025-12-31; confirm the contact is still monitored."
   },
   {
     "id": "ch-mobilesport",
@@ -5357,10 +4947,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-moltrust",
@@ -5396,10 +4983,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-mots-croises",
@@ -5435,10 +5019,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-nagra",
@@ -5474,10 +5055,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt encourages reporting discovered vulnerabilities and links a VDP policy; policy text was not fetched, so no testing permission is claimed.",
-      "id": "security.txt mendorong pelaporan kerentanan yang ditemukan dan menautkan policy VDP; teks policy tidak di-fetch, jadi tidak ada izin pengujian yang diklaim."
-    }
+    "notes": "Security.txt encourages reporting discovered vulnerabilities and links a VDP policy; policy text was not fetched, so no testing permission is claimed."
   },
   {
     "id": "ch-nexplore",
@@ -5513,10 +5091,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official disclosure policy invites vulnerability reports, states no compensation, and gives no safe harbor; no testing permission is stated. Security.txt expired 2025-12-01.",
-      "id": "Policy disclosure resmi mengundang laporan kerentanan, menyatakan tanpa kompensasi, dan tidak memberi safe harbor; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2025-12-01."
-    }
+    "notes": "Official disclosure policy invites vulnerability reports, states no compensation, and gives no safe harbor; no testing permission is stated. Security.txt expired 2025-12-01."
   },
   {
     "id": "ch-nine",
@@ -5552,10 +5127,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-oneplus-ch-media",
@@ -5590,10 +5162,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists the CH Media CSIRT email for security incidents; no testing permission is stated in the evidence.",
-      "id": "security.txt mencantumkan email CSIRT CH Media untuk insiden keamanan; tidak ada izin pengujian yang dinyatakan di evidence."
-    }
+    "notes": "Security.txt lists the CH Media CSIRT email for security incidents; no testing permission is stated in the evidence."
   },
   {
     "id": "ch-outnow",
@@ -5629,10 +5198,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2024-07-07; confirm the contact is still monitored.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2024-07-07; konfirmasi kontak masih dipantau."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2024-07-07; confirm the contact is still monitored."
   },
   {
     "id": "ch-ovomaltine-wander",
@@ -5669,10 +5235,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2026-03-31; confirm the contact is still monitored.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2026-03-31; konfirmasi kontak masih dipantau."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2026-03-31; confirm the contact is still monitored."
   },
   {
     "id": "ch-pax",
@@ -5708,10 +5271,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-pdgr",
@@ -5747,10 +5307,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-perfactive",
@@ -5785,10 +5342,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-piratenpartei",
@@ -5825,10 +5379,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-plan-les-ouates",
@@ -5864,10 +5415,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-pmodwrc",
@@ -5903,10 +5451,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt expired in 2024 but lists an own reporting contact; no testing permission is stated.",
-      "id": "security.txt kedaluwarsa pada 2024 tetapi mencantumkan kontak pelaporan sendiri; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt expired in 2024 but lists an own reporting contact; no testing permission is stated."
   },
   {
     "id": "ch-pocketpc",
@@ -5943,10 +5488,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security policy welcomes vulnerability reports by email, states there is no bug bounty, and forbids harmful testing; no testing invitation.",
-      "id": "Kebijakan keamanan menyambut laporan kerentanan lewat email, menyatakan tidak ada bug bounty, dan melarang pengujian yang merusak; tidak ada undangan pengujian."
-    }
+    "notes": "Security policy welcomes vulnerability reports by email, states there is no bug bounty, and forbids harmful testing; no testing invitation."
   },
   {
     "id": "ch-pomona",
@@ -5982,10 +5524,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Operator security.txt for pomona.ch and rro.ch lists an own reporting contact; no testing permission is stated.",
-      "id": "security.txt operator untuk pomona.ch dan rro.ch mencantumkan kontak pelaporan sendiri; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Operator security.txt for pomona.ch and rro.ch lists an own reporting contact; no testing permission is stated."
   },
   {
     "id": "ch-post",
@@ -6027,10 +5566,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP inviting reports on Swiss Post products and public-facing services under the policy rules, with explicit safe harbor for compliant activities.",
-      "id": "VDP yang mengundang laporan atas produk dan layanan publik Swiss Post menurut aturan kebijakan, dengan safe harbor eksplisit untuk aktivitas yang patuh."
-    }
+    "notes": "VDP inviting reports on Swiss Post products and public-facing services under the policy rules, with explicit safe harbor for compliant activities."
   },
   {
     "id": "ch-postfinance",
@@ -6066,10 +5602,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-powerpay",
@@ -6104,10 +5637,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Riverty security policy encourages responsible vulnerability reports by email and forbids exploitation; reporting only, no testing invitation stated.",
-      "id": "Kebijakan keamanan Riverty mendorong laporan kerentanan yang bertanggung jawab lewat email dan melarang eksploitasi; hanya pelaporan, tidak ada undangan pengujian yang dinyatakan."
-    }
+    "notes": "Riverty security policy encourages responsible vulnerability reports by email and forbids exploitation; reporting only, no testing invitation stated."
   },
   {
     "id": "ch-prem-ai",
@@ -6142,10 +5672,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Prem AI builds sovereign AI products; its security.txt lists a security contact and trust center policy. Reporting channel only; no permission to test is stated.",
-      "id": "Prem AI membangun produk AI berdaulat; security.txt-nya mencantumkan kontak keamanan dan kebijakan trust center. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Prem AI builds sovereign AI products; its security.txt lists a security contact and trust center policy. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "ch-primeo-energie",
@@ -6181,10 +5708,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-qoqa",
@@ -6220,10 +5744,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-radio24",
@@ -6262,10 +5783,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CH Media radio domains share a CSIRT email for security incidents; vulnerability reports are directed to a managed platform programme that is not catalogued here; no testing permission is stated.",
-      "id": "Domain radio CH Media berbagi email CSIRT untuk insiden keamanan; laporan kerentanan diarahkan ke program platform terkelola yang tidak dicatat di sini; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "CH Media radio domains share a CSIRT email for security incidents; vulnerability reports are directed to a managed platform programme that is not catalogued here; no testing permission is stated."
   },
   {
     "id": "ch-rbs",
@@ -6301,10 +5819,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-redguard",
@@ -6340,10 +5855,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-regiondentsdumidi",
@@ -6380,10 +5892,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-reka",
@@ -6419,10 +5928,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-republik",
@@ -6457,10 +5963,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt expired in 2023 but lists own reporting contacts; no testing permission is stated.",
-      "id": "security.txt kedaluwarsa pada 2023 tetapi mencantumkan kontak pelaporan sendiri; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt expired in 2023 but lists own reporting contacts; no testing permission is stated."
   },
   {
     "id": "ch-retraitespopulaires",
@@ -6496,10 +5999,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-rhb",
@@ -6535,10 +6035,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-rts",
@@ -6574,10 +6071,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt expired at the end of 2025 but lists an own reporting contact; no testing permission is stated.",
-      "id": "security.txt kedaluwarsa pada akhir 2025 tetapi mencantumkan kontak pelaporan sendiri; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt expired at the end of 2025 but lists an own reporting contact; no testing permission is stated."
   },
   {
     "id": "ch-ruag",
@@ -6613,10 +6107,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt encourages reporting technical vulnerabilities to RUAG security operations; reporting only, no testing permission stated.",
-      "id": "security.txt mendorong pelaporan kerentanan teknis ke security operations RUAG; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt encourages reporting technical vulnerabilities to RUAG security operations; reporting only, no testing permission stated."
   },
   {
     "id": "ch-saint-bernard",
@@ -6654,10 +6145,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-sanitastroesch",
@@ -6693,10 +6181,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists the Saint-Gobain group CSIRT as reporting contact; no testing permission is stated.",
-      "id": "security.txt mencantumkan CSIRT grup Saint-Gobain sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists the Saint-Gobain group CSIRT as reporting contact; no testing permission is stated."
   },
   {
     "id": "ch-schifffahrt-vierwaldstaettersee",
@@ -6733,10 +6218,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-schweizerische-bankiervereinigung-swiss-banking",
@@ -6771,10 +6253,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Schweizerische Bankiervereinigung (Swiss Banking); no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Schweizerische Bankiervereinigung (Swiss Banking); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Schweizerische Bankiervereinigung (Swiss Banking); no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-schweizerisches-nationalmuseum",
@@ -6812,10 +6291,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-scimetrica",
@@ -6853,10 +6329,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Operator-wide security.txt for Scimetrica websites gives a central contact page; reporting only, no testing permission stated.",
-      "id": "security.txt operator untuk situs Scimetrica memberi halaman kontak terpusat; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Operator-wide security.txt for Scimetrica websites gives a central contact page; reporting only, no testing permission stated."
   },
   {
     "id": "ch-scip",
@@ -6884,10 +6357,7 @@
       "hall_of_fame"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "Discretionary rewards may include a VulDB account, Hall of Fame listing, a book, or monetary compensation for highly critical issues.",
-      "id": "Reward diskresioner dapat berupa akun VulDB, pencantuman di Hall of Fame, buku, atau kompensasi uang untuk masalah yang sangat kritis."
-    },
+    "reward_details": "Discretionary rewards may include a VulDB account, Hall of Fame listing, a book, or monetary compensation for highly critical issues.",
     "languages": [
       "EN",
       "DE"
@@ -6895,10 +6365,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official bug bounty page invites vulnerability reports in scip services with discretionary rewards; no safe harbor promise was found in the readable policy text.",
-      "id": "Halaman bug bounty resmi mengundang laporan kerentanan pada layanan scip dengan reward diskresioner; tidak ditemukan janji safe harbor pada teks kebijakan yang terbaca."
-    }
+    "notes": "Official bug bounty page invites vulnerability reports in scip services with discretionary rewards; no safe harbor promise was found in the readable policy text."
   },
   {
     "id": "ch-scnat",
@@ -6937,10 +6404,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "SCNAT security.txt lists a reporting contact also used by the Swiss Physical Society member site; no testing permission is stated.",
-      "id": "security.txt SCNAT mencantumkan kontak pelaporan yang juga dipakai situs anggota Swiss Physical Society; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "SCNAT security.txt lists a reporting contact also used by the Swiss Physical Society member site; no testing permission is stated."
   },
   {
     "id": "ch-scuola-universitaria-professionale-della-svizzera-italiana-supsi",
@@ -6976,10 +6440,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Scuola universitaria professionale della Svizzera italiana (SUPSI); no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Scuola universitaria professionale della Svizzera italiana (SUPSI); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Scuola universitaria professionale della Svizzera italiana (SUPSI); no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-seantis-ag",
@@ -7015,10 +6476,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Seantis AG VDP referenced from swissvotes.ch security.txt, covering digital assets Seantis owns, operates or maintains, with explicit safe harbor and public acknowledgements; no reward stated.",
-      "id": "VDP Seantis AG dirujuk dari security.txt swissvotes.ch, mencakup aset digital yang dimiliki, dioperasikan, atau dipelihara Seantis, dengan safe harbor eksplisit dan pengakuan publik; tidak ada reward yang dinyatakan."
-    }
+    "notes": "Seantis AG VDP referenced from swissvotes.ch security.txt, covering digital assets Seantis owns, operates or maintains, with explicit safe harbor and public acknowledgements; no reward stated."
   },
   {
     "id": "ch-sgkb",
@@ -7054,10 +6512,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-sib-swiss-institute-of-bioinformatics",
@@ -7095,10 +6550,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2025-11-20; confirm the contact is still monitored.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2025-11-20; konfirmasi kontak masih dipantau."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2025-11-20; confirm the contact is still monitored."
   },
   {
     "id": "ch-sig-ge",
@@ -7134,10 +6586,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt expired in 2024 but names SIG and lists an own incident contact; no testing permission is stated.",
-      "id": "security.txt kedaluwarsa pada 2024 tetapi menyebut SIG dan mencantumkan kontak insiden sendiri; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt expired in 2024 but names SIG and lists an own incident contact; no testing permission is stated."
   },
   {
     "id": "ch-siwf",
@@ -7173,10 +6622,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists the FMH security contact for SIWF; no testing permission is stated.",
-      "id": "security.txt mencantumkan kontak keamanan FMH untuk SIWF; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists the FMH security contact for SIWF; no testing permission is stated."
   },
   {
     "id": "ch-skribble",
@@ -7215,10 +6661,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Check the official policy for current scope and rules."
   },
   {
     "id": "ch-smood",
@@ -7254,10 +6697,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-snb",
@@ -7292,10 +6732,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official disclosure policy asks researchers who find a vulnerability to report it by encrypted email; it states no rewards are paid and gives a conditional no-legal-action promise, without inviting testing.",
-      "id": "Kebijakan disclosure resmi meminta peneliti yang menemukan kerentanan melaporkannya lewat email terenkripsi; dinyatakan tidak ada reward dan ada janji bersyarat untuk tidak mengambil tindakan hukum, tanpa mengundang pengujian."
-    }
+    "notes": "Official disclosure policy asks researchers who find a vulnerability to report it by encrypted email; it states no rewards are paid and gives a conditional no-legal-action promise, without inviting testing."
   },
   {
     "id": "ch-snf",
@@ -7330,10 +6767,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-solnet",
@@ -7369,10 +6803,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt welcomes responsible reports, states no bug bounty or compensation, and explicitly says it does not authorise security testing.",
-      "id": "security.txt menyambut laporan yang bertanggung jawab, menyatakan tidak ada bug bounty atau kompensasi, dan secara eksplisit menyatakan tidak mengizinkan pengujian keamanan."
-    }
+    "notes": "security.txt welcomes responsible reports, states no bug bounty or compensation, and explicitly says it does not authorise security testing."
   },
   {
     "id": "ch-solothurnerspitaeler",
@@ -7410,10 +6841,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-sportintegrity",
@@ -7451,10 +6879,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-srf",
@@ -7492,10 +6917,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt expired in November 2026; reporting contact only, no testing authorization is stated.",
-      "id": "Security.txt kedaluwarsa pada November 2026; hanya kontak pelaporan, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt expired in November 2026; reporting contact only, no testing authorization is stated."
   },
   {
     "category": "subnational_government",
@@ -7516,10 +6938,7 @@
       "EN"
     ],
     "name": "Stadt Luzern",
-    "notes": {
-      "en": "Official imprint page read directly; anyone who finds a vulnerability in a city IT system is asked to report it via the contact form to the Fachstelle Digitale Sicherheit und Privatsphäre; reporting channel only, no testing invitation, scope or safe harbor promise; city entry, distinct from the catalogued Canton of Lucerne program",
-      "id": "Halaman imprint resmi dibaca langsung; siapa pun yang menemukan kerentanan pada sistem TI kota diminta melaporkannya melalui formulir kontak ke Fachstelle Digitale Sicherheit und Privatsphäre; hanya kanal pelaporan, tanpa undangan pengujian, scope atau janji safe harbor; entri pemerintah kota, berbeda dari program Kanton Luzern yang sudah tercatat"
-    },
+    "notes": "Official imprint page read directly; anyone who finds a vulnerability in a city IT system is asked to report it via the contact form to the Fachstelle Digitale Sicherheit und Privatsphäre; reporting channel only, no testing invitation, scope or safe harbor promise; city entry, distinct from the catalogued Canton of Lucerne program",
     "official_url": "https://www.stadtluzern.ch",
     "pgp_key_url": null,
     "policy_url": "https://www.stadtluzern.ch/impressum",
@@ -7554,10 +6973,7 @@
       "EN"
     ],
     "name": "Stadt Thun",
-    "notes": {
-      "en": "Official VDP page read directly; explicit legal safe harbor for guideline-compliant research; scope covers city systems under thun.ch, findings on www.thun.ch also to csirt@i-web.ch; first response within a week; public Hall of Fame on the policy page with entries from November 2024 and July 2025; no monetary reward stated",
-      "id": "Halaman VDP resmi dibaca langsung; safe harbor hukum eksplisit bagi riset yang mematuhi pedoman; scope mencakup sistem kota di bawah thun.ch, temuan pada www.thun.ch juga ke csirt@i-web.ch; respons pertama dalam satu minggu; Hall of Fame publik di halaman kebijakan dengan entri November 2024 dan Juli 2025; tidak ada reward uang yang dinyatakan"
-    },
+    "notes": "Official VDP page read directly; explicit legal safe harbor for guideline-compliant research; scope covers city systems under thun.ch, findings on www.thun.ch also to csirt@i-web.ch; first response within a week; public Hall of Fame on the policy page with entries from November 2024 and July 2025; no monetary reward stated",
     "official_url": "https://www.thun.ch",
     "pgp_key_url": null,
     "policy_url": "https://www.thun.ch/index.php/_rtr/thema2_84964",
@@ -7607,10 +7023,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Stadt Zofingen; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Stadt Zofingen; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Stadt Zofingen; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-stadtcasino-baden-group",
@@ -7649,10 +7062,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-steigerlegal",
@@ -7688,10 +7098,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-stiftung-auffangeinrichtung-bvg",
@@ -7731,10 +7138,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-strom",
@@ -7769,10 +7173,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-sumas",
@@ -7808,10 +7209,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt lists a reporting contact only; no testing permission is stated.",
-      "id": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-sunrise",
@@ -7847,10 +7245,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Sunrise; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Sunrise; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Sunrise; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-suva",
@@ -7888,10 +7283,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Suva; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Suva; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Suva; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-swica",
@@ -7927,10 +7319,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "SWICA VDP for good-faith vulnerability research on swica.ch and sante24.ch, with explicit safe harbor; no reward or recognition stated in the policy evidence.",
-      "id": "VDP SWICA untuk riset kerentanan dengan itikad baik pada swica.ch dan sante24.ch, dengan safe harbor eksplisit; tidak ada reward atau pengakuan yang dinyatakan pada evidence kebijakan."
-    }
+    "notes": "SWICA VDP for good-faith vulnerability research on swica.ch and sante24.ch, with explicit safe harbor; no reward or recognition stated in the policy evidence."
   },
   {
     "id": "ch-swiss-marketplace-group",
@@ -7972,10 +7361,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Group vulnerability disclosure programme page is linked from the security.txt, but its text was not in the local evidence; treated as a reporting channel with no testing authorization stated.",
-      "id": "Halaman program pengungkapan kerentanan grup ditautkan dari security.txt, tetapi teksnya tidak ada dalam bukti lokal; diperlakukan sebagai saluran pelaporan tanpa izin pengujian yang dinyatakan."
-    }
+    "notes": "Group vulnerability disclosure programme page is linked from the security.txt, but its text was not in the local evidence; treated as a reporting channel with no testing authorization stated."
   },
   {
     "id": "ch-swiss-national-cyber-security-center-ncsc-ch",
@@ -8010,10 +7396,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Swiss federal cyber security center with an official vulnerability reporting page for IT specialists.",
-      "id": "Pusat keamanan siber federal Swiss dengan halaman pelaporan kerentanan resmi untuk spesialis TI."
-    }
+    "notes": "Swiss federal cyber security center with an official vulnerability reporting page for IT specialists."
   },
   {
     "id": "ch-swiss-securitas-group",
@@ -8050,10 +7433,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Group security.txt lists CSIRT, PSIRT, abuse and cybersecurity contacts for securitas.ch and securiton.ch; reporting only, no testing permission stated. Distinct from the Swedish Securitas programme.",
-      "id": "security.txt grup mencantumkan kontak CSIRT, PSIRT, abuse, dan cybersecurity untuk securitas.ch dan securiton.ch; hanya pelaporan, tidak ada izin pengujian yang dinyatakan. Berbeda dari program Securitas Swedia."
-    }
+    "notes": "Group security.txt lists CSIRT, PSIRT, abuse and cybersecurity contacts for securitas.ch and securiton.ch; reporting only, no testing permission stated. Distinct from the Swedish Securitas programme."
   },
   {
     "id": "ch-swiss-tropical-and-public-health-institute-swiss-tph",
@@ -8090,10 +7470,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Swiss Tropical and Public Health Institute (Swiss TPH); no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Swiss Tropical and Public Health Institute (Swiss TPH); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Swiss Tropical and Public Health Institute (Swiss TPH); no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-swiss-txt",
@@ -8129,10 +7506,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to SWISS TXT; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke SWISS TXT; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to SWISS TXT; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-swisscard-aecs",
@@ -8169,10 +7543,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Swisscard AECS; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Swisscard AECS; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Swisscard AECS; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-swisscom",
@@ -8206,10 +7577,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Swiss telecom operator with a dedicated bug bounty page.",
-      "id": "Operator telekomunikasi Swiss dengan halaman bug bounty khusus."
-    }
+    "notes": "Swiss telecom operator with a dedicated bug bounty page."
   },
   {
     "id": "ch-switch-ch",
@@ -8243,10 +7611,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Swiss academic network foundation SWITCH and its SWITCH-CERT security contact.",
-      "id": "Yayasan jaringan akademik Swiss SWITCH dan kontak keamanan SWITCH-CERT."
-    }
+    "notes": "Swiss academic network foundation SWITCH and its SWITCH-CERT security contact."
   },
   {
     "id": "ch-sympany",
@@ -8282,10 +7647,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Sympany; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Sympany; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Sympany; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-televerbier-sa",
@@ -8320,10 +7682,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Téléverbier SA; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Téléverbier SA; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Téléverbier SA; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-thurbo-ag",
@@ -8359,10 +7718,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Thurbo AG; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Thurbo AG; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Thurbo AG; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-ticketcorner",
@@ -8398,10 +7754,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ticketcorner security.txt lists the parent CTS Eventim IT security contact; reporting channel only, no permission for security testing is stated.",
-      "id": "security.txt Ticketcorner mencantumkan kontak keamanan IT induk CTS Eventim; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Ticketcorner security.txt lists the parent CTS Eventim IT security contact; reporting channel only, no permission for security testing is stated."
   },
   {
     "id": "ch-tissot",
@@ -8437,10 +7790,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt points to the Tissot vulnerability disclosure programme page for security issue reports; programme text was not in evidence, so no testing invitation is claimed.",
-      "id": "security.txt mengarah ke halaman program pengungkapan kerentanan Tissot untuk laporan masalah keamanan; teks program tidak ada dalam bukti, jadi tidak ada undangan pengujian yang diklaim."
-    }
+    "notes": "security.txt points to the Tissot vulnerability disclosure programme page for security issue reports; programme text was not in evidence, so no testing invitation is claimed."
   },
   {
     "id": "ch-touring-club-schweiz-tcs",
@@ -8475,10 +7825,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Touring Club Schweiz (TCS); no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Touring Club Schweiz (TCS); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Touring Club Schweiz (TCS); no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-transports-publics-du-chablais-tpc",
@@ -8514,10 +7861,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Transports Publics du Chablais (TPC); no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Transports Publics du Chablais (TPC); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Transports Publics du Chablais (TPC); no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-ubique",
@@ -8553,10 +7897,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Ubique; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Ubique; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Ubique; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-umb-ag",
@@ -8592,10 +7933,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to UMB AG; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke UMB AG; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to UMB AG; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-unicef-schweiz",
@@ -8631,10 +7969,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to UNICEF Schweiz; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke UNICEF Schweiz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to UNICEF Schweiz; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-unisante",
@@ -8670,10 +8005,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Unisanté; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Unisanté; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Unisanté; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-universita-della-svizzera-italiana-usi",
@@ -8710,10 +8042,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "USI security contact and incident reporting form for staff, students and visitors; reporting channel only, no permission for security testing is stated.",
-      "id": "Kontak keamanan USI dan formulir pelaporan insiden untuk staf, mahasiswa, dan pengunjung; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "USI security contact and incident reporting form for staff, students and visitors; reporting channel only, no permission for security testing is stated."
   },
   {
     "id": "ch-universitaet-st-gallen",
@@ -8749,10 +8078,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Universität St.Gallen; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Universität St.Gallen; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Universität St.Gallen; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-universite-de-lausanne",
@@ -8789,10 +8115,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Université de Lausanne; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Université de Lausanne; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Université de Lausanne; no invitation or permission for security testing is stated."
   },
   {
     "category": "university",
@@ -8814,10 +8137,7 @@
       "EN"
     ],
     "name": "Universität Bern",
-    "notes": {
-      "en": "Institutional security.txt from the University of Bern; the linked incident page asks for responsible disclosure by email and has no safe-harbor or reward statement.",
-      "id": "security.txt institusional dari Universitas Bern; halaman insiden yang tertaut meminta responsible disclosure lewat email dan tidak memuat pernyataan safe harbor atau imbalan."
-    },
+    "notes": "Institutional security.txt from the University of Bern; the linked incident page asks for responsible disclosure by email and has no safe-harbor or reward statement.",
     "official_url": "https://www.unibe.ch/",
     "pgp_key_url": null,
     "policy_url": null,
@@ -8868,10 +8188,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Valiant Bank VDP welcoming good-faith reporting on its products and services, with a legal safe harbor promise and recognition for first unique reports; no reward stated in the policy evidence.",
-      "id": "VDP Valiant Bank menyambut pelaporan dengan itikad baik pada produk dan layanannya, dengan janji safe harbor legal dan pengakuan untuk laporan unik pertama; tidak ada reward yang dinyatakan pada evidence kebijakan."
-    }
+    "notes": "Valiant Bank VDP welcoming good-faith reporting on its products and services, with a legal safe harbor promise and recognition for first unique reports; no reward stated in the policy evidence."
   },
   {
     "id": "ch-varun-biniwale",
@@ -8906,10 +8223,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Varun Biniwale; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Varun Biniwale; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Varun Biniwale; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-vaud-promotion",
@@ -8946,10 +8260,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
     "id": "ch-vellaci",
@@ -8987,10 +8298,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vellaci responsible disclosure policy for its web application, API, CLI and infrastructure, with credit in acknowledgements and no paid bug bounty.",
-      "id": "Kebijakan responsible disclosure Vellaci untuk aplikasi web, API, CLI, dan infrastrukturnya, dengan kredit di acknowledgements dan tanpa bug bounty berbayar."
-    }
+    "notes": "Vellaci responsible disclosure policy for its web application, API, CLI and infrastructure, with credit in acknowledgements and no paid bug bounty."
   },
   {
     "id": "ch-verkehrsbetriebe-zuerich-vbz",
@@ -9026,10 +8334,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VBZ domain publishes the Stadt Zürich security contact in security.txt; reporting channel only, no permission for security testing is stated.",
-      "id": "Domain VBZ menerbitkan kontak keamanan Stadt Zürich di security.txt; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "VBZ domain publishes the Stadt Zürich security contact in security.txt; reporting channel only, no permission for security testing is stated."
   },
   {
     "id": "ch-victorinox",
@@ -9065,10 +8370,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Victorinox; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Victorinox; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Victorinox; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-ville-d-orbe",
@@ -9103,10 +8405,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
     "id": "ch-ville-de-carouge",
@@ -9142,10 +8441,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ch-ville-de-meyrin",
@@ -9181,10 +8477,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "City security.txt encourages reporting technical vulnerabilities to its own contact; reporting only, no testing permission stated.",
-      "id": "security.txt kota mendorong pelaporan kerentanan teknis ke kontaknya sendiri; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "City security.txt encourages reporting technical vulnerabilities to its own contact; reporting only, no testing permission stated."
   },
   {
     "id": "ch-visana",
@@ -9219,10 +8512,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Visana; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Visana; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Visana; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-viseca-payment-services-sa",
@@ -9260,10 +8550,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Viseca CVD program with reporting form and email; good-faith reporters are credited by name with consent and the program offers no recompense.",
-      "id": "Program CVD Viseca dengan formulir pelaporan dan email; pelapor dengan itikad baik diberi kredit nama dengan persetujuan dan program tidak menawarkan imbalan."
-    }
+    "notes": "Viseca CVD program with reporting form and email; good-faith reporters are credited by name with consent and the program offers no recompense."
   },
   {
     "id": "ch-vshn-ag",
@@ -9299,10 +8586,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to VSHN AG; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke VSHN AG; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to VSHN AG; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-vz-vermoegenszentrum",
@@ -9337,10 +8621,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to VZ VermögensZentrum; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke VZ VermögensZentrum; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to VZ VermögensZentrum; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-weekend4two",
@@ -9376,10 +8657,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to weekend4two; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke weekend4two; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to weekend4two; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-wie-geht-s-dir",
@@ -9414,10 +8692,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Campaign security.txt references a security policy and hall of fame, but the policy page returned 404 in evidence and the contact is an agency address; reporting channel only, no permission for security testing is stated in current evidence.",
-      "id": "security.txt kampanye merujuk kebijakan keamanan dan hall of fame, tetapi halaman kebijakan mengembalikan 404 pada evidence dan kontaknya alamat agensi; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan pada evidence saat ini."
-    }
+    "notes": "Campaign security.txt references a security policy and hall of fame, but the policy page returned 404 in evidence and the contact is an agency address; reporting channel only, no permission for security testing is stated in current evidence."
   },
   {
     "id": "ch-woz-die-wochenzeitung",
@@ -9452,10 +8727,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "WOZ security.txt points to the infoleak.ch tip channel with a PGP key; reporting channel only, no permission for security testing is stated.",
-      "id": "security.txt WOZ mengarah ke saluran tip infoleak.ch dengan kunci PGP; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "WOZ security.txt points to the infoleak.ch tip channel with a PGP key; reporting channel only, no permission for security testing is stated."
   },
   {
     "id": "ch-wwz-ag",
@@ -9491,10 +8763,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "WWZ responsible disclosure policy authorising good-faith research on WWZ systems with explicit safe harbor; no public bug bounty, valid reports may be acknowledged at WWZ discretion.",
-      "id": "Kebijakan responsible disclosure WWZ mengizinkan riset dengan itikad baik pada sistem WWZ dengan safe harbor eksplisit; tidak ada bug bounty publik, laporan valid dapat diakui atas diskresi WWZ."
-    }
+    "notes": "WWZ responsible disclosure policy authorising good-faith research on WWZ systems with explicit safe harbor; no public bug bounty, valid reports may be acknowledged at WWZ discretion."
   },
   {
     "id": "ch-zentral-und-hochschulbibliothek-luzern",
@@ -9530,10 +8799,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Zentral- und Hochschulbibliothek Luzern; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Zentral- und Hochschulbibliothek Luzern; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Zentral- und Hochschulbibliothek Luzern; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-zhaw-zuercher-hochschule-fuer-angewandte-wissenschaften",
@@ -9569,10 +8835,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to ZHAW Zürcher Hochschule für Angewandte Wissenschaften; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke ZHAW Zürcher Hochschule für Angewandte Wissenschaften; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to ZHAW Zürcher Hochschule für Angewandte Wissenschaften; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-zitadel",
@@ -9607,10 +8870,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Check the official policy for current scope and rules."
   },
   {
     "id": "ch-zuger-kantonalbank",
@@ -9646,10 +8906,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt for reporting issues to Zuger Kantonalbank; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Zuger Kantonalbank; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt for reporting issues to Zuger Kantonalbank; no invitation or permission for security testing is stated."
   },
   {
     "id": "ch-zurcher-kantonalbank",
@@ -9680,10 +8937,7 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "CHF 100 to 2,000 per published payout range; check official policy for current tiers.",
-      "id": "CHF 100 to 2.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
-    },
+    "reward_details": "CHF 100 to 2,000 per published payout range; check official policy for current tiers.",
     "languages": [
       "DE",
       "EN",
@@ -9693,9 +8947,6 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Published payouts up to CHF 2,000. Acknowledgement target 5 days. Check the official policy for current scope and rules.",
-      "id": "Pembayaran terpublikasi hingga CHF 2.000. Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Published payouts up to CHF 2,000. Acknowledgement target 5 days. Check the official policy for current scope and rules."
   }
 ]
