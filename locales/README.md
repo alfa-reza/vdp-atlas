@@ -36,13 +36,12 @@ Example `locales/id/self-hosted/nl.json`:
 {
   "_meta": {
     "lang": "id",
+    "schema_version": "1",
     "country_code": "NL"
   },
   "entries": {
     "nl-example-city": {
-      "notes": "Konfirmasi dalam 5 hari kerja; jangka pengungkapan 90 hari.",
-      "reward_details": null,
-      "restriction": null
+      "notes": "Konfirmasi dalam 5 hari kerja; jangka pengungkapan 90 hari."
     }
   },
   "_hashes": {
@@ -70,6 +69,7 @@ For every translated field, `_hashes` stores an 8-character SHA-256 prefix (`sha
 
 - If the English text in `data/` is edited later, its current hash no longer matches `_hashes`, and `scripts/i18n_sync.py --check` flags that field as **stale**.
 - After updating the translation to match the new English text, run `scripts/i18n_sync.py --lang <lang> --update-hashes` so `_hashes` records the new source hash.
+- Every translated field must have a `_hashes` entry. A translation without one fails validation, because staleness could otherwise never be detected for it.
 
 ## Translator Workflow (`scripts/i18n_sync.py`)
 
@@ -117,12 +117,14 @@ python3 scripts/i18n_sync.py --init-locale <lang>
 
 Then translate `locales/<lang>/ui.json`, `countries.json`, `do-not-test.json`, and `self-hosted/*.json`, update hashes, and open a PR.
 
+Note: a new locale automatically joins CI auditing (`--lang all`) and the `--lang all` CSV/SQLite/JSON exports. The generated static Markdown pages are still rendered in English and Indonesian only (`scripts/build.py`); a new locale gets no static pages until the builder is extended.
+
 ### CI Behavior
 
 In `.github/workflows/validate.yml`, CI runs:
 
 ```bash
-python3 scripts/i18n_sync.py --lang id --check --github-summary
+python3 scripts/i18n_sync.py --lang all --check --github-summary
 ```
 
-Missing, stale, and same-as-English entries emit GitHub Actions warnings/notices and exit `0` so English data PRs are never blocked. `--check` exits `1` only on structural errors (or when `--fail-on-orphan` is passed explicitly).
+Missing, stale, same-as-English, and orphan entries emit GitHub Actions warnings/notices and exit `0` so English data PRs are never blocked: deleting, moving, or clearing an entry in `data/` without touching `locales/` only produces orphan warnings from both `scripts/validate.py` and `scripts/i18n_sync.py --check`. Translators clean those up afterwards with `--reconcile-moves` and `--prune-orphans`. `--check` exits `1` only on structural errors (including a translation without a `_hashes` entry), or when `--fail-on-orphan` is passed explicitly, for example in a locale cleanup PR.

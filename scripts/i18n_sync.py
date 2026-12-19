@@ -175,6 +175,8 @@ def load_canonical(root: pathlib.Path) -> CanonicalData:
 
 def _validate_ui_node(node: Any, path: str, rel_file: str, errs: list[Issue]) -> None:
     if isinstance(node, str):
+        if node.strip() == "":
+            errs.append(Issue("structural", rel_file, path, f"Empty UI string at '{path}'"))
         return
     if isinstance(node, dict):
         for k, v in node.items():
@@ -262,17 +264,19 @@ def _load_and_validate_overlay(
             errs.append(Issue("structural", rel_file, key, f"Invalid entry key {key!r}"))
             continue
         if is_self_hosted:
-            if not isinstance(val, dict):
-                errs.append(Issue("structural", rel_file, key, "Self-hosted entry value must be an object"))
+            if not isinstance(val, dict) or not val:
+                errs.append(Issue("structural", rel_file, key, "Self-hosted entry value must be a non-empty object"))
                 continue
             bad_fields = set(val.keys()) - ALLOWED_SH_FIELDS
             if bad_fields:
                 errs.append(Issue("structural", rel_file, key, f"Invalid fields: {sorted(bad_fields)}"))
             for fname, fval in val.items():
-                if not isinstance(fval, str):
-                    errs.append(Issue("structural", rel_file, f"{key}.{fname}", f"Field {fname!r} must be a string"))
+                if not isinstance(fval, str) or fval.strip() == "":
+                    errs.append(
+                        Issue("structural", rel_file, f"{key}.{fname}", f"Field {fname!r} must be a non-empty string")
+                    )
         else:
-            if not isinstance(val, str) or val == "":
+            if not isinstance(val, str) or val.strip() == "":
                 errs.append(Issue("structural", rel_file, key, "Entry value must be a non-empty string"))
 
     for key, hval in hashes.items():
@@ -280,8 +284,8 @@ def _load_and_validate_overlay(
             errs.append(Issue("structural", rel_file, f"_hashes.{key}", f"Invalid _hashes key {key!r}"))
             continue
         if is_self_hosted:
-            if not isinstance(hval, dict):
-                errs.append(Issue("structural", rel_file, f"_hashes.{key}", "_hashes entry must be an object"))
+            if not isinstance(hval, dict) or not hval:
+                errs.append(Issue("structural", rel_file, f"_hashes.{key}", "_hashes entry must be a non-empty object"))
                 continue
             bad_fields = set(hval.keys()) - ALLOWED_SH_FIELDS
             if bad_fields:
@@ -355,7 +359,11 @@ def audit_locale(root: pathlib.Path, lang: str, canon: CanonicalData) -> LocaleR
             c_translated += 1
             rec_hash = c_hashes.get(cc)
             cur_hash = short_hash(en_name)
-            if isinstance(rec_hash, str) and rec_hash != cur_hash:
+            if not isinstance(rec_hash, str):
+                report.structural_errors.append(
+                    Issue("structural", rel_c, cc, f"Country {cc} translation has no _hashes entry; run --update-hashes")
+                )
+            elif rec_hash != cur_hash:
                 report.stale.append(
                     Issue("stale", rel_c, cc, f"Country {cc} source changed ({rec_hash} -> {cur_hash})")
                 )
@@ -381,7 +389,11 @@ def audit_locale(root: pathlib.Path, lang: str, canon: CanonicalData) -> LocaleR
             d_translated += 1
             rec_hash = d_hashes.get(did)
             cur_hash = short_hash(en_sum)
-            if isinstance(rec_hash, str) and rec_hash != cur_hash:
+            if not isinstance(rec_hash, str):
+                report.structural_errors.append(
+                    Issue("structural", rel_d, did, f"Do-not-test {did} translation has no _hashes entry; run --update-hashes")
+                )
+            elif rec_hash != cur_hash:
                 report.stale.append(
                     Issue("stale", rel_d, did, f"Do-not-test {did} source changed ({rec_hash} -> {cur_hash})")
                 )
@@ -404,8 +416,18 @@ def audit_locale(root: pathlib.Path, lang: str, canon: CanonicalData) -> LocaleR
 
     if sh_dir.is_dir():
         for shard in sorted(sh_dir.glob("*.json")):
-            cc = shard.stem.upper()
             rel_sh = f"{rel_base}/self-hosted/{shard.name}"
+            if shard.stem != shard.stem.lower():
+                report.structural_errors.append(
+                    Issue("structural", rel_sh, shard.stem, "Shard filename must be lowercase")
+                )
+                continue
+            cc = shard.stem.upper()
+            if cc in shard_entries:
+                report.structural_errors.append(
+                    Issue("structural", rel_sh, cc, f"Duplicate shard for country_code {cc}")
+                )
+                continue
             ents, hshs = _load_and_validate_overlay(
                 shard,
                 rel_sh,
@@ -447,7 +469,16 @@ def audit_locale(root: pathlib.Path, lang: str, canon: CanonicalData) -> LocaleR
                     field_translated[fname] += 1
                     rec_hash = p_hsh.get(fname)
                     cur_hash = short_hash(en_text)
-                    if isinstance(rec_hash, str) and rec_hash != cur_hash:
+                    if not isinstance(rec_hash, str):
+                        report.structural_errors.append(
+                            Issue(
+                                "structural",
+                                rel_sh,
+                                f"{pid}.{fname}",
+                                f"{pid}.{fname} translation has no _hashes entry; run --update-hashes",
+                            )
+                        )
+                    elif rec_hash != cur_hash:
                         report.stale.append(
                             Issue("stale", rel_sh, f"{pid}.{fname}", f"{pid}.{fname} source changed ({rec_hash} -> {cur_hash})")
                         )
@@ -531,15 +562,23 @@ def format_coverage_md(reports: list[LocaleReport]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def _gha_escape_message(text: str) -> str:
+    return text.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+
+
+def _gha_escape_property(text: str) -> str:
+    return _gha_escape_message(text).replace(":", "%3A").replace(",", "%2C")
+
+
 def _emit_annotations(report: LocaleReport, *, emit_gha: bool) -> None:
     if not emit_gha:
         return
     for err in report.structural_errors[:MAX_ANNOTATIONS_PER_KIND]:
-        print(f"::error file={err.file}::[{report.lang}] {err.message}")
+        print(f"::error file={_gha_escape_property(err.file)}::[{report.lang}] {_gha_escape_message(err.message)}")
     for iss in report.orphans[:MAX_ANNOTATIONS_PER_KIND]:
-        print(f"::warning file={iss.file}::[{report.lang}] {iss.message}")
+        print(f"::warning file={_gha_escape_property(iss.file)}::[{report.lang}] {_gha_escape_message(iss.message)}")
     for iss in report.stale[:MAX_ANNOTATIONS_PER_KIND]:
-        print(f"::warning file={iss.file}::[{report.lang}] {iss.message}")
+        print(f"::warning file={_gha_escape_property(iss.file)}::[{report.lang}] {_gha_escape_message(iss.message)}")
     if report.missing or report.same_as_en or report.stale or report.orphans:
         print(
             f"::notice::[{report.lang}] i18n check: "

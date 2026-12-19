@@ -37,15 +37,19 @@
         "^[a-z0-9-]+$": {
           "type": "object",
           "additionalProperties": false,
+          "minProperties": 1,
           "properties": {
             "notes": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             },
             "reward_details": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             },
             "restriction": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             }
           }
         }
@@ -58,6 +62,7 @@
         "^[a-z0-9-]+$": {
           "type": "object",
           "additionalProperties": false,
+          "minProperties": 1,
           "properties": {
             "notes": {
               "type": "string",

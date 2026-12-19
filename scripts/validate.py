@@ -72,6 +72,8 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
     errors: list[str] = []
     programs = []
     for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
+        if pfile.stem != pfile.stem.lower():
+            errors.append(f"{pfile.name}: self-hosted shard filename must be lowercase")
         items = json.loads(pfile.read_text(encoding="utf-8"))
         for item in items:
             if item.get("country_code") != pfile.stem.upper():
@@ -298,14 +300,22 @@ def _canonical_field_present(prog: dict, field_name: str) -> bool:
     return False
 
 
-def validate_locales(root: pathlib.Path) -> list[str]:
+def validate_locales(root: pathlib.Path, warnings: list[str] | None = None) -> list[str]:
     """Validate all locales/<lang>/ files against canonical data/ and locales/en/ui.json.
 
     Structural errors, invalid _meta, shard country_code misalignment, empty
-    string values, orphan IDs/fields, forbidden em-dashes, and ui.json key
-    parity mismatches fail validation. Missing, stale, or same-as-en
-    translations are NOT errors here (handled by scripts/i18n_sync.py --check).
+    string values, translations without a recorded source hash, forbidden
+    em-dashes, and ui.json key parity mismatches fail validation.
+
+    Orphan or moved translations (a program, country, or field removed or
+    moved in data/ without a matching locales/ edit) are warnings, not
+    errors: English-only data PRs must never be blocked on translations.
+    They are reported here and by scripts/i18n_sync.py --check, and cleaned
+    up with --reconcile-moves / --prune-orphans. Missing, stale, or
+    same-as-en translations are likewise not errors here.
     """
+    if warnings is None:
+        warnings = []
     root = pathlib.Path(root)
     locales_dir = root / "locales"
     if not locales_dir.is_dir():
@@ -355,6 +365,18 @@ def validate_locales(root: pathlib.Path) -> list[str]:
         if not i18n.LANG_RE.match(lang):
             errors.append(f"locales/{lang}: invalid locale directory name")
             continue
+
+        allowed_children = (
+            {"ui.json"}
+            if lang == i18n.BASE_LANG
+            else {"ui.json", "countries.json", "do-not-test.json", "self-hosted"}
+        )
+        for stray in sorted(child.iterdir()):
+            if stray.name not in allowed_children:
+                errors.append(
+                    f"locales/{lang}/{stray.name}: unexpected file in locale directory "
+                    f"(allowed: {sorted(allowed_children)})"
+                )
 
         # Validate ui.json (non-base; base EN already validated above)
         ui_path = child / "ui.json"
@@ -412,15 +434,22 @@ def validate_locales(root: pathlib.Path) -> list[str]:
                 else:
                     for cc, val in entries.items():
                         if cc not in country_codes:
-                            errors.append(f"{rel}: orphan country_code {cc!r} in entries")
+                            warnings.append(f"{rel}: orphan country_code {cc!r} in entries")
                         if not isinstance(val, str) or val.strip() == "":
                             errors.append(f"{rel}: entries[{cc!r}] must be a non-empty string")
+                        elif cc in country_codes and isinstance(hashes, dict) and cc not in hashes:
+                            errors.append(
+                                f"{rel}: entries[{cc!r}] has no _hashes entry; "
+                                "run scripts/i18n_sync.py --update-hashes"
+                            )
                 if not isinstance(hashes, dict):
                     errors.append(f"{rel}: _hashes must be an object")
                 else:
                     for cc, hval in hashes.items():
                         if cc not in country_codes:
-                            errors.append(f"{rel}: orphan country_code {cc!r} in _hashes")
+                            warnings.append(f"{rel}: orphan country_code {cc!r} in _hashes")
+                        elif isinstance(entries, dict) and cc not in entries:
+                            warnings.append(f"{rel}: _hashes[{cc!r}] has no matching translation")
                         if not isinstance(hval, str) or not HASH_RE.match(hval):
                             errors.append(f"{rel}: _hashes[{cc!r}] invalid hash {hval!r}")
             elif doc is not None:
@@ -448,15 +477,22 @@ def validate_locales(root: pathlib.Path) -> list[str]:
                 else:
                     for did, val in entries.items():
                         if did not in dnt_ids:
-                            errors.append(f"{rel}: orphan do-not-test id {did!r} in entries")
+                            warnings.append(f"{rel}: orphan do-not-test id {did!r} in entries")
                         if not isinstance(val, str) or val.strip() == "":
                             errors.append(f"{rel}: entries[{did!r}] must be a non-empty string")
+                        elif did in dnt_ids and isinstance(hashes, dict) and did not in hashes:
+                            errors.append(
+                                f"{rel}: entries[{did!r}] has no _hashes entry; "
+                                "run scripts/i18n_sync.py --update-hashes"
+                            )
                 if not isinstance(hashes, dict):
                     errors.append(f"{rel}: _hashes must be an object")
                 else:
                     for did, hval in hashes.items():
                         if did not in dnt_ids:
-                            errors.append(f"{rel}: orphan do-not-test id {did!r} in _hashes")
+                            warnings.append(f"{rel}: orphan do-not-test id {did!r} in _hashes")
+                        elif isinstance(entries, dict) and did not in entries:
+                            warnings.append(f"{rel}: _hashes[{did!r}] has no matching translation")
                         if not isinstance(hval, str) or not HASH_RE.match(hval):
                             errors.append(f"{rel}: _hashes[{did!r}] invalid hash {hval!r}")
             elif doc is not None:
@@ -466,8 +502,11 @@ def validate_locales(root: pathlib.Path) -> list[str]:
         sh_dir = child / "self-hosted"
         if sh_dir.is_dir():
             for shard in sorted(sh_dir.glob("*.json")):
-                cc = shard.stem.upper()
                 rel = f"locales/{lang}/self-hosted/{shard.name}"
+                if shard.stem != shard.stem.lower():
+                    errors.append(f"{rel}: shard filename must be lowercase")
+                    continue
+                cc = shard.stem.upper()
                 if not CC_RE.match(cc) or cc not in country_codes:
                     errors.append(f"{rel}: shard filename country_code {cc!r} not in canonical data/countries.json")
                     continue
@@ -496,16 +535,17 @@ def validate_locales(root: pathlib.Path) -> list[str]:
                         if pid not in shard_progs:
                             actual_cc = program_cc_by_id.get(pid)
                             if actual_cc:
-                                errors.append(
+                                warnings.append(
                                     f"{rel}: entry {pid!r} belongs to country_code {actual_cc!r}, not {cc!r}"
                                 )
                             else:
-                                errors.append(f"{rel}: orphan program id {pid!r} in entries")
+                                warnings.append(f"{rel}: orphan program id {pid!r} in entries")
                             continue
-                        if not isinstance(fields, dict):
-                            errors.append(f"{rel}: entries[{pid!r}] must be an object")
+                        if not isinstance(fields, dict) or not fields:
+                            errors.append(f"{rel}: entries[{pid!r}] must be a non-empty object")
                             continue
                         prog = shard_progs[pid]
+                        pid_hashes = hashes.get(pid) if isinstance(hashes, dict) else None
                         for fname, fval in fields.items():
                             if fname not in _VALID_SH_LOCALE_FIELDS:
                                 errors.append(f"{rel}: entries[{pid!r}] has unknown field {fname!r}")
@@ -513,8 +553,13 @@ def validate_locales(root: pathlib.Path) -> list[str]:
                             if not isinstance(fval, str) or fval.strip() == "":
                                 errors.append(f"{rel}: entries[{pid!r}].{fname} must be a non-empty string")
                             if not _canonical_field_present(prog, fname):
-                                errors.append(
+                                warnings.append(
                                     f"{rel}: entries[{pid!r}].{fname} is orphan (canonical field is empty/null)"
+                                )
+                            elif not isinstance(pid_hashes, dict) or fname not in pid_hashes:
+                                errors.append(
+                                    f"{rel}: entries[{pid!r}].{fname} has no _hashes entry; "
+                                    "run scripts/i18n_sync.py --update-hashes"
                                 )
                 if not isinstance(hashes, dict):
                     errors.append(f"{rel}: _hashes must be an object")
@@ -523,16 +568,17 @@ def validate_locales(root: pathlib.Path) -> list[str]:
                         if pid not in shard_progs:
                             actual_cc = program_cc_by_id.get(pid)
                             if actual_cc:
-                                errors.append(
+                                warnings.append(
                                     f"{rel}: _hashes[{pid!r}] belongs to country_code {actual_cc!r}, not {cc!r}"
                                 )
                             else:
-                                errors.append(f"{rel}: orphan program id {pid!r} in _hashes")
+                                warnings.append(f"{rel}: orphan program id {pid!r} in _hashes")
                             continue
-                        if not isinstance(fhashes, dict):
-                            errors.append(f"{rel}: _hashes[{pid!r}] must be an object")
+                        if not isinstance(fhashes, dict) or not fhashes:
+                            errors.append(f"{rel}: _hashes[{pid!r}] must be a non-empty object")
                             continue
                         prog = shard_progs[pid]
+                        pid_entries = entries.get(pid) if isinstance(entries, dict) else None
                         for fname, hval in fhashes.items():
                             if fname not in _VALID_SH_LOCALE_FIELDS:
                                 errors.append(f"{rel}: _hashes[{pid!r}] has unknown field {fname!r}")
@@ -540,8 +586,12 @@ def validate_locales(root: pathlib.Path) -> list[str]:
                             if not isinstance(hval, str) or not HASH_RE.match(hval):
                                 errors.append(f"{rel}: _hashes[{pid!r}].{fname} invalid hash {hval!r}")
                             if not _canonical_field_present(prog, fname):
-                                errors.append(
+                                warnings.append(
                                     f"{rel}: _hashes[{pid!r}].{fname} is orphan (canonical field is empty/null)"
+                                )
+                            elif not isinstance(pid_entries, dict) or fname not in pid_entries:
+                                warnings.append(
+                                    f"{rel}: _hashes[{pid!r}].{fname} has no matching translation"
                                 )
 
     return errors
@@ -551,7 +601,15 @@ if __name__ == "__main__":
     data_dir = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path("data")
     root = data_dir.resolve().parent
     errs = validate_all(data_dir)
-    errs.extend(validate_locales(root))
+    locale_warnings: list[str] = []
+    errs.extend(validate_locales(root, locale_warnings))
+    if locale_warnings:
+        print(f"WARNING: {len(locale_warnings)} orphan/moved translation(s) "
+              "(non-blocking; clean up with scripts/i18n_sync.py --reconcile-moves --prune-orphans):")
+        for w in locale_warnings[:30]:
+            print(" -", w)
+        if len(locale_warnings) > 30:
+            print(f" - ... and {len(locale_warnings) - 30} more")
     if errs:
         print(f"FAILED with {len(errs)} error(s):")
         for e in errs[:30]:

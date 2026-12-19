@@ -207,16 +207,38 @@ def _pick(obj: dict | str | None, lang: str) -> str | None:
     return val if isinstance(val, str) else None
 
 
-def localize_country(c: dict, lang: str, *, for_sqlite: bool = False) -> dict:
+def _export_langs(programs: list[dict], countries: list[dict], dnt: list[dict]) -> list[str]:
+    """Locales present in hydrated data, en first, then id, then the rest sorted.
+
+    Keeps the historical en/id column order while letting future locales
+    (fr, ja, ...) appear in CSV/SQLite --lang all output instead of being
+    silently dropped.
+    """
+    found: set[str] = {"en"}
+    for c in countries:
+        found.update(k[5:] for k in c if k.startswith("name_") and len(k) > 5)
+    for d in dnt:
+        found.update(k[8:] for k in d if k.startswith("summary_") and len(k) > 8)
+    for p in programs:
+        for field_name in ("notes", "reward_details", "restriction"):
+            val = p.get(field_name)
+            if isinstance(val, dict):
+                found.update(k for k in val if k != "type")
+    ordered = [code for code in ("en", "id") if code in found]
+    ordered.extend(sorted(found - set(ordered)))
+    return ordered
+
+
+def localize_country(
+    c: dict, lang: str, *, for_sqlite: bool = False, langs: list[str] | None = None
+) -> dict:
     en_name = c.get("name_en") or c.get("name") or ""
     if lang == "all":
         if for_sqlite:
-            return {
-                "country_code": c["country_code"],
-                "slug": c["slug"],
-                "name_en": en_name,
-                "name_id": c.get("name_id") or en_name,
-            }
+            row = {"country_code": c["country_code"], "slug": c["slug"]}
+            for code in langs or ["en", "id"]:
+                row[f"name_{code}"] = en_name if code == "en" else (c.get(f"name_{code}") or en_name)
+            return row
         return dict(c)
     return {
         "country_code": c["country_code"],
@@ -225,20 +247,25 @@ def localize_country(c: dict, lang: str, *, for_sqlite: bool = False) -> dict:
     }
 
 
-def localize_dnt(d: dict, lang: str, *, for_sqlite: bool = False) -> dict:
+def localize_dnt(
+    d: dict, lang: str, *, for_sqlite: bool = False, langs: list[str] | None = None
+) -> dict:
     en_summary = d.get("summary_en") or d.get("summary") or ""
     if lang == "all":
         if for_sqlite:
-            return {
+            row = {
                 "id": d["id"],
                 "entity": d["entity"],
                 "country_code": d["country_code"],
                 "category": d["category"],
-                "summary_en": en_summary,
-                "summary_id": d.get("summary_id") or en_summary,
-                "source_url": d["source_url"],
-                "last_checked": d["last_checked"],
             }
+            for code in langs or ["en", "id"]:
+                row[f"summary_{code}"] = (
+                    en_summary if code == "en" else (d.get(f"summary_{code}") or en_summary)
+                )
+            row["source_url"] = d["source_url"]
+            row["last_checked"] = d["last_checked"]
+            return row
         return dict(d)
     return {
         "id": d["id"],
@@ -308,7 +335,14 @@ def export_jsonl(
     return out_path, f"{len(programs)} lines (lang={cfg.lang})"
 
 
-def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: bool = False) -> dict[str, Any]:
+def _program_flat_row(
+    p: dict,
+    cmap: dict[str, dict],
+    lang: str,
+    for_sqlite: bool = False,
+    langs: list[str] | None = None,
+) -> dict[str, Any]:
+    all_langs = langs or ["en", "id"]
     c = cmap.get(p["country_code"], {})
     rdet = p.get("reward_details") or {}
     restr = p.get("restriction") or {}
@@ -326,8 +360,10 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
     }
     if not for_sqlite:
         if lang == "all":
-            row["country_name_en"] = en_country
-            row["country_name_id"] = c.get("name_id") or en_country
+            for code in all_langs:
+                row[f"country_name_{code}"] = (
+                    en_country if code == "en" else (c.get(f"name_{code}") or en_country)
+                )
         else:
             row["country_name"] = c.get(f"name_{lang}") or en_country
 
@@ -350,10 +386,8 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
     })
 
     if lang == "all":
-        rd_en = _pick(rdet, "en")
-        rd_id = _pick(rdet, "id")
-        row["reward_details_en"] = rd_en or (None if for_sqlite else "")
-        row["reward_details_id"] = rd_id or (None if for_sqlite else "")
+        for code in all_langs:
+            row[f"reward_details_{code}"] = _pick(rdet, code) or (None if for_sqlite else "")
     else:
         row["reward_details"] = _pick(rdet, lang) or (None if for_sqlite else "")
 
@@ -361,9 +395,9 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
     row["restriction_type"] = restr.get("type") or (None if for_sqlite else "")
     if lang == "all":
         r_en = restr.get("en") or restr.get("description")
-        r_id = restr.get("id") or r_en
-        row["restriction_en"] = r_en or (None if for_sqlite else "")
-        row["restriction_id"] = r_id or (None if for_sqlite else "")
+        for code in all_langs:
+            r_val = r_en if code == "en" else (restr.get(code) or r_en)
+            row[f"restriction_{code}"] = r_val or (None if for_sqlite else "")
     else:
         r_val = restr.get("description") if "description" in restr else _pick(restr, lang)
         row["restriction"] = r_val or (None if for_sqlite else "")
@@ -373,9 +407,11 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
 
     if lang == "all":
         n_en = _pick(notes, "en") or ""
-        n_id = _pick(notes, "id") if n_en != "" else ""
-        row["notes_en"] = n_en
-        row["notes_id"] = n_id or ""
+        for code in all_langs:
+            if code == "en":
+                row["notes_en"] = n_en
+            else:
+                row[f"notes_{code}"] = (_pick(notes, code) or "") if n_en != "" else ""
     else:
         row["notes"] = _pick(notes, lang) or ""
     return row
@@ -385,7 +421,8 @@ def export_csv(
     out_dir: pathlib.Path, programs: list[dict], cmap: dict[str, dict], cfg: Config
 ) -> tuple[pathlib.Path, str]:
     out_path = out_dir / f"programs{_suffix(cfg.lang)}{_source_tag(cfg)}.csv"
-    rows = [_program_flat_row(p, cmap, cfg.lang, for_sqlite=False) for p in programs]
+    langs = _export_langs(programs, list(cmap.values()), [])
+    rows = [_program_flat_row(p, cmap, cfg.lang, for_sqlite=False, langs=langs) for p in programs]
     with out_path.open("w", encoding="utf-8-sig", newline="") as fh:
         if rows:
             writer = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
@@ -411,17 +448,26 @@ def export_sqlite(
         out_path.unlink()
 
     single = cfg.lang != "all"
-    c_cols = "name TEXT NOT NULL" if single else "name_en TEXT NOT NULL, name_id TEXT NOT NULL"
-    p_loc_cols = (
-        "reward_details TEXT, languages_json TEXT NOT NULL, restriction_type TEXT, restriction TEXT, "
-        "source TEXT NOT NULL, featured_beginner INTEGER NOT NULL, notes TEXT NOT NULL"
-        if single
-        else "reward_details_en TEXT, reward_details_id TEXT, languages_json TEXT NOT NULL, "
-             "restriction_type TEXT, restriction_en TEXT, restriction_id TEXT, "
-             "source TEXT NOT NULL, featured_beginner INTEGER NOT NULL, notes_en TEXT NOT NULL, notes_id TEXT NOT NULL"
-    )
-    d_cols = "summary TEXT NOT NULL" if single else "summary_en TEXT NOT NULL, summary_id TEXT NOT NULL"
-    v_country = "c.name AS country_name" if single else "c.name_en AS country_name_en, c.name_id AS country_name_id"
+    langs = _export_langs(programs, countries, dnt)
+    if single:
+        c_cols = "name TEXT NOT NULL"
+        p_loc_cols = (
+            "reward_details TEXT, languages_json TEXT NOT NULL, restriction_type TEXT, restriction TEXT, "
+            "source TEXT NOT NULL, featured_beginner INTEGER NOT NULL, notes TEXT NOT NULL"
+        )
+        d_cols = "summary TEXT NOT NULL"
+        v_country = "c.name AS country_name"
+    else:
+        c_cols = ", ".join(f"name_{code} TEXT NOT NULL" for code in langs)
+        p_loc_cols = (
+            ", ".join(f"reward_details_{code} TEXT" for code in langs)
+            + ", languages_json TEXT NOT NULL, restriction_type TEXT, "
+            + ", ".join(f"restriction_{code} TEXT" for code in langs)
+            + ", source TEXT NOT NULL, featured_beginner INTEGER NOT NULL, "
+            + ", ".join(f"notes_{code} TEXT NOT NULL" for code in langs)
+        )
+        d_cols = ", ".join(f"summary_{code} TEXT NOT NULL" for code in langs)
+        v_country = ", ".join(f"c.name_{code} AS country_name_{code}" for code in langs)
 
     conn = sqlite3.connect(str(out_path))
     cur = conn.cursor()
@@ -463,9 +509,13 @@ def export_sqlite(
         ("lang", cfg.lang),
         ("total_programs", str(len(programs))),
     ])
-    _insert_dicts(cur, "countries", [localize_country(c, cfg.lang, for_sqlite=True) for c in countries])
-    _insert_dicts(cur, "programs", [_program_flat_row(p, cmap, cfg.lang, for_sqlite=True) for p in programs])
-    _insert_dicts(cur, "do_not_test", [localize_dnt(d, cfg.lang, for_sqlite=True) for d in dnt])
+    _insert_dicts(
+        cur, "countries", [localize_country(c, cfg.lang, for_sqlite=True, langs=langs) for c in countries]
+    )
+    _insert_dicts(
+        cur, "programs", [_program_flat_row(p, cmap, cfg.lang, for_sqlite=True, langs=langs) for p in programs]
+    )
+    _insert_dicts(cur, "do_not_test", [localize_dnt(d, cfg.lang, for_sqlite=True, langs=langs) for d in dnt])
     conn.commit()
     conn.close()
     return out_path, f"{len(programs)} programs (SQLite + views, lang={cfg.lang})"

@@ -49,7 +49,7 @@ Open the [correction form](https://github.com/alfa-reza/vdp-atlas/issues/new?tem
 
 ```bash
 python3 scripts/validate.py data
-python3 scripts/i18n_sync.py --lang id --check
+python3 scripts/i18n_sync.py --lang all --check
 python3 scripts/validate_platforms.py data
 python3 scripts/build.py .
 ```

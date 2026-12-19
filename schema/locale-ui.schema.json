@@ -41,10 +41,12 @@
     "uiNode": {
       "oneOf": [
         {
-          "type": "string"
+          "type": "string",
+          "minLength": 1
         },
         {
           "type": "object",
+          "minProperties": 1,
           "additionalProperties": {
             "$ref": "#/definitions/uiNode"
           }
