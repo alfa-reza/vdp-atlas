@@ -1,6 +1,6 @@
 {
   "platform": "hackenproof",
-  "synced_at": "2026-12-17",
+  "synced_at": "2026-12-19",
   "programs": [
     {
       "id": "hp-1inch-aqua",
@@ -2131,6 +2131,25 @@
       "managed": true
     },
     {
+      "id": "hp-near-ai",
+      "platform": "hackenproof",
+      "name": "NEAR AI",
+      "program_url": "https://hackenproof.com/programs/near-ai",
+      "website": "http://near.org",
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 100,
+      "reward_max": 10000,
+      "reward_currency": "USD",
+      "safe_harbor": "unknown",
+      "scope_in_count": 6,
+      "scope_out_count": 0,
+      "submission_state": "paused",
+      "managed": true
+    },
+    {
       "id": "hp-near-foundation-web-low",
       "platform": "hackenproof",
       "name": "NEAR Foundation Web (Low)",
@@ -2393,7 +2412,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 2,
       "scope_out_count": 0,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": true
     },
     {
@@ -2488,7 +2507,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 2,
       "scope_out_count": 0,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": true
     },
     {
