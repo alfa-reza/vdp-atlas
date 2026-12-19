@@ -1,0 +1,105 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "LT"
+  },
+  "entries": {
+    "lt-auksciausia-pavara": {
+      "notes": "Perusahaan servis mobil di Kaunas, Lituania. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lt-autoaibe": {
+      "notes": "Domain perusahaan Lituania. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lt-barbora": {
+      "notes": "Toko bahan makanan daring Lituania Barbora; domain Lituania dan Latvia berbagi satu kontak keamanan. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lt-bite": {
+      "notes": "Program responsible disclosure Bite Group untuk Lithuania dan Latvia, dengan pencarian kerentanan dalam scope dan imbalan."
+    },
+    "lt-ignitis-grupe": {
+      "notes": "Halaman kontak Ignitis grupė meminta insiden keamanan informasi dilaporkan ke soc@ignitis.lt (PGP tersedia); tidak ada izin pengujian yang dinyatakan."
+    },
+    "lt-maxima": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk grup Maxima, mencakup maxima.lt dan maxima.ee melalui SOC grup; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lt-mes-darom": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Mes darom; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lt-nksc-cert-lt": {
+      "notes": "Terbuka untuk peneliti internasional. Kanal CVD nasional: laporkan kerentanan ke NKSC dan organisasi terdampak dalam 24 jam, pengungkapan publik hanya setelah 90 hari; lapor via formulir atau cert@nksc.lt (PGP); utamakan metode manual/pasif, berhenti begitu celah terkonfirmasi."
+    },
+    "lt-olybet": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lt-pasvalys": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lt-scoris": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "lt-seb-bankas": {
+      "notes": "Halaman pelaporan kerentanan SEB bankas menerima laporan melalui surel dengan kunci PGP opsional dan memungkinkan laporan anonim. Halaman tersebut menyatakan bahwa penemuan kerentanan tidak menjadi alasan untuk aktivitas melanggar hukum dan SEB tidak membayar imbalan finansial. Tidak ada pernyataan safe harbor; versi halaman dalam bahasa Lituania juga tersedia.",
+      "reward_details": "SEB tidak memberikan imbalan finansial untuk pelaporan kerentanan."
+    },
+    "lt-spectrocoin": {
+      "notes": "Pembayaran terpublikasi hingga USD 15.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini.",
+      "reward_details": "USD 200 to 15.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "lt-vilnius-cyber-grid": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa Hall of Fame terverifikasi; CSIRT kota untuk *.vilnius.lt, kotak surat dipantau terus-menerus; csirt@vilnius.lt; pengujian aktif hanya di dalam kompetisi berbayar resmi (lihat PAID); kanal temuan pasif"
+    },
+    "lt-vilnius-university-litnet": {
+      "notes": "tanpa pengakuan terjanji; kanal temuan pasif; hanya kontak abuse (cert@vu.lt via RIPE, verifikasi lemah); konfirmasi di halaman resmi vu.lt dulu"
+    }
+  },
+  "_hashes": {
+    "lt-auksciausia-pavara": {
+      "notes": "7d55d779"
+    },
+    "lt-autoaibe": {
+      "notes": "e48dcc4d"
+    },
+    "lt-barbora": {
+      "notes": "67d3803e"
+    },
+    "lt-bite": {
+      "notes": "a879d2d4"
+    },
+    "lt-ignitis-grupe": {
+      "notes": "16cc0029"
+    },
+    "lt-maxima": {
+      "notes": "77f1cd99"
+    },
+    "lt-mes-darom": {
+      "notes": "57b7be57"
+    },
+    "lt-nksc-cert-lt": {
+      "notes": "7088f310"
+    },
+    "lt-olybet": {
+      "notes": "976a4329"
+    },
+    "lt-pasvalys": {
+      "notes": "cde517ce"
+    },
+    "lt-scoris": {
+      "notes": "cde517ce"
+    },
+    "lt-seb-bankas": {
+      "notes": "3d2401b5",
+      "reward_details": "e3319b6c"
+    },
+    "lt-spectrocoin": {
+      "notes": "c5011b31",
+      "reward_details": "3c8b5061"
+    },
+    "lt-vilnius-cyber-grid": {
+      "notes": "c4851ee2"
+    },
+    "lt-vilnius-university-litnet": {
+      "notes": "77c9f8c1"
+    }
+  }
+}

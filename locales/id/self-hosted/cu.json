@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CU"
+  },
+  "entries": {
+    "cu-osri-cucert-oficina-de-seguridad-para-las-redes-informaticas": {
+      "notes": "Tim respons insiden komputer nasional Kuba (CuCERT) yang dioperasikan OSRI di bawah Kementerian Komunikasi. Situs osri.gob.cu tidak dapat dibaca dari sini (koneksi diblokir; domain tetap resolve), jadi detail berasal dari sumber sekunder resmi: MINDUS menyebut hotline 18810, 18810@osri.gob.cu dan www.osri.gob.cu, sementara media Kuba lain menyebut reportes@osri.gob.cu dan reporte@osri.gob.cu. Resolución 105/2021 dari Kementerian Komunikasi menetapkan CuCERT sebagai penerima laporan insiden. Tidak ada teks safe harbor yang bisa diverifikasi."
+    }
+  },
+  "_hashes": {
+    "cu-osri-cucert-oficina-de-seguridad-para-las-redes-informaticas": {
+      "notes": "d633f68f"
+    }
+  }
+}

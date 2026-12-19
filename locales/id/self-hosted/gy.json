@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "GY"
+  },
+  "entries": {
+    "gy-board-of-industrial-training-bit": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; info@bit.gov.gy; memproses nomor ID nasional; kehati-hatian ekstra, temuan pasif saja"
+    },
+    "gy-cirt-gy": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; portal pelaporan insiden nasional, kolom formulir perlu cek live"
+    }
+  },
+  "_hashes": {
+    "gy-board-of-industrial-training-bit": {
+      "notes": "1d54839f"
+    },
+    "gy-cirt-gy": {
+      "notes": "0b87c7ee"
+    }
+  }
+}

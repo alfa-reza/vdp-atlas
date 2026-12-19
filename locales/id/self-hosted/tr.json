@@ -1,0 +1,229 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "TR"
+  },
+  "entries": {
+    "tr-a101": {
+      "notes": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    },
+    "tr-ak-ansa": {
+      "notes": "Produsen semen (JV Heidelberg Materials / Sabancı). security.txt dan kunci PGP dipublikasikan. Konfirmasi 3 hari kerja, triase 7 hari, remediasi 7-30 hari berdasar CVSS, embargo 90 hari. Tanpa batas peserta."
+    },
+    "tr-ak-yatirim": {
+      "notes": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    },
+    "tr-ankara-film-festivali": {
+      "notes": "Kontak keamanan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    },
+    "tr-appcircle": {
+      "notes": "Tidak ada reward uang atau merchandise; temuan Critical dicantumkan di Hall of Fame."
+    },
+    "tr-bahcesehir-university": {
+      "notes": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    },
+    "tr-bildirim-io": {
+      "notes": "kredit thanks list; permukaan SSRF/isolasi tenant/API keys"
+    },
+    "tr-boyner": {
+      "notes": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    },
+    "tr-brandefense": {
+      "notes": "Scope sistem milik Brandefense; uji hanya dengan akun sendiri dan berhenti setelah terkonfirmasi."
+    },
+    "tr-btcturk": {
+      "notes": "BtcTurk menerbitkan halaman program imbalan; laporan disampaikan ke security@btcturk.com melalui security.txt-nya."
+    },
+    "tr-cagalogluhamami": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "tr-denizbank": {
+      "notes": "Bank Türkiye (grup Emirates NBD). Cakupan: aplikasi web/mobile, API, web/mobile Wina dan Moskwa, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Daftar di luar cakupan panjang. Tanpa SLA atau hadiah yang dipublikasikan. Tanpa batas peserta."
+    },
+    "tr-denktas": {
+      "notes": "security.txt memuat kontak pelaporan; tidak ditemukan undangan pengujian dalam evidence yang ditinjau, jadi tidak ada izin pengujian."
+    },
+    "tr-dream-games": {
+      "notes": "security.txt hanya memuat email kontak keamanan siber; tidak ada kebijakan, cakupan, atau pernyataan safe harbour."
+    },
+    "tr-elle": {
+      "notes": "Kontak keamanan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    },
+    "tr-emko-elektronik": {
+      "notes": "PSIRT elektronik industri. Cakupan: firmware/perangkat lunak produk yang didukung, aplikasi mobile, portal web, API, backend cloud, infrastruktur pembaruan/tanda tangan. Konfirmasi 3 hari kerja; triase/perbaikan berbasis risiko; pelaporan terharmonisasi untuk eksploitasi aktif. Tanpa batas peserta."
+    },
+    "tr-erdem-hastahanesi": {
+      "notes": "Kontak keamanan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    },
+    "tr-global-menkul-degerler": {
+      "notes": "Security.txt mengarah ke portal laporan disclosure dengan halaman acknowledgments; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    },
+    "tr-hopi": {
+      "notes": "security.txt mengundang bounty hunter meneruskan kerentanan yang ditemukan di sistem Hopi dan menyatakan laporan diberi imbalan sesuai kebijakan imbalannya; safe harbor tidak dinyatakan.",
+      "reward_details": "Laporan diberi imbalan sesuai kebijakan imbalan Hopi sendiri; nominal tidak dinyatakan di security.txt."
+    },
+    "tr-i-stanbul-b-y-k-ehir-belediyesi-i-bb": {
+      "notes": "Pemeriksaan IBB dan sejumlah pemda besar tidak menemukan VDP maupun security.txt resmi, hanya kebijakan keamanan informasi umum. Pelaporan pasif lewat USOM saja; jangan menguji."
+    },
+    "tr-ifade-ozgurlugu-dernegi": {
+      "notes": "security.txt hanya mencantumkan email kontak umum; tidak ada izin pengujian yang dinyatakan."
+    },
+    "tr-ihlas-haber-ajansi": {
+      "notes": "security.txt mencantumkan kontak sysadmin (juga serhat.umar@iha.com.tr); halaman security-policy yang ditautkan mengembalikan 404 dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "tr-marka-studio": {
+      "notes": "Kebijakan responsible disclosure meminta pelapor mengirim email tentang kerentanan yang disadari dan menyatakan tidak ada bug bounty berbayar; tidak ada izin pengujian yang dinyatakan."
+    },
+    "tr-milli-piyango-sisal-ans": {
+      "notes": "Operator lotre nasional. Konfirmasi 3 hari kerja. Tanpa daftar cakupan, SLA perbaikan, atau safe harbor tertulis. Hanya kanal pelaporan pasif."
+    },
+    "tr-ongsec": {
+      "notes": "Kebijakan pengungkapan keamanan perusahaan yang menawarkan pengakuan dan kredit CVE."
+    },
+    "tr-pistar-turkiye": {
+      "notes": "Kebijakan privasi dan keamanan mencantumkan info@pistar.com.tr untuk notifikasi keamanan; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    },
+    "tr-pona-teknoloji": {
+      "notes": "daftar pengakuan (2026 kosong) + surat terima kasih tertulis atas permintaan; konfirmasi scope via email dulu"
+    },
+    "tr-rumeli-universitesi": {
+      "notes": "Universitas Rumeli Istanbul; security.txt kedaluwarsa 2025-12-01. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    },
+    "tr-tekirdag-namik-kemal-university": {
+      "notes": "security.txt hanya mencantumkan kontak unit IT universitas; tidak ada izin pengujian yang dinyatakan."
+    },
+    "tr-tekno-borsa": {
+      "notes": "Marketplace elektronik B2B. Cakupan: teknoborsa.com dan subdomain, api/app mobile web, Android/iOS com.teknoborsa.app, admin (hanya akun sendiri). Respons pertama 24 jam, triase 7 hari, remediasi 7-90 hari berdasar CVSS, embargo 90+30 hari. Tidak ada batas peneliti asing. Belum ada aturan AI."
+    },
+    "tr-togg": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "tr-turkey": {
+      "notes": "trcert@usom.gov.tr; formulir https://www.usom.gov.tr/ihbar-bildir.html; fungsi USOM berada di bawah Siber Guvenlik Baskanligi; hanya temuan pasif; TESKI/SASKI adalah instans vendor Nextcloud."
+    },
+    "tr-turmob": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "tr-ufuk-universitesi": {
+      "notes": "Saluran laporan keamanan pasif universitas melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "tr-urly": {
+      "notes": "Platform manajemen tautan dengan kebijakan pengungkapan yang mengizinkan pengujian good faith dalam batas dan safe harbor eksplisit."
+    },
+    "tr-yerebatan-sarn-c-basilica-cistern": {
+      "notes": "kontak aset pemkot"
+    }
+  },
+  "_hashes": {
+    "tr-a101": {
+      "notes": "a78f5150"
+    },
+    "tr-ak-ansa": {
+      "notes": "1f19e9c8"
+    },
+    "tr-ak-yatirim": {
+      "notes": "a78f5150"
+    },
+    "tr-ankara-film-festivali": {
+      "notes": "f4169576"
+    },
+    "tr-appcircle": {
+      "notes": "4eabe0a3"
+    },
+    "tr-bahcesehir-university": {
+      "notes": "a78f5150"
+    },
+    "tr-bildirim-io": {
+      "notes": "72cc0b31"
+    },
+    "tr-boyner": {
+      "notes": "a78f5150"
+    },
+    "tr-brandefense": {
+      "notes": "305117e0"
+    },
+    "tr-btcturk": {
+      "notes": "af7c9af0"
+    },
+    "tr-cagalogluhamami": {
+      "notes": "976a4329"
+    },
+    "tr-denizbank": {
+      "notes": "d7f3fee2"
+    },
+    "tr-denktas": {
+      "notes": "a78f5150"
+    },
+    "tr-dream-games": {
+      "notes": "48687f48"
+    },
+    "tr-elle": {
+      "notes": "f4169576"
+    },
+    "tr-emko-elektronik": {
+      "notes": "a3107cd9"
+    },
+    "tr-erdem-hastahanesi": {
+      "notes": "f4169576"
+    },
+    "tr-global-menkul-degerler": {
+      "notes": "6038f52a"
+    },
+    "tr-hopi": {
+      "notes": "26f6ed9d",
+      "reward_details": "12526a9c"
+    },
+    "tr-i-stanbul-b-y-k-ehir-belediyesi-i-bb": {
+      "notes": "18b2add8"
+    },
+    "tr-ifade-ozgurlugu-dernegi": {
+      "notes": "63892836"
+    },
+    "tr-ihlas-haber-ajansi": {
+      "notes": "39b85c5b"
+    },
+    "tr-marka-studio": {
+      "notes": "4314a67b"
+    },
+    "tr-milli-piyango-sisal-ans": {
+      "notes": "fc1098a0"
+    },
+    "tr-ongsec": {
+      "notes": "c41fb7de"
+    },
+    "tr-pistar-turkiye": {
+      "notes": "764f7450"
+    },
+    "tr-pona-teknoloji": {
+      "notes": "b7f11629"
+    },
+    "tr-rumeli-universitesi": {
+      "notes": "6206845f"
+    },
+    "tr-tekirdag-namik-kemal-university": {
+      "notes": "b80217a3"
+    },
+    "tr-tekno-borsa": {
+      "notes": "5c0f2d52"
+    },
+    "tr-togg": {
+      "notes": "2c4da64f"
+    },
+    "tr-turkey": {
+      "notes": "fd6079cc"
+    },
+    "tr-turmob": {
+      "notes": "976a4329"
+    },
+    "tr-ufuk-universitesi": {
+      "notes": "7701a550"
+    },
+    "tr-urly": {
+      "notes": "7ab1f23e"
+    },
+    "tr-yerebatan-sarn-c-basilica-cistern": {
+      "notes": "37583621"
+    }
+  }
+}

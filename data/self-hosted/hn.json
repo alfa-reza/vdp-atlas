@@ -31,9 +31,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University CSIRT under the Technology Management Directorate. Incidents are reported from the institutional email; the report page (https://csirt.unah.edu.hn/reporte-de-incidente/) offers an alternative path for those without email access. Contact: csirt@unah.edu.hn, +504 2216-3043 ext. 100117. No VDP terms or safe harbor.",
-      "id": "CSIRT universitas di bawah Direktorat Manajemen Teknologi. Insiden dilaporkan dari email institusional; halaman laporan (https://csirt.unah.edu.hn/reporte-de-incidente/) menyediakan jalur alternatif bagi yang tidak punya akses email. Kontak: csirt@unah.edu.hn, +504 2216-3043 ext. 100117. Tidak ada ketentuan VDP atau safe harbor."
-    }
+    "notes": "University CSIRT under the Technology Management Directorate. Incidents are reported from the institutional email; the report page (https://csirt.unah.edu.hn/reporte-de-incidente/) offers an alternative path for those without email access. Contact: csirt@unah.edu.hn, +504 2216-3043 ext. 100117. No VDP terms or safe harbor."
   }
 ]

@@ -34,10 +34,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The official contact page lists the Aman Service (phone 8002626, aman@adpolice.gov.ae) for security and cybercrime reports. This is an incident-reporting channel, not an authorised vulnerability testing programme.",
-      "id": "Halaman kontak resmi mencantumkan Layanan Aman (telepon 8002626, aman@adpolice.gov.ae) untuk laporan keamanan dan kejahatan siber. Ini adalah saluran pelaporan insiden, bukan program pengujian kerentanan resmi."
-    }
+    "notes": "The official contact page lists the Aman Service (phone 8002626, aman@adpolice.gov.ae) for security and cybercrime reports. This is an incident-reporting channel, not an authorised vulnerability testing programme."
   },
   {
     "id": "ae-alabrish-technologies",
@@ -73,10 +70,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure program with public credit.",
-      "id": "Program pengungkapan bertanggung jawab dengan kredit publik."
-    }
+    "notes": "Responsible disclosure program with public credit."
   },
   {
     "id": "ae-careem",
@@ -110,15 +104,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Public disclosure requires prior written consent from Careem, and reported information must stay confidential for five years.",
-      "id": "Pengungkapan publik memerlukan persetujuan tertulis sebelumnya dari Careem, dan informasi yang dilaporkan harus tetap rahasia selama lima tahun."
+      "description": "Public disclosure requires prior written consent from Careem, and reported information must stay confidential for five years."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Careem runs a Vulnerability Disclosure Program at security.careem.com covering *.careem.com, *.careem-engineering.com, *.careem-internal.com and its Android and iOS apps. Reports are submitted through the report form on the site, and contributing researchers are acknowledged in a Hall of Fame. No reward or safe-harbor statement is published, and public disclosure needs Careem's prior written consent.",
-      "id": "Careem menjalankan Program Pengungkapan Kerentanan di security.careem.com yang mencakup *.careem.com, *.careem-engineering.com, *.careem-internal.com serta aplikasi Android dan iOS-nya. Laporan dikirim melalui formulir di situs tersebut, dan peneliti yang berkontribusi diakui di Hall of Fame. Tidak ada pernyataan hadiah atau safe harbor yang diterbitkan, dan pengungkapan publik memerlukan persetujuan tertulis sebelumnya dari Careem."
-    }
+    "notes": "Careem runs a Vulnerability Disclosure Program at security.careem.com covering *.careem.com, *.careem-engineering.com, *.careem-internal.com and its Android and iOS apps. Reports are submitted through the report form on the site, and contributing researchers are acknowledged in a Hall of Fame. No reward or safe-harbor statement is published, and public disclosure needs Careem's prior written consent."
   },
   {
     "id": "ae-cbuae-vdp",
@@ -155,10 +145,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The Central Bank of the UAE runs a Vulnerability Disclosure Programme covering *.centralbank.ae and *.cbuae.gov.ae. Reports go to information.security@cbuae.gov.ae or the online form on the VDP page, with receipt acknowledged within three business days. The linked policy PDF grants legal safe harbor for research that follows its rules; no reward or public recognition is offered.",
-      "id": "Bank Sentral UEA menjalankan Program Pengungkapan Kerentanan yang mencakup *.centralbank.ae dan *.cbuae.gov.ae. Laporan dikirim ke information.security@cbuae.gov.ae atau formulir daring di halaman VDP, dengan tanda terima dalam tiga hari kerja. PDF kebijakan yang tertaut memberikan perlindungan hukum (safe harbor) untuk riset yang mengikuti aturannya; tidak ada hadiah atau pengakuan publik."
-    }
+    "notes": "The Central Bank of the UAE runs a Vulnerability Disclosure Programme covering *.centralbank.ae and *.cbuae.gov.ae. Reports go to information.security@cbuae.gov.ae or the online form on the VDP page, with receipt acknowledged within three business days. The linked policy PDF grants legal safe harbor for research that follows its rules; no reward or public recognition is offered."
   },
   {
     "id": "ae-csc-national-vdp",
@@ -193,15 +180,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Only qualified and approved testers registered on the CSC VDP platform may test enrolled UAE entities; testing outside the policy is illegal under UAE cybercrime law. Rewards are non-monetary recognition.",
-      "id": "Hanya penguji yang memenuhi syarat dan disetujui serta terdaftar di platform VDP CSC yang boleh menguji entitas UEA yang terdaftar; pengujian di luar kebijakan ini ilegal menurut hukum kejahatan siber UEA. Imbalannya berupa pengakuan non-moneter."
+      "description": "Only qualified and approved testers registered on the CSC VDP platform may test enrolled UAE entities; testing outside the policy is illegal under UAE cybercrime law. Rewards are non-monetary recognition."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UAE national vulnerability disclosure framework (September 2025, v1.0) run by the Cyber Security Council. Testers register and are approved on the CSC VDP platform (bugbounty.ae), then test enrolled UAE entities under strict ethical-testing rules; disclosure is solely at the discretion of the CSC and the impacted entity. Recognition is non-monetary.",
-      "id": "Kerangka pengungkapan kerentanan nasional UEA (September 2025, v1.0) yang dijalankan Cyber Security Council. Penguji mendaftar dan disetujui di platform VDP CSC (bugbounty.ae), lalu menguji entitas UEA yang terdaftar dengan aturan pengujian etis yang ketat; pengungkapan sepenuhnya atas kebijakan CSC dan entitas terdampak. Pengakuannya non-moneter."
-    }
+    "notes": "UAE national vulnerability disclosure framework (September 2025, v1.0) run by the Cyber Security Council. Testers register and are approved on the CSC VDP platform (bugbounty.ae), then test enrolled UAE entities under strict ethical-testing rules; disclosure is solely at the discretion of the CSC and the impacted entity. Recognition is non-monetary."
   },
   {
     "id": "ae-dabs-security",
@@ -236,15 +219,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Vulnerability scans and penetration tests require prior written permission.",
-      "id": "Pemindaian kerentanan dan uji penetrasi memerlukan izin tertulis terlebih dahulu."
+      "description": "Vulnerability scans and penetration tests require prior written permission."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact in Ajman, United Arab Emirates. This is not permission to test; scans and penetration tests need prior written permission.",
-      "id": "Kontak pelaporan di Ajman, Uni Emirat Arab. Ini bukan izin pengujian; pemindaian dan uji penetrasi memerlukan izin tertulis terlebih dahulu."
-    }
+    "notes": "Reporting contact in Ajman, United Arab Emirates. This is not permission to test; scans and penetration tests need prior written permission."
   },
   {
     "id": "ae-dubai-desc-incident-reporting",
@@ -280,10 +259,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Dubai government incident-reporting page. Cybercrimes are reported to the Dubai Police eCrime portal at ecrimehub.gov.ae; no vulnerability testing scope or safe harbour is published. The portal itself could not be opened by this checker.",
-      "id": "Halaman pelaporan insiden Pemerintah Dubai. Kejahatan siber dilaporkan ke portal eCrime Kepolisian Dubai di ecrimehub.gov.ae; tidak ada cakupan pengujian kerentanan atau safe harbour. Portal itu sendiri tidak dapat dibuka oleh pemeriksa ini."
-    }
+    "notes": "Dubai government incident-reporting page. Cybercrimes are reported to the Dubai Police eCrime portal at ecrimehub.gov.ae; no vulnerability testing scope or safe harbour is published. The portal itself could not be opened by this checker."
   },
   {
     "id": "ae-emirates-nbd-vdp",
@@ -318,15 +294,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Security researchers are prohibited from publicly disclosing vulnerabilities without the prior written consent of the Emirates NBD Security team.",
-      "id": "Peneliti keamanan dilarang mengungkapkan kerentanan secara publik tanpa persetujuan tertulis sebelumnya dari tim Keamanan Emirates NBD."
+      "description": "Security researchers are prohibited from publicly disclosing vulnerabilities without the prior written consent of the Emirates NBD Security team."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Emirates NBD Group publishes a security disclosure policy for *.emiratesnbd.com, *.emiratetesislamic.com and other domains it manages, with reports sent to vdp@emiratesnbd.com; a security.txt with a PGP key is also published. The bank states that it does not currently offer a paid bug bounty, and public disclosure requires prior written consent. Policy-compliant research is described as authorized.",
-      "id": "Emirates NBD Group menerbitkan kebijakan pengungkapan keamanan untuk *.emiratesnbd.com, *.emiratetesislamic.com, dan domain lain yang dikelolanya, dengan laporan dikirim ke vdp@emiratesnbd.com; security.txt dengan kunci PGP juga tersedia. Bank menyatakan belum menawarkan bug bounty berbayar, dan pengungkapan publik memerlukan persetujuan tertulis sebelumnya. Riset yang sesuai kebijakan dinyatakan sebagai terotorisasi."
-    }
+    "notes": "Emirates NBD Group publishes a security disclosure policy for *.emiratesnbd.com, *.emiratetesislamic.com and other domains it manages, with reports sent to vdp@emiratesnbd.com; a security.txt with a PGP key is also published. The bank states that it does not currently offer a paid bug bounty, and public disclosure requires prior written consent. Policy-compliant research is described as authorized."
   },
   {
     "id": "ae-etisalat",
@@ -364,10 +336,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "e& (Etisalat UAE) publishes an RFC 9116 security.txt on eand.ae that points researchers to a coordinated vulnerability disclosure program on the UAE national bug bounty platform (app.bugbounty.ae) and to info@bugbounty.ae. The program page is a JavaScript-only application that could not be read, so its scope, reward and safe-harbor terms are not confirmed here.",
-      "id": "e& (Etisalat UAE) menerbitkan security.txt RFC 9116 di eand.ae yang mengarahkan peneliti ke program pengungkapan kerentanan terkoordinasi di platform bug bounty nasional UEA (app.bugbounty.ae) dan ke info@bugbounty.ae. Halaman program tersebut adalah aplikasi berbasis JavaScript yang tidak dapat dibaca, sehingga cakupan, hadiah, dan ketentuan safe harbor-nya belum terkonfirmasi di sini."
-    }
+    "notes": "e& (Etisalat UAE) publishes an RFC 9116 security.txt on eand.ae that points researchers to a coordinated vulnerability disclosure program on the UAE national bug bounty platform (app.bugbounty.ae) and to info@bugbounty.ae. The program page is a JavaScript-only application that could not be read, so its scope, reward and safe-harbor terms are not confirmed here."
   },
   {
     "id": "ae-gcgra-securitytxt",
@@ -403,10 +372,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The UAE General Commercial Gaming Regulatory Authority publishes a security.txt on one of its application hosts naming security@gcgra.gov.ae and a PGP key at gcgra.gov.ae. The listed policy is only the authority's privacy policy. No safe harbor, recognition or reward is stated.",
-      "id": "Otoritas Regulasi Perjudian Komersial Umum UEA menerbitkan security.txt di salah satu host aplikasinya yang mencantumkan security@gcgra.gov.ae dan kunci PGP di gcgra.gov.ae. Kebijakan yang dicantumkan hanyalah kebijakan privasi otoritas tersebut. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan."
-    }
+    "notes": "The UAE General Commercial Gaming Regulatory Authority publishes a security.txt on one of its application hosts naming security@gcgra.gov.ae and a PGP key at gcgra.gov.ae. The listed policy is only the authority's privacy policy. No safe harbor, recognition or reward is stated."
   },
   {
     "id": "ae-kerah",
@@ -441,15 +407,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Active testing needs Kerah's prior written authorisation; publishing a finding needs a separate written agreement.",
-      "id": "Pengujian aktif memerlukan otorisasi tertulis Kerah sebelumnya; publikasi temuan memerlukan perjanjian tertulis terpisah."
+      "description": "Active testing needs Kerah's prior written authorisation; publishing a finding needs a separate written agreement."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UAE software engineering firm. Its acceptable use policy welcomes private good-faith vulnerability reports by email but states reporting does not authorise testing. No testing authorization is granted; obtain prior written authorisation first.",
-      "id": "Perusahaan rekayasa perangkat lunak UEA. Kebijakan penggunaan wajarnya menerima laporan kerentanan privat beritikad baik lewat email, tetapi menyatakan pelaporan tidak mengizinkan pengujian. Tidak ada izin pengujian; minta otorisasi tertulis terlebih dahulu."
-    }
+    "notes": "UAE software engineering firm. Its acceptable use policy welcomes private good-faith vulnerability reports by email but states reporting does not authorise testing. No testing authorization is granted; obtain prior written authorisation first."
   },
   {
     "id": "ae-majid-al-futtaim",
@@ -483,10 +445,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Majid Al Futtaim, the Dubai-based retail and leisure group, runs a responsible disclosure policy and offers a bounty.",
-      "id": "Majid Al Futtaim, grup ritel dan gaya hidup asal Dubai, menjalankan kebijakan pengungkapan yang bertanggung jawab dan menawarkan bounty."
-    }
+    "notes": "Majid Al Futtaim, the Dubai-based retail and leisure group, runs a responsible disclosure policy and offers a bounty."
   },
   {
     "id": "ae-mowazaf",
@@ -520,10 +479,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public credit after fix (on request); own test companies only",
-      "id": "kredit publik setelah perbaikan (atas permintaan); perusahaan uji sendiri saja"
-    }
+    "notes": "public credit after fix (on request); own test companies only"
   },
   {
     "id": "ae-namlcft-securitytxt",
@@ -560,10 +516,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The security.txt of the UAE National Anti-Money Laundering and Counter-Terrorism Financing Committee's secretariat points to INFO@AMLCTF.GOV.AE and lists the site's privacy policy as its policy. It states no safe harbor, recognition or reward.",
-      "id": "security.txt milik sekretariat Komite Nasional Anti-Pencucian Uang dan Pendanaan Terorisme UEA mengarah ke INFO@AMLCTF.GOV.AE dan mencantumkan kebijakan privasi situs sebagai kebijakannya. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan."
-    }
+    "notes": "The security.txt of the UAE National Anti-Money Laundering and Counter-Terrorism Financing Committee's secretariat points to INFO@AMLCTF.GOV.AE and lists the site's privacy policy as its policy. It states no safe harbor, recognition or reward."
   },
   {
     "id": "ae-noon",
@@ -591,24 +544,17 @@
       "hall_of_fame"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "Reproducible bugs rated high severity or above are eligible for rewards; medium and lower severity are assessed case by case. Amounts are not published.",
-      "id": "Bug yang dapat direproduksi dengan tingkat keparahan tinggi atau lebih memenuhi syarat untuk hadiah; tingkat sedang dan lebih rendah dinilai kasus per kasus. Jumlahnya tidak diterbitkan."
-    },
+    "reward_details": "Reproducible bugs rated high severity or above are eligible for rewards; medium and lower severity are assessed case by case. Amounts are not published.",
     "languages": [
       "EN"
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Findings must stay confidential until noon has had time to resolve them, and public acknowledgment happens only with the researcher's permission.",
-      "id": "Temuan harus tetap rahasia sampai noon memiliki waktu untuk menyelesaikannya, dan pengakuan publik hanya dilakukan dengan izin peneliti."
+      "description": "Findings must stay confidential until noon has had time to resolve them, and public acknowledgment happens only with the researcher's permission."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "noon runs a Responsible Disclosure Policy for *.noon.com and *.sivvi.com, excluding third-party subdomains. Reports go to appsec@noon.com; high-severity reproducible bugs are eligible for rewards, valid critical or high reports may get a private HackerOne invitation, and researchers can be listed in the public Hall of Fame. The policy says noon may take legal recourse for unlawful exploitation and publishes no safe-harbor statement.",
-      "id": "noon menjalankan Kebijakan Pengungkapan yang Bertanggung Jawab untuk *.noon.com dan *.sivvi.com, tidak termasuk subdomain pihak ketiga. Laporan dikirim ke appsec@noon.com; bug dengan keparahan tinggi yang dapat direproduksi memenuhi syarat mendapat hadiah, laporan kritis atau tinggi yang valid dapat memperoleh undangan HackerOne privat, dan peneliti dapat dicantumkan di Hall of Fame publik. Kebijakan menyatakan noon dapat menempuh jalur hukum atas eksploitasi yang melanggar hukum dan tidak menerbitkan pernyataan safe harbor."
-    }
+    "notes": "noon runs a Responsible Disclosure Policy for *.noon.com and *.sivvi.com, excluding third-party subdomains. Reports go to appsec@noon.com; high-severity reproducible bugs are eligible for rewards, valid critical or high reports may get a private HackerOne invitation, and researchers can be listed in the public Hall of Fame. The policy says noon may take legal recourse for unlawful exploitation and publishes no safe-harbor statement."
   },
   {
     "id": "ae-novalink",
@@ -644,10 +590,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public HoF + LinkedIn recommendation letters + CVE coordination; paid bounty planned Q1 2027 (enter before it gets crowded)",
-      "id": "HoF publik + surat rekomendasi LinkedIn + koordinasi CVE; bounty berbayar direncanakan Q1 2027"
-    }
+    "notes": "public HoF + LinkedIn recommendation letters + CVE coordination; paid bounty planned Q1 2027 (enter before it gets crowded)"
   },
   {
     "id": "ae-pwned-labs",
@@ -682,10 +625,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Pwned Labs is a cloud security training platform with a disclosure policy, safe harbor, and credit for findings; no paid bounty.",
-      "id": "Pwned Labs adalah platform pelatihan keamanan cloud dengan kebijakan pengungkapan, safe harbor, dan kredit temuan; tanpa bounty berbayar."
-    }
+    "notes": "Pwned Labs is a cloud security training platform with a disclosure policy, safe harbor, and credit for findings; no paid bounty."
   },
   {
     "id": "ae-tdra-aecert-incident",
@@ -719,15 +659,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "The cyber incident response service is for government entities only and requires a UAE Pass login.",
-      "id": "Layanan respons insiden siber ini hanya untuk entitas pemerintah dan memerlukan login UAE Pass."
+      "description": "The cyber incident response service is for government entities only and requires a UAE Pass login."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "aeCERT is the UAE national computer emergency response team, run by TDRA, and offers incident remediation, IoC analysis and takedown support for fraudulent or malicious websites. Incidents are reported through TDRA's digital portal with UAE Pass, or by calling 800 12. The online service is aimed at government entities, and no vulnerability disclosure policy, safe harbor or reward is published on the pages read.",
-      "id": "aeCERT adalah tim tanggap darurat komputer nasional UEA yang dijalankan TDRA dan menawarkan remediasi insiden, analisis IoC, serta bantuan penurunan situs web penipuan atau berbahaya. Insiden dilaporkan melalui portal digital TDRA dengan UAE Pass, atau dengan menelepon 800 12. Layanan daring ini ditujukan untuk entitas pemerintah, dan tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah yang dipublikasikan di halaman yang dibaca."
-    }
+    "notes": "aeCERT is the UAE national computer emergency response team, run by TDRA, and offers incident remediation, IoC analysis and takedown support for fraudulent or malicious websites. Incidents are reported through TDRA's digital portal with UAE Pass, or by calling 800 12. The online service is aimed at government entities, and no vulnerability disclosure policy, safe harbor or reward is published on the pages read."
   },
   {
     "id": "ae-wio-bank-vdp",
@@ -760,15 +696,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "No public disclosure until a fix has been made available and communicated to affected customers.",
-      "id": "Tidak ada pengungkapan publik sampai perbaikan tersedia dan dikomunikasikan kepada pelanggan yang terdampak."
+      "description": "No public disclosure until a fix has been made available and communicated to affected customers."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Wio Bank PJSC, a digital bank headquartered in Abu Dhabi, publishes a VDP covering *.wio.io and its official mobile apps. Reports go to RVD@wio.io or the embedded HackerOne form; the bank states no reward and promises not to pursue legal action for policy-compliant research. Public disclosure should wait until a fix has been communicated to affected customers.",
-      "id": "Wio Bank PJSC, bank digital yang berkantor pusat di Abu Dhabi, menerbitkan VDP yang mencakup *.wio.io dan aplikasi selulernya yang resmi. Laporan dikirim ke RVD@wio.io atau formulir HackerOne yang tertanam; bank menyatakan tidak ada hadiah dan berjanji tidak menempuh tindakan hukum untuk riset yang sesuai kebijakan. Pengungkapan publik sebaiknya ditunggu hingga perbaikan dikomunikasikan kepada pelanggan yang terdampak."
-    }
+    "notes": "Wio Bank PJSC, a digital bank headquartered in Abu Dhabi, publishes a VDP covering *.wio.io and its official mobile apps. Reports go to RVD@wio.io or the embedded HackerOne form; the bank states no reward and promises not to pursue legal action for policy-compliant research. Public disclosure should wait until a fix has been communicated to affected customers."
   },
   {
     "id": "ae-zand-bank-vdp",
@@ -802,14 +734,10 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "No public disclosure without explicit written authorization from ZAND Bank and an agreed coordinated disclosure timeline.",
-      "id": "Tidak ada pengungkapan publik tanpa otorisasi tertulis eksplisit dari ZAND Bank dan jadwal pengungkapan terkoordinasi yang disepakati."
+      "description": "No public disclosure without explicit written authorization from ZAND Bank and an agreed coordinated disclosure timeline."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Zand Bank PJSC, a UAE digital bank, publishes a vulnerability disclosure policy for *.zand.ae websites, portals, APIs and mobile apps, with reports sent to security@zand.ae. The policy has a dedicated Safe Harbor section and states that no paid bug bounty is currently operated, though contributors are acknowledged by email. Public disclosure requires written authorization from the bank.",
-      "id": "Zand Bank PJSC, bank digital dari UEA, menerbitkan kebijakan pengungkapan kerentanan untuk situs web *.zand.ae, portal, API, dan aplikasi seluler, dengan laporan dikirim ke security@zand.ae. Kebijakan ini memiliki bagian Safe Harbor khusus dan menyatakan belum ada bug bounty berbayar, meski kontributor diakui melalui email. Pengungkapan publik memerlukan otorisasi tertulis dari bank."
-    }
+    "notes": "Zand Bank PJSC, a UAE digital bank, publishes a vulnerability disclosure policy for *.zand.ae websites, portals, APIs and mobile apps, with reports sent to security@zand.ae. The policy has a dedicated Safe Harbor section and states that no paid bug bounty is currently operated, though contributors are acknowledged by email. Public disclosure requires written authorization from the bank."
   }
 ]

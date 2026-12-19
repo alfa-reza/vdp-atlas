@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the DX Promotion Division of Atsugi City; contact by phone, fax or the mail form.",
-      "id": "PoC di Divisi Promosi DX Pemerintah Kota Atsugi; kontak melalui telepon, faks, atau formulir email."
-    }
+    "notes": "PoC in the DX Promotion Division of Atsugi City; contact by phone, fax or the mail form."
   },
   {
     "id": "jp-ayase-city-poc",
@@ -70,10 +67,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC run by the Ayase City CSIRT; contact by email, fax or phone on weekdays.",
-      "id": "PoC yang dijalankan oleh CSIRT Pemerintah Kota Ayase; kontak melalui email, faks, atau telepon pada hari kerja."
-    }
+    "notes": "PoC run by the Ayase City CSIRT; contact by email, fax or phone on weekdays."
   },
   {
     "id": "jp-choshi-city-poc",
@@ -109,10 +103,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the Information Policy Office of Choshi City; reports by email, online form or phone, with an emergency number outside office hours.",
-      "id": "PoC di Kantor Kebijakan Informasi Pemerintah Kota Choshi; laporan melalui email, formulir online, atau telepon, dengan nomor darurat di luar jam kerja."
-    }
+    "notes": "PoC in the Information Policy Office of Choshi City; reports by email, online form or phone, with an emergency number outside office hours."
   },
   {
     "id": "jp-fujimi-city-poc",
@@ -147,10 +138,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the ICT Promotion Division of Fujimi City; contact by phone or the page mail form on weekdays.",
-      "id": "PoC di Divisi Promosi TIK Pemerintah Kota Fujimi; kontak melalui telepon atau formulir email halaman pada hari kerja."
-    }
+    "notes": "PoC in the ICT Promotion Division of Fujimi City; contact by phone or the page mail form on weekdays."
   },
   {
     "id": "jp-fukagawa-city-poc",
@@ -184,10 +172,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the Digital Promotion Section of Fukagawa City; reports by phone or fax on weekdays.",
-      "id": "PoC di Bagian Promosi Digital Pemerintah Kota Fukagawa; laporan melalui telepon atau faks pada hari kerja."
-    }
+    "notes": "PoC in the Digital Promotion Section of Fukagawa City; reports by phone or fax on weekdays."
   },
   {
     "id": "jp-funabashi-city-poc",
@@ -223,10 +208,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC for information security incidents on Funabashi City systems; reports by email, web form or phone during business hours.",
-      "id": "PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Funabashi; laporan melalui email, formulir web, atau telepon pada jam kerja."
-    }
+    "notes": "PoC for information security incidents on Funabashi City systems; reports by email, web form or phone during business hours."
   },
   {
     "id": "jp-g123",
@@ -264,10 +246,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting email at the operator domain ctw.inc. Reporting channel only; no testing authorization is stated.",
-      "id": "Email pelaporan security.txt di domain operator ctw.inc. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting email at the operator domain ctw.inc. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "jp-gmo-internet-group",
@@ -304,10 +283,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt points to a vulnerability contact form and states Disclosure: None. Reporting channel only; no testing authorization is stated.",
-      "id": "Security.txt mengarah ke formulir kontak kerentanan dan menyatakan Disclosure: None. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt points to a vulnerability contact form and states Disclosure: None. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "jp-gmo-pepabo",
@@ -338,10 +314,7 @@
       "unknown"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No reward system is currently in place.",
-      "id": "Saat ini tidak ada sistem imbalan."
-    },
+    "reward_details": "No reward system is currently in place.",
     "languages": [
       "JA",
       "EN"
@@ -349,10 +322,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Japanese hosting provider behind the Lolipop rental server service. Its vulnerability reporting window accepts reports by email with PGP available, prohibits DoS verification and access to other accounts, and states no reward system is currently in place.",
-      "id": "Penyedia hosting Jepang di balik layanan server sewa Lolipop. Jendela pelaporan kerentanannya menerima laporan lewat email dengan PGP tersedia, melarang verifikasi DoS dan akses ke akun lain, serta menyatakan saat ini tidak ada sistem imbalan."
-    }
+    "notes": "Japanese hosting provider behind the Lolipop rental server service. Its vulnerability reporting window accepts reports by email with PGP available, prohibits DoS verification and access to other accounts, and states no reward system is currently in place."
   },
   {
     "id": "jp-hachinohe-city-poc",
@@ -387,10 +357,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC for information security incidents on Hachinohe City systems; contact by phone, fax or the inquiry form on weekdays.",
-      "id": "PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Hachinohe; kontak melalui telepon, faks, atau formulir pertanyaan pada hari kerja."
-    }
+    "notes": "PoC for information security incidents on Hachinohe City systems; contact by phone, fax or the inquiry form on weekdays."
   },
   {
     "id": "jp-hakusan-city-poc",
@@ -425,10 +392,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC for incident information on Hakusan City systems; contact by phone or the city inquiry form on weekdays.",
-      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Hakusan; kontak melalui telepon atau formulir pertanyaan kota pada hari kerja."
-    }
+    "notes": "PoC for incident information on Hakusan City systems; contact by phone or the city inquiry form on weekdays."
   },
   {
     "id": "jp-higashihiroshima-city-poc",
@@ -463,10 +427,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC run by the Higashihiroshima City CSIRT for incidents on city systems; contact by phone or email on weekdays, with an emergency line outside office hours.",
-      "id": "PoC yang dijalankan oleh CSIRT Pemerintah Kota Higashihiroshima untuk insiden pada sistem kota; kontak melalui telepon atau email pada hari kerja, dengan saluran darurat di luar jam kerja."
-    }
+    "notes": "PoC run by the Higashihiroshima City CSIRT for incidents on city systems; contact by phone or email on weekdays, with an emergency line outside office hours."
   },
   {
     "id": "jp-hiratsuka-city-poc",
@@ -501,10 +462,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC for incident information on Hiratsuka City systems; reports by email, fax or phone on weekdays.",
-      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Hiratsuka; laporan melalui email, faks, atau telepon pada hari kerja."
-    }
+    "notes": "PoC for incident information on Hiratsuka City systems; reports by email, fax or phone on weekdays."
   },
   {
     "id": "jp-hiroshima-kouiki-rengo",
@@ -538,10 +496,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "wide-area municipal union; passive findings only",
-      "id": "union municipal wilayah luas; temuan pasif saja"
-    }
+    "notes": "wide-area municipal union; passive findings only"
   },
   {
     "id": "jp-hulu",
@@ -576,10 +531,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting email at HJ Holdings, the operator of Hulu in Japan. Reporting channel only; no testing authorization is stated.",
-      "id": "Email pelaporan security.txt di HJ Holdings, operator Hulu di Jepang. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting email at HJ Holdings, the operator of Hulu in Japan. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "jp-ichinoseki-city-poc",
@@ -614,10 +566,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC inside the Ichinoseki City CSIRT; reports accepted by phone, fax or the city form.",
-      "id": "PoC di dalam CSIRT Pemerintah Kota Ichinoseki; laporan diterima melalui telepon, faks, atau formulir kota."
-    }
+    "notes": "PoC inside the Ichinoseki City CSIRT; reports accepted by phone, fax or the city form."
   },
   {
     "id": "jp-japan-ipa-jpcert-cc-early-warning-partnership",
@@ -650,15 +599,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "scope limited to products/software widely used in Japan and Japanese-language/.jp web apps",
-      "id": "scope terbatas pada produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp"
+      "description": "scope limited to products/software widely used in Japan and Japanese-language/.jp web apps"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Scope is limited to products/software widely used in Japan and web apps mainly accessed from Japan (Japanese-language, .jp domains); formal national CVD coordination (IPA receives reports, JPCERT/CC coordinates with developers, ISO/IEC 29147-aligned); discoverer credit in countermeasure documents/JVN; reporting form in Japanese; no written safe harbor",
-      "id": "⚠️ Scope terbatas; hanya produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp; formulir dalam bahasa Jepang, tanpa safe harbor; kredit penemu dalam dokumen countermeasure/advisory (JVN)"
-    }
+    "notes": "⚠️ Scope is limited to products/software widely used in Japan and web apps mainly accessed from Japan (Japanese-language, .jp domains); formal national CVD coordination (IPA receives reports, JPCERT/CC coordinates with developers, ISO/IEC 29147-aligned); discoverer credit in countermeasure documents/JVN; reporting form in Japanese; no written safe harbor"
   },
   {
     "id": "jp-jpcert-cc-vulnerability-coordination",
@@ -692,10 +637,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Japan's computer emergency response team coordination center. Vulnerability reports are accepted by email at vuls@jpcert.or.jp (PGP recommended); JPCERT/CC coordinates with vendors and publishes advisories on JVN. The policy states an initial response within 5 business days and closes unresolved reports 120 days after initial developer contact.",
-      "id": "Pusat koordinasi tim tanggap darurat komputer Jepang. Laporan kerentanan diterima melalui email di vuls@jpcert.or.jp (PGP disarankan); JPCERT/CC berkoordinasi dengan vendor dan menerbitkan saran di JVN. Kebijakan ini menjanjikan respons awal dalam 5 hari kerja dan menutup laporan yang tak terselesaikan 120 hari setelah kontak pertama dengan pengembang."
-    },
+    "notes": "Japan's computer emergency response team coordination center. Vulnerability reports are accepted by email at vuls@jpcert.or.jp (PGP recommended); JPCERT/CC coordinates with vendors and publishes advisories on JVN. The policy states an initial response within 5 business days and closes unresolved reports 120 days after initial developer contact.",
     "program_type": "passive"
   },
   {
@@ -730,10 +672,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "invites public reports with a report format",
-      "id": "mengundang laporan publik dengan format laporan"
-    }
+    "notes": "invites public reports with a report format"
   },
   {
     "id": "jp-kagoshima-city-csirt",
@@ -767,10 +706,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC channel; passive findings only",
-      "id": "kanal PoC; temuan pasif saja"
-    }
+    "notes": "PoC channel; passive findings only"
   },
   {
     "id": "jp-kagoshima-prefecture-csirt",
@@ -804,10 +740,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "policy revised May 2026 + after-hours emergency number",
-      "id": "kebijakan direvisi Mei 2026 + nomor darurat luar jam kerja"
-    }
+    "notes": "policy revised May 2026 + after-hours emergency number"
   },
   {
     "id": "jp-kakogawa-city-poc",
@@ -842,10 +775,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC for incident information on Kakogawa City systems; reports through the city web form, phone or fax on weekdays.",
-      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Kakogawa; laporan melalui formulir web kota, telepon, atau faks pada hari kerja."
-    }
+    "notes": "PoC for incident information on Kakogawa City systems; reports through the city web form, phone or fax on weekdays."
   },
   {
     "id": "jp-kasaoka-city-poc",
@@ -880,10 +810,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Information security contact point of Kasaoka City; reports by email or phone on weekdays.",
-      "id": "Titik kontak keamanan informasi Pemerintah Kota Kasaoka; laporan melalui email atau telepon pada hari kerja."
-    }
+    "notes": "Information security contact point of Kasaoka City; reports by email or phone on weekdays."
   },
   {
     "id": "jp-kashiwa-city",
@@ -917,10 +844,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security policy + official PoC link; PoC detail page unverified (429)",
-      "id": "kebijakan keamanan + tautan PoC resmi; halaman detail PoC belum terverifikasi (429)"
-    }
+    "notes": "security policy + official PoC link; PoC detail page unverified (429)"
   },
   {
     "id": "jp-keio-csirt",
@@ -953,10 +877,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Keio CSIRT is the incident response team for Keio University's information systems and networks. It asks anyone who finds a security incident affecting Keio services or data to report it to csirt@info.keio.ac.jp; an on-campus report form also exists but requires keio.jp authentication.",
-      "id": "Keio CSIRT adalah tim tanggap insiden untuk sistem informasi dan jaringan Universitas Keio. Tim meminta siapa pun yang menemukan insiden keamanan pada layanan atau data Keio untuk melapor ke csirt@info.keio.ac.jp; tersedia pula formulir laporan internal yang memerlukan autentikasi keio.jp."
-    },
+    "notes": "Keio CSIRT is the incident response team for Keio University's information systems and networks. It asks anyone who finds a security incident affecting Keio services or data to report it to csirt@info.keio.ac.jp; an on-campus report form also exists but requires keio.jp authentication.",
     "program_type": "passive"
   },
   {
@@ -992,10 +913,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC for incident information on Kitami City systems; contact by phone or the web form on weekdays.",
-      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Kitami; kontak melalui telepon atau formulir web pada hari kerja."
-    }
+    "notes": "PoC for incident information on Kitami City systems; contact by phone or the web form on weekdays."
   },
   {
     "id": "jp-kofu-city-poc",
@@ -1030,10 +948,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC for incident information on Kofu City systems; reports through the contact form, phone or fax on weekdays.",
-      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Kofu; laporan melalui formulir kontak, telepon, atau faks pada hari kerja."
-    }
+    "notes": "PoC for incident information on Kofu City systems; reports through the contact form, phone or fax on weekdays."
   },
   {
     "id": "jp-kuruma-news",
@@ -1069,10 +984,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Japanese automotive news site. Its security.txt routes reports to the operator contact form at mediavague.co.jp and lists Japanese and English; the file shows an expiry of 2026-06-30. No policy inviting testing was found and no testing authorization is granted.",
-      "id": "Situs berita otomotif Jepang. security.txt-nya mengarahkan laporan ke formulir kontak operator di mediavague.co.jp dan mencantumkan bahasa Jepang dan Inggris; berkas itu menunjukkan kedaluwarsa 2026-06-30. Tidak ditemukan kebijakan yang mengundang pengujian dan tidak ada izin pengujian."
-    }
+    "notes": "Japanese automotive news site. Its security.txt routes reports to the operator contact form at mediavague.co.jp and lists Japanese and English; the file shows an expiry of 2026-06-30. No policy inviting testing was found and no testing authorization is granted."
   },
   {
     "id": "jp-kyoto-university-iimc-security-txt",
@@ -1108,10 +1020,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Kyoto University's Information Environment Organization publishes a security.txt (Expires 2027-03-31, Preferred-Languages ja, en) whose Contact is an inquiry form for information security matters. The security pages are operated by the Institute for Information Management and Communication (IIMC). No safe harbor or reward statement is published.",
-      "id": "Organisasi Lingkungan Informasi Universitas Kyoto menerbitkan security.txt (kedaluwarsa 2027-03-31, bahasa pilihan ja, en) yang Contact-nya berupa formulir pertanyaan untuk urusan keamanan informasi. Halaman keamanan dikelola Institut Manajemen dan Komunikasi Informasi (IIMC). Tidak ada pernyataan perlindungan hukum atau hadiah."
-    },
+    "notes": "Kyoto University's Information Environment Organization publishes a security.txt (Expires 2027-03-31, Preferred-Languages ja, en) whose Contact is an inquiry form for information security matters. The security pages are operated by the Institute for Information Management and Communication (IIMC). No safe harbor or reward statement is published.",
     "program_type": "passive"
   },
   {
@@ -1140,10 +1049,7 @@
       "unknown"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "Rewards are discretionary and are considered only for new, high-impact findings.",
-      "id": "Imbalan bersifat diskresioner dan hanya dipertimbangkan untuk temuan baru berdampak tinggi."
-    },
+    "reward_details": "Rewards are discretionary and are considered only for new, high-impact findings.",
     "languages": [
       "EN",
       "JA"
@@ -1151,10 +1057,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Japanese shoe and fashion retailer operated by Jade Group. Only a security.txt contact is published, noting discretionary rewards for high-impact findings. No policy inviting testing was found and no testing authorization is granted.",
-      "id": "Peritel sepatu dan fesyen Jepang yang dioperasikan Jade Group. Hanya kontak security.txt yang diterbitkan, dengan catatan imbalan diskresioner untuk temuan berdampak tinggi. Tidak ditemukan kebijakan yang mengundang pengujian dan tidak ada izin pengujian."
-    }
+    "notes": "Japanese shoe and fashion retailer operated by Jade Group. Only a security.txt contact is published, noting discretionary rewards for high-impact findings. No policy inviting testing was found and no testing authorization is granted."
   },
   {
     "id": "jp-ly-corporation",
@@ -1184,10 +1087,7 @@
       "unknown"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No monetary rewards, gifts, or other compensation will be provided.",
-      "id": "Tidak ada imbalan uang, hadiah, atau kompensasi lain yang diberikan."
-    },
+    "reward_details": "No monetary rewards, gifts, or other compensation will be provided.",
     "languages": [
       "EN",
       "JA"
@@ -1195,10 +1095,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Japanese operator of LINE and Yahoo! JAPAN services. Its unified vulnerability disclosure program accepts email reports for LY Corporation services, limits vulnerability testing to ports 80 and 443, and excludes payment, financial and insurance services from scope.",
-      "id": "Operator Jepang untuk layanan LINE dan Yahoo! JAPAN. Program pengungkapan kerentanannya yang terpadu menerima laporan email untuk layanan LY Corporation, membatasi pengujian kerentanan pada port 80 dan 443, dan mengecualikan layanan pembayaran, keuangan, dan asuransi dari cakupan."
-    }
+    "notes": "Japanese operator of LINE and Yahoo! JAPAN services. Its unified vulnerability disclosure program accepts email reports for LY Corporation services, limits vulnerability testing to ports 80 and 443, and excludes payment, financial and insurance services from scope."
   },
   {
     "id": "jp-memuro-town-poc",
@@ -1232,10 +1129,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the General Affairs Division of Memuro Town; reports by phone or fax, including evenings and holidays.",
-      "id": "PoC di Divisi Urusan Umum Kota Memuro; laporan melalui telepon atau faks, termasuk malam hari dan hari libur."
-    }
+    "notes": "PoC in the General Affairs Division of Memuro Town; reports by phone or fax, including evenings and holidays."
   },
   {
     "id": "jp-mercari-vulnerability-disclosure",
@@ -1264,10 +1158,7 @@
       "swag"
     ],
     "reward": "token",
-    "reward_details": {
-      "en": "No monetary reward. Mercari may offer swag or novelty goods such as t-shirts for valid reports, subject to shipping and import limits.",
-      "id": "Tidak ada imbalan uang. Mercari dapat memberikan swag atau suvenir seperti kaus untuk laporan yang valid, tergantung batasan pengiriman dan impor."
-    },
+    "reward_details": "No monetary reward. Mercari may offer swag or novelty goods such as t-shirts for valid reports, subject to shipping and import limits.",
     "languages": [
       "EN",
       "JA"
@@ -1275,10 +1166,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Self-hosted disclosure policy with a report form and email (PGP key embedded). It sets program rules and out-of-scope lists, asks reporters not to disclose before remediation, and states that Mercari will not pursue legal action for research that follows the guidelines. jp.mercari.com also publishes a security.txt pointing to security@mercari.com and this policy.",
-      "id": "Kebijakan pengungkapan yang dikelola sendiri, dengan formulir laporan dan email (kunci PGP tertanam). Kebijakan memuat aturan program dan daftar di luar cakupan, meminta pelapor tidak mengungkapkan temuan sebelum perbaikan, dan menyatakan Mercari tidak akan menempuh tindakan hukum atas riset yang mengikuti pedoman. jp.mercari.com juga menerbitkan security.txt yang mengarah ke security@mercari.com dan kebijakan ini."
-    },
+    "notes": "Self-hosted disclosure policy with a report form and email (PGP key embedded). It sets program rules and out-of-scope lists, asks reporters not to disclose before remediation, and states that Mercari will not pursue legal action for research that follows the guidelines. jp.mercari.com also publishes a security.txt pointing to security@mercari.com and this policy.",
     "program_type": "active"
   },
   {
@@ -1315,10 +1203,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PSIRT product security policy and disclosure contact published via security.txt. Reporting channel only; no testing authorization is stated.",
-      "id": "Kebijakan keamanan produk PSIRT dan kontak pengungkapan diterbitkan melalui security.txt. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "PSIRT product security policy and disclosure contact published via security.txt. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "jp-mobara-city-poc",
@@ -1353,10 +1238,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the General Affairs Division of Mobara City; reports by email or phone on weekdays.",
-      "id": "PoC di Divisi Urusan Umum Pemerintah Kota Mobara; laporan melalui email atau telepon pada hari kerja."
-    }
+    "notes": "PoC in the General Affairs Division of Mobara City; reports by email or phone on weekdays."
   },
   {
     "id": "jp-morimachi-town-poc",
@@ -1391,10 +1273,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the System Management Section of Morimachi for incident information on town systems; contact by phone or the inquiry form.",
-      "id": "PoC di Bagian Manajemen Sistem Kota Morimachi untuk informasi insiden pada sistem kota; kontak melalui telepon atau formulir pertanyaan."
-    }
+    "notes": "PoC in the System Management Section of Morimachi for incident information on town systems; contact by phone or the inquiry form."
   },
   {
     "id": "jp-nagano-city-poc",
@@ -1429,10 +1308,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC for incident information on Nagano City systems; contact by phone or the inquiry form, with an emergency phone line outside office hours.",
-      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Nagano; kontak melalui telepon atau formulir pertanyaan, dengan saluran telepon darurat di luar jam kerja."
-    }
+    "notes": "PoC for incident information on Nagano City systems; contact by phone or the inquiry form, with an emergency phone line outside office hours."
   },
   {
     "id": "jp-naganuma-town-poc",
@@ -1468,10 +1344,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the Public Relations and Information Section of Naganuma Town; internet email and a LGWAN address are published, plus phone and fax.",
-      "id": "PoC di Bagian Humas dan Informasi Kota Naganuma; email internet dan alamat LGWAN dipublikasikan, ditambah telepon dan faks."
-    }
+    "notes": "PoC in the Public Relations and Information Section of Naganuma Town; internet email and a LGWAN address are published, plus phone and fax."
   },
   {
     "id": "jp-nagareyama-city-csirt-chiba-prefecture",
@@ -1505,10 +1378,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Municipal PoC operated by Nagareyama City CSIRT (Information Policy and Reform Promotion Division). Contact form; phone 04-7150-6078 (weekdays 8:30-17:15) or 04-7158-1111 (nights/holidays); reception 24/7. Accepts outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward.",
-      "id": "PoC kota yang dijalankan Nagareyama City CSIRT (Divisi Kebijakan Informasi dan Reformasi). Formulir kontak; telepon 04-7150-6078 (hari kerja 8:30-17:15) atau 04-7158-1111 (malam/hari libur); penerimaan 24/7. Menerima laporan gangguan, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
-    }
+    "notes": "Municipal PoC operated by Nagareyama City CSIRT (Information Policy and Reform Promotion Division). Contact form; phone 04-7150-6078 (weekdays 8:30-17:15) or 04-7158-1111 (nights/holidays); reception 24/7. Accepts outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward."
   },
   {
     "id": "jp-nagasaki-prefecture-csirt",
@@ -1542,10 +1412,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Prefecture CSIRT acting as PoC for incident reports and triage. A CSIRT activity statement is published as a PDF. No VDP terms, safe harbor, HoF or reward are stated. A separate Nagasaki Prefecture entry does not exist in the directory (only Kagoshima, Tottori, Tokushima and Saitama prefectures are listed).",
-      "id": "CSIRT prefektur sebagai PoC untuk laporan insiden dan triase. Dokumen pernyataan aktivitas CSIRT diterbitkan dalam bentuk PDF. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah. Belum ada entri Prefektur Nagasaki di direktori (hanya prefektur Kagoshima, Tottori, Tokushima, dan Saitama)."
-    }
+    "notes": "Prefecture CSIRT acting as PoC for incident reports and triage. A CSIRT activity statement is published as a PDF. No VDP terms, safe harbor, HoF or reward are stated. A separate Nagasaki Prefecture entry does not exist in the directory (only Kagoshima, Tottori, Tokushima and Saitama prefectures are listed)."
   },
   {
     "id": "jp-nagoya-city-poc",
@@ -1580,10 +1447,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Public Point of Contact for information security incidents affecting Nagoya City systems; reports accepted by phone or email on weekdays.",
-      "id": "Point of Contact publik untuk insiden keamanan informasi pada sistem Pemerintah Kota Nagoya; laporan diterima melalui telepon atau email pada hari kerja."
-    }
+    "notes": "Public Point of Contact for information security incidents affecting Nagoya City systems; reports accepted by phone or email on weekdays."
   },
   {
     "id": "jp-obihiro-city-poc",
@@ -1618,10 +1482,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC for incident information on Obihiro City systems; reports by email, fax or phone on weekdays.",
-      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Obihiro; laporan melalui email, faks, atau telepon pada hari kerja."
-    }
+    "notes": "PoC for incident information on Obihiro City systems; reports by email, fax or phone on weekdays."
   },
   {
     "id": "jp-osaka-university-information-security-contact",
@@ -1654,10 +1515,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Public contact for information security failures or incidents at Osaka University, run by the Information Security Group of the Information Infrastructure Division. The page lists phone 06-6879-4482 and uses a full-width @ in the address, asking senders to rewrite it as a half-width @. The same address appears in the university contact list.",
-      "id": "Kontak publik untuk gangguan atau insiden keamanan informasi di Universitas Osaka, dikelola Grup Keamanan Informasi dari Divisi Infrastruktur Informasi. Halaman mencantumkan telepon 06-6879-4482 dan memakai tanda @ lebar penuh yang harus diubah menjadi @ biasa. Alamat yang sama muncul di daftar kontak universitas."
-    },
+    "notes": "Public contact for information security failures or incidents at Osaka University, run by the Information Security Group of the Information Infrastructure Division. The page lists phone 06-6879-4482 and uses a full-width @ in the address, asking senders to rewrite it as a half-width @. The same address appears in the university contact list.",
     "program_type": "passive"
   },
   {
@@ -1693,10 +1551,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC inside the Oshu City CSIRT; contact by phone or the city inquiry form.",
-      "id": "PoC di dalam CSIRT Pemerintah Kota Oshu; kontak melalui telepon atau formulir pertanyaan kota."
-    }
+    "notes": "PoC inside the Oshu City CSIRT; contact by phone or the city inquiry form."
   },
   {
     "id": "jp-panasonic",
@@ -1730,10 +1585,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Panasonic, the Japanese electronics group headquartered in Osaka, publishes this PSIRT policy.",
-      "id": "Panasonic, grup elektronik Jepang yang berbasis di Osaka, menerbitkan kebijakan PSIRT ini."
-    }
+    "notes": "Panasonic, the Japanese electronics group headquartered in Osaka, publishes this PSIRT policy."
   },
   {
     "id": "jp-saitama-prefecture-csirt",
@@ -1767,10 +1619,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC channel; passive findings only",
-      "id": "kanal PoC; temuan pasif saja"
-    }
+    "notes": "PoC channel; passive findings only"
   },
   {
     "id": "jp-sakura-internet",
@@ -1806,10 +1655,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt welcomes responsible vulnerability reports and states there is no bug bounty or monetary reward. Reporting channel only; no testing authorization is stated.",
-      "id": "security.txt menyambut laporan kerentanan yang bertanggung jawab dan menyatakan tidak ada bug bounty atau imbalan uang. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt welcomes responsible vulnerability reports and states there is no bug bounty or monetary reward. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "jp-shinshinotsu-village-poc",
@@ -1844,10 +1690,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the General Affairs Section of Shinshinotsu Village; reports by email, phone or fax.",
-      "id": "PoC di Bagian Urusan Umum Desa Shinshinotsu; laporan melalui email, telepon, atau faks."
-    }
+    "notes": "PoC in the General Affairs Section of Shinshinotsu Village; reports by email, phone or fax."
   },
   {
     "id": "jp-shirakawa-city-poc",
@@ -1882,10 +1725,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the Administrative Management Division of Shirakawa City for serious incidents involving city systems and data; contact by phone, fax or the inquiry form.",
-      "id": "PoC di Divisi Manajemen Administrasi Pemerintah Kota Shirakawa untuk insiden serius pada sistem dan data kota; kontak melalui telepon, faks, atau formulir pertanyaan."
-    }
+    "notes": "PoC in the Administrative Management Division of Shirakawa City for serious incidents involving city systems and data; contact by phone, fax or the inquiry form."
   },
   {
     "id": "jp-six-apart-japan",
@@ -1922,10 +1762,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt contact for Six Apart Japan and Movable Type. Reporting channel only; no testing authorization is stated.",
-      "id": "Kontak security.txt untuk Six Apart Japan dan Movable Type. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt contact for Six Apart Japan and Movable Type. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "jp-smarthr",
@@ -1960,10 +1797,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt reporting contact with an acknowledgements page. Reporting channel only; no testing authorization is stated.",
-      "id": "Kontak pelaporan security.txt dengan halaman penghargaan. Hanya kanal pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "security.txt reporting contact with an acknowledgements page. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "jp-softbank-csirt-vulnerability-reporting",
@@ -1989,20 +1823,14 @@
       "none"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "SoftBank states that it does not currently operate a bug bounty or reward program.",
-      "id": "SoftBank menyatakan belum menjalankan program bug bounty atau hadiah."
-    },
+    "reward_details": "SoftBank states that it does not currently operate a bug bounty or reward program.",
     "languages": [
       "JA"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "SoftBank CSIRT accepts vulnerability reports about SoftBank websites and services by email. The address is obfuscated by JavaScript on the page; decoding it gives GRP-PSIRT@g.softbank.co.jp, which matches the PGP key user ID published there. The page states that no bug bounty or reward program is currently operated and contains no safe harbor statement.",
-      "id": "SoftBank CSIRT menerima laporan kerentanan situs dan layanan SoftBank melalui email. Alamatnya disamarkan dengan JavaScript di halaman; hasil dekodenya adalah GRP-PSIRT@g.softbank.co.jp, sama dengan ID pengguna kunci PGP yang diterbitkan di sana. Halaman menyatakan belum ada program bug bounty atau hadiah dan tidak memuat pernyataan perlindungan hukum (safe harbor)."
-    },
+    "notes": "SoftBank CSIRT accepts vulnerability reports about SoftBank websites and services by email. The address is obfuscated by JavaScript on the page; decoding it gives GRP-PSIRT@g.softbank.co.jp, which matches the PGP key user ID published there. The page states that no bug bounty or reward program is currently operated and contains no safe harbor statement.",
     "program_type": "passive"
   },
   {
@@ -2037,10 +1865,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Municipal PoC operated by Suwa City CSIRT (Planning and Policy Division, Smart Promotion Section). Email info2@city.suwa.lg.jp or the city contact form; phone 0266-52-4141 (ext. 360/361), weekdays 8:30-17:15 with holiday/night reception. Accepts system outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward.",
-      "id": "PoC kota yang dijalankan Suwa City CSIRT (Divisi Perencanaan dan Kebijakan, Seksi Promosi Cerdas). Email info2@city.suwa.lg.jp atau formulir kontak kota; telepon 0266-52-4141 (ext. 360/361), hari kerja 8:30-17:15 dengan penerimaan malam/hari libur. Menerima laporan gangguan sistem, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
-    }
+    "notes": "Municipal PoC operated by Suwa City CSIRT (Planning and Policy Division, Smart Promotion Section). Email info2@city.suwa.lg.jp or the city contact form; phone 0266-52-4141 (ext. 360/361), weekdays 8:30-17:15 with holiday/night reception. Accepts system outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward."
   },
   {
     "id": "jp-takeo-city-csirt-saga-prefecture",
@@ -2074,10 +1899,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Municipal PoC run by Takeo City CSIRT (Digital Policy Division, Information System Section). Email digital@city.takeo.lg.jp, phone 0954-27-7107, weekdays 8:30-17:15. Accepts outage, cyber-attack, data-leak and similar reports. No VDP terms, safe harbor, HoF or reward.",
-      "id": "PoC kota yang dijalankan Takeo City CSIRT (Divisi Kebijakan Digital, Seksi Sistem Informasi). Email digital@city.takeo.lg.jp, telepon 0954-27-7107, hari kerja 8:30-17:15. Menerima laporan gangguan, serangan siber, kebocoran data, dan sejenisnya. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
-    }
+    "notes": "Municipal PoC run by Takeo City CSIRT (Digital Policy Division, Information System Section). Email digital@city.takeo.lg.jp, phone 0954-27-7107, weekdays 8:30-17:15. Accepts outage, cyber-attack, data-leak and similar reports. No VDP terms, safe harbor, HoF or reward."
   },
   {
     "id": "jp-takikawa-city-poc",
@@ -2112,10 +1934,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC run by the Takikawa City CSIRT; contact by phone or the inquiry form.",
-      "id": "PoC yang dijalankan oleh CSIRT Pemerintah Kota Takikawa; kontak melalui telepon atau formulir pertanyaan."
-    }
+    "notes": "PoC run by the Takikawa City CSIRT; contact by phone or the inquiry form."
   },
   {
     "id": "jp-the-pok-mon-company",
@@ -2149,10 +1968,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Japanese company managing the Pokémon franchise with a vulnerability disclosure program.",
-      "id": "Perusahaan Jepang pengelola waralaba Pokémon dengan program pengungkapan kerentanan."
-    }
+    "notes": "Japanese company managing the Pokémon franchise with a vulnerability disclosure program."
   },
   {
     "id": "jp-tokushima-prefecture-csirt",
@@ -2186,10 +2002,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "official PoC channel; passive findings only",
-      "id": "kanal PoC resmi; temuan pasif saja"
-    }
+    "notes": "official PoC channel; passive findings only"
   },
   {
     "id": "jp-tokyo-kyosai",
@@ -2223,10 +2036,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "passive findings only",
-      "id": "temuan pasif saja"
-    }
+    "notes": "passive findings only"
   },
   {
     "category": "university",
@@ -2247,10 +2057,7 @@
       "JA"
     ],
     "name": "Tokyo Metropolitan University CSIRT",
-    "notes": {
-      "en": "The page lists the CSIRT phone and email for reporting information-security incidents. It does not publish a VDP or any testing authorization, and both the window and the manual are limited to the university community.",
-      "id": "Halaman ini mencantumkan telepon dan email CSIRT untuk melaporkan insiden keamanan informasi. Tidak ada VDP atau otorisasi pengujian yang dipublikasikan, dan baik saluran maupun manualnya terbatas untuk komunitas universitas."
-    },
+    "notes": "The page lists the CSIRT phone and email for reporting information-security incidents. It does not publish a VDP or any testing authorization, and both the window and the manual are limited to the university community.",
     "official_url": "https://tmuner.cpark.tmu.ac.jp/ja/security/csirt.html",
     "pgp_key_url": null,
     "policy_url": "https://tmuner.cpark.tmu.ac.jp/ja/security/csirt.html",
@@ -2260,8 +2067,7 @@
     ],
     "restriction": {
       "type": "students_staff",
-      "en": "The CSIRT contact is explicitly for faculty/staff and students (\"東京都立大学CSIRT窓口（教職員、学生用）\"), and the incident manual is limited to university members (\"本学関係者限定\").",
-      "id": "Kontak CSIRT secara eksplisit ditujukan untuk dosen/staf dan mahasiswa (\"東京都立大学CSIRT窓口（教職員、学生用）\"), dan manual insiden terbatas untuk anggota universitas (\"本学関係者限定\")."
+      "description": "The CSIRT contact is explicitly for faculty/staff and students (\"東京都立大学CSIRT窓口（教職員、学生用）\"), and the incident manual is limited to university members (\"本学関係者限定\")."
     },
     "reward": "none",
     "reward_details": null,
@@ -2302,10 +2108,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "official PoC channel",
-      "id": "kanal PoC resmi"
-    }
+    "notes": "official PoC channel"
   },
   {
     "id": "jp-toyonaka-city-csirt",
@@ -2339,10 +2142,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "last updated Apr 2023",
-      "id": "terakhir diperbarui Apr 2023"
-    }
+    "notes": "last updated Apr 2023"
   },
   {
     "id": "jp-traffic-news",
@@ -2378,10 +2178,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via the operator contact form named in security.txt, which expired on 2026-06-30. This listing does not grant permission to test.",
-      "id": "Hanya kontak pelaporan melalui formulir operator yang disebut di security.txt, yang kedaluwarsa pada 2026-06-30. Pencatatan ini tidak memberi izin pengujian."
-    }
+    "notes": "Reporting contact only via the operator contact form named in security.txt, which expired on 2026-06-30. This listing does not grant permission to test."
   },
   {
     "id": "jp-university-of-tokyo-utokyo-cert",
@@ -2414,10 +2211,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UTokyo-CERT handles security incidents involving the university's information systems. Its contact page has a section addressed to people outside the university and gives office@cert.u-tokyo.ac.jp (written with a space on the page to deter spam). Reporters can ask that their details not be forwarded to the handling department.",
-      "id": "UTokyo-CERT menangani insiden keamanan yang melibatkan sistem informasi universitas. Halaman kontaknya memuat bagian khusus untuk pihak di luar universitas dan mencantumkan office@cert.u-tokyo.ac.jp (ditulis dengan spasi di halaman untuk mencegah spam). Pelapor dapat meminta datanya tidak diteruskan ke departemen penanganan."
-    },
+    "notes": "UTokyo-CERT handles security incidents involving the university's information systems. Its contact page has a section addressed to people outside the university and gives office@cert.u-tokyo.ac.jp (written with a space on the page to deter spam). Reporters can ask that their details not be forwarded to the handling department.",
     "program_type": "passive"
   },
   {
@@ -2453,10 +2247,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC operated by the Urasoe City CSIRT for incident information on city systems; contact by email or phone on weekdays.",
-      "id": "PoC yang dioperasikan oleh CSIRT Pemerintah Kota Urasoe untuk informasi insiden pada sistem kota; kontak melalui email atau telepon pada hari kerja."
-    }
+    "notes": "PoC operated by the Urasoe City CSIRT for incident information on city systems; contact by email or phone on weekdays."
   },
   {
     "id": "jp-wovn",
@@ -2492,10 +2283,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No testing authorization is stated; report only findings you already have. The security page explains how to report vulnerabilities found in WOVN services.",
-      "id": "Halaman keamanan menjelaskan cara melaporkan kerentanan yang ditemukan pada layanan WOVN. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
-    }
+    "notes": "No testing authorization is stated; report only findings you already have. The security page explains how to report vulnerabilities found in WOVN services."
   },
   {
     "id": "jp-yatsushiro-city-poc",
@@ -2530,10 +2318,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC in the Digital Promotion Division of Yatsushiro City; the dedicated form accepts reports 24 hours, phone support on weekdays.",
-      "id": "PoC di Divisi Promosi Digital Pemerintah Kota Yatsushiro; formulir khusus menerima laporan 24 jam, dukungan telepon pada hari kerja."
-    }
+    "notes": "PoC in the Digital Promotion Division of Yatsushiro City; the dedicated form accepts reports 24 hours, phone support on weekdays."
   },
   {
     "id": "jp-yokosuka-city-poc",
@@ -2568,9 +2353,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "PoC operated by the Yokosuka City CSIRT for incident information on city systems; contact by phone or the inquiry form.",
-      "id": "PoC yang dioperasikan oleh CSIRT Pemerintah Kota Yokosuka untuk informasi insiden pada sistem kota; kontak melalui telepon atau formulir pertanyaan."
-    }
+    "notes": "PoC operated by the Yokosuka City CSIRT for incident information on city systems; contact by phone or the inquiry form."
   }
 ]

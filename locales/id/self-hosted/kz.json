@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "KZ"
+  },
+  "entries": {
+    "kz-ardfm-kz-fincert": {
+      "notes": "Departemen Informasi dan Keamanan Siber dari Badan Regulasi dan Pengembangan Pasar Keuangan menjalankan KZ-FinCERT untuk sektor keuangan Kazakhstan. Halaman resminya mencantumkan e-mail kontak cyberalarm@finreg.kz dan telepon +7 (727) 237-10-28. Tidak ditemukan VDP publik, imbalan, atau pernyataan safe harbor."
+    },
+    "kz-beeline-kar-tel": {
+      "notes": "KaR-Tel LLP mengoperasikan merek Beeline di Kazakhstan. security.txt miliknya mengarah ke kebijakan pengungkapan bertanggung jawab yang menerima laporan di security@beeline.kz, menyatakan tidak akan menempuh jalur hukum bila aturan dipatuhi, tidak memberikan imbalan uang, dan berterima kasih kepada pelapor sebelumnya."
+    },
+    "kz-freedom-bank-kazakhstan-vulnerability-reporting-policy": {
+      "notes": "Kanal pelaporan kerentanan lembaga keuangan; kontak keamanan dan pedoman pengungkapan terkoordinasi; penanganan kerentanan operasional."
+    },
+    "kz-gamechanger-responsible-disclosure": {
+      "notes": "Kebijakan terperinci dengan cakupan, tindakan terlarang, dan aturan AI/prompt injection. Dinyatakan secara eksplisit bahwa kebijakan tidak memberi izin atas tindakan yang dilarang hukum Kazakhstan dan tidak menggantikan peraturan perundang-undangan."
+    },
+    "kz-kazakhstan-invest-gov-kz-cluster": {
+      "notes": "tanpa pengakuan yang dijanjikan; klaster security.txt situs investasi pemerintah, security@kazinsys.kz; kanal temuan pasif"
+    },
+    "kz-kz-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; team@cert.gov.kz, Telegram @kzcert, hotline 1400; kerentanan situs pemerintah lewat TumarOne (lihat PAID); kanal temuan pasif"
+    },
+    "kz-presidential-affairs-medical-center-securitytxt": {
+      "notes": "Rumah sakit negara; security.txt-nya dikelola bersama pengembang Kazinsys dan tidak memiliki halaman kebijakan."
+    },
+    "kz-tumar-one-bug-bounty-platform-bugbounty-kz-bugbounty-kg": {
+      "notes": "Sekunder, platform berbayar (bukan VDP tanpa hadiah). Dioperasikan KazHackStan LLP, Astana; platform yang sama menjalankan bugbounty.kz dan bugbounty.kg (Kyrgyzstan). Program publik diiklankan untuk Kaspi, eGov, MBank, Kcell, dan lainnya; \"wall of fame\" untuk 10 teratas tiap musim. Program bersifat kontraktual sehingga pengujian diotorisasi, tetapi tidak ditemukan pernyataan safe harbor publik pada kutipan public offer yang saya baca. Peneliti seluruh dunia dituju.",
+      "reward_details": "per program; platform quotes an average payout of USD 1,840 over the last 30 days"
+    }
+  },
+  "_hashes": {
+    "kz-ardfm-kz-fincert": {
+      "notes": "5e2ea7fc"
+    },
+    "kz-beeline-kar-tel": {
+      "notes": "747336cf"
+    },
+    "kz-freedom-bank-kazakhstan-vulnerability-reporting-policy": {
+      "notes": "c1634f08"
+    },
+    "kz-gamechanger-responsible-disclosure": {
+      "notes": "bfde6b4f"
+    },
+    "kz-kazakhstan-invest-gov-kz-cluster": {
+      "notes": "65567eee"
+    },
+    "kz-kz-cert": {
+      "notes": "e8d755eb"
+    },
+    "kz-presidential-affairs-medical-center-securitytxt": {
+      "notes": "f77ead18"
+    },
+    "kz-tumar-one-bug-bounty-platform-bugbounty-kz-bugbounty-kg": {
+      "notes": "ecf7d75c",
+      "reward_details": "2223b9f3"
+    }
+  }
+}

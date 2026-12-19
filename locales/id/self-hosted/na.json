@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "NA"
+  },
+  "entries": {
+    "na-expresscredit": {
+      "notes": "ExpressCredit Namibia menerbitkan kebijakan pengungkapan kerentanan yang sama dengan perusahaan saudaranya di Botswana, dengan kanal security@expresscredit.com.na dan security.txt yang sesuai. Laporan diakui, tidak ada hadiah uang, dan tidak ada pernyataan safe harbour."
+    },
+    "na-nam-csirt": {
+      "notes": "Terbuka untuk peneliti internasional. kredit CVE sebagai CNA (kebijakan disclosure efektif 12 Sep 2025, CNA terdaftar MITRE); kebijakan CVD formal (ack ≤5 hari kerja, disclosure terkoordinasi ±120 hari); koordinasi produk/vendor, bukan izin menguji situs pemerintah"
+    },
+    "na-technology-warehouse": {
+      "notes": "Penyedia hosting dan cloud Namibia Technology Warehouse menerbitkan kebijakan pengungkapan kerentanan untuk *.tw.na dan *.twna.dev, dengan safe harbour eksplisit dan target perbaikan 90 hari. Tidak ada email keamanan khusus; halaman kontak perusahaan mencantumkan support@tw.na dan abuse@tw.na. Tidak ada hadiah uang."
+    }
+  },
+  "_hashes": {
+    "na-expresscredit": {
+      "notes": "051c6fa9"
+    },
+    "na-nam-csirt": {
+      "notes": "3843ba06"
+    },
+    "na-technology-warehouse": {
+      "notes": "ac820145"
+    }
+  }
+}

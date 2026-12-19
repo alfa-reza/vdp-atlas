@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Private, community-run CERT for Guatemala operated by Devel Group (its DSOC-CERT has been a FIRST member since 2021). Public incident report form and email, free and without an account. It states it is not the governmental CSIRT-GT. No disclosure policy or safe harbor is published yet.",
-      "id": "CERT swasta berbasis komunitas untuk Guatemala yang dijalankan oleh Devel Group (DSOC-CERT-nya menjadi anggota FIRST sejak 2021). Tersedia formulir pelaporan insiden publik dan email, gratis dan tanpa akun. Situs ini menyatakan bukan CSIRT-GT milik pemerintah. Kebijakan pengungkapan dan safe harbor belum dipublikasikan."
-    },
+    "notes": "Private, community-run CERT for Guatemala operated by Devel Group (its DSOC-CERT has been a FIRST member since 2021). Public incident report form and email, free and without an account. It states it is not the governmental CSIRT-GT. No disclosure policy or safe harbor is published yet.",
     "program_type": "passive"
   }
 ]

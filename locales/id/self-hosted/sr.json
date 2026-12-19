@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SR"
+  },
+  "entries": {
+    "sr-sur-csirt": {
+      "notes": "Formulir kontak CSIRT nasional untuk laporan kejahatan siber/insiden. Situs menyatakan platform masih dibangun. Tidak ada ketentuan VDP, cakupan, safe harbor, atau pengakuan."
+    }
+  },
+  "_hashes": {
+    "sr-sur-csirt": {
+      "notes": "5a1bfe6c"
+    }
+  }
+}

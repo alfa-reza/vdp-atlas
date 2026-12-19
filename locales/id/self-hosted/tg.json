@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "TG"
+  },
+  "entries": {
+    "tg-cert-tg-ancy": {
+      "notes": "tanpa pengakuan yang dijanjikan; incidents@cert.tg, anggota FIRST; kanal temuan pasif"
+    },
+    "tg-togo-ministries-security-txt-cluster": {
+      "notes": "tanpa pengakuan yang dijanjikan; kontak bersama lintas kementerian; halaman policy masih dalam pembangunan; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "tg-cert-tg-ancy": {
+      "notes": "aae7f685"
+    },
+    "tg-togo-ministries-security-txt-cluster": {
+      "notes": "4984dcd1"
+    }
+  }
+}

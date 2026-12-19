@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SD"
+  },
+  "entries": {
+    "sd-nile-health-sudan": {
+      "notes": "security.txt pemerintah; konteks konflik berlaku; hanya temuan pasif, dilarang menguji aktif."
+    },
+    "sd-nile-planning-sudan": {
+      "notes": "security.txt pemerintah; konteks konflik berlaku; hanya temuan pasif, dilarang menguji aktif."
+    },
+    "sd-sca-sudanese-cybersecurity-authority": {
+      "notes": "⚠️ Tidak jelas terbuka untuk peneliti asing; formulir laporan meminta nama sesuai kartu identitas plus nomor ponsel (larangan eksplisit bagi asing tidak ditemukan). Formulir khusus laporan kerentanan (URL/IP, tingkat keparahan, dampak, langkah reproduksi) yang ditangani dengan kerahasiaan penuh; ⚠️ perang saudara; tanpa pengujian aktif"
+    },
+    "sd-sudan-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; anggota FIRST (host TPRA), incident@cert.sd; status operasional masa perang tidak pasti; kanal temuan pasif"
+    },
+    "sd-sudan-consulate-aswan": {
+      "notes": "security.txt pemerintah; konteks konflik berlaku; hanya temuan pasif, dilarang menguji aktif."
+    }
+  },
+  "_hashes": {
+    "sd-nile-health-sudan": {
+      "notes": "1bb8b7ad"
+    },
+    "sd-nile-planning-sudan": {
+      "notes": "1bb8b7ad"
+    },
+    "sd-sca-sudanese-cybersecurity-authority": {
+      "notes": "57cc1b74"
+    },
+    "sd-sudan-cert": {
+      "notes": "c2c8afee"
+    },
+    "sd-sudan-consulate-aswan": {
+      "notes": "31022ed1"
+    }
+  }
+}

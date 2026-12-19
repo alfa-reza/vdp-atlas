@@ -10,6 +10,13 @@ from __future__ import annotations
 import json
 import pathlib
 import re
+import sys
+
+_SCRIPTS_DIR = str(pathlib.Path(__file__).resolve().parent)
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
+
+import i18n  # noqa: E402
 
 PLATFORM_NAMES = {
     "hackerone-hosted": "HackerOne (Hosted)",
@@ -62,6 +69,7 @@ def present_list(values) -> list:
 
 
 def load_self_hosted(root: pathlib.Path) -> list[dict]:
+    root = pathlib.Path(root)
     out: list[dict] = []
     for pfile in sorted((root / "data" / "self-hosted").glob("*.json")):
         out.extend(json.loads(pfile.read_text(encoding="utf-8")))
@@ -69,15 +77,46 @@ def load_self_hosted(root: pathlib.Path) -> list[dict]:
 
 
 def load_countries(root: pathlib.Path) -> list[dict]:
+    root = pathlib.Path(root)
     return json.loads((root / "data" / "countries.json").read_text(encoding="utf-8"))
 
 
 def load_do_not_test(root: pathlib.Path) -> list[dict]:
+    root = pathlib.Path(root)
     return json.loads((root / "data" / "do-not-test.json").read_text(encoding="utf-8"))
+
+
+def load_hydrated_dataset(
+    root: pathlib.Path,
+    langs: list[str] | None = None,
+    lang: str = "all",
+) -> tuple[list[dict], list[dict], list[dict]]:
+    """Load canonical English data/ and hydrate with locales/ overlays.
+
+    - ``lang="all"`` (default): hydrates multilingual objects/fields across all
+      requested or discovered non-base locales (e.g. ``en``, ``id``).
+    - ``lang="en"`` / ``lang="id"`` / ...: hydrates flat single-language fields
+      with English fallback for missing or empty translations.
+    """
+    root = pathlib.Path(root)
+    programs = load_self_hosted(root)
+    countries = load_countries(root)
+    dnt = load_do_not_test(root)
+
+    if lang == "all":
+        bundles = i18n.load_all_locales(root, langs=langs, include_base=False)
+        return i18n.hydrate_dataset(programs, countries, dnt, bundles, lang="all")
+
+    if lang == i18n.BASE_LANG:
+        return i18n.hydrate_dataset(programs, countries, dnt, None, lang=i18n.BASE_LANG)
+
+    bundle = i18n.load_locale(root, lang)
+    return i18n.hydrate_dataset(programs, countries, dnt, bundle, lang=lang)
 
 
 def load_platform_docs(root: pathlib.Path) -> list[dict]:
     """Return [{stem, name, kind, synced_at, entries}] sorted by stem."""
+    root = pathlib.Path(root)
     plat_dir = root / "data" / "platforms"
     docs: list[dict] = []
     if not plat_dir.is_dir():

@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "named thanks after fix; short reports accepted",
-      "id": "terima kasih bernama setelah perbaikan; laporan singkat diterima"
-    }
+    "notes": "named thanks after fix; short reports accepted"
   },
   {
     "id": "il-fiverr",
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt publishes only a security contact email; no policy or programme terms are published on the site.",
-      "id": "security.txt hanya memuat email kontak keamanan; tidak ada kebijakan atau ketentuan program yang dipublikasikan di situs."
-    }
+    "notes": "security.txt publishes only a security contact email; no policy or programme terms are published on the site."
   },
   {
     "id": "il-incd-cvd-cna",
@@ -107,10 +101,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination.",
-      "id": "Kerangka pelaporan kerentanan National Cyber Directorate; kanal aman untuk pengungkapan terkoordinasi; kontak operasional koordinasi kerentanan."
-    }
+    "notes": "National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination."
   },
   {
     "id": "il-israel-tel-aviv-yafo-jerusalem-via-incd-119",
@@ -144,10 +135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "24/7; coordinated disclosure via INCD only; other regional municipalities (Haifa, Beersheba, Eilat, regional councils, …) have no standalone VDP; same route; .muni.il domains sit outside the .gov.il domain scope",
-      "id": "24/7; disclosure terkoordinasi via INCD saja; kotamadya tambahan (Haifa, Beersheba, Eilat, dewan regional, …) tanpa VDP mandiri; jalur yang sama; domain .muni.il di luar cakupan domain .gov.il"
-    }
+    "notes": "24/7; coordinated disclosure via INCD only; other regional municipalities (Haifa, Beersheba, Eilat, regional councils, …) have no standalone VDP; same route; .muni.il domains sit outside the .gov.il domain scope"
   },
   {
     "id": "il-solaredge",
@@ -181,10 +169,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Israeli solar technology company with a cybersecurity policy and hardware bug bounty contact. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Perusahaan teknologi surya Israel dengan kebijakan keamanan siber dan kontak bug bounty perangkat keras."
-    }
+    "notes": "Israeli solar technology company with a cybersecurity policy and hardware bug bounty contact. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "il-walla-communication",
@@ -220,10 +205,7 @@
     "restriction": null,
     "source": "public-bugbounty-programs",
     "featured_beginner": false,
-    "notes": {
-      "en": "Walla's live security.txt at the corrected .well-known path states WE PAY BUG BOUNTY, gives support@walla.net.il as contact with preferred languages en and he, and lists named past researchers in a hall of fame, with no safe harbor text.",
-      "id": "File security.txt Walla yang aktif di jalur .well-known yang diperbaiki menyatakan WE PAY BUG BOUNTY, memberikan support@walla.net.il sebagai kontak dengan bahasa pilihan en dan he, dan mencantumkan nama peneliti terdahulu dalam hall of fame, tanpa teks safe harbor."
-    }
+    "notes": "Walla's live security.txt at the corrected .well-known path states WE PAY BUG BOUNTY, gives support@walla.net.il as contact with preferred languages en and he, and lists named past researchers in a hall of fame, with no safe harbor text."
   },
   {
     "id": "il-wix",
@@ -258,9 +240,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt at the site root gives a security reporting email and points to a Wix support article about reporting a security issue.",
-      "id": "security.txt di akar situs memberikan email pelaporan keamanan dan mengarah ke artikel dukungan Wix tentang pelaporan masalah keamanan."
-    }
+    "notes": "security.txt at the site root gives a security reporting email and points to a Wix support article about reporting a security issue."
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BY"
+  },
+  "entries": {
+    "by-dev-by": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "by-dev-by": {
+      "notes": "976a4329"
+    }
+  }
+}

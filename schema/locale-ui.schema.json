@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VDP Atlas UI Locale Strings",
+  "type": "object",
+  "required": ["_meta"],
+  "properties": {
+    "_meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lang", "schema_version"],
+      "properties": {
+        "lang": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+        },
+        "schema_version": {
+          "type": "string",
+          "const": "1"
+        },
+        "native_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "english_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "additionalProperties": {
+    "$ref": "#/definitions/uiNode"
+  },
+  "definitions": {
+    "uiNode": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "$ref": "#/definitions/uiNode"
+          }
+        }
+      ]
+    }
+  }
+}

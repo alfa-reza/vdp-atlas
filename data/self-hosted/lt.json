@@ -33,10 +33,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Auto service company in Kaunas, Lithuania. Reporting contact only via security.txt; no testing authorization is stated.",
-      "id": "Perusahaan servis mobil di Kaunas, Lituania. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Auto service company in Kaunas, Lithuania. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
     "id": "lt-autoaibe",
@@ -71,10 +68,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Lithuanian company domain. Reporting contact only via security.txt; no testing authorization is stated.",
-      "id": "Domain perusahaan Lituania. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Lithuanian company domain. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
     "id": "lt-barbora",
@@ -110,10 +104,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Lithuanian online grocery Barbora; the Lithuanian and Latvian domains share one security contact. Reporting contact only via security.txt; no testing authorization is stated.",
-      "id": "Toko bahan makanan daring Lituania Barbora; domain Lituania dan Latvia berbagi satu kontak keamanan. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Lithuanian online grocery Barbora; the Lithuanian and Latvian domains share one security contact. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
     "id": "lt-bite",
@@ -150,10 +141,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bite Group responsible disclosure program covering Lithuania and Latvia, with scoped vulnerability search and rewards.",
-      "id": "Program responsible disclosure Bite Group untuk Lithuania dan Latvia, dengan pencarian kerentanan dalam scope dan imbalan."
-    }
+    "notes": "Bite Group responsible disclosure program covering Lithuania and Latvia, with scoped vulnerability search and rewards."
   },
   {
     "id": "lt-ignitis-grupe",
@@ -190,10 +178,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ignitis group contacts page asks that information security incidents be reported to soc@ignitis.lt (PGP available); no testing authorization is stated.",
-      "id": "Halaman kontak Ignitis grupė meminta insiden keamanan informasi dilaporkan ke soc@ignitis.lt (PGP tersedia); tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ignitis group contacts page asks that information security incidents be reported to soc@ignitis.lt (PGP available); no testing authorization is stated."
   },
   {
     "id": "lt-maxima",
@@ -231,10 +216,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for the Maxima group, covering maxima.lt and maxima.ee through the group SOC; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk grup Maxima, mencakup maxima.lt dan maxima.ee melalui SOC grup; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for the Maxima group, covering maxima.lt and maxima.ee through the group SOC; no testing authorization is stated."
   },
   {
     "id": "lt-mes-darom",
@@ -270,10 +252,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Mes darom; no testing authorization is stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Mes darom; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Mes darom; no testing authorization is stated."
   },
   {
     "id": "lt-nksc-cert-lt",
@@ -309,10 +288,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. National CVD channel: report vulnerabilities to NKSC and the affected organisation within 24 hours, public disclosure only after 90 days; report via the responsible-disclosure form or cert@nksc.lt (PGP); manual/passive methods preferred, stop once a flaw is confirmed.",
-      "id": "Terbuka untuk peneliti internasional. Kanal CVD nasional: laporkan kerentanan ke NKSC dan organisasi terdampak dalam 24 jam, pengungkapan publik hanya setelah 90 hari; lapor via formulir atau cert@nksc.lt (PGP); utamakan metode manual/pasif, berhenti begitu celah terkonfirmasi."
-    }
+    "notes": "Open to international researchers. National CVD channel: report vulnerabilities to NKSC and the affected organisation within 24 hours, public disclosure only after 90 days; report via the responsible-disclosure form or cert@nksc.lt (PGP); manual/passive methods preferred, stop once a flaw is confirmed."
   },
   {
     "id": "lt-olybet",
@@ -348,10 +324,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "lt-pasvalys",
@@ -386,10 +359,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing permission is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing permission is stated."
   },
   {
     "id": "lt-scoris",
@@ -425,10 +395,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing permission is stated.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing permission is stated."
   },
   {
     "id": "lt-seb-bankas",
@@ -454,10 +421,7 @@
       "none"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "SEB does not provide any financial reward for reporting vulnerabilities.",
-      "id": "SEB tidak memberikan imbalan finansial untuk pelaporan kerentanan."
-    },
+    "reward_details": "SEB does not provide any financial reward for reporting vulnerabilities.",
     "languages": [
       "EN",
       "LT"
@@ -465,10 +429,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "SEB bankas's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Lithuanian-language version of the page is also published.",
-      "id": "Halaman pelaporan kerentanan SEB bankas menerima laporan melalui surel dengan kunci PGP opsional dan memungkinkan laporan anonim. Halaman tersebut menyatakan bahwa penemuan kerentanan tidak menjadi alasan untuk aktivitas melanggar hukum dan SEB tidak membayar imbalan finansial. Tidak ada pernyataan safe harbor; versi halaman dalam bahasa Lituania juga tersedia."
-    },
+    "notes": "SEB bankas's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Lithuanian-language version of the page is also published.",
     "program_type": "passive"
   },
   {
@@ -496,20 +457,14 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "USD 200 to 15,000 per published payout range; check official policy for current tiers.",
-      "id": "USD 200 to 15.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
-    },
+    "reward_details": "USD 200 to 15,000 per published payout range; check official policy for current tiers.",
     "languages": [
       "unknown"
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Published payouts up to USD 15,000. Check the official policy for current scope and rules.",
-      "id": "Pembayaran terpublikasi hingga USD 15.000. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Published payouts up to USD 15,000. Check the official policy for current scope and rules."
   },
   {
     "id": "lt-vilnius-cyber-grid",
@@ -544,10 +499,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no Hall of Fame verified; city CSIRT for *.vilnius.lt, mailboxes monitored continuously; csirt@vilnius.lt; active testing only inside the official paid competition (see PAID); passive-findings channel",
-      "id": "Terbuka untuk peneliti internasional. tanpa Hall of Fame terverifikasi; CSIRT kota untuk *.vilnius.lt, kotak surat dipantau terus-menerus; csirt@vilnius.lt; pengujian aktif hanya di dalam kompetisi berbayar resmi (lihat PAID); kanal temuan pasif"
-    }
+    "notes": "Open to international researchers. no Hall of Fame verified; city CSIRT for *.vilnius.lt, mailboxes monitored continuously; csirt@vilnius.lt; active testing only inside the official paid competition (see PAID); passive-findings channel"
   },
   {
     "id": "lt-vilnius-university-litnet",
@@ -582,9 +534,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; abuse contact only (cert@vu.lt via RIPE, weak verification); confirm on official vu.lt page first",
-      "id": "tanpa pengakuan terjanji; kanal temuan pasif; hanya kontak abuse (cert@vu.lt via RIPE, verifikasi lemah); konfirmasi di halaman resmi vu.lt dulu"
-    }
+    "notes": "no recognition promised; passive-findings channel; abuse contact only (cert@vu.lt via RIPE, weak verification); confirm on official vu.lt page first"
   }
 ]

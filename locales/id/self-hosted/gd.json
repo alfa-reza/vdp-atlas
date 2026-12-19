@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "GD"
+  },
+  "entries": {
+    "gd-grenada-national-csirt": {
+      "notes": "CSIRT nasional yang menyediakan manajemen insiden, intelijen ancaman, dan edukasi. Situs memuat email dan telepon ((473) 423-2478) tetapi tidak ada VDP, cakupan, safe harbor, atau pengakuan. Hanya kanal pelaporan pasif."
+    }
+  },
+  "_hashes": {
+    "gd-grenada-national-csirt": {
+      "notes": "2ba0188e"
+    }
+  }
+}

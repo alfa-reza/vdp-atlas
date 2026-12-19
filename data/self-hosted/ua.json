@@ -34,10 +34,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian agricultural machinery parts retailer. Its security.txt lists rman10@agro-center.com.ua with Ukrainian, Russian, and English preferred. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
-      "id": "Pengecer suku cadang mesin pertanian Ukraina. security.txt-nya mencantumkan rman10@agro-center.com.ua dengan bahasa Ukraina, Rusia, dan Inggris. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
-    }
+    "notes": "Ukrainian agricultural machinery parts retailer. Its security.txt lists rman10@agro-center.com.ua with Ukrainian, Russian, and English preferred. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
     "id": "ua-arma",
@@ -73,10 +70,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian national agency for tracing and managing assets derived from corruption and other crimes. Its security.txt lists security@arma.gov.ua. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
-      "id": "Lembaga nasional Ukraina untuk penelusuran dan pengelolaan aset hasil korupsi dan kejahatan lain. security.txt-nya mencantumkan security@arma.gov.ua. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
-    }
+    "notes": "Ukrainian national agency for tracing and managing assets derived from corruption and other crimes. Its security.txt lists security@arma.gov.ua. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
     "id": "ua-autoline",
@@ -113,10 +107,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via parent Linemedia; the security.txt states no testing is authorized.",
-      "id": "Kontak pelaporan saja melalui induk Linemedia; security.txt menyatakan tidak ada pengujian yang diizinkan."
-    }
+    "notes": "Reporting contact only via parent Linemedia; the security.txt states no testing is authorized."
   },
   {
     "id": "ua-avrora",
@@ -150,10 +141,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official policy invites vulnerability reporting within avrora.ua scope with good faith protection.",
-      "id": "Policy resmi mengundang pelaporan kerentanan dalam scope avrora.ua dengan perlindungan itikad baik."
-    }
+    "notes": "Official policy invites vulnerability reporting within avrora.ua scope with good faith protection."
   },
   {
     "id": "ua-biotus",
@@ -187,10 +175,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official policy permits testing Biotus web apps, domains, and mobile apps within scope.",
-      "id": "Policy resmi mengizinkan pengujian aplikasi web, domain, dan aplikasi mobile Biotus dalam scope."
-    }
+    "notes": "Official policy permits testing Biotus web apps, domains, and mobile apps within scope."
   },
   {
     "id": "ua-cert-ua",
@@ -225,10 +210,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CERT of Ukraine under the State Service of Special Communications and Information Protection. Its published security.txt lists cert@cert.gov.ua, telephone contacts and a PGP key; no disclosure policy or safe-harbor statement is published.",
-      "id": "CERT nasional Ukraina di bawah Layanan Komunikasi Khusus dan Perlindungan Informasi Negara. security.txt resminya mencantumkan cert@cert.gov.ua, kontak telepon, dan kunci PGP; tidak ada kebijakan pengungkapan atau pernyataan safe harbor yang dipublikasikan."
-    },
+    "notes": "National CERT of Ukraine under the State Service of Special Communications and Information Protection. Its published security.txt lists cert@cert.gov.ua, telephone contacts and a PGP key; no disclosure policy or safe-harbor statement is published.",
     "program_type": "passive"
   },
   {
@@ -265,10 +247,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian web hosting provider. Its security.txt lists security@cityhost.net.ua. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
-      "id": "Penyedia web hosting Ukraina. security.txt-nya mencantumkan security@cityhost.net.ua. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
-    }
+    "notes": "Ukrainian web hosting provider. Its security.txt lists security@cityhost.net.ua. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
     "id": "ua-comfy",
@@ -303,10 +282,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-cvk",
@@ -342,10 +318,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukraine's central election commission. Its security.txt lists bugbounty@cvk.gov.ua with English and Ukrainian preferred. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only.",
-      "id": "Komisi pemilihan umum pusat Ukraina. security.txt-nya mencantumkan bugbounty@cvk.gov.ua dengan bahasa Inggris dan Ukraina. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
-    }
+    "notes": "Ukraine's central election commission. Its security.txt lists bugbounty@cvk.gov.ua with English and Ukrainian preferred. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
     "id": "ua-czo",
@@ -381,10 +354,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian central certification authority under the Ministry of Digital Transformation. Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Otoritas sertifikasi pusat Ukraina di bawah Kementerian Transformasi Digital. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ukrainian central certification authority under the Ministry of Digital Transformation. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-de-novo",
@@ -420,10 +390,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian cloud services provider. Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Penyedia layanan cloud Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ukrainian cloud services provider. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-deltahost",
@@ -458,10 +425,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian hosting provider. Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Penyedia hosting Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ukrainian hosting provider. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-deposit-guarantee-fund",
@@ -496,10 +460,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; the security.txt expired in December 2025 and no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; security.txt kedaluwarsa Desember 2025 dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; the security.txt expired in December 2025 and no testing authorization is stated."
   },
   {
     "id": "ua-diia",
@@ -535,10 +496,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-dpsu",
@@ -574,10 +532,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-drv",
@@ -613,10 +568,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian state register of voters, contact via the Central Election Commission. Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Register pemilih negara Ukraina, kontak melalui Komisi Pemilihan Umum Pusat. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ukrainian state register of voters, contact via the Central Election Commission. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-endorphone",
@@ -651,10 +603,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-eridon",
@@ -690,10 +639,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian agricultural distributor. Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Distributor pertanian Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ukrainian agricultural distributor. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-fozzyshop",
@@ -729,10 +675,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian online shop of the Fozzy Group. Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Toko daring Ukraina dari Fozzy Group. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ukrainian online shop of the Fozzy Group. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-gas-ua",
@@ -767,10 +710,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian gas services site gas.ua. Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Situs layanan gas Ukraina gas.ua. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ukrainian gas services site gas.ua. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-grmu",
@@ -806,10 +746,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian gas distribution networks company. Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Perusahaan jaringan distribusi gas Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ukrainian gas distribution networks company. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-hosting-ukraine",
@@ -837,25 +774,18 @@
       "unknown"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Rewards from 50 to 1000 USD depending on severity.",
-      "id": "Imbalan 50 sampai 1000 USD tergantung tingkat keparahan."
-    },
+    "reward_details": "Rewards from 50 to 1000 USD depending on severity.",
     "languages": [
       "EN",
       "UK"
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Email first to ask about submitting a report and test exploitability only after consent is given.",
-      "id": "Kirim email terlebih dahulu untuk menanyakan pengajuan laporan dan uji eksploitasi hanya setelah persetujuan diberikan."
+      "description": "Email first to ask about submitting a report and test exploitability only after consent is given."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bug bounty program for vulnerabilities such as unauthorized access and privilege escalation; email first and test only after consent.",
-      "id": "Program bug bounty untuk kerentanan seperti akses tidak sah dan eskalasi hak istimewa; kirim email terlebih dahulu dan uji hanya setelah persetujuan."
-    }
+    "notes": "Bug bounty program for vulnerabilities such as unauthorized access and privilege escalation; email first and test only after consent."
   },
   {
     "id": "ua-id-gov-ua",
@@ -891,10 +821,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian integrated electronic identification system. Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Sistem identifikasi elektronik terpadu Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Ukrainian integrated electronic identification system. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-irbis-nbuv",
@@ -929,10 +856,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Library portal of the National Academy of Sciences of Ukraine (Vernadsky National Library). Only a security.txt reporting contact is published; no testing authorization is stated.",
-      "id": "Portal perpustakaan Akademi Ilmu Pengetahuan Nasional Ukraina (Perpustakaan Nasional Vernadsky). Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Library portal of the National Academy of Sciences of Ukraine (Vernadsky National Library). Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
     "id": "ua-japan-cars",
@@ -967,10 +891,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-jetsetter",
@@ -1007,10 +928,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists hawkandroid@gmail.com as a reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt hanya mencantumkan hawkandroid@gmail.com sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists hawkandroid@gmail.com as a reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-kg",
@@ -1045,10 +963,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official policy permits technical security testing, with no monetary bounty.",
-      "id": "Policy resmi mengizinkan pengujian keamanan teknis, tanpa bounty uang."
-    }
+    "notes": "Official policy permits technical security testing, with no monetary bounty."
   },
   {
     "category": "university",
@@ -1070,10 +985,7 @@
       "EN"
     ],
     "name": "Kherson State University",
-    "notes": {
-      "en": "Ukrainian-language vulnerability reporting page in force since 7 August 2026, with a machine-readable security.txt. It excludes social engineering, physical access and content modification, and says the university has no bug bounty but can publicly thank researchers on request.",
-      "id": "Halaman pelaporan kerentanan berbahasa Ukraina yang berlaku sejak 7 Agustus 2026, dengan security.txt yang dapat dibaca mesin. Halaman ini mengecualikan social engineering, akses fisik, dan perubahan konten, serta menyatakan universitas tidak punya bug bounty tetapi dapat berterima kasih secara publik bila peneliti menginginkannya."
-    },
+    "notes": "Ukrainian-language vulnerability reporting page in force since 7 August 2026, with a machine-readable security.txt. It excludes social engineering, physical access and content modification, and says the university has no bug bounty but can publicly thank researchers on request.",
     "official_url": "https://kspu.edu/",
     "pgp_key_url": null,
     "policy_url": "https://kspu.edu/security",
@@ -1122,10 +1034,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists admin.odessa@gmail.com as a reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt hanya mencantumkan admin.odessa@gmail.com sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists admin.odessa@gmail.com as a reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-land-gov-ua",
@@ -1161,10 +1070,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists adyrkhaev@land.gov.ua as a reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt hanya mencantumkan adyrkhaev@land.gov.ua sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists adyrkhaev@land.gov.ua as a reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-lifecell",
@@ -1199,10 +1105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-macpaw",
@@ -1229,24 +1132,17 @@
       "thanks"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Reports are triaged and rewarded according to the rules of the MacPaw bug bounty program hosted on HackerOne; amounts are not published on the MacPaw policy page.",
-      "id": "Laporan dinilai dan diberi imbalan menurut aturan program bug bounty MacPaw di HackerOne; besaran tidak dipublikasikan di halaman kebijakan MacPaw."
-    },
+    "reward_details": "Reports are triaged and rewarded according to the rules of the MacPaw bug bounty program hosted on HackerOne; amounts are not published on the MacPaw policy page.",
     "languages": [
       "EN"
     ],
     "restriction": {
       "type": "other",
-      "en": "Testing must use test accounts only; the bug bounty program itself is hosted on HackerOne.",
-      "id": "Pengujian hanya boleh memakai akun uji; program bug bounty-nya sendiri dijalankan di HackerOne."
+      "description": "Testing must use test accounts only; the bug bounty program itself is hosted on HackerOne."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian software developer (Kyiv). Self-published vulnerability disclosure policy with email intake at security@macpaw.com and explicit no-legal-action pledge. Rewards are handled by its HackerOne bug bounty program, which is separate from the email VDP. Prohibits testing with anything other than test accounts.",
-      "id": "Pengembang perangkat lunak Ukraina (Kyiv). Kebijakan pengungkapan kerentanan diterbitkan sendiri dengan saluran email security@macpaw.com dan janji eksplisit untuk tidak menempuh jalur hukum. Imbalan ditangani program bug bounty HackerOne, terpisah dari VDP email. Pengujian hanya boleh memakai akun uji."
-    },
+    "notes": "Ukrainian software developer (Kyiv). Self-published vulnerability disclosure policy with email intake at security@macpaw.com and explicit no-legal-action pledge. Rewards are handled by its HackerOne bug bounty program, which is separate from the email VDP. Prohibits testing with anything other than test accounts.",
     "program_type": "active"
   },
   {
@@ -1282,10 +1178,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-mfa",
@@ -1321,10 +1214,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists it-security@mfa.gov.ua as a reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt hanya mencantumkan it-security@mfa.gov.ua sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists it-security@mfa.gov.ua as a reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-minregion",
@@ -1360,10 +1250,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists doc@minregion.gov.ua as a reporting contact only; no testing authorization is stated.",
-      "id": "Security.txt hanya mencantumkan doc@minregion.gov.ua sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists doc@minregion.gov.ua as a reporting contact only; no testing authorization is stated."
   },
   {
     "id": "ua-national-university-zaporizhzhia-polytechnic",
@@ -1400,10 +1287,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists nuzpcontact@gmail.com for security reports; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan nuzpcontact@gmail.com untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists nuzpcontact@gmail.com for security reports; no testing authorization is stated."
   },
   {
     "id": "ua-okko",
@@ -1438,10 +1322,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only via the group security address; the security.txt expired in August 2024 and no testing authorization is stated.",
-      "id": "Kontak pelaporan saja melalui alamat keamanan grup; security.txt kedaluwarsa Agustus 2024 dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only via the group security address; the security.txt expired in August 2024 and no testing authorization is stated."
   },
   {
     "id": "ua-overblock",
@@ -1477,10 +1358,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "OverBlock provides managed blockchain data apps and a vulnerability reporting policy with advisory credit. Reporting channel only; no permission to test is stated.",
-      "id": "OverBlock menyediakan aplikasi data blockchain terkelola dan kebijakan pelaporan kerentanan dengan kredit advisory. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "OverBlock provides managed blockchain data apps and a vulnerability reporting policy with advisory credit. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "ua-pethouse",
@@ -1515,10 +1393,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official policy invites research on the site, apps, and public APIs, with thanks recognition and no reward duty.",
-      "id": "Policy resmi mengundang riset pada situs, aplikasi, dan API publik, dengan pengakuan thanks dan tanpa kewajiban reward."
-    }
+    "notes": "Official policy invites research on the site, apps, and public APIs, with thanks recognition and no reward duty."
   },
   {
     "id": "ua-podushka",
@@ -1554,10 +1429,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian home goods store; security.txt lists a security email but its expiry date was 2026-12-01, so verify the contact before reporting. No testing authorization is stated, so report findings only and do not test without permission.",
-      "id": "Toko perlengkapan rumah Ukraina; security.txt mencantumkan email keamanan tetapi tanggal kedaluwarsanya 2026-12-01, jadi verifikasi kontaknya sebelum melapor. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
-    }
+    "notes": "Ukrainian home goods store; security.txt lists a security email but its expiry date was 2026-12-01, so verify the contact before reporting. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
     "id": "ua-privatbank",
@@ -1585,24 +1457,17 @@
       "none"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Rewards of up to USD 1,000 (paid in hryvnia equivalent) for confirmed and remediated vulnerabilities. The USD 1,000 limit is indicative; for systemic high-risk vulnerabilities the reward may exceed USD 1,000.",
-      "id": "Hadiah hingga USD 1.000 (dibayarkan setara hryvnia) untuk kerentanan yang terkonfirmasi dan diperbaiki. Batas USD 1.000 bersifat indikatif; untuk kerentanan sistemik berisiko tinggi, hadiah dapat melebihi USD 1.000."
-    },
+    "reward_details": "Rewards of up to USD 1,000 (paid in hryvnia equivalent) for confirmed and remediated vulnerabilities. The USD 1,000 limit is indicative; for systemic high-risk vulnerabilities the reward may exceed USD 1,000.",
     "languages": [
       "UK"
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Researchers must test only with their own (or authorized) accounts and notify the bank at least 3 days before testing.",
-      "id": "Peneliti hanya boleh menguji dengan akun miliknya sendiri (atau yang diizinkan) dan memberi tahu bank minimal 3 hari sebelum pengujian."
+      "description": "Researchers must test only with their own (or authorized) accounts and notify the bank at least 3 days before testing."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Self-hosted bug bounty program run by PrivatBank (the portal is bugbounty.privatbank.ua, not a third-party platform). Public pages state rewards up to USD 1,000 and rules requiring researchers to use their own accounts and to notify the bank at least 3 days before testing.",
-      "id": "Program bug bounty milik PrivatBank sendiri (portal bugbounty.privatbank.ua, bukan platform pihak ketiga). Halaman publik mencantumkan hadiah hingga USD 1.000 dan aturan yang mewajibkan peneliti memakai akun sendiri serta memberi tahu bank minimal 3 hari sebelum pengujian."
-    },
+    "notes": "Self-hosted bug bounty program run by PrivatBank (the portal is bugbounty.privatbank.ua, not a third-party platform). Public pages state rewards up to USD 1,000 and rules requiring researchers to use their own accounts and to notify the bank at least 3 days before testing.",
     "program_type": "active"
   },
   {
@@ -1639,10 +1504,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian government platform for business feedback; security.txt points to the operator security email. No testing authorization is stated, so report findings only and do not test without permission.",
-      "id": "Platform pemerintah Ukraina untuk masukan dari dunia usaha; security.txt mengarah ke email keamanan operatornya. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
-    }
+    "notes": "Ukrainian government platform for business feedback; security.txt points to the operator security email. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
     "id": "ua-redo",
@@ -1679,10 +1541,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian hosting and domain registrar; security.txt lists a support email contact. No testing authorization is stated, so report findings only and do not test without permission.",
-      "id": "Penyedia hosting dan registrar domain Ukraina; security.txt mencantumkan kontak email dukungan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
-    }
+    "notes": "Ukrainian hosting and domain registrar; security.txt lists a support email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
     "id": "ua-rivne-city-council",
@@ -1718,10 +1577,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Rivne city council website; security.txt lists an admin email contact. No testing authorization is stated, so report findings only and do not test without permission.",
-      "id": "Situs dewan kota Rivne; security.txt mencantumkan kontak email admin. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
-    }
+    "notes": "Rivne city council website; security.txt lists an admin email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
     "id": "ua-s-pro",
@@ -1757,10 +1613,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "S-PRO builds AI agents and software for banks; its security.txt lists a devops contact. Reporting channel only; no permission to test is stated.",
-      "id": "S-PRO membangun agen AI dan perangkat lunak untuk bank; security.txt-nya mencantumkan kontak devops. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "S-PRO builds AI agents and software for banks; its security.txt lists a devops contact. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "ua-sendpulse",
@@ -1796,10 +1649,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Email marketing and chatbot platform; security.txt lists a support email contact. No testing authorization is stated, so report findings only and do not test without permission.",
-      "id": "Platform email marketing dan chatbot; security.txt mencantumkan kontak email dukungan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
-    }
+    "notes": "Email marketing and chatbot platform; security.txt lists a support email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
     "id": "ua-silpo-voyage",
@@ -1835,10 +1685,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Travel service of the Fozzy Group; security.txt points to the group application security email. No testing authorization is stated, so report findings only and do not test without permission.",
-      "id": "Layanan perjalanan Fozzy Group; security.txt mengarah ke email keamanan aplikasi grup tersebut. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
-    }
+    "notes": "Travel service of the Fozzy Group; security.txt points to the group application security email. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
     "id": "ua-the-capital",
@@ -1873,10 +1720,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Kyiv real estate agency; security.txt lists a developer email contact. No testing authorization is stated, so report findings only and do not test without permission.",
-      "id": "Agensi properti di Kyiv; security.txt mencantumkan kontak email pengembang. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
-    }
+    "notes": "Kyiv real estate agency; security.txt lists a developer email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
     "id": "ua-udpu",
@@ -1911,10 +1755,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists ioc@udpu.edu.ua for security reports (the security.txt expiry date has passed); no testing authorization is stated.",
-      "id": "Security.txt mencantumkan ioc@udpu.edu.ua untuk laporan keamanan (tanggal kedaluwarsa security.txt sudah lewat); tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists ioc@udpu.edu.ua for security reports (the security.txt expiry date has passed); no testing authorization is stated."
   },
   {
     "id": "ua-usainua",
@@ -1951,10 +1792,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists info@usain.ua for security reports; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan info@usain.ua untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists info@usain.ua for security reports; no testing authorization is stated."
   },
   {
     "id": "ua-vchasno",
@@ -1991,10 +1829,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists security@vchasno.ua for security reports; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan security@vchasno.ua untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists security@vchasno.ua for security reports; no testing authorization is stated."
   },
   {
     "id": "ua-vkksu",
@@ -2028,10 +1863,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ukrainian judicial qualification commission publishes an official security policy for vulnerability reports.",
-      "id": "Komisi kualifikasi hakim Ukraina menerbitkan kebijakan keamanan resmi untuk laporan kerentanan."
-    }
+    "notes": "Ukrainian judicial qualification commission publishes an official security policy for vulnerability reports."
   },
   {
     "id": "ua-vntu",
@@ -2065,15 +1897,11 @@
     ],
     "restriction": {
       "type": "students_staff",
-      "en": "Only VNTU staff and students may be admitted to the bug bounty program.",
-      "id": "Hanya staf dan mahasiswa VNTU yang dapat diterima dalam program bug bounty."
+      "description": "Only VNTU staff and students may be admitted to the bug bounty program."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Bug bounty admission is limited to VNTU staff and students; everyone may report harmful content.",
-      "id": "Penerimaan bug bounty terbatas untuk staf dan mahasiswa VNTU; semua orang boleh melaporkan konten berbahaya."
-    }
+    "notes": "Bug bounty admission is limited to VNTU staff and students; everyone may report harmful content."
   },
   {
     "id": "ua-work",
@@ -2108,10 +1936,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official rules invite responsible research in scope; no paid bounty, donations are made for confirmed reports.",
-      "id": "Aturan resmi mengundang riset bertanggung jawab dalam scope; tanpa bounty berbayar, donasi diberikan untuk laporan terkonfirmasi."
-    }
+    "notes": "Official rules invite responsible research in scope; no paid bounty, donations are made for confirmed reports."
   },
   {
     "id": "ua-yaware",
@@ -2147,9 +1972,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists security@yaware.com for security reports; no testing authorization is stated.",
-      "id": "Security.txt mencantumkan security@yaware.com untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists security@yaware.com for security reports; no testing authorization is stated."
   }
 ]

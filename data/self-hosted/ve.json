@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Venezuelan national casinos commission. Its RFC 9116 security.txt names security@cnc.gob.ve, but the Policy, Encryption and Acknowledgements fields all point to the homepage, where no disclosure policy or safe-harbor statement was found. Venezuela is handled as a passive-only country.",
-      "id": "Komisi kasino nasional Venezuela. security.txt RFC 9116-nya mencantumkan security@cnc.gob.ve, tetapi kolom Policy, Encryption, dan Acknowledgements semuanya mengarah ke halaman utama, yang tidak memuat kebijakan pengungkapan atau pernyataan safe harbor. Venezuela ditangani sebagai negara pasif saja."
-    },
+    "notes": "Venezuelan national casinos commission. Its RFC 9116 security.txt names security@cnc.gob.ve, but the Policy, Encryption and Acknowledgements fields all point to the homepage, where no disclosure policy or safe-harbor statement was found. Venezuela is handled as a passive-only country.",
     "program_type": "passive"
   },
   {
@@ -70,9 +67,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; public contacts stale; verify live before any contact, do not test actively",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; kontak publik basi; verifikasi live sebelum kontak apa pun, jangan uji aktif"
-    }
+    "notes": "no recognition promised; passive-findings channel; public contacts stale; verify live before any contact, do not test actively"
   }
 ]

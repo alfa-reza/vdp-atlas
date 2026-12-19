@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "credit on request (\"glad to credit you\"); ack ≤5 workdays; narrow scope (own site/systems; client systems are forwarded); hello@agiletech.vn",
-      "id": "kredit atas permintaan (\"glad to credit you\"); akui ≤5 hari kerja; cakupan sempit (situs/sistem sendiri; sistem klien diteruskan); hello@agiletech.vn"
-    }
+    "notes": "credit on request (\"glad to credit you\"); ack ≤5 workdays; narrow scope (own site/systems; client systems are forwarded); hello@agiletech.vn"
   },
   {
     "id": "vn-be-group-responsible-disclosure",
@@ -60,10 +57,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Be Group (BE GROUP JSC, Ho Chi Minh City), a Vietnamese ride-hailing and delivery company, publishes a responsible disclosure page. Reports go to bsrc@be.com.vn with a 48-hour response target and a list of out-of-scope issues. No safe harbor, reward or recognition statement.",
-      "id": "Be Group (BE GROUP JSC, Ho Chi Minh City), perusahaan ride-hailing dan pengiriman Vietnam, menerbitkan halaman pengungkapan yang bertanggung jawab. Laporan dikirim ke bsrc@be.com.vn dengan target respons 48 jam dan daftar masalah di luar cakupan. Tidak ada pernyataan safe harbor, imbalan, atau pengakuan."
-    },
+    "notes": "Be Group (BE GROUP JSC, Ho Chi Minh City), a Vietnamese ride-hailing and delivery company, publishes a responsible disclosure page. Reports go to bsrc@be.com.vn with a 48-hour response target and a list of out-of-scope issues. No safe harbor, reward or recognition statement.",
     "featured_beginner": false,
     "country_code": "VN",
     "pgp_key_url": null,
@@ -106,10 +100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Encrypt reports with the published PGP key. Reporting contact only; no testing permission is stated.",
-      "id": "Enkripsi laporan dengan kunci PGP yang diterbitkan. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Encrypt reports with the published PGP key. Reporting contact only; no testing permission is stated."
   },
   {
     "id": "vn-ctc-smart-tech-vulnerability-disclosure",
@@ -135,10 +126,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "CTC Smart Tech, a Hanoi IT services company, publishes a vulnerability disclosure page. Reports go to minh@smarttechctc.io; researchers must avoid real user data, DoS and pivoting beyond a minimal PoC, and valid reports are acknowledged within 48 hours. No safe-harbor or reward statement.",
-      "id": "CTC Smart Tech, perusahaan layanan TI di Hanoi, menerbitkan halaman pengungkapan kerentanan. Laporan dikirim ke minh@smarttechctc.io; peneliti harus menghindari data pengguna asli, DoS, dan pelanggaran batas di luar PoC minimal, dan laporan yang valid dikonfirmasi dalam 48 jam. Tidak ada pernyataan safe harbor atau imbalan."
-    },
+    "notes": "CTC Smart Tech, a Hanoi IT services company, publishes a vulnerability disclosure page. Reports go to minh@smarttechctc.io; researchers must avoid real user data, DoS and pivoting beyond a minimal PoC, and valid reports are acknowledged within 48 hours. No safe-harbor or reward statement.",
     "featured_beginner": false,
     "country_code": "VN",
     "pgp_key_url": null,
@@ -173,10 +161,7 @@
       "thanks"
     ],
     "restriction": null,
-    "notes": {
-      "en": "FPT Software, the software arm of FPT Corporation (Hanoi), runs this vulnerability disclosure page. Reports go by email to security_report@fpt.com; FPT says it publishes advisories and uses a security-announce mailing list to credit reporters. The page states no safe harbor and offers no reward.",
-      "id": "FPT Software, unit perangkat lunak FPT Corporation (Hanoi), menjalankan halaman pengungkapan kerentanan ini. Laporan dikirim lewat email ke security_report@fpt.com; FPT menyatakan menerbitkan advisory dan memakai milis security-announce untuk memberi kredit kepada pelapor. Halaman ini tidak menyatakan safe harbor dan tidak menawarkan imbalan."
-    },
+    "notes": "FPT Software, the software arm of FPT Corporation (Hanoi), runs this vulnerability disclosure page. Reports go by email to security_report@fpt.com; FPT says it publishes advisories and uses a security-announce mailing list to credit reporters. The page states no safe harbor and offers no reward.",
     "featured_beginner": false,
     "country_code": "VN",
     "pgp_key_url": null,
@@ -219,10 +204,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Provincial hotline for reporting network safety and security incidents in Ha Tinh, operated by the Cyber Security and High-Tech Crime Prevention Division of the provincial police. Contacts: phone 069.292.6555, email anm.cat@hatinh.gov.vn, mobile/Zalo/Telegram 099.338.6777.",
-      "id": "Saluran darurat pelaporan insiden an toàn thông tin mạng cấp tỉnh Hà Tĩnh, dikelola Phòng An ninh mạng và phòng chống tội phạm công nghệ cao, Công an tỉnh. Kontak: telepon 069.292.6555, email anm.cat@hatinh.gov.vn, ponsel/Zalo/Telegram 099.338.6777."
-    }
+    "notes": "Provincial hotline for reporting network safety and security incidents in Ha Tinh, operated by the Cyber Security and High-Tech Crime Prevention Division of the provincial police. Contacts: phone 069.292.6555, email anm.cat@hatinh.gov.vn, mobile/Zalo/Telegram 099.338.6777."
   },
   {
     "id": "vn-hung-yen-province",
@@ -258,10 +240,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; the only provincial security.txt in Vietnam; contact is a personal Gmail (doanhuumanh@gmail.com); weak professionalism signal; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; satu-satunya security.txt provinsi di Vietnam; kontak berupa Gmail pribadi (doanhuumanh@gmail.com); sinyal profesionalisme lemah; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; the only provincial security.txt in Vietnam; contact is a personal Gmail (doanhuumanh@gmail.com); weak professionalism signal; passive-findings channel"
   },
   {
     "id": "vn-ncsc-vietnam-vulnerability-warning-portal-canhbao-ncsc-gov-vn",
@@ -296,10 +275,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National Cyber Security Monitoring Centre (NCSC, Authority of Information Security) portal. Accepts vulnerability alerts for any .vn website whose owner does not respond, plus phishing, attack-incident and other reports. No safe harbor, HoF or reward are stated.",
-      "id": "Portal National Cyber Security Monitoring Centre (NCSC, Cục An toàn thông tin). Menerima peringatan kerentanan untuk situs .vn mana pun yang pemiliknya tidak merespons, serta laporan phishing, insiden serangan, dan lainnya. Tidak ada safe harbor, Hall of Fame, atau hadiah."
-    }
+    "notes": "National Cyber Security Monitoring Centre (NCSC, Authority of Information Security) portal. Accepts vulnerability alerts for any .vn website whose owner does not respond, plus phishing, attack-incident and other reports. No safe harbor, HoF or reward are stated."
   },
   {
     "id": "vn-nst-group-vulnerability-disclosure",
@@ -325,10 +301,7 @@
       "none"
     ],
     "restriction": null,
-    "notes": {
-      "en": "NST Group (National Security Technology JSC), a Hanoi security-technology company, runs a Vulnerability Disclosure Centre for its devices and software. The page gives contact@nstgroup.vn, promises acknowledgement within 3 working days and an initial assessment within 7 working days, and publishes severity classes and a disclosure table. No safe-harbor or reward statement.",
-      "id": "NST Group (National Security Technology JSC), perusahaan teknologi keamanan di Hanoi, menjalankan Pusat Pengungkapan Kerentanan untuk perangkat dan perangkat lunaknya. Halaman itu mencantumkan contact@nstgroup.vn, menjanjikan konfirmasi dalam 3 hari kerja dan penilaian awal dalam 7 hari kerja, serta memuat kelas keparahan dan tabel pengungkapan. Tidak ada pernyataan safe harbor atau imbalan."
-    },
+    "notes": "NST Group (National Security Technology JSC), a Hanoi security-technology company, runs a Vulnerability Disclosure Centre for its devices and software. The page gives contact@nstgroup.vn, promises acknowledgement within 3 working days and an initial assessment within 7 working days, and publishes severity classes and a disclosure table. No safe-harbor or reward statement.",
     "featured_beginner": false,
     "country_code": "VN",
     "pgp_key_url": null,
@@ -370,10 +343,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The MICT Authority of Information Security homepage offers reporting for information-security incidents, IoC sharing, impersonation, malware and online fraud. No VDP terms, safe harbor, HoF or reward are published.",
-      "id": "Halaman Cục An toàn thông tin (Kementerian Informasi dan Komunikasi) menyediakan pelaporan insiden keamanan informasi, berbagi IoC, penipuan identitas, malware, dan penipuan daring. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
-    }
+    "notes": "The MICT Authority of Information Security homepage offers reporting for information-security incidents, IoC sharing, impersonation, malware and online fraud. No VDP terms, safe harbor, HoF or reward are published."
   },
   {
     "id": "vn-vingroup-vdp",
@@ -403,13 +373,9 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "Only High or Critical severity reports (CVSS 7.0 or above) are accepted.",
-      "id": "Hanya laporan dengan tingkat keparahan Tinggi atau Kritis (CVSS 7.0 ke atas) yang diterima."
+      "description": "Only High or Critical severity reports (CVSS 7.0 or above) are accepted."
     },
-    "notes": {
-      "en": "Group-wide VDP owned by Vingroup and operated by its cybersecurity unit VinSOC (Hanoi). Reports go to vdp@vinsoc.vn. The policy grants limited legal safe harbor for good-faith research that fully follows it, accepts only High or Critical severity reports (CVSS 7.0+), and says it is not a bug bounty; recognition may be a Hall of Fame listing, advisory credit or a thank-you letter.",
-      "id": "VDP tingkat grup milik Vingroup yang dioperasikan oleh unit keamanan sibernya, VinSOC (Hanoi). Laporan dikirim ke vdp@vinsoc.vn. Kebijakan ini memberikan safe harbor hukum terbatas untuk riset niat baik yang sepenuhnya mematuhinya, hanya menerima laporan berkeparahan Tinggi atau Kritis (CVSS 7.0+), dan menyatakan bahwa ini bukan bug bounty; pengakuan dapat berupa pencantuman di Hall of Fame, kredit pada advisory, atau surat terima kasih."
-    },
+    "notes": "Group-wide VDP owned by Vingroup and operated by its cybersecurity unit VinSOC (Hanoi). Reports go to vdp@vinsoc.vn. The policy grants limited legal safe harbor for good-faith research that fully follows it, accepts only High or Critical severity reports (CVSS 7.0+), and says it is not a bug bounty; recognition may be a Hall of Fame listing, advisory credit or a thank-you letter.",
     "featured_beginner": false,
     "country_code": "VN",
     "pgp_key_url": null,
@@ -452,10 +418,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Long-standing HoF (legacy Zalo page; re-verify live); explicit safe harbor stated in policy; disclosure ≥90 days; scope: all VNG digital assets; vsrc@vng.com.vn.",
-      "id": "HoF lama (halaman Zalo lama; verifikasi ulang langsung); safe harbor eksplisit tertulis di kebijakan; pengungkapan ≥90 hari; cakupan: seluruh aset digital VNG; vsrc@vng.com.vn."
-    }
+    "notes": "Long-standing HoF (legacy Zalo page; re-verify live); explicit safe harbor stated in policy; disclosure ≥90 days; scope: all VNG digital assets; vsrc@vng.com.vn."
   },
   {
     "id": "vn-z-soft-responsible-disclosure",
@@ -481,10 +444,7 @@
       "thanks"
     ],
     "restriction": null,
-    "notes": {
-      "en": "Z-SOFT is a Vietnamese software and SaaS company. Its security page asks for reports to security@z-soft.com.vn, promises acknowledgement within 72 hours, says it will not take legal action against good-faith researchers who follow the rules, and credits reporters by name on request. No payment.",
-      "id": "Z-SOFT adalah perusahaan perangkat lunak dan SaaS Vietnam. Halaman keamanannya meminta laporan ke security@z-soft.com.vn, menjanjikan konfirmasi dalam 72 jam, menyatakan tidak akan menempuh tindakan hukum terhadap peneliti niat baik yang mengikuti aturan, dan memberi kredit nama kepada pelapor bila diminta. Tidak ada pembayaran."
-    },
+    "notes": "Z-SOFT is a Vietnamese software and SaaS company. Its security page asks for reports to security@z-soft.com.vn, promises acknowledgement within 72 hours, says it will not take legal action against good-faith researchers who follow the rules, and credits reporters by name on request. No payment.",
     "featured_beginner": false,
     "country_code": "VN",
     "pgp_key_url": null,

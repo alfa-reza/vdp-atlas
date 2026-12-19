@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MN"
+  },
+  "entries": {
+    "mn-dreamon-vulnerability-disclosure": {
+      "notes": "Halaman kepatuhan mengundang pengungkapan bertanggung jawab ke security@dreamon.mn; konfirmasi dalam satu hari kerja dan triase dalam lima hari. Tidak ada janji safe harbor."
+    },
+    "mn-mncert-cc-mongolia": {
+      "notes": "tanpa pengakuan yang dijanjikan; CERT komunitas non-pemerintah (anggota operasional APCERT/FIRST), pemantauan phishing dan statistik ancaman; kanal koordinasi, bukan VDP; kanal temuan pasif. Mongolia punya tiga CERT: National CSIRT (ncsirt.gov.mn), MNCERT/CC NGO ini, dan Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, berdiri 2023 di bawah Kementerian Pengembangan Digital) yang tercantum terpisah di halaman Mongolia"
+    },
+    "mn-national-csirt-of-mongolia-mongolia": {
+      "notes": "tanpa pengakuan yang dijanjikan; contact@ncsirt.gov.mn; mencakup situs pemerintah termasuk Kota Ulaanbaatar; kanal temuan pasif"
+    },
+    "mn-public-csirt-of-mongolia-pubcert-incident-vulnerability-reporting": {
+      "notes": "RFC 2350 §4.1 mencantumkan laporan kerentanan sebagai salah satu insiden yang ditangani. Kontak: contact@pubcert.mn, hotline 113, formulir daring https://www.113.mn/report/. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau hadiah. Konstituen mencakup infrastruktur kritis, organisasi swasta, dan warga. Kelayakan peneliti asing tidak dinyatakan."
+    }
+  },
+  "_hashes": {
+    "mn-dreamon-vulnerability-disclosure": {
+      "notes": "d0b6b5a3"
+    },
+    "mn-mncert-cc-mongolia": {
+      "notes": "50c955a4"
+    },
+    "mn-national-csirt-of-mongolia-mongolia": {
+      "notes": "8c62a348"
+    },
+    "mn-public-csirt-of-mongolia-pubcert-incident-vulnerability-reporting": {
+      "notes": "3b7577f8"
+    }
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "UA"
+  },
+  "entries": {
+    "ua-agrocenter": {
+      "notes": "Pengecer suku cadang mesin pertanian Ukraina. security.txt-nya mencantumkan rman10@agro-center.com.ua dengan bahasa Ukraina, Rusia, dan Inggris. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ua-arma": {
+      "notes": "Lembaga nasional Ukraina untuk penelusuran dan pengelolaan aset hasil korupsi dan kejahatan lain. security.txt-nya mencantumkan security@arma.gov.ua. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ua-autoline": {
+      "notes": "Kontak pelaporan saja melalui induk Linemedia; security.txt menyatakan tidak ada pengujian yang diizinkan."
+    },
+    "ua-avrora": {
+      "notes": "Policy resmi mengundang pelaporan kerentanan dalam scope avrora.ua dengan perlindungan itikad baik."
+    },
+    "ua-biotus": {
+      "notes": "Policy resmi mengizinkan pengujian aplikasi web, domain, dan aplikasi mobile Biotus dalam scope."
+    },
+    "ua-cert-ua": {
+      "notes": "CERT nasional Ukraina di bawah Layanan Komunikasi Khusus dan Perlindungan Informasi Negara. security.txt resminya mencantumkan cert@cert.gov.ua, kontak telepon, dan kunci PGP; tidak ada kebijakan pengungkapan atau pernyataan safe harbor yang dipublikasikan."
+    },
+    "ua-cityhost": {
+      "notes": "Penyedia web hosting Ukraina. security.txt-nya mencantumkan security@cityhost.net.ua. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ua-comfy": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-cvk": {
+      "notes": "Komisi pemilihan umum pusat Ukraina. security.txt-nya mencantumkan bugbounty@cvk.gov.ua dengan bahasa Inggris dan Ukraina. Tidak ada kebijakan pengungkapan, izin pengujian, safe harbor, hadiah, atau pengakuan yang dinyatakan; ini hanya kontak pelaporan."
+    },
+    "ua-czo": {
+      "notes": "Otoritas sertifikasi pusat Ukraina di bawah Kementerian Transformasi Digital. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-de-novo": {
+      "notes": "Penyedia layanan cloud Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-deltahost": {
+      "notes": "Penyedia hosting Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-deposit-guarantee-fund": {
+      "notes": "Kontak pelaporan saja; security.txt kedaluwarsa Desember 2025 dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-diia": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-dpsu": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-drv": {
+      "notes": "Register pemilih negara Ukraina, kontak melalui Komisi Pemilihan Umum Pusat. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-endorphone": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-eridon": {
+      "notes": "Distributor pertanian Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-fozzyshop": {
+      "notes": "Toko daring Ukraina dari Fozzy Group. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-gas-ua": {
+      "notes": "Situs layanan gas Ukraina gas.ua. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-grmu": {
+      "notes": "Perusahaan jaringan distribusi gas Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-hosting-ukraine": {
+      "notes": "Program bug bounty untuk kerentanan seperti akses tidak sah dan eskalasi hak istimewa; kirim email terlebih dahulu dan uji hanya setelah persetujuan.",
+      "reward_details": "Imbalan 50 sampai 1000 USD tergantung tingkat keparahan.",
+      "restriction": "Kirim email terlebih dahulu untuk menanyakan pengajuan laporan dan uji eksploitasi hanya setelah persetujuan diberikan."
+    },
+    "ua-id-gov-ua": {
+      "notes": "Sistem identifikasi elektronik terpadu Ukraina. Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-irbis-nbuv": {
+      "notes": "Portal perpustakaan Akademi Ilmu Pengetahuan Nasional Ukraina (Perpustakaan Nasional Vernadsky). Hanya kontak pelaporan security.txt yang dipublikasikan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-japan-cars": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-jetsetter": {
+      "notes": "Security.txt hanya mencantumkan hawkandroid@gmail.com sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-kg": {
+      "notes": "Policy resmi mengizinkan pengujian keamanan teknis, tanpa bounty uang."
+    },
+    "ua-kherson-state-university": {
+      "notes": "Halaman pelaporan kerentanan berbahasa Ukraina yang berlaku sejak 7 Agustus 2026, dengan security.txt yang dapat dibaca mesin. Halaman ini mengecualikan social engineering, akses fisik, dan perubahan konten, serta menyatakan universitas tidak punya bug bounty tetapi dapat berterima kasih secara publik bila peneliti menginginkannya."
+    },
+    "ua-kontramarka": {
+      "notes": "Security.txt hanya mencantumkan admin.odessa@gmail.com sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-land-gov-ua": {
+      "notes": "Security.txt hanya mencantumkan adyrkhaev@land.gov.ua sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-lifecell": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-macpaw": {
+      "notes": "Pengembang perangkat lunak Ukraina (Kyiv). Kebijakan pengungkapan kerentanan diterbitkan sendiri dengan saluran email security@macpaw.com dan janji eksplisit untuk tidak menempuh jalur hukum. Imbalan ditangani program bug bounty HackerOne, terpisah dari VDP email. Pengujian hanya boleh memakai akun uji.",
+      "reward_details": "Laporan dinilai dan diberi imbalan menurut aturan program bug bounty MacPaw di HackerOne; besaran tidak dipublikasikan di halaman kebijakan MacPaw.",
+      "restriction": "Pengujian hanya boleh memakai akun uji; program bug bounty-nya sendiri dijalankan di HackerOne."
+    },
+    "ua-medoc": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-mfa": {
+      "notes": "Security.txt hanya mencantumkan it-security@mfa.gov.ua sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-minregion": {
+      "notes": "Security.txt hanya mencantumkan doc@minregion.gov.ua sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-national-university-zaporizhzhia-polytechnic": {
+      "notes": "Security.txt mencantumkan nuzpcontact@gmail.com untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-okko": {
+      "notes": "Kontak pelaporan saja melalui alamat keamanan grup; security.txt kedaluwarsa Agustus 2024 dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-overblock": {
+      "notes": "OverBlock menyediakan aplikasi data blockchain terkelola dan kebijakan pelaporan kerentanan dengan kredit advisory. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-pethouse": {
+      "notes": "Policy resmi mengundang riset pada situs, aplikasi, dan API publik, dengan pengakuan thanks dan tanpa kewajiban reward."
+    },
+    "ua-podushka": {
+      "notes": "Toko perlengkapan rumah Ukraina; security.txt mencantumkan email keamanan tetapi tanggal kedaluwarsanya 2026-12-01, jadi verifikasi kontaknya sebelum melapor. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ua-privatbank": {
+      "notes": "Program bug bounty milik PrivatBank sendiri (portal bugbounty.privatbank.ua, bukan platform pihak ketiga). Halaman publik mencantumkan hadiah hingga USD 1.000 dan aturan yang mewajibkan peneliti memakai akun sendiri serta memberi tahu bank minimal 3 hari sebelum pengujian.",
+      "reward_details": "Hadiah hingga USD 1.000 (dibayarkan setara hryvnia) untuk kerentanan yang terkonfirmasi dan diperbaiki. Batas USD 1.000 bersifat indikatif; untuk kerentanan sistemik berisiko tinggi, hadiah dapat melebihi USD 1.000.",
+      "restriction": "Peneliti hanya boleh menguji dengan akun miliknya sendiri (atau yang diizinkan) dan memberi tahu bank minimal 3 hari sebelum pengujian."
+    },
+    "ua-pulse": {
+      "notes": "Platform pemerintah Ukraina untuk masukan dari dunia usaha; security.txt mengarah ke email keamanan operatornya. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ua-redo": {
+      "notes": "Penyedia hosting dan registrar domain Ukraina; security.txt mencantumkan kontak email dukungan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ua-rivne-city-council": {
+      "notes": "Situs dewan kota Rivne; security.txt mencantumkan kontak email admin. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ua-s-pro": {
+      "notes": "S-PRO membangun agen AI dan perangkat lunak untuk bank; security.txt-nya mencantumkan kontak devops. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-sendpulse": {
+      "notes": "Platform email marketing dan chatbot; security.txt mencantumkan kontak email dukungan. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ua-silpo-voyage": {
+      "notes": "Layanan perjalanan Fozzy Group; security.txt mengarah ke email keamanan aplikasi grup tersebut. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ua-the-capital": {
+      "notes": "Agensi properti di Kyiv; security.txt mencantumkan kontak email pengembang. Tidak ada izin pengujian yang dinyatakan, jadi laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "ua-udpu": {
+      "notes": "Security.txt mencantumkan ioc@udpu.edu.ua untuk laporan keamanan (tanggal kedaluwarsa security.txt sudah lewat); tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-usainua": {
+      "notes": "Security.txt mencantumkan info@usain.ua untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-vchasno": {
+      "notes": "Security.txt mencantumkan security@vchasno.ua untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ua-vkksu": {
+      "notes": "Komisi kualifikasi hakim Ukraina menerbitkan kebijakan keamanan resmi untuk laporan kerentanan."
+    },
+    "ua-vntu": {
+      "notes": "Penerimaan bug bounty terbatas untuk staf dan mahasiswa VNTU; semua orang boleh melaporkan konten berbahaya.",
+      "restriction": "Hanya staf dan mahasiswa VNTU yang dapat diterima dalam program bug bounty."
+    },
+    "ua-work": {
+      "notes": "Aturan resmi mengundang riset bertanggung jawab dalam scope; tanpa bounty berbayar, donasi diberikan untuk laporan terkonfirmasi."
+    },
+    "ua-yaware": {
+      "notes": "Security.txt mencantumkan security@yaware.com untuk laporan keamanan; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "ua-agrocenter": {
+      "notes": "b238c0c1"
+    },
+    "ua-arma": {
+      "notes": "4bf8bbbb"
+    },
+    "ua-autoline": {
+      "notes": "57c3c0f1"
+    },
+    "ua-avrora": {
+      "notes": "fc5ac973"
+    },
+    "ua-biotus": {
+      "notes": "3109bacb"
+    },
+    "ua-cert-ua": {
+      "notes": "33a4ac7a"
+    },
+    "ua-cityhost": {
+      "notes": "35a42b92"
+    },
+    "ua-comfy": {
+      "notes": "976a4329"
+    },
+    "ua-cvk": {
+      "notes": "7b392317"
+    },
+    "ua-czo": {
+      "notes": "92b66e62"
+    },
+    "ua-de-novo": {
+      "notes": "85011bf3"
+    },
+    "ua-deltahost": {
+      "notes": "124e0cbf"
+    },
+    "ua-deposit-guarantee-fund": {
+      "notes": "0e1a1b81"
+    },
+    "ua-diia": {
+      "notes": "976a4329"
+    },
+    "ua-dpsu": {
+      "notes": "976a4329"
+    },
+    "ua-drv": {
+      "notes": "fe1ba5b2"
+    },
+    "ua-endorphone": {
+      "notes": "976a4329"
+    },
+    "ua-eridon": {
+      "notes": "83f88a50"
+    },
+    "ua-fozzyshop": {
+      "notes": "1907e778"
+    },
+    "ua-gas-ua": {
+      "notes": "d15f508d"
+    },
+    "ua-grmu": {
+      "notes": "d53217b7"
+    },
+    "ua-hosting-ukraine": {
+      "notes": "991d02cb",
+      "reward_details": "db9d9764",
+      "restriction": "d9e80413"
+    },
+    "ua-id-gov-ua": {
+      "notes": "ed235151"
+    },
+    "ua-irbis-nbuv": {
+      "notes": "2ccd1441"
+    },
+    "ua-japan-cars": {
+      "notes": "976a4329"
+    },
+    "ua-jetsetter": {
+      "notes": "22a82f40"
+    },
+    "ua-kg": {
+      "notes": "fcf22b69"
+    },
+    "ua-kherson-state-university": {
+      "notes": "42679dc6"
+    },
+    "ua-kontramarka": {
+      "notes": "0573c472"
+    },
+    "ua-land-gov-ua": {
+      "notes": "f63d5bca"
+    },
+    "ua-lifecell": {
+      "notes": "976a4329"
+    },
+    "ua-macpaw": {
+      "notes": "1d85a492",
+      "reward_details": "a7d96005",
+      "restriction": "c87aef6a"
+    },
+    "ua-medoc": {
+      "notes": "976a4329"
+    },
+    "ua-mfa": {
+      "notes": "e01cb928"
+    },
+    "ua-minregion": {
+      "notes": "74f96420"
+    },
+    "ua-national-university-zaporizhzhia-polytechnic": {
+      "notes": "5e051318"
+    },
+    "ua-okko": {
+      "notes": "e099583f"
+    },
+    "ua-overblock": {
+      "notes": "28dbbe98"
+    },
+    "ua-pethouse": {
+      "notes": "5ba3f521"
+    },
+    "ua-podushka": {
+      "notes": "3b2df10d"
+    },
+    "ua-privatbank": {
+      "notes": "abf84bdf",
+      "reward_details": "f00c5f4d",
+      "restriction": "79e28de9"
+    },
+    "ua-pulse": {
+      "notes": "0a6f7d4f"
+    },
+    "ua-redo": {
+      "notes": "a53c3c12"
+    },
+    "ua-rivne-city-council": {
+      "notes": "6a115025"
+    },
+    "ua-s-pro": {
+      "notes": "16bcce1b"
+    },
+    "ua-sendpulse": {
+      "notes": "99f1299a"
+    },
+    "ua-silpo-voyage": {
+      "notes": "620fcb9f"
+    },
+    "ua-the-capital": {
+      "notes": "3ec29cfd"
+    },
+    "ua-udpu": {
+      "notes": "c8437f98"
+    },
+    "ua-usainua": {
+      "notes": "36d3211b"
+    },
+    "ua-vchasno": {
+      "notes": "be397359"
+    },
+    "ua-vkksu": {
+      "notes": "10dd293d"
+    },
+    "ua-vntu": {
+      "notes": "d5d7bc30",
+      "restriction": "26afd0b3"
+    },
+    "ua-work": {
+      "notes": "f1f7912c"
+    },
+    "ua-yaware": {
+      "notes": "a78783bb"
+    }
+  }
+}

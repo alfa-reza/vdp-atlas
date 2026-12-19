@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BJ"
+  },
+  "entries": {
+    "bj-beventt": {
+      "notes": "tanpa pengakuan yang dijanjikan; halaman keamanan satu baris, contact@beventt.com; kanal temuan pasif"
+    },
+    "bj-bjcsirt-asin": {
+      "notes": "tanpa pengakuan yang dijanjikan; 24/7, bjcsirt@asin.bj, PGP tersedia; kanal temuan pasif"
+    },
+    "bj-iservices-csirt": {
+      "notes": "CSIRT milik Iservices Systems SAS, perusahaan keamanan siber di Cotonou, yang terdaftar di AfricaCERT. Lembaga ini menerbitkan mandat RFC 2350, kontak 24/7 (csirt@iservices.africa, incident@iservices.africa, telepon), dan formulir insiden daring yang mencakup jenis 'Vulnerability discovered'. Tidak ada pernyataan safe harbor atau imbalan yang dipublikasikan."
+    }
+  },
+  "_hashes": {
+    "bj-beventt": {
+      "notes": "29daf292"
+    },
+    "bj-bjcsirt-asin": {
+      "notes": "c22d58c3"
+    },
+    "bj-iservices-csirt": {
+      "notes": "e2f84937"
+    }
+  }
+}

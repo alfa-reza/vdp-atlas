@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "ME"
+  },
+  "entries": {
+    "me-abiis": {
+      "notes": "Asosiasi nirlaba keamanan siber Montenegro di Herceg Novi. Menerbitkan security.txt serta halaman kepercayaan dengan bagian pelaporan kerentanan; tidak ada safe harbor atau hadiah."
+    },
+    "me-cirt-me-government-cirt": {
+      "notes": "tanpa pengakuan yang dijanjikan; formulir insiden publik + kontakt@cirt.me; pemerintah menyatakan 170 sistem diperiksa keamanannya setahun terakhir; sinyal responsivitas nyata; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "me-abiis": {
+      "notes": "f3def586"
+    },
+    "me-cirt-me-government-cirt": {
+      "notes": "169c5020"
+    }
+  }
+}

@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Montenegrin non-profit cybersecurity association in Herceg Novi. Publishes security.txt plus a trust page with a vulnerability reporting section; no safe harbor or reward is stated.",
-      "id": "Asosiasi nirlaba keamanan siber Montenegro di Herceg Novi. Menerbitkan security.txt serta halaman kepercayaan dengan bagian pelaporan kerentanan; tidak ada safe harbor atau hadiah."
-    },
+    "notes": "Montenegrin non-profit cybersecurity association in Herceg Novi. Publishes security.txt plus a trust page with a vulnerability reporting section; no safe harbor or reward is stated.",
     "program_type": "passive"
   },
   {
@@ -71,9 +68,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; public incident form + kontakt@cirt.me; government states 170 systems security-checked in the past year; real responsiveness signal; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; formulir insiden publik + kontakt@cirt.me; pemerintah menyatakan 170 sistem diperiksa keamanannya setahun terakhir; sinyal responsivitas nyata; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; public incident form + kontakt@cirt.me; government states 170 systems security-checked in the past year; real responsiveness signal; passive-findings channel"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BZ"
+  },
+  "entries": {
+    "bz-tas-belize-limited": {
+      "notes": "pengakuan publik diskresioner dengan persetujuan peneliti; safe harbor lemah (\"generally seek to resolve cooperatively\"); permission-first: minta scope/otorisasi dan bentuk pengakuan tertulis sebelum pengujian"
+    }
+  },
+  "_hashes": {
+    "bz-tas-belize-limited": {
+      "notes": "b398fe13"
+    }
+  }
+}

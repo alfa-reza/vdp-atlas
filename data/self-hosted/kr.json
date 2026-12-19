@@ -31,15 +31,11 @@
     ],
     "restriction": {
       "type": "id_required",
-      "en": "citizens only",
-      "id": "khusus warga negara"
+      "description": "citizens only"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official software vulnerability reward scheme rather than live service testing VDP.",
-      "id": "Skema imbalan kerentanan perangkat lunak resmi daripada VDP pengujian layanan langsung."
-    }
+    "notes": "Official software vulnerability reward scheme rather than live service testing VDP."
   },
   {
     "id": "kr-lg-uplus-bug-bounty",
@@ -66,24 +62,17 @@
       "none"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Monetary bounties are paid quarterly; amounts are set by LG U+'s internal evaluation criteria and are not published.",
-      "id": "Hadiah uang dibayarkan setiap kuartal; besaran ditetapkan menurut kriteria penilaian internal LG U+ dan tidak dipublikasikan."
-    },
+    "reward_details": "Monetary bounties are paid quarterly; amounts are set by LG U+'s internal evaluation criteria and are not published.",
     "languages": [
       "KO"
     ],
     "restriction": {
       "type": "other",
-      "en": "Bounty payouts may be limited for residents of some jurisdictions under applicable law; the HackerOne route is by private invitation, while the KISA portal is public.",
-      "id": "Pembayaran hadiah dapat dibatasi bagi penduduk yurisdiksi tertentu sesuai hukum yang berlaku; jalur HackerOne hanya melalui undangan privat, sedangkan portal KISA terbuka untuk umum."
+      "description": "Bounty payouts may be limited for residents of some jurisdictions under applicable law; the HackerOne route is by private invitation, while the KISA portal is public."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Self-published bug bounty policy on LG U+'s own domain. Reports are accepted through the KISA vulnerability portal (public) or HackerOne (private invitation).",
-      "id": "Kebijakan bug bounty yang diterbitkan sendiri di domain resmi LG U+. Laporan diterima melalui portal kerentanan KISA (publik) atau HackerOne (undangan privat)."
-    },
+    "notes": "Self-published bug bounty policy on LG U+'s own domain. Reports are accepted through the KISA vulnerability portal (public) or HackerOne (private invitation).",
     "program_type": "active"
   },
   {
@@ -110,25 +99,18 @@
       "hall_of_fame"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Rewards are scaled by severity. Published examples on the official page: account takeover via authentication bypass up to about USD 20,000; remote code execution about USD 5,000; SQL injection about USD 3,000; XSS about USD 500; logic bugs about USD 500; other vulnerabilities about USD 500.",
-      "id": "Hadiah diberikan menurut tingkat keparahan. Contoh yang dipublikasikan di halaman resmi: pengambilalihan akun melalui bypass autentikasi hingga sekitar USD 20.000; eksekusi kode jarak jauh sekitar USD 5.000; SQL injection sekitar USD 3.000; XSS sekitar USD 500; bug logika sekitar USD 500; kerentanan lain sekitar USD 500."
-    },
+    "reward_details": "Rewards are scaled by severity. Published examples on the official page: account takeover via authentication bypass up to about USD 20,000; remote code execution about USD 5,000; SQL injection about USD 3,000; XSS about USD 500; logic bugs about USD 500; other vulnerabilities about USD 500.",
     "languages": [
       "KO",
       "EN"
     ],
     "restriction": {
       "type": "other",
-      "en": "Participants must be 18 or older, be able to communicate in Korean or English, and not reside in sanctioned countries; employees and former employees with less than 2 years since departure are excluded.",
-      "id": "Peserta harus berusia 18 tahun ke atas, mampu berkomunikasi dalam bahasa Korea atau Inggris, dan tidak berdomisili di negara yang dikenai sanksi; karyawan serta mantan karyawan yang belum 2 tahun keluar tidak diperbolehkan."
+      "description": "Participants must be 18 or older, be able to communicate in Korean or English, and not reside in sanctioned countries; employees and former employees with less than 2 years since departure are excluded."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "NAVER's own public bug bounty portal covers major NAVER services such as Naver Pay, Blog, Cafe, Shopping, Webtoon and others. It is separate from the existing Naver Whale program.",
-      "id": "Portal bug bounty publik milik NAVER mencakup layanan NAVER utama seperti Naver Pay, Blog, Cafe, Shopping, dan Webtoon. Program ini terpisah dari program Naver Whale yang sudah terdaftar."
-    },
+    "notes": "NAVER's own public bug bounty portal covers major NAVER services such as Naver Pay, Blog, Cafe, Shopping, Webtoon and others. It is separate from the existing Naver Whale program.",
     "program_type": "active"
   },
   {
@@ -163,10 +145,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Naver Whale runs a bug bounty program for its Chromium-based web browser.",
-      "id": "Naver Whale menjalankan program bug bounty untuk peramban web berbasis Chromium miliknya."
-    }
+    "notes": "Naver Whale runs a bug bounty program for its Chromium-based web browser."
   },
   {
     "category": "university",
@@ -188,10 +167,7 @@
       "EN"
     ],
     "name": "Pohang University of Science and Technology (POSTECH) - POSTECH-CERT",
-    "notes": {
-      "en": "POSTECH's IT support team runs POSTECH-CERT and a public security-breach report page. It states that personal and system information collected in a report is used only for incident analysis and is not shared with third parties. Contact: hemos@postech.ac.kr, phone 054-279-2513. No safe harbour or reward is stated.",
-      "id": "Tim dukungan TI POSTECH menjalankan POSTECH-CERT dan halaman publik untuk melaporkan insiden keamanan. Dinyatakan bahwa data pribadi dan sistem yang dikumpulkan hanya dipakai untuk analisis insiden dan tidak dibagikan ke pihak ketiga. Kontak: hemos@postech.ac.kr, telepon 054-279-2513. Tidak ada safe harbour atau imbalan yang dinyatakan."
-    },
+    "notes": "POSTECH's IT support team runs POSTECH-CERT and a public security-breach report page. It states that personal and system information collected in a report is used only for incident analysis and is not shared with third parties. Contact: hemos@postech.ac.kr, phone 054-279-2513. No safe harbour or reward is stated.",
     "official_url": "https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches",
     "pgp_key_url": null,
     "policy_url": null,
@@ -239,10 +215,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Samsung Electronics vulnerability reporting portal covering its products and services.",
-      "id": "Portal pelaporan kerentanan Samsung Electronics yang mencakup produk dan layanannya."
-    }
+    "notes": "Samsung Electronics vulnerability reporting portal covering its products and services."
   },
   {
     "id": "kr-samsung-smarttv",
@@ -276,10 +249,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Samsung Smart TV bug bounty program with a dedicated reporting site.",
-      "id": "Program bug bounty Samsung Smart TV dengan situs pelaporan khusus."
-    }
+    "notes": "Samsung Smart TV bug bounty program with a dedicated reporting site."
   },
   {
     "id": "kr-sk-telecom-security-center",
@@ -312,10 +282,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "SK Telecom's official security center lists securityreport@sktelecom.com as the channel for reporting security vulnerabilities. The separate SK Telecom Bug Bounty is a closed, invitation-only program that requires an NDA.",
-      "id": "Pusat keamanan resmi SK Telecom mencantumkan securityreport@sktelecom.com sebagai saluran pelaporan kerentanan keamanan. Program Bug Bounty SK Telecom terpisah dan bersifat tertutup: hanya untuk peserta yang diundang dan wajib menandatangani NDA."
-    },
+    "notes": "SK Telecom's official security center lists securityreport@sktelecom.com as the channel for reporting security vulnerabilities. The separate SK Telecom Bug Bounty is a closed, invitation-only program that requires an NDA.",
     "program_type": "passive"
   },
   {
@@ -349,15 +316,11 @@
     ],
     "restriction": {
       "type": "students_staff",
-      "en": "SKKU students & staff only",
-      "id": "khusus mahasiswa dan staf SKKU"
+      "description": "SKKU students & staff only"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Periodic competition restricted to university members.",
-      "id": "Kompetisi berkala yang dibatasi untuk anggota universitas."
-    }
+    "notes": "Periodic competition restricted to university members."
   },
   {
     "id": "kr-snu-cert",
@@ -390,10 +353,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Seoul National University's Information Technology Center page lists snucert@snu.ac.kr as a security contact, and the same address appears on the SNUCERT subdomain. No public VDP policy or safe harbor statement was found.",
-      "id": "Halaman Pusat Teknologi Informasi Universitas Nasional Seoul mencantumkan snucert@snu.ac.kr sebagai kontak keamanan, dan alamat yang sama muncul di subdomain SNUCERT. Tidak ditemukan kebijakan VDP publik maupun pernyataan safe harbor."
-    },
+    "notes": "Seoul National University's Information Technology Center page lists snucert@snu.ac.kr as a security contact, and the same address appears on the SNUCERT subdomain. No public VDP policy or safe harbor statement was found.",
     "program_type": "passive"
   },
   {
@@ -430,10 +390,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope covers WIZnet silicon, modules, official firmware and libraries and wiznet.io; no bug bounty, credit with permission.",
-      "id": "Scope mencakup silikon, modul, firmware dan library resmi WIZnet serta wiznet.io; tidak ada bug bounty, kredit dengan izin."
-    }
+    "notes": "Scope covers WIZnet silicon, modules, official firmware and libraries and wiznet.io; no bug bounty, credit with permission."
   },
   {
     "id": "kr-yonsei-university-security-team",
@@ -466,10 +423,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Yonsei University's official IT security page lists security@yonsei.ac.kr as the contact of the information security team, which handles security monitoring and intrusion incident response. No public VDP policy or safe harbor statement was found.",
-      "id": "Halaman keamanan TI resmi Universitas Yonsei mencantumkan security@yonsei.ac.kr sebagai kontak tim keamanan informasi, yang juga menangani pemantauan dan respons insiden penyusupan. Tidak ditemukan kebijakan VDP publik maupun pernyataan safe harbor."
-    },
+    "notes": "Yonsei University's official IT security page lists security@yonsei.ac.kr as the contact of the information security team, which handles security monitoring and intrusion incident response. No public VDP policy or safe harbor statement was found.",
     "program_type": "passive"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "HN"
+  },
+  "entries": {
+    "hn-csirt-unah-universidad-nacional-aut-noma-de-honduras": {
+      "notes": "CSIRT universitas di bawah Direktorat Manajemen Teknologi. Insiden dilaporkan dari email institusional; halaman laporan (https://csirt.unah.edu.hn/reporte-de-incidente/) menyediakan jalur alternatif bagi yang tidak punya akses email. Kontak: csirt@unah.edu.hn, +504 2216-3043 ext. 100117. Tidak ada ketentuan VDP atau safe harbor."
+    }
+  },
+  "_hashes": {
+    "hn-csirt-unah-universidad-nacional-aut-noma-de-honduras": {
+      "notes": "cb2fbfa5"
+    }
+  }
+}

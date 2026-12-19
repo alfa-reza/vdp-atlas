@@ -31,9 +31,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; national CIRT under ESCCOM, fast advisories; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CIRT nasional di bawah ESCCOM, advisory cepat; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; national CIRT under ESCCOM, fast advisories; passive-findings channel"
   }
 ]

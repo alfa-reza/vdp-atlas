@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; incidentes@cert.pa (the sole official contact since the AIG communiqué of 18 Mar 2025; the previously listed info@cert.pa is superseded)",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; incidentes@cert.pa (kontak resmi tunggal sejak comunicado AIG 18 Mar 2025; info@cert.pa yang sebelumnya tercantum sudah digantikan)"
-    }
+    "notes": "no recognition promised; passive-findings channel; incidentes@cert.pa (the sole official contact since the AIG communiqué of 18 Mar 2025; the previously listed info@cert.pa is superseded)"
   },
   {
     "id": "pa-mgpanel",
@@ -69,9 +66,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no public recognition; request written confirmation of valid findings; multi-tenant CRM/hosting: admin panel, REST API, MCP server, API Keys, cross-account IDOR scope; free test accounts; ack ≤5 workdays",
-      "id": "tanpa pengakuan publik; minta konfirmasi tertulis atas temuan valid; CRM/hosting multi-tenant: panel admin, API REST, server MCP, API Keys, scope IDOR lintas akun; akun uji gratis; ack ≤5 hari kerja"
-    }
+    "notes": "no public recognition; request written confirmation of valid findings; multi-tenant CRM/hosting: admin panel, REST API, MCP server, API Keys, cross-account IDOR scope; free test accounts; ack ≤5 workdays"
   }
 ]

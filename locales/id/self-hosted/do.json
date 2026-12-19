@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "DO"
+  },
+  "entries": {
+    "do-bctech": {
+      "notes": "Penyedia infrastruktur TI dan keamanan siber di Santo Domingo yang beroperasi sejak 2019. Kebijakan pengungkapan bertanggung jawabnya mencakup bctech.com.do dan subdomainnya, meminta laporan ke informacion@bctech.com.do, menjanjikan tanda terima dalam 5 hari kerja, dan menawarkan pengakuan. security.txt di lokasi standar menunjuk kembali ke kebijakan tersebut."
+    },
+    "do-cbrt-cybersecurity-blue-red-team": {
+      "notes": "Cybersecurity Blue and Red Team, S.R.L., perusahaan keamanan di Santo Domingo. Kebijakan pengungkapan kerentanannya menerima laporan untuk sistem sendiri dan untuk koordinasi masalah pihak ketiga di cve@cbrt.com.do, menerbitkan kunci PGP, mengikuti tenggat pengungkapan 90 hari, dan menyebut bahwa CBRT sedang mengajukan diri sebagai CVE Numbering Authority. Pengakuan dimungkinkan, tetapi tidak ada pembayaran yang disebutkan."
+    },
+    "do-cncs-csirt-rd-vdp": {
+      "notes": "Terbuka untuk peneliti internasional. Política de Divulgación Responsable resmi mencakup semua sistem *.gob.do / *gov.do (termasuk situs municipal; sektor swasta/finansial/militer dikecualikan); pengujian aktif hanya terotorisasi dalam scope dengan aturan tertulis (notifikasi segera, dampak minimal, stop-and-notify saat menemukan data non-publik); lapor ke seguridad@csirt.gob.do (PGP); tanpa Hall of Fame; minta constancia tertulis"
+    },
+    "do-neural-technology-solutions": {
+      "notes": "Perusahaan perangkat lunak dan layanan TI di Santo Domingo, Republik Dominika. Kebijakan Pengungkapan Kerentanannya mencakup neural.com.do dan subdomainnya, meminta laporan ke contact@neural.com.do, menetapkan jendela pengungkapan 90 hari dan safe harbor yang tegas, serta menyatakan terus terang bahwa tidak ada bug bounty. Kredit publik ditawarkan. Kebijakan menyebut security.txt, tetapi URL tersebut diblokir server saat diperiksa."
+    },
+    "do-vdp-do": {
+      "notes": "platform disclosure swasta Dominika (VDP.DO, S.R.L.); bukan program pemerintah; organisasi menerbitkan program VDP (tanpa hadiah) dan bug bounty (berbayar per severity); hanya sebagian program yang membayar; platform juga menampung VDP tanpa hadiah; dan hanya scope program aktif yang mengizinkan pengujian (\"Puerto seguro\", Policy v1.3); Hall of Fame publik top 10 + poin/badge, surat pengakuan dimungkinkan; verifikasi identitas paspor + liveness wajib; respons pertama Community 3-14 hari kerja menurut severity; aturan AI ketat; verifikasi manual + PoC visual wajib, laporan auto-generated tak terverifikasi ditutup (aturan kualitas: https://vdp.do/legal/quality); enumerasi program butuh akun peneliti"
+    }
+  },
+  "_hashes": {
+    "do-bctech": {
+      "notes": "8728e2c8"
+    },
+    "do-cbrt-cybersecurity-blue-red-team": {
+      "notes": "67588e08"
+    },
+    "do-cncs-csirt-rd-vdp": {
+      "notes": "ecf2e52a"
+    },
+    "do-neural-technology-solutions": {
+      "notes": "346d2e79"
+    },
+    "do-vdp-do": {
+      "notes": "711aa67e"
+    }
+  }
+}

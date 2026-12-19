@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "IL"
+  },
+  "entries": {
+    "il-7it-solutions": {
+      "notes": "terima kasih bernama setelah perbaikan; laporan singkat diterima"
+    },
+    "il-fiverr": {
+      "notes": "security.txt hanya memuat email kontak keamanan; tidak ada kebijakan atau ketentuan program yang dipublikasikan di situs."
+    },
+    "il-incd-cvd-cna": {
+      "notes": "Kerangka pelaporan kerentanan National Cyber Directorate; kanal aman untuk pengungkapan terkoordinasi; kontak operasional koordinasi kerentanan."
+    },
+    "il-israel-tel-aviv-yafo-jerusalem-via-incd-119": {
+      "notes": "24/7; disclosure terkoordinasi via INCD saja; kotamadya tambahan (Haifa, Beersheba, Eilat, dewan regional, …) tanpa VDP mandiri; jalur yang sama; domain .muni.il di luar cakupan domain .gov.il"
+    },
+    "il-solaredge": {
+      "notes": "Perusahaan teknologi surya Israel dengan kebijakan keamanan siber dan kontak bug bounty perangkat keras."
+    },
+    "il-walla-communication": {
+      "notes": "File security.txt Walla yang aktif di jalur .well-known yang diperbaiki menyatakan WE PAY BUG BOUNTY, memberikan support@walla.net.il sebagai kontak dengan bahasa pilihan en dan he, dan mencantumkan nama peneliti terdahulu dalam hall of fame, tanpa teks safe harbor."
+    },
+    "il-wix": {
+      "notes": "security.txt di akar situs memberikan email pelaporan keamanan dan mengarah ke artikel dukungan Wix tentang pelaporan masalah keamanan."
+    }
+  },
+  "_hashes": {
+    "il-7it-solutions": {
+      "notes": "f563b4ad"
+    },
+    "il-fiverr": {
+      "notes": "18e2df29"
+    },
+    "il-incd-cvd-cna": {
+      "notes": "c4f3d478"
+    },
+    "il-israel-tel-aviv-yafo-jerusalem-via-incd-119": {
+      "notes": "b434107b"
+    },
+    "il-solaredge": {
+      "notes": "8767f034"
+    },
+    "il-walla-communication": {
+      "notes": "5351931d"
+    },
+    "il-wix": {
+      "notes": "75b8d6b2"
+    }
+  }
+}

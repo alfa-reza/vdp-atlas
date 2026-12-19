@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BF"
+  },
+  "entries": {
+    "bf-anssi-bf-cirt-bf": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT/SOC operasional sejak Apr 2025; email insiden dari catatan AFRINIC, verifikasi di situs resmi; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "bf-anssi-bf-cirt-bf": {
+      "notes": "2a8fb38a"
+    }
+  }
+}

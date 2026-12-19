@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "LI"
+  },
+  "entries": {
+    "li-lgt": {
+      "notes": "security.txt diterbitkan oleh LGT Group Foundation, bank swasta yang berkantor pusat di Vaduz, Liechtenstein. Kontak: vulnerability-disclosure@lgt.com; tidak ditemukan halaman kebijakan publik, sehingga dicatat hanya sebagai saluran pasif."
+    }
+  },
+  "_hashes": {
+    "li-lgt": {
+      "notes": "5a6093cd"
+    }
+  }
+}

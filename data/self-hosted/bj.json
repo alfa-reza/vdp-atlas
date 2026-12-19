@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; one-line security page, contact@beventt.com; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; halaman keamanan satu baris, contact@beventt.com; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; one-line security page, contact@beventt.com; passive-findings channel"
   },
   {
     "id": "bj-bjcsirt-asin",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; 24/7, bjcsirt@asin.bj, PGP available; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; 24/7, bjcsirt@asin.bj, PGP tersedia; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; 24/7, bjcsirt@asin.bj, PGP available; passive-findings channel"
   },
   {
     "id": "bj-iservices-csirt",
@@ -106,10 +100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CSIRT of Iservices Systems SAS, a cybersecurity company in Cotonou, listed by AfricaCERT. It publishes an RFC 2350 mandate, a 24/7 contact (csirt@iservices.africa, incident@iservices.africa, phone) and an online incident form that includes a 'Vulnerability discovered' type. No safe harbor statement or reward is published.",
-      "id": "CSIRT milik Iservices Systems SAS, perusahaan keamanan siber di Cotonou, yang terdaftar di AfricaCERT. Lembaga ini menerbitkan mandat RFC 2350, kontak 24/7 (csirt@iservices.africa, incident@iservices.africa, telepon), dan formulir insiden daring yang mencakup jenis 'Vulnerability discovered'. Tidak ada pernyataan safe harbor atau imbalan yang dipublikasikan."
-    },
+    "notes": "CSIRT of Iservices Systems SAS, a cybersecurity company in Cotonou, listed by AfricaCERT. It publishes an RFC 2350 mandate, a 24/7 contact (csirt@iservices.africa, incident@iservices.africa, phone) and an online incident form that includes a 'Vulnerability discovered' type. No safe harbor statement or reward is published.",
     "program_type": "passive"
   }
 ]

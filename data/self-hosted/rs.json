@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Serbian mobile operator. Its responsible disclosure page, in Serbian, offers an email contact and PGP fingerprint shared across A1 Group and states that no reward is promised.",
-      "id": "Operator seluler Serbia. Halaman pengungkapan bertanggung jawab dalam bahasa Serbia menyediakan kontak email dan sidik jari PGP yang dipakai bersama di grup A1 serta menyatakan tidak ada hadiah yang dijanjikan."
-    },
+    "notes": "Serbian mobile operator. Its responsible disclosure page, in Serbian, offers an email contact and PGP fingerprint shared across A1 Group and states that no reward is promised.",
     "program_type": "active"
   },
   {
@@ -70,10 +67,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Registry of the .rs and .срб national domains. Publishes an RFC 9116 security.txt and a coordinated disclosure policy with a legal safe harbor section; reports go to security@rnids.rs.",
-      "id": "Registri domain nasional .rs dan .срб. Menerbitkan security.txt RFC 9116 dan kebijakan pengungkapan terkoordinasi dengan bagian safe harbor hukum; laporan dikirim ke security@rnids.rs."
-    },
+    "notes": "Registry of the .rs and .срб national domains. Publishes an RFC 9116 security.txt and a coordinated disclosure policy with a legal safe harbor section; reports go to security@rnids.rs.",
     "program_type": "active"
   },
   {
@@ -110,9 +104,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; \"ICT systems of special importance\" explicitly include local/provincial self-government units; 24/7 incident form + info@cert.rs, GOVCERT.RS cert@gov.rs for gov.rs systems; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; definisi \"sistem ICT berkepentingan khusus\" eksplisit mencakup unit pemerintahan lokal/provinsi otonom; formulir insiden 24/7 + info@cert.rs, GOVCERT.RS cert@gov.rs untuk sistem gov.rs; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; \"ICT systems of special importance\" explicitly include local/provincial self-government units; 24/7 incident form + info@cert.rs, GOVCERT.RS cert@gov.rs for gov.rs systems; passive-findings channel"
   }
 ]

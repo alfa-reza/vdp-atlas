@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "YE"
+  },
+  "entries": {
+    "ye-ministry-of-communications-and-information-technology": {
+      "notes": "⚠ PERINGATAN. Zona konflik. Kementerian menerbitkan inisiatif keamanan siber tetapi tanpa VDP, cakupan, safe harbor, atau SLA. Jangan menguji. Hanya kontak pasif; jangan kirim data sensitif. Halaman konferensi siber nasional ada di ncsc.ye."
+    }
+  },
+  "_hashes": {
+    "ye-ministry-of-communications-and-information-technology": {
+      "notes": "ae67c515"
+    }
+  }
+}

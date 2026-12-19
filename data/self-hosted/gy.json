@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. no recognition promised; passive-findings channel; info@bit.gov.gy; processes national ID numbers; extra caution, passive findings only",
-      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; info@bit.gov.gy; memproses nomor ID nasional; kehati-hatian ekstra, temuan pasif saja"
-    }
+    "notes": "Open to international researchers. no recognition promised; passive-findings channel; info@bit.gov.gy; processes national ID numbers; extra caution, passive findings only"
   },
   {
     "id": "gy-cirt-gy",
@@ -69,9 +66,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; national incident-reporting portal, form fields need live check",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; portal pelaporan insiden nasional, kolom formulir perlu cek live"
-    }
+    "notes": "no recognition promised; passive-findings channel; national incident-reporting portal, form fields need live check"
   }
 ]

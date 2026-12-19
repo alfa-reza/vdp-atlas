@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "appreciation letter evidenced (24 Aug 2026); ict@aau.edu.et; passive findings only, politely request a letter; passive-findings channel",
-      "id": "surat apresiasi terbukti (24 Agu 2026); ict@aau.edu.et; temuan pasif saja, minta surat secara sopan; kanal temuan pasif"
-    }
+    "notes": "appreciation letter evidenced (24 Aug 2026); ict@aau.edu.et; passive findings only, politely request a letter; passive-findings channel"
   },
   {
     "id": "et-commercial-bank-of-ethiopia-vulnerability-disclosure",
@@ -70,10 +67,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Self-published vulnerability disclosure procedure of Ethiopia's largest state-owned bank, first issued 25 March 2023. Scope covers *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, mobile applications and desktops. Reports go to cybersecurity@cbe.com.et (informationsecurity@cbe.com.et is also listed); researchers are asked to wait at least 120 working days before public disclosure. No rewards or recognition are offered. The policy PDF was unreachable during final verification on 2026-12-10, so the safe-harbor status is recorded as unknown.",
-      "id": "Prosedur pengungkapan kerentanan yang diterbitkan sendiri oleh bank milik negara terbesar di Ethiopia, pertama terbit 25 Maret 2023. Cakupannya meliputi *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, aplikasi seluler, dan desktop. Laporan dikirim ke cybersecurity@cbe.com.et (informationsecurity@cbe.com.et juga tercantum); peneliti diminta menunggu setidaknya 120 hari kerja sebelum mengungkapkan ke publik. Tidak ada hadiah maupun pengakuan. PDF kebijakan tidak dapat dijangkau saat verifikasi akhir pada 2026-12-10, jadi status safe harbor dicatat sebagai unknown."
-    },
+    "notes": "Self-published vulnerability disclosure procedure of Ethiopia's largest state-owned bank, first issued 25 March 2023. Scope covers *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, mobile applications and desktops. Reports go to cybersecurity@cbe.com.et (informationsecurity@cbe.com.et is also listed); researchers are asked to wait at least 120 working days before public disclosure. No rewards or recognition are offered. The policy PDF was unreachable during final verification on 2026-12-10, so the safe-harbor status is recorded as unknown.",
     "program_type": "passive"
   },
   {
@@ -108,9 +102,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; ethiocert@insa.gov.et; foreign-researcher responsiveness doubtful; passive findings only; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; ethiocert@insa.gov.et; responsivitas ke peneliti asing diragukan; temuan pasif saja; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; ethiocert@insa.gov.et; foreign-researcher responsiveness doubtful; passive findings only; passive-findings channel"
   }
 ]

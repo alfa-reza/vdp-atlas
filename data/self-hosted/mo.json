@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official Macau government page for the Cybersecurity Incident Alert and Response Centre (CARIC / 網絡安全事故預警及應急中心), coordinated by the Judiciary Police under Cybersecurity Law 13/2019. Phone (853) 8800 6600; email caric@pj.gov.mo. It is separate from the existing MOCERT entry.",
-      "id": "Halaman resmi pemerintah Makau untuk Pusat Peringatan dan Tanggap Insiden Keamanan Siber (CARIC / 網絡安全事故預警及應急中心), dikoordinasikan oleh Kepolisian Yudisial berdasarkan UU Keamanan Siber 13/2019. Telepon (853) 8800 6600; surel caric@pj.gov.mo. Berbeda dari entri MOCERT yang sudah ada."
-    },
+    "notes": "Official Macau government page for the Cybersecurity Incident Alert and Response Centre (CARIC / 網絡安全事故預警及應急中心), coordinated by the Judiciary Police under Cybersecurity Law 13/2019. Phone (853) 8800 6600; email caric@pj.gov.mo. It is separate from the existing MOCERT entry.",
     "program_type": "passive"
   },
   {
@@ -72,9 +69,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; mocert.org; community CERT (APCERT/FIRST), accepts phishing/malware reports; verify live site before sending; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; mocert.org; CERT komunitas (APCERT/FIRST), menerima laporan phishing/malware; verifikasi situs live sebelum mengirim; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; mocert.org; community CERT (APCERT/FIRST), accepts phishing/malware reports; verify live site before sending; passive-findings channel"
   }
 ]

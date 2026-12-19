@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No recognition promised; passive-findings channel; national vulnerability-disclosure portal under development, no safe harbor published.",
-      "id": "Tanpa pengakuan dijanjikan; kanal temuan pasif; portal pengungkapan kerentanan nasional masih dalam pengembangan, tanpa safe harbor tertulis."
-    }
+    "notes": "No recognition promised; passive-findings channel; national vulnerability-disclosure portal under development, no safe harbor published."
   },
   {
     "id": "jm-ministry-of-health-and-wellness",
@@ -68,10 +65,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Jamaica's health ministry publishes the same security.txt on several hosts (prep, webmail and situ-inventory under moh.gov.jm). It names system-admin@moh.gov.jm and prefers en-JM, en-GB and en. No policy or safe harbor text is included.",
-      "id": "Kementerian Kesehatan Jamaika menerbitkan security.txt yang sama di beberapa host (prep, webmail, dan situ-inventory di bawah moh.gov.jm). Kontaknya system-admin@moh.gov.jm dengan bahasa utama en-JM, en-GB, dan en. Tidak ada teks kebijakan atau safe harbor."
-    },
+    "notes": "Jamaica's health ministry publishes the same security.txt on several hosts (prep, webmail and situ-inventory under moh.gov.jm). It names system-admin@moh.gov.jm and prefers en-JM, en-GB and en. No policy or safe harbor text is included.",
     "program_type": "passive"
   },
   {
@@ -105,10 +99,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Software company headquartered in Kingston, Jamaica, with offices in Morant Bay and Guyana. Researchers should email service@trynextstep.com with enough detail to reproduce the issue. No reward or recognition scheme is stated.",
-      "id": "Perusahaan perangkat lunak yang berpusat di Kingston, Jamaika, dengan kantor di Morant Bay dan Guyana. Peneliti diminta mengirim email ke service@trynextstep.com dengan rincian yang cukup untuk mereproduksi masalah. Tidak ada skema hadiah atau penghargaan yang disebutkan."
-    },
+    "notes": "Software company headquartered in Kingston, Jamaica, with offices in Morant Bay and Guyana. Researchers should email service@trynextstep.com with enough detail to reproduce the issue. No reward or recognition scheme is stated.",
     "program_type": "active"
   },
   {
@@ -143,10 +134,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University in Mandeville, Jamaica. It publishes an RFC 9116 security.txt with the technical support address techsupport@ncu.edu.jm and an expiry in 2028. The file names no policy, scope or safe harbor.",
-      "id": "Universitas di Mandeville, Jamaika. Universitas ini menerbitkan security.txt sesuai RFC 9116 dengan alamat dukungan teknis techsupport@ncu.edu.jm dan masa berlaku hingga 2028. Berkas tersebut tidak menyebut kebijakan, cakupan, atau safe harbor."
-    },
+    "notes": "University in Mandeville, Jamaica. It publishes an RFC 9116 security.txt with the technical support address techsupport@ncu.edu.jm and an expiry in 2028. The file names no policy, scope or safe harbor.",
     "program_type": "passive"
   },
   {
@@ -180,10 +168,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Jamaican software company. Its Security Policy includes a Responsible Disclosure section: reports go by email to info@vtechs.com.jm, acknowledgements are promised within 3 business days, and public credit is offered if the researcher wishes. No bounty is mentioned.",
-      "id": "Perusahaan perangkat lunak Jamaika. Kebijakan Keamanannya memuat bagian Pengungkapan Bertanggung Jawab: laporan dikirim lewat email ke info@vtechs.com.jm, tanda terima dijanjikan dalam 3 hari kerja, dan kredit publik diberikan bila peneliti menghendakinya. Tidak ada hadiah uang."
-    },
+    "notes": "Jamaican software company. Its Security Policy includes a Responsible Disclosure section: reports go by email to info@vtechs.com.jm, acknowledgements are promised within 3 business days, and public credit is offered if the researcher wishes. No bounty is mentioned.",
     "program_type": "active"
   }
 ]

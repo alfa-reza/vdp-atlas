@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "VU"
+  },
+  "entries": {
+    "vu-cert-vu": {
+      "notes": "tanpa pengakuan yang dijanjikan; incident@cert.gov.vu; CERT Pasifik paling aktif (387 advisory per Nov 2026, buletin bulanan, FIRST/APCERT); kanal pasif prioritas Pasifik; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "vu-cert-vu": {
+      "notes": "cfa67039"
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "RO"
+  },
+  "entries": {
+    "ro-9z": {
+      "notes": "Saluran laporan keamanan pasif untuk 9z melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-aeroport-craiova": {
+      "notes": "Saluran laporan keamanan pasif untuk Aeroport International Craiova melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-alist-magazine": {
+      "notes": "Saluran laporan keamanan pasif untuk Alist Magazine melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-ancpi": {
+      "notes": "Saluran laporan keamanan pasif untuk Agenția Națională de Cadastru și Publicitate Imobiliară melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-avocatul-poporului": {
+      "notes": "Saluran laporan keamanan pasif untuk Instituția Avocatul Poporului melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-banca-transilvania": {
+      "notes": "Bank terbesar Rumania; ruang lingkup layanan di AS34184 dan AS34358; komitmen perbaikan 60 hari; kunci PGP 0x6F077A29C359A429. Tanpa batas peserta."
+    },
+    "ro-bb-shop": {
+      "notes": "Saluran laporan keamanan pasif untuk BB Shop melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-certsign": {
+      "notes": "Kontak pelaporan CSIRT melalui security.txt (berkas kedaluwarsa 2024-06-03); tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-citatepedia": {
+      "notes": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-claus-web": {
+      "notes": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-cnas": {
+      "notes": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-cnpp": {
+      "notes": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-comuna-dezna": {
+      "notes": "Saluran laporan keamanan pasif untuk Comuna Dezna melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-comuna-dumesti": {
+      "notes": "Saluran laporan keamanan pasif untuk Comuna Dumesti melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-dictie": {
+      "notes": "Kontak pelaporan hanya melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-dnsc": {
+      "notes": "Kontak Direktorat Nasional Keamanan Siber; kanal koordinasi kerentanan; mekanisme pelaporan operasional."
+    },
+    "ro-doctorul-zilei": {
+      "notes": "Saluran laporan keamanan pasif untuk Doctorul Zilei melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-dsp-bihor-direc-ia-de-s-n-tate-public-bihor": {
+      "notes": "tidak diketahui; security.txt direktorat kesehatan masyarakat kabupaten yang menunjuk kontak vendor (admin@citymanager.online); verifikasi sebagai kanal resmi sebelum mengirim detail; kanal temuan pasif"
+    },
+    "ro-ediconnect": {
+      "notes": "Kontak pelaporan keamanan melalui security.txt; halaman kontak yang ditautkan adalah formulir kontak umum dan demo, dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-ejobs": {
+      "notes": "Saluran laporan keamanan pasif untuk eJobs melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-galantom": {
+      "notes": "Galantom menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan, jadi ini hanya saluran pelaporan."
+    },
+    "ro-gorgova": {
+      "notes": "Gorgova menerbitkan kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan, jadi ini hanya saluran pelaporan."
+    },
+    "ro-growee": {
+      "notes": "kredit penemuan atas permintaan; target cross-tenant/RBAC; kompetisi sangat rendah"
+    },
+    "ro-imobiliare": {
+      "notes": "Saluran laporan keamanan pasif untuk Imobiliare.ro melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-infomusic": {
+      "notes": "Saluran laporan keamanan pasif untuk InfoMusic.ro melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-listafirme": {
+      "notes": "Security.txt ListaFirme.ro menyambut laporan kerentanan, menyatakan tidak ada bug bounty atau imbalan uang, dan tidak mengizinkan pengujian keamanan tanpa otorisasi tertulis.",
+      "restriction": "Otorisasi tertulis harus diminta sebelum melakukan pengujian keamanan aktif."
+    },
+    "ro-marius-pavel": {
+      "notes": "Fotografer pernikahan di Brasov. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    },
+    "ro-municipiul-sibiu": {
+      "notes": "security.txt mencantumkan dua kontak (dnsadmin@sibiu.ro dan cic@sibiu.ro); baris Policy mengarah ke halaman perlindungan data, bukan VDP."
+    },
+    "ro-muzeul-grigore-antipa": {
+      "notes": "Saluran laporan keamanan pasif untuk Muzeul Național de Istorie Naturală Grigore Antipa melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-muzeul-national-peles": {
+      "notes": "Museum nasional; security.txt mencantumkan kontak Gmail pribadi. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    },
+    "ro-observatorul-prahovean": {
+      "notes": "Media berita lokal Prahova; kontak security.txt adalah alamat redaksi. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    },
+    "ro-politehnica-bucuresti-centrul-universitar-pitesti": {
+      "notes": "Pusat universitas Pitești dari POLITEHNICA București di Rumania. security.txt-nya mencantumkan kontak pelaporan dan kunci PGP. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-politia-de-frontiera-romana": {
+      "notes": "Kontak keamanan siber Kepolisian Perbatasan Rumania. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    },
+    "ro-posturi-gov": {
+      "notes": "Kontak portal lowongan pemerintah Rumania. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    },
+    "ro-primaria-timisoara": {
+      "notes": "Saluran laporan keamanan pasif untuk Primaria Timisoara melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-rompetrol": {
+      "notes": "Saluran laporan keamanan pasif untuk Rompetrol melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-senatul-romaniei": {
+      "notes": "Senat Rumania; baris Policy dan Acknowledgments di security.txt mengarah ke halaman juridic, yang tidak menunjukkan undangan pengujian. Kontak pelaporan pasif yang diterbitkan hanya di security.txt. Tidak ada izin pengujian, ruang lingkup, atau safe harbor yang dinyatakan; jangan melakukan pengujian."
+    },
+    "ro-teatrul-national-marin-sorescu-craiova": {
+      "notes": "Institusi budaya publik Rumania di Craiova. security.txt-nya mencantumkan kontak pelaporan; halaman policy yang ditautkan adalah kebijakan privasi, bukan kebijakan pengungkapan kerentanan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-tonica-group": {
+      "notes": "Saluran laporan keamanan pasif untuk Tonica Group melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-tradeville": {
+      "notes": "Pialang investasi asal Rumania. security.txt-nya hanya mencantumkan kontak pelaporan keamanan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-versuri": {
+      "notes": "Situs lirik asal Rumania. security.txt-nya hanya mencantumkan kontak pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-vexio": {
+      "notes": "Situs perusahaan asal Rumania. security.txt-nya mencantumkan noc@while1.ro sebagai kontak pelaporan. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "ro-vital-s-a": {
+      "notes": "Utilitas air dan sanitasi, Baia Mare. Konfirmasi 7 hari kalender, pembaruan tiap 30 hari, pengungkapan 90 hari. Laporan juga bisa ke DNSC (anonim atas permintaan). JANGAN uji instalasi air/SCADA atau kantor. Tanpa batas peserta."
+    }
+  },
+  "_hashes": {
+    "ro-9z": {
+      "notes": "dafadc8a"
+    },
+    "ro-aeroport-craiova": {
+      "notes": "73446c41"
+    },
+    "ro-alist-magazine": {
+      "notes": "89b2a1c0"
+    },
+    "ro-ancpi": {
+      "notes": "19f09ee4"
+    },
+    "ro-avocatul-poporului": {
+      "notes": "bf2a7c92"
+    },
+    "ro-banca-transilvania": {
+      "notes": "42f7755d"
+    },
+    "ro-bb-shop": {
+      "notes": "1480aac9"
+    },
+    "ro-certsign": {
+      "notes": "2cc91e7d"
+    },
+    "ro-citatepedia": {
+      "notes": "0c3a9315"
+    },
+    "ro-claus-web": {
+      "notes": "0c3a9315"
+    },
+    "ro-cnas": {
+      "notes": "0c3a9315"
+    },
+    "ro-cnpp": {
+      "notes": "0c3a9315"
+    },
+    "ro-comuna-dezna": {
+      "notes": "cab1ffb3"
+    },
+    "ro-comuna-dumesti": {
+      "notes": "0ff9e0dd"
+    },
+    "ro-dictie": {
+      "notes": "0c3a9315"
+    },
+    "ro-dnsc": {
+      "notes": "7837b907"
+    },
+    "ro-doctorul-zilei": {
+      "notes": "1d18959c"
+    },
+    "ro-dsp-bihor-direc-ia-de-s-n-tate-public-bihor": {
+      "notes": "dd216331"
+    },
+    "ro-ediconnect": {
+      "notes": "336a8aea"
+    },
+    "ro-ejobs": {
+      "notes": "ce3dc633"
+    },
+    "ro-galantom": {
+      "notes": "0a424b99"
+    },
+    "ro-gorgova": {
+      "notes": "77c2b493"
+    },
+    "ro-growee": {
+      "notes": "76a58926"
+    },
+    "ro-imobiliare": {
+      "notes": "cc595c08"
+    },
+    "ro-infomusic": {
+      "notes": "b10cf02f"
+    },
+    "ro-listafirme": {
+      "notes": "d117e3f8",
+      "restriction": "02e7be4d"
+    },
+    "ro-marius-pavel": {
+      "notes": "ead21f14"
+    },
+    "ro-municipiul-sibiu": {
+      "notes": "17438c5a"
+    },
+    "ro-muzeul-grigore-antipa": {
+      "notes": "245c8c02"
+    },
+    "ro-muzeul-national-peles": {
+      "notes": "c19ee8c9"
+    },
+    "ro-observatorul-prahovean": {
+      "notes": "65acef07"
+    },
+    "ro-politehnica-bucuresti-centrul-universitar-pitesti": {
+      "notes": "bafca011"
+    },
+    "ro-politia-de-frontiera-romana": {
+      "notes": "25c38d55"
+    },
+    "ro-posturi-gov": {
+      "notes": "2bc6683b"
+    },
+    "ro-primaria-timisoara": {
+      "notes": "fb8ac465"
+    },
+    "ro-rompetrol": {
+      "notes": "c3850b20"
+    },
+    "ro-senatul-romaniei": {
+      "notes": "3cf9572a"
+    },
+    "ro-teatrul-national-marin-sorescu-craiova": {
+      "notes": "6ce886fd"
+    },
+    "ro-tonica-group": {
+      "notes": "93a45d48"
+    },
+    "ro-tradeville": {
+      "notes": "9aeef556"
+    },
+    "ro-versuri": {
+      "notes": "978eb617"
+    },
+    "ro-vexio": {
+      "notes": "2e1e8695"
+    },
+    "ro-vital-s-a": {
+      "notes": "3bc14f87"
+    }
+  }
+}

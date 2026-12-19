@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "JO"
+  },
+  "entries": {
+    "jo-electronic-health-solutions": {
+      "notes": "EHS adalah perusahaan teknologi kesehatan Yordania. Kebijakan pengungkapan kerentanannya mencakup situs web publik dan API EHS dan meminta peneliti mengirim surel ke Information_Sec_Dep@ehs.com.jo, opsional terenkripsi dengan kunci PGP yang dipublikasikan. Perusahaan menawarkan kredit Hall of Fame atas permintaan dan menjanjikan tidak ada tindakan hukum terhadap peneliti yang mengikuti kebijakan dengan itikad baik, tanpa hadiah uang."
+    },
+    "jo-jo-fincert-central-bank-of-jordan": {
+      "notes": "CERT sektor keuangan: respons insiden, PKI, pengawasan penyedia pembayaran, berbagi informasi. Tanpa VDP publik, cakupan, atau SLA. JoCERT/ncsc.jo sudah terkatalog. Pasif saja; jangan menguji infrastruktur bank."
+    },
+    "jo-jordan": {
+      "notes": "info@ncsc.jo; temuan pasif saja; kotamadya tambahan (Irbid, Karak, …) tanpa VDP mandiri; kerangka nasional diaktifkan di 6 institusi pada 2026 (responsivitas membaik)"
+    },
+    "jo-university-of-jordan": {
+      "notes": "pengakuan terbukti Des 2026 (kerentanan sistem ujian, remediasi kolaboratif); kanal temuan pasif; izin-dulu; halaman VDP resmi belum ditemukan; negosiasikan pengakuan dalam email izin"
+    }
+  },
+  "_hashes": {
+    "jo-electronic-health-solutions": {
+      "notes": "3cf6c0b2"
+    },
+    "jo-jo-fincert-central-bank-of-jordan": {
+      "notes": "b1132fbb"
+    },
+    "jo-jordan": {
+      "notes": "57a56177"
+    },
+    "jo-university-of-jordan": {
+      "notes": "abc4c247"
+    }
+  }
+}

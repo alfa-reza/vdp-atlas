@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MZ"
+  },
+  "entries": {
+    "mz-cert-mz": {
+      "notes": "CERT-MZ adalah CSIRT nasional independen di Maputo, Mozambik, dengan profil RFC 2350 dan halaman insiden berbahasa Portugis yang secara eksplisit menerima laporan kerentanan pada sistem di Mozambik. Laporan dikirim ke incident@cert.mz dan ditangani secara rahasia pada jam kerja. Tidak ada otorisasi pengujian; tim ini hanya berperan sebagai penasihat dan koordinator."
+    },
+    "mz-csirt-gov": {
+      "notes": "Kanal pelaporan CSIRT pemerintah; kontak respons insiden siber nasional; kontak operasional aman."
+    },
+    "mz-inhaca-municipality": {
+      "notes": "tanpa pengakuan yang dijanjikan; security.txt munisipal berkontak Gmail (verifikasi live); kanal temuan pasif"
+    },
+    "mz-ncsirt-mz-intic": {
+      "notes": "profil RFC 2350 CSIRT nasional (INTIC): koordinasi respons insiden untuk entitas negara/infrastruktur kritis, notifikasi insiden ke reportar@csirt.mz; \"Vulnerável\" hanya salah satu tipe insiden; tanpa layanan koordinasi disclosure kerentanan atau safe harbor; kanal temuan pasif"
+    },
+    "mz-pemba-municipality": {
+      "notes": "tanpa pengakuan yang dijanjikan; security.txt munisipal berkontak Gmail (sumber agregator, verifikasi live); kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "mz-cert-mz": {
+      "notes": "fc2a365e"
+    },
+    "mz-csirt-gov": {
+      "notes": "e201b797"
+    },
+    "mz-inhaca-municipality": {
+      "notes": "66f3cf63"
+    },
+    "mz-ncsirt-mz-intic": {
+      "notes": "a3ae4b23"
+    },
+    "mz-pemba-municipality": {
+      "notes": "5cb15e2b"
+    }
+  }
+}

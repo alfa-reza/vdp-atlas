@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MT"
+  },
+  "entries": {
+    "mt-bookify-malta": {
+      "notes": "Perangkat lunak pemesanan salon asal Malta (Christian Azzopardi berdagang sebagai Bookify Malta, Qala, Gozo). Kebijakan Vulnerability Disclosure v1.0 Agustus 2026: laporkan melalui email ke legal@bookify.mt, konfirmasi dalam 72 jam. Tidak ada bounty uang, pengakuan publik tersedia atas permintaan."
+    },
+    "mt-malta-government-via-govmtcsirt": {
+      "notes": "Terbuka untuk peneliti internasional. publikasi terkoordinasi setelah remediasi, tanpa Hall of Fame; respons ≤5 hari kerja, asesmen ≤10 hari kerja, remediasi 90/180/365 hari per severity; cakupan hanya sistem pemerintah yang menerbitkan security.txt; verifikasi domain target dulu; detail kontak asli wajib (tidak anonim); safe harbor eksplisit (§8) untuk aktivitas dalam scope"
+    },
+    "mt-vf-empire": {
+      "notes": "Rumah perangkat lunak Malta (Gozo). Kebijakan pengungkapan kerentanan berlaku 15 September 2026, tertaut dari security.txt (RFC 9116) dan mencakup produk, repositori GitHub, serta vfempire.com. Laporan ke info@vfempire.com, respons dalam 24 jam; pelapor diberi kredit pada post-mortem publik kecuali meminta anonim. Tidak ada bounty."
+    }
+  },
+  "_hashes": {
+    "mt-bookify-malta": {
+      "notes": "a2fdcc9e"
+    },
+    "mt-malta-government-via-govmtcsirt": {
+      "notes": "4a9b0fb9"
+    },
+    "mt-vf-empire": {
+      "notes": "b2ffc678"
+    }
+  }
+}

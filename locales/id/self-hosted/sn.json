@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SN"
+  },
+  "entries": {
+    "sn-221-orvene-labs": {
+      "notes": "kredit di release notes atas permintaan; gateway pembayaran; mode test peneliti wajib (sk_221_pay_test_); mulai dari pasif/mode test saja"
+    },
+    "sn-coges-group": {
+      "notes": "Konglomerat yang berkantor pusat di Dakar, Senegal (dengan kantor di Maroko dan Tanzania). Halaman resmi pemberitahuan kerentanan keamanannya meminta pelapor mengirim email ke cert@coges.group dengan rincian entitas dan aset yang terdampak. Tidak ada pernyataan safe harbor, imbalan, atau pengakuan yang dipublikasikan."
+    },
+    "sn-csirt-universitaire-du-s-n-gal": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT sektoral untuk 8 universitas negeri; kanal temuan pasif untuk sistem akademik .sn"
+    },
+    "sn-cybersen": {
+      "notes": "pelapor diinformasikan; security.txt + ack cepat; kanal temuan pasif"
+    },
+    "sn-digiropay": {
+      "notes": "tanpa pengakuan yang dijanjikan; platform pembayaran kreator; laporan beritikad baik tidak dituntut; kompetisi sangat rendah"
+    },
+    "sn-senegal-customs-douanes-security-txt": {
+      "notes": "Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit."
+    },
+    "sn-sncsirt": {
+      "notes": "tanpa pengakuan yang dijanjikan; CSIRT nasional (DCSSI); email kontak tidak tercantum di halaman; halaman resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "sn-221-orvene-labs": {
+      "notes": "ec58b2bb"
+    },
+    "sn-coges-group": {
+      "notes": "55d44935"
+    },
+    "sn-csirt-universitaire-du-s-n-gal": {
+      "notes": "02d16737"
+    },
+    "sn-cybersen": {
+      "notes": "9a9991c7"
+    },
+    "sn-digiropay": {
+      "notes": "42a9000f"
+    },
+    "sn-senegal-customs-douanes-security-txt": {
+      "notes": "cc6b0423"
+    },
+    "sn-sncsirt": {
+      "notes": "309b2123"
+    }
+  }
+}

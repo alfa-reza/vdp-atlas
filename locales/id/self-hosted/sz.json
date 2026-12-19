@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SZ"
+  },
+  "entries": {
+    "sz-szcirt": {
+      "notes": "tanpa pengakuan yang dijanjikan; CIRT nasional di bawah ESCCOM, advisory cepat; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "sz-szcirt": {
+      "notes": "cd885929"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SY"
+  },
+  "entries": {
+    "sy-cybersyria": {
+      "notes": "Organisasi masyarakat sipil, bukan lembaga pemerintah. Cakupan: cybersyria.org dan subdomain, infrastruktur sendiri, serta salah konfigurasi penyedia miliknya. Layanan pihak ketiga, DoS, rekayasa sosial dan keluaran scanner mentah dikecualikan. Tanpa SLA. Tanpa batas peserta. Belum ada aturan AI."
+    },
+    "sy-nans-information-security-center": {
+      "notes": "Badan jaringan pemerintah Suriah; menjual layanan pemindaian/uji penetrasi dan menjalankan pusat insiden, bukan VDP. Tanpa kebijakan pengungkapan atau safe harbor. Hanya kontak, jangan menguji."
+    }
+  },
+  "_hashes": {
+    "sy-cybersyria": {
+      "notes": "90468b16"
+    },
+    "sy-nans-information-security-center": {
+      "notes": "9124ff03"
+    }
+  }
+}

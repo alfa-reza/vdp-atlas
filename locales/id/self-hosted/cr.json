@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CR"
+  },
+  "entries": {
+    "cr-csirt-cr": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; csirt@micitt.go.cr, konstituensi RFC 2350 sektor publik / sistem strategis"
+    },
+    "cr-csirt-ice-instituto-costarricense-de-electricidad": {
+      "notes": "CSIRT perusahaan listrik dan telekomunikasi milik negara Kosta Rika, dengan kontak insiden 24/7 (csirt@ice.go.cr; slico@ice.go.cr di luar jam kerja), kunci PGP dan profil RFC 2350. Tidak ada pernyataan safe harbor atau hadiah."
+    },
+    "cr-ucr": {
+      "notes": "izin dulu"
+    }
+  },
+  "_hashes": {
+    "cr-csirt-cr": {
+      "notes": "76f2d6f0"
+    },
+    "cr-csirt-ice-instituto-costarricense-de-electricidad": {
+      "notes": "5cd6c8e6"
+    },
+    "cr-ucr": {
+      "notes": "40d4acf8"
+    }
+  }
+}

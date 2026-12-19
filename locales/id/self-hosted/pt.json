@@ -1,0 +1,241 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "PT"
+  },
+  "entries": {
+    "pt-a-ores-soc-governo-regional-dos-a-ores": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan yang dijanjikan; security.txt regional yang mencakup autarquias + portal regional; soc@azores.gov.pt; ⚠️ security.txt kedaluwarsa 2025-11-27; konfirmasi kotak surat masih dipantau sebelum mengirim detail; kanal temuan pasif"
+    },
+    "pt-aeportugal": {
+      "notes": "Saluran pelaporan pasif saja melalui kontak email security.txt. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-agencia-portuguesa-do-ambiente": {
+      "notes": "Kontak laporan keamanan pasif dalam security.txt bertanda tangan PGP; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-altice-labs": {
+      "notes": "Lengan teknologi grup Altice di Portugal (Aveiro). Kebijakan Coordinated Vulnerability Disclosure yang mencakup produk, perangkat lunak, dan layanan yang dikembangkan Altice Labs; laporan melalui formulir di alticelabs.com/vdp-submit. Kebijakan mencantumkan aktivitas yang dilarang tetapi tidak memberikan komitmen safe harbor yang eksplisit."
+    },
+    "pt-arditi": {
+      "notes": "Kontak laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-cert-pt-cncs": {
+      "notes": "Terbuka untuk peneliti internasional. CERT.PT adalah koordinator CVD nasional Portugal: menerima notifikasi kerentanan dari siapa pun, perantara tepercaya dengan vendor/entitas, anonimitas atas permintaan, konfirmasi ≤72 jam, pengungkapan publik setelah 90 hari (software) / 180 hari (hardware); kebijakan publik menyatakan ketentuan safe harbor; cert@cert.pt."
+    },
+    "pt-cm-portimao": {
+      "notes": "Saluran pelaporan pasif saja melalui security.txt yang menunjuk ke situs pemerintah kota (security.txt kedaluwarsa 2026-10-15 tetapi masih disajikan). Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-guimaraes-digital": {
+      "notes": "Situs berita lokal Guimaraes yang menerbitkan kontak pelaporan security.txt (kotak surat Gmail pribadi). Tidak ada kebijakan pengungkapan yang diterbitkan dan tidak ada izin pengujian; laporkan temuan saja."
+    },
+    "pt-ibet": {
+      "notes": "Institut R&D biofarmasi yang menerbitkan kontak security.txt di security.report@ibet.pt (kontak kedua, services@eae.pt, juga tercantum). Tidak ada kebijakan pengungkapan yang diterbitkan dan tidak ada izin pengujian; laporkan temuan saja."
+    },
+    "pt-imaginando": {
+      "notes": "Perusahaan perangkat lunak produksi musik dan visual di Braga. security.txt-nya mencantumkan security@imaginando.pt dan secara eksplisit menyatakan tidak menjalankan program bug bounty dan tidak membayar laporan. Tidak ada izin pengujian; laporkan temuan saja."
+    },
+    "pt-infraestruturas-de-portugal": {
+      "notes": "Security.txt grup mencantumkan kontak CSIRT, hall of fame, dan tautan policy Infraestruturas de Portugal; teks policy tidak terbaca, jadi tidak ada izin pengujian yang diklaim."
+    },
+    "pt-iniav": {
+      "notes": "Institut riset pertanian dan veteriner publik Portugal yang menerbitkan security.txt yang mengarah ke kotak surat umumnya, geral@iniav.pt. Tidak ada kebijakan pengungkapan yang diterbitkan dan tidak ada izin pengujian; laporkan temuan saja."
+    },
+    "pt-instituto-hidrografico": {
+      "notes": "Institut hidrografi Angkatan Laut Portugal dan laboratorium negara. Kebijakan pengungkapan bertanggung jawab bertanda tangan PGP dalam bahasa Portugis dan Inggris mencakup hidrografico.pt dan subdomainnya; laporan lewat email, enkripsi PGP tersedia, pengujian dibatasi seminimal mungkin, hall of fame publik dengan persetujuan peneliti. Tidak ada komitmen safe harbor yang dinyatakan."
+    },
+    "pt-instituto-politecnico-de-braganca": {
+      "notes": "Instituto Politeknik Bragança menerbitkan security.txt RFC 9116 bertanda tangan PGP: report.csirt@ipb.pt untuk respons insiden dan csirt@ipb.pt sebagai kontak umum, dengan kunci enkripsi yang dipublikasikan. Tidak ada halaman kebijakan atau teks safe harbor."
+    },
+    "pt-ips": {
+      "notes": "Kontak laporan CSIRT pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-ipv-viseu": {
+      "notes": "izin dulu"
+    },
+    "pt-lip": {
+      "notes": "Laboratorium fisika partikel Portugal dengan polo di Coimbra, Lisboa, dan Minho. File security.txt mencantumkan security@lip.pt untuk laporan, dengan bahasa Portugis dan Inggris yang diutamakan. Tidak ada kebijakan atau izin pengujian yang diterbitkan, jadi ini hanya kontak pelaporan dan tidak mengizinkan pengujian."
+    },
+    "pt-lnec": {
+      "notes": "LNEC, yang berbasis di Lisboa, menerbitkan security.txt yang mencantumkan kotak surat umum lnec@lnec.pt, dengan bahasa Portugis dan Inggris yang diutamakan dan masa berlaku hingga 2026-12-17 pada file yang diambil. Tidak ada kebijakan atau izin pengujian yang diterbitkan, jadi ini hanya kontak pelaporan dan tidak mengizinkan pengujian."
+    },
+    "pt-madeira-gcpd-dire-o-regional-de-inform-tica": {
+      "notes": "tanpa pengakuan yang dijanjikan; kantor kepatuhan digital/keamanan siber regional; gcpd@madeira.gov.pt; kanal lemah; CERT.PT tetap jalur utama; kanal temuan pasif"
+    },
+    "pt-mc-retail-sonae": {
+      "notes": "Grup ritel Portugal (supermarket Continente dan merek lainnya). Laporan melalui email ke rvd@mc.pt dalam bahasa Portugis atau Inggris, tersedia kunci PGP (fingerprint CFAD33CFBE9F567E6ABF60D6AF94843AA68B876E6). Kebijakan ini secara eksplisit menyatakan bukan program bug bounty. Cakupannya meliputi layanan web merek MC yang tercantum di halaman."
+    },
+    "pt-moto": {
+      "notes": "Kontak laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-munic-pio-de-braga-cisic": {
+      "notes": "tanpa pengakuan yang dijanjikan; formulir komunikasi insiden município; tic.incidentes@cm-braga.pt (dari PDF formulir CISIC resmi; halaman penghubung di cm-braga.pt tidak ditemukan; verifikasi live); kanal temuan pasif"
+    },
+    "pt-nos-comunica-es-s-a": {
+      "notes": "NOS Comunicações, perusahaan media dan telekomunikasi Portugal, menjalankan program pengungkapan kerentanan publik. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "pt-ordem-dos-medicos": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk Ordem dos Médicos; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-ren": {
+      "notes": "Halaman RFC 2350 Pusat Operasi Keamanan REN mencantumkan soc@ren.pt untuk notifikasi insiden keamanan siber; hanya saluran pelaporan, tanpa izin pengujian yang dinyatakan."
+    },
+    "pt-rui-carlos-goncalves": {
+      "notes": "Kontak laporan keamanan pasif di security.txt situs pribadi ini, dengan kunci PGP; berkas kedaluwarsa pada 2022-01-01 dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-tap-air-portugal": {
+      "notes": "Maskapai nasional Portugal. VDP diterbitkan sendiri di flytap.com untuk domain flytap.com, tapairportugal.com, tap.pt dan domain terkait. Laporan melalui email vdr@tap.pt (disarankan PGP) atau formulir tertaut. Tidak ada imbalan finansial; TAP dapat mencantumkan pelapor sebagai referensi dengan persetujuan. Tidak ada komitmen safe harbor.",
+      "reward_details": "TAP tidak memberikan kompensasi finansial atas pengiriman laporan kerentanan."
+    },
+    "pt-tugatech": {
+      "notes": "Saluran laporan keamanan pasif melalui security.txt untuk TugaTech; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-universidade-da-beira-interior": {
+      "notes": "Universitas Beira Interior menerbitkan security.txt minimal yang mengarahkan laporan ke CSIRT-nya di csirt@ubi.pt. Tidak ada teks kebijakan atau safe harbor."
+    },
+    "pt-universidade-de-aveiro": {
+      "notes": "security.txt yang diterbitkan Universitas Aveiro mengarahkan laporan ke CSIRT-nya di csirt@ua.pt, dengan kunci enkripsi PGP dan bahasa Portugis/Inggris sebagai bahasa pilihan. Tidak ada halaman kebijakan atau teks safe harbor."
+    },
+    "pt-universidade-de-coimbra": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-universidade-de-vora": {
+      "notes": "Kontak csirt@uevora.pt; berlaku hingga 2030-06-30. Hanya saluran kontak, tanpa kebijakan atau izin pengujian."
+    },
+    "pt-universidade-dos-acores": {
+      "notes": "Security.txt mencantumkan halaman kontak dukungan TI. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-universidade-polit-cnica-da-guarda": {
+      "notes": "Kebijakan pengungkapan kerentanan CSIRT dengan safe harbor eksplisit dan surat rekomendasi resmi."
+    },
+    "pt-universidade-politecnica-de-viseu": {
+      "notes": "Halaman CSIRT mencantumkan kontak respons insiden universitas. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-universidade-portucalense": {
+      "notes": "Kontak laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-virtualdata": {
+      "notes": "Security.txt mencantumkan kontak email. Tidak ada izin pengujian yang dinyatakan."
+    },
+    "pt-worten": {
+      "notes": "Berkas security.txt worten.es dan zaask.es berbagi kontak grup Worten rvd@worten.pt, halaman pengakuan grup, dan kunci PGP, jadi keduanya dicatat sebagai satu entri grup. Tidak ada izin pengujian yang dinyatakan; perlakukan ini hanya sebagai saluran pelaporan."
+    }
+  },
+  "_hashes": {
+    "pt-a-ores-soc-governo-regional-dos-a-ores": {
+      "notes": "b762c2bd"
+    },
+    "pt-aeportugal": {
+      "notes": "32bdaeba"
+    },
+    "pt-agencia-portuguesa-do-ambiente": {
+      "notes": "84112e12"
+    },
+    "pt-altice-labs": {
+      "notes": "f6e69bfb"
+    },
+    "pt-arditi": {
+      "notes": "07e7f949"
+    },
+    "pt-cert-pt-cncs": {
+      "notes": "323f4f7a"
+    },
+    "pt-cm-portimao": {
+      "notes": "3d0e5151"
+    },
+    "pt-guimaraes-digital": {
+      "notes": "a0a92404"
+    },
+    "pt-ibet": {
+      "notes": "596a9f27"
+    },
+    "pt-imaginando": {
+      "notes": "ad2c55d3"
+    },
+    "pt-infraestruturas-de-portugal": {
+      "notes": "593efdb6"
+    },
+    "pt-iniav": {
+      "notes": "648d4fee"
+    },
+    "pt-instituto-hidrografico": {
+      "notes": "75fb6b45"
+    },
+    "pt-instituto-politecnico-de-braganca": {
+      "notes": "999dc737"
+    },
+    "pt-ips": {
+      "notes": "9bb67498"
+    },
+    "pt-ipv-viseu": {
+      "notes": "40d4acf8"
+    },
+    "pt-lip": {
+      "notes": "f74198bc"
+    },
+    "pt-lnec": {
+      "notes": "e81b3bd5"
+    },
+    "pt-madeira-gcpd-dire-o-regional-de-inform-tica": {
+      "notes": "7ddb3196"
+    },
+    "pt-mc-retail-sonae": {
+      "notes": "4a52c4c1"
+    },
+    "pt-moto": {
+      "notes": "07e7f949"
+    },
+    "pt-munic-pio-de-braga-cisic": {
+      "notes": "285f53d5"
+    },
+    "pt-nos-comunica-es-s-a": {
+      "notes": "e35bca3e"
+    },
+    "pt-ordem-dos-medicos": {
+      "notes": "07ef076a"
+    },
+    "pt-ren": {
+      "notes": "ef20c945"
+    },
+    "pt-rui-carlos-goncalves": {
+      "notes": "9ff0e30c"
+    },
+    "pt-tap-air-portugal": {
+      "notes": "ee9068f2",
+      "reward_details": "a6ee457a"
+    },
+    "pt-tugatech": {
+      "notes": "79cce2aa"
+    },
+    "pt-universidade-da-beira-interior": {
+      "notes": "769a6955"
+    },
+    "pt-universidade-de-aveiro": {
+      "notes": "e67a7017"
+    },
+    "pt-universidade-de-coimbra": {
+      "notes": "976a4329"
+    },
+    "pt-universidade-de-vora": {
+      "notes": "0e743780"
+    },
+    "pt-universidade-dos-acores": {
+      "notes": "eafb0bd0"
+    },
+    "pt-universidade-polit-cnica-da-guarda": {
+      "notes": "689c95c5"
+    },
+    "pt-universidade-politecnica-de-viseu": {
+      "notes": "e053666a"
+    },
+    "pt-universidade-portucalense": {
+      "notes": "07e7f949"
+    },
+    "pt-virtualdata": {
+      "notes": "597f7b90"
+    },
+    "pt-worten": {
+      "notes": "eec8edfc"
+    }
+  }
+}

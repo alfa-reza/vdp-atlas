@@ -30,10 +30,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VPN service built and operated by Caynetic Ltd. in The Bahamas. Its Responsible Disclosure page sets research boundaries, asks for reports at support@cayneticvpn.com and promises no referral for legal action for good-faith reports within those boundaries. No bounty or fixed remediation deadline is promised.",
-      "id": "Layanan VPN yang dibangun dan dioperasikan Caynetic Ltd. di Bahama. Halaman Pengungkapan Bertanggung Jawabnya menetapkan batas penelitian, meminta laporan ke support@cayneticvpn.com, dan menjanjikan tidak akan meneruskan laporan yang beriktikad baik dan sesuai batas tersebut ke jalur hukum. Tidak ada hadiah uang atau tenggat perbaikan yang dijanjikan."
-    },
+    "notes": "VPN service built and operated by Caynetic Ltd. in The Bahamas. Its Responsible Disclosure page sets research boundaries, asks for reports at support@cayneticvpn.com and promises no referral for legal action for good-faith reports within those boundaries. No bounty or fixed remediation deadline is promised.",
     "program_type": "active"
   },
   {
@@ -68,9 +65,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; passive-findings channel"
   }
 ]

@@ -33,10 +33,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CERT-MZ is an independent national CSIRT in Maputo, Mozambique, with an RFC 2350 profile and a Portuguese-language incident page that explicitly accepts reports of vulnerabilities in Mozambican systems. Reports go to incident@cert.mz and are handled confidentially in business hours. No testing authorization is given; the team acts in an advisory and coordination role only.",
-      "id": "CERT-MZ adalah CSIRT nasional independen di Maputo, Mozambik, dengan profil RFC 2350 dan halaman insiden berbahasa Portugis yang secara eksplisit menerima laporan kerentanan pada sistem di Mozambik. Laporan dikirim ke incident@cert.mz dan ditangani secara rahasia pada jam kerja. Tidak ada otorisasi pengujian; tim ini hanya berperan sebagai penasihat dan koordinator."
-    },
+    "notes": "CERT-MZ is an independent national CSIRT in Maputo, Mozambique, with an RFC 2350 profile and a Portuguese-language incident page that explicitly accepts reports of vulnerabilities in Mozambican systems. Reports go to incident@cert.mz and are handled confidentially in business hours. No testing authorization is given; the team acts in an advisory and coordination role only.",
     "program_type": "passive"
   },
   {
@@ -71,10 +68,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Government CSIRT reporting channel; national cybersecurity incident response contact; secure operational contact.",
-      "id": "Kanal pelaporan CSIRT pemerintah; kontak respons insiden siber nasional; kontak operasional aman."
-    }
+    "notes": "Government CSIRT reporting channel; national cybersecurity incident response contact; secure operational contact."
   },
   {
     "id": "mz-inhaca-municipality",
@@ -108,10 +102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; municipal security.txt with Gmail contact (verify live); passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; security.txt munisipal berkontak Gmail (verifikasi live); kanal temuan pasif"
-    }
+    "notes": "no recognition promised; municipal security.txt with Gmail contact (verify live); passive-findings channel"
   },
   {
     "id": "mz-ncsirt-mz-intic",
@@ -145,10 +136,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "national CSIRT (INTIC) RFC 2350 profile: incident coordination for state entities/critical infrastructure, incident notifications to reportar@csirt.mz; \"Vulnerável\" is only an incident type; no vulnerability-disclosure coordination service or safe harbor; passive-findings channel",
-      "id": "profil RFC 2350 CSIRT nasional (INTIC): koordinasi respons insiden untuk entitas negara/infrastruktur kritis, notifikasi insiden ke reportar@csirt.mz; \"Vulnerável\" hanya salah satu tipe insiden; tanpa layanan koordinasi disclosure kerentanan atau safe harbor; kanal temuan pasif"
-    }
+    "notes": "national CSIRT (INTIC) RFC 2350 profile: incident coordination for state entities/critical infrastructure, incident notifications to reportar@csirt.mz; \"Vulnerável\" is only an incident type; no vulnerability-disclosure coordination service or safe harbor; passive-findings channel"
   },
   {
     "id": "mz-pemba-municipality",
@@ -182,9 +170,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; municipal security.txt with Gmail contact (aggregator-sourced, verify live); passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; security.txt munisipal berkontak Gmail (sumber agregator, verifikasi live); kanal temuan pasif"
-    }
+    "notes": "no recognition promised; municipal security.txt with Gmail contact (aggregator-sourced, verify live); passive-findings channel"
   }
 ]

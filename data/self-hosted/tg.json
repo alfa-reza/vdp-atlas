@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; incidents@cert.tg, FIRST member; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; incidents@cert.tg, anggota FIRST; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; incidents@cert.tg, FIRST member; passive-findings channel"
   },
   {
     "id": "tg-togo-ministries-security-txt-cluster",
@@ -69,9 +66,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; shared contact across ministries; policy page still under construction; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kontak bersama lintas kementerian; halaman policy masih dalam pembangunan; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; shared contact across ministries; policy page still under construction; passive-findings channel"
   }
 ]

@@ -1,0 +1,122 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "native_name": "Bahasa Indonesia",
+    "english_name": "Indonesian"
+  },
+  "number_thousands_sep": ".",
+  "icons": {
+    "coins": "Bounty berbayar",
+    "shield": "Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)",
+    "shield-check": "Safe harbor: eksplisit (terverifikasi)",
+    "trophy": "Hall of Fame",
+    "certificate": "Sertifikat",
+    "award": "Kredit publik",
+    "mail": "Surat apresiasi",
+    "gift": "Suvenir / imbalan token",
+    "lock": "Terbatas atau khusus undangan (lihat teks)",
+    "inbox": "Pelaporan pasif saja, tanpa izin pengujian",
+    "badge-check": "Kredit CVE",
+    "chart-column": "Papan peringkat"
+  },
+  "recognition": {
+    "hall_of_fame": "Hall of Fame",
+    "thanks": "Ucapan terima kasih",
+    "letter": "Surat apresiasi",
+    "certificate": "Sertifikat",
+    "cve": "Kredit CVE",
+    "leaderboard": "Papan peringkat",
+    "swag": "Suvenir",
+    "discretionary": "Pengakuan opsional"
+  },
+  "reward": {
+    "paid": "Bounty berbayar",
+    "token": "Suvenir / poin",
+    "discretionary": "Imbalan opsional"
+  },
+  "safe_harbor": {
+    "explicit": "Eksplisit",
+    "partial": "Parsial"
+  },
+  "categories": {
+    "national_government": "Pemerintah pusat",
+    "subnational_government": "Pemerintah daerah",
+    "company": "Perusahaan & platform",
+    "university": "Universitas & institusi",
+    "open_source": "Open-source & infrastruktur"
+  },
+  "dnt_groups": {
+    "active_incident": "Insiden Aktif - Dilarang Menguji",
+    "testing_prohibited": "Pengujian Dilarang Secara Eksplisit",
+    "no_safe_harbor": "Tanpa Safe Harbor / Ketentuan Restriktif",
+    "closed_channel": "Ditutup, Dijeda, Khusus Undangan, atau Kanal Bawaan Vendor"
+  },
+  "labels": {
+    "icon_legend_title": "Legenda ikon",
+    "icon_legend_note": "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*",
+    "partial_tag": "(parsial)",
+    "passive_tag": "(pasif)",
+    "back_to_home": "Kembali ke Beranda",
+    "back_to_home_lang": "Kembali ke Beranda (ID)",
+    "guide": "Panduan",
+    "researcher_guide": "Panduan Peneliti",
+    "other_language": "English",
+    "active": "aktif",
+    "passive": "pasif",
+    "active_col": "Aktif",
+    "passive_col": "Pasif",
+    "country_col": "Negara",
+    "passive_reporting_col": "Kontak pasif"
+  },
+  "pages": {
+    "do_not_test": {
+      "title": "Daftar Do-Not-Test & Kebijakan Berisiko Tinggi",
+      "caution_body": "**Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik.",
+      "last_reviewed_suffix": " (peninjauan terakhir **{last_checked}**).",
+      "table_header": "| Entitas (Sumber) | Negara | Alasan |",
+      "auto_notice": "*Dibuat otomatis dari [`data/`](../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../CONTRIBUTING.md) untuk menyarankan pembaruan.*"
+    },
+    "country": {
+      "active_stat": "VDP & bounty aktif",
+      "passive_stat": "kontak pelaporan pasif",
+      "passive_heading": "Kontak pelaporan pasif",
+      "passive_warning": "> [!WARNING]\n> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.",
+      "empty_message": "Belum ada program atau kontak pelaporan yang tercatat.",
+      "auto_notice": "*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*"
+    },
+    "country_index": {
+      "title": "Program self-hosted per negara",
+      "global_link": "Program Global & Lintas Negara",
+      "active_heading": "Negara dengan program aktif",
+      "passive_heading": "Negara hanya kontak pasif ({count}): hanya kontak pelaporan",
+      "passive_note": "*Kontak ini hanya untuk pelaporan temuan yang terlihat secara pasif; bukan izin pengujian aktif.*",
+      "auto_notice": "*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*"
+    },
+    "readme": {
+      "tagline": "Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pelaporan keamanan di {num_countries} negara serta platform global.",
+      "directory_heading": "Direktori",
+      "table_dataset_col": "Dataset",
+      "table_records_col": "Record",
+      "row_self_active": "Program aktif self-hosted",
+      "row_self_passive": "Kanal pelaporan pasif",
+      "row_hosted": "Program platform-hosted",
+      "row_external": "Referensi eksternal",
+      "row_total": "Total",
+      "link_browse_by_country": "Indeks Negara",
+      "link_global_programs": "Program Global",
+      "link_hosted_platforms": "Platform Hosted",
+      "link_external_references": "Referensi Eksternal",
+      "counts_disclaimer": "Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yang diizinkan. Kanal pasif dan referensi eksternal tidak memberikan izin pengujian.",
+      "dataset_heading": "Dataset",
+      "link_json_data": "Data JSON",
+      "link_schema": "Skema",
+      "link_export_docs": "Dokumentasi ekspor",
+      "latest_platform_sync": "Sinkronisasi platform terakhir: `{date}`",
+      "resources_heading": "Sumber Daya",
+      "link_contributing": "Kontribusi",
+      "caution_body": "Tercantum di sini bukan berarti diizinkan untuk menguji. Selalu baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu.",
+      "license_heading": "Lisensi"
+    }
+  }
+}

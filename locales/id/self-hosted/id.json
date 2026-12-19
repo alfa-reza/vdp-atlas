@@ -1,0 +1,2127 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "ID"
+  },
+  "entries": {
+    "id-aceh-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Pemerintah Aceh dengan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-aceh-tamiang-diskominfo": {
+      "notes": "security.txt dihosting pada subdomain sikepo-api; temuan pasif saja."
+    },
+    "id-adtech-vokasi": {
+      "notes": "Halaman keamanan LMS vokasi dan simulator pemasaran digital Indonesia dengan bagian responsible disclosure: laporkan bug keamanan via email ke security@adtech-vokasi.id, respons dalam 72 jam, tanpa eksploitasi atau eksfiltrasi data, beri waktu wajar untuk patch. Tidak ada undangan pengujian dalam cakupan, pernyataan safe harbor, atau imbalan yang diterbitkan, sehingga ini kanal pelaporan pasif."
+    },
+    "id-aifi": {
+      "notes": "Asosiasi Ilmu Forensik Indonesia menyediakan halaman pelaporan bug untuk sistemnya. Laporkan ke security@aifi.or.id (fingerprint PGP 134E D0A0 C990 FD4B 4B38 4D7D A164 CDBB 4B2E 49CF). Cakupan mencakup salah konfigurasi DNS, spoofing email, dan manipulasi situs. Tidak ada imbalan."
+    },
+    "id-amartha-bug-bounty": {
+      "notes": "Program Bug Bounty Amartha yang publik. Lingkup terbatas pada aplikasi AmarthaFin Android/iOS dan amartha.com; temuan dikirim melalui Google Form yang tertaut. Imbalan berupa top-up saldo AmarthaFin Poket plus sertifikat. Tidak ditemukan klausul safe harbor di halaman.",
+      "reward_details": "Kritis (9.0-10.0): top-up saldo AmarthaFin Poket Rp 3.000.000 plus sertifikat; Tinggi (7.0-8.9): Rp 1.500.000 plus sertifikat; Sedang (4.0-6.9): Rp 500.000 plus sertifikat; Rendah (0.1-3.9): sertifikat apresiasi."
+    },
+    "id-ambon-csirt": {
+      "notes": "Ambon-CSIRT untuk Kota Ambon; portal Aduan Siber di aduansiber.ambon.go.id menerima tiket insiden dan konsultasi. Email kontak disamarkan pada halaman. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-amikom-yogyakarta": {
+      "notes": "Halaman tim CSIRT mengonfirmasi penerimaan laporan insiden di lingkungan universitas (Aduan Siber). Tidak ditemukan teks safe harbor atau email laporan publik di beranda; sertifikat terbukti Apr 2024 pada catatan sebelumnya."
+    },
+    "id-api-banyuwangi": {
+      "notes": "Kebijakan pelaporan kerentanan akademi penerbangan dengan safe harbor eksplisit, dirujuk dari security.txt RFC 9116. Cakupan icpa-banyuwangi.ac.id dan subdomain; laporan ke tim TIK via email. Tanpa pengakuan yang dinyatakan."
+    },
+    "id-asetku": {
+      "notes": "VDP P2P lending dengan safe harbor eksplisit berbahasa Indonesia. Cakupan asetku.co.id, subdomain, dan aplikasi mobile. Tanpa bounty yang dinyatakan."
+    },
+    "id-aviclass-teacher": {
+      "notes": "Safe harbor eksplisit untuk riset beritikad baik. Konfirmasi dalam 3 hari kerja, penilaian awal dalam 10 hari kerja, pengungkapan terkoordinasi 90 hari. Tanpa imbalan uang; laporan valid diakui dengan izin pelapor."
+    },
+    "id-babelprov-csirt": {
+      "notes": "BabelProv-CSIRT melayani Kepulauan Bangka Belitung; kontak csirt@babelprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-balikpapan-csirt": {
+      "notes": "CSIRT Kota Balikpapan. Halaman lapor resminya menerima laporan publik tanpa akun, termasuk kategori kerentanan, dan menerbitkan unduhan kunci publik PGP. Tidak ada undangan pengujian eksplisit atau pernyataan safe harbor yang diterbitkan, sehingga ini kanal pelaporan pasif."
+    },
+    "id-baliprov-csirt": {
+      "notes": "Beranda mengundang laporan kerentanan dan insiden; laporan valid pertama mendapat sertifikat apresiasi (\"Laporan yang dinyatakan valid dan belum pernah terlaporkan, akan mendapatkan sertifikat apresiasi\"). Laporan melalui aduancsirt.baliprov.go.id atau csirt@baliprov.go.id. Formulir tiket dan akun publik meminta email, nama, dan telepon opsional; tidak ditemukan kolom KTP/NIK pada formulir publik (dicek 2026-12-08)."
+    },
+    "id-banda-aceh-csirt": {
+      "notes": "Panduan VDP dengan sertifikat apresiasi bertingkat untuk pengungkapan kerentanan yang valid."
+    },
+    "id-bandarlampungkota-csirt": {
+      "notes": "Tim tanggap insiden siber Pemerintah Kota Bandar Lampung. Laporan insiden siber diterima melalui formulir helpdesk kota; situs menyediakan profil tim RFC 2350. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor yang dipublikasikan."
+    },
+    "id-bandungkota-csirt": {
+      "notes": "Formulir laporan kerentanan CSIRT kota untuk *.bandung.go.id dengan kolom CVSS dan unggahan bukti. Laporan valid dan tidak duplikat mendapat sertifikat apresiasi yang diterbitkan per triwulan. Tidak ada teks safe harbor yang dipublikasikan."
+    },
+    "id-banglikab-csirt": {
+      "notes": "CSIRT Kabupaten Bangli (Bali). Profil RFC 2350 mengarahkan laporan insiden ke csirt@banglikab.go.id dengan foto atau scan kartu identitas dan bukti insiden, membatasi penanganan kerawanan untuk pemilik sistem, menerbitkan kunci PGP, serta menjanjikan kerahasiaan informasi yang diterima. Tidak ada otorisasi pengujian atau pernyataan safe harbor hukum. Minta izin terlebih dahulu dan kirim temuan pasif saja.",
+      "restriction": "Laporan insiden wajib melampirkan foto atau scan kartu identitas; penanganan kerawanan terbatas untuk pemilik sistem elektronik."
+    },
+    "id-banjarmasin-csirt": {
+      "notes": "Helpdesk CSIRT-Bjm untuk Banjarmasin menerima laporan insiden siber melalui formulir web tamu. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-banjarnegarakab-csirt": {
+      "notes": "CSIRT Pemerintah Kabupaten Banjarnegara (Jawa Tengah), dibentuk melalui keputusan Bupati tahun 2023. Laporan insiden melalui portal aduan-csirt atau csirt@banjarnegarakab.go.id; tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-bank-jatim-csirt": {
+      "notes": "Portal CSIRT Bank Jatim menerima dan melakukan triase laporan insiden keamanan siber; kanal resminya bankjatim-csirt@bankjatim.co.id (serta call center 24 jam 14044). Tidak ada VDP atau imbalan."
+    },
+    "id-bank-kalbar-csirt": {
+      "notes": "Profil RFC 2350 CSIRT Bank Kalbar mencantumkan csirt@bankkalbar.co.id dan nomor telepon untuk laporan insiden pada jam kerja. Tidak ada VDP atau imbalan."
+    },
+    "id-bank-sumsel-babel-garda-siber": {
+      "notes": "CSIRT Bank Sumsel Babel, Tim Garda Siber BSB, menerbitkan profil RFC 2350 dengan garda.siber@banksumselbabel.com dan ekstensi telepon 24/7 untuk laporan insiden. Tidak ada VDP atau imbalan."
+    },
+    "id-bankaltimtara-cirt": {
+      "notes": "CIRT Bankaltimtara menerbitkan profil RFC 2350 yang mencantumkan cirt@bankaltimtara.co.id dan contact center 24/7 untuk laporan insiden. Tidak ada VDP atau imbalan."
+    },
+    "id-bantenprov-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Provinsi Banten (portal helpdesk, email csirt@ dan abuse@). Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-bantulkab-csirt": {
+      "notes": "CSIRT Kabupaten Bantul (DIY). Kontak insiden keamanan: csirt@bantulkab.go.id (telepon 0274-367509). Situs menyediakan dokumen RFC 2350, kunci publik PGP dan SOP asesmen keamanan. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-banyumaskab-csirt": {
+      "notes": "tidak ada halaman program/CVD terpisah, tetapi security.txt resmi ada (Contact csirt@banyumaskab.go.id, kedaluwarsa 2027-12-31; verifikasi ulang isinya secara langsung). Sertifikat apresiasi berulang dengan nomor tiket (Agu & Nov 2026, mis. BMS-20261118-0001/0002) membuktikan penanganan aktif dan responsivitas yang konsisten. Minta izin sebelum pengujian aktif apa pun"
+    },
+    "id-banyuwangi-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Kabupaten Banyuwangi (menu Aduan Siber, kontak bernama, panduan PGP). Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-barantum": {
+      "notes": "Bug bounty platform CRM, chat omnichannel, dan call center cloud Indonesia dengan cakupan, pengecualian, dan tier tunai berbasis CVSS yang terpublikasi, plus janji eksplisit untuk tidak mengambil tindakan hukum terhadap peneliti yang mematuhi aturan. Diklasifikasikan pasif karena penerimaan laporan ditangguhkan sementara sejak 2026-05-23 hingga pemberitahuan selanjutnya (laporan sebelum tanggal itu tetap diproses); klasifikasikan ulang menjadi aktif saat penerimaan dibuka kembali. Laporan berbahasa Indonesia atau Inggris ke bughunter@barantum.com; hanya pelapor valid pertama.",
+      "reward_details": "Tier CVSS 3.1: Kritis Rp 5.000.000; Tinggi Rp 3.000.000; Sedang Rp 1.000.000; Rendah Rp 500.000. Data pembayaran yang disyaratkan: WNI KTP, NPWP, email, nomor rekening bank; WNA paspor, email, nomor rekening bank. Penerimaan laporan ditangguhkan sementara sejak 2026-05-23 hingga pemberitahuan selanjutnya, sehingga program saat ini tidak menerima laporan baru.",
+      "restriction": "Pembayaran reward mensyaratkan dokumen identitas: KTP dan NPWP untuk WNI, paspor untuk WNA, plus email dan nomor rekening bank. Penerimaan laporan baru ditangguhkan sejak 2026-05-23 hingga pemberitahuan selanjutnya."
+    },
+    "id-basarnas-csirt": {
+      "notes": "Basarnas-CSIRT adalah kontak penanganan insiden Badan SAR Nasional. Laporan dikirim ke csirt@basarnas.go.id, dengan telepon (021) 6570 1116 ext. 115 dan kunci PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "id-batangkab-csirt": {
+      "notes": "BatangKab-CSIRT melayani Kabupaten Batang; kontak csirt@batangkab.go.id dan portal menyediakan panduan penanganan insiden. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-batubarakab-csirt": {
+      "notes": "CSIRT Kabupaten Batu Bara. Situs resminya menyediakan halaman aduan siber untuk laporan insiden. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-bawaslu-csirt": {
+      "notes": "Bawaslu-CSIRT adalah tim insiden siber Badan Pengawas Pemilihan Umum. Kontak: csirt@bawaslu.go.id atau 081312122578. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "id-bekasikab-csirt": {
+      "notes": "CSIRT Kabupaten Bekasi. Situs resminya menyediakan formulir aduan siber masyarakat dan perangkat daerah serta kontak surel. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-bibit": {
+      "notes": "security.txt di bibit.id mencantumkan bugs@bibit.id sebagai kontak keamanan (satu grup dengan Stockbit). Tidak ditemukan halaman kebijakan publik atau ketentuan imbalan."
+    },
+    "id-binus-vdp": {
+      "notes": "Bina Nusantara menyelenggarakan VDP publik untuk *.binus.ac.id dan *.binus.edu, dengan portal bug bounty pendamping di bugbounty.apps.binus.edu. Laporan wajib melalui portal VDP. Kebijakan tidak memberikan safe harbor hukum atau imbalan uang, tetapi memberikan sertifikat apresiasi dan, bagi mahasiswa BINUS dengan email binusian, tambahan poin SAT.",
+      "restriction": "Pelapor wajib menjaga kerahasiaan temuan dan tidak boleh mempublikasikan tanpa izin tertulis; pengujian terbatas pada *.binus.ac.id dan *.binus.edu serta dilarang melakukan DoS, social engineering, dan tindakan destruktif."
+    },
+    "id-bizops": {
+      "notes": "Kebijakan pelaporan kerentanan perangkat lunak bisnis Indonesia. Dalam cakupan: aplikasi web dan API *.bizops.id serta aplikasi mobile BizOps; laporan melalui formulir terenkripsi di halaman kebijakan atau security@bizops.id. Aturan meminta minimal 30 hari sebelum publikasi. Kontributor signifikan dicantumkan di Security Hall of Fame; tanpa bounty tunai publik. Tidak ada janji safe harbor atau janji untuk tidak menempuh tindakan hukum yang diterbitkan."
+    },
+    "id-bkpm-csirt": {
+      "notes": "BKPM-CSIRT menangani insiden siber untuk Kementerian Investasi dan Hilirisasi/BKPM. Kontak: csirt@bkpm.go.id atau (021) 5252008; tersedia kunci PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "id-blibli-csirt": {
+      "notes": "CSIRT Blibli menerbitkan dokumen RFC 2350 di organisasi GitHub resminya; laporan insiden ke csirt@gdn-commerce.com atau +62 21 5088 1370 (24 jam). Konstituen mencakup PT Global Digital Niaga, PT Global Kassa Sejahtera, dan PT Digital Otomotif Indonesia. Tidak ada VDP publik atau hadiah yang dijelaskan."
+    },
+    "id-bmkg-csirt-vdp": {
+      "notes": "VDP aktif untuk *.bmkg.go.id dengan aturan dan jenis kerentanan yang dipublikasikan. Laporan hanya via form resmi; wajib form NDA. Sertifikat apresiasi, tanpa uang. Siklus bulanan: pengiriman tanggal 1-15, verifikasi 16-21, sertifikat mulai tanggal 22.",
+      "restriction": "wajib mengisi form NDA sebelum melapor"
+    },
+    "id-bnn-csirt": {
+      "notes": "BNN-CSIRT adalah tim insiden siber Badan Narkotika Nasional. Kontak: csirt@bnn.go.id, call center 184 dan (021) 8087-1566/1567. Insiden yang ditangani mencakup defacement, malware, phishing, akses tidak sah, kebocoran data dan DoS. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-bnpb-csirt": {
+      "notes": "Formulir laporan insiden CSIRT BNPB (jenis insiden termasuk XSS, SQLi, RCE) dengan unggahan NDA opsional. Kanal pasif; tidak ditemukan cakupan VDP atau imbalan publik."
+    },
+    "id-bnpt-csirt": {
+      "notes": "Kontak CSIRT BNPT (soc@bnpt.go.id, telepon 174, sistem tiket). Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-bogorkab-csirt": {
+      "notes": "BogorKab-CSIRT melayani Kabupaten Bogor; kontak csirt@bogorkab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-bojonegorokab-csirt": {
+      "notes": "CSIRT Kabupaten Bojonegoro (Jawa Timur). Laporan insiden siber melalui formulir insiden atau ttis@bojonegorokab.go.id; tim juga menyediakan saluran darurat 24/7 (0353) 881826 dan profil RFC 2350. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-bolmongkab-csirt": {
+      "notes": "BolmongKab-CSIRT melayani Kabupaten Bolaang Mongondow; kontak csirt@bolmongkab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-bondowoso-csirt": {
+      "notes": "Bondowoso-CSIRT melayani Kabupaten Bondowoso; kontak csirt@bondowosokab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-boyolalikab-csirt": {
+      "notes": "CSIRT Kabupaten Boyolali (Jawa Tengah). Laporan insiden dikirim melalui formulir submission daring; situs menyediakan dokumen RFC 2350 dan kunci PGP. Email kontak disamarkan pada halaman. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-bpk-csirt": {
+      "notes": "CSIRT BPK yang menerima laporan kerentanan publik via email, dengan Hall of Fame publik yang berterima kasih kepada peneliti keamanan. Tidak ditemukan cakupan VDP atau aturan pengujian yang dipublikasikan."
+    },
+    "id-bpkp-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT BPKP dengan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-bpom-csirt": {
+      "notes": "BPOM-CSIRT menangani insiden siber Badan Pengawas Obat dan Makanan. Insiden dapat dikirim melalui formulir di csirt.pom.go.id/laporan atau email ke csirt@pom.go.id. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-brebeskab-csirt": {
+      "notes": "CSIRT Kabupaten Brebes (terdaftar di BSSN). Situs resminya menyediakan layanan aduan keamanan siber melalui portal helpdesk kabupaten dan menerbitkan panduan penanganan insiden. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-bri": {
+      "notes": "sertifikat CISO terbukti (25 Mei 2026); tanpa halaman VDP publik; ⚠️ perbankan; pengujian pemegang akun saja",
+      "restriction": "pembatasan peserta lokal; lihat catatan"
+    },
+    "id-bridestory": {
+      "notes": "Bug bounty marketplace pernikahan untuk pengguna terdaftar, dengan rumusan tanpa gugatan eksplisit untuk riset beritikad baik yang patuh. Laporan pemindai otomatis di luar cakupan.",
+      "reward_details": "Poin Wall of Fame untuk Low; poin plus uang untuk Medium hingga Critical (berbasis CVSS, nominal tidak dipublikasikan). Dokumen KYC (NPWP, KTP, detail bank) wajib untuk pembayaran.",
+      "restriction": "hanya pengguna terdaftar Bridestory; dokumen KYC wajib untuk pembayaran"
+    },
+    "id-brin-csirt": {
+      "notes": "BRIN-CSIRT mencakup Badan Riset dan Inovasi Nasional. Kontak: csirt@brin.go.id dengan kunci PGP. Situs memuat peringatan keamanan dan berita CSIRT, tetapi tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-bsi-csirt": {
+      "notes": "Universitas Bina Sarana Informatika memiliki halaman layanan CSIRT non-akademik dengan kontak insiden via email csirt@bsi.ac.id dan telepon. Subdomain csirt.bsi.ac.id dialihkan ke situs utama universitas. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "id-btn-csirt": {
+      "notes": "BTN-CSIRT adalah tim tanggap insiden Bank BTN. Dokumen RFC2350 mencantumkan csirt@btn.co.id, +62 150286 dan nomor 24/7 +62 822 9874 8166 serta +62 817 115 333, dengan kunci PGP. Insiden yang ditangani mencakup defacement, DDoS, malware dan phishing. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-budiluhur-csirt": {
+      "notes": "Portal CSIRT resmi Universitas Budi Luhur di csirt.budiluhur.ac.id, tercatat di ACAD-CSIRT sebagai terdaftar BSSN (STR). Situs mengembalikan HTTP 403 di lingkungan ini, sehingga hanya halaman terindeks (struktur pimpinan) yang dapat diperiksa; email pelaporan berasal dari direktori ACAD-CSIRT. Kebijakan dan safe harbor tidak dapat dibaca."
+    },
+    "id-bukalapak": {
+      "notes": "bounty disuspend; responsible disclosure ke security@bukalapak.com tetap diterima; ⚠️ pengujian pemegang akun saja",
+      "restriction": "pembatasan peserta lokal; lihat catatan"
+    },
+    "id-bulelengkab-csirt": {
+      "notes": "CSIRT Kabupaten Buleleng (Bali) di bawah Dinas Komunikasi, Informatika, Persandian dan Statistik. Insiden dapat dilaporkan melalui portal aduan siber, csirt@bulelengkab.go.id, WhatsApp +62 896-6786-7007 atau telepon (0362) 21146; tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-cataloid": {
+      "notes": "Halaman responsible disclosure platform Indonesia (CV Cipta Bisnis Digital), berlaku 2026-12-10. Pengujian non-destruktif dengan paparan data minimal secara tegas diperbolehkan dalam cakupan (properti web di catalo.id); target konfirmasi 3 hari kerja, triase 7 hari kerja. Menerbitkan security.txt RFC 9116. Tidak ada janji safe harbor atau janji untuk tidak menempuh tindakan hukum yang diterbitkan, dan tanpa imbalan yang dinyatakan."
+    },
+    "id-ciamiskab-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Kabupaten Ciamis (email, hotline WhatsApp, portal laporan). Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-cimahi-csirt": {
+      "notes": "sertifikat terbukti (2 Des 2026); RFC membatasi penanganan kerawanan untuk pemilik sistem; konfirmasi email dulu"
+    },
+    "id-cimb-niaga-vdp": {
+      "notes": "Portal VDP bank dengan formulir laporan; detail kontak opsional. Secara eksplisit bukan program bug bounty: tanpa imbalan finansial atau jaminan kompensasi. Tanpa komitmen safe harbor yang dipublikasikan."
+    },
+    "id-cloudin": {
+      "notes": "Kebijakan responsible disclosure layanan cloud Indonesia. Cakupan pengujian: domain produksi cloudin.id dan api.cloudin.id dengan akun uji milik peneliti sendiri; domain pelanggan hanya dengan izin tertulis pemiliknya. Konfirmasi 1 hari kerja, triase 5 hari kerja, target perbaikan menurut severity (kritis di bawah 7 hari). Safe harbor eksplisit untuk riset beriktikad baik yang wajar.",
+      "reward_details": "Belum ada bounty tunai pada tier saat ini; laporan valid dengan severity medium ke atas menerima free credit Rp 250.000, plus pencantuman hall of fame opsional, surat penghargaan, dan acknowledgment di release notes."
+    },
+    "id-codeathome": {
+      "notes": "sertifikat digital terverifikasi + HoF; respons pertama ≤2 hari kerja"
+    },
+    "id-computa": {
+      "notes": "Halaman pengungkapan bertanggung jawab peritel TI di Yogyakarta yang mengundang laporan kerentanan website, kesalahan konfigurasi, dan penyalahgunaan identitas (email palsu, link phishing) melalui kanal resmi. Tanpa jaminan hadiah. Laporan dikirim ke email resmi yang dipublikasikan."
+    },
+    "id-crowdproof": {
+      "notes": "Pembayaran terpublikasi hingga USD 25.000. Halaman kebijakan menampilkan proteksi bot saat pengecekan; verifikasi aturan terkini di halaman resmi.",
+      "reward_details": "USD 100 to 25.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    },
+    "id-csirt-kota-magelang": {
+      "notes": "Portal tiket aktif; alamat email valid wajib untuk mengirim tiket. Sertifikat terbukti dalam praktik (diterbitkan 1 Des 2026); tidak ada janji Hall of Fame atau sertifikat di portal itu sendiri."
+    },
+    "id-csirt-mika-mitra-keluarga": {
+      "notes": "CSIRT MIKA adalah tim tanggap insiden RS Mitra Keluarga. Pelaporan melalui formulir web csirt.mitrakeluarga.com/lapor/, email csirt@mitrakeluarga.com, atau WhatsApp +62 822 1730 8360 pada jam kerja. security.txt tersedia beserta kunci PGP dan tautan kebijakan."
+    },
+    "id-dahono-cloud": {
+      "notes": "eksplisit tanpa bayaran; Hall of Fame aktif (8 kredit); PoC manual diminta"
+    },
+    "id-dama-id": {
+      "notes": "Kebijakan pengungkapan studio perangkat lunak dengan safe harbor eksplisit berbahasa Indonesia. Saat ini tanpa bug bounty berbayar. Tanpa pengungkapan publik sebelum perbaikan atau 120 hari."
+    },
+    "id-danamas": {
+      "notes": "security.txt RFC 9116 di danamas.co.id dengan bahasa id, en. Kontak yang dipublikasikan adalah cs@danamas.co.id, alamat layanan pelanggan umum, bukan kotak surat keamanan khusus; tidak ada halaman kebijakan atau cakupan yang ditautkan."
+    },
+    "id-danareksa-csirt": {
+      "notes": "DANAREKSA-CSIRT mencakup PT Danareksa, Danareksa Finance, Danareksa Capital, dan PPA; profil RFC 2350-nya mencantumkan csirt@danareksa.co.id dan kontak telepon 24/7. Tidak ada VDP atau imbalan."
+    },
+    "id-danova": {
+      "notes": "Halaman keamanan layanan pencatatan pengeluaran pribadi (berbasis WhatsApp) dengan bagian responsible disclosure: laporan ke halo@mydanova.com dengan subjek Security Report, komitmen respons dalam 48 jam kerja, dan janji eksplisit untuk tidak mengambil tindakan hukum terhadap peneliti beriktikad baik. Halaman ini mengundang pelaporan tetapi tidak menerbitkan cakupan atau aturan pengujian, sehingga diklasifikasikan pasif. Tanpa imbalan yang dinyatakan."
+    },
+    "id-darunnajah-csirt": {
+      "notes": "CSIRT universitas dengan Vulnerability Disclosure Program berbasis email untuk sistem universitas (laporan ke csirt@darunnajah.ac.id atau incident@darunnajah.ac.id). SLA respons terpublikasi: kritis di bawah 2 jam. Tanpa teks safe harbor atau cakupan VDP yang dipublikasikan."
+    },
+    "id-dealls": {
+      "notes": "security.txt RFC 9116 di dealls.com yang menunjuk ke security@sejutacita.id (PT Sejuta Cita Indonesia) dengan bahasa id, en. Tidak ada halaman kebijakan, cakupan, atau hadiah yang ditautkan."
+    },
+    "id-demakkab-csirt": {
+      "notes": "CSIRT Kabupaten Demak (Jawa Tengah), dibentuk dengan Keputusan Bupati 555/133 tahun 2024. Laporan insiden melalui portal tiket atau csirt@demakkab.go.id; situs menyediakan dokumen RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-denpasar-csirt": {
+      "notes": "CSIRT Kota Denpasar; kontak csirt@denpasarkota.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-dfi-nusantara": {
+      "notes": "Kanal pelaporan pasif: ketentuan mengundang laporan dugaan kerentanan lewat email tetapi secara tegas melarang mengeksploitasi, menguji, atau menggunakan dugaan kerentanan. Juga tercantum di do-not-test. Jangan melakukan pengujian."
+    },
+    "id-dharmasrayakab-csirt": {
+      "notes": "CSIRT Kabupaten Dharmasraya. Situs resminya menautkan portal aduan siber untuk laporan insiden. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-domainesia": {
+      "notes": "Perusahaan hosting yang menerbitkan security.txt RFC 9116 berisi cakupan (*.domainesia.com), pengecualian (clickjacking, social engineering, DoS, brute force, rate limiting, self XSS), dan alamat laporan abuser@domainesia.com. Hanya laporan berdampak tinggi yang diproses; tidak ada halaman kebijakan publik atau SLA respons.",
+      "reward_details": "security.txt menyebut hadiah dapat berupa uang, kode diskon, atau saldo akun tergantung dampak dan kualitas laporan."
+    },
+    "id-esdm-csirt-vdp": {
+      "notes": "Vulnerability Disclosure Program untuk *.esdm.go.id yang dikelola ESDM-CSIRT. Laporan dikirim ke csirt@esdm.go.id disertai NDA dan laporan tertulis; laporan hanya diterima tanggal 1-15 setiap bulan. Halaman mencantumkan jenis kerentanan dalam lingkup dan mengecualikan DoS, self-XSS, header yang hilang, social engineering, pemindaian otomatis dan kredensial bocor. Apresiasi berupa sertifikat; tidak ada imbalan uang yang disebutkan.",
+      "restriction": "Pengujian dibatasi pada *.esdm.go.id. Penguji wajib menandatangani NDA VDP, menyertakan identitas dan kontak lengkap dalam laporan, menghindari DoS dan eksploitasi lanjutan, menjaga kerahasiaan temuan, dan mengirim laporan hanya tanggal 1-15 setiap bulan."
+    },
+    "id-eximtech": {
+      "notes": "Halaman pengungkapan bertanggung jawab trade-tech yang secara eksplisit menyatakan bukan program bug bounty atau janji safe harbor hukum, dan tidak menjanjikan pembayaran, imbalan, atau pengakuan."
+    },
+    "id-fauzannet": {
+      "notes": "Bug bounty penyedia internet dan pusat game di Tangerang. Pengujian hanya diizinkan pada www.fauzannet.co.id dan app.fauzannet.co.id (akun sendiri wajib untuk dashboard member); scanner otomatis, DDoS, brute force, rekayasa sosial, dan pengujian apa pun terhadap router, IP publik, atau infrastruktur jaringan lokal dilarang. Laporan dikirim melalui formulir halaman program dan dipantau dengan kode tracking. Tidak ada janji safe harbor atau janji untuk tidak menempuh tindakan hukum yang diterbitkan di halaman.",
+      "reward_details": "Imbalan tunai menurut tingkat keparahan: Rendah-Sedang Rp 100.000; Tinggi Rp 150.000; Kritis Rp 200.000. Tingkat akhir mengikuti hasil review tim FauzanNet."
+    },
+    "id-flip": {
+      "notes": "VDP tanpa bayaran dengan safe harbor eksplisit dan ketentuan kerahasiaan ketat (teks kebijakan dibaca dari salinan Feb 2026). Cek langsung 2026-12-08 menghasilkan 503 Service Temporarily Unavailable, sehingga ketersediaan saat ini perlu cek langsung ulang."
+    },
+    "id-gajigesa": {
+      "notes": "Program pengungkapan SaaS HR dan payroll. Tanpa bounty atau imbalan uang; peneliti diakui publik di Hall of Fame. Laporan skrip atau pemindai otomatis di luar cakupan."
+    },
+    "id-gmedia-csirt": {
+      "notes": "GMEDIA-CSIRT menaungi GMEDIA (PT Media Sarana Data), penyedia layanan internet dan digital. Laporkan insiden melalui email csirt@gmedia.id. Tim terdaftar dan berkoordinasi dengan BSSN serta menerbitkan dokumen RFC 2350."
+    },
+    "id-govhunter-vdp-csirt-diskominfo-kabupaten-madiun": {
+      "notes": "Cakupan *.madiunkab.go.id. Peneliti wajib mendaftar dan mengikuti RoE/T&C; safe harbor dinyatakan untuk akun terdaftar yang melakukan pengujian etis dan non-destruktif. Rekognisi: poin reputasi, Hall of Fame, dan sertifikat bertanda tangan digital. Dasbor menampilkan 5 laporan terdokumentasi, 3 selesai, 9 peneliti terverifikasi. Tidak ada hadiah uang dan tidak ditemukan kebijakan berbahasa Inggris.",
+      "restriction": "Safe harbor hanya berlaku bagi peneliti berakun aktif GovHunter; pengujian tanpa registrasi menggugurkan perlindungan"
+    },
+    "id-grobogankab-csirt": {
+      "notes": "CSIRT Kabupaten Grobogan (Jawa Tengah). Laporan insiden melalui portal lapor atau csirt@grobogan.go.id (telepon 0292-421059); tersedia profil RFC 2350. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-halo-ai": {
+      "notes": "Kebijakan pengungkapan SaaS AI dengan rumusan tanpa tuntutan hukum eksplisit. Tanpa bounty uang; peneliti diakui namanya dengan izin. Isu perilaku AI (akses data agen lintas tenant, efek samping tool call agen, pengungkapan prompt atau kunci) eksplisit dalam cakupan."
+    },
+    "id-halodoc": {
+      "notes": "Bug bounty healthtech via Google Form, dengan Hall of Fame sejak 2018. Tanpa safe harbor: aturan mencadangkan tindakan hukum untuk ketidakpatuhan dan melarang pengungkapan publik maupun privat. Pemindaian otomatis wajib memakai user agent berisi /security_researcher.",
+      "reward_details": "Imbalan terkait dampak keamanan dan tier aset (Tier-I aplikasi produksi dan *.halodoc.com; Tier-II staging dan blog); nominal ditampilkan dalam grafik imbalan, tidak dipublikasikan sebagai teks."
+    },
+    "id-hermina-csirt": {
+      "notes": "CSIRT grup RS Hermina. Pelaporan melalui formulir web di csirt.herminahospitals.com, email csirt@herminahospitals.com, atau hotline WhatsApp 24/7 0851-2252-7575. Berkoordinasi dengan BSSN, Kemenkes, dan Komdigi.",
+      "restriction": "Laporan wajib menyertakan identitas dan jabatan pelapor, kronologi, serta minimal satu artefak teknis (log, timestamp, atau tangkapan layar); lampiran dibatasi 5 file, 10 MB per file, dan total 15 MB."
+    },
+    "id-honest": {
+      "notes": "VDP berbayar dengan safe harbor eksplisit dan tier hadiah terpublikasi. Cakupan: aset digital Honest (honest.co.id, aplikasi Android); komunitas.honest.co.id di luar cakupan. Minimal 30 hari sebelum pengungkapan publik. Pelapor asing dibayar via transfer luar negeri.",
+      "reward_details": "P1 Rp20.000.000; P2 Rp7.500.000; P3 Rp5.000.000; P4 Rp1.000.000; P5 Rp0 (penilaian internal CVSSv4). KYC wajib untuk pembayaran."
+    },
+    "id-hutama-karya-csirt": {
+      "notes": "HK CSIRT adalah tim tanggap insiden PT Hutama Karya (Persero). Kontak: csirt@hutamakarya.com dan situs menyediakan RFC2350, pelaporan insiden serta panduan keamanan. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-iain-parepare-csirt": {
+      "notes": "CSIRT IAIN Parepare menerima laporan insiden dan kerentanan melalui formulir di portalnya. Email dan telepon yang ditampilkan masih placeholder template, sehingga alamat diambil dari direktori ACAD-CSIRT. Tidak ada safe harbor atau imbalan yang dipublikasikan."
+    },
+    "id-iaincurup-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT institut (kontak WhatsApp, PDF RFC 2350). Penanganan kerawanan terbatas: laporan hanya ditindaklanjuti bila pelapor adalah pemilik sistem elektronik. Kanal pasif.",
+      "restriction": "laporan kerawanan hanya ditindaklanjuti untuk pemilik sistem"
+    },
+    "id-idrp": {
+      "notes": "Bug bounty stablecoin berpatokan rupiah (PT Adhyoka Berkah Maju, terdaftar di OJK) mencakup aplikasi web (idrp.io, app.idrp.io, onboarding KYC/KYB, API on/off-ramp) dan smart contract (token ERC-20 UUPS dan IDRPController di Ethereum, Polygon, BNB Smart Chain, Kaia, Tron; Solana setelah mainnet aktif). Pengujian web di sandbox.idrp.io dengan akun uji yang diminta via security@idrp.io; temuan kontrak wajib dibuktikan di fork. Laporan melalui formulir di halaman program; konfirmasi 3 hari kerja, penilaian awal 10 hari kerja. Bagian perlindungan hukum eksplisit bagi peneliti beriktikad baik yang mematuhi aturan.",
+      "reward_details": "Imbalan dibayar dalam token IDRP ke wallet terdaftar (umumnya jaringan Kaia); besaran bergantung tingkat keparahan dan diputuskan IDRP. Pembayaran mensyaratkan akun IDRP dengan email yang sama dan verifikasi identitas KYC/AML selesai; tidak ada pembayaran anonim.",
+      "restriction": "Siapa pun dapat melaporkan, tetapi menerima imbalan mensyaratkan usia minimal 18 tahun, akun platform IDRP dengan email yang sama dengan email laporan, dan verifikasi identitas KYC/AML selesai sebelum pembayaran."
+    },
+    "id-iib-darmajaya-dcsc": {
+      "notes": "Portal pengungkapan bertanggung jawab untuk layanan *.darmajaya.ac.id (LMS, SIAKAD). Laporan valid menerima e-sertifikat resmi ber-ID verifikasi dan pencatatan Hall of Fame. Laporan kritis internal direspons 1-6 jam; penelaahan reguler maksimal 1 hari kerja. Tidak ada teks pelepasan hukum safe harbor; wajib daftar akun untuk melapor.",
+      "restriction": "wajib daftar akun pelapor"
+    },
+    "id-ikmi-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT sekolah tinggi dengan formulir pengaduan. Kanal pasif."
+    },
+    "id-indodax-vdp": {
+      "notes": "Pusat bantuan resmi INDODAX mengarahkan peneliti keamanan untuk mengirim email ke vdp@indodax.com. Tidak ada kebijakan, lingkup, atau rincian imbalan yang dipublikasikan."
+    },
+    "id-indonesia-bappenas-csirt": {
+      "notes": "portal aktif, sinyal responsivitas kuat; kanal temuan pasif"
+    },
+    "id-indonesia-bpodt-csirt": {
+      "notes": "layanan penanganan kerentanan tanpa klausul pemilik-sistem; tim kecil, ketua bernama + WhatsApp; kanal temuan pasif"
+    },
+    "id-indonesia-bssn-vvip": {
+      "notes": "Voluntary Vulnerability Identification and Protection Program yang diselenggarakan resmi oleh BSSN untuk sistem elektronik lingkup publik. Registrasi gratis (nickname, email, password, tipe akun) dilanjutkan verifikasi identitas; tidak ada syarat KTP, NIK, atau kewarganegaraan pada halaman publik. Pengujian hanya pada target dalam cakupan yang disetujui setelah otorisasi. Sertifikat digital, pencatatan kontribusi, dan pengakuan Hacker Baik; laporan dikirim melalui platform setelah login.",
+      "restriction": "wajib registrasi dan verifikasi identitas; pengujian hanya pada target program yang disetujui dengan ketentuan kerahasiaan"
+    },
+    "id-indonesia-business-post": {
+      "notes": "Indonesia Business Post Media Group menerbitkan halaman pelaporan kerentanan. Kirim laporan ke inquiry@ibp-media.com. Pengujian terbatas pada sistem mereka yang in-scope, pengungkapan publik harus menunggu perbaikan, dan laporan valid dapat diakui publik. Tidak ada imbalan yang disebutkan."
+    },
+    "id-indonesia-gov-csirt": {
+      "notes": "tanpa pengakuan dijanjikan; kanal eskalasi nasional"
+    },
+    "id-indonesia-kemendagri-csirt": {
+      "notes": "layanan penanganan kerentanan; laporan insiden wajib foto/scan KTP",
+      "restriction": "wajib KTP / NIK"
+    },
+    "id-indonesia-kemenkeu-csirt": {
+      "notes": "Portal CSIRT resmi Kementerian Keuangan yang mempublikasikan berita ancaman dan panduan keamanan untuk unit kementerian. Akses langsung timeout pada 2026-12-08, sehingga kanal pelaporan dan detail kontak masih perlu cek langsung."
+    },
+    "id-indonesia-kemenkop-csirt": {
+      "notes": "paling formal (security.txt RFC 9116 + PGP); csirt@kop.go.id; kanal temuan pasif"
+    },
+    "id-indonesia-komdigi-csirt": {
+      "notes": "Halaman layanan mengonfirmasi hotline aduan insiden untuk masyarakat, instansi, dan industri. Tidak ada janji Hall of Fame atau sertifikat di situs CSIRT; konstituensi internal kementerian dengan penerimaan laporan insiden publik."
+    },
+    "id-indonesia-lps": {
+      "notes": "security.txt bertanda tangan PGP, mailbox pribadi; kanal temuan pasif"
+    },
+    "id-indonesia-ojk-csirt": {
+      "notes": "layanan penanganan kerentanan eksplisit + WhatsApp; csirt@ojk.go.id; kanal temuan pasif"
+    },
+    "id-indonesia-pn-banyuwangi": {
+      "notes": "security.txt pengadilan tunggal yang mengarah ke halaman kebijakan yang belum terverifikasi."
+    },
+    "id-indonesia-polri-csirt-ticket-portal": {
+      "notes": "portal tiket aduan TIK publik (Divtik Polri) yang juga menerima laporan celah keamanan pada situs/akun Polri dan phishing atas nama Polri; nomor tiket diterbitkan, tanpa kebijakan pengujian atau safe harbor; temuan pasif saja"
+    },
+    "id-indonesia-pu-csirt": {
+      "notes": "Portal CSIRT resmi Kementerian Pekerjaan Umum yang mempublikasikan imbauan dan artikel kesadaran keamanan. Akses langsung menghasilkan 403 pada 2026-12-08, sehingga kanal pelaporan dan detail kontak masih perlu cek langsung."
+    },
+    "id-indonesia-setneg-csirt": {
+      "notes": "Artikel resmi Kemensetneg mengonfirmasi Setneg-CSIRT (registrasi BSSN STR 012/CSIRT.01.01/BSSN/11/2020). Laporan insiden ke csirt@setneg.go.id; konstituensi internal Kemensetneg.",
+      "restriction": "konstituensi internal Kemensetneg"
+    },
+    "id-indonesia-ttis-big": {
+      "notes": "csirt@big.go.id; kanal temuan pasif"
+    },
+    "id-indramayukab-csirt": {
+      "notes": "CSIRT Kabupaten Indramayu. Situs resminya menyediakan halaman lapor insiden dan portal aduan siber. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-institut-seni-indonesia-yogyakarta-csirt": {
+      "notes": "UPA TIK ISI Yogyakarta menyatakan sistem kampusnya dilindungi 24/7 oleh tim ISI-CSIRT yang terdaftar di BSSN dan menautkan kanal pelaporan insiden siber (Lapor Insiden Siber CSIRT) dari halaman resminya. Halaman kontak resmi mencantumkan tik@isi.ac.id. Target tautan laporan tidak dapat diekstrak karena halaman dirender dengan skrip, sehingga status safe harbor tidak diketahui."
+    },
+    "id-institut-teknologi-sumatera-csirt": {
+      "notes": "Institut Teknologi Sumatera meresmikan CSIRT ITERA pada 14 Oktober 2026 di bawah UPA TIK. Tim ini menangani phishing, pencurian kredensial, malware dan ransomware, intrusi jaringan, kebocoran data, dan gangguan layanan, termasuk deteksi, mitigasi, forensik, dan koordinasi pelaporan. Belum ada formulir pelaporan publik khusus atau email CSIRT yang dipublikasikan; kontak melalui UPA TIK di tik@itera.ac.id. Tidak ada undangan pengujian, safe harbor, atau imbalan yang dipublikasikan.",
+      "restriction": "Layanan CSIRT ditujukan untuk sivitas akademika ITERA."
+    },
+    "id-inti-csirt": {
+      "notes": "INTI-CSIRT mencakup PT Industri Telekomunikasi Indonesia (Persero). Kontak: csirt@inti.co.id atau (+62-22) 5201501; laporan insiden dapat dikirim via email dan situs memuat RFC2350 serta informasi kontak. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-itb-institut-teknologi-bandung": {
+      "notes": "sertifikat formal bernomor terbukti (Bronze, Jun & Nov 2026); konfirmasi eligibilitas eksternal via email dulu"
+    },
+    "id-itech-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT sekolah tinggi. Kanal pasif."
+    },
+    "id-itny-csirt": {
+      "notes": "ITNY-CSIRT adalah CSIRT Institut Teknologi Nasional Yogyakarta. Situs menyediakan profil RFC 2350, panduan layanan, dan halaman Pengaduan; direktori ACAD-CSIRT mencantumkan csirt@itny.ac.id. Tidak ada pernyataan safe harbor atau imbalan yang dipublikasikan."
+    },
+    "id-its": {
+      "notes": "halaman RFC 2350 CSIRT ITS resmi (DPTSI ITS, v1.0 2 Mei 2024; PDF: https://www.its.ac.id/dptsi/wp-content/uploads/sites/8/2024/05/RFC2350_CSIRT_ITS.pdf): penanganan kerawanan untuk unit kerja ITS atas permintaan; pelaporan insiden mensyaratkan lampiran kartu identitas; tanpa safe harbor publik atau izin pengujian; temuan pasif saja. Sertifikat terbukti dalam praktik (2 Okt 2026); SOP berorientasi sivitas; tulis sebagai peneliti independen"
+    },
+    "id-jabarprov-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Provinsi Jawa Barat (form laporan via halaman Diskominfo, email csirt@ dan abuse@). Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-jakartaprov-csirt": {
+      "notes": "CSIRT Provinsi yang melayani instansi pemerintah Jakarta dan infrastruktur publik. Kanal pelaporan kerentanan pasif; tanpa kebijakan pengungkapan kerentanan, program bug bounty, atau safe harbor yang dipublikasikan."
+    },
+    "id-jalin-csirt": {
+      "notes": "CSIRT Jalin menerbitkan profil RFC 2350 dengan socteam@jalin.co.id dan saluran telepon 24/7. Laporan harus menyertakan pindai kartu identitas dan bukti insiden.",
+      "restriction": "Laporan insiden harus menyertakan foto atau pindai kartu identitas dan bukti insiden berupa tangkapan layar atau berkas log."
+    },
+    "id-jambiprov-csirt": {
+      "notes": "JambiProv-CSIRT menyediakan triase, koordinasi, dan resolusi insiden; kontak csirt@jambiprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-jatengprov-csirt": {
+      "notes": "RFC 2350 resmi v1.0 (17 Jan 2020) dibaca langsung di situs CSIRT. Kontak csirt@jatengprov.go.id dengan PGP tersedia. CSIRT pasif: penanganan kerawanan hanya bila pelapor adalah pemilik sistem elektronik; laporan insiden wajib foto/scan kartu identitas.",
+      "restriction": "laporan insiden wajib melampirkan foto/scan kartu identitas; penanganan kerawanan hanya untuk pemilik sistem elektronik"
+    },
+    "id-jatimprov-csirt-bounty": {
+      "notes": "Bug bounty aktif untuk *.jatimprov.go.id. Bukti reproduksi (PoC) wajib; dilarang pengujian destruktif; mode anonim tersedia. Apresiasi berupa sertifikat, poin, dan leaderboard; FAQ program menyatakan tidak ada hadiah uang (\"Apakah ada hadiah uang? Tidak.\"). Registrasi hunter meminta nama lengkap, email, password, dan handle publik opsional; tidak ada kolom NIK/KTP dan tidak ada aturan penggunaan AI di halaman program, registrasi, maupun leaderboard. Laporan juga diterima via email dengan subjek [BOUNTY]."
+    },
+    "id-jawa-pos": {
+      "notes": "Grup media Jawa Pos menerbitkan security.txt institusional dengan kontak security@jawapos.com (berlaku hingga 2027-11-17). Tidak ditemukan kebijakan pengungkapan kerentanan publik atau informasi imbalan; security.jawapos.com adalah portal berita keamanan, bukan kebijakan pelaporan."
+    },
+    "id-jogjakota-csirt": {
+      "notes": "CSIRT Pemerintah Kota Yogyakarta. Laporan insiden melalui formulir daring atau csirt@jogjakota.go.id; tersedia profil RFC 2350 dan panduan penanganan insiden. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-jogjaprovcsirt-yogyakarta": {
+      "notes": "kontak coordinated disclosure"
+    },
+    "id-jombangkab-csirt": {
+      "notes": "CSIRT Kabupaten Jombang (Jawa Timur), ditetapkan dengan keputusan Bupati. Situs menyediakan profil RFC 2350, halaman kontak dan kunci PGP (0321-879913). Email kontak disamarkan pada halaman. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-julo": {
+      "notes": "Bug bounty dengan safe harbor eksplisit tertulis di kebijakan. Cakupan produksi *.julo.co.id dan aplikasi mobile. Target respons pertama 2 hari kerja. Laporan via Redstorm bila terdaftar, selain itu security@julo.co.id. Hasil pemindai otomatis tidak memenuhi syarat.",
+      "reward_details": "Imbalan uang berdasarkan severity dan dampak, diputuskan per kasus; Sertifikat Apresiasi untuk semua laporan valid."
+    },
+    "id-kalselprov-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Provinsi Kalimantan Selatan dengan kunci PGP terpublikasi; email kontak tersamar di HTML situs. Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-kaltaraprov-csirt-north-kalimantan": {
+      "notes": "sertifikat elektronik; median respons pertama 1 hari kerja",
+      "restriction": "Safe harbor hanya berlaku bagi hunter yang terdaftar di platform Bug Hunter Kaltara dan mematuhi ketentuannya"
+    },
+    "id-kapuashulukab-csirt": {
+      "notes": "CSIRT Kabupaten Kapuas Hulu. Halaman layanannya mencakup peringatan keamanan siber, penanganan insiden, dan penanganan kerawanan bagi pemilik sistem elektronik. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.",
+      "restriction": "Penanganan kerawanan hanya berlaku apabila pelapor adalah pemilik sistem elektronik; laporan dari bukan pemilik sistem tidak dapat ditangani."
+    },
+    "id-karanganyar-csirt-sambernyawa": {
+      "notes": "sertifikat VDP resmi + merchandise kategori dampak tertentu"
+    },
+    "id-karokab-csirt": {
+      "notes": "CSIRT Kabupaten Karo. Situs resminya menyediakan halaman pelaporan insiden dan kontak surel terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-kebumen-diskominfo-kebumen": {
+      "notes": "hanya security.txt; hanya temuan pasif."
+    },
+    "id-kedirikota-csirt": {
+      "notes": "Terbuka untuk peneliti internasional. formulir kerentanan rapi, alias boleh; sertifikat belum terkonfirmasi; minta pengakuan tertulis"
+    },
+    "id-kelashack": {
+      "notes": "Komunitas keamanan Indonesia KelasHack dengan program pengungkapan kerentanan."
+    },
+    "id-kemendag-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Kementerian Perdagangan dengan menu Aduan Siber dan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-kemendikdasmen-bug-bounty": {
+      "notes": "Program bug bounty nasional tahunan untuk siswa dan pendidik aktif di DAPODIK atau PDDIKTI.",
+      "reward_details": "sesuai ketentuan tiap edisi",
+      "restriction": "khusus siswa, guru, atau dosen aktif di DAPODIK/PDDIKTI"
+    },
+    "id-kemenham-csirt": {
+      "notes": "Kemenham-CSIRT mencakup Kementerian Hak Asasi Manusia. Kontak: csirt@kemenham.go.id atau (021) 252-1344; tersedia kunci PGP. Layanan yang tercantum adalah penanganan insiden reaktif, penilaian proaktif dan kesadaran keamanan. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-kemenkes-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Kementerian Kesehatan (email csirt@kemkes.go.id, email sektor health-csirt@kemkes.go.id, helpdesk +62 877-7596-7675). Kanal pasif; tidak ditemukan kebijakan VDP publik."
+    },
+    "id-kemenpar-csirt": {
+      "notes": "Kemenpar-CSIRT mencakup Kementerian Pariwisata. Halaman kontak mencantumkan csirt@kemenpar.go.id, telepon 021-3838595 dan kunci PGP, serta mengarahkan laporan insiden ke helpdesk TIK Kemenparekraf. Tidak ada VDP atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "id-kemenperin-csirt": {
+      "notes": "Kemenperin-CSIRT menangani insiden dan laporan kerentanan aplikasi Kementerian Perindustrian. Kontak: csirt@kemenperin.go.id atau (021) 5255 509 ext. 4026; tersedia kunci PGP dan profil RFC2350. Tidak ada ketentuan VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-kemenpora-csirt": {
+      "notes": "Kemenpora-CSIRT adalah kontak penanganan insiden Kementerian Pemuda dan Olahraga. Laporan dikirim ke csirt@kemenpora.go.id. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "id-kemenpppa-csirt": {
+      "notes": "KemenPPPA-CSIRT menangani insiden siber Kementerian Pemberdayaan Perempuan dan Perlindungan Anak. Kontak: csirt@kemenpppa.go.id atau (021) 3842638 pada jam kerja 08.30-15.30; tersedia kunci PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-kemensos-csirt": {
+      "notes": "Kemensos-CSIRT menangani insiden siber untuk Kementerian Sosial. Kontak: pusdatin@kemsos.go.id atau (021) 22804288; tersedia kunci PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "id-kemhan-ttis": {
+      "notes": "TTIS Kemhan (Pus Siber Inteltekhan) adalah tim tanggap insiden siber Kementerian Pertahanan. Laporan dikirim ke csirt@kemhan.go.id melalui prosedur Aduan Siber; tersedia kunci PGP dan layanan penilaian kerentanan untuk konstituen. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-kemlu-csirt": {
+      "notes": "KEMLU-CSIRT adalah kontak penanganan insiden Kementerian Luar Negeri dan perwakilan RI. Insiden dilaporkan melalui email ke csirt@kemlu.go.id; tersedia dokumen RFC2350 dan kunci publik PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "id-kemnaker-csirt": {
+      "notes": "Kemnaker-CSIRT menerima laporan insiden siber untuk Kementerian Ketenagakerjaan. Halaman kontak mencantumkan csirt@kemnaker.go.id, kunci PGP dan saluran pengaduan 950. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "id-kendalkab-csirt": {
+      "notes": "CSIRT Pemerintah Kabupaten Kendal. Laporan insiden atau celah keamanan dapat dikirim oleh pengelola sistem OPD, ASN, praktisi keamanan maupun masyarakat umum melalui formulir tiket atau csirt@kendalkab.go.id. FAQ menyatakan insiden kritis/tinggi ditriase dalam 1-2 jam."
+    },
+    "id-kepriprov-csirt": {
+      "notes": "KepriProv-CSIRT melayani Kepulauan Riau; email csirt@kepriprov.go.id dan portal tiket insiden di eticketing.csirt.kepriprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-ketapangkab-csirt": {
+      "notes": "CSIRT Kabupaten Ketapang. Situs resminya menerbitkan layanan penanganan insiden dan kerawanan bagi pemilik sistem elektronik, dengan kontak surel terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.",
+      "restriction": "Penanganan kerawanan hanya berlaku apabila pelapor adalah pemilik sistem elektronik; laporan dari bukan pemilik sistem tidak dapat ditangani."
+    },
+    "id-kita-sama-kamu": {
+      "notes": "Kebijakan keamanan layanan web Indonesia (diperbarui 2026-11-18) yang mengundang penelitian keamanan bertanggung jawab pada dadide.men dan subdomainnya, dengan batas aktivitas yang dapat diterima dan security.txt RFC 9116 (kontak sini@dadide.men). Bagian safe harbor menyatakan pengelola tidak bermaksud mengambil tindakan hukum terhadap penelitian beriktikad baik dalam kebijakan, tetapi secara tegas menyebut ini bukan kekebalan hukum, sehingga safe harbor-nya parsial, bukan eksplisit. Tanpa program bug bounty; hanya ucapan terima kasih sukarela, dan tanpa janji SLA."
+    },
+    "id-kitabisa": {
+      "notes": "Kitabisa menjalankan kebijakan pengungkapan kerentanan publik dengan safe harbor eksplisit. Laporkan ke infosec@kitabisa.com; cakupan mencakup layanan kitabisa.com, aplikasi Android/iOS, dan organisasi GitHub kitabisa. Hall of Fame di security.kitabisa.com/thanks. Tidak ada imbalan yang dinyatakan dalam kebijakan.",
+      "restriction": "Laporan harus direproduksi dan dikirim sendiri oleh peneliti; laporan lewat agen otomatis serta temuan yang tidak terverifikasi atau dibuat-buat akan ditutup."
+    },
+    "id-kobar-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Kabupaten Kotawaringin Barat. Laporan insiden wajib menyertakan foto/scan kartu identitas, bukti, kronologi, dan pernyataan dampak. Kanal pasif; tidak ditemukan VDP publik.",
+      "restriction": "laporan insiden wajib menyertakan foto/scan kartu identitas"
+    },
+    "id-kotimkab-csirt": {
+      "notes": "Tim tanggap insiden siber Kabupaten Kotawaringin Timur (Kalimantan Tengah). Laporan insiden melalui sistem tiket helpdesk atau csirt@kotimkab.go.id; situs menyediakan profil RFC 2350 dan kunci PGP. Halaman kebijakan pengungkapan kerentanan terpisah ada di portal kabupaten namun tidak dapat dibuka saat verifikasi."
+    },
+    "id-kpi-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Komisi Penyiaran Indonesia dengan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-kpk-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT KPK (email, helpdesk, WhatsApp, form laporan; RFC 2350 terpublikasi). Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-kredivo": {
+      "notes": "Bug bounty berbayar hanya via security.bug@kredivo.com. Tanpa pelepasan hukum safe harbor; pengungkapan publik hanya setelah perbaikan dan persetujuan. Alat AI boleh membantu riset, tetapi setiap laporan wajib diverifikasi manual secara pribadi di sistem langsung dengan bukti visual eksploitasi; laporan AI tanpa verifikasi ditutup sebagai Not Applicable.",
+      "reward_details": "Critical Rp5.000.000; High Rp3.000.000; Medium Rp1.000.000; Low Rp500.000 (CVSS 3.1). Pembayaran memerlukan KTP/NPWP untuk WNI atau paspor untuk WNA."
+    },
+    "id-ksb-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT Kabupaten Sumbawa Barat dengan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-ksig-csirt": {
+      "notes": "csirt@ptksi.id; berorientasi konstituen; temuan pasif"
+    },
+    "id-kulonprogokab-csirt": {
+      "notes": "CSIRT Kabupaten Kulon Progo, ditetapkan oleh Bupati Kulon Progo. Situs resminya menerbitkan layanan pelaporan insiden dengan kontak surel terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-kuningankab-csirt": {
+      "notes": "CSIRT Kabupaten Kuningan. Halaman layanannya menjelaskan pelaporan insiden melalui surel dengan lampiran identitas dan bukti, serta kontak terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.",
+      "restriction": "Laporan insiden dari agent CSIRT wajib melampirkan foto atau scan kartu identitas beserta bukti insiden."
+    },
+    "id-kupang-csirt": {
+      "notes": "Kota Kupang CSIRT melayani Kota Kupang; kontak csirt@kupangkota.go.id dengan opsi PGP. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-kutim-csirt-east-kutai": {
+      "notes": "Terbuka untuk peneliti internasional. Hall of Fame; alias boleh"
+    },
+    "id-lamongankab-csirt": {
+      "notes": "CSIRT Kabupaten Lamongan (Jawa Timur). Kontak csirt@lamongankab.go.id (telepon 0322-321168); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-lampungprov-csirt": {
+      "notes": "CSIRT Pemerintah Provinsi Lampung menerima laporan insiden melalui csirt@lampungprov.go.id; halaman Pelaporan mewajibkan foto atau scan kartu identitas dan bukti insiden. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca.",
+      "restriction": "Laporan insiden harus melampirkan foto atau scan kartu identitas pelapor dan bukti insiden."
+    },
+    "id-lampungselatankab-csirt": {
+      "notes": "CSIRT Kabupaten Lampung Selatan. Situs resminya menerbitkan layanan pelaporan insiden dengan kontak surel terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-lampungutarakab-csirt": {
+      "notes": "CSIRT Kabupaten Lampung Utara. Situs resminya menerbitkan layanan pelaporan insiden. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-landakkab-csirt": {
+      "notes": "sertifikat dijanjikan bila laporan terverifikasi; berbingkai insiden; konfirmasi laporan kerentanan diterima"
+    },
+    "id-limapuluhkota-csirt": {
+      "notes": "Lima Puluh Kota-CSIRT menangani aduan siber Kabupaten Lima Puluh Kota; kontak csirt@limapuluhkotakab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-lippo-life-csirt": {
+      "notes": "Lippo Life Assurance menyediakan kanal CSIRT publik untuk laporan insiden dari peneliti eksternal dan masyarakat; laporan dikirim ke csirt@lippolife.co.id, dengan enkripsi PGP disebutkan. Tidak ada VDP atau imbalan."
+    },
+    "id-lombokbaratkab-csirt": {
+      "notes": "CSIRT Kabupaten Lombok Barat. Situs resminya menerbitkan layanan pelaporan insiden dengan kontak surel terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-lumajangkab-csirt": {
+      "notes": "CSIRT Kabupaten Lumajang (Jawa Timur). Profil RFC 2350 mengarahkan laporan insiden ke csirt@lumajangkab.go.id dengan foto atau scan kartu identitas dan bukti insiden, menerbitkan kunci PGP, serta menjanjikan kerahasiaan informasi yang diterima. Tidak ada kebijakan pengungkapan kerentanan, otorisasi pengujian, atau pernyataan safe harbor hukum. Minta izin terlebih dahulu dan kirim temuan pasif saja.",
+      "restriction": "Laporan insiden wajib melampirkan foto atau scan kartu identitas dan bukti insiden."
+    },
+    "id-ma-csirt": {
+      "notes": "MA-CSIRT mencakup Mahkamah Agung dan badan peradilan di bawahnya. Kontak: csirt@mahkamahagung.go.id atau (021) 3843348 ext. 477; PDF RFC2350 tersedia di situs CSIRT. Situs juga menawarkan penilaian kerentanan bagi satuan kerja konstituen. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-madina-csirt": {
+      "notes": "CSIRT Mandailing Natal (Madina) melayani Kabupaten Mandailing Natal; kontak diskominfo@mail.madina.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-madiunkota-csirt": {
+      "notes": "CSIRT Pemerintah Kota Madiun (Jawa Timur). Laporan insiden melalui portal Awak Sigap atau csirt@madiunkota.go.id (telepon 0351-467327); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-magelangkab-csirt": {
+      "notes": "MagelangKab-CSIRT melayani Kabupaten Magelang; kontak csirt@magelangkab.go.id. Entri ini berbeda dari CSIRT Kota Magelang yang sudah ada. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-majalengkakab-csirt": {
+      "notes": "Kebijakan pengungkapan (diperbarui 27 Okt 2026) dengan safe harbor eksplisit sebatas kewenangan kabupaten. Laporan via formulir terenkripsi PGP atau email PGP; tidak meminta salinan KTP. Sertifikat dan pencatatan di halaman apresiasi untuk temuan terverifikasi; tanpa imbalan finansial. Pengungkapan terkoordinasi maksimal 90 hari."
+    },
+    "id-makassar-csirt": {
+      "notes": "Makassar-CSIRT melayani Kota Makassar; kontak csirt@makassarkota.go.id dan tersedia PGP untuk email terenkripsi. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-malangkab-csirt": {
+      "notes": "CSIRT Kabupaten Malang (Jawa Timur). Laporan insiden melalui sistem e-tiket atau csirt@malangkab.go.id (telepon 0341-408788); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-manggaraibaratkab-csirt": {
+      "notes": "Layanan aduan insiden siber Kabupaten Manggarai Barat (Nusa Tenggara Timur). Masyarakat dapat melaporkan malware, peretasan akun atau website, phishing, dan pelanggaran privasi data melalui formulir lima langkah dengan nomor tiket; laporan dapat dikirim secara anonim dan kerahasiaan identitas pelapor dijamin. Tidak ditemukan email kontak publik, kebijakan pengungkapan kerentanan, otorisasi pengujian, atau pernyataan safe harbor hukum pada halaman yang dibaca. Minta izin terlebih dahulu dan kirim temuan pasif saja."
+    },
+    "id-maubisa": {
+      "notes": "Halaman pusat kepercayaan platform mentoring Indonesia mengundang pelaporan bertanggung jawab atas potensi kerentanan ke security@maubisa.id, ditangani sesuai tingkat keparahan. Tidak ada cakupan pengujian, aturan pengujian, pernyataan safe harbor, atau imbalan yang diterbitkan, sehingga ini kanal pelaporan pasif."
+    },
+    "id-maybank-indonesia-csirt": {
+      "notes": "Profil RFC 2350 Bank Maybank Indonesia-CSIRT mencantumkan csirt@maybank.co.id sebagai kontak utama. Laporan insiden wajib melampirkan pindai kartu identitas dan bukti pendukung. Tidak ada VDP atau imbalan.",
+      "restriction": "Laporan insiden harus menyertakan foto atau pindai kartu identitas, serta bukti insiden berupa tangkapan layar atau berkas log."
+    },
+    "id-medan-csirt": {
+      "notes": "Medan-CSIRT melayani Kota Medan; RFC 2350 mencantumkan medancsirt@pemkomedan.go.id dan telepon (061) 6611410. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-mempawahkab-csirt": {
+      "notes": "CSIRT Kabupaten Mempawah (Kalimantan Barat). Profil RFC 2350 mengarahkan laporan insiden ke csirt@mempawahkab.go.id atau telepon (0561) 8126283, menerbitkan kunci PGP, dan menjanjikan kerahasiaan informasi yang diterima. Tidak ada kebijakan pengungkapan kerentanan, otorisasi pengujian, atau pernyataan safe harbor hukum. Minta izin terlebih dahulu dan kirim temuan pasif saja."
+    },
+    "id-mifx": {
+      "notes": "Bug bounty broker forex via disclosure@mifx.com, dengan pengakuan Hall of Fame. Tanpa rumusan safe harbor; publikasi tanpa izin dapat berujung tindakan hukum.",
+      "reward_details": "Imbalan uang ditetapkan MIFX berdasarkan dampak, kemudahan eksploitasi, dan kualitas laporan; tanpa rentang terpublikasi."
+    },
+    "id-mk-csirt": {
+      "notes": "CSIRT Mahkamah Konstitusi dengan formulir web Laporkan Kerentanan (nama pelapor, email, sistem terdampak, unggahan bukti, severity). Laporan ditangani secara profesional dan konfidensial; tidak ditemukan kebijakan VDP, cakupan, atau imbalan yang dipublikasikan."
+    },
+    "id-modalku": {
+      "notes": "VDP mengundang laporan via email ke bugbounty@modalku.co.id dengan aturan keterlibatan yang dipublikasikan; tanpa pelepasan hukum eksplisit. Hall of Fame mencantumkan pelapor 2024 dan 2026. Laporan pemindai otomatis tanpa validasi manual di luar cakupan."
+    },
+    "id-mojokerto-csirt": {
+      "notes": "Mojokerto-CSIRT melayani Kota Mojokerto; kontak csirt@mojokertokota.go.id dan formulir laporan keamanan tersedia di sandi.mojokertokota.go.id/helpdesk. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-mojokertokab-csirt": {
+      "notes": "CSIRT Kabupaten Mojokerto. Situs resminya menerbitkan layanan pelaporan insiden dengan kontak surel terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-monefin": {
+      "notes": "Platform keuangan pribadi dengan kebijakan pengungkapan terkoordinasi (ISO/IEC 29147, RFC 9116) dalam dokumen standar keamanan v3.0.0. Cakupan: aplikasi web utama, aplikasi Android resmi, endpoint API produksi; peneliti wajib memakai akun uji sendiri. Konfirmasi maksimal 3 hari kerja, triase teknis maksimal 7 hari kerja. Safe harbor eksplisit untuk pengujian beriktikad baik sesuai kebijakan. Tanpa imbalan yang dinyatakan."
+    },
+    "id-myinternship": {
+      "notes": "Kebijakan pengungkapan bertanggung jawab dengan cakupan yang jelas dan safe harbor untuk riset yang dilakukan sesuai kebijakan."
+    },
+    "id-nganjuk-csirt": {
+      "notes": "RFC 2350 resmi (v1.0, 10 Jan 2024): penanganan kerawanan hanya berlaku bila pelapor adalah pemilik sistem elektronik; laporan dari bukan pemilik tidak ditangani; pelaporan insiden mewajibkan lampiran KTP. Sertifikat terbukti dalam praktik (23 Okt 2026). Konfirmasi eligibilitas/izin via email dulu; temuan pasif saja",
+      "restriction": "wajib KTP / NIK"
+    },
+    "id-ntbprov-csirt": {
+      "notes": "NTBProv-CSIRT melayani Nusa Tenggara Barat; halaman Aduan Siber mengarahkan laporan insiden ke sandikami@ntbprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-ocbc-nisp-csirt": {
+      "notes": "Dokumen RFC 2350 Bank OCBC NISP-CSIRT mencantumkan csirt@ocbc.id sebagai kontak laporan insiden keamanan siber, dipantau 24/7. Ini kanal insiden, bukan bug bounty."
+    },
+    "id-ogan-ilir": {
+      "notes": "security.txt mencantumkan kontak email pribadi yang belum diverifikasi; berhati-hatilah dan laporkan temuan pasif saja."
+    },
+    "id-oikn-csirt-vdp": {
+      "notes": "VDP dengan rumusan tidak menggugat untuk pengujian yang patuh aturan dan ruang lingkup, tetapi pengujian saat ini terbatas pada mitra berperjanjian kerja sama; pengujian tanpa izin tidak mendapat perlindungan hukum dari program. Poin, Hall of Fame, dan sertifikat terverifikasi; tanpa uang.",
+      "restriction": "pengujian hanya untuk pihak yang terikat perjanjian kerja sama dengan Otorita IKN; pendaftaran umum dibuka berkala"
+    },
+    "id-opinijob": {
+      "notes": "Program pengungkapan platform kerja dengan safe harbor eksplisit berbahasa Indonesia. Pengakuan: Hall of Fame, sertifikat digital, merchandise resmi untuk temuan Medium hingga High, kemungkinan insentif tambahan untuk High atau Critical."
+    },
+    "id-pabarprov-csirt": {
+      "notes": "Pabar Prov-CSIRT melayani Papua Barat; laporan dikirim ke aduansiber@papuabaratprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-padang-csirt": {
+      "notes": "CSIRT Kota Padang. Situs resminya menerbitkan layanan penanganan insiden dan kerawanan bagi pemilik sistem elektronik, dengan kontak surel terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.",
+      "restriction": "Penanganan kerawanan hanya berlaku apabila pelapor adalah pemilik sistem elektronik; laporan dari bukan pemilik sistem tidak dapat ditangani."
+    },
+    "id-padang-jdih": {
+      "notes": "security.txt beserta tautan Policy; hanya temuan pasif."
+    },
+    "id-padangpanjang-csirt": {
+      "notes": "CSIRT Kota Padang Panjang. Situs resminya menerbitkan layanan pelaporan insiden. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-palembang-csirt": {
+      "notes": "Tim tanggap insiden siber Pemerintah Kota Palembang (Sumatera Selatan). Laporan insiden melalui formulir kontak di portal CSIRT; tersedia profil RFC 2350 dan panduan teknis. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-pamekasankab-csirt": {
+      "notes": "CSIRT Kabupaten Pamekasan (Jawa Timur), ditetapkan dengan Keputusan Bupati 188/211/432.013/2022. Laporan insiden melalui helpdesk atau csirt@pamekasankab.go.id; tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-pasuruan-kota": {
+      "notes": "hanya security.txt; hanya temuan pasif."
+    },
+    "id-pasuruankab-csirt": {
+      "notes": "CSIRT Kabupaten Pasuruan (Jawa Timur). Kontak csirt@pasuruankab.go.id (telepon 0343-429064) atau tautan laporan WhatsApp di situs; tersedia profil RFC 2350. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-patikab-ttis": {
+      "notes": "CSIRT Kabupaten Pati (Jawa Tengah), dibentuk dengan Keputusan Bupati Pati No. 500.12/1209 Tahun 2026. Laporan insiden dikirim ke csirt@patikab.go.id dengan foto atau scan kartu identitas dan bukti insiden; penanganan kerawanan terbatas untuk pemilik sah sistem elektronik, sehingga kanal ini pasif bagi peneliti luar. Profil RFC 2350 menjanjikan kerahasiaan informasi yang diterima tetapi tidak menerbitkan otorisasi pengujian atau pernyataan safe harbor hukum. Minta izin terlebih dahulu dan kirim temuan pasif saja.",
+      "restriction": "Laporan insiden wajib melampirkan foto atau scan kartu identitas resmi; penanganan kerawanan terbatas untuk pemilik sah sistem elektronik."
+    },
+    "id-pcr-csirt": {
+      "notes": "CSIRT PCR adalah unit kegiatan mahasiswa (UKM) keamanan siber di Politeknik Caltex Riau, dalam tahap registrasi TTIS menurut ACAD-CSIRT. Dapat dihubungi di csirt@pcr.ac.id tetapi tidak menyediakan formulir pelaporan insiden publik, kebijakan, safe harbor, atau imbalan."
+    },
+    "id-pelindo-csirt": {
+      "notes": "security.txt institusional pada domain Pelindo mengarah ke CSIRT Pelindo. Kontak: csirt@pelindo.co.id; berkas mencantumkan kunci PGP, URL kebijakan di csirt.pelindo.co.id/rfc2350/ serta bahasa Indonesia dan Inggris. Tidak ada ketentuan VDP atau pernyataan safe harbor dalam security.txt."
+    },
+    "id-pertamina-cirt": {
+      "notes": "CIRT Pertamina adalah tim tanggap insiden siber Pertamina Group. Laporan insiden dikirim ke infosec@pertamina.com atau 1500234; profil RFC2350 tersedia di cirt.pertamina.com/rfc-2350/. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-pesisirbaratkab-csirt": {
+      "notes": "CSIRT Kabupaten Pesisir Barat (Lampung). Profil RFC 2350 menyarankan menghubungi tim melalui email ttis@pesisirbaratkab.go.id, menerbitkan kunci PGP, menangani web defacement, DDoS, malware, dan phishing untuk perangkat daerah, serta menjanjikan kerahasiaan informasi yang diterima. Tidak ada kebijakan pengungkapan kerentanan, otorisasi pengujian, atau pernyataan safe harbor hukum. Minta izin terlebih dahulu dan kirim temuan pasif saja."
+    },
+    "id-pii-csirt": {
+      "notes": "PII-CSIRT (TRIS) adalah tim tanggap insiden Persatuan Insinyur Indonesia. Kontak csirt@email.pii.or.id. security.txt di csirt.pii.or.id kedaluwarsa 2026-10-31 dan perlu diperbarui."
+    },
+    "id-pintu": {
+      "notes": "Bug bounty bursa kripto di platform sendiri dengan safe harbour eksplisit dan tabel hadiah terpublikasi. SLA respons pertama 2 hari kerja. Laporan pemindai otomatis di luar cakupan.",
+      "reward_details": "Critical $500-1.000; High $300-500; Medium $100-300; Low $50-100; temuan luar biasa hingga $1.000. Pelapor Indonesia dibayar via bank domestik, lainnya USDT."
+    },
+    "id-platinum-network": {
+      "notes": "Penyedia internet dan data center PT Platinum Network Indonesia menerbitkan security.txt institusional dengan kontak info@platinum.net.id dan halaman kontak. Tidak ditemukan halaman VDP terpisah atau informasi imbalan."
+    },
+    "id-pln-nusa-daya-csirt": {
+      "notes": "PLNND-CSIRT adalah tim tanggap insiden PT PLN Nusa Daya, anak perusahaan PLN. Kontak: soc@plnnusadaya.co.id. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "id-pluang": {
+      "notes": "security.txt di pluang.com mencantumkan security@pluang.com sebagai kontak keamanan. Tidak ditemukan halaman kebijakan publik atau ketentuan imbalan. Berkas itu juga memuat teks yang ditujukan kepada agen AI, yang diabaikan."
+    },
+    "id-pnj-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT politeknik (email, portal tiket, kunci PGP; RFC 2350 terpublikasi). Konstituen adalah sivitas akademika PNJ; laporan eksternal diterima via email. Kanal pasif."
+    },
+    "id-poltek-sci": {
+      "notes": "HoF (25 peneliti, 40 laporan valid); e-sertifikat QR ditandatangani Direktur"
+    },
+    "id-polteksahid-ttis": {
+      "notes": "Halaman kontak tim tanggap insiden politeknik (email sebagaimana dipublikasikan: ttis@poltksahid.ac.id). Kanal pasif."
+    },
+    "id-pontianak-csirt": {
+      "notes": "CSIRT-Pontianak melayani Kota Pontianak; kontak csirt@pontianak.go.id dengan opsi PGP. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-pp-csirt": {
+      "notes": "PP-CSIRT menangani insiden siber PT PP (Persero) Tbk. Kontak: csirt@ptpp.co.id dan situs menyediakan pelaporan insiden, RFC2350 serta panduan keamanan. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "id-prasmul-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT universitas (halaman laporan dan RFC 2350). Kanal pasif."
+    },
+    "id-pt-akulaku-finance-indonesia": {
+      "notes": "Fintech multifinance Indonesia. Ruang lingkup *.akulakufinance.co.id, *.akulakufinance.id, *.akucredit.com serta aplikasi Android/iOS. Konfirmasi 5 hari kerja; laporan PDF/DOC atau email terstruktur. Tanpa batas peserta."
+    },
+    "id-purbalinggakab-csirt": {
+      "notes": "CSIRT Kabupaten Purbalingga. Formulir laporan resminya menerima laporan insiden dan kerentanan (URL terdampak, deskripsi, dan unggahan laporan kerentanan) dan berandanya mengajak publik menyampaikan temuan. Tidak ada otorisasi pengujian eksplisit atau pernyataan safe harbor yang diterbitkan, sehingga ini kanal pelaporan pasif."
+    },
+    "id-qoin": {
+      "notes": "Program pengungkapan kerentanan sukarela fintech dengan komitmen tanpa tindakan hukum eksplisit. Hanya pengakuan: sertifikat apresiasi, tanpa uang."
+    },
+    "id-rembangkab-csirt": {
+      "notes": "CSIRT Kabupaten Rembang (Jawa Tengah). Laporan insiden melalui service desk atau csirt@rembangkab.go.id (telepon 0295-6980754); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-riauprov-csirt": {
+      "notes": "Portal RiauProv-CSIRT yang dikelola Diskominfotik Provinsi Riau; laporan insiden diterima melalui portal dan csirt@riau.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-rskd-csirt-dharmais": {
+      "notes": "RSKD-CSIRT adalah tim tanggap insiden Rumah Sakit Kanker Dharmais. Laporkan melalui email csirt@dharmais.co.id atau hotline SIMRS 24 jam +62 812 2508 2350. Tim berkoordinasi dengan TTIS sektor kesehatan dan BSSN.",
+      "restriction": "Laporan harus melampirkan identitas pelapor, bukti insiden, dan kronologi; laporan rahasia sebaiknya dienkripsi dengan kunci PGP RSKD-CSIRT."
+    },
+    "id-rupiahtoken": {
+      "notes": "Bug bounty RupiahToken mencakup www dan api.rupiahtoken.com, membayar 500.000 hingga 10.000.000 IDRT berdasarkan tingkat keparahan OWASP untuk laporan pertama tingkat sedang hingga kritis beserta proof of concept, yang dikirim melalui email."
+    },
+    "id-samarinda-diskominfo-samarinda": {
+      "notes": "security.txt beserta tautan Policy; hanya temuan pasif."
+    },
+    "id-sampang-diskominfo-sampang": {
+      "notes": "security.txt beserta tautan Policy; hanya temuan pasif."
+    },
+    "id-sanggau-csirt": {
+      "notes": "CSIRT Kabupaten Sanggau. Situs resminya menyediakan formulir laporan insiden siber dengan pelacakan tiket. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-sarolangun-csirt": {
+      "notes": "tidak ada halaman program, portal CSIRT, atau security.txt. Halaman Layanan resmi Diskominfo memuat layanan keamanan informasi dan kontak di atas; TTIS dikukuhkan BSSN 25 Agu 2025; sertifikat apresiasi No. 02 & 03/DISKOMINFO/2026 (12 Okt 2026) membuktikan laporan kerentanan ditangani dan diapresiasi. Minta izin dulu; cek berkala apakah portal CSIRT/security.txt diterbitkan"
+    },
+    "id-sawah-cyber": {
+      "notes": "Safe harbor eksplisit tertulis di kebijakan. Minimal 30 hari sebelum pengungkapan publik. Bagian Hall of Fame ada dan saat ini kosong."
+    },
+    "id-sekolah-mu": {
+      "notes": "Platform VDP dengan formulir web (skor CVSS 4.0, unggah proof-of-concept maksimal 10MB, pembaruan thread laporan). Model pengakuan non-bounty melalui Hall of Fame dan badge; target triase awal 48 jam. Pengujian hanya diizinkan untuk aset yang tercantum dalam cakupan; social engineering, pengujian fisik, DoS, dan pemindaian bervolume tinggi dilarang."
+    },
+    "id-semarangkab-csirt": {
+      "notes": "Portal tiket CSIRT Kabupaten Semarang untuk pelaporan insiden perangkat daerah dan desa. Kanal pasif; tidak ditemukan VDP publik."
+    },
+    "id-seruyankab-csirt": {
+      "notes": "CSIRT Kabupaten Seruyan (Kalimantan Tengah) dengan portal aduan insiden daring dan pelacakan tiket. Profil RFC 2350 mengarahkan laporan insiden ke ttisseruyan@seruyankab.go.id dengan foto atau scan kartu identitas dan bukti insiden, serta membatasi penanganan kerawanan untuk pemilik sistem; footer portal juga mencantumkan bid.persandian@seruyankab.go.id. Tidak ada otorisasi pengujian atau pernyataan safe harbor hukum. Minta izin terlebih dahulu dan kirim temuan pasif saja.",
+      "restriction": "Laporan insiden wajib melampirkan foto atau scan kartu identitas; penanganan kerawanan terbatas untuk pemilik sistem elektronik."
+    },
+    "id-sidoarjokab-ttis": {
+      "notes": "Tim tanggap insiden siber Kabupaten Sidoarjo (Jawa Timur). Laporan insiden via email csirt@sidoarjokab.go.id (telepon 031-8071604); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-sijunjung-csirt": {
+      "notes": "CSIRT Kabupaten Sijunjung. Situs resminya menyediakan halaman aduan pengunjung dan menerbitkan peringatan keamanan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-sintang-csirt": {
+      "notes": "Tim tanggap insiden siber Kabupaten Sintang (Kalimantan Barat). Situs menyediakan formulir laporan insiden, profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-sirclo": {
+      "notes": "Halaman aturan bug bounty publik SIRCLO; laporan dikirim lewat email ke bugs@sirclo.com dengan subjek [Bug Bounty SIRCLO] serta deskripsi, langkah reproduksi, dan komponen terdampak. Properti dalam cakupan adalah *.orami.co.id; laporan fraud ke ext-fraud@sirclo.com. Ketentuan program bersifat diskresi dan dapat berubah atau berakhir sewaktu-waktu.",
+      "reward_details": "Bounty berbasis dampak sesuai kebijakan SIRCLO; tidak ada nominal atau tabel bounty yang dipublikasikan.",
+      "restriction": "Laporan harus tetap rahasia: temuan tidak boleh diungkapkan ke publik atau pihak ketiga sebelum diperbaiki dan SIRCLO memberi persetujuan tertulis sebelumnya."
+    },
+    "id-sirmagic": {
+      "notes": "Halaman keamanan perangkat lunak point-of-sale Indonesia dengan bagian responsible disclosure yang mengundang laporan kerentanan ke security@sirmagic.id dengan pernyataan respons 48 jam. Tidak ada cakupan pengujian, aturan pengujian, pernyataan safe harbor, atau imbalan yang diterbitkan, sehingga ini kanal pelaporan pasif."
+    },
+    "id-smti-pontianak-csirt": {
+      "notes": "CSIRT SMK SMTI Pontianak, sekolah menengah kejuruan di bawah Kementerian Perindustrian, dikoordinasikan dengan Kemenperin-CSIRT dan BSSN. Laporan insiden ke admin@smtipontianak.sch.id atau kanal whistleblowing sekolah. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "id-snipset": {
+      "notes": "Kebijakan VDP dengan safe harbor eksplisit, SLA respons, dan pengakuan Hall of Fame."
+    },
+    "id-solselkab-csirt": {
+      "notes": "CSIRT Kabupaten Solok Selatan (Sumatera Barat), digambarkan Diskominfo sebagai unit tanggap insiden resmi untuk sistem pemerintah kabupaten. security.txt kabupaten (RFC 9116, kedaluwarsa 2027-06-08) mencantumkan csirt@solokselatankab.go.id sebagai kontak pengungkapan dengan bahasa Indonesia dan Inggris, tetapi halaman kebijakan yang ditautkan mengembalikan 404 saat verifikasi, sehingga otorisasi pengujian dan ketentuan safe harbor tidak dapat dibaca. Perlakukan sebagai kontak pengungkapan pasif, minta izin terlebih dahulu, dan periksa kembali halaman kebijakan sebelum pengujian apa pun."
+    },
+    "id-stikes-mutiara-mahakam": {
+      "notes": "Halaman pengungkapan bertanggung jawab sekolah tinggi kesehatan: penanganan rahasia, tanpa hukuman bagi pelapor yang bertanggung jawab, pencatatan Hall of Fame opsional dengan persetujuan, balasan maksimal 3 hari kerja. Cakupan stikesmm.ac.id dan subdomain."
+    },
+    "id-stmik-ppkia-tarakanita-rahmawati-vdp": {
+      "notes": "STMIK PPKIA Tarakanita Rahmawati (Tarakan, Kalimantan Utara) mempublikasikan kebijakan responsible disclosure dwibahasa (terakhir diperbarui 1 Januari 2024) dan security.txt. Ruang lingkup mencakup ppkia.ac.id dan kampusbiru.id. Laporan melalui email webmaster@ppkia.ac.id dengan respons awal dalam 48 jam. Denial of service, spam, akses fisik, dan perangkat lunak pihak ketiga dikecualikan. Kebijakan menjanjikan tidak ada tindakan hukum terhadap pelapor yang etis, imbalan untuk laporan privat, dan kemungkinan apresiasi di halaman thanks (halaman thanks mengembalikan 404 saat dicek pada 2026-12-10).",
+      "reward_details": "Kebijakan menyatakan: Kami menghargai peneliti yang melaporkan kerentanan kepada kami secara privat. Besaran imbalan tidak dipublikasikan."
+    },
+    "id-stpn-csirt": {
+      "notes": "STPN CSIRT adalah tim tanggap insiden siber Politeknik Agraria STPN, tercatat di ACAD-CSIRT sebagai terdaftar BSSN (STR). Halaman resminya menjelaskan peran deteksi, analisis, dan respons, tetapi tidak mencantumkan alamat kontak publik; csirt@stpn.ac.id berasal dari direktori ACAD-CSIRT."
+    },
+    "id-sukoharjokab-csirt": {
+      "notes": "sertifikat terbukti (17 Nov 2026)"
+    },
+    "id-sultengprov-csirt": {
+      "notes": "Sertifikat Apresiasi terbukti (18 Nov 2026)"
+    },
+    "id-sumedangkab-csirt": {
+      "notes": "\"Kebijakan Safe Harbor\" resmi memberi perlindungan hukum bagi peneliti yang tidak mengeksploitasi melebihi proof-of-concept, tidak merusak/mengubah data, tidak membocorkan data, dan tidak melakukan DoS/phishing; HoF permanen + sertifikat digital + poin reputasi"
+    },
+    "id-sumenepkab-csirt": {
+      "notes": "CSIRT Kabupaten Sumenep (Jawa Timur), ditetapkan Keputusan Bupati 188/60/KEP/435.013/2023. Kontak csirt@sumenepkab.go.id (telepon 0328-662635); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-sumselprov-csirt": {
+      "notes": "SumselProv-CSIRT melayani Sumatera Selatan; kontak csirt@sumselprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-surabaya-security-txt": {
+      "notes": "eksplisit tanpa bounty/swag"
+    },
+    "id-surakarta-csirt": {
+      "notes": "Tidak ada halaman CSIRT atau security.txt. Halaman resmi Diskominfo SP memuat layanan keamanan informasi (kontak diskominfosp@surakarta.go.id), dan email CSIRT terbukti aktif dari sertifikat apresiasi (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), meski belum tercantum di halaman resmi. Minta izin dulu."
+    },
+    "id-tanahdatar-csirt": {
+      "notes": "CSIRT Kabupaten Tanah Datar. Situs resminya membingkai layanannya sebagai koordinasi respons insiden siber untuk perangkat daerah dan mengarahkan laporan insiden ke helpdesk Diskominfo. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-tangsel-bug-bounty-program-diskominfo-kota-tangerang-selatan": {
+      "notes": "Edisi 2026 menilai laporan yang dikirim 5-30 Oktober 2026; cakupan aplikasi web dan API *.tangerangselatankota.go.id. Pelaporan hanya via email dengan PoC rinci. Publikasi wajib persetujuan penyelenggara; publikasi tanpa persetujuan dapat berhadapan dengan tindakan hukum. Hadiah peringkat 1 Rp6.000.000 belum termasuk pajak terkonfirmasi di halaman program; nominal peringkat 2-3 tidak terbaca pada 2026-12-08 karena halaman langsung terhalang pemeriksaan bot.",
+      "reward_details": "Peringkat 1: Rp6.000.000 belum termasuk pajak; pemenang ditentukan dari peringkat Hall of Fame"
+    },
+    "id-taraloka": {
+      "notes": "Platform undangan digital dan acara (PT Taraloka Karya Digital) dengan bagian responsible disclosure dan panduan pengujian aman: peneliti boleh mengirim bukti konsep aman minimal memakai akun dan event sendiri. Target konfirmasi 1-3 hari kerja. Secara eksplisit bukan bug bounty berhadiah. Email kontak keamanan di halaman tersamarkan Cloudflare dan tidak terbaca sebagai teks biasa; laporan dikirim melalui tautan email di halaman keamanan. Tidak ada janji untuk tidak menempuh tindakan hukum yang diterbitkan."
+    },
+    "id-tegalkab-csirt": {
+      "notes": "CSIRT Kabupaten Tegal. Situs resminya menerbitkan layanan pelaporan insiden dengan kontak surel terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "id-telkom-csirt": {
+      "notes": "Telkom CSIRT adalah tim tanggap insiden PT Telkom Indonesia. Kontak: csirt@telkom.co.id, 021 30205885 atau +62 811 106 776 21. Tidak ada VDP, imbalan atau kebijakan safe harbor publik di halaman CSIRT."
+    },
+    "id-telkom-university": {
+      "notes": "apresiasi tampak diberikan dalam praktik"
+    },
+    "id-telkomsel-csirt": {
+      "notes": "csirt@telkomsel.com; temuan insidental saja"
+    },
+    "id-temanggung-csirt": {
+      "notes": "Temanggung-CSIRT melayani Kabupaten Temanggung; kontak csirt@temanggungkab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "id-thiscrb": {
+      "notes": "Media online This Cirebon menjalankan VDP publik. Laporkan ke it-security@thiscrb.com. Aturan melarang social engineering, DoS, scanner otomatis tanpa izin, dan pengungkapan publik. Tidak ada imbalan; laporan valid dapat memperoleh ucapan terima kasih, sertifikat digital, dan pencantuman Hall of Fame."
+    },
+    "id-tiket-com": {
+      "notes": "Berkas kontak keamanan PT Global Tiket Network di tiket.com; satu-satunya kontak adalah nomor telepon (tel:+628041500878) dengan kedaluwarsa Agustus 2027. Tidak ada email, halaman kebijakan, cakupan, atau informasi hadiah."
+    },
+    "id-transjakarta-csirt": {
+      "notes": "Transjakarta-CSIRT menangani insiden PT Transportasi Jakarta (Transjakarta), terdaftar di BSSN dengan nomor 385/CSIRT.01.19/BSSN/07/2024. Laporkan melalui email csirt@transjakarta.co.id. Profil RFC 2350 dan panduan teknis tersedia."
+    },
+    "id-triv-bug-bounty": {
+      "notes": "Halaman keamanan Triv mengumumkan 'Triv Bug Bounty Program' tetapi tidak mempublikasikan kebijakan, lingkup, atau rincian imbalan; satu-satunya kanal masuk yang ditampilkan adalah help@triv.co.id. Ketentuan imbalan belum diketahui."
+    },
+    "id-truemoney-indonesia": {
+      "notes": "VDP grup Ascend Money yang berlaku untuk domain TrueMoney, dengan rumusan riset terotorisasi dan tanpa tindakan hukum eksplisit. Tanpa uang; swag eksklusif dan pengakuan Hall of Fame. Pengungkapan publik tidak diperbolehkan."
+    },
+    "id-ttis-kukar-vdp-etam-kutai-kartanegara": {
+      "notes": "apresiasi bertingkat + sertifikat + HoF (pengakuan tercatat pada verifikasi halaman resmi; pengajuan via https://ttis.kukarkab.go.id/aduan); wajib NIK valid, NDA, template PoC PDF; **pengujian & penulisan laporan dengan AI dilarang** (AI hanya untuk tata bahasa/terjemahan tulisan sendiri)",
+      "restriction": "wajib KTP / NIK"
+    },
+    "id-tubankab-ttis": {
+      "notes": "Portal persandian dan CSIRT Kabupaten Tuban (Jawa Timur). Laporan insiden siber melalui helpdesk insec.tubankab.go.id; situs juga menyediakan profil RFC 2350 dan peta serangan real-time. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-tulungagung-csirt": {
+      "notes": "CSIRT Kabupaten Tulungagung. Situs resminya menerbitkan layanan penanganan insiden dan kerawanan bagi pemilik sistem elektronik, dengan kontak surel terenkripsi PGP. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.",
+      "restriction": "Penanganan kerawanan hanya berlaku apabila pelapor adalah pemilik sistem elektronik; laporan dari bukan pemilik sistem tidak dapat ditangani."
+    },
+    "id-uad-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT universitas dengan halaman kebijakan dan pengaduan; email bertanda tangan PGP. Kanal pasif; kebijakan hanya mencakup jenis insiden dan kerahasiaan data."
+    },
+    "id-uajy": {
+      "notes": "belum ada halaman program CSIRT publik terkonfirmasi. Kantor Sistem Informasi (KSI) adalah unit TI resmi dan terbukti menerima laporan bug (5 Okt 2026) yang dibalas sertifikat CSIRT UAJY (30 Sep, 6 & 26 Okt, 10 Nov 2026) plus suvenir. csirt.uajy.ac.id ter-resolve tetapi isinya belum terverifikasi; cek langsung; bila memuat halaman CSIRT resmi, entri ini kembali ke bagian VDP. Minta izin dulu"
+    },
+    "id-ub-universitas-brawijaya": {
+      "notes": "sertifikat resmi bernomor + halaman validasi; respons 6 hari"
+    },
+    "id-ubbg-csirt": {
+      "notes": "CSIRT-UBBG melayani Universitas Bina Bangsa Getsempena dengan penanganan insiden, panduan teknis, dan kanal Aduan Siber. Kontak: csirt@bbg.ac.id. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "id-ubhara-jaya": {
+      "notes": "statistik publik: 0 laporan, 1 apresiasi"
+    },
+    "id-ubp-karawang": {
+      "notes": "Artikel resmi universitas (15 Feb 2023) mengumumkan CSIRT yang dibentuk bersama BSSN dan pelaporan insiden via csirt.ubpkarawang.ac.id, tetapi subdomain tersebut tidak ter-resolve pada 2026-12-08 (NXDOMAIN), sehingga kanal pelaporan langsung perlu diverifikasi ulang."
+    },
+    "id-udn-csirt": {
+      "notes": "CSIRT universitas yang menerima laporan insiden via email dan formulir web untuk sivitas akademika, dengan kunci PGP dipublikasikan di dokumen resmi. Tanpa kebijakan pengungkapan kerentanan, safe harbor, atau pengakuan pelapor yang dipublikasikan."
+    },
+    "id-ugm": {
+      "notes": "kanal sah (layanan kerawanan, PGP, WhatsApp helpdesk); berorientasi sivitas, pengakuan belum terbukti"
+    },
+    "id-uii": {
+      "notes": "CSIRT terdaftar BSSN; halaman laporan publik belum terkonfirmasi; izin dulu"
+    },
+    "id-uin-khas-jember-tipd": {
+      "notes": "UPT TIPD UIN Kiai Haji Achmad Siddiq Jember memiliki Divisi Keamanan Siber yang menangani insiden siber. Setelah menanggulangi serangan DDoS pada 4 November 2025, TIPD mengimbau sivitas akademika melaporkan gejala gangguan melalui kanal resmi TIPD (email atau helpdesk) disertai waktu kejadian dan tangkapan layar bila mungkin. Kontak: upt.tipd@uinkhas.ac.id. Tidak ada undangan pengujian, safe harbor, atau imbalan yang dipublikasikan.",
+      "restriction": "Panduan pelaporan ditujukan kepada sivitas akademika; helpdesk TIPD melayani komunitas kampus."
+    },
+    "id-uin-malang-ttis": {
+      "notes": "Tim tanggap insiden universitas dengan RFC 2350 berbahasa Indonesia dan Inggris serta kunci PGP. Kanal pasif."
+    },
+    "id-uin-saizu-csirt": {
+      "notes": "UINSAIZU-CSIRT adalah tim tanggap insiden UIN Prof. K.H. Saifuddin Zuhri Purwokerto di bawah UPT TIPD. Halaman CSIRT menjelaskan penanganan insiden, forensik, advisory, dan layanan proaktif; laporan melalui formulir pengaduan UPT TIPD atau csirt@uinsaizu.ac.id. Tidak ditemukan kebijakan VDP, safe harbor, atau imbalan publik.",
+      "restriction": "Laporan melalui formulir pengaduan UPT TIPD wajib memakai identitas asli (KTP, NIM, atau NIP)."
+    },
+    "id-uin-salatiga-csirt": {
+      "notes": "UPT TIPD UIN Salatiga menyediakan formulir laporan insiden CSIRT dengan hotline darurat (WhatsApp 0811-2885-0007) dan email tipd@uinsalatiga.ac.id. Unit ini menyatakan operasi keamanan berbasis ISO/IEC 27001. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "id-uin-sunan-gunung-djati-csirt": {
+      "notes": "UINSGD-CSIRT, bagian dari unit TI universitas PTIPD, menangani peringatan keamanan siber dan penanggulangan insiden untuk civitas akademika UIN Sunan Gunung Djati Bandung. Layanan penanganan kerawanannya hanya menerima laporan dari pemilik sistem yang terdampak. Tidak ada undangan pengujian, safe harbor, atau imbalan yang dipublikasikan. Kontak melalui PTIPD di ptipd@uinsgd.ac.id.",
+      "restriction": "Penanganan kerawanan dibatasi untuk pemilik sistem elektronik. Laman layanan resmi menyatakan bahwa jika pelapor bukan pemilik sistem, laporan kerawanannya tidak dapat ditangani."
+    },
+    "id-uinsi-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT universitas untuk seluruh unit kerja UINSI; laporan menyertakan scan identitas dan bukti. Kanal pasif.",
+      "restriction": "Laporan insiden wajib melampirkan foto atau scan kartu identitas."
+    },
+    "id-uksw-csirt": {
+      "notes": "UKSW-CSIRT adalah CSIRT Universitas Kristen Satya Wacana di bawah Direktorat Keamanan, Ketertiban dan Data Siber, bekerja sama dengan BSSN. Laporan ke csirt@uksw.edu; dokumen RFC 2350 dan kunci PGP tersedia. ACAD-CSIRT juga mencantumkan csirt@uksw.ac.id. Tidak ada kebijakan VDP, safe harbor, atau imbalan."
+    },
+    "id-ummetro-csirt": {
+      "notes": "UMMETRO-CSIRT adalah CSIRT Universitas Muhammadiyah Metro. Laporan insiden dikirim ke csirt@ummetro.ac.id dengan lampiran kartu identitas dan bukti; tersedia enkripsi PGP dan profil RFC 2350. Tidak ada kebijakan VDP, safe harbor, atau imbalan.",
+      "restriction": "Laporan harus menyertakan foto/scan kartu identitas dan bukti insiden."
+    },
+    "id-umy": {
+      "notes": "CSIRT universitas pasif. Pelaporan via email csirt@umy.ac.id, telepon +62 274 387656 ekstensi 164, atau chat WhatsApp. Tidak ditemukan kebijakan pengungkapan kerentanan, teks safe harbor, atau pengakuan pelapor di situs; layanan ditujukan untuk insiden pada konstituensi UMY.",
+      "restriction": "layanan untuk konstituensi UMY"
+    },
+    "id-unair": {
+      "notes": "sertifikat terbukti (2023 & Okt 2026); FAQ bug bounty \"Coming soon\"; csirt@csirt.unair.ac.id"
+    },
+    "id-undip-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT universitas dengan kunci PGP terpublikasi. Kanal pasif; tanpa undangan pengujian."
+    },
+    "id-unesa-csirt": {
+      "notes": "CSIRT Universitas Negeri Surabaya (UNESA) yang terdaftar di BSSN. Laporan insiden melalui formulir Aduan Siber atau email csirt@unesa.ac.id; tim juga menyediakan advisory keamanan dan edukasi. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "id-unhas-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT universitas (email, telepon, portal helpdesk, kunci PGP). Kanal pasif; tanpa undangan pengujian."
+    },
+    "id-uniku-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT universitas; laporan insiden wajib scan kartu identitas dan bukti. Kanal pasif.",
+      "restriction": "laporan insiden wajib scan kartu identitas"
+    },
+    "id-unila-csirt": {
+      "notes": "Pengungkapan kerentanan terkoordinasi dengan safe harbor eksplisit tertulis di halaman kebijakan. Cakupan aplikasi web *.unila.ac.id, sistem akademik resmi, dan API publik. Konfirmasi laporan maksimal 2x24 jam; apresiasi saat tiket ditutup."
+    },
+    "id-unisri-csirt": {
+      "notes": "UPTTIKK Universitas Slamet Riyadi menyediakan formulir pelaporan kerentanan aplikasi kampus di halamannya, dengan ketentuan responsible disclosure. Kontak: upttikk@unisri.ac.id. Tidak ada safe harbor atau imbalan.",
+      "restriction": "Pelapor diharapkan tidak menyebarkan temuan sebelum proses validasi dan perbaikan selesai."
+    },
+    "id-universitas-indonesia-csirt": {
+      "notes": "Saluran pelaporan CSIRT untuk ekosistem digital Universitas Indonesia."
+    },
+    "id-universitas-jember-upa-tik": {
+      "notes": "UPA TIK Universitas Jember memiliki tim CSIRT dengan SOP penanganan insiden yang dipublikasikan. Syarat dan ketentuan penggunaannya (diperbarui 14 April 2025) mewajibkan pengguna melaporkan indikasi atau kejadian insiden keamanan melalui kanal resmi dan mencantumkan upttik@unej.ac.id untuk pelaporan insiden siber. Penyalahgunaan dapat dikenai sanksi administratif atau hukum; tidak ada safe harbor, undangan pengujian, atau imbalan yang dipublikasikan. Catatan: Universitas Jember juga tercantum dalam daftar do-not-test.",
+      "restriction": "Kewajiban pelaporan berlaku bagi pengguna layanan Universitas Jember; akun email institusi diterbitkan untuk civitas akademika."
+    },
+    "id-universitas-kristen-maranatha-csirt": {
+      "notes": "UK Maranatha-CSIRT adalah tim tanggap insiden siber universitas (terdaftar BSSN, RFC 2350 v1.1 tanggal 21 Maret 2023). Tim ini menerima, meninjau, dan menanggapi laporan insiden keamanan siber untuk lingkungan internal dan eksternal Universitas Kristen Maranatha. Laporan melalui email csirt@maranatha.edu, Senin sampai Jumat pukul 08.00-16.00 WIB. Tidak ada undangan pengujian, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "id-universitas-muslim-indonesia": {
+      "notes": "Universitas Muslim Indonesia (Makassar) mempublikasikan security.txt berjudul kebijakan pelaporan kerentanan. Berkas itu meminta pelapor melaporkan celah keamanan secara bertanggung jawab dan tidak menguji denial of service atau brute force, dengan kontak info@umi.ac.id dan bahasa pilihan Indonesia dan Inggris (kedaluwarsa 2027-11-06). Tidak ada definisi ruang lingkup, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "id-universitas-papua-upa-tik": {
+      "notes": "UPA TIK Universitas Papua menerbitkan himbauan keamanan siber pada 6 November 2026 yang mengimbau seluruh pengelola subdomain melakukan audit dan pembaruan sistem. Pengelola unit yang menemukan indikasi peretasan pada situs web unitnya diminta berkoordinasi dengan tim UPA TIK melalui email bantuan upt.tik@unipa.ac.id. Tidak ada undangan pengujian, safe harbor, atau imbalan yang dipublikasikan.",
+      "restriction": "Kanal koordinasi insiden ditujukan kepada pengelola IT, admin web subdomain, dan pengelola sistem informasi di lingkungan Universitas Papua."
+    },
+    "id-universitas-teknokrat-indonesia": {
+      "notes": "Situs CSIRT tidak terjangkau pada 2026-12-08: sertifikat TLS kedaluwarsa di HTTPS dan halaman akun tersuspensi di HTTP, sehingga Hall of Fame Our Heroes dan kanal pelaporan tidak dapat diverifikasi ulang."
+    },
+    "id-unj-universitas-negeri-jakarta": {
+      "notes": "SOP menyebut peneliti keamanan siber eksplisit; sertifikat ±4 hari"
+    },
+    "id-unm-csirt": {
+      "notes": "CSIRT universitas dengan formulir web insiden (malware, phishing, kebocoran data, DDoS). Kanal pasif."
+    },
+    "id-unnes-csirt": {
+      "notes": "UNNES CSIRT di Semarang menyediakan pemantauan ancaman siber, respons dan pemulihan insiden, advisori, serta bantuan teknis. Halaman ini mengundang laporan bug dan kerentanan ke csirt@mail.unnes.ac.id ('Send your Bug/Vulnerability Report here'). Tidak ada batasan peserta, pernyataan safe harbor, atau imbalan."
+    },
+    "id-unram-csirt": {
+      "notes": "CSIRT universitas yang secara eksplisit menerima laporan kerentanan dengan validasi, rekomendasi perbaikan, dan pengungkapan bertanggung jawab untuk sistem TI UNRAM. Tidak ditemukan teks safe harbor."
+    },
+    "id-uns-csirt": {
+      "notes": "CSIRT UNS, ditetapkan melalui Keputusan Rektor 147/UN27/HK.02/2026, menangani insiden siber di lingkungan UNS. Laporan diterima melalui email csirt@mail.uns.ac.id; profil RFC 2350 dan kunci publik PGP tersedia. Tidak ada pernyataan safe harbor atau imbalan."
+    },
+    "id-unsri-csirt": {
+      "notes": "CSIRT Unsri di Indralaya, Sumatera Selatan, adalah 'Portal resmi CSIRT Universitas Sriwijaya untuk pengaduan insiden keamanan siber, informasi terbaru, dan dokumen panduan'. Portal ini menerbitkan pengumuman dan artikel, dengan alur pelaporan berupa portal pengguna terdaftar serta csirt@unsri.ac.id. Tidak ada pernyataan safe harbor maupun imbalan.",
+      "restriction": "Portal insiden memerlukan akun terdaftar (registrasi terbuka); laporan juga dapat dikirim melalui email ke csirt@unsri.ac.id."
+    },
+    "id-untag-semarang": {
+      "notes": "tidak ada halaman CSIRT, security.txt, atau email keamanan khusus di untagsmg.ac.id. Sertifikat apresiasi ditandatangani Rektor No. 16/17/18/BPDIT/X/2026 (29-30 Okt & 5 Nov 2026) membuktikan laporan kerentanan ditangani (koordinasi via WhatsApp dengan tim TI kampus); direktori ACAD CSIRT mencantumkan tim tanggap insidennya. Minta izin dulu; cek langsung portal/subdomain CSIRT yang belum terindeks"
+    },
+    "id-untar-csirt": {
+      "notes": "Kanal pelaporan insiden CSIRT universitas (halaman laporan, RFC 2350, kunci PGP, helpdesk). Kanal pasif."
+    },
+    "id-unuja-csirt": {
+      "notes": "UNUJA-CSIRT adalah pusat pertahanan siber Universitas Nurul Jadid. Laporan insiden dapat dikirim melalui formulir atau email csirt@unuja.ac.id, dan kunci PGP tersedia untuk laporan VDP kritis. Halaman tidak mempublikasikan kebijakan, safe harbor, atau imbalan."
+    },
+    "id-uny-csirt": {
+      "notes": "Formulir pengaduan CSIRT universitas dengan halaman kredit Our Heroes (nama dan nomor surat apresiasi; laporan anonim diperbolehkan). Kebijakannya secara eksplisit tidak mengizinkan upaya penetrasi atau eksploitasi kerentanan, jadi ini kanal pelaporan pasif, bukan VDP. Formulir mewajibkan bukti identitas UNY (KTM atau kartu pegawai).",
+      "restriction": "formulir pengaduan mewajibkan bukti identitas mahasiswa atau pegawai UNY"
+    },
+    "id-uob-indonesia-vdp": {
+      "notes": "Formulir laporan VDP bank. Laporan dibuat dengan itikad baik tanpa harapan insentif finansial atau imbalan lain; tidak ada komitmen safe harbor yang dipublikasikan. Pelapor menyerahkan seluruh hak penggunaan dan kepemilikan kerentanan yang dilaporkan kepada UOB."
+    },
+    "id-urindo-csirt": {
+      "notes": "ACAD-CSIRT mencantumkan csirt.urindo.ac.id sebagai portal CSIRT Universitas Respati Indonesia yang terdaftar BSSN (STR), dengan csirt@urindo.ac.id. Portal mengembalikan HTTP 403 atau timeout dari lingkungan ini, sehingga kebijakan, formulir, dan safe harbor tidak dapat dibaca; email menjadi satu-satunya kanal yang terkonfirmasi."
+    },
+    "id-uta45-csirt": {
+      "notes": "CSIRT universitas (RFC 2350 v1.2, 22 September 2025) yang menerima laporan insiden via email untuk sivitas akademika UTA'45 Jakarta. Laporan insiden wajib melampirkan foto atau scan kartu identitas beserta bukti; penanganan kerawanan terbatas untuk pemilik sistem, sehingga ini bukan target pengujian kerentanan eksternal. Tanpa safe harbor atau pengakuan pelapor yang dipublikasikan.",
+      "restriction": "Laporan insiden wajib melampirkan foto atau scan kartu identitas; penanganan kerawanan terbatas untuk pemilik sistem."
+    },
+    "id-valyd": {
+      "notes": "Halaman security disclosure dokumentasi layanan verifikasi identitas Indonesia: laporkan kerentanan ke security@valyd.id dengan deskripsi, dampak, langkah reproduksi, endpoint terdampak, dan nilai X-Request-Id bila ada; pengungkapan terkoordinasi dengan waktu perbaikan yang wajar. Halaman menyatakan belum ada program bug bounty publik saat ini dan tidak menerbitkan undangan pengujian atau pernyataan safe harbor, sehingga ini kanal pelaporan pasif. Halaman menyebut security.txt disajikan di domain produk utama tetapi tidak memberikan URL-nya."
+    },
+    "id-vidio": {
+      "notes": "Bug bounty berbayar dengan rumusan tanpa tindakan hukum untuk peneliti yang patuh aturan dan Hall of Fame yang terisi. Laporan ke security@vidio.com dengan PoC gambar atau video. Pemindai otomatis dilarang.",
+      "reward_details": "Imbalan uang berbasis dampak atas diskresi Vidio; hanya pelapor pertama; tanpa rentang terpublikasi."
+    },
+    "id-wonogirikab-csirt": {
+      "notes": "CSIRT Kabupaten Wonogiri (Jawa Tengah). Laporan insiden melalui helpdesk atau csirt@wonogirikab.go.id (telepon 0273-321002); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    },
+    "id-wonosobokab-csirt": {
+      "notes": "2 sertifikat (Nov 2026)"
+    },
+    "id-xendit": {
+      "notes": "VDP yang dihosting langsung oleh Xendit mencakup endpoint API dan dashboard tertentu tanpa imbalan uang."
+    },
+    "id-xyverse": {
+      "notes": "acknowledgements + kredit Cloud PC + surat rekomendasi; ack 24 jam"
+    },
+    "id-zeroguard-id": {
+      "notes": "Program pengungkapan terkoordinasi untuk edge mitigasi, dasbor, dan API. Respons manusia pertama dalam 72 jam (24 jam untuk kritis), pengungkapan terkoordinasi 90 hari, validasi manual wajib. Pelaporan anonim diperbolehkan; sidik jari PGP dipublikasikan di halaman kebijakan dan security.txt.",
+      "reward_details": "Tanpa imbalan uang yang dijamin; token apresiasi diskresioner dapat ditawarkan untuk temuan berdampak tinggi."
+    }
+  },
+  "_hashes": {
+    "id-aceh-csirt": {
+      "notes": "3e4dd274"
+    },
+    "id-aceh-tamiang-diskominfo": {
+      "notes": "8dfee3f5"
+    },
+    "id-adtech-vokasi": {
+      "notes": "f69513e0"
+    },
+    "id-aifi": {
+      "notes": "01bf9419"
+    },
+    "id-amartha-bug-bounty": {
+      "notes": "1cf3e58b",
+      "reward_details": "2fdad0c6"
+    },
+    "id-ambon-csirt": {
+      "notes": "3b79a16d"
+    },
+    "id-amikom-yogyakarta": {
+      "notes": "4e6b573f"
+    },
+    "id-api-banyuwangi": {
+      "notes": "ae8ffc0a"
+    },
+    "id-asetku": {
+      "notes": "989b67a0"
+    },
+    "id-aviclass-teacher": {
+      "notes": "5429afe5"
+    },
+    "id-babelprov-csirt": {
+      "notes": "dbc9b338"
+    },
+    "id-balikpapan-csirt": {
+      "notes": "63c7e613"
+    },
+    "id-baliprov-csirt": {
+      "notes": "f82bddbe"
+    },
+    "id-banda-aceh-csirt": {
+      "notes": "367c16bf"
+    },
+    "id-bandarlampungkota-csirt": {
+      "notes": "9e0e9431"
+    },
+    "id-bandungkota-csirt": {
+      "notes": "0ec06d09"
+    },
+    "id-banglikab-csirt": {
+      "notes": "c5aa4a56",
+      "restriction": "9a6dad3c"
+    },
+    "id-banjarmasin-csirt": {
+      "notes": "3c80b621"
+    },
+    "id-banjarnegarakab-csirt": {
+      "notes": "4f1ad04f"
+    },
+    "id-bank-jatim-csirt": {
+      "notes": "6df79d65"
+    },
+    "id-bank-kalbar-csirt": {
+      "notes": "7ecc8aaf"
+    },
+    "id-bank-sumsel-babel-garda-siber": {
+      "notes": "27c1cff0"
+    },
+    "id-bankaltimtara-cirt": {
+      "notes": "25711d02"
+    },
+    "id-bantenprov-csirt": {
+      "notes": "25b72b7a"
+    },
+    "id-bantulkab-csirt": {
+      "notes": "2cb87b22"
+    },
+    "id-banyumaskab-csirt": {
+      "notes": "df38a8f6"
+    },
+    "id-banyuwangi-csirt": {
+      "notes": "d823e22c"
+    },
+    "id-barantum": {
+      "notes": "966d7248",
+      "reward_details": "10a6afbd",
+      "restriction": "983278fd"
+    },
+    "id-basarnas-csirt": {
+      "notes": "db0a703f"
+    },
+    "id-batangkab-csirt": {
+      "notes": "f1fa2f94"
+    },
+    "id-batubarakab-csirt": {
+      "notes": "94388966"
+    },
+    "id-bawaslu-csirt": {
+      "notes": "a9249387"
+    },
+    "id-bekasikab-csirt": {
+      "notes": "337f594c"
+    },
+    "id-bibit": {
+      "notes": "d5c745dc"
+    },
+    "id-binus-vdp": {
+      "notes": "238ce195",
+      "restriction": "53ae1371"
+    },
+    "id-bizops": {
+      "notes": "a96d8367"
+    },
+    "id-bkpm-csirt": {
+      "notes": "e3d42f92"
+    },
+    "id-blibli-csirt": {
+      "notes": "51b10f40"
+    },
+    "id-bmkg-csirt-vdp": {
+      "notes": "cd0a86fb",
+      "restriction": "66f5da3d"
+    },
+    "id-bnn-csirt": {
+      "notes": "ef1d8d89"
+    },
+    "id-bnpb-csirt": {
+      "notes": "b5b0e70c"
+    },
+    "id-bnpt-csirt": {
+      "notes": "95420147"
+    },
+    "id-bogorkab-csirt": {
+      "notes": "b4b969d4"
+    },
+    "id-bojonegorokab-csirt": {
+      "notes": "31228a95"
+    },
+    "id-bolmongkab-csirt": {
+      "notes": "07427530"
+    },
+    "id-bondowoso-csirt": {
+      "notes": "efe14535"
+    },
+    "id-boyolalikab-csirt": {
+      "notes": "c250f883"
+    },
+    "id-bpk-csirt": {
+      "notes": "6d0eb2a3"
+    },
+    "id-bpkp-csirt": {
+      "notes": "26565a0c"
+    },
+    "id-bpom-csirt": {
+      "notes": "bdc1c63c"
+    },
+    "id-brebeskab-csirt": {
+      "notes": "88efa0fb"
+    },
+    "id-bri": {
+      "notes": "b6516e94",
+      "restriction": "da89e6e8"
+    },
+    "id-bridestory": {
+      "notes": "e4adc621",
+      "reward_details": "025e8e8e",
+      "restriction": "d04a36cd"
+    },
+    "id-brin-csirt": {
+      "notes": "cfde411f"
+    },
+    "id-bsi-csirt": {
+      "notes": "36e378ef"
+    },
+    "id-btn-csirt": {
+      "notes": "7e62c6f4"
+    },
+    "id-budiluhur-csirt": {
+      "notes": "c556c393"
+    },
+    "id-bukalapak": {
+      "notes": "66112397",
+      "restriction": "da89e6e8"
+    },
+    "id-bulelengkab-csirt": {
+      "notes": "81e3e53c"
+    },
+    "id-cataloid": {
+      "notes": "b2485386"
+    },
+    "id-ciamiskab-csirt": {
+      "notes": "bd99d584"
+    },
+    "id-cimahi-csirt": {
+      "notes": "053b9f6c"
+    },
+    "id-cimb-niaga-vdp": {
+      "notes": "1f4cc4d8"
+    },
+    "id-cloudin": {
+      "notes": "4f218255",
+      "reward_details": "5627dced"
+    },
+    "id-codeathome": {
+      "notes": "7d7330fb"
+    },
+    "id-computa": {
+      "notes": "66a53c45"
+    },
+    "id-crowdproof": {
+      "notes": "f4adac13",
+      "reward_details": "22672877"
+    },
+    "id-csirt-kota-magelang": {
+      "notes": "09ad28e6"
+    },
+    "id-csirt-mika-mitra-keluarga": {
+      "notes": "eade89f2"
+    },
+    "id-dahono-cloud": {
+      "notes": "04456a17"
+    },
+    "id-dama-id": {
+      "notes": "0ad7849c"
+    },
+    "id-danamas": {
+      "notes": "d2162673"
+    },
+    "id-danareksa-csirt": {
+      "notes": "f1c8f38e"
+    },
+    "id-danova": {
+      "notes": "8365532a"
+    },
+    "id-darunnajah-csirt": {
+      "notes": "b3a9c2fd"
+    },
+    "id-dealls": {
+      "notes": "19bd28f7"
+    },
+    "id-demakkab-csirt": {
+      "notes": "ed97068e"
+    },
+    "id-denpasar-csirt": {
+      "notes": "7a5b6ff5"
+    },
+    "id-dfi-nusantara": {
+      "notes": "fd75ae66"
+    },
+    "id-dharmasrayakab-csirt": {
+      "notes": "e66d6e82"
+    },
+    "id-domainesia": {
+      "notes": "3c30e5b5",
+      "reward_details": "4fdb8bb3"
+    },
+    "id-esdm-csirt-vdp": {
+      "notes": "342ad742",
+      "restriction": "67e3e828"
+    },
+    "id-eximtech": {
+      "notes": "11322d23"
+    },
+    "id-fauzannet": {
+      "notes": "fcf349df",
+      "reward_details": "0453557f"
+    },
+    "id-flip": {
+      "notes": "1aa15d78"
+    },
+    "id-gajigesa": {
+      "notes": "48f296dd"
+    },
+    "id-gmedia-csirt": {
+      "notes": "0e167089"
+    },
+    "id-govhunter-vdp-csirt-diskominfo-kabupaten-madiun": {
+      "notes": "22a5215c",
+      "restriction": "e9acfa1e"
+    },
+    "id-grobogankab-csirt": {
+      "notes": "f636e02d"
+    },
+    "id-halo-ai": {
+      "notes": "a792d41e"
+    },
+    "id-halodoc": {
+      "notes": "0f0571fb",
+      "reward_details": "108c18b8"
+    },
+    "id-hermina-csirt": {
+      "notes": "7c7ed7f8",
+      "restriction": "1b3b1990"
+    },
+    "id-honest": {
+      "notes": "f9c38579",
+      "reward_details": "3a93a593"
+    },
+    "id-hutama-karya-csirt": {
+      "notes": "f5c51ba8"
+    },
+    "id-iain-parepare-csirt": {
+      "notes": "72b7b409"
+    },
+    "id-iaincurup-csirt": {
+      "notes": "c345fd8b",
+      "restriction": "e04ea62f"
+    },
+    "id-idrp": {
+      "notes": "9e1b7922",
+      "reward_details": "a21e787a",
+      "restriction": "eb8bfeaa"
+    },
+    "id-iib-darmajaya-dcsc": {
+      "notes": "ab348d60",
+      "restriction": "a3622f0b"
+    },
+    "id-ikmi-csirt": {
+      "notes": "3acb2ffd"
+    },
+    "id-indodax-vdp": {
+      "notes": "c8bb59b6"
+    },
+    "id-indonesia-bappenas-csirt": {
+      "notes": "4353b153"
+    },
+    "id-indonesia-bpodt-csirt": {
+      "notes": "aff21dd9"
+    },
+    "id-indonesia-bssn-vvip": {
+      "notes": "b9230136",
+      "restriction": "01f46596"
+    },
+    "id-indonesia-business-post": {
+      "notes": "74c995c0"
+    },
+    "id-indonesia-gov-csirt": {
+      "notes": "6324387f"
+    },
+    "id-indonesia-kemendagri-csirt": {
+      "notes": "a7784e85",
+      "restriction": "205cc2f9"
+    },
+    "id-indonesia-kemenkeu-csirt": {
+      "notes": "fc22a892"
+    },
+    "id-indonesia-kemenkop-csirt": {
+      "notes": "e9a3714c"
+    },
+    "id-indonesia-komdigi-csirt": {
+      "notes": "ff571bb9"
+    },
+    "id-indonesia-lps": {
+      "notes": "115f8fc9"
+    },
+    "id-indonesia-ojk-csirt": {
+      "notes": "3d265bf3"
+    },
+    "id-indonesia-pn-banyuwangi": {
+      "notes": "6ec0308e"
+    },
+    "id-indonesia-polri-csirt-ticket-portal": {
+      "notes": "117eb2c3"
+    },
+    "id-indonesia-pu-csirt": {
+      "notes": "9743bb7d"
+    },
+    "id-indonesia-setneg-csirt": {
+      "notes": "dbdb7328",
+      "restriction": "82c7bf38"
+    },
+    "id-indonesia-ttis-big": {
+      "notes": "826cdcf2"
+    },
+    "id-indramayukab-csirt": {
+      "notes": "35a61c97"
+    },
+    "id-institut-seni-indonesia-yogyakarta-csirt": {
+      "notes": "e9636e62"
+    },
+    "id-institut-teknologi-sumatera-csirt": {
+      "notes": "04e40d19",
+      "restriction": "7c68479f"
+    },
+    "id-inti-csirt": {
+      "notes": "1ec20c07"
+    },
+    "id-itb-institut-teknologi-bandung": {
+      "notes": "0a29b750"
+    },
+    "id-itech-csirt": {
+      "notes": "fda8972f"
+    },
+    "id-itny-csirt": {
+      "notes": "bc50358d"
+    },
+    "id-its": {
+      "notes": "5db95bad"
+    },
+    "id-jabarprov-csirt": {
+      "notes": "5ac5d9aa"
+    },
+    "id-jakartaprov-csirt": {
+      "notes": "282a6ceb"
+    },
+    "id-jalin-csirt": {
+      "notes": "edd7fb24",
+      "restriction": "f280bb8d"
+    },
+    "id-jambiprov-csirt": {
+      "notes": "1b583d24"
+    },
+    "id-jatengprov-csirt": {
+      "notes": "afc5917e",
+      "restriction": "e10bc5a3"
+    },
+    "id-jatimprov-csirt-bounty": {
+      "notes": "3cc75e16"
+    },
+    "id-jawa-pos": {
+      "notes": "3d7c404d"
+    },
+    "id-jogjakota-csirt": {
+      "notes": "816aba5e"
+    },
+    "id-jogjaprovcsirt-yogyakarta": {
+      "notes": "71905ff3"
+    },
+    "id-jombangkab-csirt": {
+      "notes": "82a645a4"
+    },
+    "id-julo": {
+      "notes": "ef2a9b7f",
+      "reward_details": "82973485"
+    },
+    "id-kalselprov-csirt": {
+      "notes": "c5917f48"
+    },
+    "id-kaltaraprov-csirt-north-kalimantan": {
+      "notes": "2d0b8817",
+      "restriction": "5ced8d52"
+    },
+    "id-kapuashulukab-csirt": {
+      "notes": "c157b85a",
+      "restriction": "62897505"
+    },
+    "id-karanganyar-csirt-sambernyawa": {
+      "notes": "9e75aa6d"
+    },
+    "id-karokab-csirt": {
+      "notes": "8e18a687"
+    },
+    "id-kebumen-diskominfo-kebumen": {
+      "notes": "69103043"
+    },
+    "id-kedirikota-csirt": {
+      "notes": "51124bc9"
+    },
+    "id-kelashack": {
+      "notes": "9a539487"
+    },
+    "id-kemendag-csirt": {
+      "notes": "dda14098"
+    },
+    "id-kemendikdasmen-bug-bounty": {
+      "notes": "ce62caa6",
+      "reward_details": "05d13158",
+      "restriction": "d39a8f0e"
+    },
+    "id-kemenham-csirt": {
+      "notes": "6f2eb129"
+    },
+    "id-kemenkes-csirt": {
+      "notes": "18c74382"
+    },
+    "id-kemenpar-csirt": {
+      "notes": "ce196ef0"
+    },
+    "id-kemenperin-csirt": {
+      "notes": "a4ea3ee6"
+    },
+    "id-kemenpora-csirt": {
+      "notes": "32374127"
+    },
+    "id-kemenpppa-csirt": {
+      "notes": "9ae031c1"
+    },
+    "id-kemensos-csirt": {
+      "notes": "0d4ae2c7"
+    },
+    "id-kemhan-ttis": {
+      "notes": "8c928302"
+    },
+    "id-kemlu-csirt": {
+      "notes": "5e08366f"
+    },
+    "id-kemnaker-csirt": {
+      "notes": "d79e47a9"
+    },
+    "id-kendalkab-csirt": {
+      "notes": "43e6d388"
+    },
+    "id-kepriprov-csirt": {
+      "notes": "37accf76"
+    },
+    "id-ketapangkab-csirt": {
+      "notes": "e4e179a1",
+      "restriction": "62897505"
+    },
+    "id-kita-sama-kamu": {
+      "notes": "40503755"
+    },
+    "id-kitabisa": {
+      "notes": "9ffd4be1",
+      "restriction": "32f8b0bd"
+    },
+    "id-kobar-csirt": {
+      "notes": "07dbe52f",
+      "restriction": "5a6985d0"
+    },
+    "id-kotimkab-csirt": {
+      "notes": "4862f0e6"
+    },
+    "id-kpi-csirt": {
+      "notes": "1acfa065"
+    },
+    "id-kpk-csirt": {
+      "notes": "2b5a16c5"
+    },
+    "id-kredivo": {
+      "notes": "3cdaf2c1",
+      "reward_details": "49853398"
+    },
+    "id-ksb-csirt": {
+      "notes": "18a89213"
+    },
+    "id-ksig-csirt": {
+      "notes": "6fb861d7"
+    },
+    "id-kulonprogokab-csirt": {
+      "notes": "4dff8045"
+    },
+    "id-kuningankab-csirt": {
+      "notes": "bf92fc29",
+      "restriction": "a20ca88e"
+    },
+    "id-kupang-csirt": {
+      "notes": "68130698"
+    },
+    "id-kutim-csirt-east-kutai": {
+      "notes": "d72895ff"
+    },
+    "id-lamongankab-csirt": {
+      "notes": "df1bc173"
+    },
+    "id-lampungprov-csirt": {
+      "notes": "5d96b7a8",
+      "restriction": "513d29a5"
+    },
+    "id-lampungselatankab-csirt": {
+      "notes": "46a06e44"
+    },
+    "id-lampungutarakab-csirt": {
+      "notes": "a477f0a3"
+    },
+    "id-landakkab-csirt": {
+      "notes": "04f10ed1"
+    },
+    "id-limapuluhkota-csirt": {
+      "notes": "9434dc8d"
+    },
+    "id-lippo-life-csirt": {
+      "notes": "7bac1b5b"
+    },
+    "id-lombokbaratkab-csirt": {
+      "notes": "d7862c46"
+    },
+    "id-lumajangkab-csirt": {
+      "notes": "e58ec198",
+      "restriction": "51710001"
+    },
+    "id-ma-csirt": {
+      "notes": "3ff49562"
+    },
+    "id-madina-csirt": {
+      "notes": "d4a3ad48"
+    },
+    "id-madiunkota-csirt": {
+      "notes": "af8183ef"
+    },
+    "id-magelangkab-csirt": {
+      "notes": "8638cab2"
+    },
+    "id-majalengkakab-csirt": {
+      "notes": "0930fb7b"
+    },
+    "id-makassar-csirt": {
+      "notes": "f244f400"
+    },
+    "id-malangkab-csirt": {
+      "notes": "486f9c9e"
+    },
+    "id-manggaraibaratkab-csirt": {
+      "notes": "03b7b4fd"
+    },
+    "id-maubisa": {
+      "notes": "8239c721"
+    },
+    "id-maybank-indonesia-csirt": {
+      "notes": "694cf180",
+      "restriction": "3f1b90e7"
+    },
+    "id-medan-csirt": {
+      "notes": "1c0d9741"
+    },
+    "id-mempawahkab-csirt": {
+      "notes": "5e5a7be6"
+    },
+    "id-mifx": {
+      "notes": "7642cbb3",
+      "reward_details": "f1fb9133"
+    },
+    "id-mk-csirt": {
+      "notes": "c134a624"
+    },
+    "id-modalku": {
+      "notes": "197ff165"
+    },
+    "id-mojokerto-csirt": {
+      "notes": "83896a02"
+    },
+    "id-mojokertokab-csirt": {
+      "notes": "ebc5f556"
+    },
+    "id-monefin": {
+      "notes": "148dc903"
+    },
+    "id-myinternship": {
+      "notes": "aa30a1a1"
+    },
+    "id-nganjuk-csirt": {
+      "notes": "2d6f62c0",
+      "restriction": "205cc2f9"
+    },
+    "id-ntbprov-csirt": {
+      "notes": "cb946a70"
+    },
+    "id-ocbc-nisp-csirt": {
+      "notes": "529e287d"
+    },
+    "id-ogan-ilir": {
+      "notes": "6bd7ff15"
+    },
+    "id-oikn-csirt-vdp": {
+      "notes": "3de86be5",
+      "restriction": "e8a2d8ef"
+    },
+    "id-opinijob": {
+      "notes": "317de46d"
+    },
+    "id-pabarprov-csirt": {
+      "notes": "f9d2c9ab"
+    },
+    "id-padang-csirt": {
+      "notes": "6ca0fbef",
+      "restriction": "62897505"
+    },
+    "id-padang-jdih": {
+      "notes": "2513a7b3"
+    },
+    "id-padangpanjang-csirt": {
+      "notes": "96b46dbd"
+    },
+    "id-palembang-csirt": {
+      "notes": "419ce52a"
+    },
+    "id-pamekasankab-csirt": {
+      "notes": "ba389db4"
+    },
+    "id-pasuruan-kota": {
+      "notes": "69103043"
+    },
+    "id-pasuruankab-csirt": {
+      "notes": "c00131a9"
+    },
+    "id-patikab-ttis": {
+      "notes": "b7223e6c",
+      "restriction": "1f18337e"
+    },
+    "id-pcr-csirt": {
+      "notes": "632ca498"
+    },
+    "id-pelindo-csirt": {
+      "notes": "95cd5adc"
+    },
+    "id-pertamina-cirt": {
+      "notes": "78be7f52"
+    },
+    "id-pesisirbaratkab-csirt": {
+      "notes": "7b004bd6"
+    },
+    "id-pii-csirt": {
+      "notes": "095d87f4"
+    },
+    "id-pintu": {
+      "notes": "c9041b5d",
+      "reward_details": "1d1ab5f8"
+    },
+    "id-platinum-network": {
+      "notes": "0ad7aca6"
+    },
+    "id-pln-nusa-daya-csirt": {
+      "notes": "da8b1398"
+    },
+    "id-pluang": {
+      "notes": "d40fe6b8"
+    },
+    "id-pnj-csirt": {
+      "notes": "44a57dff"
+    },
+    "id-poltek-sci": {
+      "notes": "e4268b02"
+    },
+    "id-polteksahid-ttis": {
+      "notes": "0c096511"
+    },
+    "id-pontianak-csirt": {
+      "notes": "d020f249"
+    },
+    "id-pp-csirt": {
+      "notes": "585ddfe7"
+    },
+    "id-prasmul-csirt": {
+      "notes": "6ec30b8e"
+    },
+    "id-pt-akulaku-finance-indonesia": {
+      "notes": "b7eafcd7"
+    },
+    "id-purbalinggakab-csirt": {
+      "notes": "e7d050b3"
+    },
+    "id-qoin": {
+      "notes": "2a618f21"
+    },
+    "id-rembangkab-csirt": {
+      "notes": "6869e8d4"
+    },
+    "id-riauprov-csirt": {
+      "notes": "b4f2863f"
+    },
+    "id-rskd-csirt-dharmais": {
+      "notes": "971399a8",
+      "restriction": "60a41863"
+    },
+    "id-rupiahtoken": {
+      "notes": "3d37e260"
+    },
+    "id-samarinda-diskominfo-samarinda": {
+      "notes": "2513a7b3"
+    },
+    "id-sampang-diskominfo-sampang": {
+      "notes": "2513a7b3"
+    },
+    "id-sanggau-csirt": {
+      "notes": "751c0f8c"
+    },
+    "id-sarolangun-csirt": {
+      "notes": "2acd6add"
+    },
+    "id-sawah-cyber": {
+      "notes": "784037d2"
+    },
+    "id-sekolah-mu": {
+      "notes": "0ac760d7"
+    },
+    "id-semarangkab-csirt": {
+      "notes": "37848288"
+    },
+    "id-seruyankab-csirt": {
+      "notes": "00c020e1",
+      "restriction": "9a6dad3c"
+    },
+    "id-sidoarjokab-ttis": {
+      "notes": "4fe58a5c"
+    },
+    "id-sijunjung-csirt": {
+      "notes": "bd9cb2cd"
+    },
+    "id-sintang-csirt": {
+      "notes": "c8b1d79c"
+    },
+    "id-sirclo": {
+      "notes": "4fd054ee",
+      "reward_details": "9e82d54c",
+      "restriction": "f93e4c24"
+    },
+    "id-sirmagic": {
+      "notes": "224b4ae7"
+    },
+    "id-smti-pontianak-csirt": {
+      "notes": "d624b74b"
+    },
+    "id-snipset": {
+      "notes": "7e248aec"
+    },
+    "id-solselkab-csirt": {
+      "notes": "79bee0fd"
+    },
+    "id-stikes-mutiara-mahakam": {
+      "notes": "4cc05f64"
+    },
+    "id-stmik-ppkia-tarakanita-rahmawati-vdp": {
+      "notes": "e0a6f87f",
+      "reward_details": "f0d91880"
+    },
+    "id-stpn-csirt": {
+      "notes": "bdf8f5f5"
+    },
+    "id-sukoharjokab-csirt": {
+      "notes": "111b439f"
+    },
+    "id-sultengprov-csirt": {
+      "notes": "011a73d9"
+    },
+    "id-sumedangkab-csirt": {
+      "notes": "f19ae3f2"
+    },
+    "id-sumenepkab-csirt": {
+      "notes": "76c292c2"
+    },
+    "id-sumselprov-csirt": {
+      "notes": "7e286d8b"
+    },
+    "id-surabaya-security-txt": {
+      "notes": "a0950c0f"
+    },
+    "id-surakarta-csirt": {
+      "notes": "8d09f69b"
+    },
+    "id-tanahdatar-csirt": {
+      "notes": "5c2eba39"
+    },
+    "id-tangsel-bug-bounty-program-diskominfo-kota-tangerang-selatan": {
+      "notes": "0c6a028c",
+      "reward_details": "6fed74de"
+    },
+    "id-taraloka": {
+      "notes": "26b10237"
+    },
+    "id-tegalkab-csirt": {
+      "notes": "e8c11c04"
+    },
+    "id-telkom-csirt": {
+      "notes": "8eaab78a"
+    },
+    "id-telkom-university": {
+      "notes": "f1dcc7aa"
+    },
+    "id-telkomsel-csirt": {
+      "notes": "119b800f"
+    },
+    "id-temanggung-csirt": {
+      "notes": "09176813"
+    },
+    "id-thiscrb": {
+      "notes": "58f59ace"
+    },
+    "id-tiket-com": {
+      "notes": "28776bd2"
+    },
+    "id-transjakarta-csirt": {
+      "notes": "ed11ebda"
+    },
+    "id-triv-bug-bounty": {
+      "notes": "789ce29a"
+    },
+    "id-truemoney-indonesia": {
+      "notes": "49a4524c"
+    },
+    "id-ttis-kukar-vdp-etam-kutai-kartanegara": {
+      "notes": "70710470",
+      "restriction": "205cc2f9"
+    },
+    "id-tubankab-ttis": {
+      "notes": "f797322f"
+    },
+    "id-tulungagung-csirt": {
+      "notes": "95e09693",
+      "restriction": "62897505"
+    },
+    "id-uad-csirt": {
+      "notes": "b95393f5"
+    },
+    "id-uajy": {
+      "notes": "8548ae9e"
+    },
+    "id-ub-universitas-brawijaya": {
+      "notes": "3900fe76"
+    },
+    "id-ubbg-csirt": {
+      "notes": "313bfdbe"
+    },
+    "id-ubhara-jaya": {
+      "notes": "31b9815f"
+    },
+    "id-ubp-karawang": {
+      "notes": "03c52ff3"
+    },
+    "id-udn-csirt": {
+      "notes": "4e36bdda"
+    },
+    "id-ugm": {
+      "notes": "3b314210"
+    },
+    "id-uii": {
+      "notes": "37439191"
+    },
+    "id-uin-khas-jember-tipd": {
+      "notes": "dc7018b5",
+      "restriction": "36e9a725"
+    },
+    "id-uin-malang-ttis": {
+      "notes": "92fd8955"
+    },
+    "id-uin-saizu-csirt": {
+      "notes": "dd62b126",
+      "restriction": "29e60038"
+    },
+    "id-uin-salatiga-csirt": {
+      "notes": "c7be0ed1"
+    },
+    "id-uin-sunan-gunung-djati-csirt": {
+      "notes": "d9046517",
+      "restriction": "c38d4acd"
+    },
+    "id-uinsi-csirt": {
+      "notes": "d0fa9bc1",
+      "restriction": "a8b67c0e"
+    },
+    "id-uksw-csirt": {
+      "notes": "d8604695"
+    },
+    "id-ummetro-csirt": {
+      "notes": "a3fd6d39",
+      "restriction": "16d2712b"
+    },
+    "id-umy": {
+      "notes": "97b1baf1",
+      "restriction": "0d06f76e"
+    },
+    "id-unair": {
+      "notes": "0fbe973d"
+    },
+    "id-undip-csirt": {
+      "notes": "621b9fff"
+    },
+    "id-unesa-csirt": {
+      "notes": "414c31c1"
+    },
+    "id-unhas-csirt": {
+      "notes": "9f0a4dd7"
+    },
+    "id-uniku-csirt": {
+      "notes": "3cb76e21",
+      "restriction": "d7dad6cf"
+    },
+    "id-unila-csirt": {
+      "notes": "0787d6a9"
+    },
+    "id-unisri-csirt": {
+      "notes": "0555c5ad",
+      "restriction": "0565a73f"
+    },
+    "id-universitas-indonesia-csirt": {
+      "notes": "a6d4554a"
+    },
+    "id-universitas-jember-upa-tik": {
+      "notes": "fb0cf181",
+      "restriction": "29a6eb28"
+    },
+    "id-universitas-kristen-maranatha-csirt": {
+      "notes": "e4edb9da"
+    },
+    "id-universitas-muslim-indonesia": {
+      "notes": "448a448e"
+    },
+    "id-universitas-papua-upa-tik": {
+      "notes": "acdb9592",
+      "restriction": "ac002dd6"
+    },
+    "id-universitas-teknokrat-indonesia": {
+      "notes": "0ec25d74"
+    },
+    "id-unj-universitas-negeri-jakarta": {
+      "notes": "a892e603"
+    },
+    "id-unm-csirt": {
+      "notes": "3a5e1cc1"
+    },
+    "id-unnes-csirt": {
+      "notes": "e5d85179"
+    },
+    "id-unram-csirt": {
+      "notes": "351e3aa8"
+    },
+    "id-uns-csirt": {
+      "notes": "030ca820"
+    },
+    "id-unsri-csirt": {
+      "notes": "b951c5f2",
+      "restriction": "56719f39"
+    },
+    "id-untag-semarang": {
+      "notes": "ebf53a74"
+    },
+    "id-untar-csirt": {
+      "notes": "a5902556"
+    },
+    "id-unuja-csirt": {
+      "notes": "9173ef4d"
+    },
+    "id-uny-csirt": {
+      "notes": "3056460f",
+      "restriction": "ba039dd0"
+    },
+    "id-uob-indonesia-vdp": {
+      "notes": "d1f7ceda"
+    },
+    "id-urindo-csirt": {
+      "notes": "0739af03"
+    },
+    "id-uta45-csirt": {
+      "notes": "83a5476a",
+      "restriction": "1d3f618c"
+    },
+    "id-valyd": {
+      "notes": "47c9ec7a"
+    },
+    "id-vidio": {
+      "notes": "6a79d46b",
+      "reward_details": "0cc360d9"
+    },
+    "id-wonogirikab-csirt": {
+      "notes": "17b9c237"
+    },
+    "id-wonosobokab-csirt": {
+      "notes": "fb5809cd"
+    },
+    "id-xendit": {
+      "notes": "40b1e1e2"
+    },
+    "id-xyverse": {
+      "notes": "c52ae5e2"
+    },
+    "id-zeroguard-id": {
+      "notes": "78d35ec0",
+      "reward_details": "339d4e35"
+    }
+  }
+}

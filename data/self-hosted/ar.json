@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Minimal intake. The page only offers a vulnerability report form for ARCA services; anonymous reports are possible with an alias and an email. No scope, safe harbor, disclosure timeline or recognition is published. Treat as a notification channel, not an authorized testing program.",
-      "id": "Intake minimal. Halaman hanya menyediakan formulir laporan kerentanan untuk layanan ARCA; laporan anonim dimungkinkan dengan alias dan email. Tidak ada cakupan, safe harbor, tenggat pengungkapan, atau pengakuan yang dipublikasikan. Anggap kanal notifikasi, bukan program pengujian resmi."
-    }
+    "notes": "Minimal intake. The page only offers a vulnerability report form for ARCA services; anonymous reports are possible with an alias and an email. No scope, safe harbor, disclosure timeline or recognition is published. Treat as a notification channel, not an authorized testing program."
   },
   {
     "category": "university",
@@ -55,10 +52,7 @@
       "ES"
     ],
     "name": "CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)",
-    "notes": {
-      "en": "CSIRT of ARIU, the association that runs the EDU.AR domain and interconnects Argentine national universities. The CSIRT page says its target community is the education system using EDU.AR domains, national universities and organisations on AS4270; incident reports are filed through an access-request form on the reporte-incidente page. An RFC 2350 profile is linked. No safe harbor or reward is stated.",
-      "id": "CSIRT milik ARIU, asosiasi yang mengelola domain EDU.AR dan menghubungkan universitas nasional Argentina. Halaman CSIRT menyatakan komunitas sasarannya adalah sistem pendidikan pengguna domain EDU.AR, universitas nasional, dan organisasi pada AS4270; laporan insiden diajukan melalui formulir permintaan akses di halaman reporte-incidente. Profil RFC 2350 tersedia lewat tautan. Tidak ada safe harbor atau hadiah yang dinyatakan."
-    },
+    "notes": "CSIRT of ARIU, the association that runs the EDU.AR domain and interconnects Argentine national universities. The CSIRT page says its target community is the education system using EDU.AR domains, national universities and organisations on AS4270; incident reports are filed through an access-request form on the reporte-incidente page. An RFC 2350 profile is linked. No safe harbor or reward is stated.",
     "official_url": "https://riu.edu.ar/csirt-ciberseguridad/",
     "pgp_key_url": null,
     "policy_url": "https://riu.edu.ar/csirt-ciberseguridad/",
@@ -106,10 +100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "ciberseguridad@ba-csirt.gob.ar; permission-first channel; passive findings only",
-      "id": "ciberseguridad@ba-csirt.gob.ar; kanal izin-dulu; temuan pasif saja"
-    }
+    "notes": "ciberseguridad@ba-csirt.gob.ar; permission-first channel; passive findings only"
   },
   {
     "id": "ar-boldt-b-gaming",
@@ -143,10 +134,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Testing prohibited; passive/incidental findings only. no recognition promised; passive findings only: vulnerability scanning explicitly out of scope, explicitly no economic reward; provincial lottery-systems operator; do not test actively",
-      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. tanpa pengakuan dijanjikan; temuan pasif saja: pemindaian kerentanan eksplisit di luar scope, eksplisit tanpa reward ekonomi; operator sistem lotere provinsi; jangan uji aktif"
-    }
+    "notes": "⚠️ Testing prohibited; passive/incidental findings only. no recognition promised; passive findings only: vulnerability scanning explicitly out of scope, explicitly no economic reward; provincial lottery-systems operator; do not test actively"
   },
   {
     "id": "ar-cert-ar",
@@ -180,10 +168,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; public form accepts vulnerability findings, anonymous reporting possible; best government channel in South America track",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; formulir publik menerima laporan kerentanan, bisa anonim; kanal pemerintah terbaik jalur Amerika Selatan"
-    }
+    "notes": "no recognition promised; passive-findings channel; public form accepts vulnerability findings, anonymous reporting possible; best government channel in South America track"
   },
   {
     "id": "ar-certunlp-universidad-nacional-de-la-plata-csirt",
@@ -217,10 +202,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University CSIRT for unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). It accepts reports of vulnerabilities in software and protocols from anyone who believes they detected an incident. No VDP terms, scope authorization or safe harbor are published; this is a passive incident channel.",
-      "id": "CSIRT universitas untuk unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). Menerima laporan kerentanan perangkat lunak dan protokol dari siapa pun yang merasa menemukan insiden. Tidak ada ketentuan VDP, otorisasi cakupan, atau safe harbor yang dipublikasikan; ini kanal insiden pasif."
-    }
+    "notes": "University CSIRT for unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). It accepts reports of vulnerabilities in software and protocols from anyone who believes they detected an incident. No VDP terms, scope authorization or safe harbor are published; this is a passive incident channel."
   },
   {
     "id": "ar-cobratia",
@@ -254,10 +236,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "request written credit; multi-tenant billing/CRM SaaS with security.txt; check security.txt live for SLA/recognition",
-      "id": "minta kredit tertulis; SaaS penagihan/CRM multi-tenant dengan security.txt; periksa security.txt live untuk SLA/pengakuan"
-    }
+    "notes": "request written credit; multi-tenant billing/CRM SaaS with security.txt; check security.txt live for SLA/recognition"
   },
   {
     "id": "ar-csirt-c-rdoba",
@@ -291,10 +270,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public email not found; permission-first channel",
-      "id": "email publik belum ditemukan; kanal izin-dulu"
-    }
+    "notes": "public email not found; permission-first channel"
   },
   {
     "id": "ar-csirt-nqn-neuqu-n",
@@ -328,10 +304,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "incident form oriented to provincial agencies; permission-first channel",
-      "id": "formulir insiden berorientasi instansi provinsi; kanal izin-dulu"
-    }
+    "notes": "incident form oriented to provincial agencies; permission-first channel"
   },
   {
     "id": "ar-csirt-pba-buenos-aires-province",
@@ -365,10 +338,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "portal content unverified (429); permission-first channel",
-      "id": "isi portal belum terverifikasi (429); kanal izin-dulu"
-    }
+    "notes": "portal content unverified (429); permission-first channel"
   },
   {
     "category": "university",
@@ -389,10 +359,7 @@
       "ES"
     ],
     "name": "CSIRT UNC (Universidad Nacional de Córdoba)",
-    "notes": {
-      "en": "CSIRT of the Universidad Nacional de Córdoba. Its reporting page says anyone who believes they detected a cybersecurity incident linked to a UNC IT service can report it by email to incidentes@csirt.unc.edu.ar. No safe harbor, reward or recognition is stated.",
-      "id": "CSIRT Universitas Nasional Córdoba. Halaman pelaporannya menyatakan siapa pun yang menduga menemukan insiden keamanan siber pada layanan TI UNC dapat melaporkannya melalui email incidentes@csirt.unc.edu.ar. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
-    },
+    "notes": "CSIRT of the Universidad Nacional de Córdoba. Its reporting page says anyone who believes they detected a cybersecurity incident linked to a UNC IT service can report it by email to incidentes@csirt.unc.edu.ar. No safe harbor, reward or recognition is stated.",
     "official_url": "https://csirt.unc.edu.ar/",
     "pgp_key_url": null,
     "policy_url": "https://csirt.unc.edu.ar/",
@@ -440,10 +407,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; provincial, internally oriented; permission-first",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; provinsi, berorientasi internal; permission-first"
-    }
+    "notes": "no recognition promised; passive-findings channel; provincial, internally oriented; permission-first"
   },
   {
     "id": "ar-flybondi",
@@ -478,10 +442,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Institutional RFC 9116 file served at /.well-known/security.txt with a real engineering security contact and preferred languages es, en. No public policy page was found. The Expires field (2025-12-02) is in the past, so the file is stale, but it is still served live.",
-      "id": "Berkas RFC 9116 institusional di /.well-known/security.txt dengan kontak keamanan engineering yang nyata dan bahasa pilihan es, en. Tidak ditemukan halaman kebijakan publik. Kolom Expires (2025-12-02) sudah lewat sehingga berkasnya kedaluwarsa, tetapi masih disajikan secara langsung."
-    },
+    "notes": "Institutional RFC 9116 file served at /.well-known/security.txt with a real engineering security contact and preferred languages es, en. No public policy page was found. The Expires field (2025-12-02) is in the past, so the file is stale, but it is still served live.",
     "program_type": "passive"
   },
   {
@@ -517,10 +478,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "product-changelog credit; demo account provided; verify triage SLA live",
-      "id": "kredit changelog produk; akun demo disediakan; verifikasi SLA triase live"
-    }
+    "notes": "product-changelog credit; demo account provided; verify triage SLA live"
   },
   {
     "id": "ar-lemon",
@@ -554,10 +512,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Lemon Cash, an Argentine crypto wallet, publishes an institutional security.txt with an email contact and asks researchers to use the exclusive subject BugBounty. The file has no Policy or safe-harbor clause, so no testing authorization is claimed.",
-      "id": "Lemon Cash, dompet kripto Argentina, menerbitkan security.txt institusional dengan kontak email dan meminta periset memakai subjek khusus BugBounty. Berkas ini tidak memuat klausa Policy atau safe harbor, jadi tidak ada klaim otorisasi pengujian."
-    },
+    "notes": "Lemon Cash, an Argentine crypto wallet, publishes an institutional security.txt with an email contact and asks researchers to use the exclusive subject BugBounty. The file has no Policy or safe-harbor clause, so no testing authorization is claimed.",
     "program_type": "passive"
   },
   {
@@ -592,10 +547,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "⚠️ Testing prohibited; channel not yet active. Program is not yet active (~13 Dec 2026) and no public reporting channel (form, email, or security.txt) is live yet; do not test.",
-      "id": "⚠️ Pengujian dilarang; kanal belum aktif. Program belum aktif (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji."
-    }
+    "notes": "⚠️ Testing prohibited; channel not yet active. Program is not yet active (~13 Dec 2026) and no public reporting channel (form, email, or security.txt) is live yet; do not test."
   },
   {
     "id": "ar-ostigerlab",
@@ -632,10 +584,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Official security policy with response SLAs and multiple recognition forms, but no explicit legal safe harbor clause.",
-      "id": "Kebijakan keamanan resmi dengan SLA respons dan berbagai bentuk pengakuan, tetapi tanpa klausul safe harbor hukum eksplisit."
-    }
+    "notes": "Official security policy with response SLAs and multiple recognition forms, but no explicit legal safe harbor clause."
   },
   {
     "id": "ar-renova",
@@ -669,10 +618,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "RENOVA SA publishes its own responsible disclosure document as a PDF and routes submissions to a Zerocopter-hosted form. The policy commits to legal non-action when its guidelines are followed, allows anonymous reports, and offers public credit as a collaborator.",
-      "id": "RENOVA SA menerbitkan dokumen pengungkapan bertanggung jawab miliknya sendiri dalam bentuk PDF dan mengarahkan pengiriman ke formulir yang dihosting Zerocopter. Kebijakan ini berjanji tidak menempuh jalur hukum bila panduannya dipatuhi, mengizinkan laporan anonim, dan menawarkan kredit publik sebagai kolaborator."
-    },
+    "notes": "RENOVA SA publishes its own responsible disclosure document as a PDF and routes submissions to a Zerocopter-hosted form. The policy commits to legal non-action when its guidelines are followed, allows anonymous reports, and offers public credit as a collaborator.",
     "program_type": "active"
   },
   {
@@ -707,10 +653,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public recognition with consent; non-prosecution guarantee; ack ≤5 workdays",
-      "id": "pengakuan publik atas persetujuan; jaminan non-persekusi; ack ≤5 hari kerja"
-    }
+    "notes": "public recognition with consent; non-prosecution guarantee; ack ≤5 workdays"
   },
   {
     "category": "university",
@@ -731,10 +674,7 @@
       "ES"
     ],
     "name": "Universidad de San Andrés",
-    "notes": {
-      "en": "Institutional security.txt (RFC 9116) published on the Universidad de San Andrés domain. It lists dpizzoli@udesa.edu.ar as the contact and expires on 2027-10-19. No policy, safe harbor, reward or recognition is stated.",
-      "id": "security.txt institusional (RFC 9116) yang dipublikasikan di domain Universidad de San Andrés. Berkas ini mencantumkan dpizzoli@udesa.edu.ar sebagai kontak dan kedaluwarsa pada 2027-10-19. Tidak ada kebijakan, safe harbor, hadiah, atau pengakuan yang dinyatakan."
-    },
+    "notes": "Institutional security.txt (RFC 9116) published on the Universidad de San Andrés domain. It lists dpizzoli@udesa.edu.ar as the contact and expires on 2027-10-19. No policy, safe harbor, reward or recognition is stated.",
     "official_url": "https://www.udesa.edu.ar/",
     "pgp_key_url": null,
     "policy_url": null,
@@ -769,10 +709,7 @@
       "ES"
     ],
     "name": "Ciberseguridad UNCo (Universidad Nacional del Comahue)",
-    "notes": {
-      "en": "Cybersecurity area of the Universidad Nacional del Comahue. The site publishes security advisories and asks that computer incidents be reported to ciberseguridad@central.uncoma.edu.ar or by phone at +54 9299 4490317. No safe harbor, reward or recognition is stated.",
-      "id": "Bidang keamanan siber Universidad Nacional del Comahue. Situs ini menerbitkan peringatan keamanan dan meminta insiden komputer dilaporkan ke ciberseguridad@central.uncoma.edu.ar atau melalui telepon +54 9299 4490317. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
-    },
+    "notes": "Cybersecurity area of the Universidad Nacional del Comahue. The site publishes security advisories and asks that computer incidents be reported to ciberseguridad@central.uncoma.edu.ar or by phone at +54 9299 4490317. No safe harbor, reward or recognition is stated.",
     "official_url": "https://ciberseguridad.uncoma.edu.ar/",
     "pgp_key_url": null,
     "policy_url": null,
@@ -822,9 +759,6 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Argentine business management platform for SMEs with a Spanish-language disclosure page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Platform manajemen bisnis Argentina untuk UKM dengan halaman pengungkapan berbahasa Spanyol. Terdaftar di diodb sebagai full safe harbor (belum terverifikasi)."
-    }
+    "notes": "Argentine business management platform for SMEs with a Spanish-language disclosure page. Listed in diodb as full safe harbor (unverified)."
   }
 ]

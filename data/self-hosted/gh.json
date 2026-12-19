@@ -31,10 +31,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated.",
-      "id": "National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated."
-    }
+    "notes": "National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated."
   },
   {
     "category": "university",
@@ -55,10 +52,7 @@
       "EN"
     ],
     "name": "GARNET CSIRT (Ghanaian Academic and Research Network)",
-    "notes": {
-      "en": "CSIRT of Ghana's research and education network, coordinating security incidents across member institutions and publishing signed advisories. Reports go to csirt@garnet.edu.gh; the contact page gives phone numbers and a PGP fingerprint. For flaws in GARNET's own systems it asks researchers to look no further than needed to show the problem. No safe harbor or reward is stated.",
-      "id": "CSIRT jaringan riset dan pendidikan Ghana yang mengoordinasikan insiden keamanan di institusi anggota dan menerbitkan peringatan bertanda tangan. Laporan dikirim ke csirt@garnet.edu.gh; halaman kontak mencantumkan nomor telepon dan sidik jari PGP. Untuk cacat pada sistem GARNET sendiri, peneliti diminta tidak melangkah lebih jauh dari yang diperlukan untuk menunjukkan masalah. Tidak ada safe harbor atau hadiah yang dinyatakan."
-    },
+    "notes": "CSIRT of Ghana's research and education network, coordinating security incidents across member institutions and publishing signed advisories. Reports go to csirt@garnet.edu.gh; the contact page gives phone numbers and a PGP fingerprint. For flaws in GARNET's own systems it asks researchers to look no further than needed to show the problem. No safe harbor or reward is stated.",
     "official_url": "https://csirt.garnet.edu.gh/",
     "pgp_key_url": null,
     "policy_url": "https://csirt.garnet.edu.gh/contact/",
@@ -106,10 +100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; csirt@knust.edu.gh verified; on-site systems only; ⚠️ Ghana sector sensitive after Nov-Dec 2026 university portal attack; passive only",
-      "id": "tanpa pengakuan terjanji; kanal temuan pasif; csirt@knust.edu.gh terverifikasi; hanya sistem on-site; ⚠️ sektor Ghana sensitif pasca-serangan portal universitas Nov-Des 2026; pasif saja"
-    }
+    "notes": "no recognition promised; passive-findings channel; csirt@knust.edu.gh verified; on-site systems only; ⚠️ Ghana sector sensitive after Nov-Dec 2026 university portal attack; passive only"
   },
   {
     "id": "gh-nca-cert",
@@ -144,10 +135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Sectoral CERT for Ghana's communications industry, set up by the National Communications Authority (NCA) and part of the CERT-GH ecosystem. Its own site resolved but was unreachable from this research environment (no route to host); existence is confirmed by the NCA's official page https://nca.org.gh/nca-cert/. No safe-harbor text could be read.",
-      "id": "CERT sektoral untuk industri komunikasi Ghana, didirikan oleh Otoritas Komunikasi Nasional (NCA) dan bagian dari ekosistem CERT-GH. Situsnya dapat diresolusi tetapi tidak dapat dijangkau dari lingkungan penelitian ini (tidak ada rute ke host); keberadaannya dikonfirmasi oleh halaman resmi NCA https://nca.org.gh/nca-cert/. Tidak ada teks safe harbor yang dapat dibaca."
-    },
+    "notes": "Sectoral CERT for Ghana's communications industry, set up by the National Communications Authority (NCA) and part of the CERT-GH ecosystem. Its own site resolved but was unreachable from this research environment (no route to host); existence is confirmed by the NCA's official page https://nca.org.gh/nca-cert/. No safe-harbor text could be read.",
     "program_type": "passive"
   },
   {
@@ -182,10 +170,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ghana's government ICT agency. Its RFC 9116 security.txt lists info@nita.gov.gh as contact and points to the Information Security Policy (ISMS aligned with ISO/IEC 27001). The policy page contains no safe-harbor statement.",
-      "id": "Badan TIK pemerintah Ghana. security.txt (RFC 9116) miliknya mencantumkan info@nita.gov.gh sebagai kontak dan menunjuk ke Kebijakan Keamanan Informasi (ISMS yang selaras dengan ISO/IEC 27001). Halaman kebijakan tersebut tidak memuat pernyataan safe harbor."
-    },
+    "notes": "Ghana's government ICT agency. Its RFC 9116 security.txt lists info@nita.gov.gh as contact and points to the Information Security Policy (ISMS aligned with ISO/IEC 27001). The policy page contains no safe-harbor statement.",
     "program_type": "passive"
   }
 ]

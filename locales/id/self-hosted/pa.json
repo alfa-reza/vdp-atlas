@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "PA"
+  },
+  "entries": {
+    "pa-csirt-panam": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; incidentes@cert.pa (kontak resmi tunggal sejak comunicado AIG 18 Mar 2025; info@cert.pa yang sebelumnya tercantum sudah digantikan)"
+    },
+    "pa-mgpanel": {
+      "notes": "tanpa pengakuan publik; minta konfirmasi tertulis atas temuan valid; CRM/hosting multi-tenant: panel admin, API REST, server MCP, API Keys, scope IDOR lintas akun; akun uji gratis; ack ≤5 hari kerja"
+    }
+  },
+  "_hashes": {
+    "pa-csirt-panam": {
+      "notes": "80ea1493"
+    },
+    "pa-mgpanel": {
+      "notes": "ab6c4442"
+    }
+  }
+}

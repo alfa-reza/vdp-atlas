@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BT"
+  },
+  "entries": {
+    "bt-govtech-agency-btcirt-vulnerability-disclosure-policy": {
+      "notes": "⚠️ Kelayakan bersyarat; \"deep research\" (pemindaian/exploitasi) hanya boleh dilakukan peneliti terdaftar dengan persetujuan BtCIRT (cirt@btcirt.bt); tanpa izin tertulis, riset terbatas pada penjelajahan/inspeksi normal dan pelaporan temuan insidental. Policy memberi safe harbor eksplisit bila prosedur dipatuhi (penjelasan, anonimitas atas permintaan); konfirmasi ≤5 hari kerja; tanpa pengakuan dijanjikan; minta pengakuan tertulis. Halaman Kementerian Kesehatan adalah instansiasi per-domain dari VDP yang sama",
+      "restriction": "riset mendalam wajib registrasi dan persetujuan BtCIRT"
+    },
+    "bt-zhichar-systems-gov-bt": {
+      "notes": "tanpa pengakuan yang dijanjikan; security.txt pemerintah, security@gov.bt; satu-satunya security.txt pemerintah Bhutan di luar VDP GovTech; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "bt-govtech-agency-btcirt-vulnerability-disclosure-policy": {
+      "notes": "b2fb50b9",
+      "restriction": "0a41e782"
+    },
+    "bt-zhichar-systems-gov-bt": {
+      "notes": "680e9f4c"
+    }
+  }
+}

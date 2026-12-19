@@ -33,10 +33,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Municipality of Balmazújváros in Hungary. Its signed security.txt publishes a reporting contact and PGP key; no testing invitation was found, so no testing permission is granted.",
-      "id": "Pemerintah kota Balmazújváros di Hungaria. security.txt bertanda tangannya memuat kontak pelaporan dan kunci PGP; tidak ditemukan undangan pengujian, jadi tidak ada izin pengujian."
-    }
+    "notes": "Municipality of Balmazújváros in Hungary. Its signed security.txt publishes a reporting contact and PGP key; no testing invitation was found, so no testing permission is granted."
   },
   {
     "id": "hu-crysys-lab",
@@ -72,10 +69,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hungarian security research lab. Its security.txt publishes a reporting contact; no testing invitation was found, so no testing permission is granted.",
-      "id": "Laboratorium riset keamanan Hungaria. security.txt-nya memuat kontak pelaporan; tidak ditemukan undangan pengujian, jadi tidak ada izin pengujian."
-    }
+    "notes": "Hungarian security research lab. Its security.txt publishes a reporting contact; no testing invitation was found, so no testing permission is granted."
   },
   {
     "id": "hu-digital-hungary",
@@ -103,10 +97,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "notes": {
-      "en": "Reporting contact only via a named partner; the security.txt expired in August 2026 and no testing authorization is stated.",
-      "id": "Kontak pelaporan saja melalui mitra bernama; security.txt kedaluwarsa Agustus 2026 dan tidak ada izin pengujian yang dinyatakan."
-    },
+    "notes": "Reporting contact only via a named partner; the security.txt expired in August 2026 and no testing authorization is stated.",
     "channels": [
       "email"
     ],
@@ -147,10 +138,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "hu-heim-pal-orszagos-gyermekgyogyaszati-intezet",
@@ -186,10 +174,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt lists data protection and secretariat contacts; the linked page is a privacy page. No testing authorization is stated.",
-      "id": "Security.txt mencantumkan kontak perlindungan data dan sekretariat; halaman yang ditautkan adalah halaman privasi. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt lists data protection and secretariat contacts; the linked page is a privacy page. No testing authorization is stated."
   },
   {
     "id": "hu-hetkoznapi-hosok",
@@ -224,10 +209,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "hu-hup",
@@ -262,10 +244,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only. No testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
     "id": "hu-jofogas",
@@ -302,10 +281,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact for Jófogás, also covering expressz.hu which redirects to jofogas.hu. No testing authorization is stated.",
-      "id": "Kontak pelaporan security.txt untuk Jófogás, juga mencakup expressz.hu yang mengarah ke jofogas.hu. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact for Jófogás, also covering expressz.hu which redirects to jofogas.hu. No testing authorization is stated."
   },
   {
     "id": "hu-k-monitor",
@@ -341,10 +317,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised."
   },
   {
     "id": "hu-konyves-magazin",
@@ -379,10 +352,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised."
   },
   {
     "id": "hu-lfze",
@@ -421,10 +391,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact published in security.txt for the Liszt Academy domains; no testing invitation is stated, so no testing is authorised.",
-      "id": "Kontak pelaporan diterbitkan di security.txt untuk domain-domain Akademi Liszt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Reporting contact published in security.txt for the Liszt Academy domains; no testing invitation is stated, so no testing is authorised."
   },
   {
     "id": "hu-mbvk",
@@ -460,10 +427,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Incident reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised.",
-      "id": "Kontak pelaporan insiden diterbitkan di security.txt; tidak ada undangan pengujian yang dinyatakan, jadi pengujian tidak diizinkan."
-    }
+    "notes": "Incident reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised."
   },
   {
     "id": "hu-media1",
@@ -499,10 +463,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hungarian media news site Media1 publishes a security.txt with a general contact address. No testing is authorized; this is a reporting contact only.",
-      "id": "Situs berita media Hungaria Media1 menerbitkan security.txt dengan alamat kontak umum. Tidak ada izin pengujian; ini hanya kontak pelaporan."
-    }
+    "notes": "Hungarian media news site Media1 publishes a security.txt with a general contact address. No testing is authorized; this is a reporting contact only."
   },
   {
     "policy_url": "https://www.mountex.hu/security-policy",
@@ -538,10 +499,7 @@
       "EN",
       "HU"
     ],
-    "notes": {
-      "en": "Hungarian outdoor retailer Mountex. Its published vulnerability disclosure policy states validity until 31 December 2025, so no current testing authorization is claimed; the security.txt reporting contact remains current.",
-      "id": "Peritel perlengkapan luar ruang Hungaria Mountex. Kebijakan pengungkapan kerentanan yang diterbitkannya menyatakan berlaku hingga 31 Desember 2025, jadi tidak ada izin pengujian saat ini yang diklaim; kontak pelaporan security.txt-nya masih berlaku."
-    }
+    "notes": "Hungarian outdoor retailer Mountex. Its published vulnerability disclosure policy states validity until 31 December 2025, so no current testing authorization is claimed; the security.txt reporting contact remains current."
   },
   {
     "id": "hu-mozibp",
@@ -577,10 +535,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Budapest cinema listings site MoziBP, operated by Gráfium Kft., publishes a security.txt pointing to its imprint page. No testing is authorized; this is a reporting contact only.",
-      "id": "Situs jadwal bioskop Budapest MoziBP, dioperasikan Gráfium Kft., menerbitkan security.txt yang menunjuk ke halaman impressum. Tidak ada izin pengujian; ini hanya kontak pelaporan."
-    }
+    "notes": "Budapest cinema listings site MoziBP, operated by Gráfium Kft., publishes a security.txt pointing to its imprint page. No testing is authorized; this is a reporting contact only."
   },
   {
     "id": "hu-mszp",
@@ -615,10 +570,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hungarian Socialist Party (MSZP) publishes a security.txt with its data protection contact address. No testing is authorized; this is a reporting contact only.",
-      "id": "Partai Sosialis Hungaria (MSZP) menerbitkan security.txt dengan alamat kontak perlindungan data. Tidak ada izin pengujian; ini hanya kontak pelaporan."
-    }
+    "notes": "Hungarian Socialist Party (MSZP) publishes a security.txt with its data protection contact address. No testing is authorized; this is a reporting contact only."
   },
   {
     "policy_url": null,
@@ -653,10 +605,7 @@
     "languages": [
       "unknown"
     ],
-    "notes": {
-      "en": "Hungarian journalists association MÚOSZ. Its security.txt publishes a reporting contact; no testing invitation was found, so no testing permission is granted.",
-      "id": "Asosiasi jurnalis Hungaria MÚOSZ. security.txt-nya memuat kontak pelaporan; tidak ditemukan undangan pengujian, jadi tidak ada izin pengujian."
-    }
+    "notes": "Hungarian journalists association MÚOSZ. Its security.txt publishes a reporting contact; no testing invitation was found, so no testing permission is granted."
   },
   {
     "id": "hu-naih",
@@ -692,10 +641,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hungary's National Authority for Data Protection and Freedom of Information publishes a security.txt with a website contact address. No testing is authorized; this is a reporting contact only.",
-      "id": "Otoritas Nasional Hungaria untuk Perlindungan Data dan Kebebasan Informasi menerbitkan security.txt dengan alamat kontak situs web. Tidak ada izin pengujian; ini hanya kontak pelaporan."
-    }
+    "notes": "Hungary's National Authority for Data Protection and Freedom of Information publishes a security.txt with a website contact address. No testing is authorized; this is a reporting contact only."
   },
   {
     "id": "hu-nki-csirt",
@@ -730,10 +676,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National CSIRT of Hungary (NCSC-HU, operated by the Special Service for National Security). Incidents and vulnerabilities can be reported by email to CSIRT@nki.gov.hu or anonymously to hacker@nki.gov.hu, by phone at +36 1 336 4833, or via the incidens.nki.gov.hu reporting interface.",
-      "id": "CSIRT nasional Hungaria (NCSC-HU, di bawah Special Service for National Security). Insiden dan kerentanan dapat dilaporkan lewat email ke CSIRT@nki.gov.hu atau secara anonim ke hacker@nki.gov.hu, melalui telepon +36 1 336 4833, atau lewat antarmuka pelaporan incidens.nki.gov.hu."
-    },
+    "notes": "National CSIRT of Hungary (NCSC-HU, operated by the Special Service for National Security). Incidents and vulnerabilities can be reported by email to CSIRT@nki.gov.hu or anonymously to hacker@nki.gov.hu, by phone at +36 1 336 4833, or via the incidens.nki.gov.hu reporting interface.",
     "program_type": "passive"
   },
   {
@@ -770,10 +713,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The HUN-REN Alfred Renyi Institute of Mathematics in Budapest publishes a security.txt with a security contact address. No testing is authorized; this is a reporting contact only.",
-      "id": "Institut Matematika Alfred Renyi HUN-REN di Budapest menerbitkan security.txt dengan alamat kontak keamanan. Tidak ada izin pengujian; ini hanya kontak pelaporan."
-    }
+    "notes": "The HUN-REN Alfred Renyi Institute of Mathematics in Budapest publishes a security.txt with a security contact address. No testing is authorized; this is a reporting contact only."
   },
   {
     "id": "hu-rtlplus",
@@ -809,10 +749,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "RTL+ Hungary publishes a security.txt contact for reporting security issues. This is a reporting channel only and does not authorize security testing.",
-      "id": "RTL+ Hungaria menerbitkan kontak security.txt untuk melaporkan masalah keamanan. Ini hanya saluran pelaporan dan tidak memberi izin pengujian keamanan."
-    }
+    "notes": "RTL+ Hungary publishes a security.txt contact for reporting security issues. This is a reporting channel only and does not authorize security testing."
   },
   {
     "id": "hu-szeged365",
@@ -847,10 +784,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Szeged365 publishes a security.txt contact for security reports in English. This is a reporting channel only and does not authorize security testing.",
-      "id": "Szeged365 menerbitkan kontak security.txt untuk laporan keamanan dalam bahasa Inggris. Ini hanya saluran pelaporan dan tidak memberi izin pengujian keamanan."
-    }
+    "notes": "Szeged365 publishes a security.txt contact for security reports in English. This is a reporting channel only and does not authorize security testing."
   },
   {
     "id": "hu-terebess",
@@ -886,10 +820,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Terebess Online publishes a security.txt contact for security reports. This is a reporting channel only and does not authorize security testing.",
-      "id": "Terebess Online menerbitkan kontak security.txt untuk laporan keamanan. Ini hanya saluran pelaporan dan tidak memberi izin pengujian keamanan."
-    }
+    "notes": "Terebess Online publishes a security.txt contact for security reports. This is a reporting channel only and does not authorize security testing."
   },
   {
     "id": "hu-webonic",
@@ -924,9 +855,6 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak hosting provider WebSupport publishes a vulnerability reporting guide in its knowledge base.",
-      "id": "Penyedia hosting Slovakia WebSupport menerbitkan panduan pelaporan kerentanan di basis pengetahuannya."
-    }
+    "notes": "Slovak hosting provider WebSupport publishes a vulnerability reporting guide in its knowledge base."
   }
 ]

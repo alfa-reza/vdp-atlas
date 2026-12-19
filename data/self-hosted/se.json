@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-accodeing",
@@ -69,10 +66,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Accodeing to you is a Stockholm-based IT services company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "Accodeing to you is a Stockholm-based IT services company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "se-adda",
@@ -108,10 +102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-addrevenue",
@@ -147,10 +138,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No paid bounty; credit on acknowledgments page with permission. Reporting contact only; no testing permission is stated.",
-      "id": "Tidak ada bounty berbayar; kredit di halaman acknowledgments dengan izin. Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "No paid bounty; credit on acknowledgments page with permission. Reporting contact only; no testing permission is stated."
   },
   {
     "id": "se-afa-forsakring",
@@ -186,10 +174,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Afa Försäkring; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Afa Försäkring; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Afa Försäkring; no testing authorization stated."
   },
   {
     "id": "se-aftonbladet",
@@ -224,10 +209,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-akademikernas-a-kassa",
@@ -262,10 +244,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-albanova",
@@ -301,10 +280,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for AlbaNova University Center; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk AlbaNova University Center; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for AlbaNova University Center; no testing authorization stated."
   },
   {
     "id": "se-alingsas-kommun",
@@ -339,10 +315,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The security.txt is past its Expires date (2026-09-30) but is still published at alingsas.se/security.txt.",
-      "id": "security.txt sudah melewati tanggal Expires (2026-09-30) tetapi masih dipublikasikan di alingsas.se/security.txt."
-    }
+    "notes": "The security.txt is past its Expires date (2026-09-30) but is still published at alingsas.se/security.txt."
   },
   {
     "id": "se-alvsbyns-kommun",
@@ -376,10 +349,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-amnesty-international-sverige",
@@ -415,10 +385,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-apoteket",
@@ -454,10 +421,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-arbetsformedlingen",
@@ -493,10 +457,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Arbetsförmedlingen; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Arbetsförmedlingen; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Arbetsförmedlingen; no testing authorization stated."
   },
   {
     "id": "se-arbetsgivarverket",
@@ -532,10 +493,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Arbetsgivarverket; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Arbetsgivarverket; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Arbetsgivarverket; no testing authorization stated."
   },
   {
     "id": "se-avanza",
@@ -569,10 +527,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Avanza is a Swedish online bank and stockbroker with a security page for reporting vulnerabilities.",
-      "id": "Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan."
-    }
+    "notes": "Avanza is a Swedish online bank and stockbroker with a security page for reporting vulnerabilities."
   },
   {
     "id": "se-bankid",
@@ -606,10 +561,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Swedish electronic identification provider headquartered in Stockholm.",
-      "id": "Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm."
-    }
+    "notes": "Swedish electronic identification provider headquartered in Stockholm."
   },
   {
     "id": "se-bettingkollen",
@@ -643,10 +595,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-bildelsbasen-nordic-ab",
@@ -682,10 +631,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-billerud",
@@ -722,10 +668,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-bio-link",
@@ -761,10 +704,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-bjurfors",
@@ -799,10 +739,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-blekinge-tekniska-hogskola",
@@ -838,10 +775,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-bokadirekt",
@@ -877,10 +811,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active bug bounty scheme with testing and disclosure requirements and awards for critical flaws; report by email.",
-      "id": "Skema bug bounty aktif dengan persyaratan pengujian dan disclosure serta hadiah untuk celah kritis; laporkan melalui email."
-    }
+    "notes": "Active bug bounty scheme with testing and disclosure requirements and awards for critical flaws; report by email."
   },
   {
     "id": "se-bonnier-news",
@@ -996,10 +927,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive group security reporting channel via security.txt on Bonnier News brand domains; no testing authorization stated.",
-      "id": "Saluran laporan keamanan grup pasif melalui security.txt di domain brand Bonnier News; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive group security reporting channel via security.txt on Bonnier News brand domains; no testing authorization stated."
   },
   {
     "id": "se-bookmakerbonus",
@@ -1034,10 +962,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Italian-facing betting bonus comparison site whose security.txt lists a WS Group AB contact in Sweden; the linked security policy page returns 404. Reporting channel only; no testing authorization is stated.",
-      "id": "Situs perbandingan bonus taruhan berbahasa Italia yang security.txt-nya mencantumkan kontak WS Group AB di Swedia; halaman policy keamanan yang ditautkan mengembalikan 404. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Italian-facing betting bonus comparison site whose security.txt lists a WS Group AB contact in Sweden; the linked security policy page returns 404. Reporting channel only; no testing authorization is stated."
   },
   {
     "id": "se-business-region-goteborg",
@@ -1074,10 +999,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-byggnads",
@@ -1113,10 +1035,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Byggnads; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Byggnads; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Byggnads; no testing authorization stated."
   },
   {
     "id": "se-cert-se",
@@ -1153,10 +1072,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-city-of-stockholm",
@@ -1190,10 +1106,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "official \"Rapportera säkerhetsbrister\" page (updated 2025-11-13): written commitment to take no legal action for good-faith reporting without damage; anonymous reports accepted; scope = city websites; no HoF",
-      "id": "halaman resmi \"Rapportera säkerhetsbrister\" (diperbarui 2025-11-13): komitmen tertulis tidak mengambil tindakan hukum untuk pelaporan itikad baik tanpa kerusakan; laporan anonim diterima; scope situs web kota; tanpa HoF"
-    }
+    "notes": "official \"Rapportera säkerhetsbrister\" page (updated 2025-11-13): written commitment to take no legal action for good-faith reporting without damage; anonymous reports accepted; scope = city websites; no HoF"
   },
   {
     "id": "se-coolstuff",
@@ -1231,10 +1144,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-crisp",
@@ -1271,10 +1181,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-digg",
@@ -1309,10 +1216,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-dunkers-kulturhus",
@@ -1348,10 +1252,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Dunkers kulturhus; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Dunkers kulturhus; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Dunkers kulturhus; no testing authorization stated."
   },
   {
     "id": "se-dustin",
@@ -1391,10 +1292,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-eksjo-kommun",
@@ -1430,10 +1328,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-ellevio",
@@ -1469,10 +1364,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-falkopings-kommun",
@@ -1508,10 +1400,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-fastighetsmaklarinspektionen",
@@ -1546,10 +1435,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-finansinspektionen",
@@ -1586,10 +1472,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-folkhalsomyndigheten",
@@ -1624,10 +1507,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-folksam",
@@ -1662,10 +1542,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Folksam; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Folksam; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Folksam; no testing authorization stated."
   },
   {
     "id": "se-forex",
@@ -1702,10 +1579,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-forsakringskassan",
@@ -1741,10 +1615,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-forskning-se",
@@ -1781,10 +1652,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-forsvarshogskolan",
@@ -1820,10 +1688,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Försvarshögskolan; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Försvarshögskolan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Försvarshögskolan; no testing authorization stated."
   },
   {
     "id": "se-forsvarsmakten",
@@ -1860,10 +1725,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-fysioterapeuterna",
@@ -1898,10 +1760,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-g-teborgs-stad",
@@ -1937,10 +1796,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file.",
-      "id": "Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut."
-    }
+    "notes": "Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file."
   },
   {
     "id": "se-gavle-kommun",
@@ -1975,10 +1831,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-gislaveds-kommun",
@@ -2014,10 +1867,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-glesys",
@@ -2046,25 +1896,18 @@
       "discretionary"
     ],
     "reward": "discretionary",
-    "reward_details": {
-      "en": "Valid, high-impact reports may be acknowledged privately and a small reward or token of appreciation may be offered at Glesys discretion; no formal bug bounty or public hall of fame.",
-      "id": "Laporan valid berdampak tinggi dapat diakui secara privat dan imbalan kecil atau tanda apresiasi dapat ditawarkan atas kebijakan Glesys; tidak ada bug bounty formal atau hall of fame publik."
-    },
+    "reward_details": "Valid, high-impact reports may be acknowledged privately and a small reward or token of appreciation may be offered at Glesys discretion; no formal bug bounty or public hall of fame.",
     "languages": [
       "EN",
       "SV"
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Avoid testing production systems without permission; no test environments are provided, minimal impact only.",
-      "id": "Hindari menguji sistem produksi tanpa izin; tidak ada lingkungan uji yang disediakan, dampak minimal saja."
+      "description": "Avoid testing production systems without permission; no test environments are provided, minimal impact only."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active responsible disclosure policy with defined scope, research guidelines and explicit safe harbor; reports by email to security@glesys.com. Policy asks researchers to avoid testing production systems without permission and to keep impact minimal.",
-      "id": "Kebijakan responsible disclosure aktif dengan ruang lingkup, panduan riset, dan safe harbor eksplisit; laporan melalui email ke security@glesys.com. Kebijakan meminta peneliti menghindari pengujian sistem produksi tanpa izin dan menjaga dampak seminimal mungkin."
-    }
+    "notes": "Active responsible disclosure policy with defined scope, research guidelines and explicit safe harbor; reports by email to security@glesys.com. Policy asks researchers to avoid testing production systems without permission and to keep impact minimal."
   },
   {
     "id": "se-goteborg-energi",
@@ -2100,10 +1943,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Göteborg Energi; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Göteborg Energi; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Göteborg Energi; no testing authorization stated."
   },
   {
     "id": "se-gotene-kommun",
@@ -2140,10 +1980,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-grand-hotel",
@@ -2179,10 +2016,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Grand Hôtel; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Grand Hôtel; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Grand Hôtel; no testing authorization stated."
   },
   {
     "id": "se-granngarden",
@@ -2218,10 +2052,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Granngården; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Granngården; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Granngården; no testing authorization stated."
   },
   {
     "id": "se-handelsbanken",
@@ -2257,10 +2088,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-haninge-kommun",
@@ -2296,10 +2124,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-harnosands-kommun",
@@ -2335,10 +2160,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-hedemora-kommun",
@@ -2373,10 +2195,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Hedemora kommun; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Hedemora kommun; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Hedemora kommun; no testing authorization stated."
   },
   {
     "id": "se-helsingborg-stad",
@@ -2411,10 +2230,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-hemnet",
@@ -2450,10 +2266,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure program temporarily paused; security reports are still accepted by email and security.txt. No testing authorization stated.",
-      "id": "Program responsible disclosure sedang dijeda sementara; laporan keamanan tetap diterima melalui email dan security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Responsible disclosure program temporarily paused; security reports are still accepted by email and security.txt. No testing authorization stated."
   },
   {
     "id": "se-hoglandet",
@@ -2491,10 +2304,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-hogskolan-i-halmstad",
@@ -2529,10 +2339,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-hogskolan-i-skovde",
@@ -2568,10 +2375,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-hudiksvalls-kommun",
@@ -2606,10 +2410,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-ica-gruppen",
@@ -2646,10 +2447,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for ICA Gruppen; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk ICA Gruppen; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for ICA Gruppen; no testing authorization stated."
   },
   {
     "id": "se-imy",
@@ -2684,10 +2482,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Integritetsskyddsmyndigheten; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Integritetsskyddsmyndigheten; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Integritetsskyddsmyndigheten; no testing authorization stated."
   },
   {
     "id": "se-inera",
@@ -2727,10 +2522,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-inet",
@@ -2765,10 +2557,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-institutet-for-rymdfysik",
@@ -2805,10 +2594,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-internetmedicin",
@@ -2843,10 +2629,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-internetstiftelsen",
@@ -2885,10 +2668,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-jamtkraft",
@@ -2924,10 +2704,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-jernhusen",
@@ -2962,10 +2739,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-jo-riksdagens-ombudsman",
@@ -3001,10 +2775,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-jonkopings-kommun",
@@ -3040,10 +2811,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-jordbruksverket",
@@ -3079,10 +2847,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-kalender",
@@ -3118,10 +2883,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active security policy inviting reports on Kalender services and apps, with research rules using own accounts and test data and reporting by email.",
-      "id": "Kebijakan keamanan aktif yang mengundang laporan tentang layanan dan aplikasi Kalender, dengan aturan riset memakai akun dan data uji sendiri serta pelaporan melalui email."
-    }
+    "notes": "Active security policy inviting reports on Kalender services and apps, with research rules using own accounts and test data and reporting by email."
   },
   {
     "id": "se-kalmar-kommun",
@@ -3157,10 +2919,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-karlshamns-kommun",
@@ -3196,10 +2955,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Karlshamns kommun; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Karlshamns kommun; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Karlshamns kommun; no testing authorization stated."
   },
   {
     "id": "se-karlskrona-kommun",
@@ -3235,10 +2991,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-karlstads-universitet",
@@ -3274,10 +3027,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The security.txt is past its Expires date (2026-06-04) but is still published.",
-      "id": "security.txt sudah melewati tanggal Expires (2026-06-04) tetapi masih dipublikasikan."
-    }
+    "notes": "The security.txt is past its Expires date (2026-06-04) but is still published."
   },
   {
     "id": "se-karolinska-institutet",
@@ -3313,10 +3063,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-klarna",
@@ -3352,10 +3099,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure reporting channel; submissions are reviewed with HackerOne.",
-      "id": "Kanal pelaporan responsible disclosure; pengiriman ditinjau bersama HackerOne."
-    }
+    "notes": "Responsible disclosure reporting channel; submissions are reviewed with HackerOne."
   },
   {
     "id": "se-knowit",
@@ -3391,10 +3135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-konjunkturinstitutet",
@@ -3429,10 +3170,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-konkurrensverket",
@@ -3468,10 +3206,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-konsumentverket",
@@ -3509,10 +3244,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-kopings-kommun",
@@ -3548,10 +3280,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Köpings kommun; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Köpings kommun; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Köpings kommun; no testing authorization stated."
   },
   {
     "id": "se-kronofogden",
@@ -3587,10 +3316,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-kth-royal-institute-of-technology",
@@ -3626,10 +3352,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; security.txt contact abuse@kth.se (expires 31 Dec 2026)",
-      "id": "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)"
-    }
+    "notes": "no recognition promised; passive-findings channel; security.txt contact abuse@kth.se (expires 31 Dec 2026)"
   },
   {
     "id": "se-kungahuset",
@@ -3666,10 +3389,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-kustbevakningen",
@@ -3704,10 +3424,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-lakare-utan-granser",
@@ -3743,10 +3460,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Läkare Utan Gränser; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Läkare Utan Gränser; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Läkare Utan Gränser; no testing authorization stated."
   },
   {
     "id": "se-lakemedelsverket",
@@ -3785,10 +3499,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active responsible disclosure policy welcoming independent security research within its scope and code of conduct; report to the CSIRT by email.",
-      "id": "Kebijakan responsible disclosure aktif yang menyambut riset keamanan independen dalam scope dan kode etiknya; laporkan ke CSIRT melalui email."
-    }
+    "notes": "Active responsible disclosure policy welcoming independent security research within its scope and code of conduct; report to the CSIRT by email."
   },
   {
     "id": "se-lantmateriet",
@@ -3824,10 +3535,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-ledarna",
@@ -3862,10 +3570,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-ledningskollen",
@@ -3900,10 +3605,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-lidkopings-kommun",
@@ -3938,10 +3640,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-linkopings-kommun",
@@ -3977,10 +3676,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-linkopings-universitet",
@@ -4016,10 +3712,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-ljusdals-kommun",
@@ -4054,10 +3747,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Ljusdals kommun; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Ljusdals kommun; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Ljusdals kommun; no testing authorization stated."
   },
   {
     "id": "se-lulea-kommun",
@@ -4092,10 +3782,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-lund-university",
@@ -4131,10 +3818,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; security.txt contacts abuse@lu.se / security@lu.se (expires 31 Dec 2027)",
-      "id": "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)"
-    }
+    "notes": "no recognition promised; passive-findings channel; security.txt contacts abuse@lu.se / security@lu.se (expires 31 Dec 2027)"
   },
   {
     "id": "se-malardalens-universitet",
@@ -4170,10 +3854,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-malarenergi",
@@ -4209,10 +3890,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-malmo-opera",
@@ -4248,10 +3926,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Malmö Opera; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Malmö Opera; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Malmö Opera; no testing authorization stated."
   },
   {
     "id": "se-malmo-stad",
@@ -4286,10 +3961,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-malmo-universitet",
@@ -4325,10 +3997,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-marginalen",
@@ -4364,10 +4033,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-mediemyndigheten",
@@ -4403,10 +4069,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Mediemyndigheten; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Mediemyndigheten; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Mediemyndigheten; no testing authorization stated."
   },
   {
     "id": "se-migrationsverket",
@@ -4442,10 +4105,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-miljopartiet-de-grona",
@@ -4481,10 +4141,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-min-stora-dag",
@@ -4518,10 +4175,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.",
-      "id": "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
-    }
+    "notes": "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service."
   },
   {
     "id": "se-mittuniversitetet",
@@ -4556,10 +4210,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Mittuniversitetet; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Mittuniversitetet; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Mittuniversitetet; no testing authorization stated."
   },
   {
     "id": "se-modular-finance",
@@ -4596,10 +4247,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Modular Finance; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Modular Finance; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Modular Finance; no testing authorization stated."
   },
   {
     "id": "se-mucf",
@@ -4634,10 +4282,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for MUCF; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk MUCF; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for MUCF; no testing authorization stated."
   },
   {
     "id": "se-myndigheten-for-civilt-forsvar",
@@ -4673,10 +4318,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-nacka-kommun",
@@ -4711,10 +4353,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-nassjo-kommun",
@@ -4750,10 +4389,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-natur-och-kultur",
@@ -4789,10 +4425,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-ncsc",
@@ -4828,10 +4461,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-nibe-group",
@@ -4870,10 +4500,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active product security disclosure program for NIBE Group with explicit safe harbor and no monetary rewards; report via the portal or PSIRT email.",
-      "id": "Program disclosure keamanan produk aktif untuk NIBE Group dengan safe harbor eksplisit dan tanpa reward uang; laporkan melalui portal atau email PSIRT."
-    }
+    "notes": "Active product security disclosure program for NIBE Group with explicit safe harbor and no monetary rewards; report via the portal or PSIRT email."
   },
   {
     "id": "se-nilsongroup",
@@ -4910,10 +4537,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for NilsonGroup; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk NilsonGroup; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for NilsonGroup; no testing authorization stated."
   },
   {
     "id": "se-nordiska-museet",
@@ -4948,10 +4572,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-nordnet",
@@ -4988,10 +4609,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Check the official policy for current scope and rules.",
-      "id": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Check the official policy for current scope and rules."
   },
   {
     "id": "se-orebro-universitet",
@@ -5027,10 +4645,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-ornskoldsviks-kommun",
@@ -5066,10 +4681,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-partille-kommun",
@@ -5104,10 +4716,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-pensionsmyndigheten",
@@ -5142,10 +4751,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Pensionsmyndigheten; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Pensionsmyndigheten; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Pensionsmyndigheten; no testing authorization stated."
   },
   {
     "id": "se-plikt-och-provningsverket",
@@ -5181,10 +4787,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-polisen",
@@ -5220,10 +4823,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-psykologforbundet",
@@ -5258,10 +4858,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-pts",
@@ -5296,10 +4893,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Post- och telestyrelsen; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Post- och telestyrelsen; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Post- och telestyrelsen; no testing authorization stated."
   },
   {
     "id": "se-quicknet-ab",
@@ -5335,10 +4929,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-qx",
@@ -5374,10 +4965,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for QX; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk QX; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for QX; no testing authorization stated."
   },
   {
     "id": "se-rattsmedicinalverket",
@@ -5413,10 +5001,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-regeringskansliet",
@@ -5454,10 +5039,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-region-gavleborg",
@@ -5493,10 +5075,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-region-jamtland-harjedalen",
@@ -5532,10 +5111,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-region-kalmar-lan",
@@ -5571,10 +5147,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-region-kronoberg",
@@ -5611,10 +5184,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-region-ostergotland",
@@ -5650,10 +5220,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-region-sormland",
@@ -5689,10 +5256,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-region-stockholm",
@@ -5728,10 +5292,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-region-uppsala",
@@ -5767,10 +5328,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-region-vasterbotten",
@@ -5806,10 +5364,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The Contact line in security.txt is written without a mailto: prefix. The file is PGP-signed.",
-      "id": "Baris Contact di security.txt ditulis tanpa awalan mailto:. Berkas ini ditandatangani dengan PGP."
-    }
+    "notes": "The Contact line in security.txt is written without a mailto: prefix. The file is PGP-signed."
   },
   {
     "id": "se-region-vasternorrland",
@@ -5845,10 +5400,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Region Västernorrland; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Region Västernorrland; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Region Västernorrland; no testing authorization stated."
   },
   {
     "id": "se-riddermark-bil",
@@ -5883,10 +5435,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-riksgalden",
@@ -5922,10 +5471,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Riksgälden; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Riksgälden; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Riksgälden; no testing authorization stated."
   },
   {
     "id": "se-sambla-group",
@@ -5962,10 +5508,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active Sambla Group vulnerability disclosure guideline covering group subsidiaries including Advisa, with authorized testing rules and reporting by email.",
-      "id": "Pedoman pengungkapan kerentanan Sambla Group yang aktif, mencakup anak perusahaan grup termasuk Advisa, dengan aturan pengujian yang diizinkan dan pelaporan melalui email."
-    }
+    "notes": "Active Sambla Group vulnerability disclosure guideline covering group subsidiaries including Advisa, with authorized testing rules and reporting by email."
   },
   {
     "id": "se-sbab",
@@ -5999,10 +5542,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "se-scilifelab",
@@ -6038,10 +5578,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-sfv",
@@ -6077,10 +5614,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-showtic",
@@ -6116,10 +5650,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Showtic; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Showtic; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Showtic; no testing authorization stated."
   },
   {
     "id": "se-sida",
@@ -6155,10 +5686,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-skandia",
@@ -6193,10 +5721,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active responsible disclosure program for Skandia domains, encouraging security community reports by email within stated rules of engagement.",
-      "id": "Program responsible disclosure aktif untuk domain Skandia, mengundang laporan komunitas keamanan melalui email dalam aturan keterlibatan yang dinyatakan."
-    }
+    "notes": "Active responsible disclosure program for Skandia domains, encouraging security community reports by email within stated rules of engagement."
   },
   {
     "id": "se-skara-kommun",
@@ -6232,10 +5757,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Skara kommun; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Skara kommun; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Skara kommun; no testing authorization stated."
   },
   {
     "id": "se-skatteverket",
@@ -6271,10 +5793,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-skovde-kommun",
@@ -6310,10 +5829,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-slu",
@@ -6349,10 +5865,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for SLU; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk SLU; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for SLU; no testing authorization stated."
   },
   {
     "id": "se-soderkopings-kommun",
@@ -6388,10 +5901,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-sodersjukhuset",
@@ -6428,10 +5938,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-sodertalje-kommun",
@@ -6466,10 +5973,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-sotenas-kommun",
@@ -6504,10 +6008,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-spares-nordic",
@@ -6545,10 +6046,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active vulnerability disclosure policy inviting good-faith research within scope; report via the published channel.",
-      "id": "Kebijakan pengungkapan kerentanan aktif yang mengundang riset beritikad baik dalam cakupan; laporkan melalui saluran yang diterbitkan."
-    }
+    "notes": "Active vulnerability disclosure policy inviting good-faith research within scope; report via the published channel."
   },
   {
     "id": "se-spelinspektionen",
@@ -6585,10 +6083,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Spelinspektionen; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Spelinspektionen; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Spelinspektionen; no testing authorization stated."
   },
   {
     "id": "se-srat",
@@ -6623,10 +6118,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-statistikmyndigheten-scb",
@@ -6661,10 +6153,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-stim",
@@ -6700,10 +6189,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-stockholm-business-region",
@@ -6741,10 +6227,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-stodlinjen",
@@ -6780,10 +6263,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-strawberry",
@@ -6822,10 +6302,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-sunne-kommun",
@@ -6861,10 +6338,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-suntarbetsliv",
@@ -6900,10 +6374,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Suntarbetsliv; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Suntarbetsliv; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Suntarbetsliv; no testing authorization stated."
   },
   {
     "id": "se-svenljunga-kommun",
@@ -6940,10 +6411,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-svensk-exportkredit-sek",
@@ -6979,10 +6447,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active vulnerability disclosure policy inviting good-faith research within scope; report via the published channel.",
-      "id": "Kebijakan pengungkapan kerentanan aktif yang mengundang riset beritikad baik dalam cakupan; laporkan melalui saluran yang diterbitkan."
-    }
+    "notes": "Active vulnerability disclosure policy inviting good-faith research within scope; report via the published channel."
   },
   {
     "id": "se-svenska-fotbollforbundet",
@@ -7018,10 +6483,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-svenska-golfforbundet",
@@ -7056,10 +6518,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Svenska Golfförbundet; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Svenska Golfförbundet; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Svenska Golfförbundet; no testing authorization stated."
   },
   {
     "id": "se-svenska-jagareforbundet",
@@ -7095,10 +6554,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Svenska Jägareförbundet; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Svenska Jägareförbundet; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Svenska Jägareförbundet; no testing authorization stated."
   },
   {
     "id": "se-svenska-spel",
@@ -7135,10 +6591,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-sveriges-domstolar",
@@ -7176,10 +6629,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-sveriges-lakarforbund",
@@ -7215,10 +6665,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-sveriges-riksdag",
@@ -7254,10 +6701,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-svt",
@@ -7293,10 +6737,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-systembolaget",
@@ -7332,10 +6773,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-t-by-kommun",
@@ -7370,10 +6808,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Municipal responsible-reporting page: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Rules ask researchers not to exploit more than needed to demonstrate, not to read/alter/delete data, and not to affect availability. Promise: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Contact cyberincident@taby.se; receipt confirmed within a few working days. No reward or recognition offered.",
-      "id": "Halaman pelaporan bertanggung jawab milik kotamadya: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan."
-    }
+    "notes": "Municipal responsible-reporting page: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Rules ask researchers not to exploit more than needed to demonstrate, not to read/alter/delete data, and not to affect availability. Promise: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Contact cyberincident@taby.se; receipt confirmed within a few working days. No reward or recognition offered."
   },
   {
     "id": "se-tele2",
@@ -7415,10 +6850,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-telenor-sverige",
@@ -7455,10 +6887,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active public bug bounty program via the Telenor vulnerability disclosure portal, with rewards for critical findings and a hall of fame.",
-      "id": "Program bug bounty publik aktif melalui portal disclosure kerentanan Telenor, dengan reward untuk temuan kritis dan hall of fame."
-    }
+    "notes": "Active public bug bounty program via the Telenor vulnerability disclosure portal, with rewards for critical findings and a hall of fame."
   },
   {
     "id": "se-teoricentralen",
@@ -7494,10 +6923,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-trafikanalys",
@@ -7533,10 +6959,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Trafikanalys; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Trafikanalys; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Trafikanalys; no testing authorization stated."
   },
   {
     "id": "se-trafikverket",
@@ -7571,10 +6994,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-transportforetagen",
@@ -7610,10 +7030,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Transportföretagen; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Transportföretagen; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Transportföretagen; no testing authorization stated."
   },
   {
     "id": "se-transportstyrelsen",
@@ -7649,10 +7066,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-trollhattans-stad",
@@ -7688,10 +7102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "",
-      "id": ""
-    }
+    "notes": ""
   },
   {
     "id": "se-trustly",
@@ -7725,10 +7136,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy with hall of fame recognition.",
-      "id": "Kebijakan pengungkapan bertanggung jawab dengan pengakuan hall of fame."
-    }
+    "notes": "Responsible disclosure policy with hall of fame recognition."
   },
   {
     "id": "se-tv4",
@@ -7769,10 +7177,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Active responsible disclosure policy inviting good-faith vulnerability research, with reporting via the contact page and security.txt.",
-      "id": "Kebijakan responsible disclosure aktif yang mengundang riset kerentanan dengan itikad baik, dengan pelaporan melalui halaman kontak dan security.txt."
-    }
+    "notes": "Active responsible disclosure policy inviting good-faith vulnerability research, with reporting via the contact page and security.txt."
   },
   {
     "id": "se-uddevalla-kommun",
@@ -7808,10 +7213,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-umea-universitet",
@@ -7847,10 +7249,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Umeå universitet; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Umeå universitet; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Umeå universitet; no testing authorization stated."
   },
   {
     "id": "se-universitets-och-hogskoleradet",
@@ -7887,10 +7286,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "category": "university",
@@ -7912,10 +7308,7 @@
       "EN"
     ],
     "name": "UU-CSIRT (Uppsala University)",
-    "notes": {
-      "en": "Report intrusions, intrusion attempts, network abuse and other cyber incidents in university infrastructure to security@uu.se; an RFC 2350 profile for UU-CSIRT is linked. The uu.se security.txt is a SiteVision CMS default pointing to soc@sitevision.se, not the University, so it is not used here.",
-      "id": "Laporkan intrusi, upaya intrusi, penyalahgunaan jaringan, dan insiden siber lain di infrastruktur universitas ke security@uu.se; tersedia tautan profil RFC 2350 UU-CSIRT. security.txt di uu.se adalah bawaan CMS SiteVision yang menunjuk ke soc@sitevision.se, bukan universitas, sehingga tidak dipakai di sini."
-    },
+    "notes": "Report intrusions, intrusion attempts, network abuse and other cyber incidents in university infrastructure to security@uu.se; an RFC 2350 profile for UU-CSIRT is linked. The uu.se security.txt is a SiteVision CMS default pointing to soc@sitevision.se, not the University, so it is not used here.",
     "official_url": "https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents",
     "pgp_key_url": null,
     "policy_url": null,
@@ -7965,10 +7358,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-valmyndigheten",
@@ -8004,10 +7394,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-vara-kommun",
@@ -8044,10 +7431,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-vardforbundet",
@@ -8083,10 +7467,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-vasterviks-kommun",
@@ -8122,10 +7503,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-vasttrafik",
@@ -8161,10 +7539,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-vattenfall",
@@ -8199,10 +7574,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form",
-      "id": "apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter"
-    }
+    "notes": "discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form"
   },
   {
     "id": "se-visit-linkoping",
@@ -8238,10 +7610,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-visita",
@@ -8277,10 +7646,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Visita; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Visita; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Visita; no testing authorization stated."
   },
   {
     "id": "se-webbagenten",
@@ -8316,10 +7682,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-xenit-ab",
@@ -8354,10 +7717,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
     "id": "se-yrkeshogskolan",
@@ -8393,9 +7753,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   }
 ]

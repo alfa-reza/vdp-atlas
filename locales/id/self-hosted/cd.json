@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CD"
+  },
+  "entries": {
+    "cd-cd-cert": {
+      "notes": "tanpa pengakuan yang dijanjikan; tanpa kontak laporan/alert yang terlihat di homepage; kanal temuan pasif"
+    },
+    "cd-cnc-cyberalerte": {
+      "notes": "Platform pelaporan kejahatan siber resmi Conseil National de Cyberdéfense, layanan khusus Kepresidenan RDK yang dibentuk oleh Ordonnance-Loi n°23/170 tahun 2023. Laporan dapat dikirim anonim atau dengan identitas dan memperoleh nomor pelacakan. Portal pendamping Alerte VIP ditujukan bagi tokoh publik. Tidak ada ketentuan divulgasi kerentanan, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "cd-minist-re-de-l-int-rieur-security-txt": {
+      "notes": "tanpa pengakuan yang dijanjikan; kontak lokal info@interieur.gouv.cd, tanpa kebijakan; kanal temuan pasif"
+    },
+    "cd-yaboo-cd": {
+      "notes": "Portal berita, lowongan, dan tender Kongo (RDK) yang dioperasikan SENTECH RDC di Kinshasa. Halaman keamanan dan security.txt sesuai RFC 9116 mencantumkan securite@yaboo.cd dan nomor telepon untuk laporan kerentanan, dengan janji konfirmasi dalam 72 jam. Tidak ada pernyataan safe harbor, pengakuan, atau imbalan yang dipublikasikan."
+    }
+  },
+  "_hashes": {
+    "cd-cd-cert": {
+      "notes": "2633d7f2"
+    },
+    "cd-cnc-cyberalerte": {
+      "notes": "ab7c324c"
+    },
+    "cd-minist-re-de-l-int-rieur-security-txt": {
+      "notes": "43371409"
+    },
+    "cd-yaboo-cd": {
+      "notes": "58f6f92d"
+    }
+  }
+}

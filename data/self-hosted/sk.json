@@ -35,10 +35,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak healthcare provider publishing a security.txt contact only; the file expired on 2023-12-31. No testing authorization is stated.",
-      "id": "Penyedia layanan kesehatan Slovakia yang hanya menerbitkan kontak security.txt; berkasnya kedaluwarsa pada 2023-12-31. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovak healthcare provider publishing a security.txt contact only; the file expired on 2023-12-31. No testing authorization is stated."
   },
   {
     "id": "sk-amaterky",
@@ -74,10 +71,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak online classifieds site publishing a security.txt contact only. No testing authorization is stated.",
-      "id": "Situs iklan baris daring Slovakia yang hanya menerbitkan kontak security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovak online classifieds site publishing a security.txt contact only. No testing authorization is stated."
   },
   {
     "id": "sk-asbis-sk",
@@ -114,10 +108,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak IT distributor publishing a security.txt contact with a PGP key only. No testing authorization is stated.",
-      "id": "Distributor TI Slovakia yang hanya menerbitkan kontak security.txt dengan kunci PGP. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovak IT distributor publishing a security.txt contact with a PGP key only. No testing authorization is stated."
   },
   {
     "id": "sk-bart",
@@ -154,10 +145,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak digital product studio publishing a problem report form and an abuse contact in security.txt. No testing authorization is stated.",
-      "id": "Studio produk digital Slovakia yang menerbitkan formulir laporan masalah dan kontak abuse di security.txt. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovak digital product studio publishing a problem report form and an abuse contact in security.txt. No testing authorization is stated."
   },
   {
     "id": "sk-bezkecov",
@@ -194,10 +182,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact page published in security.txt for reporting issues to Bezkecov.sk; no invitation or permission for security testing is stated.",
-      "id": "Halaman kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Bezkecov.sk; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact page published in security.txt for reporting issues to Bezkecov.sk; no invitation or permission for security testing is stated."
   },
   {
     "id": "sk-biznisweb",
@@ -236,10 +221,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak e-shop platform publishing a security.txt contact at floxcloud.net only. No testing authorization is stated.",
-      "id": "Platform e-shop Slovakia yang hanya menerbitkan kontak security.txt di floxcloud.net. Tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovak e-shop platform publishing a security.txt contact at floxcloud.net only. No testing authorization is stated."
   },
   {
     "id": "sk-cottoncloud",
@@ -275,10 +257,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "CottonCloud publishes a security.txt responsible disclosure contact at ahoj@cottoncloud.sk; no testing authorization is stated.",
-      "id": "CottonCloud menerbitkan kontak responsible disclosure security.txt di ahoj@cottoncloud.sk; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "CottonCloud publishes a security.txt responsible disclosure contact at ahoj@cottoncloud.sk; no testing authorization is stated."
   },
   {
     "id": "sk-csirt-sk",
@@ -313,15 +292,11 @@
     ],
     "restriction": {
       "type": "other",
-      "en": "Reporting is intended for public administration IT systems (ITVS) and CSIRT.SK services.",
-      "id": "Pelaporan ditujukan untuk sistem TI administrasi publik (ITVS) dan layanan CSIRT.SK."
+      "description": "Reporting is intended for public administration IT systems (ITVS) and CSIRT.SK services."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Governmental CSIRT for the Slovak public administration. Vulnerabilities are reported by email to incident@csirt.sk with the subject 'Nahlásenie zraniteľnosti v systéme ITVS' under Act 95/2019 (Section 23a). PGP encryption is supported.",
-      "id": "CSIRT pemerintah untuk administrasi publik Slovakia. Kerentanan dilaporkan lewat email ke incident@csirt.sk dengan subjek 'Nahlásenie zraniteľnosti v systéme ITVS' berdasarkan UU 95/2019 (Pasal 23a). Enkripsi PGP didukung."
-    },
+    "notes": "Governmental CSIRT for the Slovak public administration. Vulnerabilities are reported by email to incident@csirt.sk with the subject 'Nahlásenie zraniteľnosti v systéme ITVS' under Act 95/2019 (Section 23a). PGP encryption is supported.",
     "program_type": "passive"
   },
   {
@@ -359,10 +334,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "sk-euro-financie",
@@ -397,10 +369,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
     "id": "sk-fest-anca",
@@ -436,10 +405,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "The Fest Anca festival site publishes a security.txt reporting contact at its developer Studio TEM (security@studiotem.com); no testing authorization is stated.",
-      "id": "Situs festival Fest Anca menerbitkan kontak pelaporan security.txt di pengembangnya Studio TEM (security@studiotem.com); tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "The Fest Anca festival site publishes a security.txt reporting contact at its developer Studio TEM (security@studiotem.com); no testing authorization is stated."
   },
   {
     "id": "sk-martinus",
@@ -477,10 +443,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak operator Martinus; Czech storefront domain included. Reporting contact only via security.txt; no testing authorization is stated.",
-      "id": "Operator Slovakia Martinus; domain toko Ceko ikut tercakup. Hanya kontak pelaporan melalui security.txt; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovak operator Martinus; Czech storefront domain included. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
     "id": "sk-okay",
@@ -516,10 +479,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak cashback service operated by vratko s.r.o.; its security.txt lists ahoj@okay.sk for security reports. This is a reporting channel only and no testing authorization is stated.",
-      "id": "Layanan cashback Slovakia yang dioperasikan vratko s.r.o.; security.txt-nya mencantumkan ahoj@okay.sk untuk laporan keamanan. Ini hanya saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovak cashback service operated by vratko s.r.o.; its security.txt lists ahoj@okay.sk for security reports. This is a reporting channel only and no testing authorization is stated."
   },
   {
     "id": "sk-portalvs",
@@ -557,10 +517,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "sk-postova-banka",
@@ -596,10 +553,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak bank; its security.txt lists security@pabk.sk and a PGP key for security reports. This is a reporting channel only and no testing authorization is stated.",
-      "id": "Bank Slovakia; security.txt-nya mencantumkan security@pabk.sk dan kunci PGP untuk laporan keamanan. Ini hanya saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovak bank; its security.txt lists security@pabk.sk and a PGP key for security reports. This is a reporting channel only and no testing authorization is stated."
   },
   {
     "id": "sk-sk-cert",
@@ -635,10 +589,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "SK-CERT sits under the National Security Authority and publishes a Responsible Vulnerability Disclosure Guideline plus an incident reporting form.",
-      "id": "SK-CERT berada di bawah Otoritas Keamanan Nasional dan menerbitkan Panduan Pengungkapan Kerentanan yang Bertanggung Jawab serta formulir pelaporan insiden."
-    }
+    "notes": "SK-CERT sits under the National Security Authority and publishes a Responsible Vulnerability Disclosure Guideline plus an incident reporting form."
   },
   {
     "id": "sk-slovak-telekom-bug-bounty",
@@ -664,24 +615,17 @@
       "hall_of_fame"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Program rules list rewards of up to 1 500 € for SQL Injection (exploitable) and Remote Code Execution, up to 750 € for CSRF (authenticated) and up to 300 € for LFI/RFI, capped at 4 000 € per participant over the whole program.",
-      "id": "Aturan program mencantumkan hadiah hingga 1 500 € untuk SQL Injection (exploitable) dan Remote Code Execution, hingga 750 € untuk CSRF (authenticated), dan hingga 300 € untuk LFI/RFI, dengan batas 4 000 € per peserta selama program berlangsung."
-    },
+    "reward_details": "Program rules list rewards of up to 1 500 € for SQL Injection (exploitable) and Remote Code Execution, up to 750 € for CSRF (authenticated) and up to 300 € for LFI/RFI, capped at 4 000 € per participant over the whole program.",
     "languages": [
       "SK"
     ],
     "restriction": {
       "type": "other",
-      "en": "Open to anyone aged 18 or older except current or former employees of Deutsche Telekom group companies and their relatives; scope is the www.telekom.sk portal.",
-      "id": "Terbuka untuk siapa saja berusia 18 tahun ke atas kecuali karyawan Deutsche Telekom Group saat ini atau mantan karyawan dan kerabat mereka; cakupan adalah portal www.telekom.sk."
+      "description": "Open to anyone aged 18 or older except current or former employees of Deutsche Telekom group companies and their relatives; scope is the www.telekom.sk portal."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Self-hosted public bug bounty run by Slovak Telekom for the www.telekom.sk portal. Reports go by email to bugbounty@telekom.sk with a PoC; successful researchers are listed in the program's Hall of Fame. The published rules contain no formal legal safe-harbor clause.",
-      "id": "Program bug bounty publik milik Slovak Telekom untuk portal www.telekom.sk. Laporan dikirim lewat email ke bugbounty@telekom.sk dengan PoC; peneliti yang berhasil dicantumkan di Hall of Fame program. Aturan yang dipublikasikan tidak memuat klausul safe harbor hukum yang formal."
-    },
+    "notes": "Self-hosted public bug bounty run by Slovak Telekom for the www.telekom.sk portal. Reports go by email to bugbounty@telekom.sk with a PoC; successful researchers are listed in the program's Hall of Fame. The published rules contain no formal legal safe-harbor clause.",
     "program_type": "active"
   },
   {
@@ -719,10 +663,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Slovak bank; its security.txt lists the general contact info@slsp.sk, although the file expired on 2024-01-31. This is a reporting channel only and no testing authorization is stated.",
-      "id": "Bank Slovakia; security.txt-nya mencantumkan kontak umum info@slsp.sk, meskipun file tersebut kedaluwarsa pada 2024-01-31. Ini hanya saluran pelaporan dan tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Slovak bank; its security.txt lists the general contact info@slsp.sk, although the file expired on 2024-01-31. This is a reporting channel only and no testing authorization is stated."
   },
   {
     "id": "sk-worki",
@@ -759,10 +700,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt (expired 2024-10-16) for reporting issues to Worki.sk; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt (kedaluwarsa 2024-10-16) untuk melaporkan masalah ke Worki.sk; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in security.txt (expired 2024-10-16) for reporting issues to Worki.sk; no invitation or permission for security testing is stated."
   },
   {
     "id": "sk-zsdis",
@@ -799,9 +737,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in a signed security.txt for reporting issues to Západoslovenská distribučná; no invitation or permission for security testing is stated.",
-      "id": "Kontak keamanan diterbitkan di security.txt bertanda tangan untuk melaporkan masalah ke Západoslovenská distribučná; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
-    }
+    "notes": "Security contact published in a signed security.txt for reporting issues to Západoslovenská distribučná; no invitation or permission for security testing is stated."
   }
 ]

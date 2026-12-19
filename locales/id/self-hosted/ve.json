@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "VE"
+  },
+  "entries": {
+    "ve-cnc": {
+      "notes": "Komisi kasino nasional Venezuela. security.txt RFC 9116-nya mencantumkan security@cnc.gob.ve, tetapi kolom Policy, Encryption, dan Acknowledgements semuanya mengarah ke halaman utama, yang tidak memuat kebijakan pengungkapan atau pernyataan safe harbor. Venezuela ditangani sebagai negara pasif saja."
+    },
+    "ve-vencert": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; kontak publik basi; verifikasi live sebelum kontak apa pun, jangan uji aktif"
+    }
+  },
+  "_hashes": {
+    "ve-cnc": {
+      "notes": "eaa46da4"
+    },
+    "ve-vencert": {
+      "notes": "8a8cf1ab"
+    }
+  }
+}

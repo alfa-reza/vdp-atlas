@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Computer security incident response team of the Tunis Stock Exchange (BVMT). It publishes incident coordination contacts, a PGP key and an RFC 2350 description; the displayed email is cert@bvmt.com.tn, with cert@bourse.tn as alias. No safe harbor or reward terms are published.",
-      "id": "Tim tanggap insiden keamanan komputer Bursa Efek Tunis (BVMT). Tim ini mempublikasikan kontak koordinasi insiden, kunci PGP, dan deskripsi RFC 2350; email yang ditampilkan adalah cert@bvmt.com.tn dengan alias cert@bourse.tn. Tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan."
-    },
+    "notes": "Computer security incident response team of the Tunis Stock Exchange (BVMT). It publishes incident coordination contacts, a PGP key and an RFC 2350 description; the displayed email is cert@bvmt.com.tn, with cert@bourse.tn as alias. No safe harbor or reward terms are published.",
     "program_type": "passive"
   },
   {
@@ -70,10 +67,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; passive-findings channel; contact form only, no direct security email found; URL-shortener surface (open-redirect abuse, link IDOR, preview SSRF)",
-      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; hanya form kontak, email keamanan langsung tidak ditemukan; permukaan pemendek URL (open-redirect abuse, IDOR link, SSRF preview)"
-    }
+    "notes": "no recognition promised; passive-findings channel; contact form only, no direct security email found; URL-shortener surface (open-redirect abuse, link IDOR, preview SSRF)"
   },
   {
     "id": "tn-idaraty-vulnerability-disclosure-program",
@@ -108,10 +102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Tunisian e-government services operator. No automated scanning/testing; no physical tests, social engineering, phishing, DoS or resource exhaustion. Acknowledges reports within 2 business days and keeps reporters informed. No geographic restriction stated.",
-      "id": "Tunisian e-government services operator. No automated scanning/testing; no physical tests, social engineering, phishing, DoS or resource exhaustion. Acknowledges reports within 2 business days and keeps reporters informed. No geographic restriction stated."
-    }
+    "notes": "Tunisian e-government services operator. No automated scanning/testing; no physical tests, social engineering, phishing, DoS or resource exhaustion. Acknowledges reports within 2 business days and keeps reporters informed. No geographic restriction stated."
   },
   {
     "id": "tn-iid-international-information-developments",
@@ -144,10 +135,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Tunisian technology subsidiary of Euro-Information (Crédit Mutuel group). It publishes a vulnerability disclosure policy with a dedicated declaration form handled by the CERT CM-EI. The policy states that no remuneration is provided and that vulnerabilities will not be published.",
-      "id": "Anak perusahaan teknologi asal Tunisia dari Euro-Information (grup Crédit Mutuel). Perusahaan ini menerbitkan kebijakan pengungkapan kerentanan dengan formulir deklarasi khusus yang ditangani oleh CERT CM-EI. Kebijakan menyebutkan tidak ada imbalan dan kerentanan tidak akan dipublikasikan."
-    },
+    "notes": "Tunisian technology subsidiary of Euro-Information (Crédit Mutuel group). It publishes a vulnerability disclosure policy with a dedicated declaration form handled by the CERT CM-EI. The policy states that no remuneration is provided and that vulnerabilities will not be published.",
     "program_type": "passive"
   },
   {
@@ -184,10 +172,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Tunisian AI and software company. Its responsible disclosure page and RFC 9116 security.txt ask for reports by email to contact@itberg.tn with [Securite] in the subject, and commit to acknowledging within 3 business days, a first assessment within 10 business days, and public thanks if the reporter wishes. No safe harbor statement or payment is published.",
-      "id": "Perusahaan AI dan perangkat lunak Tunisia. Halaman pengungkapan bertanggung jawab dan security.txt sesuai RFC 9116 meminta laporan lewat email ke contact@itberg.tn dengan kata [Securite] pada subjek, dan berjanji mengonfirmasi dalam 3 hari kerja, penilaian awal dalam 10 hari kerja, serta ucapan terima kasih publik jika pelapor menginginkannya. Tidak ada pernyataan safe harbor atau pembayaran yang dipublikasikan."
-    },
+    "notes": "Tunisian AI and software company. Its responsible disclosure page and RFC 9116 security.txt ask for reports by email to contact@itberg.tn with [Securite] in the subject, and commit to acknowledging within 3 business days, a first assessment within 10 business days, and public thanks if the reporter wishes. No safe harbor statement or payment is published.",
     "program_type": "active"
   },
   {
@@ -223,10 +208,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Recognition unverified; ack 72h per index snippets; policy page is JS-rendered; verify live before any testing.",
-      "id": "Pengakuan belum terverifikasi; konfirmasi 72 jam per cuplikan indeks; halaman kebijakan dirender JS; verifikasi langsung sebelum pengujian apa pun."
-    }
+    "notes": "Recognition unverified; ack 72h per index snippets; policy page is JS-rendered; verify live before any testing."
   },
   {
     "id": "tn-keystone-csirt-tn",
@@ -259,10 +241,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Private Tunisian cybersecurity company, listed by AfricaCERT as CSIRT.TN (Private). Its official site offers a public incident report form for triage and containment. No vulnerability disclosure policy, safe harbor statement or reward is published.",
-      "id": "Perusahaan keamanan siber swasta Tunisia, terdaftar di AfricaCERT sebagai CSIRT.TN (Private). Situs resminya menyediakan formulir pelaporan insiden publik untuk triase dan penanganan awal. Tidak ada kebijakan divulgasi kerentanan, pernyataan safe harbor, atau imbalan yang dipublikasikan."
-    },
+    "notes": "Private Tunisian cybersecurity company, listed by AfricaCERT as CSIRT.TN (Private). Its official site offers a public incident report form for triage and containment. No vulnerability disclosure policy, safe harbor statement or reward is published.",
     "program_type": "passive"
   },
   {
@@ -297,10 +276,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public credit with permission after fix; ack 48h; very small/new org (Vercel + Gmail); limited public credit weight",
-      "id": "kredit publik dengan izin setelah perbaikan; ack 48 jam; organisasi sangat kecil/baru (Vercel + Gmail); nilai kredit publik terbatas"
-    }
+    "notes": "public credit with permission after fix; ack 48h; very small/new org (Vercel + Gmail); limited public credit weight"
   },
   {
     "id": "tn-ooredoo-tunisia-security-report",
@@ -335,10 +311,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Telecommunications provider security report channel; vulnerability disclosure contact; operational security handling.",
-      "id": "Kanal laporan keamanan penyedia telekomunikasi; kontak pengungkapan kerentanan; penanganan keamanan operasional."
-    }
+    "notes": "Telecommunications provider security report channel; vulnerability disclosure contact; operational security handling."
   },
   {
     "id": "tn-saraf-tn",
@@ -372,10 +345,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Tunisian digital services platform contact; security reporting channel; operational vulnerability handling.",
-      "id": "Kontak platform layanan digital Tunisia; kanal pelaporan keamanan; penanganan kerentanan operasional."
-    }
+    "notes": "Tunisian digital services platform contact; security reporting channel; operational vulnerability handling."
   },
   {
     "id": "tn-tuncert-ancs",
@@ -409,10 +379,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No recognition promised; incident@ancs.tn / assistance@ancs.tn; passive findings only; passive-findings channel.",
-      "id": "Tanpa pengakuan yang dijanjikan; incident@ancs.tn / assistance@ancs.tn; temuan pasif saja; kanal temuan pasif."
-    }
+    "notes": "No recognition promised; incident@ancs.tn / assistance@ancs.tn; passive findings only; passive-findings channel."
   },
   {
     "id": "tn-tunicyberlabs-responsible-disclosure",
@@ -448,10 +415,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated.",
-      "id": "Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated."
-    }
+    "notes": "Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated."
   },
   {
     "id": "tn-tunisian-financialcert",
@@ -485,10 +449,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Sectoral CERT for the Tunisian banking and financial sector, a FIRST member. Its published PGP key names the incident address incident@financialcert.tn; the contact form is restricted to members. No safe harbor or reward statement was found.",
-      "id": "CERT sektoral untuk sektor perbankan dan keuangan Tunisia, anggota FIRST. Kunci PGP yang dipublikasikan mencantumkan alamat insiden incident@financialcert.tn; formulir kontaknya khusus anggota. Tidak ditemukan pernyataan safe harbor atau imbalan."
-    },
+    "notes": "Sectoral CERT for the Tunisian banking and financial sector, a FIRST member. Its published PGP key names the incident address incident@financialcert.tn; the contact form is restricted to members. No safe harbor or reward statement was found.",
     "program_type": "passive"
   },
   {
@@ -525,10 +486,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Université Virtuelle de Tunis publishes an RFC 9116 security.txt with a contact address for security reports. No policy page or safe harbor statement is published.",
-      "id": "Université Virtuelle de Tunis menerbitkan security.txt sesuai RFC 9116 dengan alamat kontak untuk laporan keamanan. Tidak ada halaman kebijakan atau pernyataan safe harbor yang dipublikasikan."
-    },
+    "notes": "Université Virtuelle de Tunis publishes an RFC 9116 security.txt with a contact address for security reports. No policy page or safe harbor statement is published.",
     "program_type": "passive"
   }
 ]

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "MD"
+  },
+  "entries": {
+    "md-cert-gov-md": {
+      "notes": "CERT pemerintah yang dijalankan oleh Dinas Teknologi Informasi dan Keamanan Siber (STISC). Insiden dapat dilaporkan melalui email incidents@cert.gov.md atau formulir pelaporan; tersedia enkripsi PGP dan saluran telepon darurat."
+    },
+    "md-md-cert": {
+      "notes": "CERT jaringan riset dan pendidikan Moldova (RENAM). Laporan insiden diterima melalui formulir web publik; tim menangani insiden keamanan komputer yang memengaruhi sumber daya jaringan di Moldova, terutama pengguna riset dan pendidikan."
+    },
+    "md-ncsc-md-asc": {
+      "notes": "Kontak pelaporan pusat keamanan siber nasional; kanal koordinasi kerentanan; pelaporan keamanan operasional.",
+      "restriction": "jalur peneliti terdaftar wajib registrasi, sertifikasi, dan izin resmi"
+    }
+  },
+  "_hashes": {
+    "md-cert-gov-md": {
+      "notes": "aec880de"
+    },
+    "md-md-cert": {
+      "notes": "84b9abec"
+    },
+    "md-ncsc-md-asc": {
+      "notes": "1ebe4df0",
+      "restriction": "47b205a4"
+    }
+  }
+}

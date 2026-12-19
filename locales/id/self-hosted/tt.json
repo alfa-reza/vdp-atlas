@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "TT"
+  },
+  "entries": {
+    "tt-tt-csirt": {
+      "notes": "tanpa pengakuan dijanjikan; kanal temuan pasif; contacts@ttcsirt.gov.tt"
+    }
+  },
+  "_hashes": {
+    "tt-tt-csirt": {
+      "notes": "e3b46b31"
+    }
+  }
+}

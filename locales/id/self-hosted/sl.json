@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "SL"
+  },
+  "entries": {
+    "sl-nc3-sl-csirt": {
+      "notes": "tanpa pengakuan yang dijanjikan; verifikasi email pelaporan di halaman resmi (dua varian di pers); kanal temuan pasif"
+    },
+    "sl-wangov": {
+      "notes": "halaman acknowledgments ada, aktivitas belum terverifikasi; portal layanan pemerintah; buka halaman kebijakan langsung di browser sebelum bertindak; jangan uji aktif sebelum safe harbor dipastikan; kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "sl-nc3-sl-csirt": {
+      "notes": "ee7fa06b"
+    },
+    "sl-wangov": {
+      "notes": "3bc98663"
+    }
+  }
+}

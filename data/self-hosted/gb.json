@@ -30,15 +30,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities",
-      "id": "Pengujian keamanan atau penetrasi aktif memerlukan izin tertulis terlebih dahulu; kebijakan ini mencakup pelaporan kerentanan yang ditemukan dengan itikad baik"
+      "description": "Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public thanks on request after fix; good-faith reports under the policy \"will not seek legal action or refer you to the police\", but active/penetration testing needs prior written permission; passive findings are the safe route; ack ≤5 workdays, triage ≤10, fix target ≤90 days; security@ace-learning.org.uk; small trust (3 sites); pupil data = safeguarding; stop and report immediately",
-      "id": "ucapan terima kasih publik atas permintaan setelah perbaikan; laporan itikad baik sesuai kebijakan \"tidak akan menempuh tindakan hukum atau merujuk Anda ke polisi\", tetapi pengujian aktif/penetration testing butuh izin tertulis di muka; temuan pasif adalah jalur aman; tanda terima ≤5 hari kerja, triase ≤10, target perbaikan ≤90 hari; security@ace-learning.org.uk; trust kecil (3 situs); data pupil = safeguarding; berhenti dan lapor segera"
-    }
+    "notes": "public thanks on request after fix; good-faith reports under the policy \"will not seek legal action or refer you to the police\", but active/penetration testing needs prior written permission; passive findings are the safe route; ack ≤5 workdays, triage ≤10, fix target ≤90 days; security@ace-learning.org.uk; small trust (3 sites); pupil data = safeguarding; stop and report immediately"
   },
   {
     "id": "gb-ags-airports",
@@ -72,10 +68,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Operator of Aberdeen, Glasgow and Southampton airports; 5-working-day response, 10-day triage aim; no DoS, no TLS/header reports, no compensation demands. No participant limit stated.",
-      "id": "Operator bandara Aberdeen, Glasgow, Southampton; respons 5 hari kerja, triase 10 hari; tanpa DoS, tanpa laporan TLS/header, tanpa tuntutan kompensasi. Tidak ada batas peserta."
-    }
+    "notes": "Operator of Aberdeen, Glasgow and Southampton airports; 5-working-day response, 10-day triage aim; no DoS, no TLS/header reports, no compensation demands. No participant limit stated."
   },
   {
     "id": "gb-ans",
@@ -110,10 +103,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy published as a PDF, formerly UKFast.",
-      "id": "Kebijakan vulnerability disclosure diterbitkan sebagai PDF, sebelumnya UKFast."
-    }
+    "notes": "Vulnerability disclosure policy published as a PDF, formerly UKFast."
   },
   {
     "id": "gb-argyll-and-bute-council",
@@ -147,10 +137,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. none stated (NCSC baseline); (updated 2026-12-04, expires 2027-03-04) via BigBlueDoor; Scottish island/west-coast council; passive-findings channel",
-      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); security.txt tersegar saat pengecekan (diperbarui 2026-12-04, kedaluwarsa 2027-03-04) via BigBlueDoor; council Skotlandia kepulauan/pesisir barat; kanal temuan pasif"
-    }
+    "notes": "Open to international researchers. none stated (NCSC baseline); (updated 2026-12-04, expires 2027-03-04) via BigBlueDoor; Scottish island/west-coast council; passive-findings channel"
   },
   {
     "id": "gb-arm",
@@ -184,10 +171,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK semiconductor IP company headquartered in Cambridge with a vulnerability reporting page.",
-      "id": "Perusahaan IP semikonduktor asal Inggris yang berkantor pusat di Cambridge dengan halaman pelaporan kerentanan."
-    }
+    "notes": "UK semiconductor IP company headquartered in Cambridge with a vulnerability reporting page."
   },
   {
     "id": "gb-barnsley-hospital-nhs-foundation-trust",
@@ -221,10 +205,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. via Big Blue Door; NCSC baseline; ⚠️ health data",
-      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC; ⚠️ data kesehatan"
-    }
+    "notes": "Open to international researchers. via Big Blue Door; NCSC baseline; ⚠️ health data"
   },
   {
     "id": "gb-bbc",
@@ -258,10 +239,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK public broadcaster headquartered in London; listed in diodb as partial safe harbor (unverified).",
-      "id": "Penyiar publik Inggris yang berkantor pusat di London; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
-    }
+    "notes": "UK public broadcaster headquartered in London; listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-bournemouth-university-bu-cert",
@@ -296,10 +274,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "reclassified from passive: official BU-CERT responsible-disclosure policy with a Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). The policy reserves BU-CERT's right to accept or reject reports and its safe-harbor wording is unconfirmed; email permission first before any active testing",
-      "id": "direklasifikasi dari pasif: kebijakan responsible disclosure resmi BU-CERT beserta Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). Kebijakan mencadangkan hak BU-CERT menerima/menolak laporan dan redaksi safe harbor-nya belum terkonfirmasi; email izin dulu sebelum pengujian aktif apa pun"
-    }
+    "notes": "reclassified from passive: official BU-CERT responsible-disclosure policy with a Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). The policy reserves BU-CERT's right to accept or reject reports and its safe-harbor wording is unconfirmed; email permission first before any active testing"
   },
   {
     "id": "gb-british-gas",
@@ -333,10 +308,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK energy supplier with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Pemasok energi Inggris dengan halaman pengungkapan yang bertanggung jawab."
-    }
+    "notes": "UK energy supplier with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-british-library",
@@ -370,10 +342,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
-      "id": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
-    }
+    "notes": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise."
   },
   {
     "id": "gb-brunel-university-london",
@@ -407,10 +376,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "intranet HoF (weak public credit); response 5 workdays",
-      "id": "HoF intranet (kredit publik lemah); respons 5 hari kerja"
-    }
+    "notes": "intranet HoF (weak public credit); response 5 workdays"
   },
   {
     "id": "gb-bt-group",
@@ -446,10 +412,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "BT Group (including EE, Plusnet and Openreach) runs a responsible disclosure policy with a web reporting form and a 90-day resolution aim. No paid bounty; reporters of confirmed vulnerabilities are recognised in BT's Hall of Fame with their consent.",
-      "id": "BT Group (termasuk EE, Plusnet, dan Openreach) menjalankan kebijakan responsible disclosure dengan formulir laporan web dan target penyelesaian 90 hari. Tidak ada bounty berbayar; pelapor kerentanan terkonfirmasi diakui di Hall of Fame BT dengan persetujuan mereka."
-    },
+    "notes": "BT Group (including EE, Plusnet and Openreach) runs a responsible disclosure policy with a web reporting form and a 90-day resolution aim. No paid bounty; reporters of confirmed vulnerabilities are recognised in BT's Hall of Fame with their consent.",
     "program_type": "active"
   },
   {
@@ -484,10 +447,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. ithelpdesk@calderdale.gov.uk; NCSC baseline; SLA 5/10 days; security.txt expired 2026-08-18",
-      "id": "Terbuka untuk peneliti internasional. ithelpdesk@calderdale.gov.uk; baseline NCSC; SLA 5/10 hari; security.txt kedaluwarsa 2026-08-18"
-    }
+    "notes": "Open to international researchers. ithelpdesk@calderdale.gov.uk; NCSC baseline; SLA 5/10 days; security.txt expired 2026-08-18"
   },
   {
     "id": "gb-calproof",
@@ -521,10 +481,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security page invites vulnerability reports by email with coordinated disclosure and a bug bounty section; do not access other customer data or disrupt the service while testing. Check the official policy for current scope and reward terms.",
-      "id": "Halaman keamanan mengundang laporan kerentanan lewat email dengan pengungkapan terkoordinasi dan bagian bug bounty; jangan mengakses data pelanggan lain atau mengganggu layanan saat pengujian. Periksa kebijakan resmi untuk cakupan dan ketentuan imbalan terkini."
-    }
+    "notes": "Security page invites vulnerability reports by email with coordinated disclosure and a bug bounty section; do not access other customer data or disrupt the service while testing. Check the official policy for current scope and reward terms."
   },
   {
     "id": "gb-camden-council-vdp",
@@ -558,10 +515,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.",
-      "id": "Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
-    }
+    "notes": "Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
   },
   {
     "id": "gb-causeway-coast-and-glens-borough-council",
@@ -595,10 +549,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt contact for incidental findings only.",
-      "id": "Kontak security.txt hanya untuk temuan insidental."
-    }
+    "notes": "Security.txt contact for incidental findings only."
   },
   {
     "id": "gb-ccw-consumer-council-for-water",
@@ -632,10 +583,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no HoF promised; coordinated disclosure welcomed; response ≤5 workdays, triage ≤10; HackerOne embedded form; small web surface (consumer body, not operator)",
-      "id": "tanpa HoF terjanji; disclosure terkoordinasi disambut; respons ≤5 hari kerja, triase ≤10; formulir HackerOne tertanam; permukaan web kecil (badan konsumen, bukan operator)"
-    }
+    "notes": "no HoF promised; coordinated disclosure welcomed; response ≤5 workdays, triage ≤10; HackerOne embedded form; small web surface (consumer body, not operator)"
   },
   {
     "id": "gb-centrica",
@@ -669,10 +617,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Centrica is a UK energy and services company headquartered in Windsor; listed in diodb as partial safe harbor (unverified).",
-      "id": "Centrica adalah perusahaan energi dan layanan Inggris yang berkantor di Windsor; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
+    "notes": "Centrica is a UK energy and services company headquartered in Windsor; listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-childcare-co-uk",
@@ -706,10 +651,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK childcare marketplace with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified).",
-      "id": "Marketplace penitipan anak Inggris dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai partial safe harbor (belum terverifikasi)."
-    }
+    "notes": "UK childcare marketplace with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-christleton-parish-council",
@@ -743,10 +685,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. Small local parish council; SLA 10/10 days; confirm reporting email via clerk@christleton-pc.gov.uk",
-      "id": "Terbuka untuk peneliti internasional. Dewan paroki lokal kecil; SLA 10/10 hari; konfirmasi email laporan via clerk@christleton-pc.gov.uk"
-    }
+    "notes": "Open to international researchers. Small local parish council; SLA 10/10 days; confirm reporting email via clerk@christleton-pc.gov.uk"
   },
   {
     "id": "gb-city-of-wolverhampton-council",
@@ -780,10 +719,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
-    }
+    "notes": "Open to international researchers. via Big Blue Door; NCSC baseline"
   },
   {
     "id": "gb-city-of-york-council",
@@ -817,10 +753,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive reporting channel without active testing permission.",
-      "id": "Saluran pelaporan pasif tanpa izin pengujian aktif."
-    }
+    "notes": "Passive reporting channel without active testing permission."
   },
   {
     "id": "gb-clamxav",
@@ -854,10 +787,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "ClamXav is a UK macOS antivirus vendor publishing a vulnerability disclosure policy.",
-      "id": "ClamXav adalah vendor antivirus macOS asal Inggris yang menerbitkan kebijakan pengungkapan kerentanan."
-    }
+    "notes": "ClamXav is a UK macOS antivirus vendor publishing a vulnerability disclosure policy."
   },
   {
     "id": "gb-claromentis",
@@ -891,10 +821,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Claromentis is a UK-based intranet and workplace software vendor that publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Claromentis adalah vendor perangkat lunak intranet asal Inggris yang memiliki kebijakan pengungkapan bertanggung jawab."
-    }
+    "notes": "Claromentis is a UK-based intranet and workplace software vendor that publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-co-op-group",
@@ -928,10 +855,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy states the Co-op does not operate a bug bounty or reward programme and is unable to offer recognition or rewards; reports go to vulnerability.disclosure@coop.co.uk (also in security.txt).",
-      "id": "Kebijakan menyatakan Co-op tidak menjalankan bug bounty atau program reward dan tidak dapat memberi pengakuan atau hadiah; laporan dikirim ke vulnerability.disclosure@coop.co.uk (juga ada di security.txt)."
-    },
+    "notes": "Policy states the Co-op does not operate a bug bounty or reward programme and is unable to offer recognition or rewards; reports go to vulnerability.disclosure@coop.co.uk (also in security.txt).",
     "program_type": "passive"
   },
   {
@@ -966,10 +890,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK cooperative bank with a responsible security disclosure page.",
-      "id": "Bank koperasi Inggris dengan halaman pengungkapan keamanan yang bertanggung jawab."
-    }
+    "notes": "UK cooperative bank with a responsible security disclosure page."
   },
   {
     "id": "gb-coggle",
@@ -997,24 +918,17 @@
       "unknown"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "Coggle states it cannot offer payment for reports.",
-      "id": "Coggle menyatakan tidak dapat menawarkan pembayaran untuk laporan."
-    },
+    "reward_details": "Coggle states it cannot offer payment for reports.",
     "languages": [
       "EN"
     ],
     "restriction": {
       "type": "other",
-      "en": "Security scanning is stated for Coggle customers and must be non-disruptive.",
-      "id": "Pemindaian keamanan dinyatakan untuk pelanggan Coggle dan harus tidak mengganggu."
+      "description": "Security scanning is stated for Coggle customers and must be non-disruptive."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Coggle security policy invites issue reports with full reproduction details to security@coggle.it and states customers may run their own non-disruptive security scanning against coggle.it. No safe harbor is stated.",
-      "id": "Kebijakan keamanan Coggle mengundang laporan masalah dengan detail reproduksi lengkap ke security@coggle.it dan menyatakan pelanggan dapat menjalankan pemindaian keamanan sendiri yang tidak mengganggu terhadap coggle.it. Safe harbor tidak dinyatakan."
-    }
+    "notes": "Coggle security policy invites issue reports with full reproduction details to security@coggle.it and states customers may run their own non-disruptive security scanning against coggle.it. No safe harbor is stated."
   },
   {
     "id": "gb-complify",
@@ -1042,10 +956,7 @@
       "thanks"
     ],
     "reward": "token",
-    "reward_details": {
-      "en": "No paid bug bounty; public acknowledgement and possibly a token of thanks at Complify discretion",
-      "id": "Tidak ada bug bounty berbayar; acknowledgment publik dan mungkin tanda terima kasih atas kebijakan Complify"
-    },
+    "reward_details": "No paid bug bounty; public acknowledgement and possibly a token of thanks at Complify discretion",
     "languages": [
       "EN",
       "TR"
@@ -1053,10 +964,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reports in English or Turkish; automated scanning outside the rules is not permitted.",
-      "id": "Laporan dalam Bahasa Inggris atau Turki; scanning otomatis di luar aturan tidak diizinkan."
-    }
+    "notes": "Reports in English or Turkish; automated scanning outside the rules is not permitted."
   },
   {
     "id": "gb-contensis",
@@ -1090,10 +998,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Contensis is a UK content management system provider with a dedicated security page.",
-      "id": "Contensis adalah penyedia sistem manajemen konten asal Inggris dengan halaman keamanan khusus."
-    }
+    "notes": "Contensis is a UK content management system provider with a dedicated security page."
   },
   {
     "id": "gb-coventry-city-council",
@@ -1127,10 +1032,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "welcomes non-exploitative findings (security headers, weak TLS); very beginner-friendly",
-      "id": "menyambut temuan non-eksploitatif (header keamanan, TLS lemah); paling ramah pemula"
-    }
+    "notes": "welcomes non-exploitative findings (security headers, weak TLS); very beginner-friendly"
   },
   {
     "id": "gb-cryptograb",
@@ -1166,10 +1068,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Reporting contact only; no testing authorization is stated.",
-      "id": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "gb-darktrace",
@@ -1203,10 +1102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Cambridge-based Darktrace promises full credit in release notes and no legal action for in-scope reports (Darktrace appliances and sensors are the listed scope); initial contact by email, secure methods can follow. Policy body is a linked PDF.",
-      "id": "Darktrace yang berbasis di Cambridge menjanjikan kredit penuh di release notes dan tidak akan menuntut secara hukum untuk laporan in-scope (Darktrace appliances dan sensors adalah scope yang tercantum); kontak awal via email, metode aman menyusul. Isi kebijakan berupa PDF tautan."
-    },
+    "notes": "Cambridge-based Darktrace promises full credit in release notes and no legal action for in-scope reports (Darktrace appliances and sensors are the listed scope); initial contact by email, secure methods can follow. Policy body is a linked PDF.",
     "program_type": "active"
   },
   {
@@ -1241,10 +1137,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. coordinated disclosure welcomed, no thanks page stated; own NCSC-style policy, direct DPO contact (dataprotectionofficer@dartmoor.gov.uk); small authority, narrow web surface; security.txt lacks an Expires field",
-      "id": "Terbuka untuk peneliti internasional. disclosure terkoordinasi disambut, tanpa halaman terima kasih yang dinyatakan; kebijakan pola NCSC sendiri, kontak langsung DPO (dataprotectionofficer@dartmoor.gov.uk); otoritas kecil, permukaan web sempit; security.txt tanpa field Expires"
-    }
+    "notes": "Open to international researchers. coordinated disclosure welcomed, no thanks page stated; own NCSC-style policy, direct DPO contact (dataprotectionofficer@dartmoor.gov.uk); small authority, narrow web surface; security.txt lacks an Expires field"
   },
   {
     "id": "gb-dato-capital",
@@ -1278,10 +1171,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Dato Capital is a UK-headquartered business information provider with a security issue reporting page.",
-      "id": "Dato Capital adalah penyedia informasi bisnis yang berkantor pusat di Inggris dengan halaman pelaporan masalah keamanan."
-    }
+    "notes": "Dato Capital is a UK-headquartered business information provider with a security issue reporting page."
   },
   {
     "id": "gb-deliveroo",
@@ -1318,10 +1208,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Deliveroo publishes a live security.txt (read 2026-12-09) listing reports.vulnerability@deliveroo.com and a PGP key on security-report.deliveroo.net; no public policy page was reachable, so safe harbor and rewards are unknown.",
-      "id": "Deliveroo menerbitkan security.txt yang live (dibaca 2026-12-09) dengan reports.vulnerability@deliveroo.com dan kunci PGP di security-report.deliveroo.net; tidak ada halaman kebijakan publik yang bisa diakses, jadi safe harbor dan reward tidak diketahui."
-    },
+    "notes": "Deliveroo publishes a live security.txt (read 2026-12-09) listing reports.vulnerability@deliveroo.com and a PGP key on security-report.deliveroo.net; no public policy page was reachable, so safe harbor and rewards are unknown.",
     "program_type": "passive"
   },
   {
@@ -1356,10 +1243,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Deltatre is a sports media technology company headquartered in London with a coordinated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Deltatre adalah perusahaan teknologi media olahraga yang berbasis di London dengan kebijakan pengungkapan kerentanan terkoordinasi."
-    }
+    "notes": "Deltatre is a sports media technology company headquartered in London with a coordinated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "gb-department-of-finance-northern-ireland",
@@ -1394,10 +1278,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. HackerOne (NCC Group triage); 13 NI domains in scope",
-      "id": "Terbuka untuk peneliti internasional. HackerOne (triase NCC Group); 13 domain NI dalam scope"
-    }
+    "notes": "Open to international researchers. HackerOne (NCC Group triage); 13 NI domains in scope"
   },
   {
     "id": "gb-derby-city-council",
@@ -1432,10 +1313,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. security@derby.gov.uk; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. security@derby.gov.uk; baseline NCSC"
-    }
+    "notes": "Open to international researchers. security@derby.gov.uk; NCSC baseline"
   },
   {
     "id": "gb-dssw-co-uk",
@@ -1469,10 +1347,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security disclosure page for the UK software developer DssW.",
-      "id": "Halaman pengungkapan keamanan untuk pengembang perangkat lunak Inggris, DssW."
-    }
+    "notes": "Security disclosure page for the UK software developer DssW."
   },
   {
     "id": "gb-easyhotel",
@@ -1507,10 +1382,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "easyHotel is a UK budget hotel chain with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "easyHotel adalah jaringan hotel hemat asal Inggris dengan kebijakan pengungkapan kerentanan."
-    }
+    "notes": "easyHotel is a UK budget hotel chain with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "gb-efficientether",
@@ -1545,10 +1417,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Coordinated disclosure policy for EfficientEther products; test only against your own installations, tenants, accounts and data; credit if wished.",
-      "id": "Policy coordinated disclosure untuk produk EfficientEther; uji hanya instalasi, tenant, akun, dan data milik sendiri; kredit bila diinginkan."
-    }
+    "notes": "Coordinated disclosure policy for EfficientEther products; test only against your own installations, tenants, accounts and data; credit if wished."
   },
   {
     "id": "gb-elite-enterprise-software",
@@ -1585,10 +1454,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK software reseller; security.txt contact and hall of fame published (security.txt expired 2025-12-31); no testing authorization read, reporting only.",
-      "id": "Reseller software Inggris; kontak security.txt dan hall of fame diterbitkan (security.txt kedaluwarsa 2025-12-31); tidak ada izin pengujian yang terbaca, hanya pelaporan."
-    }
+    "notes": "UK software reseller; security.txt contact and hall of fame published (security.txt expired 2025-12-31); no testing authorization read, reporting only."
   },
   {
     "id": "gb-elive",
@@ -1622,10 +1488,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "London femtech company Elvie publishes a dedicated security research and responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Elvie, perusahaan femtech asal London, menerbitkan kebijakan pengungkapan kerentanan yang sah. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
-    }
+    "notes": "London femtech company Elvie publishes a dedicated security research and responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-embl-ebi",
@@ -1659,10 +1522,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. active Hall of Fame with LinkedIn/GitHub links (Indonesian researchers proven); ack ≤3 workdays; large bioinformatics surface; delete any retrieved data ≤1 month after resolution",
-      "id": "Terbuka untuk peneliti internasional. Hall of Fame aktif dengan tautan LinkedIn/GitHub (peneliti Indonesia terbukti); ack ≤3 hari kerja; permukaan bioinformatika luas; hapus data terambil ≤1 bulan setelah resolusi"
-    }
+    "notes": "Open to international researchers. active Hall of Fame with LinkedIn/GitHub links (Indonesian researchers proven); ack ≤3 workdays; large bioinformatics surface; delete any retrieved data ≤1 month after resolution"
   },
   {
     "id": "gb-epping-forest-district-council",
@@ -1696,10 +1556,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. via CivicUK; no written SLA",
-      "id": "Terbuka untuk peneliti internasional. via CivicUK; tanpa SLA tertulis"
-    }
+    "notes": "Open to international researchers. via CivicUK; no written SLA"
   },
   {
     "id": "gb-erewash-borough-council",
@@ -1734,10 +1591,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. cybersecurity@erewash.gov.uk; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. cybersecurity@erewash.gov.uk; baseline NCSC"
-    }
+    "notes": "Open to international researchers. cybersecurity@erewash.gov.uk; NCSC baseline"
   },
   {
     "id": "gb-essex-county-council",
@@ -1771,10 +1625,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. none stated (NCSC baseline); security.txt via BigBlueDoor, valid to 2027-02-21; large county; relatively higher attention, still unpaid; passive-findings channel",
-      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); security.txt via BigBlueDoor, berlaku s.d. 2027-02-21; county besar; perhatian relatif lebih tinggi, tetap tanpa reward; kanal temuan pasif"
-    }
+    "notes": "Open to international researchers. none stated (NCSC baseline); security.txt via BigBlueDoor, valid to 2027-02-21; large county; relatively higher attention, still unpaid; passive-findings channel"
   },
   {
     "id": "gb-fyxer",
@@ -1803,20 +1654,14 @@
       "thanks"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Severity based rewards from $100 to $10,000; low impact issues may receive swag or thanks. Amounts are discretionary.",
-      "id": "Imbalan berbasis severity dari $100 sampai $10.000; temuan berdampak rendah dapat menerima swag atau ucapan terima kasih. Jumlah bersifat diskresioner."
-    },
+    "reward_details": "Severity based rewards from $100 to $10,000; low impact issues may receive swag or thanks. Amounts are discretionary.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "In scope: fyxer.com and app.fyxer.com. AI generated unvalidated reports may receive no response.",
-      "id": "Dalam cakupan: fyxer.com dan app.fyxer.com. Laporan hasil AI yang belum divalidasi dapat tidak ditanggapi."
-    }
+    "notes": "In scope: fyxer.com and app.fyxer.com. AI generated unvalidated reports may receive no response."
   },
   {
     "id": "gb-gamechanger360",
@@ -1849,10 +1694,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK govtech company with a detailed self-hosted disclosure policy covering its website; scope questions can be sent to security@gamechanger360.co.uk before testing. No monetary reward offered.",
-      "id": "Perusahaan govtech Inggris dengan kebijakan disclosure self-hosted yang rinci untuk situsnya; pertanyaan scope dapat dikirim ke security@gamechanger360.co.uk sebelum pengujian. Tidak menawarkan reward moneter."
-    },
+    "notes": "UK govtech company with a detailed self-hosted disclosure policy covering its website; scope questions can be sent to security@gamechanger360.co.uk before testing. No monetary reward offered.",
     "program_type": "active"
   },
   {
@@ -1887,10 +1729,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. acknowledgement page on request; UK-wide route that reports to other government system owners on the researcher's behalf; the official path for parish/town council and small public-body findings; response ≤5 workdays, triage ≤10 workdays",
-      "id": "Terbuka untuk peneliti internasional. halaman acknowledgement atas permintaan; jalur se-UK yang meneruskan laporan ke pemilik sistem pemerintah lain atas nama peneliti; jalur resmi untuk temuan situs parish/town council dan badan publik kecil; respons ≤5 hari kerja, triase ≤10 hari kerja; layanan pelaporan murni; temuan pasif saja, tanpa otorisasi pengujian"
-    }
+    "notes": "Open to international researchers. acknowledgement page on request; UK-wide route that reports to other government system owners on the researcher's behalf; the official path for parish/town council and small public-body findings; response ≤5 workdays, triage ≤10 workdays"
   },
   {
     "id": "gb-gear4music",
@@ -1927,10 +1766,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Passive security reporting channel via security.txt for Gear4music; no testing authorization stated.",
-      "id": "Saluran laporan keamanan pasif melalui security.txt untuk Gear4music; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Passive security reporting channel via security.txt for Gear4music; no testing authorization stated."
   },
   {
     "id": "gb-global",
@@ -1964,10 +1800,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK media and entertainment company with a bug bounty policy; listed in diodb as full safe harbor (unverified).",
-      "id": "Perusahaan media dan hiburan Inggris dengan kebijakan bug bounty dan tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "UK media and entertainment company with a bug bounty policy; listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "gb-guy-s-and-st-thomas-nhs-foundation-trust",
@@ -2001,10 +1834,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. gstt.informationsecurityteam@nhs.net; slow SLA 10/20 days; ⚠️ health data",
-      "id": "Terbuka untuk peneliti internasional. gstt.informationsecurityteam@nhs.net; SLA lambat 10/20 hari; ⚠️ data kesehatan"
-    }
+    "notes": "Open to international researchers. gstt.informationsecurityteam@nhs.net; slow SLA 10/20 days; ⚠️ health data"
   },
   {
     "id": "gb-hampshire-police-crime-commissioner",
@@ -2038,10 +1868,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. opcc.comms@hampshire.police.uk; coordinated disclosure after fix; policy from 2022",
-      "id": "Terbuka untuk peneliti internasional. opcc.comms@hampshire.police.uk; disclosure terkoordinasi setelah perbaikan; kebijakan 2022"
-    }
+    "notes": "Open to international researchers. opcc.comms@hampshire.police.uk; coordinated disclosure after fix; policy from 2022"
   },
   {
     "id": "gb-harlow-district-council",
@@ -2076,10 +1903,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. it.security@harlow.gov.uk; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. it.security@harlow.gov.uk; baseline NCSC"
-    }
+    "notes": "Open to international researchers. it.security@harlow.gov.uk; NCSC baseline"
   },
   {
     "category": "university",
@@ -2100,10 +1924,7 @@
       "EN"
     ],
     "name": "Heriot-Watt University",
-    "notes": {
-      "en": "Heriot-Watt publishes a vulnerability reporting policy reached from its security.txt. The policy offers no monetary rewards and explicitly does not give permission to act inconsistently with the law, so there is no safe-harbor promise. Reports go to ISHelp@hw.ac.uk.",
-      "id": "Heriot-Watt menerbitkan kebijakan pelaporan kerentanan yang ditautkan dari security.txt-nya. Kebijakan tidak menawarkan imbalan uang dan secara tegas tidak memberi izin bertindak di luar hukum, sehingga tidak ada janji safe harbor. Laporan dikirim ke ISHelp@hw.ac.uk."
-    },
+    "notes": "Heriot-Watt publishes a vulnerability reporting policy reached from its security.txt. The policy offers no monetary rewards and explicitly does not give permission to act inconsistently with the law, so there is no safe-harbor promise. Reports go to ISHelp@hw.ac.uk.",
     "official_url": "https://www.hw.ac.uk/",
     "pgp_key_url": null,
     "policy_url": "https://www.hw.ac.uk/vulnerability-reporting",
@@ -2151,10 +1972,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK parcel delivery company Hermes responsible disclosure policy.",
-      "id": "Kebijakan pengungkapan yang bertanggung jawab perusahaan pengiriman paket Inggris Hermes."
-    }
+    "notes": "UK parcel delivery company Hermes responsible disclosure policy."
   },
   {
     "id": "gb-hindawi",
@@ -2188,10 +2006,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK-based open access publisher with a responsible disclosure policy.",
-      "id": "Penerbit akses terbuka yang berbasis di Inggris dengan kebijakan pengungkapan yang bertanggung jawab."
-    }
+    "notes": "UK-based open access publisher with a responsible disclosure policy."
   },
   {
     "id": "gb-historic-environment-scotland",
@@ -2225,10 +2040,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP with explicit safe harbor protecting good faith research.",
-      "id": "VDP dengan safe harbor eksplisit yang melindungi penelitian iktikad baik."
-    }
+    "notes": "VDP with explicit safe harbor protecting good faith research."
   },
   {
     "id": "gb-hive-home",
@@ -2262,10 +2074,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK smart home brand with a security page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Merek rumah pintar asal Inggris dengan halaman keamanan."
-    }
+    "notes": "UK smart home brand with a security page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-idox-group",
@@ -2299,10 +2108,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Acknowledgement target 5 days. Check the official policy for current scope and rules.",
-      "id": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Acknowledgement target 5 days. Check the official policy for current scope and rules."
   },
   {
     "id": "gb-ihg",
@@ -2336,10 +2142,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "IHG Hotels & Resorts is a global hotel company headquartered in the United Kingdom with a responsible disclosure page.",
-      "id": "IHG Hotels & Resorts adalah perusahaan hotel global yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab."
-    }
+    "notes": "IHG Hotels & Resorts is a global hotel company headquartered in the United Kingdom with a responsible disclosure page."
   },
   {
     "id": "gb-imperial-war-museums-iwm",
@@ -2373,10 +2176,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
-      "id": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
-    }
+    "notes": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise."
   },
   {
     "id": "gb-impero-software",
@@ -2410,10 +2210,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK-based education software vendor with a dedicated vulnerability reporting page.",
-      "id": "Vendor perangkat lunak pendidikan yang berbasis di Inggris dengan halaman pelaporan kerentanan."
-    }
+    "notes": "UK-based education software vendor with a dedicated vulnerability reporting page."
   },
   {
     "id": "gb-iot-technologies",
@@ -2446,10 +2243,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK IoT security company; reports by email with encrypted submission available on request. Explicitly states it runs no bug bounty and pays no rewards, fees or gifts.",
-      "id": "Perusahaan keamanan IoT Inggris; laporan via email dengan pengiriman terenkripsi tersedia atas permintaan. Menyatakan eksplisit tidak menjalankan bug bounty dan tidak membayar reward, biaya, atau hadiah."
-    },
+    "notes": "UK IoT security company; reports by email with encrypted submission available on request. Explicitly states it runs no bug bounty and pays no rewards, fees or gifts.",
     "program_type": "active"
   },
   {
@@ -2485,10 +2279,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. cybersecurity@islington.gov.uk; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. cybersecurity@islington.gov.uk; baseline NCSC"
-    }
+    "notes": "Open to international researchers. cybersecurity@islington.gov.uk; NCSC baseline"
   },
   {
     "id": "gb-jamieweb",
@@ -2522,10 +2313,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Jamieweb is a personal security-focused site that offers only a contact page and security email as its disclosure channel.",
-      "id": "Jamieweb adalah situs pribadi bertema keamanan yang hanya menyediakan halaman kontak dan email keamanan sebagai saluran pengungkapan."
-    }
+    "notes": "Jamieweb is a personal security-focused site that offers only a contact page and security email as its disclosure channel."
   },
   {
     "id": "gb-jisc",
@@ -2559,10 +2347,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK education and research network Jisc vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Kebijakan pengungkapan kerentanan jaringan pendidikan dan riset Inggris Jisc. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "UK education and research network Jisc vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "gb-jt",
@@ -2596,10 +2381,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "JT Group is a telecom and IoT provider with a dedicated responsible disclosure policy.",
-      "id": "JT Group adalah penyedia layanan telekomunikasi dan IoT dengan kebijakan pengungkapan yang bertanggung jawab."
-    }
+    "notes": "JT Group is a telecom and IoT provider with a dedicated responsible disclosure policy."
   },
   {
     "id": "gb-kynekt",
@@ -2635,10 +2417,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Indonesian technology company Kynekt with a public vulnerability disclosure policy.",
-      "id": "Perusahaan teknologi Indonesia Kynekt dengan kebijakan pengungkapan kerentanan publik."
-    }
+    "notes": "Indonesian technology company Kynekt with a public vulnerability disclosure policy."
   },
   {
     "id": "gb-lancashire-county-council-vdp",
@@ -2673,10 +2452,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none.",
-      "id": "Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none."
-    }
+    "notes": "Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none."
   },
   {
     "id": "gb-leicester-city-council-vdp",
@@ -2711,10 +2487,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.",
-      "id": "Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template."
-    }
+    "notes": "Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template."
   },
   {
     "category": "university",
@@ -2736,10 +2509,7 @@
       "EN"
     ],
     "name": "London Metropolitan University",
-    "notes": {
-      "en": "The university publishes its own ITS Security Vulnerability Reporting Policy with a credits page. The policy states it offers no monetary rewards and does not give permission to act inconsistently with the law, so there is no safe-harbor promise. In scope are londonmet.ac.uk and lmu.ac.uk.",
-      "id": "Universitas ini menerbitkan ITS Security Vulnerability Reporting Policy sendiri dengan halaman kredit. Kebijakan menyebut tidak ada imbalan uang dan tidak memberi izin bertindak di luar hukum, sehingga tidak ada janji safe harbor. Cakupannya londonmet.ac.uk dan lmu.ac.uk."
-    },
+    "notes": "The university publishes its own ITS Security Vulnerability Reporting Policy with a credits page. The policy states it offers no monetary rewards and does not give permission to act inconsistently with the law, so there is no safe-harbor promise. In scope are londonmet.ac.uk and lmu.ac.uk.",
     "official_url": "https://www.londonmet.ac.uk/",
     "pgp_key_url": null,
     "policy_url": "https://www.londonmet.ac.uk/.well-known/svr.html",
@@ -2774,10 +2544,7 @@
       "EN"
     ],
     "name": "Manchester City Council",
-    "notes": {
-      "en": "Official vulnerability disclosure policy read directly at the security.txt path; reports ask for the affected website, IP or page, a description and benign non-destructive reproduction steps; response within 5 working days, triage aim 10 working days; monetary rewards not offered; submission uses a HackerOne embedded form linked from the self-published policy, so contact_url is null; no defined testing scope or explicit testing invitation, passive-findings channel",
-      "id": "Kebijakan pengungkapan kerentanan resmi dibaca langsung pada jalur security.txt; laporan meminta website, IP atau halaman terdampak, deskripsi dan langkah reproduksi yang jinak dan tidak destruktif; respons dalam 5 hari kerja, target triase 10 hari kerja; imbalan uang tidak ditawarkan; pengiriman menggunakan formulir tertanam HackerOne yang ditautkan dari kebijakan mandiri, sehingga contact_url diisi null; tanpa ruang lingkup pengujian yang ditentukan atau undangan pengujian eksplisit, kanal temuan pasif"
-    },
+    "notes": "Official vulnerability disclosure policy read directly at the security.txt path; reports ask for the affected website, IP or page, a description and benign non-destructive reproduction steps; response within 5 working days, triage aim 10 working days; monetary rewards not offered; submission uses a HackerOne embedded form linked from the self-published policy, so contact_url is null; no defined testing scope or explicit testing invitation, passive-findings channel",
     "official_url": "https://www.manchester.gov.uk/",
     "pgp_key_url": null,
     "policy_url": "https://www.manchester.gov.uk/.well-known/security.txt",
@@ -2825,10 +2592,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
-    }
+    "notes": "Open to international researchers. via Big Blue Door; NCSC baseline"
   },
   {
     "id": "gb-midlothian-council",
@@ -2863,10 +2627,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. HackerOne (SC3); SLA 5/10 days",
-      "id": "Terbuka untuk peneliti internasional. HackerOne (SC3); SLA 5/10 hari"
-    }
+    "notes": "Open to international researchers. HackerOne (SC3); SLA 5/10 days"
   },
   {
     "id": "gb-ministry-of-justice",
@@ -2900,10 +2661,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "The UK Ministry of Justice publishes a vulnerability disclosure policy through its MoJ Digital blog. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Kementerian Kehakiman Inggris menerbitkan kebijakan pengungkapan kerentanan melalui blog MoJ Digital. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
+    "notes": "The UK Ministry of Justice publishes a vulnerability disclosure policy through its MoJ Digital blog. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-national-farmers-union-nfu",
@@ -2937,10 +2695,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Corporate VDP with disclosure guidelines, without explicit safe harbor or non-prosecution commitment.",
-      "id": "VDP perusahaan dengan panduan pengungkapan, tanpa safe harbor eksplisit atau komitmen non-penuntutan."
-    }
+    "notes": "Corporate VDP with disclosure guidelines, without explicit safe harbor or non-prosecution commitment."
   },
   {
     "id": "gb-national-records-of-scotland",
@@ -2974,10 +2729,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. none stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive; passive-findings channel",
-      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); agensi arsip/registrasi devolusi, permukaan web publik kecil; security.txt di root /security.txt, kontak relay Teams; jaga pesan pertama non-sensitif; kanal temuan pasif"
-    }
+    "notes": "Open to international researchers. none stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive; passive-findings channel"
   },
   {
     "id": "gb-nationwide-building-society",
@@ -3011,10 +2763,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt",
-      "id": "pengakuan publik diskresioner, tanpa HoF tetap; temuan pasif saja / minta izin dulu; alur post-auth butuh akun Inggris; ambil email laporan dari security.txt live"
-    }
+    "notes": "discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt"
   },
   {
     "id": "gb-ncsc",
@@ -3048,10 +2797,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK National Cyber Security Centre with a vulnerability reporting page.",
-      "id": "Pusat Keamanan Siber Nasional Inggris dengan halaman pelaporan kerentanan."
-    }
+    "notes": "UK National Cyber Security Centre with a vulnerability reporting page."
   },
   {
     "id": "gb-new-forest-national-park-authority",
@@ -3086,10 +2832,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. HackerOne; SLA 5/10 days; very small body",
-      "id": "Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari; badan sangat kecil"
-    }
+    "notes": "Open to international researchers. HackerOne; SLA 5/10 days; very small body"
   },
   {
     "id": "gb-newark-and-sherwood-district-council",
@@ -3123,10 +2866,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. security@newark-sherwooddc.gov.uk; NCSC baseline; SLA 5/10 days",
-      "id": "Terbuka untuk peneliti internasional. security@newark-sherwooddc.gov.uk; baseline NCSC; SLA 5/10 hari"
-    }
+    "notes": "Open to international researchers. security@newark-sherwooddc.gov.uk; NCSC baseline; SLA 5/10 days"
   },
   {
     "id": "gb-news-uk",
@@ -3160,10 +2900,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "News UK, a British media company, publishes a responsible disclosure policy for news.co.uk.",
-      "id": "News UK, perusahaan media Inggris, menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk news.co.uk."
-    }
+    "notes": "News UK, a British media company, publishes a responsible disclosure policy for news.co.uk."
   },
   {
     "id": "gb-nhs-england-vdp",
@@ -3198,10 +2935,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. ⚠️ Testing prohibited; passive/incidental findings only. HackerOne profile recognition.",
-      "id": "Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Pengakuan profil HackerOne."
-    }
+    "notes": "Open to international researchers. ⚠️ Testing prohibited; passive/incidental findings only. HackerOne profile recognition."
   },
   {
     "id": "gb-nhs-national-services-scotland",
@@ -3235,10 +2969,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "NHS Scotland VDP with explicit safe harbor.",
-      "id": "VDP NHS Skotlandia dengan safe harbor eksplisit."
-    }
+    "notes": "NHS Scotland VDP with explicit safe harbor."
   },
   {
     "id": "gb-noctula-risk-intelligence",
@@ -3273,10 +3004,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK-based risk intelligence SaaS provider with a security disclosure page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Penyedia SaaS intelijen risiko yang berbasis di Inggris dengan halaman pengungkapan keamanan. Terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "UK-based risk intelligence SaaS provider with a security disclosure page. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "gb-north-lincolnshire-council",
@@ -3310,10 +3038,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. Policy states it does not grant permission for unlawful acts and contains no explicit safe harbor promise. Destructive scanning, disruption, social engineering and compensation demands prohibited.",
-      "id": "VDP dengan respons 5 hari kerja dan target triase 10 hari kerja; tanpa hadiah uang. Kebijakan tidak memberikan janji eksplisit safe harbor. Pemindaian destruktif, gangguan, social engineering, dan tuntutan kompensasi dilarang."
-    }
+    "notes": "VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. Policy states it does not grant permission for unlawful acts and contains no explicit safe harbor promise. Destructive scanning, disruption, social engineering and compensation demands prohibited."
   },
   {
     "id": "gb-north-york-moors-national-park-authority",
@@ -3347,10 +3072,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. coordinated disclosure after fix; own NCSC-style policy; exact security.txt contact not yet retrieved; check /.well-known/security.txt live before reporting",
-      "id": "Terbuka untuk peneliti internasional. disclosure terkoordinasi setelah perbaikan; kebijakan pola NCSC sendiri; kontak security.txt persis belum terambil; cek /.well-known/security.txt langsung sebelum melapor"
-    }
+    "notes": "Open to international researchers. coordinated disclosure after fix; own NCSC-style policy; exact security.txt contact not yet retrieved; check /.well-known/security.txt live before reporting"
   },
   {
     "id": "gb-nothing",
@@ -3385,10 +3107,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Nothing Technology is a London-based consumer electronics company with a vulnerability reporting page.",
-      "id": "Nothing Technology adalah perusahaan elektronik konsumen yang berbasis di London dengan halaman pelaporan kerentanan."
-    }
+    "notes": "Nothing Technology is a London-based consumer electronics company with a vulnerability reporting page."
   },
   {
     "id": "gb-ocean-bottle",
@@ -3424,10 +3143,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Policy welcomes well-intentioned ethical researchers to identify and investigate security issues in Ocean Bottle platforms and services, with rules of engagement and a stop-and-ask rule after the first issue; no paid bug bounty and no safe harbor stated. security.txt contact is security@weareocean.co.",
-      "id": "Kebijakan menyambut peneliti etis beritikad baik untuk mengidentifikasi dan menyelidiki isu keamanan di platform dan layanan Ocean Bottle, dengan aturan keterlibatan dan aturan berhenti lalu meminta izin setelah isu pertama; tidak ada bug bounty berbayar dan safe harbor tidak dinyatakan. Kontak security.txt adalah security@weareocean.co."
-    }
+    "notes": "Policy welcomes well-intentioned ethical researchers to identify and investigate security issues in Ocean Bottle platforms and services, with rules of engagement and a stop-and-ask rule after the first issue; no paid bug bounty and no safe harbor stated. security.txt contact is security@weareocean.co."
   },
   {
     "id": "gb-office-of-rail-and-road",
@@ -3462,10 +3178,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security contact published in security.txt.",
-      "id": "Kontak keamanan diterbitkan di security.txt."
-    }
+    "notes": "Security contact published in security.txt."
   },
   {
     "id": "gb-ofwat",
@@ -3499,10 +3212,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK water regulator Ofwat. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Regulator air Inggris Ofwat. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)."
-    }
+    "notes": "UK water regulator Ofwat. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-onsecurity",
@@ -3537,10 +3247,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "OnSecurity is a UK pentesting firm whose security.txt lists an infosec contact. Reporting channel only; no permission to test is stated.",
-      "id": "OnSecurity adalah firma pentesting Inggris yang security.txt-nya mencantumkan kontak infosec. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "OnSecurity is a UK pentesting firm whose security.txt lists an infosec contact. Reporting channel only; no permission to test is stated."
   },
   {
     "id": "gb-oviva",
@@ -3574,10 +3281,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK digital health company with a dedicated security page on its UK site.",
-      "id": "Perusahaan kesehatan digital Inggris dengan halaman keamanan khusus di situs UK-nya."
-    }
+    "notes": "UK digital health company with a dedicated security page on its UK site."
   },
   {
     "id": "gb-pagegroup",
@@ -3611,10 +3315,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt reporting contact only, with the mailbox obfuscated in the file and expired 2024-10-09; no testing permission is stated.",
-      "id": "Kontak pelaporan security.txt saja, dengan mailbox diobfuskasi di berkas dan kedaluwarsa 2024-10-09; tidak ada izin pengujian yang dinyatakan."
-    }
+    "notes": "Security.txt reporting contact only, with the mailbox obfuscated in the file and expired 2024-10-09; no testing permission is stated."
   },
   {
     "id": "gb-peak-district-national-park-authority",
@@ -3648,10 +3349,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. coordinated disclosure after fix; own policy, dedicated reporting@peakdistrict.gov.uk mailbox; security.txt expires 2026-12-31; check renewal in 2027",
-      "id": "Terbuka untuk peneliti internasional. disclosure terkoordinasi setelah perbaikan; kebijakan sendiri, kotak surat khusus reporting@peakdistrict.gov.uk; security.txt kedaluwarsa 2026-12-31; cek perpanjangan pada 2027"
-    }
+    "notes": "Open to international researchers. coordinated disclosure after fix; own policy, dedicated reporting@peakdistrict.gov.uk mailbox; security.txt expires 2026-12-31; check renewal in 2027"
   },
   {
     "id": "gb-pentair",
@@ -3685,10 +3383,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Pentair is a UK-headquartered water treatment company with a responsible disclosure page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Pentair adalah perusahaan pengolahan air yang berkantor pusat di Inggris dengan halaman pengungkapan yang bertanggung jawab; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
+    "notes": "Pentair is a UK-headquartered water treatment company with a responsible disclosure page. Listed in diodb as full safe harbor (unverified)."
   },
   {
     "id": "gb-pitchero",
@@ -3722,10 +3417,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK sports club management platform with a public security policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Platform manajemen klub olahraga asal Inggris dengan kebijakan keamanan publik. Tercatat di diodb sebagai partial safe harbor (belum terverifikasi)."
-    }
+    "notes": "UK sports club management platform with a public security policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-quarterwise",
@@ -3752,20 +3444,14 @@
       "thanks"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "Rewards paid for the first report of a confirmed in-scope vulnerability with a working demonstration: Critical £500, High £250, Medium £100 (read 2026-12-09).",
-      "id": "Hadiah dibayar untuk laporan pertama kerentanan in-scope yang terkonfirmasi dengan demonstrasi yang bekerja: Critical £500, High £250, Medium £100 (dibaca 2026-12-09)."
-    },
+    "reward_details": "Rewards paid for the first report of a confirmed in-scope vulnerability with a working demonstration: Critical £500, High £250, Medium £100 (read 2026-12-09).",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK fintech for HMRC-related tax tools with a self-hosted policy: report via its security report form or email; credit is requested per researcher preference and rewards are paid by severity.",
-      "id": "Fintech Inggris untuk alat pajak terkait HMRC dengan kebijakan self-hosted: laporan via form security report atau email; kredit mengikuti preferensi peneliti dan reward dibayar berdasarkan severity."
-    },
+    "notes": "UK fintech for HMRC-related tax tools with a self-hosted policy: report via its security report form or email; credit is requested per researcher preference and rewards are paid by severity.",
     "program_type": "active"
   },
   {
@@ -3800,10 +3486,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Ranktide is an SEO tracking tool with a security policy, testing guidelines, and safe harbour; no paid bounty.",
-      "id": "Ranktide adalah alat pelacakan SEO dengan kebijakan keamanan, pedoman pengujian, dan safe harbour; tanpa bounty berbayar."
-    }
+    "notes": "Ranktide is an SEO tracking tool with a security policy, testing guidelines, and safe harbour; no paid bounty."
   },
   {
     "id": "gb-reading-borough-council",
@@ -3837,10 +3520,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
-    }
+    "notes": "Open to international researchers. via Big Blue Door; NCSC baseline"
   },
   {
     "id": "gb-recognise-bank",
@@ -3874,10 +3554,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK challenger bank; internet-facing services in scope; PGP key offered. No participant limit.",
-      "id": "Bank tantangan Inggris; layanan yang menghadap internet masuk lingkup; kunci PGP ditawarkan. Tanpa batas peserta."
-    }
+    "notes": "UK challenger bank; internet-facing services in scope; PGP key offered. No participant limit."
   },
   {
     "id": "gb-redgate",
@@ -3911,10 +3588,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security issue reporting described in the privacy notice; PGP available.",
-      "id": "Pelaporan isu keamanan dijelaskan di pemberitahuan privasi; PGP tersedia."
-    }
+    "notes": "Security issue reporting described in the privacy notice; PGP available."
   },
   {
     "id": "gb-rodmena",
@@ -3950,10 +3624,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK software company; trust centre lists security@rodmena.co.uk as security contact. No testing authorization is verified in evidence, report findings only.",
-      "id": "Perusahaan perangkat lunak Inggris; trust centre mencantumkan security@rodmena.co.uk sebagai kontak keamanan. Tidak ada izin pengujian yang terverifikasi di evidence, laporkan temuan saja."
-    }
+    "notes": "UK software company; trust centre lists security@rodmena.co.uk as security contact. No testing authorization is verified in evidence, report findings only."
   },
   {
     "id": "gb-royal-bank-of-scotland",
@@ -3987,10 +3658,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Royal Bank of Scotland, a UK bank, publishes a responsible disclosure policy through its security centre.",
-      "id": "Royal Bank of Scotland, bank Inggris, menerbitkan kebijakan pengungkapan yang bertanggung jawab melalui pusat keamanannya."
-    }
+    "notes": "Royal Bank of Scotland, a UK bank, publishes a responsible disclosure policy through its security centre."
   },
   {
     "id": "gb-scopekit",
@@ -4019,20 +3687,14 @@
       "thanks"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "We do not pay rewards for reports at present.",
-      "id": "Saat ini tidak ada hadiah uang untuk laporan."
-    },
+    "reward_details": "We do not pay rewards for reports at present.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Scope covers scopekit.co.uk, app.scopekit.co.uk and the iOS/Android apps; test only with accounts you own or have permission to use, ask for a test account if needed. Acknowledgement within 3 working days.",
-      "id": "Scope mencakup scopekit.co.uk, app.scopekit.co.uk, dan aplikasi iOS/Android; uji hanya dengan akun milik sendiri atau yang diizinkan, minta akun uji bila perlu. Konfirmasi dalam 3 hari kerja."
-    }
+    "notes": "Scope covers scopekit.co.uk, app.scopekit.co.uk and the iOS/Android apps; test only with accounts you own or have permission to use, ask for a test account if needed. Acknowledgement within 3 working days."
   },
   {
     "id": "gb-scottish-government",
@@ -4067,10 +3729,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. HackerOne; SLA 5/10 days; SC3 route covers Scottish public-sector sites",
-      "id": "Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari; jalur SC3 mencakup situs sektor publik Skotlandia"
-    }
+    "notes": "Open to international researchers. HackerOne; SLA 5/10 days; SC3 route covers Scottish public-sector sites"
   },
   {
     "id": "gb-scottish-parliament",
@@ -4105,10 +3764,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Parliamentary VDP using a HackerOne reporting form, without an explicit non-prosecution or safe harbor commitment in its policy.",
-      "id": "VDP parlemen yang menggunakan formulir pelaporan HackerOne, tanpa komitmen non-penuntutan atau safe harbor eksplisit dalam kebijakannya."
-    }
+    "notes": "Parliamentary VDP using a HackerOne reporting form, without an explicit non-prosecution or safe harbor commitment in its policy."
   },
   {
     "id": "gb-scottish-public-pensions-agency",
@@ -4142,10 +3798,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. fastest acknowledgement (24 working hours); small agency",
-      "id": "Terbuka untuk peneliti internasional. acknowledgement tercepat (24 jam kerja); agensi kecil"
-    }
+    "notes": "Open to international researchers. fastest acknowledgement (24 working hours); small agency"
   },
   {
     "id": "gb-senedd-welsh-parliament",
@@ -4180,10 +3833,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. HackerOne; SLA 5/10 days",
-      "id": "Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari"
-    }
+    "notes": "Open to international researchers. HackerOne; SLA 5/10 days"
   },
   {
     "id": "gb-sheffield-children-s-nhs-foundation-trust",
@@ -4218,10 +3868,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. coordinated disclosure after fix, no Hall of Fame stated; trust's own policy; exploitable reports via HackerOne, response ≤5 workdays, assessment ≤10; ⚠️ children's health data; minimal PoC, never access patient data",
-      "id": "Terbuka untuk peneliti internasional. disclosure terkoordinasi setelah perbaikan, tanpa Hall of Fame yang dinyatakan; kebijakan trust sendiri; laporan exploitable via HackerOne, respons ≤5 hari kerja, asesmen ≤10; ⚠️ data kesehatan anak; PoC minimal, jangan akses data pasien"
-    }
+    "notes": "Open to international researchers. coordinated disclosure after fix, no Hall of Fame stated; trust's own policy; exploitable reports via HackerOne, response ≤5 workdays, assessment ≤10; ⚠️ children's health data; minimal PoC, never access patient data"
   },
   {
     "id": "gb-sheffield-city-council",
@@ -4256,10 +3903,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. website via Big Blue Door; other systems security@sheffield.gov.uk; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. website via Big Blue Door; sistem lain security@sheffield.gov.uk; baseline NCSC"
-    }
+    "notes": "Open to international researchers. website via Big Blue Door; other systems security@sheffield.gov.uk; NCSC baseline"
   },
   {
     "id": "gb-shell",
@@ -4293,10 +3937,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Multinational energy company headquartered in the United Kingdom with a responsible disclosure policy.",
-      "id": "Perusahaan energi multinasional yang berkantor pusat di Inggris dengan kebijakan pengungkapan yang bertanggung jawab."
-    }
+    "notes": "Multinational energy company headquartered in the United Kingdom with a responsible disclosure policy."
   },
   {
     "id": "gb-simply-business",
@@ -4330,10 +3971,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK-based small business insurance provider with a responsible disclosure page.",
-      "id": "Penyedia asuransi usaha kecil yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab."
-    }
+    "notes": "UK-based small business insurance provider with a responsible disclosure page."
   },
   {
     "id": "gb-sky",
@@ -4368,10 +4006,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Sky.ch security.txt points to the Sky responsible disclosure contact page; reporting only, no testing permission stated in evidence.",
-      "id": "security.txt Sky.ch mengarah ke halaman kontak responsible disclosure Sky; hanya pelaporan, tidak ada izin pengujian yang dinyatakan dalam bukti."
-    }
+    "notes": "Sky.ch security.txt points to the Sky responsible disclosure contact page; reporting only, no testing permission stated in evidence."
   },
   {
     "id": "gb-smart-communications",
@@ -4398,20 +4033,14 @@
       "thanks"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "Smart Communications does not offer monetary rewards for vulnerability disclosures.",
-      "id": "Smart Communications tidak memberikan imbalan uang atas pengungkapan kerentanan."
-    },
+    "reward_details": "Smart Communications does not offer monetary rewards for vulnerability disclosures.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "SmartComms SC Limited (registered in England) publishes a vulnerability disclosure policy and an RFC 9116 security.txt. Reports go to security_disclosures@smartcommunications.com. No monetary rewards. The policy does not authorize testing; it only says the company may make a compliant researcher's position known if a third party takes legal action. No hall of fame.",
-      "id": "SmartComms SC Limited (terdaftar di Inggris) menerbitkan kebijakan pengungkapan kerentanan dan security.txt sesuai RFC 9116. Laporan dikirim ke security_disclosures@smartcommunications.com. Tidak ada imbalan uang. Kebijakan ini tidak memberikan izin pengujian; hanya menyatakan bahwa posisi peneliti yang patuh dapat disampaikan jika pihak ketiga mengambil tindakan hukum. Tidak ada hall of fame."
-    },
+    "notes": "SmartComms SC Limited (registered in England) publishes a vulnerability disclosure policy and an RFC 9116 security.txt. Reports go to security_disclosures@smartcommunications.com. No monetary rewards. The policy does not authorize testing; it only says the company may make a compliant researcher's position known if a third party takes legal action. No hall of fame.",
     "program_type": "active"
   },
   {
@@ -4446,10 +4075,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK bank Smile with a responsible security disclosure page.",
-      "id": "Bank Inggris Smile dengan halaman pengungkapan keamanan yang bertanggung jawab."
-    }
+    "notes": "UK bank Smile with a responsible security disclosure page."
   },
   {
     "id": "gb-somerset-council",
@@ -4484,10 +4110,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. cybersecurity@somerset.gov.uk; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. cybersecurity@somerset.gov.uk; baseline NCSC"
-    }
+    "notes": "Open to international researchers. cybersecurity@somerset.gov.uk; NCSC baseline"
   },
   {
     "id": "gb-south-kesteven-district-council",
@@ -4521,10 +4144,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
-    }
+    "notes": "Open to international researchers. via Big Blue Door; NCSC baseline"
   },
   {
     "id": "gb-south-staffordshire-council",
@@ -4558,10 +4178,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. none stated (NCSC baseline); small district council via BigBlueDoor, valid to 2027-02-18; low-competition profile; passive-findings channel",
-      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); district council kecil via BigBlueDoor, berlaku s.d. 2027-02-18; profil kompetisi rendah; kanal temuan pasif"
-    }
+    "notes": "Open to international researchers. none stated (NCSC baseline); small district council via BigBlueDoor, valid to 2027-02-18; low-competition profile; passive-findings channel"
   },
   {
     "id": "gb-southwark-council-vdp",
@@ -4595,10 +4212,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.",
-      "id": "Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
-    }
+    "notes": "Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
   },
   {
     "id": "gb-starling-bank",
@@ -4632,10 +4246,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK digital bank publishing a dedicated vulnerability disclosure page.",
-      "id": "Bank digital Inggris yang menerbitkan halaman pengungkapan kerentanan khusus."
-    }
+    "notes": "UK digital bank publishing a dedicated vulnerability disclosure page."
   },
   {
     "id": "gb-surevine",
@@ -4669,10 +4280,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK secure collaboration software company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Perusahaan perangkat lunak kolaborasi aman asal Inggris dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
-    }
+    "notes": "UK secure collaboration software company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
     "id": "gb-swiftrms",
@@ -4705,10 +4313,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK software-as-a-service provider for housing repair management; reports by email, public credit on request, no paid bug bounty.",
-      "id": "Penyedia SaaS Inggris untuk manajemen perumahan; laporan via email, kredit publik atas permintaan, tanpa bug bounty berbayar."
-    },
+    "notes": "UK software-as-a-service provider for housing repair management; reports by email, public credit on request, no paid bug bounty.",
     "program_type": "active"
   },
   {
@@ -4743,10 +4348,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No testing authorization is stated; report only findings you already have. The help article invites vulnerability reports to the security team.",
-      "id": "Artikel bantuan mengundang laporan kerentanan ke tim keamanan. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
-    }
+    "notes": "No testing authorization is stated; report only findings you already have. The help article invites vulnerability reports to the security team."
   },
   {
     "id": "gb-tesco-insurance",
@@ -4779,10 +4381,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability Disclosure Programme for Tesco Insurance assets; reports with all relevant information go to SecurityDisclosure@tescoims.com. Page verified live 2026-12-09; no bounty or safe-harbor statement found on the page.",
-      "id": "Vulnerability Disclosure Programme untuk aset Tesco Insurance; laporan lengkap dikirim ke SecurityDisclosure@tescoims.com. Halaman terverifikasi live 2026-12-09; tidak ada bounty atau pernyataan safe harbor di halaman."
-    },
+    "notes": "Vulnerability Disclosure Programme for Tesco Insurance assets; reports with all relevant information go to SecurityDisclosure@tescoims.com. Page verified live 2026-12-09; no bounty or safe-harbor statement found on the page.",
     "program_type": "active"
   },
   {
@@ -4817,10 +4416,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": true,
-    "notes": {
-      "en": "Scope: Institute-owned websites, systems and services (third-party platforms excluded). \"The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy.\" Acknowledges receipt within 7 working days; no NDA required; no bug bounty. Public acknowledgement with consent.",
-      "id": "Cakupan: situs, sistem, dan layanan milik Institute (platform pihak ketiga dikecualikan). \"The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy.\" Konfirmasi penerimaan dalam 7 hari kerja; tanpa NDA; tanpa bug bounty. Pengakuan publik dengan persetujuan."
-    }
+    "notes": "Scope: Institute-owned websites, systems and services (third-party platforms excluded). \"The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy.\" Acknowledges receipt within 7 working days; no NDA required; no bug bounty. Public acknowledgement with consent."
   },
   {
     "id": "gb-the-hut-group",
@@ -4854,10 +4450,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "British e-commerce group headquartered in Manchester with a bounty page and PGP key.",
-      "id": "Grup e-commerce Inggris yang berbasis di Manchester dengan halaman bounty dan kunci PGP."
-    }
+    "notes": "British e-commerce group headquartered in Manchester with a bounty page and PGP key."
   },
   {
     "id": "gb-the-national-archives",
@@ -4891,10 +4484,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
-      "id": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
-    }
+    "notes": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise."
   },
   {
     "id": "gb-the-national-lottery",
@@ -4928,10 +4518,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "UK National Lottery operator with a security page.",
-      "id": "Operator Lotere Nasional Inggris dengan halaman keamanan."
-    }
+    "notes": "UK National Lottery operator with a security page."
   },
   {
     "id": "gb-the-wallace-collection",
@@ -4965,10 +4552,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
-      "id": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
-    }
+    "notes": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise."
   },
   {
     "id": "gb-tribepad",
@@ -5002,10 +4586,7 @@
     "restriction": null,
     "source": "lissy93-bug-bounties",
     "featured_beginner": false,
-    "notes": {
-      "en": "Acknowledgement target 2 days. Check the official policy for current scope and rules.",
-      "id": "Target konfirmasi 2 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Acknowledgement target 2 days. Check the official policy for current scope and rules."
   },
   {
     "id": "gb-uk-gov-uk-vulnerability-reporting",
@@ -5040,10 +4621,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. official policy for GOV.UK domains whose security.txt points here; reports via HackerOne with written rules of engagement (ack ≤5 workdays, assessment ≤10); explicitly no bug-bounty reward; coordinated disclosure/publication after fix; public thanks page at vdp.cabinetoffice.gov.uk/thanks.txt",
-      "id": "Terbuka untuk peneliti internasional. HackerOne; tanpa bounty; disclosure terkoordinasi setelah perbaikan; halaman terima kasih publik di vdp.cabinetoffice.gov.uk/thanks.txt; perlindungan terbatas pada tindakan untuk menemukan/mengonfirmasi kerentanan dan pengajuan laporan, bukan lisensi umum; hanya scope terdaftar dan berhenti pada PoC"
-    }
+    "notes": "Open to international researchers. official policy for GOV.UK domains whose security.txt points here; reports via HackerOne with written rules of engagement (ack ≤5 workdays, assessment ≤10); explicitly no bug-bounty reward; coordinated disclosure/publication after fix; public thanks page at vdp.cabinetoffice.gov.uk/thanks.txt"
   },
   {
     "id": "gb-uk-hydrographic-office",
@@ -5078,10 +4656,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Disclosure policy for UKHO systems including Admiralty websites; reports go through the submission channel linked on the policy page and no monetary rewards are offered. Check the official policy for current scope and rules.",
-      "id": "Kebijakan pengungkapan untuk sistem UKHO termasuk situs Admiralty; laporan dikirim melalui kanal pengiriman yang tertaut di halaman kebijakan dan tidak ada imbalan uang. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
-    }
+    "notes": "Disclosure policy for UKHO systems including Admiralty websites; reports go through the submission channel linked on the policy page and no monetary rewards are offered. Check the official policy for current scope and rules."
   },
   {
     "id": "gb-uk-ministry-of-defence",
@@ -5115,10 +4690,7 @@
     "restriction": null,
     "source": "public-bugbounty-programs",
     "featured_beginner": false,
-    "notes": {
-      "en": "GOV.UK guidance for reporting vulnerabilities on Ministry of Defence systems routes reports via the HackerOne portal, promises no prosecution for good-faith researchers acting in accordance with the policy, and explicitly offers no monetary rewards.",
-      "id": "Panduan GOV.UK untuk melaporkan kerentanan pada sistem Ministry of Defence mengarahkan laporan lewat portal HackerOne, menjanjikan tidak ada penuntutan bagi peneliti beritikad baik yang bertindak sesuai kebijakan, dan secara tegas tidak menawarkan imbalan uang."
-    }
+    "notes": "GOV.UK guidance for reporting vulnerabilities on Ministry of Defence systems routes reports via the HackerOne portal, promises no prosecution for good-faith researchers acting in accordance with the policy, and explicitly offers no monetary rewards."
   },
   {
     "id": "gb-uk-parliament",
@@ -5153,10 +4725,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. HackerOne form across *.parliament.uk; terms on the form; read before testing",
-      "id": "Terbuka untuk peneliti internasional. formulir HackerOne di seluruh *.parliament.uk; syarat di formulir; baca sebelum menguji"
-    }
+    "notes": "Open to international researchers. HackerOne form across *.parliament.uk; terms on the form; read before testing"
   },
   {
     "id": "gb-university-of-chichester",
@@ -5190,10 +4759,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University VDP with responsible disclosure terms but no non-prosecution pledge or safe harbor.",
-      "id": "VDP universitas dengan ketentuan pengungkapan bertanggung jawab tetapi tanpa janji non-penuntutan atau safe harbor."
-    }
+    "notes": "University VDP with responsible disclosure terms but no non-prosecution pledge or safe harbor."
   },
   {
     "category": "university",
@@ -5213,10 +4779,7 @@
       "EN"
     ],
     "name": "University of Edinburgh",
-    "notes": {
-      "en": "Short responsible-disclosure page with an email intake; it does not state safe harbor or testing authorization.",
-      "id": "Halaman pengungkapan bertanggung jawab yang singkat dengan saluran email; tidak menyebut safe harbor atau izin pengujian."
-    },
+    "notes": "Short responsible-disclosure page with an email intake; it does not state safe harbor or testing authorization.",
     "official_url": "https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities",
     "pgp_key_url": null,
     "policy_url": "https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities",
@@ -5226,10 +4789,7 @@
     ],
     "restriction": null,
     "reward": "none",
-    "reward_details": {
-      "en": "No reward: the page says it cannot operate a bug bounty scheme.",
-      "id": "Tanpa imbalan: halaman menyebut tidak dapat menjalankan skema bug bounty."
-    },
+    "reward_details": "No reward: the page says it cannot operate a bug bounty scheme.",
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "securitytxt_url": null,
@@ -5267,10 +4827,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "public credit (37 names); ack ≤5 workdays; ⚠️ automated scanners banned; stop after first vuln",
-      "id": "kredit publik (37 nama); ack ≤5 hari kerja; ⚠️ scanner otomatis dilarang; berhenti setelah vuln pertama"
-    }
+    "notes": "public credit (37 names); ack ≤5 workdays; ⚠️ automated scanners banned; stop after first vuln"
   },
   {
     "id": "gb-university-of-warwick",
@@ -5304,10 +4861,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University of Warwick publishes a security.txt (Expires 2027-02-28) directing reports to the WAR-CSIIRT team by email, with a published PGP key. No standalone vulnerability disclosure policy page was found at verification time.",
-      "id": "University of Warwick menerbitkan security.txt (kedaluwarsa 2027-02-28) yang mengarahkan laporan ke tim WAR-CSIIRT via email, dengan kunci PGP yang dipublikasikan. Tidak ditemukan halaman kebijakan disclosure terpisah saat verifikasi."
-    },
+    "notes": "University of Warwick publishes a security.txt (Expires 2027-02-28) directing reports to the WAR-CSIIRT team by email, with a published PGP key. No standalone vulnerability disclosure policy page was found at verification time.",
     "program_type": "passive"
   },
   {
@@ -5342,10 +4896,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "University VDP with explicit safe harbor and hall of fame.",
-      "id": "VDP universitas dengan safe harbor eksplisit dan hall of fame."
-    }
+    "notes": "University VDP with explicit safe harbor and hall of fame."
   },
   {
     "id": "gb-usecure",
@@ -5379,15 +4930,11 @@
     ],
     "restriction": {
       "type": "permission_first",
-      "en": "No security testing of usecure systems without prior written approval from usecure",
-      "id": "Tidak ada pengujian keamanan sistem usecure tanpa persetujuan tertulis sebelumnya dari usecure"
+      "description": "No security testing of usecure systems without prior written approval from usecure"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No testing authorization is stated; report only findings you already have. Testing without prior written approval is not authorised; customers may request approval by email.",
-      "id": "Pengujian tanpa persetujuan tertulis sebelumnya tidak diizinkan; pelanggan dapat meminta persetujuan lewat email. Tidak ada izin pengujian yang dinyatakan; laporkan hanya temuan yang sudah dimiliki. "
-    }
+    "notes": "No testing authorization is stated; report only findings you already have. Testing without prior written approval is not authorised; customers may request approval by email."
   },
   {
     "id": "gb-utonomy",
@@ -5421,10 +4968,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Gas grid technology company with a coordinated vulnerability disclosure policy and explicit safe harbour; reporter credit only with consent and not generally public.",
-      "id": "Perusahaan teknologi jaringan gas dengan kebijakan coordinated vulnerability disclosure dan safe harbour eksplisit; kredit pelapor hanya dengan persetujuan dan umumnya tidak publik."
-    }
+    "notes": "Gas grid technology company with a coordinated vulnerability disclosure policy and explicit safe harbour; reporter credit only with consent and not generally public."
   },
   {
     "id": "gb-vale-of-white-horse-district-council",
@@ -5458,10 +5002,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. via CivicUK; no written SLA",
-      "id": "Terbuka untuk peneliti internasional. via CivicUK; tanpa SLA tertulis"
-    }
+    "notes": "Open to international researchers. via CivicUK; no written SLA"
   },
   {
     "id": "gb-wealden-district-council",
@@ -5496,10 +5037,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. security@wealden.gov.uk; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. security@wealden.gov.uk; baseline NCSC"
-    }
+    "notes": "Open to international researchers. security@wealden.gov.uk; NCSC baseline"
   },
   {
     "id": "gb-welsh-government",
@@ -5534,10 +5072,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. HackerOne profile feedback as recognition; SLA 5/10 days",
-      "id": "Terbuka untuk peneliti internasional. umpan balik profil HackerOne sebagai pengakuan; SLA 5/10 hari"
-    }
+    "notes": "Open to international researchers. HackerOne profile feedback as recognition; SLA 5/10 days"
   },
   {
     "id": "gb-west-suffolk-council",
@@ -5573,10 +5108,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 days",
-      "id": "Terbuka untuk peneliti internasional. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 hari"
-    }
+    "notes": "Open to international researchers. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 days"
   },
   {
     "id": "gb-west-yorkshire-fire-rescue-service",
@@ -5610,10 +5142,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. none stated (NCSC baseline); verified fire service (via BigBlueDoor); security.txt lacks Expires/Last-Updated fields; passive-findings channel",
-      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); layanan pemadam kebakaran terverifikasi (via BigBlueDoor); security.txt tanpa field Expires/Last-Updated; kanal temuan pasif"
-    }
+    "notes": "Open to international researchers. none stated (NCSC baseline); verified fire service (via BigBlueDoor); security.txt lacks Expires/Last-Updated fields; passive-findings channel"
   },
   {
     "id": "gb-westminster-city-council",
@@ -5647,10 +5176,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. via web agency Big Blue Door; NCSC baseline",
-      "id": "Terbuka untuk peneliti internasional. via agensi web Big Blue Door; baseline NCSC"
-    }
+    "notes": "Open to international researchers. via web agency Big Blue Door; NCSC baseline"
   },
   {
     "id": "gb-worcestershire-county-council",
@@ -5685,9 +5211,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. none stated (NCSC baseline); council's own cybersecurity@worcestershire.gov.uk mailbox (not an agency), valid to 2027-02-21; passive-findings channel",
-      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); kotak surat cybersecurity@worcestershire.gov.uk milik council sendiri (bukan agensi), berlaku s.d. 2027-02-21; kanal temuan pasif"
-    }
+    "notes": "Open to international researchers. none stated (NCSC baseline); council's own cybersecurity@worcestershire.gov.uk mailbox (not an agency), valid to 2027-02-21; passive-findings channel"
   }
 ]

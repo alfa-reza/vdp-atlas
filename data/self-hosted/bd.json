@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "HoF + advisory credit; 24h ack; multi-tenant HR auth/billing/API surface",
-      "id": "HoF + kredit advisory; ack 24 jam; permukaan auth/billing/API multi-tenant"
-    }
+    "notes": "HoF + advisory credit; 24h ack; multi-tenant HR auth/billing/API surface"
   },
   {
     "category": "university",
@@ -57,10 +54,7 @@
       "EN"
     ],
     "name": "Bangladesh University",
-    "notes": {
-      "en": "Institutional security.txt from Bangladesh University (Dhaka) with a dedicated security mailbox, Bengali and English as preferred languages, and a 2027 expiry. No policy is linked, so safe-harbor and reward terms are not published.",
-      "id": "security.txt institusional dari Bangladesh University (Dhaka) dengan kotak surat keamanan khusus, bahasa Bengali dan Inggris sebagai bahasa pilihan, serta masa berlaku 2027. Tidak ada kebijakan yang ditautkan, sehingga ketentuan safe harbor dan imbalan tidak dipublikasikan."
-    },
+    "notes": "Institutional security.txt from Bangladesh University (Dhaka) with a dedicated security mailbox, Bengali and English as preferred languages, and a 2027 expiry. No policy is linked, so safe-harbor and reward terms are not published.",
     "official_url": "https://bu.edu.bd/",
     "pgp_key_url": null,
     "policy_url": null,
@@ -108,10 +102,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "official VDP page: explicit safe harbor (no prosecution of good-faith researchers); ack ≤72 hours, triage & retest; public \"Security Testing Helpers\" recognition (1 name so far: Sh3kaf, reported 2026-10-14, fix confirmed 2026-11-05); explicitly no money (beta platform)",
-      "id": "halaman VDP resmi: safe harbor eksplisit (tidak menuntut peneliti itikad baik); ack ≤72 jam, triase & retest; pengakuan publik \"Security Testing Helpers\" (1 nama sejauh ini: Sh3kaf, lapor 2026-10-14, perbaikan terkonfirmasi 2026-11-05); eksplisit tanpa uang (platform beta)"
-    }
+    "notes": "official VDP page: explicit safe harbor (no prosecution of good-faith researchers); ack ≤72 hours, triage & retest; public \"Security Testing Helpers\" recognition (1 name so far: Sh3kaf, reported 2026-10-14, fix confirmed 2026-11-05); explicitly no money (beta platform)"
   },
   {
     "id": "bd-bgd-e-gov-cirt-incident-reporting",
@@ -146,10 +137,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Online incident form of the Bangladesh Computer Council CIRT with reporter details, affected domain/IP, evidence upload and incident type. No vulnerability disclosure terms, safe harbor, HoF or reward are published.",
-      "id": "Formulir insiden daring CIRT Bangladesh Computer Council dengan data pelapor, domain/IP terdampak, unggahan bukti, dan jenis insiden. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah."
-    }
+    "notes": "Online incident form of the Bangladesh Computer Council CIRT with reporter details, affected domain/IP, evidence upload and incident type. No vulnerability disclosure terms, safe harbor, HoF or reward are published."
   },
   {
     "id": "bd-civic-bd-vulnerability-disclosure-policy",
@@ -184,10 +172,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "civic.bd is described as a national digital civic operating system that handles citizen complaint data. Scope: civic.bd and *.civic.bd, authenticated and unauthenticated; third-party dependencies and routed agency systems excluded. Reports to security@civic.bd; acknowledgment target within 72 hours. Safe harbor: no legal action for good-faith compliance. No public disclosure before remediation; no HoF or bounty stated.",
-      "id": "civic.bd dijelaskan sebagai sistem operasi sipil digital nasional yang menangani data pengaduan warga. Cakupan: civic.bd dan *.civic.bd, permukaan terautentikasi maupun tidak; dependensi pihak ketiga dan sistem instansi yang dirutekan dikecualikan. Laporan ke security@civic.bd; target konfirmasi 72 jam. Safe harbor: tidak ada tindakan hukum bagi kepatuhan beriktikad baik. Dilarang mengungkap publik sebelum perbaikan; tidak ada Hall of Fame atau bounty."
-    }
+    "notes": "civic.bd is described as a national digital civic operating system that handles citizen complaint data. Scope: civic.bd and *.civic.bd, authenticated and unauthenticated; third-party dependencies and routed agency systems excluded. Reports to security@civic.bd; acknowledgment target within 72 hours. Safe harbor: no legal action for good-faith compliance. No public disclosure before remediation; no HoF or bounty stated."
   },
   {
     "id": "bd-gems-gov-bd",
@@ -221,10 +206,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; government security.txt, newly recorded; other government sites route via BGD e-GOV CIRT; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; security.txt pemerintah, baru tercatat; situs pemerintah lain lewat BGD e-GOV CIRT; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; government security.txt, newly recorded; other government sites route via BGD e-GOV CIRT; passive-findings channel"
   },
   {
     "id": "bd-grameenphone",
@@ -258,10 +240,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live.",
-      "id": "security.txt sesuai RFC 9116 dengan kontak keamanan informasi khusus. Tanggal Expires (2025-12-29) sudah lewat sehingga berkas ini kedaluwarsa, tetapi masih disajikan secara aktif."
-    },
+    "notes": "RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live.",
     "program_type": "passive"
   },
   {
@@ -296,10 +275,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Report to support@gsmtel.com.bd with subject '[SECURITY DISCLOSURE]'. Test only with accounts you own; no DoS, brute-force, social engineering or bulk scraping.",
-      "id": "Laporkan ke support@gsmtel.com.bd dengan subjek '[SECURITY DISCLOSURE]'. Uji hanya dengan akun milik sendiri; dilarang DoS, brute-force, rekayasa sosial, atau scraping massal."
-    }
+    "notes": "Report to support@gsmtel.com.bd with subject '[SECURITY DISCLOSURE]'. Test only with accounts you own; no DoS, brute-force, social engineering or bulk scraping."
   },
   {
     "id": "bd-land-gov-bd",
@@ -334,10 +310,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "security.txt expired; ask first",
-      "id": "security.txt kedaluwarsa; tanya dulu"
-    }
+    "notes": "security.txt expired; ask first"
   },
   {
     "id": "bd-ldtax",
@@ -372,10 +345,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "land-tax service; developer Gmail contact; passive findings only; citizen data; extra care",
-      "id": "layanan pajak tanah; kontak Gmail pengembang; temuan pasif saja; data warga; ekstra hati-hati"
-    }
+    "notes": "land-tax service; developer Gmail contact; passive findings only; citizen data; extra care"
   },
   {
     "id": "bd-meetpure",
@@ -409,10 +379,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security page and RFC 9116 security.txt with a compliance officer contact. The page promises no legal action against good-faith reporters who follow the guidelines and offers credit if the reporter wishes.",
-      "id": "Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak petugas kepatuhan. Halaman tersebut menjanjikan tidak ada tindakan hukum terhadap pelapor beritikad baik yang mengikuti panduan dan menawarkan kredit jika pelapor menginginkannya."
-    },
+    "notes": "Security page and RFC 9116 security.txt with a compliance officer contact. The page promises no legal action against good-faith reporters who follow the guidelines and offers credit if the reporter wishes.",
     "program_type": "active"
   },
   {
@@ -447,10 +414,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National Cyber Security Agency (successor of the Digital Security Agency) runs the Cyber Incident Reporting System (CIRS) at report.ncsa.gov.bd, launched on 4 August 2026 for reporting cyber incidents. It is an incident-reporting channel, not a vulnerability disclosure or bug bounty program. The agency site blocks some datacenter networks, but the CIRS service is linked from the official NCSA homepage.",
-      "id": "Badan Keamanan Siber Nasional (penerus Badan Keamanan Digital) mengoperasikan Sistem Pelaporan Insiden Siber (CIRS) di report.ncsa.gov.bd, yang diluncurkan pada 4 Agustus 2026 untuk melaporkan insiden siber. Ini adalah saluran pelaporan insiden, bukan program pengungkapan kerentanan atau bug bounty. Situs lembaga ini memblokir sebagian jaringan datacenter, tetapi layanan CIRS ditautkan dari beranda resmi NCSA."
-    },
+    "notes": "National Cyber Security Agency (successor of the Digital Security Agency) runs the Cyber Incident Reporting System (CIRS) at report.ncsa.gov.bd, launched on 4 August 2026 for reporting cyber incidents. It is an incident-reporting channel, not a vulnerability disclosure or bug bounty program. The agency site blocks some datacenter networks, but the CIRS service is linked from the official NCSA homepage.",
     "program_type": "passive"
   },
   {
@@ -485,10 +449,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "RFC 9116 security.txt published at /.well-known/security.txt with a dedicated infosec contact; no policy, safe harbor, or reward text is published.",
-      "id": "security.txt sesuai RFC 9116 dipublikasikan di /.well-known/security.txt dengan kontak infosec khusus; tidak ada teks kebijakan, safe harbor, atau imbalan yang dipublikasikan."
-    },
+    "notes": "RFC 9116 security.txt published at /.well-known/security.txt with a dedicated infosec contact; no policy, safe harbor, or reward text is published.",
     "program_type": "passive"
   },
   {
@@ -523,10 +484,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Email with subject line SECURITY; credit given to reporters who wish to be named. Do not access or delete institutional data.",
-      "id": "Kirim email dengan subjek SECURITY; kredit diberikan kepada pelapor yang ingin disebutkan namanya. Jangan mengakses atau menghapus data institusi."
-    }
+    "notes": "Email with subject line SECURITY; credit given to reporters who wish to be named. Do not access or delete institutional data."
   },
   {
     "id": "bd-nvdp-national-vulnerability-disclosure-program-bcsi",
@@ -553,24 +511,17 @@
       "none"
     ],
     "reward": "paid",
-    "reward_details": {
-      "en": "likely paid",
-      "id": "likely paid"
-    },
+    "reward_details": "likely paid",
     "languages": [
       "EN"
     ],
     "restriction": {
       "type": "invite_only",
-      "en": "invite-only",
-      "id": "khusus undangan"
+      "description": "invite-only"
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "National Vulnerability Disclosure Program portal is invite-only, live page details unverified.",
-      "id": "Portal National Vulnerability Disclosure Program hanya dengan undangan, detail halaman langsung belum terverifikasi."
-    }
+    "notes": "National Vulnerability Disclosure Program portal is invite-only, live page details unverified."
   },
   {
     "id": "bd-oi-technologies",
@@ -600,20 +551,14 @@
       "letter"
     ],
     "reward": "token",
-    "reward_details": {
-      "en": "No paid bug bounty. Qualifying reports can earn Hall of Fame recognition, Oi swag, and a certificate or appreciation letter.",
-      "id": "Tidak ada bug bounty berbayar. Laporan yang memenuhi syarat dapat memperoleh pengakuan Hall of Fame, swag Oi, serta sertifikat atau surat penghargaan."
-    },
+    "reward_details": "No paid bug bounty. Qualifying reports can earn Hall of Fame recognition, Oi swag, and a certificate or appreciation letter.",
     "languages": [
       "EN"
     ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Self-published VDP with a report form, an email contact, and explicit safe harbor. It offers no money, but recognition includes a Hall of Fame, swag, and a certificate or appreciation letter.",
-      "id": "VDP yang diterbitkan sendiri dengan formulir laporan, kontak email, dan safe harbor eksplisit. Tidak ada imbalan uang, tetapi pengakuan mencakup Hall of Fame, swag, serta sertifikat atau surat penghargaan."
-    },
+    "notes": "Self-published VDP with a report form, an email contact, and explicit safe harbor. It offers no money, but recognition includes a Hall of Fame, swag, and a certificate or appreciation letter.",
     "program_type": "active"
   },
   {
@@ -648,10 +593,7 @@
     "restriction": null,
     "source": "diodb",
     "featured_beginner": false,
-    "notes": {
-      "en": "Pathao is a Bangladesh-based ride-sharing and delivery platform with a bug bounty page.",
-      "id": "Pathao adalah platform ride-sharing dan pengiriman asal Bangladesh dengan halaman bug bounty."
-    }
+    "notes": "Pathao is a Bangladesh-based ride-sharing and delivery platform with a bug bounty page."
   },
   {
     "id": "bd-shopup",
@@ -685,10 +627,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Hall of Fame + occasional swag, explicitly no money; confirm safe harbor in writing first (Bangladesh DSA/CSA risk); ack ≤5 workdays; automated scanners banned; public disclosure banned; security@shopup.org",
-      "id": "Hall of Fame + swag sesekali, eksplisit tanpa uang; konfirmasi safe harbor tertulis dulu (risiko DSA/CSA Bangladesh); akui ≤5 hari kerja; pemindai otomatis dilarang; disclosure publik dilarang; security@shopup.org"
-    }
+    "notes": "Hall of Fame + occasional swag, explicitly no money; confirm safe harbor in writing first (Bangladesh DSA/CSA risk); ack ≤5 workdays; automated scanners banned; public disclosure banned; security@shopup.org"
   },
   {
     "id": "bd-sohub-connect",
@@ -723,10 +662,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security page and RFC 9116 security.txt with a dedicated security contact. The page states that good-faith research will not face legal action and offers public acknowledgment with consent.",
-      "id": "Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak keamanan khusus. Halaman tersebut menyatakan bahwa riset dengan itikad baik tidak akan dituntut secara hukum dan menawarkan pengakuan publik dengan persetujuan peneliti."
-    },
+    "notes": "Security page and RFC 9116 security.txt with a dedicated security contact. The page states that good-faith research will not face legal action and offers public acknowledgment with consent.",
     "program_type": "active"
   },
   {
@@ -761,10 +697,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security policy includes a responsible-disclosure section: reports acknowledged within 2 business days and coordinated. No paid bug bounty.",
-      "id": "Kebijakan keamanan mencakup bagian pengungkapan bertanggung jawab: laporan dikonfirmasi dalam 2 hari kerja dan dikoordinasikan. Tidak ada bug bounty berbayar."
-    }
+    "notes": "Security policy includes a responsible-disclosure section: reports acknowledged within 2 business days and coordinated. No paid bug bounty."
   },
   {
     "id": "bd-ucare-responsible-disclosure",
@@ -798,10 +731,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "No cash bounty, but a certificate of recognition is offered; Contributors list is published. No explicit safe-harbor statement.",
-      "id": "Tidak ada hadiah uang, tetapi sertifikat penghargaan ditawarkan; daftar Kontributor dipublikasikan. Tidak ada pernyataan safe harbor eksplisit."
-    }
+    "notes": "No cash bounty, but a certificate of recognition is offered; Contributors list is published. No explicit safe-harbor statement."
   },
   {
     "id": "bd-zeroday-test",
@@ -835,9 +765,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "global Hall of Fame; \"we will not take any legal action\" for policy-compliant reports; scope limited to *.zerodaytest.com; new/niche platform, low competition",
-      "id": "Hall of Fame global; \"we will not take any legal action\" untuk laporan sesuai kebijakan; cakupan terbatas *.zerodaytest.com; platform baru/niche, kompetisi rendah"
-    }
+    "notes": "global Hall of Fame; \"we will not take any legal action\" for policy-compliant reports; scope limited to *.zerodaytest.com; new/niche platform, low competition"
   }
 ]

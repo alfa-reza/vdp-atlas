@@ -32,10 +32,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Disclosure policy and security.txt of the Maldivian payment service. Reports go by email to admin@fahipay.mv and receipt is acknowledged within 48 hours. No safe harbor statement and no reward.",
-      "id": "Kebijakan pengungkapan dan security.txt dari layanan pembayaran Maladewa. Laporan dikirim lewat email ke admin@fahipay.mv dan tanda terima dikonfirmasi dalam 48 jam. Tidak ada pernyataan safe harbor dan tidak ada imbalan."
-    },
+    "notes": "Disclosure policy and security.txt of the Maldivian payment service. Reports go by email to admin@fahipay.mv and receipt is acknowledged within 48 hours. No safe harbor statement and no reward.",
     "program_type": "passive"
   },
   {
@@ -70,10 +67,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "non-commercial program inviting vulnerability reports on NCSA/national digital systems (CVSS v3.1 scoring); verifiable official certificate after identity verification, explicitly no monetary reward; only safe verification without impact is tolerated; exploitation, exfiltration, or intrusive testing can lead to disqualification and legal action",
-      "id": "sertifikat resmi terverifikasi untuk disclosure valid (skala CVSS v3.1); verifikasi aman saja; tanpa eksploitasi, exfiltration, atau modifikasi; scope situs pemerintah Maladewa terverifikasi"
-    }
+    "notes": "non-commercial program inviting vulnerability reports on NCSA/national digital systems (CVSS v3.1 scoring); verifiable official certificate after identity verification, explicitly no monetary reward; only safe verification without impact is tolerated; exploitation, exfiltration, or intrusive testing can lead to disqualification and legal action"
   },
   {
     "id": "mv-one-gov",
@@ -106,10 +100,7 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "Security.txt only. It points reports to security@mindco.mv, the team that runs the one.gov.mv platform; the same contact is published at www.gov.mv. No policy page and no reward information.",
-      "id": "Hanya security.txt. Kontak mengarahkan laporan ke security@mindco.mv, tim yang menjalankan platform one.gov.mv; kontak yang sama juga dipublikasikan di www.gov.mv. Tidak ada halaman kebijakan dan tidak ada informasi imbalan."
-    },
+    "notes": "Security.txt only. It points reports to security@mindco.mv, the team that runs the one.gov.mv platform; the same contact is published at www.gov.mv. No policy page and no reward information.",
     "program_type": "passive"
   }
 ]

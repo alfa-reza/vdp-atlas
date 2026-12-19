@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "BN"
+  },
+  "entries": {
+    "bn-bcsa-vulnerability-disclosure": {
+      "notes": "VDP asosiasi keamanan siber nasional Brunei yang berbasis anggota. Laporan dikonfirmasi dalam 5 hari kerja, tersedia pengakuan publik bila diminta, tidak ada bounty berbayar, dan menerbitkan security.txt sesuai RFC 9116.",
+      "restriction": "Hanya uji akun yang Anda miliki atau yang telah Anda dapatkan izin tegas untuk menggunakannya."
+    },
+    "bn-brucert-cyber-security-brunei": {
+      "notes": "tanpa pengakuan yang dijanjikan; cert@brucert.org.bn; CERT nasional sejak 2004 (APCERT/FIRST/OIC-CERT); kanal temuan pasif"
+    }
+  },
+  "_hashes": {
+    "bn-bcsa-vulnerability-disclosure": {
+      "notes": "d458a415",
+      "restriction": "ef6ab58b"
+    },
+    "bn-brucert-cyber-security-brunei": {
+      "notes": "83a2aca1"
+    }
+  }
+}

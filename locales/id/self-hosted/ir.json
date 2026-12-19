@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "IR"
+  },
+  "entries": {
+    "ir-divar": {
+      "notes": "Bug bounty dengan cakupan pengujian terdefinisi pada aset Divar. Periksa tabel prioritas aset dan tingkat keparahan di halaman resmi sebelum menguji.",
+      "reward_details": "Program internasional hanya membayar temuan High dan Critical, hingga USD 7.500, dalam mata uang kripto setelah KYC paspor.",
+      "restriction": "Verifikasi identitas paspor diperlukan sebelum pembayaran."
+    },
+    "ir-maher-iran-national-cert": {
+      "notes": "Kanal pelaporan kerentanan CERT nasional; manajemen insiden dan kontak koordinasi; mekanisme pelaporan pasif."
+    }
+  },
+  "_hashes": {
+    "ir-divar": {
+      "notes": "45617b15",
+      "reward_details": "0f8fdedc",
+      "restriction": "6b0203aa"
+    },
+    "ir-maher-iran-national-cert": {
+      "notes": "6933e946"
+    }
+  }
+}

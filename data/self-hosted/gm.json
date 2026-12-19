@@ -31,9 +31,6 @@
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
-    "notes": {
-      "en": "no recognition promised; national CVD coordination channel, FIRST member since Nov 2026; report-vulnerability page requires direct browser verification; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kanal koordinasi CVD nasional, anggota FIRST sejak Nov 2026; halaman pelaporan kerentanan perlu diverifikasi langsung di browser; kanal temuan pasif"
-    }
+    "notes": "no recognition promised; national CVD coordination channel, FIRST member since Nov 2026; report-vulnerability page requires direct browser verification; passive-findings channel"
   }
 ]

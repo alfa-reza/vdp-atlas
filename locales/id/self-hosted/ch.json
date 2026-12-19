@@ -1,0 +1,1497 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "CH"
+  },
+  "entries": {
+    "ch-21-analytics": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-aare-seeland-mobil": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-aargau-verkehr-ag": {
+      "notes": "Operator kereta/bus regional (AVA) dan anak perusahaan, Aargau. Aturan data FADP Swiss; tanpa phishing, spam, brute force atau DoS. Tanpa batas peserta."
+    },
+    "ch-abraxas-informatik": {
+      "notes": "VDP untuk sistem Abraxas yang dapat diakses publik dengan hall of fame; periksa kebijakan resmi untuk cakupan dan aturan."
+    },
+    "ch-abuse-ch": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-adfinis": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-alpiq": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-antiphishing-ch": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-apfelkiste": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-asa-road-traffic-authorities": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-atzmaennig": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-authress": {
+      "notes": "SaaS otorisasi asal Swiss yang berkantor pusat di Winterthur dengan halaman pengungkapan dan security.txt. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    },
+    "ch-axa-versicherungen": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-baer-karrer": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-bauhaus-schweiz": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-bdo-schweiz": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-berner-fachhochschule": {
+      "notes": "Program coordinated vulnerability disclosure yang dikelola BFH; kebijakannya menjanjikan tidak ada tuntutan perdata atau pidana untuk laporan dengan itikad baik dan menyatakan program ini saat ini tidak memberikan kompensasi."
+    },
+    "ch-berner-kantonalbank": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-bernmobil": {
+      "notes": "Kebijakan pengungkapan ditautkan dari security.txt, tetapi teksnya tidak ada dalam bukti lokal; diperlakukan sebagai kontak pelaporan tanpa izin pengujian yang dinyatakan."
+    },
+    "ch-bithawk": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-blkb": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-blt-baselland-transport": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-brack-alltron": {
+      "notes": "security.txt grup mendorong pelaporan kerentanan teknis ke IT security Brack.Alltron; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-canton-of-aargau": {
+      "notes": "VDP tingkat kanton yang menyambut peneliti internasional."
+    },
+    "ch-canton-of-bern-kaio": {
+      "notes": "Terbuka untuk peneliti internasional. halaman CVD resmi KAIO dengan formulir pelaporan; halaman aturan (…/rahmenbedingungen-und-regeln--cvd-.html): safe harbor eksplisit (tidak ada langkah perdata/pidana bila aturan dipatuhi), tanpa kompensasi, anonim boleh; SLA DACH tercepat (ack ≤3 hari kerja, triase ≤5 hari kerja, koordinasi solusi ≤60 hari); tanpa HoF"
+    },
+    "ch-canton-of-geneva": {
+      "notes": "kebijakan disclosure resmi (FR: https://www.ge.ch/signaler-faille-securite/comment-signaler-vulnerabilite): beri waktu wajar untuk perbaikan sebelum disclosure, jangan ungkap ke pihak ketiga sebelum diperbaiki; scope = layanan administrasi kanton Jenewa; ditujukan bagi spesialis keamanan siber dan warga waspada; tanda terima dengan estimasi waktu pemrosesan ≤3 hari kerja; tanpa janji safe harbor"
+    },
+    "ch-canton-of-jura-rcju": {
+      "notes": "Terbuka untuk peneliti internasional. kredit nama dengan persetujuan + koordinasi CVE; CVD formal dwibahasa: tanda terima ≤5 hari kerja, triase ≤10, koordinasi remediasi ≤60 hari; anonim diperbolehkan; kanton kecil berbahasa Prancis, kompetisi sangat rendah; kemungkinan kelayakan reward via Bug Bounty Switzerland (lihat PAID)"
+    },
+    "ch-canton-of-valais": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa kredit yang dijanjikan; minta secara eksplisit; VDP resmi untuk semua aset digital kanton, embargo publikasi 90 hari; security-incidents@vs.ch; uji sangat konservatif, tanpa klausul non-penuntutan"
+    },
+    "ch-canton-ticino": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-caravan24": {
+      "notes": "security.txt menyatakan tidak ada program bounty dan memberi email untuk laporan kerentanan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-centre-patronal": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-cern": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "ch-cg-jung-institut": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-chuv": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-city-geneva-securitytxt": {
+      "notes": "security.txt diterbitkan oleh kota dengan kontak petugas keamanan informasinya."
+    },
+    "ch-city-lausanne-securitytxt": {
+      "notes": "security.txt mendorong pelaporan kerentanan teknis ke unit keamanan TI kota."
+    },
+    "ch-city-of-z-rich": {
+      "notes": "VDP munisipal dengan safe harbor eksplisit tertulis di kebijakan."
+    },
+    "ch-ckw": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-cloudscale": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-concordia": {
+      "notes": "Hanya kontak pelaporan; security.txt menyatakan tidak ada program bug bounty atau hadiah, dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-coop-genossenschaft": {
+      "notes": "security.txt grup memberi kontak pelaporan Coop dan mengarahkan laporan lewat platform; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-crans-montana-tourisme": {
+      "notes": "Kebijakan keamanan menyambut pelaporan kerentanan dengan itikad baik menurut aturan yang dinyatakan; periksa kebijakan resmi untuk cakupan dan batasannya."
+    },
+    "ch-css-versicherung": {
+      "notes": "Hanya kontak pelaporan; security.txt menyatakan tidak ada program bug bounty atau hadiah, dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-cyon": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-dalle-molle-institute-for-artificial-intelligence-idsia-u": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-datenschutzpartner": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-digicomp-academy": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-digitale-gesellschaft": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-digitec-galaxus": {
+      "notes": "VDP yang mengundang peneliti eksternal untuk menguji sistem dalam cakupan menurut aturan kebijakan; tidak ada bug bounty berbayar, pengakuan nonmoneter dapat diberikan."
+    },
+    "ch-dnip": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-dq-solutions": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-ea-foundation-org": {
+      "notes": "Effective Altruism Foundation adalah organisasi nirlaba yang berkantor pusat di Basel, Swiss."
+    },
+    "ch-ebas": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-ebl": {
+      "notes": "Hanya kontak pelaporan CSIRT sendiri dalam entri ini; tidak ada izin pengujian yang dinyatakan dalam bukti security.txt."
+    },
+    "ch-educa": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-egk-gesundheitskasse": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-eidgen-ssische-finanzmarktaufsicht-finma": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-elca-group": {
+      "notes": "security.txt menyatakan belum ada program bug bounty formal dan laporan dinilai per kasus. Tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-elektrizit-tswerk-der-stadt-z-rich-ewz": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-elektrizit-tswerke-des-kantons-z-rich-ekz": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-energie-360": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-enjoymedia": {
+      "notes": "security.txt meminta laporan kerentanan yang bertanggung jawab ke kontaknya sendiri; tidak ada undangan pengujian yang dinyatakan."
+    },
+    "ch-epfl": {
+      "notes": "Halaman keamanan IT ditandai 'For community members only' dan security.txt EPFL mencantumkan security@epfl.ch (kedaluwarsa 2026-01-02). Berita EPFL 2016 menyebut kemungkinan imbalan diskresioner untuk laporan pertama mahasiswa EPFL. Tidak ditemukan pernyataan safe harbor."
+    },
+    "ch-ephj": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-ergon-informatik-ag": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-eta-sa-manufacture-horlog-re-suisse": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-etavis": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-eth-zurich": {
+      "notes": "direklasifikasi dari pasif: security.txt resmi (kedaluwarsa 2028-01-31) mengundang laporan (\"we encourage you to report it to us\") di bawah Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) yang dikelola unit CISEC; eksplisit tanpa bug bounty dan tanpa akreditasi. Konfirmasi redaksi safe harbor kebijakan live sebelum uji aktif"
+    },
+    "ch-etools": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-eve-rave": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-ewl-luzern": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-exoscale-ch": {
+      "notes": "Penyedia cloud asal Swiss, Exoscale, memiliki halaman keamanan untuk pelaporan kerentanan."
+    },
+    "ch-expertsuisse": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-ffhs-fernfachhochschule": {
+      "notes": "security.txt bertanda tangan dari Swiss Distance University of Applied Sciences yang menunjuk ke kebijakan CVD miliknya sendiri. Kebijakan menyatakan tidak memberi izin melakukan pengujian keamanan terhadap sistem FFHS dan bahwa FFHS tidak memiliki bug bounty serta tidak membayar imbalan uang."
+    },
+    "ch-financescout24": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-flumroc-ag": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-fondation-barry-du-grand-saint-bernard": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-fondation-beyeler": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-fundraiso": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-galaxus": {
+      "notes": "Kebijakan coordinated vulnerability disclosure yang mengundang riset dan laporan beritikad baik dengan syarat yang dinyatakan."
+    },
+    "ch-galaxyweb": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-ghisler-software": {
+      "notes": "security.txt memberi email support sendiri dan halaman acknowledgements; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-gl-ckskette-swiss-solidarity": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-glamos-gletschermessnetz-schweiz": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-gr-ne-schweiz": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-grand-casino-baden": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-grande-dixence-sa": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-green-datacenter": {
+      "notes": "Kebijakan penetration testing eksternal menyambut pelanggan melakukan pengujian keamanan pada sebagian infrastruktur Green, dengan cakupan ditetapkan lebih dulu; periksa kebijakan resmi sebelum pengujian apa pun.",
+      "restriction": "Cakupan dan batasan penetration test harus ditetapkan lebih dulu bersama Green; kebijakan ini menyambut pelanggan menguji sebagian infrastrukturnya menurut aturan tersebut."
+    },
+    "ch-haute-cole-p-dagogique-du-valais-hep-valais": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-health-info-net-ag-hin": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-helsana": {
+      "notes": "security.txt menyatakan tidak ada program bug bounty dan bounty tidak dapat dibayar. Tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-hes-so-fribourg": {
+      "notes": "Kebijakan CVD mengatur pelaporan dan berterima kasih kepada pelapor, menyatakan tidak ada imbalan finansial, dan melarang penetration testing tanpa izin. Pengujian tidak diizinkan."
+    },
+    "ch-hochschule-luzern": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-hostpoint-ag": {
+      "notes": "Halaman bug bounty resmi mengundang laporan, menjanjikan tidak ada konsekuensi hukum untuk pelaporan bertanggung jawab, dan dapat membayar imbalan finansial per kasus."
+    },
+    "ch-hotelleriesuisse": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-hotelplan": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-hypothekarbank-lenzburg-ag": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-immerda-ch": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-infoguard-ag": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-insel-gruppe-ag": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-ipng-networks": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-isolutions": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-iudexnc": {
+      "notes": "Perangkat lunak pendukung keputusan untuk asuransi perlindungan hukum; kebijakan merujuk hukum Swiss. Safe harbour eksplisit, jendela pengungkapan terkoordinasi 90 hari, tanpa bounty, kredit publik atas permintaan. Uji hanya akun dan data sendiri; akun uji tidak disediakan."
+    },
+    "ch-iway": {
+      "notes": "security.txt resmi menyambut riset keamanan yang bertanggung jawab menurut pedoman pelaporannya; tidak ada bug bounty atau reward uang."
+    },
+    "ch-iwb": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2026-01-01; konfirmasi kontak masih dipantau."
+    },
+    "ch-jobcloud": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-kanton-basel-stadt": {
+      "notes": "Security.txt kedaluwarsa pada akhir 2025; hanya kontak pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-kanton-freiburg-securitytxt": {
+      "notes": "security.txt diterbitkan oleh kanton dengan kontak keamanan dan halaman kontak."
+    },
+    "ch-kanton-graubuenden-securitytxt": {
+      "notes": "security.txt diterbitkan oleh kanton dengan alamat kontak keamanan sendiri."
+    },
+    "ch-kanton-luzern-vdp": {
+      "notes": "Cakupan meliputi sistem yang dapat diakses publik di bawah *.lu.ch, *.edulu.ch dan *.sluz.ch. DoS, social engineering, brute force, modifikasi data dan ekstraksi data massal dilarang."
+    },
+    "ch-kanton-neuchatel-securitytxt": {
+      "notes": "security.txt menunjuk kunci PGP publik dan hall of fame."
+    },
+    "ch-kanton-schwyz": {
+      "notes": "Terbuka untuk peneliti internasional. tanpa pengakuan yang dijanjikan; security.txt kanton resmi (incidents.afi@sz.ch), kedaluwarsa 2026-12-31; periksa ulang sebelum memakai; kanal temuan pasif"
+    },
+    "ch-kanton-st-gallen": {
+      "notes": "Terbuka untuk peneliti internasional. Apresiasi saja, eksplisit tanpa kompensasi moneter; security.txt kanton resmi (cms.sk@sg.ch), berlaku s.d. 2027-11-01; kanal temuan pasif; jalur security.txt ini tidak memberi izin pengujian dan tanpa safe harbor. Terpisah, kanton menjalankan program bug bounty berbayar untuk aplikasi kritis (mis. E-Login, suite VOTING via Abraxas) dengan ketentuan safe harbor: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html"
+    },
+    "ch-kanton-vaud-vdp": {
+      "notes": "security.txt menunjuk VDP di vd.ch/vdp dan securite.ssi@vd.ch; halaman kebijakan tidak dapat dibaca oleh crawler."
+    },
+    "ch-kanton-zug-securitytxt": {
+      "notes": "security.txt meminta peneliti melaporkan kerentanan teknis ke organisasi keamanan TI kanton."
+    },
+    "ch-kantonsspital-aarau": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-kantonsspital-baselland": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-kantonsspital-graubuenden": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-kantonsspital-winterthur": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-kibag": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-klett-und-balmer-verlag": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-konsumentenschutz": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-kraftwerke-oberhasli-ag": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-kuoni-reisen": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-label-schweizer-holz": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-lia-rumantscha": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-liip": {
+      "notes": "Bug bounty hanya untuk pengujian yang terdaftar dan terkonfirmasi; periksa kebijakan resmi untuk cakupan, batas laju dan aturan.",
+      "reward_details": "Hadiah dapat dibayarkan atas kebijakan Liip semata; program ini tidak menimbulkan hak kontraktual atas pembayaran.",
+      "restriction": "Daftar melalui email dan tunggu konfirmasi tertulis sebelum pengujian aktif apa pun; alat otomatis dan agen AI memerlukan persetujuan eksplisit."
+    },
+    "ch-lindenhofgruppe": {
+      "notes": "Policy pelaporan di security.txt dengan batasan pengujian bertanggung jawab; policy ini tegas tidak memberi otorisasi atau imunitas dari tindakan hukum, jadi tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-locarno-festival": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-luzerner-kantonsspital": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-luzerner-psychiatrie": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2025-12-31; konfirmasi kontak masih dipantau."
+    },
+    "ch-medespoir": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-meteotest": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-migros": {
+      "notes": "Halaman kontak keamanan TI grup Migros tercantum di security.txt lintas domain grup; tidak ada izin pengujian yang dinyatakan di evidence."
+    },
+    "ch-migros-bank": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2025-12-31; konfirmasi kontak masih dipantau."
+    },
+    "ch-mobilesport": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-moltrust": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-mots-croises": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-nagra": {
+      "notes": "security.txt mendorong pelaporan kerentanan yang ditemukan dan menautkan policy VDP; teks policy tidak di-fetch, jadi tidak ada izin pengujian yang diklaim."
+    },
+    "ch-nexplore": {
+      "notes": "Policy disclosure resmi mengundang laporan kerentanan, menyatakan tanpa kompensasi, dan tidak memberi safe harbor; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2025-12-01."
+    },
+    "ch-nine": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-oneplus-ch-media": {
+      "notes": "security.txt mencantumkan email CSIRT CH Media untuk insiden keamanan; tidak ada izin pengujian yang dinyatakan di evidence."
+    },
+    "ch-outnow": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2024-07-07; konfirmasi kontak masih dipantau."
+    },
+    "ch-ovomaltine-wander": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2026-03-31; konfirmasi kontak masih dipantau."
+    },
+    "ch-pax": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-pdgr": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-perfactive": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-piratenpartei": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-plan-les-ouates": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-pmodwrc": {
+      "notes": "security.txt kedaluwarsa pada 2024 tetapi mencantumkan kontak pelaporan sendiri; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-pocketpc": {
+      "notes": "Kebijakan keamanan menyambut laporan kerentanan lewat email, menyatakan tidak ada bug bounty, dan melarang pengujian yang merusak; tidak ada undangan pengujian."
+    },
+    "ch-pomona": {
+      "notes": "security.txt operator untuk pomona.ch dan rro.ch mencantumkan kontak pelaporan sendiri; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-post": {
+      "notes": "VDP yang mengundang laporan atas produk dan layanan publik Swiss Post menurut aturan kebijakan, dengan safe harbor eksplisit untuk aktivitas yang patuh."
+    },
+    "ch-postfinance": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-powerpay": {
+      "notes": "Kebijakan keamanan Riverty mendorong laporan kerentanan yang bertanggung jawab lewat email dan melarang eksploitasi; hanya pelaporan, tidak ada undangan pengujian yang dinyatakan."
+    },
+    "ch-prem-ai": {
+      "notes": "Prem AI membangun produk AI berdaulat; security.txt-nya mencantumkan kontak keamanan dan kebijakan trust center. Kanal pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-primeo-energie": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-qoqa": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-radio24": {
+      "notes": "Domain radio CH Media berbagi email CSIRT untuk insiden keamanan; laporan kerentanan diarahkan ke program platform terkelola yang tidak dicatat di sini; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-rbs": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-redguard": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-regiondentsdumidi": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-reka": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-republik": {
+      "notes": "security.txt kedaluwarsa pada 2023 tetapi mencantumkan kontak pelaporan sendiri; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-retraitespopulaires": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-rhb": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-rts": {
+      "notes": "security.txt kedaluwarsa pada akhir 2025 tetapi mencantumkan kontak pelaporan sendiri; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-ruag": {
+      "notes": "security.txt mendorong pelaporan kerentanan teknis ke security operations RUAG; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-saint-bernard": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-sanitastroesch": {
+      "notes": "security.txt mencantumkan CSIRT grup Saint-Gobain sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-schifffahrt-vierwaldstaettersee": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-schweizerische-bankiervereinigung-swiss-banking": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Schweizerische Bankiervereinigung (Swiss Banking); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-schweizerisches-nationalmuseum": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-scimetrica": {
+      "notes": "security.txt operator untuk situs Scimetrica memberi halaman kontak terpusat; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-scip": {
+      "notes": "Halaman bug bounty resmi mengundang laporan kerentanan pada layanan scip dengan reward diskresioner; tidak ditemukan janji safe harbor pada teks kebijakan yang terbaca.",
+      "reward_details": "Reward diskresioner dapat berupa akun VulDB, pencantuman di Hall of Fame, buku, atau kompensasi uang untuk masalah yang sangat kritis."
+    },
+    "ch-scnat": {
+      "notes": "security.txt SCNAT mencantumkan kontak pelaporan yang juga dipakai situs anggota Swiss Physical Society; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-scuola-universitaria-professionale-della-svizzera-italiana-supsi": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Scuola universitaria professionale della Svizzera italiana (SUPSI); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-seantis-ag": {
+      "notes": "VDP Seantis AG dirujuk dari security.txt swissvotes.ch, mencakup aset digital yang dimiliki, dioperasikan, atau dipelihara Seantis, dengan safe harbor eksplisit dan pengakuan publik; tidak ada reward yang dinyatakan."
+    },
+    "ch-sgkb": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-sib-swiss-institute-of-bioinformatics": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan. Security.txt kedaluwarsa 2025-11-20; konfirmasi kontak masih dipantau."
+    },
+    "ch-sig-ge": {
+      "notes": "security.txt kedaluwarsa pada 2024 tetapi menyebut SIG dan mencantumkan kontak insiden sendiri; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-siwf": {
+      "notes": "security.txt mencantumkan kontak keamanan FMH untuk SIWF; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-skribble": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "ch-smood": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-snb": {
+      "notes": "Kebijakan disclosure resmi meminta peneliti yang menemukan kerentanan melaporkannya lewat email terenkripsi; dinyatakan tidak ada reward dan ada janji bersyarat untuk tidak mengambil tindakan hukum, tanpa mengundang pengujian."
+    },
+    "ch-snf": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-solnet": {
+      "notes": "security.txt menyambut laporan yang bertanggung jawab, menyatakan tidak ada bug bounty atau kompensasi, dan secara eksplisit menyatakan tidak mengizinkan pengujian keamanan."
+    },
+    "ch-solothurnerspitaeler": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-sportintegrity": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-srf": {
+      "notes": "Security.txt kedaluwarsa pada November 2026; hanya kontak pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-stadt-luzern": {
+      "notes": "Halaman imprint resmi dibaca langsung; siapa pun yang menemukan kerentanan pada sistem TI kota diminta melaporkannya melalui formulir kontak ke Fachstelle Digitale Sicherheit und Privatsphäre; hanya kanal pelaporan, tanpa undangan pengujian, scope atau janji safe harbor; entri pemerintah kota, berbeda dari program Kanton Luzern yang sudah tercatat"
+    },
+    "ch-stadt-thun": {
+      "notes": "Halaman VDP resmi dibaca langsung; safe harbor hukum eksplisit bagi riset yang mematuhi pedoman; scope mencakup sistem kota di bawah thun.ch, temuan pada www.thun.ch juga ke csirt@i-web.ch; respons pertama dalam satu minggu; Hall of Fame publik di halaman kebijakan dengan entri November 2024 dan Juli 2025; tidak ada reward uang yang dinyatakan"
+    },
+    "ch-stadt-zofingen": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Stadt Zofingen; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-stadtcasino-baden-group": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-steigerlegal": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-stiftung-auffangeinrichtung-bvg": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-strom": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-sumas": {
+      "notes": "security.txt hanya mencantumkan kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-sunrise": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Sunrise; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-suva": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Suva; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-swica": {
+      "notes": "VDP SWICA untuk riset kerentanan dengan itikad baik pada swica.ch dan sante24.ch, dengan safe harbor eksplisit; tidak ada reward atau pengakuan yang dinyatakan pada evidence kebijakan."
+    },
+    "ch-swiss-marketplace-group": {
+      "notes": "Halaman program pengungkapan kerentanan grup ditautkan dari security.txt, tetapi teksnya tidak ada dalam bukti lokal; diperlakukan sebagai saluran pelaporan tanpa izin pengujian yang dinyatakan."
+    },
+    "ch-swiss-national-cyber-security-center-ncsc-ch": {
+      "notes": "Pusat keamanan siber federal Swiss dengan halaman pelaporan kerentanan resmi untuk spesialis TI."
+    },
+    "ch-swiss-securitas-group": {
+      "notes": "security.txt grup mencantumkan kontak CSIRT, PSIRT, abuse, dan cybersecurity untuk securitas.ch dan securiton.ch; hanya pelaporan, tidak ada izin pengujian yang dinyatakan. Berbeda dari program Securitas Swedia."
+    },
+    "ch-swiss-tropical-and-public-health-institute-swiss-tph": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Swiss Tropical and Public Health Institute (Swiss TPH); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-swiss-txt": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke SWISS TXT; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-swisscard-aecs": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Swisscard AECS; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-swisscom": {
+      "notes": "Operator telekomunikasi Swiss dengan halaman bug bounty khusus."
+    },
+    "ch-switch-ch": {
+      "notes": "Yayasan jaringan akademik Swiss SWITCH dan kontak keamanan SWITCH-CERT."
+    },
+    "ch-sympany": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Sympany; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-televerbier-sa": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Téléverbier SA; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-thurbo-ag": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Thurbo AG; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-ticketcorner": {
+      "notes": "security.txt Ticketcorner mencantumkan kontak keamanan IT induk CTS Eventim; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-tissot": {
+      "notes": "security.txt mengarah ke halaman program pengungkapan kerentanan Tissot untuk laporan masalah keamanan; teks program tidak ada dalam bukti, jadi tidak ada undangan pengujian yang diklaim."
+    },
+    "ch-touring-club-schweiz-tcs": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Touring Club Schweiz (TCS); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-transports-publics-du-chablais-tpc": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Transports Publics du Chablais (TPC); tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-ubique": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Ubique; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-umb-ag": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke UMB AG; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-unicef-schweiz": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke UNICEF Schweiz; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-unisante": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Unisanté; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-universita-della-svizzera-italiana-usi": {
+      "notes": "Kontak keamanan USI dan formulir pelaporan insiden untuk staf, mahasiswa, dan pengunjung; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-universitaet-st-gallen": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Universität St.Gallen; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-universite-de-lausanne": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Université de Lausanne; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-university-of-bern": {
+      "notes": "security.txt institusional dari Universitas Bern; halaman insiden yang tertaut meminta responsible disclosure lewat email dan tidak memuat pernyataan safe harbor atau imbalan."
+    },
+    "ch-valiant-bank-ag": {
+      "notes": "VDP Valiant Bank menyambut pelaporan dengan itikad baik pada produk dan layanannya, dengan janji safe harbor legal dan pengakuan untuk laporan unik pertama; tidak ada reward yang dinyatakan pada evidence kebijakan."
+    },
+    "ch-varun-biniwale": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Varun Biniwale; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-vaud-promotion": {
+      "notes": "Kontak pelaporan security.txt saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-vellaci": {
+      "notes": "Kebijakan responsible disclosure Vellaci untuk aplikasi web, API, CLI, dan infrastrukturnya, dengan kredit di acknowledgements dan tanpa bug bounty berbayar."
+    },
+    "ch-verkehrsbetriebe-zuerich-vbz": {
+      "notes": "Domain VBZ menerbitkan kontak keamanan Stadt Zürich di security.txt; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-victorinox": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Victorinox; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-ville-d-orbe": {
+      "notes": "Kontak pelaporan diterbitkan di security.txt; tidak ada undangan pengujian dalam bukti, jadi pengujian tidak diizinkan."
+    },
+    "ch-ville-de-carouge": {
+      "notes": "Hanya kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-ville-de-meyrin": {
+      "notes": "security.txt kota mendorong pelaporan kerentanan teknis ke kontaknya sendiri; hanya pelaporan, tidak ada izin pengujian yang dinyatakan."
+    },
+    "ch-visana": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Visana; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-viseca-payment-services-sa": {
+      "notes": "Program CVD Viseca dengan formulir pelaporan dan email; pelapor dengan itikad baik diberi kredit nama dengan persetujuan dan program tidak menawarkan imbalan."
+    },
+    "ch-vshn-ag": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke VSHN AG; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-vz-vermoegenszentrum": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke VZ VermögensZentrum; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-weekend4two": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke weekend4two; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-wie-geht-s-dir": {
+      "notes": "security.txt kampanye merujuk kebijakan keamanan dan hall of fame, tetapi halaman kebijakan mengembalikan 404 pada evidence dan kontaknya alamat agensi; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan pada evidence saat ini."
+    },
+    "ch-woz-die-wochenzeitung": {
+      "notes": "security.txt WOZ mengarah ke saluran tip infoleak.ch dengan kunci PGP; hanya saluran pelaporan, tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-wwz-ag": {
+      "notes": "Kebijakan responsible disclosure WWZ mengizinkan riset dengan itikad baik pada sistem WWZ dengan safe harbor eksplisit; tidak ada bug bounty publik, laporan valid dapat diakui atas diskresi WWZ."
+    },
+    "ch-zentral-und-hochschulbibliothek-luzern": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Zentral- und Hochschulbibliothek Luzern; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-zhaw-zuercher-hochschule-fuer-angewandte-wissenschaften": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke ZHAW Zürcher Hochschule für Angewandte Wissenschaften; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-zitadel": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "ch-zuger-kantonalbank": {
+      "notes": "Kontak keamanan diterbitkan di security.txt untuk melaporkan masalah ke Zuger Kantonalbank; tidak ada undangan atau izin pengujian keamanan yang dinyatakan."
+    },
+    "ch-zurcher-kantonalbank": {
+      "notes": "Pembayaran terpublikasi hingga CHF 2.000. Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini.",
+      "reward_details": "CHF 100 to 2.000 menurut rentang pembayaran terpublikasi; periksa kebijakan resmi untuk tingkatan terkini."
+    }
+  },
+  "_hashes": {
+    "ch-21-analytics": {
+      "notes": "976a4329"
+    },
+    "ch-aare-seeland-mobil": {
+      "notes": "976a4329"
+    },
+    "ch-aargau-verkehr-ag": {
+      "notes": "a269585c"
+    },
+    "ch-abraxas-informatik": {
+      "notes": "a40dd81b"
+    },
+    "ch-abuse-ch": {
+      "notes": "976a4329"
+    },
+    "ch-adfinis": {
+      "notes": "976a4329"
+    },
+    "ch-alpiq": {
+      "notes": "976a4329"
+    },
+    "ch-antiphishing-ch": {
+      "notes": "976a4329"
+    },
+    "ch-apfelkiste": {
+      "notes": "976a4329"
+    },
+    "ch-asa-road-traffic-authorities": {
+      "notes": "976a4329"
+    },
+    "ch-atzmaennig": {
+      "notes": "8a6d0319"
+    },
+    "ch-authress": {
+      "notes": "cde25607"
+    },
+    "ch-axa-versicherungen": {
+      "notes": "976a4329"
+    },
+    "ch-baer-karrer": {
+      "notes": "976a4329"
+    },
+    "ch-bauhaus-schweiz": {
+      "notes": "976a4329"
+    },
+    "ch-bdo-schweiz": {
+      "notes": "976a4329"
+    },
+    "ch-berner-fachhochschule": {
+      "notes": "226a356d"
+    },
+    "ch-berner-kantonalbank": {
+      "notes": "976a4329"
+    },
+    "ch-bernmobil": {
+      "notes": "f4af3557"
+    },
+    "ch-bithawk": {
+      "notes": "976a4329"
+    },
+    "ch-blkb": {
+      "notes": "976a4329"
+    },
+    "ch-blt-baselland-transport": {
+      "notes": "976a4329"
+    },
+    "ch-brack-alltron": {
+      "notes": "09548361"
+    },
+    "ch-canton-of-aargau": {
+      "notes": "9980d94a"
+    },
+    "ch-canton-of-bern-kaio": {
+      "notes": "261cbd19"
+    },
+    "ch-canton-of-geneva": {
+      "notes": "3ffaf330"
+    },
+    "ch-canton-of-jura-rcju": {
+      "notes": "09e48b92"
+    },
+    "ch-canton-of-valais": {
+      "notes": "8eae1516"
+    },
+    "ch-canton-ticino": {
+      "notes": "8a6d0319"
+    },
+    "ch-caravan24": {
+      "notes": "34309fd9"
+    },
+    "ch-centre-patronal": {
+      "notes": "976a4329"
+    },
+    "ch-cern": {
+      "notes": "57839149"
+    },
+    "ch-cg-jung-institut": {
+      "notes": "fbce2a08"
+    },
+    "ch-chuv": {
+      "notes": "976a4329"
+    },
+    "ch-city-geneva-securitytxt": {
+      "notes": "e69b348b"
+    },
+    "ch-city-lausanne-securitytxt": {
+      "notes": "05af7971"
+    },
+    "ch-city-of-z-rich": {
+      "notes": "9606a316"
+    },
+    "ch-ckw": {
+      "notes": "976a4329"
+    },
+    "ch-cloudscale": {
+      "notes": "976a4329"
+    },
+    "ch-concordia": {
+      "notes": "6173bd6a"
+    },
+    "ch-coop-genossenschaft": {
+      "notes": "081c0a47"
+    },
+    "ch-crans-montana-tourisme": {
+      "notes": "97112cb9"
+    },
+    "ch-css-versicherung": {
+      "notes": "6173bd6a"
+    },
+    "ch-cyon": {
+      "notes": "976a4329"
+    },
+    "ch-dalle-molle-institute-for-artificial-intelligence-idsia-u": {
+      "notes": "8a6d0319"
+    },
+    "ch-datenschutzpartner": {
+      "notes": "976a4329"
+    },
+    "ch-digicomp-academy": {
+      "notes": "976a4329"
+    },
+    "ch-digitale-gesellschaft": {
+      "notes": "976a4329"
+    },
+    "ch-digitec-galaxus": {
+      "notes": "527ee352"
+    },
+    "ch-dnip": {
+      "notes": "976a4329"
+    },
+    "ch-dq-solutions": {
+      "notes": "976a4329"
+    },
+    "ch-ea-foundation-org": {
+      "notes": "fff5eaa8"
+    },
+    "ch-ebas": {
+      "notes": "976a4329"
+    },
+    "ch-ebl": {
+      "notes": "b79ee8ea"
+    },
+    "ch-educa": {
+      "notes": "976a4329"
+    },
+    "ch-egk-gesundheitskasse": {
+      "notes": "8a6d0319"
+    },
+    "ch-eidgen-ssische-finanzmarktaufsicht-finma": {
+      "notes": "8a6d0319"
+    },
+    "ch-elca-group": {
+      "notes": "d9954d58"
+    },
+    "ch-elektrizit-tswerk-der-stadt-z-rich-ewz": {
+      "notes": "8a6d0319"
+    },
+    "ch-elektrizit-tswerke-des-kantons-z-rich-ekz": {
+      "notes": "8a6d0319"
+    },
+    "ch-energie-360": {
+      "notes": "8a6d0319"
+    },
+    "ch-enjoymedia": {
+      "notes": "66dbb629"
+    },
+    "ch-epfl": {
+      "notes": "5188023b"
+    },
+    "ch-ephj": {
+      "notes": "8a6d0319"
+    },
+    "ch-ergon-informatik-ag": {
+      "notes": "8a6d0319"
+    },
+    "ch-eta-sa-manufacture-horlog-re-suisse": {
+      "notes": "8a6d0319"
+    },
+    "ch-etavis": {
+      "notes": "8a6d0319"
+    },
+    "ch-eth-zurich": {
+      "notes": "ac8de626"
+    },
+    "ch-etools": {
+      "notes": "8a6d0319"
+    },
+    "ch-eve-rave": {
+      "notes": "8a6d0319"
+    },
+    "ch-ewl-luzern": {
+      "notes": "8a6d0319"
+    },
+    "ch-exoscale-ch": {
+      "notes": "5e70bda6"
+    },
+    "ch-expertsuisse": {
+      "notes": "8a6d0319"
+    },
+    "ch-ffhs-fernfachhochschule": {
+      "notes": "b0df41c8"
+    },
+    "ch-financescout24": {
+      "notes": "8a6d0319"
+    },
+    "ch-flumroc-ag": {
+      "notes": "8a6d0319"
+    },
+    "ch-fondation-barry-du-grand-saint-bernard": {
+      "notes": "8a6d0319"
+    },
+    "ch-fondation-beyeler": {
+      "notes": "8a6d0319"
+    },
+    "ch-fundraiso": {
+      "notes": "8a6d0319"
+    },
+    "ch-galaxus": {
+      "notes": "1e1976c9"
+    },
+    "ch-galaxyweb": {
+      "notes": "8a6d0319"
+    },
+    "ch-ghisler-software": {
+      "notes": "7debda1e"
+    },
+    "ch-gl-ckskette-swiss-solidarity": {
+      "notes": "8a6d0319"
+    },
+    "ch-glamos-gletschermessnetz-schweiz": {
+      "notes": "8a6d0319"
+    },
+    "ch-gr-ne-schweiz": {
+      "notes": "8a6d0319"
+    },
+    "ch-grand-casino-baden": {
+      "notes": "8a6d0319"
+    },
+    "ch-grande-dixence-sa": {
+      "notes": "8a6d0319"
+    },
+    "ch-green-datacenter": {
+      "notes": "6962c0d0",
+      "restriction": "4ac7c875"
+    },
+    "ch-haute-cole-p-dagogique-du-valais-hep-valais": {
+      "notes": "8a6d0319"
+    },
+    "ch-health-info-net-ag-hin": {
+      "notes": "8a6d0319"
+    },
+    "ch-helsana": {
+      "notes": "9cb3a2bb"
+    },
+    "ch-hes-so-fribourg": {
+      "notes": "e77feae3"
+    },
+    "ch-hochschule-luzern": {
+      "notes": "8a6d0319"
+    },
+    "ch-hostpoint-ag": {
+      "notes": "423b6bb7"
+    },
+    "ch-hotelleriesuisse": {
+      "notes": "8a6d0319"
+    },
+    "ch-hotelplan": {
+      "notes": "8a6d0319"
+    },
+    "ch-hypothekarbank-lenzburg-ag": {
+      "notes": "8a6d0319"
+    },
+    "ch-immerda-ch": {
+      "notes": "8a6d0319"
+    },
+    "ch-infoguard-ag": {
+      "notes": "8a6d0319"
+    },
+    "ch-insel-gruppe-ag": {
+      "notes": "8a6d0319"
+    },
+    "ch-ipng-networks": {
+      "notes": "8a6d0319"
+    },
+    "ch-isolutions": {
+      "notes": "fbce2a08"
+    },
+    "ch-iudexnc": {
+      "notes": "0f9455ff"
+    },
+    "ch-iway": {
+      "notes": "607555bd"
+    },
+    "ch-iwb": {
+      "notes": "6af71c93"
+    },
+    "ch-jobcloud": {
+      "notes": "fbce2a08"
+    },
+    "ch-kanton-basel-stadt": {
+      "notes": "3c040126"
+    },
+    "ch-kanton-freiburg-securitytxt": {
+      "notes": "561b5b33"
+    },
+    "ch-kanton-graubuenden-securitytxt": {
+      "notes": "6527f3e6"
+    },
+    "ch-kanton-luzern-vdp": {
+      "notes": "1aca6a23"
+    },
+    "ch-kanton-neuchatel-securitytxt": {
+      "notes": "2fe254e0"
+    },
+    "ch-kanton-schwyz": {
+      "notes": "895d5ebe"
+    },
+    "ch-kanton-st-gallen": {
+      "notes": "29a9c1f4"
+    },
+    "ch-kanton-vaud-vdp": {
+      "notes": "17ac310d"
+    },
+    "ch-kanton-zug-securitytxt": {
+      "notes": "5b6926cb"
+    },
+    "ch-kantonsspital-aarau": {
+      "notes": "fbce2a08"
+    },
+    "ch-kantonsspital-baselland": {
+      "notes": "fbce2a08"
+    },
+    "ch-kantonsspital-graubuenden": {
+      "notes": "fbce2a08"
+    },
+    "ch-kantonsspital-winterthur": {
+      "notes": "fbce2a08"
+    },
+    "ch-kibag": {
+      "notes": "fbce2a08"
+    },
+    "ch-klett-und-balmer-verlag": {
+      "notes": "fbce2a08"
+    },
+    "ch-konsumentenschutz": {
+      "notes": "fbce2a08"
+    },
+    "ch-kraftwerke-oberhasli-ag": {
+      "notes": "8a6d0319"
+    },
+    "ch-kuoni-reisen": {
+      "notes": "fbce2a08"
+    },
+    "ch-label-schweizer-holz": {
+      "notes": "8a6d0319"
+    },
+    "ch-lia-rumantscha": {
+      "notes": "fbce2a08"
+    },
+    "ch-liip": {
+      "notes": "0070ec65",
+      "reward_details": "24a56b43",
+      "restriction": "c01e4b3d"
+    },
+    "ch-lindenhofgruppe": {
+      "notes": "6fa6428e"
+    },
+    "ch-locarno-festival": {
+      "notes": "fbce2a08"
+    },
+    "ch-luzerner-kantonsspital": {
+      "notes": "fbce2a08"
+    },
+    "ch-luzerner-psychiatrie": {
+      "notes": "1680dba9"
+    },
+    "ch-medespoir": {
+      "notes": "fbce2a08"
+    },
+    "ch-meteotest": {
+      "notes": "fbce2a08"
+    },
+    "ch-migros": {
+      "notes": "d69aa07e"
+    },
+    "ch-migros-bank": {
+      "notes": "1680dba9"
+    },
+    "ch-mobilesport": {
+      "notes": "fbce2a08"
+    },
+    "ch-moltrust": {
+      "notes": "fbce2a08"
+    },
+    "ch-mots-croises": {
+      "notes": "fbce2a08"
+    },
+    "ch-nagra": {
+      "notes": "14a51de9"
+    },
+    "ch-nexplore": {
+      "notes": "fad01680"
+    },
+    "ch-nine": {
+      "notes": "fbce2a08"
+    },
+    "ch-oneplus-ch-media": {
+      "notes": "32aa904f"
+    },
+    "ch-outnow": {
+      "notes": "9a7fd6d5"
+    },
+    "ch-ovomaltine-wander": {
+      "notes": "a2e03e38"
+    },
+    "ch-pax": {
+      "notes": "c0019e6b"
+    },
+    "ch-pdgr": {
+      "notes": "c0019e6b"
+    },
+    "ch-perfactive": {
+      "notes": "c0019e6b"
+    },
+    "ch-piratenpartei": {
+      "notes": "c0019e6b"
+    },
+    "ch-plan-les-ouates": {
+      "notes": "c0019e6b"
+    },
+    "ch-pmodwrc": {
+      "notes": "965cb147"
+    },
+    "ch-pocketpc": {
+      "notes": "81000d14"
+    },
+    "ch-pomona": {
+      "notes": "7ccc811f"
+    },
+    "ch-post": {
+      "notes": "c32a1569"
+    },
+    "ch-postfinance": {
+      "notes": "c0019e6b"
+    },
+    "ch-powerpay": {
+      "notes": "a05e06b2"
+    },
+    "ch-prem-ai": {
+      "notes": "7351e512"
+    },
+    "ch-primeo-energie": {
+      "notes": "c0019e6b"
+    },
+    "ch-qoqa": {
+      "notes": "c0019e6b"
+    },
+    "ch-radio24": {
+      "notes": "5998c15e"
+    },
+    "ch-rbs": {
+      "notes": "c0019e6b"
+    },
+    "ch-redguard": {
+      "notes": "c0019e6b"
+    },
+    "ch-regiondentsdumidi": {
+      "notes": "c0019e6b"
+    },
+    "ch-reka": {
+      "notes": "c0019e6b"
+    },
+    "ch-republik": {
+      "notes": "4bd467f7"
+    },
+    "ch-retraitespopulaires": {
+      "notes": "c0019e6b"
+    },
+    "ch-rhb": {
+      "notes": "c0019e6b"
+    },
+    "ch-rts": {
+      "notes": "947b5655"
+    },
+    "ch-ruag": {
+      "notes": "73d05e85"
+    },
+    "ch-saint-bernard": {
+      "notes": "c0019e6b"
+    },
+    "ch-sanitastroesch": {
+      "notes": "f77f2a7f"
+    },
+    "ch-schifffahrt-vierwaldstaettersee": {
+      "notes": "fbce2a08"
+    },
+    "ch-schweizerische-bankiervereinigung-swiss-banking": {
+      "notes": "da95ce14"
+    },
+    "ch-schweizerisches-nationalmuseum": {
+      "notes": "fbce2a08"
+    },
+    "ch-scimetrica": {
+      "notes": "acb69bbf"
+    },
+    "ch-scip": {
+      "notes": "63bbb9b0",
+      "reward_details": "2c4ffc26"
+    },
+    "ch-scnat": {
+      "notes": "cce667ef"
+    },
+    "ch-scuola-universitaria-professionale-della-svizzera-italiana-supsi": {
+      "notes": "41796dd1"
+    },
+    "ch-seantis-ag": {
+      "notes": "37e1243a"
+    },
+    "ch-sgkb": {
+      "notes": "c0019e6b"
+    },
+    "ch-sib-swiss-institute-of-bioinformatics": {
+      "notes": "24bd0e45"
+    },
+    "ch-sig-ge": {
+      "notes": "c88880d4"
+    },
+    "ch-siwf": {
+      "notes": "7892c8cd"
+    },
+    "ch-skribble": {
+      "notes": "57839149"
+    },
+    "ch-smood": {
+      "notes": "c0019e6b"
+    },
+    "ch-snb": {
+      "notes": "f88d53f6"
+    },
+    "ch-snf": {
+      "notes": "c0019e6b"
+    },
+    "ch-solnet": {
+      "notes": "76d7b955"
+    },
+    "ch-solothurnerspitaeler": {
+      "notes": "c0019e6b"
+    },
+    "ch-sportintegrity": {
+      "notes": "c0019e6b"
+    },
+    "ch-srf": {
+      "notes": "6a0c1e97"
+    },
+    "ch-stadt-luzern": {
+      "notes": "af87578e"
+    },
+    "ch-stadt-thun": {
+      "notes": "c6bd7a31"
+    },
+    "ch-stadt-zofingen": {
+      "notes": "a7a7167d"
+    },
+    "ch-stadtcasino-baden-group": {
+      "notes": "976a4329"
+    },
+    "ch-steigerlegal": {
+      "notes": "c0019e6b"
+    },
+    "ch-stiftung-auffangeinrichtung-bvg": {
+      "notes": "976a4329"
+    },
+    "ch-strom": {
+      "notes": "c0019e6b"
+    },
+    "ch-sumas": {
+      "notes": "c0019e6b"
+    },
+    "ch-sunrise": {
+      "notes": "3b932af1"
+    },
+    "ch-suva": {
+      "notes": "64658b19"
+    },
+    "ch-swica": {
+      "notes": "5765f054"
+    },
+    "ch-swiss-marketplace-group": {
+      "notes": "a72fe151"
+    },
+    "ch-swiss-national-cyber-security-center-ncsc-ch": {
+      "notes": "2576cd1a"
+    },
+    "ch-swiss-securitas-group": {
+      "notes": "cc30d67a"
+    },
+    "ch-swiss-tropical-and-public-health-institute-swiss-tph": {
+      "notes": "a7eb3353"
+    },
+    "ch-swiss-txt": {
+      "notes": "e14a4573"
+    },
+    "ch-swisscard-aecs": {
+      "notes": "f8d3f2bf"
+    },
+    "ch-swisscom": {
+      "notes": "3a993355"
+    },
+    "ch-switch-ch": {
+      "notes": "72210219"
+    },
+    "ch-sympany": {
+      "notes": "8479c154"
+    },
+    "ch-televerbier-sa": {
+      "notes": "c6f9b2c0"
+    },
+    "ch-thurbo-ag": {
+      "notes": "5063cece"
+    },
+    "ch-ticketcorner": {
+      "notes": "c353f714"
+    },
+    "ch-tissot": {
+      "notes": "98168503"
+    },
+    "ch-touring-club-schweiz-tcs": {
+      "notes": "9ec5539b"
+    },
+    "ch-transports-publics-du-chablais-tpc": {
+      "notes": "4fef1a32"
+    },
+    "ch-ubique": {
+      "notes": "6f6d87ac"
+    },
+    "ch-umb-ag": {
+      "notes": "1ed22f0d"
+    },
+    "ch-unicef-schweiz": {
+      "notes": "dae67f6b"
+    },
+    "ch-unisante": {
+      "notes": "8545d7ab"
+    },
+    "ch-universita-della-svizzera-italiana-usi": {
+      "notes": "79d2c84d"
+    },
+    "ch-universitaet-st-gallen": {
+      "notes": "4b7a30e9"
+    },
+    "ch-universite-de-lausanne": {
+      "notes": "c1fe2b61"
+    },
+    "ch-university-of-bern": {
+      "notes": "54c0061e"
+    },
+    "ch-valiant-bank-ag": {
+      "notes": "f4c8119f"
+    },
+    "ch-varun-biniwale": {
+      "notes": "d5087b1e"
+    },
+    "ch-vaud-promotion": {
+      "notes": "fbce2a08"
+    },
+    "ch-vellaci": {
+      "notes": "36d37829"
+    },
+    "ch-verkehrsbetriebe-zuerich-vbz": {
+      "notes": "b8ad4880"
+    },
+    "ch-victorinox": {
+      "notes": "f94d0873"
+    },
+    "ch-ville-d-orbe": {
+      "notes": "8a6d0319"
+    },
+    "ch-ville-de-carouge": {
+      "notes": "976a4329"
+    },
+    "ch-ville-de-meyrin": {
+      "notes": "04da626a"
+    },
+    "ch-visana": {
+      "notes": "d8228e1f"
+    },
+    "ch-viseca-payment-services-sa": {
+      "notes": "0a7b04cd"
+    },
+    "ch-vshn-ag": {
+      "notes": "6153d6ae"
+    },
+    "ch-vz-vermoegenszentrum": {
+      "notes": "f7324658"
+    },
+    "ch-weekend4two": {
+      "notes": "5407c023"
+    },
+    "ch-wie-geht-s-dir": {
+      "notes": "1c075eb9"
+    },
+    "ch-woz-die-wochenzeitung": {
+      "notes": "d62515b5"
+    },
+    "ch-wwz-ag": {
+      "notes": "d96581a9"
+    },
+    "ch-zentral-und-hochschulbibliothek-luzern": {
+      "notes": "375df608"
+    },
+    "ch-zhaw-zuercher-hochschule-fuer-angewandte-wissenschaften": {
+      "notes": "15c68a56"
+    },
+    "ch-zitadel": {
+      "notes": "57839149"
+    },
+    "ch-zuger-kantonalbank": {
+      "notes": "af8d0a0d"
+    },
+    "ch-zurcher-kantonalbank": {
+      "notes": "abf367bb",
+      "reward_details": "7b09413e"
+    }
+  }
+}

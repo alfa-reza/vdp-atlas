@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "GR"
+  },
+  "entries": {
+    "gr-aristotle-university-thessaloniki-cert": {
+      "notes": "Halaman ini menjelaskan layanan penanganan insiden: laporkan insiden pelanggaran keamanan ke abuse@auth.gr, pertanyaan umum CERT ke cert@auth.gr. Tidak ada kebijakan pengujian atau safe harbor."
+    },
+    "gr-bestprice": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "gr-epikaira": {
+      "notes": "Kontak security.txt mengarah ke homepage situs; tidak ada izin pengujian yang dinyatakan, hanya pelaporan."
+    },
+    "gr-galinos": {
+      "notes": "Kontak pelaporan saja; tidak ada izin pengujian yang dinyatakan."
+    },
+    "gr-grnet-cert-cert-gr": {
+      "notes": "CERT nasional untuk jaringan riset dan pendidikan Yunani (GRNET). Halaman pelaporan insiden publik dengan kontak email cert@grnet.gr dan sidik jari kunci PGP AB282D0F01688D2938E5470AEF9BCF8F79CD0710. Tidak ada pernyataan safe harbor di halaman tersebut."
+    },
+    "gr-masoutis": {
+      "notes": "security.txt hanya mencantumkan email kontak keamanan (tanggal kedaluwarsanya sudah lewat tetapi berkasnya masih disajikan); tidak ada izin pengujian yang dinyatakan."
+    },
+    "gr-metakomiseis-24": {
+      "notes": "security.txt hanya mencantumkan email kontak; tidak ada izin pengujian yang dinyatakan."
+    },
+    "gr-municipality-of-athens": {
+      "notes": "security.txt yang diterbitkan Pemerintah Kota Athena: Contact mailto:noc@noc.cityofathens.gr, Expires 2030-01-01, Preferred-Languages en, el. Tidak menyebut kebijakan dan tidak ada pernyataan safe harbor."
+    },
+    "gr-ncsa": {
+      "notes": "tanpa pengakuan yang dijanjikan; otoritas keamanan kompeten; kewajiban baru diperluas; kanal temuan pasif. Kontak csirt@cyber.gov.gr / info@cyber.gov.gr berasal dari sumber sekunder; konfirmasi live di portal resmi sebelum mengirim"
+    },
+    "gr-opeka": {
+      "notes": "Organisasi tunjangan kesejahteraan nasional Yunani. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    },
+    "gr-phantec": {
+      "notes": "PhanTec Aircraft Solutions; situs dalam pemeliharaan saat dicek. Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    },
+    "gr-secnews": {
+      "notes": "Portal pelaporan insiden dan kerentanan anonim; tidak ada izin pengujian yang dinyatakan."
+    },
+    "gr-skywalker": {
+      "notes": "Kontak keamanan hanya diterbitkan lewat security.txt; tidak ada izin pengujian yang dinyatakan, laporkan temuan saja."
+    },
+    "gr-ticket-services": {
+      "notes": "Saluran laporan pasif melalui security.txt; pengujian tanpa izin sebelumnya tidak diizinkan.",
+      "reward_details": "Tidak ada hadiah uang untuk laporan yang tidak diminta atau berdampak rendah.",
+      "restriction": "Jangan menjalankan pengujian apa pun terhadap infrastruktur tanpa izin sebelumnya."
+    },
+    "gr-viva-com": {
+      "notes": "Perusahaan teknologi pembayaran Yunani (Athena). Program Responsible Vulnerability Disclosure dengan formulir pengiriman di halaman tersebut. Kebijakan meminta peneliti bertindak dengan itikad baik, meminta waktu 60-90 hari sebelum pengungkapan publik, dan menyatakan viva.com tidak akan menuntut atas laporan yang dikirim. Tidak disebutkan adanya hadiah."
+    },
+    "gr-xiaomi-miui": {
+      "notes": "Kontak laporan pasif melalui security.txt, yang sudah kedaluwarsa dalam bukti; tidak ada izin pengujian yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "gr-aristotle-university-thessaloniki-cert": {
+      "notes": "b014eb9a"
+    },
+    "gr-bestprice": {
+      "notes": "976a4329"
+    },
+    "gr-epikaira": {
+      "notes": "062bb1ec"
+    },
+    "gr-galinos": {
+      "notes": "976a4329"
+    },
+    "gr-grnet-cert-cert-gr": {
+      "notes": "59626fb0"
+    },
+    "gr-masoutis": {
+      "notes": "46ee7cfb"
+    },
+    "gr-metakomiseis-24": {
+      "notes": "8fb36c03"
+    },
+    "gr-municipality-of-athens": {
+      "notes": "d49fa1df"
+    },
+    "gr-ncsa": {
+      "notes": "dde84ed3"
+    },
+    "gr-opeka": {
+      "notes": "53aa3975"
+    },
+    "gr-phantec": {
+      "notes": "be51becf"
+    },
+    "gr-secnews": {
+      "notes": "1141f72d"
+    },
+    "gr-skywalker": {
+      "notes": "cab90190"
+    },
+    "gr-ticket-services": {
+      "notes": "bb5ed707",
+      "reward_details": "d56f15ca",
+      "restriction": "30654cc6"
+    },
+    "gr-viva-com": {
+      "notes": "b892db24"
+    },
+    "gr-xiaomi-miui": {
+      "notes": "2744c44d"
+    }
+  }
+}

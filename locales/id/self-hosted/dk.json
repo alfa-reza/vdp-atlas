@@ -1,0 +1,535 @@
+{
+  "_meta": {
+    "lang": "id",
+    "schema_version": "1",
+    "country_code": "DK"
+  },
+  "entries": {
+    "dk-aalborg-kommune": {
+      "notes": "Alamat kontak sikkerhed@aalborg.dk dan security@aalborg.dk. Tidak ada kebijakan atau aturan pengujian yang dipublikasikan di file tersebut."
+    },
+    "dk-aarhus-university": {
+      "notes": "Kontak security@au.dk dan akun X @aarhusunicyber; berlaku hingga 2027-11-24. Hanya saluran kontak; halaman \"Report security breach\" universitas adalah panduan insiden, bukan program pengujian."
+    },
+    "dk-aller-media": {
+      "notes": "Majalah Denmark dalam grup media Aller. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Laporan dikirim ke alamat keamanan siber Aller yang tercantum di security.txt."
+    },
+    "dk-ao": {
+      "notes": "Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Kontak dan template keamanan AO yang sama juga muncul di billigvvs.dk, digrupkan di sini di bawah AO."
+    },
+    "dk-apoteka": {
+      "notes": "Operator platform farmasi Denmark di balik Mit Apopro. Kebijakan coordinated vulnerability disclosure-nya menetapkan cakupan dan aturan pengujian, tidak menawarkan pembayaran, dan menyatakan safe harbour untuk riset beritikad baik yang mengikuti kebijakan."
+    },
+    "dk-arbejdernes-landsbank": {
+      "notes": "Bank Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Tautan policy di security.txt mengalihkan ke halaman utama umum, jadi tidak ada teks kebijakan disclosure yang terverifikasi."
+    },
+    "dk-arbejdsmarkedets-erhvervssikring": {
+      "notes": "Lembaga asuransi pasar tenaga kerja Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Laporan dikirim ke alamat notifikasi keamanan ATP yang tercantum di security.txt."
+    },
+    "dk-billetsalg": {
+      "notes": "Perusahaan tiket Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Kontak yang tercantum berada di smll.dk."
+    },
+    "dk-bold": {
+      "notes": "Situs berita sepak bola Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "dk-boligsiden": {
+      "notes": "Portal perumahan Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "dk-bornholms-regionskommune": {
+      "notes": "Kotamadya regional Bornholm. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "dk-cochrane-denmark": {
+      "notes": "Pusat Cochrane Denmark yang dihosting di University of Southern Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Laporan dikirim ke alamat operasi keamanan SDU yang tercantum di security.txt."
+    },
+    "dk-conference-manager": {
+      "notes": "Perusahaan perangkat lunak perencanaan acara Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "dk-cykelpartner": {
+      "notes": "Pengecer sepeda Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Security.txt-nya, yang disajikan dari chainbox.dk, menyatakan tidak ada program bug bounty atau imbalan resmi."
+    },
+    "dk-danfoss": {
+      "notes": "Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "dk-danish-agro": {
+      "notes": "Grup pertanian Denmark. Hanya kontak pelaporan melalui security.txt. Tidak ada izin pengujian keamanan yang dinyatakan. Security.txt meminta detail kerentanan lewat email; tidak ada undangan pengujian yang terverifikasi dalam bukti."
+    },
+    "dk-danske-bank": {
+      "notes": "Bank asal Denmark dengan kebijakan pengungkapan yang bertanggung jawab."
+    },
+    "dk-danske-spil": {
+      "notes": "Operator lotere dan permainan negara Denmark. Hanya kontak pelaporan melalui security.txt, dengan sidik jari PGP tercantum. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "dk-dfds": {
+      "notes": "tanpa HoF terjanji; minta kredit tertulis; disclosure terkoordinasi disambut; respons ≤5 hari kerja, triase ≤15; minta izin sebelum uji aktif; scanning intensitas tinggi dilarang"
+    },
+    "dk-djurslandsbank": {
+      "notes": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "dk-dknyt": {
+      "notes": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "dk-dmi": {
+      "notes": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "dk-dr": {
+      "notes": "DR menerbitkan kontak pengungkapan keamanan di security.txt, mencakup dr.dk dan drkoncerthuset.dk, ditambah alamat onion SecureDrop untuk materi rahasia. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "dk-dsb": {
+      "notes": "Halaman kebijakan pengungkapan yang ditautkan mengembalikan 404 pada bukti, sehingga ini dicatat hanya sebagai saluran pelaporan. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin.",
+      "reward_details": "Tidak ada bug bounty berbayar; DSB dapat menawarkan tanda terima kasih. Laporan sebaiknya menyertakan rating CVSS di atas 3,9 dan bukti konsep yang disterilkan."
+    },
+    "dk-ejner-hessel": {
+      "notes": "Ejner Hessel menerbitkan security.txt yang mencantumkan digital@hessel.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    },
+    "dk-emri": {
+      "notes": "Pembuat peralatan kontrol dan navigasi kapal Denmark. Kebijakan keamanannya mengundang riset beritikad baik pada produk dalam masa dukungan dan situs web, melarang pengujian peralatan yang terpasang di kapal yang beroperasi, menawarkan kredit publik dengan persetujuan tanpa imbalan uang, dan menyatakan safe harbour eksplisit."
+    },
+    "dk-enavn": {
+      "notes": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "dk-enkelt-overblik": {
+      "notes": "kredit nama/alias setelah perbaikan atas permintaan; riset itikad baik sesuai kebijakan diperlakukan sebagai terotorisasi (tanpa gugatan perdata, tanpa rujukan polisi oleh Enkelt Overblik); tanda terima ≤3 hari kerja, asesmen ≤10, embargo 90 hari; platform asosiasi perumahan (bukan kommune); minta akun uji pada pesan pertama; output scanner tanpa dampak CIA ditolak"
+    },
+    "dk-eroguide": {
+      "notes": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "dk-evermart": {
+      "notes": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "dk-fe-ddis": {
+      "notes": "Kebijakan mengizinkan eksploitasi hanya sejauh yang diperlukan untuk mengonfirmasi kerentanan, mewajibkan berhenti setelah kerentanan atau data sensitif ditemukan, masa tenggang 90 hari, dan melarang DoS, pengujian fisik, serta rekayasa sosial. Cantumkan Att. SOC di awal subjek email. Safe harbor tidak dinyatakan.",
+      "reward_details": "Tidak ada bug bounty berbayar; DDIS dapat menawarkan tanda terima kasih. Laporan sebaiknya menyertakan rating CVSS di atas 3,9 dan bukti konsep yang disterilkan."
+    },
+    "dk-flatpay": {
+      "notes": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "dk-gigahost": {
+      "notes": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "dk-gladsaxe-kommune": {
+      "notes": "URL Kebijakan di security.txt (https://gladsaxe.dk/sikkerhedsproblem, berjudul Indberetning af sikkerhedsproblem) mengembalikan HTTP 403 ke pengambil konten kami, sehingga teksnya tidak dapat dibaca; hanya kontak di security.txt yang terverifikasi."
+    },
+    "dk-haandvaerker": {
+      "notes": "Håndværker.dk menerbitkan security.txt yang mencantumkan ool@haandvaerker.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    },
+    "dk-hoje-taastrup-kommune": {
+      "notes": "Høje-Taastrup Kommune menerbitkan security.txt yang mencantumkan itarkitektur@htk.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian.",
+      "reward_details": "Tidak ada pembayaran tunai yang ditawarkan; pemerintah kota menawarkan terima kasih dan rasa hormat kepada pelapor."
+    },
+    "dk-imusic": {
+      "notes": "Security.txt di etalase Norwegia mencantumkan kontak induk Denmark security@imusic.dk; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-io-interactive": {
+      "notes": "IO Interactive menerbitkan security.txt yang mencantumkan support@ioi.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    },
+    "dk-isabellas": {
+      "notes": "ISABELLAS menerbitkan security.txt yang mencantumkan sd@aller.com sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian. Tanggal kedaluwarsa file telah lewat tetapi file masih disajikan saat diperiksa."
+    },
+    "dk-it-university-of-copenhagen": {
+      "notes": "ITU menerbitkan Vulnerability Disclosure Policy sebagai berkas teks well-known. Kebijakan meminta pelapor bertindak dengan itikad baik, mengecualikan social engineering, phishing, dan serangan fisik, serta menyatakan jelas tidak ada bug bounty dan tidak ada kompensasi uang."
+    },
+    "dk-jfm": {
+      "notes": "Grup media Denmark. Kebijakan vulnerability disclosure-nya mencakup situs grup yang menerbitkan file security.txt, menetapkan pengujian di luar cakupan, dan meminta peneliti melapor lewat email. Tidak ada bug bounty atau imbalan uang dan tidak ada janji safe harbor yang dinyatakan."
+    },
+    "dk-jobnet": {
+      "notes": "Jobnet menerbitkan security.txt yang mencantumkan systemforvaltning@star.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    },
+    "dk-jp-politikens-hus": {
+      "notes": "JP/Politikens Hus menerbitkan security.txt yang mencantumkan security@jppol.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian.",
+      "reward_details": "Tidak ada imbalan berbayar yang ditawarkan; tanda apresiasi dapat diberikan."
+    },
+    "dk-k-benhavns-kommune": {
+      "notes": "Kota Kopenhagen mempublikasikan security@kk.dk dan formulir pelaporan borger.dk. Pemindaian independen (2026-11-26) tidak menemukan kebijakan coordinated vulnerability disclosure di domain tersebut; anggap hanya saluran kontak."
+    },
+    "dk-kyedns": {
+      "notes": "Kontak keamanan diterbitkan hanya melalui security.txt. Tidak ada izin pengujian yang dinyatakan; laporkan temuan saja dan jangan menguji tanpa izin."
+    },
+    "dk-landbobanken": {
+      "notes": "Landbobanken menerbitkan security.txt di rlb.dk yang mencantumkan cybersecurity@bankdata.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    },
+    "dk-lex": {
+      "notes": "Ensiklopedia daring Denmark termasuk Den Store Danske. Security.txt-nya kedaluwarsa (2024) dan hanya menunjuk halaman kontak redaksi. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "dk-lolland-kommune": {
+      "notes": "security.txt menyatakan hanya untuk \"security findings\" dan memperingatkan vendor bahwa email penjualan akan ditandai spam. \"Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation...\" Tidak ada izin pengujian atau pernyataan safe harbor; berlaku hingga 2026-12-31."
+    },
+    "dk-lunar": {
+      "notes": "Target konfirmasi 5 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "dk-luxplus": {
+      "notes": "Luxplus menerbitkan security.txt yang mencantumkan ulrik.hjarnaa@luxplus.com sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    },
+    "dk-mascot-international": {
+      "notes": "Mascot International menerbitkan security.txt yang mencantumkan security@mascot.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian.",
+      "reward_details": "Tidak ada imbalan berbayar yang ditawarkan; tanda apresiasi dapat diberikan."
+    },
+    "dk-mensa-danmark": {
+      "notes": "Mensa Danmark menerbitkan security.txt yang mencantumkan webmaster@mensa.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    },
+    "dk-netcompany": {
+      "notes": "Target konfirmasi 15 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "dk-netsite": {
+      "notes": "Netsite menerbitkan security.txt yang mencantumkan netsite@netsite.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian."
+    },
+    "dk-nhl-data": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-norlys": {
+      "notes": "Hanya kontak pelaporan security.txt, dengan Permission: none; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-northside": {
+      "notes": "Hanya kontak pelaporan security.txt di operator; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-nykredit": {
+      "notes": "Kontak security.txt khusus untuk laporan responsible disclosure; tidak ada izin pengujian yang dinyatakan.",
+      "reward_details": "Tidak ada program bug bounty resmi atau imbalan berbayar; token apresiasi non-moneter dapat diberikan atas kebijakan mereka."
+    },
+    "dk-onpay": {
+      "notes": "OnPay adalah payment gateway Denmark dengan pernyataan pengungkapan bertanggung jawab dan safe harbour."
+    },
+    "dk-optagelse": {
+      "notes": "Security.txt menunjuk STIL sebagai kontak pelaporan; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-orsted": {
+      "notes": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+    },
+    "dk-permin": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-piefed-dk": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-pka": {
+      "notes": "Hanya kontak pelaporan security.txt di Forca; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-powerhosting": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-prisjagt": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-punktum-dk-dk-registry": {
+      "notes": "kredit nama atas permintaan pada publikasi yang disepakati; SLA tercepat saat pengecekan: balasan ≤1 hari kerja, hasil investigasi ≤5 hari kerja, perbaikan selalu ≤3 bulan; disclosure@punktum.dk (PGP); halaman hanya bahasa Denmark; penerimaan bahasa Inggris tidak dinyatakan tertulis"
+    },
+    "dk-region-syddanmark": {
+      "notes": "Kontak pelaporan security.txt untuk Region Syddanmark, juga berlaku untuk OUH dan rsyd.dk; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-rema-1000": {
+      "notes": "Jaringan toko kelontong Denmark. Hanya kontak pelaporan melalui security.txt yang menunjuk halaman kontak umum. Tidak ada izin pengujian keamanan yang dinyatakan."
+    },
+    "dk-rtx": {
+      "notes": "Halaman non-disclosure reporting untuk melaporkan kerentanan produk ke PSIRT RTX; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-samsik-styrelsen-for-samfundssikkerhed": {
+      "notes": "SAMSIK adalah otoritas keamanan siber dan masyarakat nasional Denmark (sebelumnya CFCS); halaman tertaut mengarahkan organisasi ke solusi pelaporan insiden keamanan bersama di virk.dk."
+    },
+    "dk-saxo-bank-saxo-group": {
+      "notes": "Hall of Fame untuk pelapor pertama pemicu perbaikan; konfirmasi ≤72 jam, target patch ≤90 hari; Simulation SaxoInvestor/Trader/OpenAPI in-scope; uji alur trading/API tanpa dana riil; hasil scanner tidak diterima"
+    },
+    "dk-scannet": {
+      "notes": "Hanya kontak pelaporan security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-sjf-bank": {
+      "notes": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-spilnu": {
+      "notes": "Security.txt bertanda tangan mencantumkan kontak keamanan operator secops@cego.dk; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-spot-festival": {
+      "notes": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-sydbank": {
+      "notes": "Saluran kontak security.txt untuk Sydbank dan Sydinvest; Sydbank menyatakan tidak memiliki program bug bounty atau imbalan dan tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-teknologiens-mediehus": {
+      "notes": "Teknologiens Mediehus A/S menerbitkan security.txt yang mencantumkan security@ing.dk sebagai kontak keamanan. File tersebut tidak menyatakan izin pengujian.",
+      "reward_details": "Tidak ada imbalan bug bounty atau keamanan berbayar yang ditawarkan; apresiasi dapat diberikan."
+    },
+    "dk-telenor": {
+      "notes": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-trustpilot": {
+      "notes": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-tryg": {
+      "notes": "Saluran responsible disclosure grup pasif untuk Tryg, termasuk brand Swedia Moderna Försäkringar; kebijakan menyatakan pengujian sistem Tryg dapat melanggar hukum dan meminta penemu melapor sebagai gantinya."
+    },
+    "dk-tv-2-denmark": {
+      "notes": "Kebijakan responsible disclosure diterbitkan sebagai PDF; laporkan melalui email."
+    },
+    "dk-varde-kommune": {
+      "notes": "security.txt ditandatangani dengan PGP dan sudah melewati tanggal Expires (2025-11-19)."
+    },
+    "dk-wannafind": {
+      "notes": "Hanya saluran kontak security.txt; tidak ada izin pengujian yang dinyatakan."
+    },
+    "dk-williamdam": {
+      "notes": "Toko buku Denmark. Hanya kontak pelaporan melalui security.txt ke alamat webmaster. Tidak ada izin pengujian keamanan yang dinyatakan."
+    }
+  },
+  "_hashes": {
+    "dk-aalborg-kommune": {
+      "notes": "f964d071"
+    },
+    "dk-aarhus-university": {
+      "notes": "f21ceb2b"
+    },
+    "dk-aller-media": {
+      "notes": "d4589ff6"
+    },
+    "dk-ao": {
+      "notes": "4ab5c5e6"
+    },
+    "dk-apoteka": {
+      "notes": "2e4d7817"
+    },
+    "dk-arbejdernes-landsbank": {
+      "notes": "4e97721f"
+    },
+    "dk-arbejdsmarkedets-erhvervssikring": {
+      "notes": "0796b2f7"
+    },
+    "dk-billetsalg": {
+      "notes": "4e2b4e2d"
+    },
+    "dk-bold": {
+      "notes": "11c5ec13"
+    },
+    "dk-boligsiden": {
+      "notes": "99be1ce9"
+    },
+    "dk-bornholms-regionskommune": {
+      "notes": "dcc38abb"
+    },
+    "dk-cochrane-denmark": {
+      "notes": "5ab134ed"
+    },
+    "dk-conference-manager": {
+      "notes": "20c13b78"
+    },
+    "dk-cykelpartner": {
+      "notes": "06ca7d73"
+    },
+    "dk-danfoss": {
+      "notes": "57839149"
+    },
+    "dk-danish-agro": {
+      "notes": "dbc745e9"
+    },
+    "dk-danske-bank": {
+      "notes": "8a4bc0e4"
+    },
+    "dk-danske-spil": {
+      "notes": "4d4e18a8"
+    },
+    "dk-dfds": {
+      "notes": "f86320f1"
+    },
+    "dk-djurslandsbank": {
+      "notes": "07e8d76f"
+    },
+    "dk-dknyt": {
+      "notes": "07e8d76f"
+    },
+    "dk-dmi": {
+      "notes": "07e8d76f"
+    },
+    "dk-dr": {
+      "notes": "1e359fc6"
+    },
+    "dk-dsb": {
+      "notes": "e420828d",
+      "reward_details": "87be8f24"
+    },
+    "dk-ejner-hessel": {
+      "notes": "5a643f77"
+    },
+    "dk-emri": {
+      "notes": "581cb02b"
+    },
+    "dk-enavn": {
+      "notes": "07e8d76f"
+    },
+    "dk-enkelt-overblik": {
+      "notes": "7a13c677"
+    },
+    "dk-eroguide": {
+      "notes": "07e8d76f"
+    },
+    "dk-evermart": {
+      "notes": "07e8d76f"
+    },
+    "dk-fe-ddis": {
+      "notes": "8d985d4b",
+      "reward_details": "b915e7f4"
+    },
+    "dk-flatpay": {
+      "notes": "5558f091"
+    },
+    "dk-gigahost": {
+      "notes": "07e8d76f"
+    },
+    "dk-gladsaxe-kommune": {
+      "notes": "37b87c9b"
+    },
+    "dk-haandvaerker": {
+      "notes": "452e4e02"
+    },
+    "dk-hoje-taastrup-kommune": {
+      "notes": "6f20245f",
+      "reward_details": "52b8d9d8"
+    },
+    "dk-imusic": {
+      "notes": "07b27869"
+    },
+    "dk-io-interactive": {
+      "notes": "18f6a5ae"
+    },
+    "dk-isabellas": {
+      "notes": "ce5524d5"
+    },
+    "dk-it-university-of-copenhagen": {
+      "notes": "1be3f429"
+    },
+    "dk-jfm": {
+      "notes": "d17b9209"
+    },
+    "dk-jobnet": {
+      "notes": "f08a8f7b"
+    },
+    "dk-jp-politikens-hus": {
+      "notes": "896dff82",
+      "reward_details": "0af2cb33"
+    },
+    "dk-k-benhavns-kommune": {
+      "notes": "a7224e37"
+    },
+    "dk-kyedns": {
+      "notes": "07e8d76f"
+    },
+    "dk-landbobanken": {
+      "notes": "497aae9b"
+    },
+    "dk-lex": {
+      "notes": "e8efecaf"
+    },
+    "dk-lolland-kommune": {
+      "notes": "39297997"
+    },
+    "dk-lunar": {
+      "notes": "9ca38d4e"
+    },
+    "dk-luxplus": {
+      "notes": "fa8603e0"
+    },
+    "dk-mascot-international": {
+      "notes": "8cf19dd2",
+      "reward_details": "0af2cb33"
+    },
+    "dk-mensa-danmark": {
+      "notes": "48967499"
+    },
+    "dk-netcompany": {
+      "notes": "d5f8e06e"
+    },
+    "dk-netsite": {
+      "notes": "1a1ea17d"
+    },
+    "dk-nhl-data": {
+      "notes": "dd156717"
+    },
+    "dk-norlys": {
+      "notes": "ed86ea4c"
+    },
+    "dk-northside": {
+      "notes": "6d935d96"
+    },
+    "dk-nykredit": {
+      "notes": "65b051a8",
+      "reward_details": "df667f09"
+    },
+    "dk-onpay": {
+      "notes": "d6602bbc"
+    },
+    "dk-optagelse": {
+      "notes": "63684949"
+    },
+    "dk-orsted": {
+      "notes": "5558f091"
+    },
+    "dk-permin": {
+      "notes": "dd156717"
+    },
+    "dk-piefed-dk": {
+      "notes": "dd156717"
+    },
+    "dk-pka": {
+      "notes": "308c30aa"
+    },
+    "dk-powerhosting": {
+      "notes": "dd156717"
+    },
+    "dk-prisjagt": {
+      "notes": "dd156717"
+    },
+    "dk-punktum-dk-dk-registry": {
+      "notes": "dd027a65"
+    },
+    "dk-region-syddanmark": {
+      "notes": "224e6559"
+    },
+    "dk-rema-1000": {
+      "notes": "616c25d3"
+    },
+    "dk-rtx": {
+      "notes": "dafdd7c7"
+    },
+    "dk-samsik-styrelsen-for-samfundssikkerhed": {
+      "notes": "be954d5d"
+    },
+    "dk-saxo-bank-saxo-group": {
+      "notes": "31043988"
+    },
+    "dk-scannet": {
+      "notes": "dd156717"
+    },
+    "dk-sjf-bank": {
+      "notes": "b6e13a4d"
+    },
+    "dk-spilnu": {
+      "notes": "60062feb"
+    },
+    "dk-spot-festival": {
+      "notes": "b6e13a4d"
+    },
+    "dk-sydbank": {
+      "notes": "1a3dfb75"
+    },
+    "dk-teknologiens-mediehus": {
+      "notes": "7a3452e2",
+      "reward_details": "1ad6e0fd"
+    },
+    "dk-telenor": {
+      "notes": "b6e13a4d"
+    },
+    "dk-trustpilot": {
+      "notes": "b6e13a4d"
+    },
+    "dk-tryg": {
+      "notes": "3063aff6"
+    },
+    "dk-tv-2-denmark": {
+      "notes": "ab456284"
+    },
+    "dk-varde-kommune": {
+      "notes": "6b423cc7"
+    },
+    "dk-wannafind": {
+      "notes": "b6e13a4d"
+    },
+    "dk-williamdam": {
+      "notes": "7dd5eabe"
+    }
+  }
+}
