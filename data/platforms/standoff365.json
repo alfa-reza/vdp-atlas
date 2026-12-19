@@ -1,6 +1,6 @@
 {
   "platform": "standoff365",
-  "synced_at": "2026-12-15",
+  "synced_at": "2026-12-17",
   "programs": [
     {
       "id": "standoff365-1",
@@ -282,7 +282,7 @@
       "reward_max": 500000,
       "reward_currency": "RUB",
       "safe_harbor": "unknown",
-      "scope_in_count": 53,
+      "scope_in_count": 38,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": false

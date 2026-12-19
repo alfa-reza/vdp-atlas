@@ -1,6 +1,6 @@
 {
   "platform": "hackerone-hosted",
-  "synced_at": "2026-12-16",
+  "synced_at": "2026-12-17",
   "programs": [
     {
       "id": "h1-hosted-100485",
@@ -1176,7 +1176,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 77,
+      "scope_out_count": 81,
       "submission_state": "open",
       "managed": true
     },
@@ -1328,7 +1328,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 12,
-      "scope_out_count": 7,
+      "scope_out_count": 8,
       "submission_state": "open",
       "managed": true
     },
@@ -3665,7 +3665,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 59,
-      "scope_out_count": 41,
+      "scope_out_count": 42,
       "submission_state": "open",
       "managed": true
     },
@@ -4141,7 +4141,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 27,
       "scope_out_count": 2,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": true
     },
     {
@@ -4459,7 +4459,7 @@
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
-      "reward_max": 10000,
+      "reward_max": 4000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 82,
@@ -4520,7 +4520,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 20,
-      "scope_out_count": 23,
+      "scope_out_count": 24,
       "submission_state": "paused",
       "managed": true
     },
@@ -6229,7 +6229,7 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 2099,
+      "scope_in_count": 2100,
       "scope_out_count": 81,
       "submission_state": "open",
       "managed": true
@@ -6685,7 +6685,7 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 10872,
+      "scope_in_count": 10936,
       "scope_out_count": 19,
       "submission_state": "open",
       "managed": true
@@ -7675,8 +7675,8 @@
       "safe_harbor": "unknown",
       "scope_in_count": 0,
       "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": true
+      "submission_state": "paused",
+      "managed": false
     },
     {
       "id": "h1-hosted-54839",
@@ -8281,8 +8281,8 @@
       "reward_max": 15000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 39,
-      "scope_out_count": 20,
+      "scope_in_count": 38,
+      "scope_out_count": 23,
       "submission_state": "open",
       "managed": true
     },
