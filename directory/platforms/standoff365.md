@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **87 public programs** synced from Standoff 365 (last synced `2026-12-17`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **75 public programs** synced from Standoff 365 (last synced `2026-12-20`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -86,22 +86,10 @@
 - [Wildberries](https://bugbounty.standoff365.com/en-US/programs/wildberries) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [YooMoney](https://bugbounty.standoff365.com/en-US/programs/yoomoney) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Азбука вкуса](https://bugbounty.standoff365.com/en-US/programs/av) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Головной удостоверяющий центр](https://bugbounty.standoff365.com/en-US/programs/gov-e-trust) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Госвеб](https://bugbounty.standoff365.com/en-US/programs/gov-gosweb) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Госуслуги](https://bugbounty.standoff365.com/en-US/programs/gosuslugi) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Единая биометрическая система](https://bugbounty.standoff365.com/en-US/programs/gov-ebs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Единая система идентификации и аутентификации](https://bugbounty.standoff365.com/en-US/programs/esia) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Единая система нормативной справочной информации](https://bugbounty.standoff365.com/en-US/programs/gov-esnsi) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [ЕПГУ-Выборы](https://bugbounty.standoff365.com/en-US/programs/epgu) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Информационные ресурсы Приморского края](https://bugbounty.standoff365.com/en-US/programs/primorye) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Информационные ресурсы Челябинской области](https://bugbounty.standoff365.com/en-US/programs/chelyabinskobl) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Магнит](https://bugbounty.standoff365.com/en-US/programs/magnit) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Национальная система управления данными](https://bugbounty.standoff365.com/en-US/programs/gov-nsud) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Платформа обратной связи (Госуслуги Решаем вместе)](https://bugbounty.standoff365.com/en-US/programs/gov-pos) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Самокат](https://bugbounty.standoff365.com/en-US/programs/samokat) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Система межведомственного электронного взаимодействия](https://bugbounty.standoff365.com/en-US/programs/gov-smev) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [ФГИС ДО](https://bugbounty.standoff365.com/en-US/programs/gov-do) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [ФРГУ](https://bugbounty.standoff365.com/en-US/programs/gov-frgu) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---
 *Auto-generated from [`data/platforms/standoff365.json`](../../data/platforms/standoff365.json) via `vdp-atlas-scraper`. Do not edit manually.*
