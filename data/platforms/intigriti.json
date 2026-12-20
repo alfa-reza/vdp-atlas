@@ -1,6 +1,6 @@
 {
   "platform": "intigriti",
-  "synced_at": "2026-12-19",
+  "synced_at": "2026-12-20",
   "programs": [
     {
       "id": "ig-adac-adacvulnerabilitydisclosureprogram",
@@ -1992,7 +1992,7 @@
       "reward_max": 6000,
       "reward_currency": "EUR",
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
+      "scope_in_count": 5,
       "scope_out_count": 2,
       "submission_state": "open",
       "managed": false

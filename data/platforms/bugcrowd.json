@@ -1,6 +1,6 @@
 {
   "platform": "bugcrowd",
-  "synced_at": "2026-12-19",
+  "synced_at": "2026-12-20",
   "programs": [
     {
       "id": "bc-abinbev-vdp",
@@ -658,8 +658,8 @@
       "country_basis": "domain",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": 250,
-      "reward_max": 20000,
+      "reward_min": 50,
+      "reward_max": 2500,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
@@ -4198,25 +4198,6 @@
       "safe_harbor": "unknown",
       "scope_in_count": 5,
       "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": true
-    },
-    {
-      "id": "bc-jora",
-      "platform": "bugcrowd",
-      "name": "Jora",
-      "program_url": "https://bugcrowd.com/engagements/jora",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 50,
-      "reward_max": 2500,
-      "reward_currency": "USD",
-      "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 1,
       "submission_state": "open",
       "managed": true
     },

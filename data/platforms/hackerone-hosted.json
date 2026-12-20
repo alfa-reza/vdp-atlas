@@ -1,6 +1,6 @@
 {
   "platform": "hackerone-hosted",
-  "synced_at": "2026-12-19",
+  "synced_at": "2026-12-20",
   "programs": [
     {
       "id": "h1-hosted-100485",
@@ -1462,7 +1462,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 1,
       "scope_out_count": 1,
-      "submission_state": "paused",
+      "submission_state": "open",
       "managed": false
     },
     {
