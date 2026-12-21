@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **515 public programs** synced from Bugcrowd (last synced `2026-12-20`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **516 public programs** synced from Bugcrowd (last synced `2026-12-21`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -251,6 +251,7 @@
 - [J-Tricks - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/j-tricks) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Jaanga Marketplace Bug Bounty](https://bugcrowd.com/engagements/JaangaInc-mbb-market) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [JLL Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/jll-vdp-pro)
+- [Jora](https://bugcrowd.com/engagements/jora) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Just Eat Takeaway.com](https://bugcrowd.com/engagements/justeattakeaway) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-k"></a>
 

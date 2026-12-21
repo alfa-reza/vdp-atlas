@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **152 public programs** synced from Immunefi (last synced `2026-12-20`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **151 public programs** synced from Immunefi (last synced `2026-12-21`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -38,8 +38,6 @@
 - [Arbitrum](https://immunefi.com/bug-bounty/arbitrum/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Arkadiko](https://immunefi.com/bug-bounty/arkadiko/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Aster](https://immunefi.com/bug-bounty/aster/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Audit Comp \| Intmax V3](https://immunefi.com/bug-bounty/audit-comp-intmax-v3/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Audit Comp \| Polyester](https://immunefi.com/bug-bounty/audit-comp-polyester/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Autonolas](https://immunefi.com/bug-bounty/autonolas/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Ava Labs](https://immunefi.com/bug-bounty/avalabs/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Ava Labs Avalanche](https://immunefi.com/bug-bounty/avalanche/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -160,6 +158,7 @@
 - [Parallel](https://immunefi.com/bug-bounty/parallel/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Pareto Credit](https://immunefi.com/bug-bounty/pareto/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Paxos Labs](https://immunefi.com/bug-bounty/paxos-labs/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Plyra](https://immunefi.com/bug-bounty/plyra/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Polygon](https://immunefi.com/bug-bounty/polygon/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Pyth Network](https://immunefi.com/bug-bounty/pythnetwork/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-r"></a>

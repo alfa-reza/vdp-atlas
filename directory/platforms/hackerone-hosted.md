@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **593 public programs** synced from HackerOne (Hosted) (last synced `2026-12-20`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **593 public programs** synced from HackerOne (Hosted) (last synced `2026-12-21`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -92,7 +92,7 @@
 - [Boozt Fashion AB](https://hackerone.com/boozt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Bose (VDP)](https://hackerone.com/bose_vdp)
 - [Box BB](https://hackerone.com/box_private) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
+- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Braze, Inc.](https://hackerone.com/braze_inc) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Brightspeed](https://hackerone.com/brightspeed)
 - [British Airways VDP](https://hackerone.com/british_airways_vdp)
@@ -303,7 +303,7 @@
 - [Intuit](https://hackerone.com/intuit_rdp)
 - [InvestNext](https://hackerone.com/investnext) (paused)
 - [Invision Power Services, Inc.](https://hackerone.com/ips)
-- [ION Group](https://hackerone.com/ion)
+- [ION Group](https://hackerone.com/ion) (paused)
 - [IRCCloud](https://hackerone.com/irccloud) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Itaú Unibanco](https://hackerone.com/itau_unibanco) (paused)
 <a id="letter-j"></a>
@@ -324,7 +324,7 @@
 - [Kiwi.com](https://hackerone.com/kiwicom) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [KIWI.KI GmbH](https://hackerone.com/kiwi-ki) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [KKR-VDP](https://hackerone.com/kkr_vdp)
-- [Klarna](https://hackerone.com/klarna) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Klarna](https://hackerone.com/klarna) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [KOHO](https://hackerone.com/koho) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Kraken Tech (VDP)](https://hackerone.com/kraken-tech)
 - [Krisp](https://hackerone.com/krisp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -590,7 +590,7 @@
 - [U.S. Department of State](https://hackerone.com/us-department-of-state)
 - [U.S. Dept Of Defense](https://hackerone.com/deptofdefense)
 - [U.S. General Services Administration](https://hackerone.com/gsa_vdp) (paused)
-- [Uber](https://hackerone.com/uber) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Uber](https://hackerone.com/uber) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Ubiquiti Inc.](https://hackerone.com/ui) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Udemy](https://hackerone.com/udemy) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Unico IDtech](https://hackerone.com/unico_idtech) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">

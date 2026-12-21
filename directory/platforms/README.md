@@ -3,27 +3,27 @@
 [Back to Home](../../README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **1,852 public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md) and are not counted as verified self-hosted programs.
+> **1,853 public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md) and are not counted as verified self-hosted programs.
 
 ## Hosted Platforms
 
 | Platform | Programs | Last synced |
 |---|---:|---|
 | [Bugbase](bugbase.md) | 20 | `2026-12-13` |
-| [Bugbop](bugbop.md) | 12 | `2026-12-13` |
+| [Bugbop](bugbop.md) | 12 | `2026-12-21` |
 | [Bug Bounty CH (SignalFisher)](bugbountych.md) | 45 | `2026-12-13` |
-| [Bugcrowd](bugcrowd.md) | 515 | `2026-12-20` |
-| [GoBugFree](gobugfree.md) | 27 | `2026-12-13` |
-| [HackenProof](hackenproof.md) | 192 | `2026-12-19` |
-| [HackerOne (Hosted)](hackerone-hosted.md) | 593 | `2026-12-20` |
-| [Immunefi](immunefi.md) | 152 | `2026-12-20` |
-| [Intigriti](intigriti.md) | 131 | `2026-12-20` |
+| [Bugcrowd](bugcrowd.md) | 516 | `2026-12-21` |
+| [GoBugFree](gobugfree.md) | 28 | `2026-12-21` |
+| [HackenProof](hackenproof.md) | 192 | `2026-12-21` |
+| [HackerOne (Hosted)](hackerone-hosted.md) | 593 | `2026-12-21` |
+| [Immunefi](immunefi.md) | 151 | `2026-12-21` |
+| [Intigriti](intigriti.md) | 131 | `2026-12-21` |
 | [IssueHunt](issuehunt.md) | 26 | `2026-12-13` |
 | [RedStorm](redstorm.md) | 1 | `2026-12-13` |
 | [Secuna](secuna.md) | 4 | `2026-12-13` |
-| [Standoff 365](standoff365.md) | 75 | `2026-12-20` |
+| [Standoff 365](standoff365.md) | 75 | `2026-12-21` |
 | [WhiteHub](whitehub.md) | 10 | `2026-12-13` |
-| [YesWeHack](yeswehack.md) | 49 | `2026-12-17` |
+| [YesWeHack](yeswehack.md) | 49 | `2026-12-21` |
 
 ## External Directories (Unverified References)
 

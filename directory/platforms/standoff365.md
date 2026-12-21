@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **75 public programs** synced from Standoff 365 (last synced `2026-12-20`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **75 public programs** synced from Standoff 365 (last synced `2026-12-21`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -30,6 +30,7 @@
 - [Jet Infosystems](https://bugbounty.standoff365.com/en-US/programs/jetinfosystems) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Konsol](https://bugbounty.standoff365.com/en-US/programs/konsol) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Kuper](https://bugbounty.standoff365.com/en-US/programs/kuper) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Magnit](https://bugbounty.standoff365.com/en-US/programs/magnit) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Mail, Cloud and Calendar Mail.ru](https://bugbounty.standoff365.com/en-US/programs/mail_vk) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [MAX](https://bugbounty.standoff365.com/en-US/programs/max) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [MaxPatrol 360](https://bugbounty.standoff365.com/en-US/programs/mx_360) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -88,7 +89,6 @@
 - [Азбука вкуса](https://bugbounty.standoff365.com/en-US/programs/av) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Информационные ресурсы Приморского края](https://bugbounty.standoff365.com/en-US/programs/primorye) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Информационные ресурсы Челябинской области](https://bugbounty.standoff365.com/en-US/programs/chelyabinskobl) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Магнит](https://bugbounty.standoff365.com/en-US/programs/magnit) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Самокат](https://bugbounty.standoff365.com/en-US/programs/samokat) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---

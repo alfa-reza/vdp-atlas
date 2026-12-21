@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **131 public programs** synced from Intigriti (last synced `2026-12-20`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **131 public programs** synced from Intigriti (last synced `2026-12-21`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -24,11 +24,13 @@
 - [ADAC Vulnerability Disclosure Program](https://www.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail)
 - [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Allegro](https://www.intigriti.com/programs/allegro/allegrobugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Arbonia VDP program](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail)
 - [Arm](https://www.intigriti.com/programs/arm/arm/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Aspira VDP](https://www.intigriti.com/programs/aspira/aspiravdp/detail)
 - [Atolls Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/atolls/atollsvdp/detail)
 - [Attentia VDP](https://www.intigriti.com/programs/attentia/attentiavdp/detail)
+- [Axel Springer National Media & Tech](https://www.intigriti.com/programs/axelspringerse/nmt/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Axel Springer SE Vulnerability Disclosure Program](https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail)
 <a id="letter-b"></a>
 
@@ -37,6 +39,7 @@
 - [BMW Group Automotive](https://www.intigriti.com/programs/bmw/bmwgroup-automotive/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [BorgWarner Vulnerability Disclosure Program](https://www.intigriti.com/programs/borgwarner/borgwarnervdp/detail)
 - [Bpost](https://www.intigriti.com/programs/bpost/dummy/detail)
+- [Business Insider](https://www.intigriti.com/programs/axelspringerse/insiderinc/detail)
 - [Bühler Group VDP](https://www.intigriti.com/programs/buhlergroup/buhlergroupvdp/detail)
 <a id="letter-c"></a>
 
@@ -71,7 +74,6 @@
 - [Exoscale Bug Bounty](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-f"></a>
 
-- [Fing Bug Bounty Program](https://www.intigriti.com/programs/lansweeper/fing/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Flywire Vulnerability Disclose Program](https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail)
 <a id="letter-g"></a>
@@ -153,12 +155,10 @@
 - [Salto Vulnerability Disclosure](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail)
 - [SBB - Swiss Federal Railways](https://www.intigriti.com/programs/sbb/sbbglobal/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Signicat Responsible Disclosure](https://www.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)
-- [SimScale](https://www.intigriti.com/programs/simscale/simscale/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Social Deal](https://www.intigriti.com/programs/socialdeal/socialdeal/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [SolarWinds VDP](https://www.intigriti.com/programs/solarwinds/solarwindsvdp/detail)
 - [Spacelift VDP](https://www.intigriti.com/programs/spacelift/spaceliftvdp/detail)
 - [Speakap Responsible Disclosure](https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail)
-- [Sqills](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Storebrand Responsible Disclosure](https://www.intigriti.com/programs/spp-storebrand/storebrand-rd/detail)
 - [Superdrug](https://www.intigriti.com/programs/aswatson/superdrug/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-t"></a>
