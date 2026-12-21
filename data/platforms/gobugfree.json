@@ -1,7 +1,26 @@
 {
   "platform": "gobugfree",
-  "synced_at": "2026-12-13",
+  "synced_at": "2026-12-21",
   "programs": [
+    {
+      "id": "gbf-advact-ch-ml8nua-advact-ag-vdp-yl-30w",
+      "platform": "gobugfree",
+      "name": "advact AG VDP",
+      "program_url": "https://app.gobugfree.com/public/engagements/advact-ch-ml8nua/advact-ag-vdp-yl-30w",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": false,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": 8,
+      "scope_out_count": 0,
+      "submission_state": "open",
+      "managed": true
+    },
     {
       "id": "gbf-aequivalent-aequivalent-vdp-eqht2f0ueamoia",
       "platform": "gobugfree",

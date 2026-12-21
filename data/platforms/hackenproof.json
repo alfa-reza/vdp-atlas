@@ -1,6 +1,6 @@
 {
   "platform": "hackenproof",
-  "synced_at": "2026-12-19",
+  "synced_at": "2026-12-21",
   "programs": [
     {
       "id": "hp-1inch-aqua",
@@ -512,7 +512,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 3,
       "scope_out_count": 0,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": true
     },
     {

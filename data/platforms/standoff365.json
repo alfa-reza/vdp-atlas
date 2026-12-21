@@ -1,6 +1,6 @@
 {
   "platform": "standoff365",
-  "synced_at": "2026-12-20",
+  "synced_at": "2026-12-21",
   "programs": [
     {
       "id": "standoff365-1",
@@ -70,7 +70,7 @@
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
-      "reward_max": 1000000,
+      "reward_max": 500000,
       "reward_currency": "RUB",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
@@ -100,7 +100,7 @@
     {
       "id": "standoff365-141",
       "platform": "standoff365",
-      "name": "Магнит",
+      "name": "Magnit",
       "program_url": "https://bugbounty.standoff365.com/en-US/programs/magnit",
       "website": null,
       "country_code": "RU",
