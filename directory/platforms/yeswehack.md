@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **49 public programs** synced from YesWeHack (last synced `2026-12-21`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **47 public programs** synced from YesWeHack (last synced `2026-12-22`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -43,7 +43,6 @@
 - [Moneybox Bug Bounty](https://yeswehack.com/programs/moneybox-bug-bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [OneDoc](https://yeswehack.com/programs/onedoc-sa-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Ooredoo QPSC - Customer Portal Bug Bounty Program](https://yeswehack.com/programs/ooredoo-qpsc-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [OTTO.DE Bug Bounty](https://yeswehack.com/programs/otto-de-bug-bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [OVHcloud](https://yeswehack.com/programs/ovh) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Paddle.com Public Bug Bounty Program](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Pine Labs Bug Bounty Program](https://yeswehack.com/programs/pine-labs-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -53,7 +52,6 @@
 - [Swapcard](https://yeswehack.com/programs/swapcard) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Swiss Post](https://yeswehack.com/programs/swiss-post) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Swiss Post - E-Voting](https://yeswehack.com/programs/swiss-post-evoting) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [TeamViewer - Bounty Program](https://yeswehack.com/programs/teamviewer-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Telenor Sweden Public Bug Bounty Program](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Tencent Bug Bounty Program](https://yeswehack.com/programs/tencent-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [toom Baumarkt GmbH - Webshop](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">

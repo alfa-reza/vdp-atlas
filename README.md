@@ -28,7 +28,7 @@ Counts represent records, not unique organizations or authorized testing targets
 
 [JSON data](data/) · [Schema](schema/) · [Export documentation](data/README.md)
 
-Latest platform sync: `2026-12-21`
+Latest platform sync: `2026-12-22`
 
 ## Resources
 

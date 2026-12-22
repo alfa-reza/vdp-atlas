@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **516 public programs** synced from Bugcrowd (last synced `2026-12-21`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **515 public programs** synced from Bugcrowd (last synced `2026-12-22`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -460,6 +460,7 @@
 - [Shipwire](https://bugcrowd.com/engagements/shipwire)
 - [Shuffle Vulnerability Disclosure Program](https://bugcrowd.com/engagements/shuffle-vdp-pro)
 - [SimpliSafe Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/simplisafe) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Skin.Club Managed Public Bug Bounty Engagement](https://bugcrowd.com/engagements/skinclub-public) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Skroutz Public Managed Bug Bounty](https://bugcrowd.com/engagements/skroutz) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Sky DACH Vulnerability Disclosure Program](https://bugcrowd.com/engagements/sky-plc-mbb-og2) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Sky Disclosure Program](https://bugcrowd.com/engagements/sky-vdp)
@@ -537,8 +538,6 @@
 - [Under Armour Corporate](https://bugcrowd.com/engagements/underarmour-corp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Under Armour Product Security](https://bugcrowd.com/engagements/underarmour) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Unilever Vulnerability Disclosure Program](https://bugcrowd.com/engagements/unilever-vdp)
-- [Unisys Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/unisys-mbb-og) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Unisys Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/unisys-vdp-pro)
 - [United Airlines](https://bugcrowd.com/engagements/united-vdp)
 - [United States Agency for Global Media Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usagm-vdp)
 - [United States Department of Agriculture: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usda-vdp)

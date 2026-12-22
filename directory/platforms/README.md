@@ -10,20 +10,20 @@
 | Platform | Programs | Last synced |
 |---|---:|---|
 | [Bugbase](bugbase.md) | 20 | `2026-12-13` |
-| [Bugbop](bugbop.md) | 12 | `2026-12-21` |
+| [Bugbop](bugbop.md) | 12 | `2026-12-22` |
 | [Bug Bounty CH (SignalFisher)](bugbountych.md) | 45 | `2026-12-13` |
-| [Bugcrowd](bugcrowd.md) | 516 | `2026-12-21` |
-| [GoBugFree](gobugfree.md) | 28 | `2026-12-21` |
+| [Bugcrowd](bugcrowd.md) | 515 | `2026-12-22` |
+| [GoBugFree](gobugfree.md) | 28 | `2026-12-22` |
 | [HackenProof](hackenproof.md) | 192 | `2026-12-21` |
-| [HackerOne (Hosted)](hackerone-hosted.md) | 593 | `2026-12-21` |
-| [Immunefi](immunefi.md) | 151 | `2026-12-21` |
-| [Intigriti](intigriti.md) | 131 | `2026-12-21` |
+| [HackerOne (Hosted)](hackerone-hosted.md) | 593 | `2026-12-22` |
+| [Immunefi](immunefi.md) | 151 | `2026-12-22` |
+| [Intigriti](intigriti.md) | 134 | `2026-12-22` |
 | [IssueHunt](issuehunt.md) | 26 | `2026-12-13` |
 | [RedStorm](redstorm.md) | 1 | `2026-12-13` |
 | [Secuna](secuna.md) | 4 | `2026-12-13` |
-| [Standoff 365](standoff365.md) | 75 | `2026-12-21` |
+| [Standoff 365](standoff365.md) | 75 | `2026-12-22` |
 | [WhiteHub](whitehub.md) | 10 | `2026-12-13` |
-| [YesWeHack](yeswehack.md) | 49 | `2026-12-21` |
+| [YesWeHack](yeswehack.md) | 47 | `2026-12-22` |
 
 ## External Directories (Unverified References)
 
