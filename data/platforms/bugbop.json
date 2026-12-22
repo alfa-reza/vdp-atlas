@@ -1,11 +1,11 @@
 {
   "platform": "bugbop",
-  "synced_at": "2026-12-21",
+  "synced_at": "2026-12-22",
   "programs": [
     {
       "id": "bugbop-1a81a23b-23b2-4112-b37e-741ba53d5424",
       "platform": "bugbop",
-      "name": "Belvo Technologies Inc. | Bugbop",
+      "name": "Belvo Technologies Inc. Bug Bounty | Bugbop",
       "program_url": "https://bugbop.com/programs/1a81a23b-23b2-4112-b37e-741ba53d5424",
       "website": "https://belvo.com/",
       "country_code": "GLOBAL",
@@ -24,7 +24,7 @@
     {
       "id": "bugbop-213748e1-3919-4da1-9249-c694e533324b",
       "platform": "bugbop",
-      "name": "Kurodyne | Bugbop",
+      "name": "Kurodyne Bug Bounty | Bugbop",
       "program_url": "https://bugbop.com/programs/213748e1-3919-4da1-9249-c694e533324b",
       "website": "https://kurodyne.com",
       "country_code": "GLOBAL",
@@ -157,7 +157,7 @@
     {
       "id": "bugbop-867e047f-c918-4f35-9d6c-09cce96d053a",
       "platform": "bugbop",
-      "name": "Bugbop | Bugbop",
+      "name": "Bugbop Bug Bounty | Bugbop",
       "program_url": "https://bugbop.com/programs/867e047f-c918-4f35-9d6c-09cce96d053a",
       "website": "https://bugbop.com",
       "country_code": "GLOBAL",

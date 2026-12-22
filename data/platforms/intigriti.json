@@ -1,6 +1,6 @@
 {
   "platform": "intigriti",
-  "synced_at": "2026-12-21",
+  "synced_at": "2026-12-22",
   "programs": [
     {
       "id": "ig-adac-adacvulnerabilitydisclosureprogram",
@@ -1143,6 +1143,25 @@
       "managed": false
     },
     {
+      "id": "ig-hostinger-hostingersprintprogrampov",
+      "platform": "intigriti",
+      "name": "Hostinger Sprint Program (POV)",
+      "program_url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 100,
+      "reward_max": 25000,
+      "reward_currency": "USD",
+      "safe_harbor": "unknown",
+      "scope_in_count": 7,
+      "scope_out_count": 0,
+      "submission_state": "open",
+      "managed": false
+    },
+    {
       "id": "ig-houseofhr-houseofhrvulnerabilitydisclosureprogram",
       "platform": "intigriti",
       "name": "House of HR Vulnerability Disclosure Program",
@@ -1390,6 +1409,25 @@
       "managed": false
     },
     {
+      "id": "ig-lansweeper-lansweeper1",
+      "platform": "intigriti",
+      "name": "Lansweeper Bug Bounty Program",
+      "program_url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 50,
+      "reward_max": 2000,
+      "reward_currency": "EUR",
+      "safe_harbor": "unknown",
+      "scope_in_count": 11,
+      "scope_out_count": 6,
+      "submission_state": "open",
+      "managed": false
+    },
+    {
       "id": "ig-liferay-liferay-vdp",
       "platform": "intigriti",
       "name": "Liferay VDP",
@@ -1561,6 +1599,25 @@
       "managed": false
     },
     {
+      "id": "ig-nvidia-nvidiapublicbugbounty",
+      "platform": "intigriti",
+      "name": "NVIDIA Public Bug Bounty",
+      "program_url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 150,
+      "reward_max": 15000,
+      "reward_currency": "USD",
+      "safe_harbor": "unknown",
+      "scope_in_count": 12,
+      "scope_out_count": 0,
+      "submission_state": "open",
+      "managed": false
+    },
+    {
       "id": "ig-nvidia-nvidiavdp",
       "platform": "intigriti",
       "name": "NVIDIA Vulnerability Disclosure Program",
@@ -1633,25 +1690,6 @@
       "safe_harbor": "unknown",
       "scope_in_count": 6,
       "scope_out_count": 1,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "ig-partenaprofessional-partenaprofessionalvdp",
-      "platform": "intigriti",
-      "name": "Partena Professional VDP",
-      "program_url": "https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail",
-      "website": null,
-      "country_code": "BE",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": false,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": 6,
-      "scope_out_count": 0,
       "submission_state": "open",
       "managed": false
     },
@@ -1937,6 +1975,25 @@
       "safe_harbor": "unknown",
       "scope_in_count": 10,
       "scope_out_count": 10,
+      "submission_state": "open",
+      "managed": false
+    },
+    {
+      "id": "ig-saltosystems-saltohomesolutions",
+      "platform": "intigriti",
+      "name": "Salto Home Solutions",
+      "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 5,
+      "reward_max": 2000,
+      "reward_currency": "EUR",
+      "safe_harbor": "unknown",
+      "scope_in_count": 6,
+      "scope_out_count": 2,
       "submission_state": "open",
       "managed": false
     },

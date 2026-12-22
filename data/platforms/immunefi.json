@@ -1,6 +1,6 @@
 {
   "platform": "immunefi",
-  "synced_at": "2026-12-21",
+  "synced_at": "2026-12-22",
   "programs": [
     {
       "id": "im-0x",
@@ -2530,6 +2530,25 @@
       "managed": true
     },
     {
+      "id": "im-tenet",
+      "platform": "immunefi",
+      "name": "TENET",
+      "program_url": "https://immunefi.com/bug-bounty/tenet/information/",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": 6000000,
+      "reward_currency": "USD",
+      "safe_harbor": "unknown",
+      "scope_in_count": 47,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true
+    },
+    {
       "id": "im-tetu",
       "platform": "immunefi",
       "name": "Tetu",
@@ -2641,25 +2660,6 @@
       "scope_in_count": 2,
       "scope_out_count": null,
       "submission_state": "paused",
-      "managed": true
-    },
-    {
-      "id": "im-usdt0",
-      "platform": "immunefi",
-      "name": "USDT0",
-      "program_url": "https://immunefi.com/bug-bounty/usdt0/information/",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": 6000000,
-      "reward_currency": "USD",
-      "safe_harbor": "unknown",
-      "scope_in_count": 47,
-      "scope_out_count": null,
-      "submission_state": "open",
       "managed": true
     },
     {
