@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **134 public programs** synced from Intigriti (last synced `2026-12-22`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **128 public programs** synced from Intigriti (last synced `2026-12-23`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -24,7 +24,6 @@
 - [ADAC Vulnerability Disclosure Program](https://www.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail)
 - [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Allegro](https://www.intigriti.com/programs/allegro/allegrobugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Arbonia VDP program](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail)
 - [Arm](https://www.intigriti.com/programs/arm/arm/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Aspira VDP](https://www.intigriti.com/programs/aspira/aspiravdp/detail)
@@ -62,7 +61,6 @@
 - [Driessen Vulnerability Disclosure Program](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail)
 - [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Dropbox Vulnerability Disclosure Program](https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail)
-- [Dstny](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Dutch Lottery VDP](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail)
 <a id="letter-e"></a>
 
@@ -107,7 +105,6 @@
 - [KU Leuven Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail)
 <a id="letter-l"></a>
 
-- [Lansweeper Bug Bounty Program](https://www.intigriti.com/programs/lansweeper/lansweeper1/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Libelle](https://www.intigriti.com/programs/dpgm/libelle/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Liferay VDP](https://www.intigriti.com/programs/liferay/liferay-vdp/detail)
 - [Lightspark Public Bug Bounty](https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -134,7 +131,6 @@
 - [OURA Vulnerability Disclosure Program](https://www.intigriti.com/programs/ourahealthoy/ouravulnerabilitydisclosureprogram/detail)
 <a id="letter-p"></a>
 
-- [PeopleCert VDP](https://www.intigriti.com/programs/peoplecert/peoplecert/detail)
 - [Personio](https://www.intigriti.com/programs/personio/personio/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Port of Antwerp-Bruges](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Posten Bring Responsible Disclosure](https://www.intigriti.com/programs/postenbringas/vdp/detail)
@@ -154,7 +150,6 @@
 - [Rivian Vulnerability Disclosure Program](https://www.intigriti.com/programs/rivian/rivianvdp/detail)
 <a id="letter-s"></a>
 
-- [Salto Home Solutions](https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Salto Vulnerability Disclosure](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail)
 - [SBB - Swiss Federal Railways](https://www.intigriti.com/programs/sbb/sbbglobal/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Signicat Responsible Disclosure](https://www.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)
@@ -179,7 +174,6 @@
 <a id="letter-u"></a>
 
 - [Ubisoft Responsible Disclosure Program](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail)
-- [University of Basel VDP](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)
 - [Universitätsspital Zürich VDP](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail)
 <a id="letter-v"></a>
 
