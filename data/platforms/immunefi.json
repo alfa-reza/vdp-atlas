@@ -1,6 +1,6 @@
 {
   "platform": "immunefi",
-  "synced_at": "2026-12-22",
+  "synced_at": "2026-12-23",
   "programs": [
     {
       "id": "im-0x",
@@ -1029,25 +1029,6 @@
       "managed": true
     },
     {
-      "id": "im-gammaswap",
-      "platform": "immunefi",
-      "name": "GammaSwap",
-      "program_url": "https://immunefi.com/bug-bounty/gammaswap/information/",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": 40000,
-      "reward_currency": "USD",
-      "safe_harbor": "unknown",
-      "scope_in_count": 27,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": true
-    },
-    {
       "id": "im-gearbox",
       "platform": "immunefi",
       "name": "Gearbox",
@@ -1840,7 +1821,7 @@
       "reward_max": 100000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 1,
+      "scope_in_count": 17,
       "scope_out_count": null,
       "submission_state": "open",
       "managed": true

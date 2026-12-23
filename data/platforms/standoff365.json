@@ -1,6 +1,6 @@
 {
   "platform": "standoff365",
-  "synced_at": "2026-12-22",
+  "synced_at": "2026-12-23",
   "programs": [
     {
       "id": "standoff365-1",
@@ -1362,7 +1362,7 @@
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
-      "reward_max": 1000000,
+      "reward_max": 500000,
       "reward_currency": "RUB",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
