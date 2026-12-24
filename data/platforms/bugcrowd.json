@@ -1,6 +1,6 @@
 {
   "platform": "bugcrowd",
-  "synced_at": "2026-12-23",
+  "synced_at": "2026-12-24",
   "programs": [
     {
       "id": "bc-abinbev-vdp",
@@ -4235,7 +4235,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 29,
-      "scope_out_count": 1,
+      "scope_out_count": 3,
       "submission_state": "open",
       "managed": true
     },
@@ -7776,7 +7776,7 @@
     {
       "id": "bc-skinclub-public",
       "platform": "bugcrowd",
-      "name": "Skin.Club Managed Public Bug Bounty Engagement",
+      "name": "SKIN.CLUB",
       "program_url": "https://bugcrowd.com/engagements/skinclub-public",
       "website": null,
       "country_code": "GLOBAL",

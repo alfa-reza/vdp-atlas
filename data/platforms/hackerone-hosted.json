@@ -1,6 +1,6 @@
 {
   "platform": "hackerone-hosted",
-  "synced_at": "2026-12-23",
+  "synced_at": "2026-12-24",
   "programs": [
     {
       "id": "h1-hosted-100485",
@@ -569,25 +569,6 @@
       "safe_harbor": "unknown",
       "scope_in_count": 5,
       "scope_out_count": 2,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "h1-hosted-108787",
-      "platform": "hackerone-hosted",
-      "name": "Gogo VDP",
-      "program_url": "https://hackerone.com/gogo_vdp",
-      "website": "http://gogoair.com",
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": false,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": 1,
-      "scope_out_count": 29,
       "submission_state": "open",
       "managed": false
     },
@@ -1747,7 +1728,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 5,
       "scope_out_count": 0,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": false
     },
     {
@@ -2526,7 +2507,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 7,
       "scope_out_count": 0,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": false
     },
     {
@@ -5165,7 +5146,7 @@
       "reward_max": 30000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 120,
+      "scope_in_count": 103,
       "scope_out_count": 10,
       "submission_state": "open",
       "managed": false
@@ -6586,8 +6567,8 @@
       "country_basis": "domain",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": 50,
-      "reward_max": 3000,
+      "reward_min": 500,
+      "reward_max": 6000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
@@ -7997,7 +7978,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 100,
-      "scope_out_count": 15,
+      "scope_out_count": 16,
       "submission_state": "open",
       "managed": false
     },
@@ -10791,25 +10772,6 @@
       "safe_harbor": "unknown",
       "scope_in_count": 4,
       "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": true
-    },
-    {
-      "id": "h1-hosted-9322",
-      "platform": "hackerone-hosted",
-      "name": "Dyson",
-      "program_url": "https://hackerone.com/dyson",
-      "website": "http://dyson.com",
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 100,
-      "reward_max": 10000,
-      "reward_currency": "USD",
-      "safe_harbor": "unknown",
-      "scope_in_count": 66,
-      "scope_out_count": 32,
       "submission_state": "open",
       "managed": true
     },
