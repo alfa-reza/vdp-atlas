@@ -4,7 +4,7 @@ Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pel
 
 [English](README.md) · **Bahasa Indonesia**
 
-![Records](https://img.shields.io/badge/records-13158-2563eb) ![Countries](https://img.shields.io/badge/countries-174-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
+![Records](https://img.shields.io/badge/records-13156-2563eb) ![Countries](https://img.shields.io/badge/countries-174-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
 
 <a id="browse-directory"></a>
 
@@ -14,9 +14,9 @@ Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pel
 |---|---:|
 | Program aktif self-hosted | 2.472 |
 | Kanal pelaporan pasif | 3.257 |
-| Program platform-hosted | 1.846 |
+| Program platform-hosted | 1.844 |
 | Referensi eksternal | 5.583 |
-| **Total** | **13.158** |
+| **Total** | **13.156** |
 
 [Indeks Negara](directory/self-hosted/id/README.md) · [Program Global](directory/self-hosted/id/global.md) · [Platform Hosted](directory/platforms/README.md) · [Referensi Eksternal](directory/platforms/README.md#external-directories-unverified-references)
 
@@ -28,7 +28,7 @@ Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yan
 
 [Data JSON](data/) · [Skema](schema/) · [Dokumentasi ekspor](data/README.md)
 
-Sinkronisasi platform terakhir: `2026-12-23`
+Sinkronisasi platform terakhir: `2026-12-24`
 
 ## Sumber Daya
 
