@@ -1,6 +1,6 @@
 {
   "platform": "intigriti",
-  "synced_at": "2026-12-24",
+  "synced_at": "2026-12-25",
   "programs": [
     {
       "id": "ig-adac-adacvulnerabilitydisclosureprogram",
@@ -929,25 +929,6 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 1,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "ig-dstny-dstnybugbounty",
-      "platform": "intigriti",
-      "name": "Dstny",
-      "program_url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": 540,
-      "reward_currency": "EUR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 4,
       "scope_out_count": 1,
       "submission_state": "open",
       "managed": false
@@ -2145,25 +2126,6 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 15,
-      "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "ig-tomorrowland-tomorrowland",
-      "platform": "intigriti",
-      "name": "Tomorrowland",
-      "program_url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": 2500,
-      "reward_currency": "EUR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 22,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": false

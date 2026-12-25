@@ -1,6 +1,6 @@
 {
   "platform": "bugcrowd",
-  "synced_at": "2026-12-24",
+  "synced_at": "2026-12-25",
   "programs": [
     {
       "id": "bc-abinbev-vdp",
@@ -587,7 +587,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 6,
+      "scope_out_count": 7,
       "submission_state": "open",
       "managed": true
     },

@@ -1,6 +1,6 @@
 {
   "platform": "hackerone-hosted",
-  "synced_at": "2026-12-24",
+  "synced_at": "2026-12-25",
   "programs": [
     {
       "id": "h1-hosted-100485",
@@ -1285,8 +1285,8 @@
       "country_basis": "domain",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": 250,
-      "reward_max": 15000,
+      "reward_min": 50,
+      "reward_max": 5000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 10,
@@ -2660,7 +2660,7 @@
       "scope_in_count": 25,
       "scope_out_count": 6,
       "submission_state": "paused",
-      "managed": true
+      "managed": false
     },
     {
       "id": "h1-hosted-21981",

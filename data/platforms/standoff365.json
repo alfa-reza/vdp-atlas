@@ -1,6 +1,6 @@
 {
   "platform": "standoff365",
-  "synced_at": "2026-12-23",
+  "synced_at": "2026-12-25",
   "programs": [
     {
       "id": "standoff365-1",
@@ -138,7 +138,7 @@
     {
       "id": "standoff365-157",
       "platform": "standoff365",
-      "name": "Самокат",
+      "name": "Samokat",
       "program_url": "https://bugbounty.standoff365.com/en-US/programs/samokat",
       "website": null,
       "country_code": "RU",
