@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **128 public programs** synced from Intigriti (last synced `2026-12-24`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **126 public programs** synced from Intigriti (last synced `2026-12-25`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -62,7 +62,6 @@
 - [Driessen Vulnerability Disclosure Program](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail)
 - [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Dropbox Vulnerability Disclosure Program](https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail)
-- [Dstny](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Dutch Lottery VDP](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail)
 <a id="letter-e"></a>
 
@@ -166,7 +165,6 @@
 - [The Perfume Shop](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [The Telegraph VDP](https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail)
 - [Toast VDP](https://www.intigriti.com/programs/toast/toastvdp/detail)
-- [Tomorrowland](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Torfs](https://www.intigriti.com/programs/torfs/torfs/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Trouw](https://www.intigriti.com/programs/dpgm/trouw/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [TrueLayer VDP](https://www.intigriti.com/programs/truelayer/truelayervdp/detail)
