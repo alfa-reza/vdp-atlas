@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **126 public programs** synced from Intigriti (last synced `2026-12-25`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **123 public programs** synced from Intigriti (last synced `2026-12-26`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -24,7 +24,6 @@
 - [ADAC Vulnerability Disclosure Program](https://www.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail)
 - [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Allegro](https://www.intigriti.com/programs/allegro/allegrobugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Arbonia VDP program](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail)
 - [Arm](https://www.intigriti.com/programs/arm/arm/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Aspira VDP](https://www.intigriti.com/programs/aspira/aspiravdp/detail)
@@ -60,8 +59,8 @@
 - [Donorbox Vulnerability Disclosure Project](https://www.intigriti.com/programs/donorbox/donorboxvdp/detail)
 - [DPG Media](https://www.intigriti.com/programs/dpgm/dpgmedia/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Driessen Vulnerability Disclosure Program](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail)
-- [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Dropbox Vulnerability Disclosure Program](https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail)
+- [Dstny](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Dutch Lottery VDP](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail)
 <a id="letter-e"></a>
 
@@ -119,7 +118,6 @@
 
 - [Nestlé VDP](https://www.intigriti.com/programs/nestl%C3%A9/nestl%C3%A9vdp/detail)
 - [Nexo](https://www.intigriti.com/programs/nexo/nexo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Nexuzhealth](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Nexuzhealth VDP](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail)
 - [Nexuzhealth Web PACS](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [NVIDIA Vulnerability Disclosure Program](https://www.intigriti.com/programs/nvidia/nvidiavdp/detail)
@@ -179,7 +177,6 @@
 - [Visma Responsible Disclosure](https://www.intigriti.com/programs/visma/VismaResponsibleDisclosure/detail)
 - [Vlerick Business School](https://www.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail)
 - [Voi Vulnerability Disclosure Program](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail)
-- [VRT](https://www.intigriti.com/programs/vrtnv/vrtnv/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [VTM GO](https://www.intigriti.com/programs/dpgm/vtmgo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-w"></a>
 
