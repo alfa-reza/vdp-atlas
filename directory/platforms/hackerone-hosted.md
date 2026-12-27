@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **591 public programs** synced from HackerOne (Hosted) (last synced `2026-12-26`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **591 public programs** synced from HackerOne (Hosted) (last synced `2026-12-27`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -247,7 +247,7 @@
 - [Glovo](https://hackerone.com/glovo) (paused)
 - [Gmelius](https://hackerone.com/gmelius)
 - [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
-- [GoCD](https://hackerone.com/gocd) (paused)
+- [GoCD](https://hackerone.com/gocd)
 - [GoDaddy VDP](https://hackerone.com/godaddy-vdp) (paused)
 - [Goldman Sachs](https://hackerone.com/goldmansachs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [GoodRx](https://hackerone.com/goodrx) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
