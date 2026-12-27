@@ -1,6 +1,6 @@
 {
   "platform": "intigriti",
-  "synced_at": "2026-12-26",
+  "synced_at": "2026-12-27",
   "programs": [
     {
       "id": "ig-adac-adacvulnerabilitydisclosureprogram",
@@ -32,7 +32,7 @@
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
-      "reward_max": 3000,
+      "reward_max": 8000,
       "reward_currency": "EUR",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
@@ -721,25 +721,6 @@
       "safe_harbor": "unknown",
       "scope_in_count": 3,
       "scope_out_count": 5,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "ig-dpgm-hetlaatstenieuws",
-      "platform": "intigriti",
-      "name": "Het Laatste Nieuws",
-      "program_url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
-      "website": null,
-      "country_code": "BE",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 25,
-      "reward_max": 2200,
-      "reward_currency": "EUR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 7,
-      "scope_out_count": 3,
       "submission_state": "open",
       "managed": false
     },
