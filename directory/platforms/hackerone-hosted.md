@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **591 public programs** synced from HackerOne (Hosted) (last synced `2026-12-27`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **590 public programs** synced from HackerOne (Hosted) (last synced `2026-12-28`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -84,7 +84,6 @@
 - [BILL VDP](https://hackerone.com/bill_vdp)
 - [Bime](https://hackerone.com/bime) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [bitaccess](https://hackerone.com/bitaccess) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
-- [BitMEX](https://hackerone.com/bitmex) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Bitwarden](https://hackerone.com/bitwarden)
 - [BlackRock](https://hackerone.com/blackrock)
 - [Blend Labs](https://hackerone.com/blend-labs) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -92,7 +91,7 @@
 - [Boozt Fashion AB](https://hackerone.com/boozt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Bose (VDP)](https://hackerone.com/bose_vdp)
 - [Box BB](https://hackerone.com/box_private) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
+- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Braze, Inc.](https://hackerone.com/braze_inc) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Brightspeed](https://hackerone.com/brightspeed)
 - [British Airways VDP](https://hackerone.com/british_airways_vdp)
@@ -212,7 +211,7 @@
 - [Fastly VDP](https://hackerone.com/fastly-vdp)
 - [Ferrero](https://hackerone.com/ferrero)
 - [Fertitta Entertainment](https://hackerone.com/fertitta_entertainment)
-- [FetLife](https://hackerone.com/fetlife) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [FetLife](https://hackerone.com/fetlife) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Fidelity](https://hackerone.com/fidelity)
 - [Fifth Third Bank VDP](https://hackerone.com/fifth_third_bank_vdp) (paused)
 - [Fig](https://hackerone.com/fig) (paused)
@@ -325,7 +324,7 @@
 - [Klarna](https://hackerone.com/klarna) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [KOHO](https://hackerone.com/koho) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Kraken Tech (VDP)](https://hackerone.com/kraken-tech)
-- [Krisp](https://hackerone.com/krisp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Krisp](https://hackerone.com/krisp) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Kubernetes](https://hackerone.com/kubernetes) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 <a id="letter-l"></a>
 
