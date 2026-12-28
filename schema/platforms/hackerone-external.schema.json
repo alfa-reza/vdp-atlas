@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/hackerone-external.schema.json",
-  "title": "VDP Atlas HackerOne External Directory References (v2)",
-  "description": "Minimal per-platform v2 schema for data/platforms/hackerone-external.json. Drops the 9 hosted-only fields that are always null or constant on external directory references.",
+  "title": "VDP Atlas HackerOne External Directory References (per-platform schema)",
+  "description": "Minimal per-platform schema for data/platforms/hackerone-external.json. Omits the 9 hosted-only fields that are always null or constant on external directory references.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "platform", "synced_at", "programs"],

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "VDP Atlas platform programs (v1 legacy)",
-  "description": "Legacy v1 compact metadata schema for unmigrated platform datasets synced from vdp-atlas-scraper. Migrated platforms use schema_version: 2 with per-platform schemas under schema/platforms/<platform>.schema.json and scope sidecars validated by schema/platforms/scopes.schema.json.",
+  "title": "VDP Atlas platform programs (compact schema)",
+  "description": "Compact metadata schema for platform datasets that have not yet moved to per-platform schemas. Migrated platforms use schema_version: 2 with per-platform schemas under schema/platforms/<platform>.schema.json and scope sidecars validated by schema/platforms/scopes.schema.json.",
   "type": "object",
   "additionalProperties": false,
   "required": ["platform", "synced_at", "programs"],

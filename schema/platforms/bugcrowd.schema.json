@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/bugcrowd.schema.json",
-  "title": "VDP Atlas Bugcrowd Programs (v2)",
-  "description": "Per-platform v2 schema for data/platforms/bugcrowd.json. Scope assets live in data/platforms/scopes/bugcrowd.json.",
+  "title": "VDP Atlas Bugcrowd Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/bugcrowd.json. Scope assets live in data/platforms/scopes/bugcrowd.json.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "platform", "synced_at", "programs"],
@@ -22,7 +22,11 @@
             "required": ["slug", "brief_url", "category", "catalog_fallback", "reward_ranges"],
             "properties": {
               "slug": {"type": "string", "minLength": 1},
-              "brief_url": {"type": "string", "minLength": 1},
+              "brief_url": {
+                "type": "string",
+                "pattern": "^(/|https?://)[^\\s]+$",
+                "description": "Relative brief path (e.g. /engagements/<slug>) or full https:// URL from Bugcrowd's engagements catalog."
+              },
               "category": {"type": ["string", "null"], "enum": ["bug_bounty", "vdp", null]},
               "catalog_fallback": {"type": "boolean"},
               "reward_ranges": {
@@ -30,9 +34,17 @@
                 "items": {
                   "type": "object",
                   "additionalProperties": false,
-                  "required": ["group_index", "tiers"],
+                  "required": ["group_index", "group_name", "tiers"],
                   "properties": {
-                    "group_index": {"type": "integer", "minimum": 0},
+                    "group_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "description": "0-based position of the in-scope group in the Bugcrowd brief document."
+                    },
+                    "group_name": {
+                      "type": ["string", "null"],
+                      "description": "Stable label for the scope group when provided by Bugcrowd's brief document."
+                    },
                     "tiers": {
                       "type": "object",
                       "additionalProperties": {

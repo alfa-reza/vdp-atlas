@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/hackerone-hosted.schema.json",
-  "title": "VDP Atlas HackerOne Hosted Programs (v2)",
-  "description": "Per-platform v2 schema for data/platforms/hackerone-hosted.json. Scope assets (including eligible_for_bounty) live in data/platforms/scopes/hackerone-hosted.json.",
+  "title": "VDP Atlas HackerOne Hosted Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/hackerone-hosted.json. Scope assets (including eligible_for_bounty) live in data/platforms/scopes/hackerone-hosted.json.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "platform", "synced_at", "programs"],

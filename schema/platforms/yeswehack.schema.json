@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/yeswehack.schema.json",
-  "title": "VDP Atlas YesWeHack Programs (v2)",
-  "description": "Per-platform v2 schema for data/platforms/yeswehack.json. Scope assets live in data/platforms/scopes/yeswehack.json.",
+  "title": "VDP Atlas YesWeHack Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/yeswehack.json. Scope assets live in data/platforms/scopes/yeswehack.json.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "platform", "synced_at", "programs"],
@@ -19,10 +19,9 @@
           "platform_data": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["slug", "disabled"],
+            "required": ["slug"],
             "properties": {
-              "slug": {"type": "string", "minLength": 1},
-              "disabled": {"type": "boolean"}
+              "slug": {"type": "string", "minLength": 1}
             }
           }
         },

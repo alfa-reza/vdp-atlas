@@ -2,12 +2,13 @@
 """Validator for platform datasets (data/platforms/*.json) and scope sidecars
 (data/platforms/scopes/*.json).
 
-Supports both:
-- v1 (legacy, schema_version omitted or 1): single compact schema for all
-  unmigrated platforms.
-- v2 (schema_version: 2): shared hosted/external core plus strict per-platform
-  `platform_data` extensions (schema/platforms/<platform>.schema.json) and
-  optional scope asset sidecars (data/platforms/scopes/<platform>.json).
+Supports both schemas during migration:
+- Compact schema (schema_version omitted or 1): single compact record shape
+  for platforms that have not moved to a per-platform schema yet.
+- Per-platform schema (schema_version: 2): shared hosted or minimal external
+  core plus strict per-platform `platform_data` extensions
+  (schema/platforms/<platform>.schema.json) and required scope asset sidecars
+  (data/platforms/scopes/<platform>.json) for hosted platforms.
 
 Platform entries are synced automatically from vdp-atlas-scraper, not
 hand-verified, so safe_harbor is never "explicit", country_code is a
@@ -28,7 +29,7 @@ PLATFORMS = {
     "redstorm", "secuna",
 }
 EXTERNAL_PLATFORMS = {"hackerone-external"}
-V2_PLATFORMS = {
+PER_PLATFORM_PLATFORMS = {
     "hackerone-hosted",
     "hackerone-external",
     "bugcrowd",
@@ -40,27 +41,49 @@ COUNTRY_BASIS = {"domain", "platform"}
 ORG_TYPES = {"government", "education", "unknown"}
 SUBMISSION_STATE = {"open", "paused", "closed", "invite_only"}
 
-V1_REQUIRED = [
+COMPACT_REQUIRED = [
     "id", "platform", "name", "program_url", "website", "country_code",
     "country_basis", "org_type", "offers_bounties", "reward_min",
     "reward_max", "reward_currency", "safe_harbor", "scope_in_count",
     "scope_out_count", "submission_state", "managed",
 ]
-V1_ALLOWED = set(V1_REQUIRED) | {"policy_url", "disclosure_url", "contact_email"}
+COMPACT_ALLOWED = set(COMPACT_REQUIRED) | {"policy_url", "disclosure_url", "contact_email"}
 
-HOSTED_V2_REQUIRED = V1_REQUIRED + ["platform_data"]
-HOSTED_V2_ALLOWED = set(HOSTED_V2_REQUIRED)
+HOSTED_REQUIRED = COMPACT_REQUIRED + ["platform_data"]
+HOSTED_ALLOWED = set(HOSTED_REQUIRED)
 
-EXTERNAL_V2_REQUIRED = [
+EXTERNAL_REQUIRED = [
     "id", "platform", "name", "program_url", "website",
     "country_code", "country_basis", "org_type", "platform_data",
 ]
-EXTERNAL_V2_ALLOWED = set(EXTERNAL_V2_REQUIRED) | {
+EXTERNAL_ALLOWED = set(EXTERNAL_REQUIRED) | {
     "policy_url", "disclosure_url", "contact_email",
 }
 
+PLATFORM_DATA_REQUIRED: dict[str, set[str]] = {
+    "hackerone-hosted": {"handle", "native_id", "team_state", "triage_active", "base_bounty", "bounty_table"},
+    "hackerone-external": {
+        "team_handle", "team_id", "team_name",
+        "external_program_id", "external_program_handle", "external_program_name",
+    },
+    "bugcrowd": {"slug", "brief_url", "category", "catalog_fallback", "reward_ranges"},
+    "intigriti": {
+        "company_handle", "handle", "native_id", "status",
+        "confidentiality_level", "tac_required", "two_factor_required",
+        "min_bounty_currency", "scope_updated_at",
+    },
+    "yeswehack": {"slug"},
+}
+
+SCOPE_ASSET_EXTRA_FIELDS: dict[str, set[str]] = {
+    "hackerone-hosted": {"eligible_for_bounty"},
+    "intigriti": {"bounty_tier"},
+}
+
 URL_RE = re.compile(r"^https?://[^\s]+$")
+BRIEF_URL_RE = re.compile(r"^(/|https?://)[^\s]+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+ISO_UTC_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 ID_RE = re.compile(r"^[a-z0-9-]+$")
 
 
@@ -102,9 +125,10 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
         errors.append(f"{where}: platform_data must be an object")
         return
 
+    req = PLATFORM_DATA_REQUIRED[platform]
+    _check_exact_keys(pdata, req, f"{where}.platform_data", errors)
+
     if platform == "hackerone-hosted":
-        req = {"handle", "native_id", "team_state", "triage_active", "base_bounty", "bounty_table"}
-        _check_exact_keys(pdata, req, f"{where}.platform_data", errors)
         if not _is_nonempty_str(pdata.get("handle")):
             errors.append(f"{where}.platform_data: handle must be non-empty string")
         if not _is_nullable_str(pdata.get("native_id")):
@@ -131,22 +155,16 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
                         errors.append(f"{rwhere}.{tk}: must be number or null")
 
     elif platform == "hackerone-external":
-        req = {
-            "team_handle", "team_id", "team_name",
-            "external_program_id", "external_program_handle", "external_program_name",
-        }
-        _check_exact_keys(pdata, req, f"{where}.platform_data", errors)
         for k in req:
             if not _is_nullable_str(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be string or null")
 
     elif platform == "bugcrowd":
-        req = {"slug", "brief_url", "category", "catalog_fallback", "reward_ranges"}
-        _check_exact_keys(pdata, req, f"{where}.platform_data", errors)
         if not _is_nonempty_str(pdata.get("slug")):
             errors.append(f"{where}.platform_data: slug must be non-empty string")
-        if not _is_nonempty_str(pdata.get("brief_url")):
-            errors.append(f"{where}.platform_data: brief_url must be non-empty string")
+        burl = pdata.get("brief_url")
+        if not isinstance(burl, str) or not BRIEF_URL_RE.match(burl):
+            errors.append(f"{where}.platform_data: brief_url must be a relative path or http(s) URL")
         cat = pdata.get("category")
         if cat is not None and cat not in {"bug_bounty", "vdp"}:
             errors.append(f"{where}.platform_data: invalid category {cat!r}")
@@ -161,10 +179,12 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
                 if not isinstance(grp, dict):
                     errors.append(f"{gwhere}: must be an object")
                     continue
-                _check_exact_keys(grp, {"group_index", "tiers"}, gwhere, errors)
+                _check_exact_keys(grp, {"group_index", "group_name", "tiers"}, gwhere, errors)
                 gidx = grp.get("group_index")
                 if type(gidx) is not int or gidx < 0:
                     errors.append(f"{gwhere}.group_index: must be non-negative integer")
+                if not _is_nullable_str(grp.get("group_name")):
+                    errors.append(f"{gwhere}.group_name: must be string or null")
                 tiers = grp.get("tiers")
                 if not isinstance(tiers, dict):
                     errors.append(f"{gwhere}.tiers: must be an object")
@@ -179,12 +199,6 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
                             errors.append(f"{twhere}: min/max must be number or null")
 
     elif platform == "intigriti":
-        req = {
-            "company_handle", "handle", "native_id", "status",
-            "confidentiality_level", "tac_required", "two_factor_required",
-            "min_bounty_currency", "scope_updated_at",
-        }
-        _check_exact_keys(pdata, req, f"{where}.platform_data", errors)
         if not _is_nonempty_str(pdata.get("company_handle")):
             errors.append(f"{where}.platform_data: company_handle must be non-empty string")
         if not _is_nonempty_str(pdata.get("handle")):
@@ -196,27 +210,21 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
             if not _is_nullable_bool(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be boolean or null")
         sua = pdata.get("scope_updated_at")
-        if sua is not None and not (type(sua) is int or isinstance(sua, str)):
-            errors.append(f"{where}.platform_data.scope_updated_at: must be integer, string, or null")
+        if sua is not None and (not isinstance(sua, str) or not ISO_UTC_RE.match(sua)):
+            errors.append(
+                f"{where}.platform_data.scope_updated_at: must be UTC ISO-8601 string (YYYY-MM-DDTHH:MM:SSZ) or null"
+            )
 
     elif platform == "yeswehack":
-        req = {"slug", "disabled"}
-        _check_exact_keys(pdata, req, f"{where}.platform_data", errors)
         if not _is_nonempty_str(pdata.get("slug")):
             errors.append(f"{where}.platform_data: slug must be non-empty string")
-        if not isinstance(pdata.get("disabled"), bool):
-            errors.append(f"{where}.platform_data: disabled must be boolean")
 
 
 def _validate_scope_asset(platform: str, asset: object, where: str, errors: list[str]) -> None:
     if not isinstance(asset, dict):
         errors.append(f"{where}: asset must be an object")
         return
-    allowed = {"target", "type"}
-    if platform == "hackerone-hosted":
-        allowed.add("eligible_for_bounty")
-    elif platform == "intigriti":
-        allowed.add("bounty_tier")
+    allowed = {"target", "type"} | SCOPE_ASSET_EXTRA_FIELDS.get(platform, set())
     extra = sorted(set(asset.keys()) - allowed)
     if extra:
         errors.append(f"{where}: unexpected asset keys {', '.join(extra)}")
@@ -234,80 +242,111 @@ def _validate_scope_asset(platform: str, asset: object, where: str, errors: list
 
 def _validate_scope_sidecars(
     plat_dir: pathlib.Path,
-    programs_by_platform: dict[str, dict[str, dict]],
+    platform_meta: dict[str, dict],
     errors: list[str],
 ) -> None:
     scopes_dir = plat_dir / "scopes"
-    if not scopes_dir.is_dir():
-        return
+    seen_sidecars: set[str] = set()
 
-    for sfile in sorted(scopes_dir.glob("*.json")):
-        platform = sfile.stem
-        if platform not in PLATFORMS:
-            errors.append(f"scopes/{sfile.name}: unknown platform sidecar file")
-            continue
-        if platform in EXTERNAL_PLATFORMS:
-            errors.append(f"scopes/{sfile.name}: external platform must not have scope sidecar")
-            continue
-        try:
-            doc = json.loads(sfile.read_text(encoding="utf-8"))
-        except json.JSONDecodeError as e:
-            errors.append(f"scopes/{sfile.name}: invalid JSON: {e}")
-            continue
-        if not isinstance(doc, dict):
-            errors.append(f"scopes/{sfile.name}: top level must be an object")
-            continue
-        _check_exact_keys(doc, {"schema_version", "platform", "synced_at", "scopes"}, f"scopes/{sfile.name}", errors)
-        if doc.get("schema_version") != 2:
-            errors.append(f"scopes/{sfile.name}: schema_version must be 2")
-        if doc.get("platform") != platform:
-            errors.append(f"scopes/{sfile.name}: top-level platform {doc.get('platform')!r} != {platform!r}")
-        if not DATE_RE.match(str(doc.get("synced_at", ""))):
-            errors.append(f"scopes/{sfile.name}: bad synced_at")
-
-        scopes_map = doc.get("scopes")
-        if not isinstance(scopes_map, dict):
-            errors.append(f"scopes/{sfile.name}: scopes must be an object")
-            continue
-
-        progs = programs_by_platform.get(platform)
-        if progs is None:
-            errors.append(f"scopes/{sfile.name}: missing primary data/platforms/{platform}.json")
-            continue
-
-        for pid, entry in scopes_map.items():
-            ewhere = f"scopes/{sfile.name}[{pid}]"
-            if not isinstance(pid, str) or not ID_RE.match(pid):
-                errors.append(f"{ewhere}: bad program id")
+    if scopes_dir.is_dir():
+        for sfile in sorted(scopes_dir.glob("*.json")):
+            platform = sfile.stem
+            seen_sidecars.add(platform)
+            if platform not in PLATFORMS:
+                errors.append(f"scopes/{sfile.name}: unknown platform sidecar file")
                 continue
-            prog = progs.get(pid)
-            if prog is None:
-                errors.append(f"{ewhere}: program id not found in {platform}.json")
+            if platform in EXTERNAL_PLATFORMS:
+                errors.append(f"scopes/{sfile.name}: external platform must not have scope sidecar")
                 continue
-            if not isinstance(entry, dict):
-                errors.append(f"{ewhere}: scope entry must be an object")
+
+            meta = platform_meta.get(platform)
+            if meta is None:
+                errors.append(f"scopes/{sfile.name}: missing primary data/platforms/{platform}.json")
                 continue
-            _check_exact_keys(entry, {"in_scope", "out_of_scope"}, ewhere, errors)
-            in_list = entry.get("in_scope")
-            out_list = entry.get("out_of_scope")
-            if not isinstance(in_list, list):
-                errors.append(f"{ewhere}.in_scope: must be a list")
-            else:
-                for idx, asset in enumerate(in_list):
-                    _validate_scope_asset(platform, asset, f"{ewhere}.in_scope[{idx}]", errors)
-                if prog.get("scope_in_count") is not None and len(in_list) != prog["scope_in_count"]:
+            if meta["schema_version"] != 2:
+                errors.append(
+                    f"scopes/{sfile.name}: scope sidecar is only allowed for per-platform schema (schema_version: 2)"
+                )
+                continue
+
+            try:
+                doc = json.loads(sfile.read_text(encoding="utf-8"))
+            except json.JSONDecodeError as e:
+                errors.append(f"scopes/{sfile.name}: invalid JSON: {e}")
+                continue
+            if not isinstance(doc, dict):
+                errors.append(f"scopes/{sfile.name}: top level must be an object")
+                continue
+            _check_exact_keys(doc, {"schema_version", "platform", "synced_at", "scopes"}, f"scopes/{sfile.name}", errors)
+            if doc.get("schema_version") != 2:
+                errors.append(f"scopes/{sfile.name}: schema_version must be 2")
+            if doc.get("platform") != platform:
+                errors.append(f"scopes/{sfile.name}: top-level platform {doc.get('platform')!r} != {platform!r}")
+            sidecar_synced_at = str(doc.get("synced_at", ""))
+            if not DATE_RE.match(sidecar_synced_at):
+                errors.append(f"scopes/{sfile.name}: bad synced_at")
+            elif sidecar_synced_at != meta["synced_at"]:
+                errors.append(
+                    f"scopes/{sfile.name}: synced_at {sidecar_synced_at!r} != primary {meta['synced_at']!r}"
+                )
+
+            scopes_map = doc.get("scopes")
+            if not isinstance(scopes_map, dict):
+                errors.append(f"scopes/{sfile.name}: scopes must be an object")
+                continue
+
+            progs = meta["programs"]
+            for pid, entry in scopes_map.items():
+                ewhere = f"scopes/{sfile.name}[{pid}]"
+                if not isinstance(pid, str) or not ID_RE.match(pid):
+                    errors.append(f"{ewhere}: bad program id")
+                    continue
+                prog = progs.get(pid)
+                if prog is None:
+                    errors.append(f"{ewhere}: program id not found in {platform}.json")
+                    continue
+                if prog.get("scope_in_count") is None and prog.get("scope_out_count") is None:
                     errors.append(
-                        f"{ewhere}: in_scope length {len(in_list)} != scope_in_count {prog['scope_in_count']}"
+                        f"{ewhere}: program has null scope counts and must be omitted from scope sidecar"
                     )
-            if not isinstance(out_list, list):
-                errors.append(f"{ewhere}.out_of_scope: must be a list")
-            else:
-                for idx, asset in enumerate(out_list):
-                    _validate_scope_asset(platform, asset, f"{ewhere}.out_of_scope[{idx}]", errors)
-                if prog.get("scope_out_count") is not None and len(out_list) != prog["scope_out_count"]:
-                    errors.append(
-                        f"{ewhere}: out_of_scope length {len(out_list)} != scope_out_count {prog['scope_out_count']}"
-                    )
+                    continue
+                if not isinstance(entry, dict):
+                    errors.append(f"{ewhere}: scope entry must be an object")
+                    continue
+                _check_exact_keys(entry, {"in_scope", "out_of_scope"}, ewhere, errors)
+                in_list = entry.get("in_scope")
+                out_list = entry.get("out_of_scope")
+                if not isinstance(in_list, list):
+                    errors.append(f"{ewhere}.in_scope: must be a list")
+                else:
+                    for idx, asset in enumerate(in_list):
+                        _validate_scope_asset(platform, asset, f"{ewhere}.in_scope[{idx}]", errors)
+                    if prog.get("scope_in_count") is not None and len(in_list) != prog["scope_in_count"]:
+                        errors.append(
+                            f"{ewhere}: in_scope length {len(in_list)} != scope_in_count {prog['scope_in_count']}"
+                        )
+                if not isinstance(out_list, list):
+                    errors.append(f"{ewhere}.out_of_scope: must be a list")
+                else:
+                    for idx, asset in enumerate(out_list):
+                        _validate_scope_asset(platform, asset, f"{ewhere}.out_of_scope[{idx}]", errors)
+                    if prog.get("scope_out_count") is not None and len(out_list) != prog["scope_out_count"]:
+                        errors.append(
+                            f"{ewhere}: out_of_scope length {len(out_list)} != scope_out_count {prog['scope_out_count']}"
+                        )
+
+            for pid, prog in progs.items():
+                if prog.get("scope_in_count") is not None or prog.get("scope_out_count") is not None:
+                    if pid not in scopes_map:
+                        errors.append(
+                            f"scopes/{sfile.name}: missing scope entry for program {pid}"
+                        )
+
+    # Every hosted platform using the per-platform schema must have a scope sidecar file.
+    for platform, meta in sorted(platform_meta.items()):
+        if meta["schema_version"] == 2 and platform not in EXTERNAL_PLATFORMS:
+            if platform not in seen_sidecars:
+                errors.append(f"{platform}.json: missing required scope sidecar data/platforms/scopes/{platform}.json")
 
 
 def validate_platforms(data_dir: pathlib.Path) -> list[str]:
@@ -324,7 +363,7 @@ def validate_platforms(data_dir: pathlib.Path) -> list[str]:
         )
 
     seen_ids: dict[str, str] = {}
-    programs_by_platform: dict[str, dict[str, dict]] = {}
+    platform_meta: dict[str, dict] = {}
 
     for pfile in sorted(plat_dir.glob("*.json")):
         platform = pfile.stem
@@ -344,8 +383,8 @@ def validate_platforms(data_dir: pathlib.Path) -> list[str]:
         if type(schema_version) is not int or schema_version not in (1, 2):
             errors.append(f"{pfile.name}: unsupported schema_version {schema_version!r}")
             continue
-        if schema_version == 2 and platform not in V2_PLATFORMS:
-            errors.append(f"{pfile.name}: schema_version 2 is not yet defined for {platform}")
+        if schema_version == 2 and platform not in PER_PLATFORM_PLATFORMS:
+            errors.append(f"{pfile.name}: per-platform schema is not yet defined for {platform}")
             continue
 
         top_allowed = {"platform", "synced_at", "programs", "schema_version"}
@@ -354,26 +393,31 @@ def validate_platforms(data_dir: pathlib.Path) -> list[str]:
             errors.append(f"{pfile.name}: unexpected top-level keys {', '.join(extra_top)}")
         if doc.get("platform") != platform:
             errors.append(f"{pfile.name}: top-level platform {doc.get('platform')!r} != {platform!r}")
-        if not DATE_RE.match(str(doc.get("synced_at", ""))):
+        synced_at = str(doc.get("synced_at", ""))
+        if not DATE_RE.match(synced_at):
             errors.append(f"{pfile.name}: bad synced_at")
         entries = doc.get("programs")
         if not isinstance(entries, list):
             errors.append(f"{pfile.name}: programs must be a list")
             continue
 
-        is_external_v2 = schema_version == 2 and platform in EXTERNAL_PLATFORMS
+        is_external_per_platform = schema_version == 2 and platform in EXTERNAL_PLATFORMS
         if schema_version == 1:
-            required_keys = V1_REQUIRED
-            allowed_keys = V1_ALLOWED
-        elif is_external_v2:
-            required_keys = EXTERNAL_V2_REQUIRED
-            allowed_keys = EXTERNAL_V2_ALLOWED
+            required_keys = COMPACT_REQUIRED
+            allowed_keys = COMPACT_ALLOWED
+        elif is_external_per_platform:
+            required_keys = EXTERNAL_REQUIRED
+            allowed_keys = EXTERNAL_ALLOWED
         else:
-            required_keys = HOSTED_V2_REQUIRED
-            allowed_keys = HOSTED_V2_ALLOWED
+            required_keys = HOSTED_REQUIRED
+            allowed_keys = HOSTED_ALLOWED
 
         plat_progs: dict[str, dict] = {}
-        programs_by_platform[platform] = plat_progs
+        platform_meta[platform] = {
+            "schema_version": schema_version,
+            "synced_at": synced_at,
+            "programs": plat_progs,
+        }
 
         for i, e in enumerate(entries):
             where = f"{pfile.name}[{i}]"
@@ -417,7 +461,7 @@ def validate_platforms(data_dir: pathlib.Path) -> list[str]:
             if e.get("org_type") not in ORG_TYPES:
                 errors.append(f"{where}: bad org_type")
 
-            if not is_external_v2:
+            if not is_external_per_platform:
                 if e.get("safe_harbor") not in SAFE_HARBOR:
                     errors.append(f"{where}: bad safe_harbor")
                 sub_state = e.get("submission_state")
@@ -443,7 +487,7 @@ def validate_platforms(data_dir: pathlib.Path) -> list[str]:
             if schema_version == 2:
                 _validate_platform_data(platform, e.get("platform_data"), where, errors)
 
-    _validate_scope_sidecars(plat_dir, programs_by_platform, errors)
+    _validate_scope_sidecars(plat_dir, platform_meta, errors)
     return errors
 
 
