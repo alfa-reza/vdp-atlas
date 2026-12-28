@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/hackerone-external.schema.json",
+  "title": "VDP Atlas HackerOne External Directory References (v2)",
+  "description": "Minimal per-platform v2 schema for data/platforms/hackerone-external.json. Drops the 9 hosted-only fields that are always null or constant on external directory references.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "hackerone-external"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/external_core"}],
+        "properties": {
+          "platform": {"const": "hackerone-external"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "team_handle", "team_id", "team_name",
+              "external_program_id", "external_program_handle", "external_program_name"
+            ],
+            "properties": {
+              "team_handle": {"type": ["string", "null"]},
+              "team_id": {"type": ["string", "null"]},
+              "team_name": {"type": ["string", "null"]},
+              "external_program_id": {"type": ["string", "null"]},
+              "external_program_handle": {"type": ["string", "null"]},
+              "external_program_name": {"type": ["string", "null"]}
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

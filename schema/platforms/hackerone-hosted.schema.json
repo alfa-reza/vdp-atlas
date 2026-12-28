@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/hackerone-hosted.schema.json",
+  "title": "VDP Atlas HackerOne Hosted Programs (v2)",
+  "description": "Per-platform v2 schema for data/platforms/hackerone-hosted.json. Scope assets (including eligible_for_bounty) live in data/platforms/scopes/hackerone-hosted.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "hackerone-hosted"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "hackerone-hosted"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["handle", "native_id", "team_state", "triage_active", "base_bounty", "bounty_table"],
+            "properties": {
+              "handle": {"type": "string", "minLength": 1},
+              "native_id": {"type": ["string", "null"]},
+              "team_state": {"type": ["string", "null"]},
+              "triage_active": {"type": ["boolean", "null"]},
+              "base_bounty": {"type": ["number", "null"]},
+              "bounty_table": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["low", "medium", "high", "critical"],
+                  "properties": {
+                    "low": {"type": ["number", "null"]},
+                    "medium": {"type": ["number", "null"]},
+                    "high": {"type": ["number", "null"]},
+                    "critical": {"type": ["number", "null"]}
+                  }
+                }
+              }
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

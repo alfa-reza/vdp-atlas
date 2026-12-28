@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/bugcrowd.schema.json",
+  "title": "VDP Atlas Bugcrowd Programs (v2)",
+  "description": "Per-platform v2 schema for data/platforms/bugcrowd.json. Scope assets live in data/platforms/scopes/bugcrowd.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "bugcrowd"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "bugcrowd"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["slug", "brief_url", "category", "catalog_fallback", "reward_ranges"],
+            "properties": {
+              "slug": {"type": "string", "minLength": 1},
+              "brief_url": {"type": "string", "minLength": 1},
+              "category": {"type": ["string", "null"], "enum": ["bug_bounty", "vdp", null]},
+              "catalog_fallback": {"type": "boolean"},
+              "reward_ranges": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["group_index", "tiers"],
+                  "properties": {
+                    "group_index": {"type": "integer", "minimum": 0},
+                    "tiers": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": ["min", "max"],
+                        "properties": {
+                          "min": {"type": ["number", "null"]},
+                          "max": {"type": ["number", "null"]}
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

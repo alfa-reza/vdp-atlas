@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/intigriti.schema.json",
+  "title": "VDP Atlas Intigriti Programs (v2)",
+  "description": "Per-platform v2 schema for data/platforms/intigriti.json, aligned with both the Researcher API and legacy public scrape. Scope assets (including bounty_tier) live in data/platforms/scopes/intigriti.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "intigriti"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "intigriti"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "company_handle", "handle", "native_id", "status",
+              "confidentiality_level", "tac_required", "two_factor_required",
+              "min_bounty_currency", "scope_updated_at"
+            ],
+            "properties": {
+              "company_handle": {"type": "string", "minLength": 1},
+              "handle": {"type": "string", "minLength": 1},
+              "native_id": {"type": ["string", "null"]},
+              "status": {"type": ["string", "null"]},
+              "confidentiality_level": {"type": ["string", "null"]},
+              "tac_required": {"type": ["boolean", "null"]},
+              "two_factor_required": {"type": ["boolean", "null"]},
+              "min_bounty_currency": {"type": ["string", "null"]},
+              "scope_updated_at": {"type": ["integer", "string", "null"]}
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

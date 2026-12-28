@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/scopes.schema.json",
+  "title": "VDP Atlas Platform Scope Sidecar",
+  "description": "Per-platform scope asset sidecar stored at data/platforms/scopes/<platform>.json, keyed by program id. Keeps high-volume scope asset lists out of the compact program index while preserving all structured per-asset metadata.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "scopes"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"$ref": "core.schema.json#/$defs/platform_enum"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "scopes": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {
+              "type": "array",
+              "items": {"$ref": "#/$defs/asset"}
+            },
+            "out_of_scope": {
+              "type": "array",
+              "items": {"$ref": "#/$defs/asset"}
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "eligible_for_bounty": {"type": ["boolean", "null"]},
+        "bounty_tier": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

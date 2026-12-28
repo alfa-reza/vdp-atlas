@@ -33,8 +33,13 @@ def _chunk_key(name: str) -> str:
     return ch.lower() if ch in string.ascii_uppercase else "other"
 
 
-def _footer(base: str, stem: str | None = None) -> list[str]:
-    src = f"[`data/platforms/{stem}.json`]({base}data/platforms/{stem}.json)" if stem else f"[`data/platforms/`]({base}data/platforms/)"
+def _footer(base: str, stem: str | None = None, has_scopes: bool = False) -> list[str]:
+    if stem:
+        src = f"[`data/platforms/{stem}.json`]({base}data/platforms/{stem}.json)"
+        if has_scopes:
+            src += f" (scopes: [`data/platforms/scopes/{stem}.json`]({base}data/platforms/scopes/{stem}.json))"
+    else:
+        src = f"[`data/platforms/`]({base}data/platforms/)"
     return [
         "",
         "---",
@@ -150,17 +155,17 @@ def _split_chunks(entries: list) -> list[tuple[str, list]]:
     ]
 
 
-def _write_split(out_dir, stem: str, entries: list, active_stems: set, make_page, make_index) -> None:
+def _write_split(out_dir, stem: str, entries: list, active_stems: set, make_page, make_index, has_scopes: bool = False) -> None:
     """Write chunk pages plus the legacy stem page as their index."""
     chunk_rows = []
     for key, chunk_entries in _split_chunks(entries):
         chunk_rows.append((key, len(chunk_entries)))
         lines = make_page(key, chunk_entries)
-        lines.extend(_footer("../../", stem))
+        lines.extend(_footer("../../", stem, has_scopes=has_scopes))
         (out_dir / f"{stem}-{key}.md").write_text("\n".join(lines), encoding="utf-8")
         active_stems.add(f"{stem}-{key}")
     lines = make_index(chunk_rows, len(entries))
-    lines.extend(_footer("../../", stem))
+    lines.extend(_footer("../../", stem, has_scopes=has_scopes))
     (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -180,6 +185,7 @@ def build_platforms(root: pathlib.Path) -> int:
 
     for doc in docs:
         stem, name, entries, synced_at = doc["stem"], doc["name"], doc["entries"], doc["synced_at"]
+        has_scopes = bool(doc.get("has_scopes"))
         active_stems.add(stem)
         # Remove stale split chunks from previous runs before rewriting.
         for old_chunk in out_dir.glob(f"{stem}-*.md"):
@@ -196,10 +202,11 @@ def build_platforms(root: pathlib.Path) -> int:
                     lines[0] = f"# {_name}: {key.upper()} ({fmt_num(len(chunk_entries))})"
                     return lines
                 _write_split(out_dir, stem, entries, active_stems, make_external_page,
-                             lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_external_index(_n, rows, total, _s, _stem))
+                             lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_external_index(_n, rows, total, _s, _stem),
+                             has_scopes=has_scopes)
             else:
                 lines = _render_external_page(name, entries, synced_at)
-                lines.extend(_footer("../../", stem))
+                lines.extend(_footer("../../", stem, has_scopes=has_scopes))
                 (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
         else:
             hosted_rows.append(f"| [{esc_text(name)}]({stem}.md) | {fmt_num(len(entries))} | `{synced_at}` |")
@@ -209,10 +216,11 @@ def build_platforms(root: pathlib.Path) -> int:
                     lines[0] = f"# {_name} programs: {key.upper()} ({fmt_num(len(chunk_entries))})"
                     return lines
                 _write_split(out_dir, stem, entries, active_stems, make_hosted_page,
-                             lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_hosted_index(_n, rows, total, _s, _stem))
+                             lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_hosted_index(_n, rows, total, _s, _stem),
+                             has_scopes=has_scopes)
             else:
                 lines = _render_hosted_page(name, entries, synced_at)
-                lines.extend(_footer("../../", stem))
+                lines.extend(_footer("../../", stem, has_scopes=has_scopes))
                 (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
 
     for old_md in out_dir.glob("*.md"):
