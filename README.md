@@ -39,4 +39,4 @@ Latest platform sync: `2026-12-27`
 
 ## License
 
-[CC BY-SA 4.0](LICENSE)
+[![License: CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](LICENSE)
