@@ -1,6 +1,6 @@
 {
   "platform": "bugbop",
-  "synced_at": "2026-12-24",
+  "synced_at": "2026-12-28",
   "programs": [
     {
       "id": "bugbop-1a81a23b-23b2-4112-b37e-741ba53d5424",
@@ -35,8 +35,8 @@
       "reward_max": 600,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 6,
-      "scope_out_count": 4,
+      "scope_in_count": null,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },

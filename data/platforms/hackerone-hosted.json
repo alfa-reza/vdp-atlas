@@ -1,6 +1,6 @@
 {
   "platform": "hackerone-hosted",
-  "synced_at": "2026-12-27",
+  "synced_at": "2026-12-28",
   "programs": [
     {
       "id": "h1-hosted-100485",
@@ -1728,7 +1728,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 5,
       "scope_out_count": 0,
-      "submission_state": "paused",
+      "submission_state": "open",
       "managed": false
     },
     {
@@ -2885,7 +2885,7 @@
       "reward_max": 25000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 86,
+      "scope_in_count": 84,
       "scope_out_count": 103,
       "submission_state": "open",
       "managed": true
@@ -3002,25 +3002,6 @@
       "scope_in_count": 7,
       "scope_out_count": 0,
       "submission_state": "paused",
-      "managed": false
-    },
-    {
-      "id": "h1-hosted-24323",
-      "platform": "hackerone-hosted",
-      "name": "BitMEX",
-      "program_url": "https://hackerone.com/bitmex",
-      "website": "https://www.bitmex.com",
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 300,
-      "reward_max": 30000,
-      "reward_currency": "USD",
-      "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 10,
-      "submission_state": "open",
       "managed": false
     },
     {
@@ -7238,7 +7219,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 12,
       "scope_out_count": 7,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": false
     },
     {
@@ -9347,7 +9328,7 @@
       "safe_harbor": "unknown",
       "scope_in_count": 3,
       "scope_out_count": 9,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": false
     },
     {
