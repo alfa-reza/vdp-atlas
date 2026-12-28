@@ -436,8 +436,10 @@ class TestValidatePlatforms(unittest.TestCase):
             self.assertEqual(vp.PLATFORM_DATA_REQUIRED[plat], set(pdata_schema["required"]), plat)
             self.assertEqual(vp.PLATFORM_DATA_REQUIRED[plat], set(pdata_schema["properties"].keys()), plat)
 
-        # Scope sidecar schema asset defs must match SCOPE_ASSET_EXTRA_FIELDS
+        # Scope sidecar schema platform enum and asset defs must match validator rules
         scopes_schema = json.loads((schema_dir / "scopes.schema.json").read_text(encoding="utf-8"))
+        hosted_per_platform = vp.PER_PLATFORM_PLATFORMS - vp.EXTERNAL_PLATFORMS
+        self.assertEqual(hosted_per_platform, set(scopes_schema["properties"]["platform"]["enum"]))
         sdefs = scopes_schema["$defs"]
         self.assertEqual({"target", "type"}, set(sdefs["asset_base"]["properties"].keys()))
         self.assertEqual(
@@ -448,6 +450,16 @@ class TestValidatePlatforms(unittest.TestCase):
             {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["intigriti"],
             set(sdefs["asset_intigriti"]["properties"].keys()),
         )
+
+        # Verify key regex patterns stay aligned with validate_platforms.py
+        intigriti_schema = json.loads((schema_dir / "intigriti.schema.json").read_text(encoding="utf-8"))
+        ig_sua = intigriti_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]["scope_updated_at"]
+        self.assertEqual(["string", "null"], ig_sua["type"])
+        self.assertEqual(vp.ISO_UTC_RE.pattern, ig_sua["pattern"].replace("[0-9]", "\\d"))
+
+        bugcrowd_schema = json.loads((schema_dir / "bugcrowd.schema.json").read_text(encoding="utf-8"))
+        bc_burl = bugcrowd_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]["brief_url"]
+        self.assertEqual(vp.BRIEF_URL_RE.pattern, bc_burl["pattern"])
 
 
 if __name__ == "__main__":

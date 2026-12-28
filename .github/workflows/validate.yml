@@ -32,9 +32,9 @@ jobs:
         run: |
           git fetch origin ${{ github.base_ref }}
           CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD)
-          if echo "$CHANGED" | grep -qE '^data/platforms/.*\.json$'; then
+          if echo "$CHANGED" | grep -E '^data/platforms/' | grep -qvFx 'data/platforms/README.md'; then
             if [ "${{ github.event.pull_request.head.repo.full_name }}" != "${{ github.repository }}" ] || [ "${{ github.head_ref }}" != "sync/platforms" ]; then
-              echo "ERROR: Direct edits to data/platforms/ JSON files are not allowed in contributor PRs."
+              echo "ERROR: Direct edits to data/platforms/ (other than README.md) are not allowed in contributor PRs."
               echo "Platform data is synced automatically from vdp-atlas-scraper. Submit self-hosted programs under data/self-hosted/ instead."
               exit 1
             fi

@@ -8,7 +8,10 @@
   "required": ["schema_version", "platform", "synced_at", "scopes"],
   "properties": {
     "schema_version": {"const": 2},
-    "platform": {"$ref": "core.schema.json#/$defs/platform_enum"},
+    "platform": {
+      "type": "string",
+      "enum": ["hackerone-hosted", "bugcrowd", "intigriti", "yeswehack"]
+    },
     "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
     "scopes": {"type": "object"}
   },
