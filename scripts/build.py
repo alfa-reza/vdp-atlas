@@ -522,7 +522,9 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             "",
             "## " + R("license_heading", "License", "Lisensi"),
             "",
-            "[CC BY-SA 4.0](LICENSE)",
+            "[![License: CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)",
+            "",
+            "[CC BY 4.0](LICENSE)",
             "",
         ])
         fname = "README-id.md" if is_id else "README.md"
