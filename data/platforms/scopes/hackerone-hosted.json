@@ -222290,6 +222290,11 @@
           "eligible_for_bounty": true
         },
         {
+          "target": "mcp.basecamp.com",
+          "type": "url",
+          "eligible_for_bounty": true
+        },
+        {
           "target": "world.hey.com",
           "type": "url",
           "eligible_for_bounty": true

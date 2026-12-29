@@ -64,6 +64,36 @@
       }
     },
     {
+      "id": "ig-allegro-allegrobugbounty",
+      "platform": "intigriti",
+      "name": "Allegro",
+      "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+      "website": null,
+      "country_code": "PL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 100,
+      "reward_max": 4000,
+      "reward_currency": "EUR",
+      "safe_harbor": "unknown",
+      "scope_in_count": 3,
+      "scope_out_count": 5,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "allegro",
+        "handle": "allegrobugbounty",
+        "native_id": "badcb3b0-34be-4bd1-9186-7678aa5b5d17",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2024-06-04T11:51:13Z"
+      }
+    },
+    {
       "id": "ig-altera-altera",
       "platform": "intigriti",
       "name": "Altera",
@@ -798,7 +828,7 @@
       "reward_currency": "EUR",
       "safe_harbor": "stated",
       "scope_in_count": 12,
-      "scope_out_count": 7,
+      "scope_out_count": 8,
       "submission_state": "open",
       "managed": false,
       "platform_data": {
@@ -810,7 +840,7 @@
         "tac_required": false,
         "two_factor_required": false,
         "min_bounty_currency": "EUR",
-        "scope_updated_at": "2026-08-13T16:09:04Z"
+        "scope_updated_at": "2026-12-29T18:22:10Z"
       }
     },
     {
@@ -1024,6 +1054,36 @@
       }
     },
     {
+      "id": "ig-dpgm-algemeendagblad",
+      "platform": "intigriti",
+      "name": "Algemeen Dagblad",
+      "program_url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
+      "website": null,
+      "country_code": "NL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 25,
+      "reward_max": 2200,
+      "reward_currency": "EUR",
+      "safe_harbor": "unknown",
+      "scope_in_count": 4,
+      "scope_out_count": 2,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dpgm",
+        "handle": "algemeendagblad",
+        "native_id": "30f445f7-ca4c-4130-9434-49add5c6ac74",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-26T13:13:25Z"
+      }
+    },
+    {
       "id": "ig-dpgm-demorgen",
       "platform": "intigriti",
       "name": "De Morgen",
@@ -1081,6 +1141,36 @@
         "two_factor_required": false,
         "min_bounty_currency": "EUR",
         "scope_updated_at": "2026-11-26T13:17:00Z"
+      }
+    },
+    {
+      "id": "ig-dpgm-hetlaatstenieuws",
+      "platform": "intigriti",
+      "name": "Het Laatste Nieuws",
+      "program_url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
+      "website": null,
+      "country_code": "BE",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 25,
+      "reward_max": 2200,
+      "reward_currency": "EUR",
+      "safe_harbor": "stated",
+      "scope_in_count": 7,
+      "scope_out_count": 3,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dpgm",
+        "handle": "hetlaatstenieuws",
+        "native_id": "5c7a8f79-a23b-4367-a2c6-63a2d48586ee",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-26T13:18:03Z"
       }
     },
     {
@@ -1204,6 +1294,36 @@
       }
     },
     {
+      "id": "ig-dpgm-vtmgo",
+      "platform": "intigriti",
+      "name": "VTM GO",
+      "program_url": "https://www.intigriti.com/programs/dpgm/vtmgo/detail",
+      "website": null,
+      "country_code": "BE",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 25,
+      "reward_max": 2200,
+      "reward_currency": "EUR",
+      "safe_harbor": "stated",
+      "scope_in_count": 5,
+      "scope_out_count": 7,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dpgm",
+        "handle": "vtmgo",
+        "native_id": "981f8ca2-8ddd-48e8-b710-b6a00fba35cc",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-26T13:21:18Z"
+      }
+    },
+    {
       "id": "ig-driessengroep-driessenvdp",
       "platform": "intigriti",
       "name": "Driessen Vulnerability Disclosure Program",
@@ -1290,7 +1410,7 @@
         "tac_required": false,
         "two_factor_required": false,
         "min_bounty_currency": "USD",
-        "scope_updated_at": "2025-08-01T16:50:29Z"
+        "scope_updated_at": "2026-12-29T17:08:12Z"
       }
     },
     {
@@ -1564,36 +1684,6 @@
       }
     },
     {
-      "id": "ig-heretechnologies-heretechnologies",
-      "platform": "intigriti",
-      "name": "Here Technologies",
-      "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": 2000,
-      "reward_currency": "EUR",
-      "safe_harbor": "stated",
-      "scope_in_count": 25,
-      "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": false,
-      "platform_data": {
-        "company_handle": "heretechnologies",
-        "handle": "heretechnologies",
-        "native_id": "e85b4b33-7785-43b5-a5aa-5bcd226688b4",
-        "status": "open",
-        "confidentiality_level": "public",
-        "tac_required": false,
-        "two_factor_required": false,
-        "min_bounty_currency": "EUR",
-        "scope_updated_at": "2026-11-19T14:13:29Z"
-      }
-    },
-    {
       "id": "ig-hex-hex",
       "platform": "intigriti",
       "name": "Hex Vulnerability Disclosure Program",
@@ -1621,36 +1711,6 @@
         "two_factor_required": false,
         "min_bounty_currency": "USD",
         "scope_updated_at": "2026-12-14T15:32:22Z"
-      }
-    },
-    {
-      "id": "ig-hostinger-hostingersprintprogrampov",
-      "platform": "intigriti",
-      "name": "Hostinger Sprint Program (POV)",
-      "program_url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 100,
-      "reward_max": 25000,
-      "reward_currency": "USD",
-      "safe_harbor": "stated",
-      "scope_in_count": 7,
-      "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": false,
-      "platform_data": {
-        "company_handle": "hostinger",
-        "handle": "hostingersprintprogrampov",
-        "native_id": "d322e3cf-1325-48cf-8aaf-c1d8d945494d",
-        "status": "open",
-        "confidentiality_level": "public",
-        "tac_required": false,
-        "two_factor_required": false,
-        "min_bounty_currency": "USD",
-        "scope_updated_at": "2026-11-30T09:43:48Z"
       }
     },
     {
@@ -2044,36 +2104,6 @@
       }
     },
     {
-      "id": "ig-lansweeper-fing",
-      "platform": "intigriti",
-      "name": "Fing Bug Bounty Program",
-      "program_url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 50,
-      "reward_max": 3500,
-      "reward_currency": "EUR",
-      "safe_harbor": "stated",
-      "scope_in_count": 4,
-      "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": false,
-      "platform_data": {
-        "company_handle": "lansweeper",
-        "handle": "fing",
-        "native_id": "0bcc2455-bd63-490b-b725-890a93a1c678",
-        "status": "open",
-        "confidentiality_level": "public",
-        "tac_required": false,
-        "two_factor_required": false,
-        "min_bounty_currency": "EUR",
-        "scope_updated_at": "2024-08-08T14:11:03Z"
-      }
-    },
-    {
       "id": "ig-lansweeper-lansweeper1",
       "platform": "intigriti",
       "name": "Lansweeper Bug Bounty Program",
@@ -2464,36 +2494,6 @@
       }
     },
     {
-      "id": "ig-personio-personio",
-      "platform": "intigriti",
-      "name": "Personio",
-      "program_url": "https://www.intigriti.com/programs/personio/personio/detail",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 50,
-      "reward_max": 5000,
-      "reward_currency": "EUR",
-      "safe_harbor": "stated",
-      "scope_in_count": 14,
-      "scope_out_count": 7,
-      "submission_state": "open",
-      "managed": false,
-      "platform_data": {
-        "company_handle": "personio",
-        "handle": "personio",
-        "native_id": "694f3e58-f408-4a3f-8e2a-1b562650399a",
-        "status": "open",
-        "confidentiality_level": "public",
-        "tac_required": false,
-        "two_factor_required": false,
-        "min_bounty_currency": "EUR",
-        "scope_updated_at": "2026-12-09T11:26:12Z"
-      }
-    },
-    {
       "id": "ig-portofantwerp-nxtportvdp",
       "platform": "intigriti",
       "name": "NxtPort VDP",
@@ -2581,36 +2581,6 @@
         "two_factor_required": false,
         "min_bounty_currency": "EUR",
         "scope_updated_at": "2026-07-02T07:11:47Z"
-      }
-    },
-    {
-      "id": "ig-posti-postibugbounty",
-      "platform": "intigriti",
-      "name": "Posti Bug Bounty ",
-      "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
-      "website": null,
-      "country_code": "FI",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 100,
-      "reward_max": 2000,
-      "reward_currency": "EUR",
-      "safe_harbor": "stated",
-      "scope_in_count": 50,
-      "scope_out_count": 2,
-      "submission_state": "open",
-      "managed": false,
-      "platform_data": {
-        "company_handle": "posti",
-        "handle": "postibugbounty",
-        "native_id": "6c8455c8-66b7-4360-bc6d-45b854c6fa85",
-        "status": "open",
-        "confidentiality_level": "public",
-        "tac_required": false,
-        "two_factor_required": false,
-        "min_bounty_currency": "EUR",
-        "scope_updated_at": "2026-11-17T13:34:49Z"
       }
     },
     {
@@ -2808,7 +2778,7 @@
       "reward_currency": "EUR",
       "safe_harbor": "stated",
       "scope_in_count": 10,
-      "scope_out_count": 13,
+      "scope_out_count": 14,
       "submission_state": "open",
       "managed": false,
       "platform_data": {
@@ -2820,7 +2790,7 @@
         "tac_required": false,
         "two_factor_required": false,
         "min_bounty_currency": "EUR",
-        "scope_updated_at": "2026-10-12T15:22:52Z"
+        "scope_updated_at": "2026-12-29T14:25:19Z"
       }
     },
     {

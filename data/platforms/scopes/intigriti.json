@@ -44,6 +44,52 @@
         }
       ]
     },
+    "ig-allegro-allegrobugbounty": {
+      "in_scope": [
+        {
+          "target": "*.allegro.cz.allegrosandbox.pl",
+          "type": "wildcard",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "*.allegro.pl.allegrosandbox.pl",
+          "type": "wildcard",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "*.allegro.sk.allegrosandbox.pl",
+          "type": "wildcard",
+          "bounty_tier": "Tier 2"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "*.allegro.cz",
+          "type": "wildcard",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "*.allegro.pl",
+          "type": "wildcard",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "*.allegro.sk",
+          "type": "wildcard",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "*.allegrogroup.com",
+          "type": "wildcard",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "Any production website owned by Allegro not listed in Domains",
+          "type": "other",
+          "bounty_tier": "Out of scope"
+        }
+      ]
+    },
     "ig-altera-altera": {
       "in_scope": [
         {
@@ -3083,6 +3129,11 @@
           "bounty_tier": "Out of scope"
         },
         {
+          "target": "https://github.com/capital-com-sv/capital-mcp",
+          "type": "sourcecode",
+          "bounty_tier": "Out of scope"
+        },
+        {
           "target": "relocate-with-us.capital.com",
           "type": "url",
           "bounty_tier": "Out of scope"
@@ -3971,6 +4022,42 @@
       ],
       "out_of_scope": []
     },
+    "ig-dpgm-algemeendagblad": {
+      "in_scope": [
+        {
+          "target": "*.ad.nl",
+          "type": "wildcard",
+          "bounty_tier": "Tier 3"
+        },
+        {
+          "target": "myaccount.ad.nl",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "www.ad.nl",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "www.ad.nl/abonnementen",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "SaaS Applications",
+          "type": "other",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "actie.ad.nl",
+          "type": "url",
+          "bounty_tier": "Out of scope"
+        }
+      ]
+    },
     "ig-dpgm-demorgen": {
       "in_scope": [
         {
@@ -4073,6 +4160,62 @@
         },
         {
           "target": "visitors.dpgmedia.be",
+          "type": "url",
+          "bounty_tier": "Out of scope"
+        }
+      ]
+    },
+    "ig-dpgm-hetlaatstenieuws": {
+      "in_scope": [
+        {
+          "target": "*.hln.be",
+          "type": "wildcard",
+          "bounty_tier": "Tier 3"
+        },
+        {
+          "target": "hln.be",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "hln.be/inloggen",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "hln.be/login",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "hln.be/registreren",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "myaccount.hln.be",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "www.hln.be",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "SaaS Applications",
+          "type": "other",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "actie.hln.be",
+          "type": "url",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "hln.be/service",
           "type": "url",
           "bounty_tier": "Out of scope"
         }
@@ -4292,6 +4435,72 @@
         },
         {
           "target": "elect.tweakers.net",
+          "type": "url",
+          "bounty_tier": "Out of scope"
+        }
+      ]
+    },
+    "ig-dpgm-vtmgo": {
+      "in_scope": [
+        {
+          "target": "*.vtm.be",
+          "type": "wildcard",
+          "bounty_tier": "Tier 3"
+        },
+        {
+          "target": "*.vtmgo.be",
+          "type": "wildcard",
+          "bounty_tier": "Tier 3"
+        },
+        {
+          "target": "myaccount.vtm.be",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "vtm.be/vtmgo",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        },
+        {
+          "target": "vtmgo.be",
+          "type": "url",
+          "bounty_tier": "Tier 2"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "SaaS Applications",
+          "type": "other",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "customerservice.vtm.be",
+          "type": "url",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "shop.vtm.be",
+          "type": "url",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "vtmgo.be/inloggen",
+          "type": "url",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "vtmgo.be/login",
+          "type": "url",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "vtmgo.be/registreren",
+          "type": "url",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "vtmgo.be/service",
           "type": "url",
           "bounty_tier": "Out of scope"
         }
@@ -5333,136 +5542,6 @@
       ],
       "out_of_scope": []
     },
-    "ig-heretechnologies-heretechnologies": {
-      "in_scope": [
-        {
-          "target": "*.data.api.platform.here.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "*.here.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "*.hereapi.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "*.metrics.platform.here.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "*.platform.here.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "*.router.hereapi.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "*.scbe.api.here.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "*.subp-router.hereapi.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "All other related services owned by HERE",
-          "type": "other",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "HERE WeGo Android",
-          "type": "android",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "HERE WeGo iOS",
-          "type": "ios",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "Leaked Service Credentials",
-          "type": "other",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "Leaked/Compromised Employee Credentials",
-          "type": "other",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "account.api.here.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "account.here.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "api.naksha.here.com",
-          "type": "url",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "interactive.data.api.platform.here.com",
-          "type": "url",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "listing.here.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "mapcreator.here.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "mobilitygraph.hereapi.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "registry.service.api.platform.here.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "search.hereapi.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "transit.hereapi.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "vector.hereapi.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "xyz.api.here.com",
-          "type": "url",
-          "bounty_tier": "Tier 3"
-        }
-      ],
-      "out_of_scope": []
-    },
     "ig-hex-hex": {
       "in_scope": [
         {
@@ -5477,46 +5556,6 @@
         },
         {
           "target": "https://hex.tech",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        }
-      ],
-      "out_of_scope": []
-    },
-    "ig-hostinger-hostingersprintprogrampov": {
-      "in_scope": [
-        {
-          "target": "ai-builder.hostinger.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "builder.hostinger.com",
-          "type": "url",
-          "bounty_tier": "Tier 1"
-        },
-        {
-          "target": "ecommerce.hostinger.com",
-          "type": "url",
-          "bounty_tier": "Tier 1"
-        },
-        {
-          "target": "hpanel.hostinger.com",
-          "type": "url",
-          "bounty_tier": "Tier 1"
-        },
-        {
-          "target": "mail.hostinger.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "payments.hostinger.com",
-          "type": "url",
-          "bounty_tier": "Tier 1"
-        },
-        {
-          "target": "reach.hostinger.com",
           "type": "url",
           "bounty_tier": "Tier 2"
         }
@@ -6216,31 +6255,6 @@
           "target": "https://webwsp.aps.kuleuven.be/sap/bc/ui5_ui5/sap/zc_oi_appl/",
           "type": "url",
           "bounty_tier": "Tier 2"
-        }
-      ],
-      "out_of_scope": []
-    },
-    "ig-lansweeper-fing": {
-      "in_scope": [
-        {
-          "target": "Fing desktop",
-          "type": "url",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "app.fing.com",
-          "type": "url",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "service.fing.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "www.fing.com*",
-          "type": "wildcard",
-          "bounty_tier": "No Bounty"
         }
       ],
       "out_of_scope": []
@@ -7503,117 +7517,6 @@
         }
       ]
     },
-    "ig-personio-personio": {
-      "in_scope": [
-        {
-          "target": "*.app.personio-dev.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "*.app.personio.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "*.personio-internal.de",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "*.personio.tools",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "Other assets owned by Personio",
-          "type": "url",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "api.personio-dev.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "api.personio.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://*.personio.de",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://*.personiowhistleblowing.com",
-          "type": "wildcard",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://community.personio.com",
-          "type": "url",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "https://hug.personio.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://sec-test-<intigriti handle>-<nn>.personio.de",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://www.personio.com/free-trial/",
-          "type": "url",
-          "bounty_tier": "Tier 3"
-        },
-        {
-          "target": "https://www.personio.de/kostenlos-testen/",
-          "type": "url",
-          "bounty_tier": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "target": " www.personio.de",
-          "type": "url",
-          "bounty_tier": "Out of scope"
-        },
-        {
-          "target": "*.circula.com",
-          "type": "wildcard",
-          "bounty_tier": "Out of scope"
-        },
-        {
-          "target": "personio.slack.com",
-          "type": "url",
-          "bounty_tier": "Out of scope"
-        },
-        {
-          "target": "statuspage.personio.de",
-          "type": "url",
-          "bounty_tier": "Out of scope"
-        },
-        {
-          "target": "support.personio.de",
-          "type": "url",
-          "bounty_tier": "Out of scope"
-        },
-        {
-          "target": "www.personio.com",
-          "type": "url",
-          "bounty_tier": "Out of scope"
-        },
-        {
-          "target": "www.personio.es",
-          "type": "url",
-          "bounty_tier": "Out of scope"
-        }
-      ]
-    },
     "ig-portofantwerp-nxtportvdp": {
       "in_scope": [
         {
@@ -7975,272 +7878,6 @@
       ],
       "out_of_scope": []
     },
-    "ig-posti-postibugbounty": {
-      "in_scope": [
-        {
-          "target": "410789057",
-          "type": "ios",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "admin.postikuori.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "api.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "api.postikuori.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "auth-service.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "cdn.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "cms.postikuori.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "connect.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "console.posti.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "developer.posti.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "elma.elma.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "etavarasto.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "fi.itella.posti.android",
-          "type": "android",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "gateway.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://kontakti.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://my.account.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://my.smartposti.ee/",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://my.smartposti.lt",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://my.smartposti.lv",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://oma.posti.fi/",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://printerdriver.posti.com/",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://pro.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://quicksight.aws.amazon.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://shop.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://tuleasiakkaaksi.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://www.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://www.smartposti.ee",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://www.smartposti.lt",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://www.smartposti.lv",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://www.webproteus.com/lpro-web/login",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "https://yrityksennoutopiste.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "iam.postikuori.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "iamapp.postikuori.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "id.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "jakelu.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "logout.id.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "mfa.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "netposti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "nextshipping.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "orgadmin-ext.prd.account.posticloud.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "partnerselfservice.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "picc.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "posti.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "postikuori.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "rebl-ai-webchat-postikuori.azurewebsites.net",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "tnt.posti.com",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "todentaminen.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "www.posti.se",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "yhteystietoni.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        },
-        {
-          "target": "yritysmuutto.posti.fi",
-          "type": "url",
-          "bounty_tier": "Tier 2"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "target": "https://developer.posti.com/support-request",
-          "type": "url",
-          "bounty_tier": "Out of scope"
-        },
-        {
-          "target": "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html",
-          "type": "url",
-          "bounty_tier": "Out of scope"
-        }
-      ]
-    },
     "ig-proof-proofvdp": {
       "in_scope": [
         {
@@ -8561,6 +8198,11 @@
         {
           "target": "https://labs.ripe.net",
           "type": "url",
+          "bounty_tier": "Out of scope"
+        },
+        {
+          "target": "https://stat.ripe.net/widget-api/v1.2/*",
+          "type": "wildcard",
           "bounty_tier": "Out of scope"
         },
         {

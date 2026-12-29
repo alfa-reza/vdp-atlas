@@ -15935,7 +15935,7 @@
       "reward_max": 10000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 17,
+      "scope_in_count": 18,
       "scope_out_count": 3,
       "submission_state": "open",
       "managed": false,

@@ -12038,7 +12038,7 @@
       "reward_max": 1500,
       "reward_currency": "USD",
       "safe_harbor": "stated",
-      "scope_in_count": 5,
+      "scope_in_count": 4,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": true,
@@ -13938,7 +13938,7 @@
       "reward_currency": "USD",
       "safe_harbor": "stated",
       "scope_in_count": 10,
-      "scope_out_count": 3,
+      "scope_out_count": 4,
       "submission_state": "open",
       "managed": true,
       "platform_data": {

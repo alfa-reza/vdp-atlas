@@ -17919,11 +17919,6 @@
           "group_index": 0
         },
         {
-          "target": "https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=server&tab=overview",
-          "type": "other",
-          "group_index": 0
-        },
-        {
           "target": "https://marketplace.atlassian.com/apps/1234756/jenkins-for-compass?tab=overview&hosting=cloud",
           "type": "website",
           "group_index": 0
@@ -21136,6 +21131,11 @@
         },
         {
           "target": "international.nubank.com.br",
+          "type": "website",
+          "group_index": 3
+        },
+        {
+          "target": "pgw-internal-qa.staging-waf.nu.com.co",
           "type": "website",
           "group_index": 3
         }
