@@ -72,11 +72,16 @@ PLATFORM_DATA_REQUIRED: dict[str, set[str]] = {
         "confidentiality_level", "tac_required", "two_factor_required",
         "min_bounty_currency", "scope_updated_at",
     },
-    "yeswehack": {"slug"},
+    "yeswehack": {
+        "slug", "business_unit_name", "business_unit_slug",
+        "business_unit_currency", "country", "activity_area",
+        "gift", "hall_of_fame", "last_update_at",
+    },
 }
 
 SCOPE_ASSET_EXTRA_FIELDS: dict[str, set[str]] = {
     "hackerone-hosted": {"eligible_for_bounty"},
+    "bugcrowd": {"group_index"},
     "intigriti": {"bounty_tier"},
 }
 
@@ -179,10 +184,12 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
                 if not isinstance(grp, dict):
                     errors.append(f"{gwhere}: must be an object")
                     continue
-                _check_exact_keys(grp, {"group_index", "group_name", "tiers"}, gwhere, errors)
+                _check_exact_keys(grp, {"group_index", "group_id", "group_name", "tiers"}, gwhere, errors)
                 gidx = grp.get("group_index")
                 if type(gidx) is not int or gidx < 0:
                     errors.append(f"{gwhere}.group_index: must be non-negative integer")
+                if not _is_nullable_str(grp.get("group_id")):
+                    errors.append(f"{gwhere}.group_id: must be string or null")
                 if not _is_nullable_str(grp.get("group_name")):
                     errors.append(f"{gwhere}.group_name: must be string or null")
                 tiers = grp.get("tiers")
@@ -218,6 +225,17 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
     elif platform == "yeswehack":
         if not _is_nonempty_str(pdata.get("slug")):
             errors.append(f"{where}.platform_data: slug must be non-empty string")
+        for k in ("business_unit_name", "business_unit_slug", "business_unit_currency", "country", "activity_area"):
+            if not _is_nullable_str(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be string or null")
+        for k in ("gift", "hall_of_fame"):
+            if not _is_nullable_bool(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be boolean or null")
+        lua = pdata.get("last_update_at")
+        if lua is not None and (not isinstance(lua, str) or not ISO_UTC_RE.match(lua)):
+            errors.append(
+                f"{where}.platform_data.last_update_at: must be UTC ISO-8601 string (YYYY-MM-DDTHH:MM:SSZ) or null"
+            )
 
 
 def _validate_scope_asset(platform: str, asset: object, where: str, errors: list[str]) -> None:
@@ -235,6 +253,10 @@ def _validate_scope_asset(platform: str, asset: object, where: str, errors: list
     if platform == "hackerone-hosted" and "eligible_for_bounty" in asset:
         if not _is_nullable_bool(asset.get("eligible_for_bounty")):
             errors.append(f"{where}: eligible_for_bounty must be boolean or null")
+    if platform == "bugcrowd" and "group_index" in asset:
+        gidx = asset.get("group_index")
+        if gidx is not None and (type(gidx) is not int or gidx < 0):
+            errors.append(f"{where}: group_index must be non-negative integer or null")
     if platform == "intigriti" and "bounty_tier" in asset:
         if not _is_nullable_str(asset.get("bounty_tier")):
             errors.append(f"{where}: bounty_tier must be string or null")

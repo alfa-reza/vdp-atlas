@@ -25,6 +25,14 @@
       }
     },
     {
+      "if": {"properties": {"platform": {"const": "bugcrowd"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_bugcrowd"}
+        }
+      }
+    },
+    {
       "if": {"properties": {"platform": {"const": "intigriti"}}},
       "then": {
         "properties": {
@@ -35,7 +43,7 @@
     {
       "if": {
         "properties": {
-          "platform": {"not": {"enum": ["hackerone-hosted", "intigriti"]}}
+          "platform": {"not": {"enum": ["hackerone-hosted", "bugcrowd", "intigriti"]}}
         }
       },
       "then": {
@@ -63,6 +71,16 @@
         "target": {"type": "string", "minLength": 1},
         "type": {"type": "string", "minLength": 1},
         "eligible_for_bounty": {"type": ["boolean", "null"]}
+      }
+    },
+    "asset_bugcrowd": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "group_index": {"type": ["integer", "null"], "minimum": 0}
       }
     },
     "asset_intigriti": {
@@ -101,6 +119,21 @@
           "properties": {
             "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackerone_hosted"}},
             "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackerone_hosted"}}
+          }
+        }
+      }
+    },
+    "scopes_map_bugcrowd": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugcrowd"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugcrowd"}}
           }
         }
       }

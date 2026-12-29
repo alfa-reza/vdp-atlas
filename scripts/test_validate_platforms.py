@@ -169,7 +169,12 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                         "category": "bug_bounty",
                         "catalog_fallback": False,
                         "reward_ranges": [
-                            {"group_index": 0, "group_name": "Web Apps", "tiers": {"1": {"min": 3000, "max": 5000}}}
+                            {
+                                "group_index": 0,
+                                "group_id": "grp-uuid-1",
+                                "group_name": "Web Apps",
+                                "tiers": {"1": {"min": 3000, "max": 5000}},
+                            }
                         ],
                     },
                 },
@@ -210,7 +215,7 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
             "synced_at": "2026-12-28",
             "scopes": {
                 "bc-acme": {
-                    "in_scope": [{"target": "acme.example", "type": "website"}],
+                    "in_scope": [{"target": "acme.example", "type": "website", "group_index": 0}],
                     "out_of_scope": [],
                 }
             },
@@ -299,7 +304,17 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                     "scope_out_count": 0,
                     "submission_state": "open",
                     "managed": True,
-                    "platform_data": {"slug": "acme"},
+                    "platform_data": {
+                        "slug": "acme",
+                        "business_unit_name": "Acme Corp",
+                        "business_unit_slug": "acme-corp",
+                        "business_unit_currency": "EUR",
+                        "country": "FR",
+                        "activity_area": "Tech",
+                        "gift": False,
+                        "hall_of_fame": True,
+                        "last_update_at": "2026-12-28T10:00:00Z",
+                    },
                 }
             ],
         },
@@ -447,6 +462,10 @@ class TestValidatePlatforms(unittest.TestCase):
             set(sdefs["asset_hackerone_hosted"]["properties"].keys()),
         )
         self.assertEqual(
+            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["bugcrowd"],
+            set(sdefs["asset_bugcrowd"]["properties"].keys()),
+        )
+        self.assertEqual(
             {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["intigriti"],
             set(sdefs["asset_intigriti"]["properties"].keys()),
         )
@@ -456,6 +475,11 @@ class TestValidatePlatforms(unittest.TestCase):
         ig_sua = intigriti_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]["scope_updated_at"]
         self.assertEqual(["string", "null"], ig_sua["type"])
         self.assertEqual(vp.ISO_UTC_RE.pattern, ig_sua["pattern"].replace("[0-9]", "\\d"))
+
+        yeswehack_schema = json.loads((schema_dir / "yeswehack.schema.json").read_text(encoding="utf-8"))
+        ywh_lua = yeswehack_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]["last_update_at"]
+        self.assertEqual(["string", "null"], ywh_lua["type"])
+        self.assertEqual(vp.ISO_UTC_RE.pattern, ywh_lua["pattern"].replace("[0-9]", "\\d"))
 
         bugcrowd_schema = json.loads((schema_dir / "bugcrowd.schema.json").read_text(encoding="utf-8"))
         bc_burl = bugcrowd_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]["brief_url"]
