@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **590 public programs** synced from HackerOne (Hosted) (last synced `2026-12-28`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **590 public programs** synced from HackerOne (Hosted) (last synced `2026-12-29`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -91,7 +91,7 @@
 - [Boozt Fashion AB](https://hackerone.com/boozt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Bose (VDP)](https://hackerone.com/bose_vdp)
 - [Box BB](https://hackerone.com/box_private) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Braze, Inc.](https://hackerone.com/braze_inc) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Brightspeed](https://hackerone.com/brightspeed)
 - [British Airways VDP](https://hackerone.com/british_airways_vdp)
@@ -662,4 +662,4 @@
 - [Zurich Insurance](https://hackerone.com/zurich-insurance)
 
 ---
-*Auto-generated from [`data/platforms/hackerone-hosted.json`](../../data/platforms/hackerone-hosted.json) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/hackerone-hosted.json`](../../data/platforms/hackerone-hosted.json) (scopes: [`data/platforms/scopes/hackerone-hosted.json`](../../data/platforms/scopes/hackerone-hosted.json)) via `vdp-atlas-scraper`. Do not edit manually.*
