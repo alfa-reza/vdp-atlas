@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/bugcrowd.schema.json",
+  "title": "VDP Atlas Bugcrowd Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/bugcrowd.json. Scope assets live in data/platforms/scopes/bugcrowd.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "bugcrowd"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "bugcrowd"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["slug", "brief_url", "category", "catalog_fallback", "reward_ranges"],
+            "properties": {
+              "slug": {"type": "string", "minLength": 1},
+              "brief_url": {
+                "type": "string",
+                "pattern": "^(/|https?://)[^\\s]+$",
+                "description": "Relative brief path (e.g. /engagements/<slug>) or full https:// URL from Bugcrowd's engagements catalog."
+              },
+              "category": {"type": ["string", "null"], "enum": ["bug_bounty", "vdp", null]},
+              "catalog_fallback": {"type": "boolean"},
+              "reward_ranges": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["group_index", "group_id", "group_name", "tiers"],
+                  "properties": {
+                    "group_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "description": "0-based position of the in-scope group in the Bugcrowd brief document."
+                    },
+                    "group_id": {
+                      "type": ["string", "null"],
+                      "description": "Stable UUID of the scope group from Bugcrowd's brief document."
+                    },
+                    "group_name": {
+                      "type": ["string", "null"],
+                      "description": "Stable label for the scope group when provided by Bugcrowd's brief document."
+                    },
+                    "tiers": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": ["min", "max"],
+                        "properties": {
+                          "min": {"type": ["number", "null"]},
+                          "max": {"type": ["number", "null"]}
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

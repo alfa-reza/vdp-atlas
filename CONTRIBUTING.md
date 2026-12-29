@@ -145,7 +145,7 @@ Please don't edit `data/platforms/*.json` here. Those listings stay synced from 
 
 ## Technical reference
 
-- Schema: [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json)
+- Schema: [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json) · [`schema/platforms/README.md`](schema/platforms/README.md)
 - Validators: [`scripts/validate.py`](scripts/validate.py) · [`scripts/validate_platforms.py`](scripts/validate_platforms.py)
 - Localization: [`locales/README.md`](locales/README.md) · [`scripts/i18n_sync.py`](scripts/i18n_sync.py)
 - Platform hosts: [`scripts/platforms.py`](scripts/platforms.py)
