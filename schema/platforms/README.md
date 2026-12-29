@@ -16,7 +16,7 @@ During migration from the single compact schema to per-platform schemas, `script
 3. **Per-platform extensions** (`platform_data`): Structured public metadata unique to each platform (reward tables, eligibility flags, native IDs/slugs/handles, company handles, timestamps). Never includes full policy prose and never infers `safe_harbor` from prose.
 4. **Scope asset sidecars** (`data/platforms/scopes/<platform>.json`): Required for hosted platforms using a per-platform schema, keyed by program `id` with sorted `in_scope` and `out_of_scope` arrays. Every hosted program with non-null `scope_in_count` or `scope_out_count` must have a matching sidecar entry; programs with both counts `null` (such as Bugcrowd catalog fallback records) must be omitted from the sidecar. Sidecars are currently data-only (linked from platform page footers and excluded from flat exports to keep `vdp-atlas.hosted.json` compact).
 
-## Initial Per-Platform Schemas
+## Per-Platform Schemas
 
 Field selections and live-measured sidecar sizes were verified against live platform responses:
 
@@ -25,7 +25,11 @@ Field selections and live-measured sidecar sizes were verified against live plat
 - [`bugcrowd.schema.json`](bugcrowd.schema.json)
 - [`intigriti.schema.json`](intigriti.schema.json)
 - [`yeswehack.schema.json`](yeswehack.schema.json)
+- [`immunefi.schema.json`](immunefi.schema.json)
+- [`hackenproof.schema.json`](hackenproof.schema.json)
+- [`standoff365.schema.json`](standoff365.schema.json)
+- [`issuehunt.schema.json`](issuehunt.schema.json)
 
 ## Remaining Platforms (Compact Schema)
 
-`bugbase`, `bugbop`, `bugbountych`, `gobugfree`, `hackenproof`, `immunefi`, `issuehunt`, `redstorm`, `secuna`, `standoff365`, `whitehub`.
+`bugbase`, `bugbop`, `bugbountych`, `gobugfree`, `redstorm`, `secuna`, `whitehub`.
