@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/scopes.schema.json",
+  "title": "VDP Atlas Platform Scope Sidecar",
+  "description": "Per-platform scope asset sidecar stored at data/platforms/scopes/<platform>.json, keyed by program id. Required for hosted platforms using a per-platform schema (schema_version: 2). Per-asset extra fields are restricted by platform.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "scopes"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {
+      "type": "string",
+      "enum": ["hackerone-hosted", "bugcrowd", "intigriti", "yeswehack"]
+    },
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "scopes": {"type": "object"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"platform": {"const": "hackerone-hosted"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_hackerone_hosted"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"platform": {"const": "bugcrowd"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_bugcrowd"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"platform": {"const": "intigriti"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_intigriti"}
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "platform": {"not": {"enum": ["hackerone-hosted", "bugcrowd", "intigriti"]}}
+        }
+      },
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_base"}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "asset_base": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1}
+      }
+    },
+    "asset_hackerone_hosted": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "eligible_for_bounty": {"type": ["boolean", "null"]}
+      }
+    },
+    "asset_bugcrowd": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "group_index": {"type": ["integer", "null"], "minimum": 0}
+      }
+    },
+    "asset_intigriti": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "bounty_tier": {"type": ["string", "null"]}
+      }
+    },
+    "scopes_map_base": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_base"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_base"}}
+          }
+        }
+      }
+    },
+    "scopes_map_hackerone_hosted": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackerone_hosted"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackerone_hosted"}}
+          }
+        }
+      }
+    },
+    "scopes_map_bugcrowd": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugcrowd"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugcrowd"}}
+          }
+        }
+      }
+    },
+    "scopes_map_intigriti": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_intigriti"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_intigriti"}}
+          }
+        }
+      }
+    }
+  }
+}

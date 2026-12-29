@@ -115,9 +115,10 @@ def load_hydrated_dataset(
 
 
 def load_platform_docs(root: pathlib.Path) -> list[dict]:
-    """Return [{stem, name, kind, synced_at, entries}] sorted by stem."""
+    """Return [{stem, name, kind, schema_version, synced_at, entries, has_scopes}] sorted by stem."""
     root = pathlib.Path(root)
     plat_dir = root / "data" / "platforms"
+    scopes_dir = plat_dir / "scopes"
     docs: list[dict] = []
     if not plat_dir.is_dir():
         return docs
@@ -128,10 +129,22 @@ def load_platform_docs(root: pathlib.Path) -> list[dict]:
             "stem": pfile.stem,
             "name": PLATFORM_NAMES.get(pfile.stem, pfile.stem),
             "kind": "external" if pfile.stem in EXTERNAL_PLATFORMS else "hosted",
+            "schema_version": doc.get("schema_version", 1),
             "synced_at": doc.get("synced_at", ""),
             "entries": entries,
+            "has_scopes": (scopes_dir / pfile.name).is_file(),
         })
     return docs
+
+
+def load_platform_scopes(root: pathlib.Path, platform: str) -> dict[str, dict]:
+    """Return {program_id: {in_scope: [...], out_of_scope: [...]}} for a platform sidecar, or {}."""
+    sidecar = pathlib.Path(root) / "data" / "platforms" / "scopes" / f"{platform}.json"
+    if not sidecar.is_file():
+        return {}
+    doc = json.loads(sidecar.read_text(encoding="utf-8"))
+    scopes = doc.get("scopes", {})
+    return scopes if isinstance(scopes, dict) else {}
 
 
 def clean_display_name(name: str, country_en: str, is_global: bool) -> str:

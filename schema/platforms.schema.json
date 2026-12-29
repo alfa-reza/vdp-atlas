@@ -1,11 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "VDP Atlas platform programs",
-  "description": "Compact metadata for programs hosted on bug bounty / disclosure platforms and automated external directory references synced from vdp-atlas-scraper. Separate from the hand-verified self-hosted directory.",
+  "title": "VDP Atlas platform programs (compact schema)",
+  "description": "Compact metadata schema for platform datasets that have not yet moved to per-platform schemas. Migrated platforms use schema_version: 2 with per-platform schemas under schema/platforms/<platform>.schema.json and scope sidecars validated by schema/platforms/scopes.schema.json.",
   "type": "object",
   "additionalProperties": false,
   "required": ["platform", "synced_at", "programs"],
   "properties": {
+    "schema_version": {"const": 1},
     "platform": {
       "type": "string",
       "enum": [
