@@ -29,7 +29,9 @@ Field selections and live-measured sidecar sizes were verified against live plat
 - [`hackenproof.schema.json`](hackenproof.schema.json)
 - [`standoff365.schema.json`](standoff365.schema.json)
 - [`issuehunt.schema.json`](issuehunt.schema.json)
+- [`bugbase.schema.json`](bugbase.schema.json)
+- [`bugbountych.schema.json`](bugbountych.schema.json)
 
 ## Remaining Platforms (Compact Schema)
 
-`bugbase`, `bugbop`, `bugbountych`, `gobugfree`, `redstorm`, `secuna`, `whitehub`.
+`bugbop`, `gobugfree`, `redstorm`, `secuna`, `whitehub`.

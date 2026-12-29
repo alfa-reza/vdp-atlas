@@ -25,16 +25,16 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
 
     # Compact schema platform (unmigrated)
     _write_json(
-        data_dir / "platforms" / "bugbase.json",
+        data_dir / "platforms" / "bugbop.json",
         {
-            "platform": "bugbase",
+            "platform": "bugbop",
             "synced_at": "2026-12-28",
             "programs": [
                 {
-                    "id": "bb-demo",
-                    "platform": "bugbase",
+                    "id": "bugbop-demo",
+                    "platform": "bugbop",
                     "name": "Demo",
-                    "program_url": "https://bugbase.ai/programs/demo",
+                    "program_url": "https://bugbop.com/programs/demo",
                     "website": None,
                     "country_code": "GLOBAL",
                     "country_basis": "domain",
@@ -768,6 +768,231 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
         },
     )
 
+    # Per-platform: bugbase (1 with resolved scope + 1 with unresolved asset refs omitted from sidecar)
+    _write_json(
+        data_dir / "platforms" / "bugbase.json",
+        {
+            "schema_version": 2,
+            "platform": "bugbase",
+            "synced_at": "2026-12-28",
+            "programs": [
+                {
+                    "id": "bb-demo",
+                    "platform": "bugbase",
+                    "name": "Demo BugBase",
+                    "program_url": "https://bugbase.ai/programs/demo",
+                    "website": "https://demo.example",
+                    "country_code": "GLOBAL",
+                    "country_basis": "domain",
+                    "org_type": "unknown",
+                    "offers_bounties": True,
+                    "reward_min": 100,
+                    "reward_max": 500,
+                    "reward_currency": "USD",
+                    "safe_harbor": "unknown",
+                    "scope_in_count": 1,
+                    "scope_out_count": 1,
+                    "submission_state": "open",
+                    "managed": True,
+                    "platform_data": {
+                        "native_id": "6233757ccab0b23f48677544",
+                        "username": "demo",
+                        "program_type": "bugbounty",
+                        "is_private": False,
+                        "is_managed": True,
+                        "is_visible": True,
+                        "is_accepting_bugs": True,
+                        "is_accepting_drafts": True,
+                        "is_blacklisted": False,
+                        "non_target": False,
+                        "campaign_active": False,
+                        "labels": ["managed"],
+                        "created_at": "2022-03-17T17:53:00Z",
+                        "public_currency": "USD",
+                        "min_bounty": 100,
+                        "max_bounty": 500,
+                        "avg_bounty": 212.5,
+                        "bounty_vals": {"low": 0, "medium": 100, "high": 250, "critical": 500},
+                        "additional_data": {"allowCollab": ["false"]},
+                        "scope_groups": [
+                            {
+                                "id": "sg-in",
+                                "group_name": "In Scope Targets",
+                                "is_in_scope": True,
+                                "group_labels": [],
+                                "rewards": ["bounty"],
+                                "display": "value",
+                                "asset_count": 1,
+                                "bounty_vals": {"low": 0, "medium": 100, "high": 250, "critical": 500},
+                                "bounty_range": {
+                                    "low": {"lower": 0, "upper": 0},
+                                    "medium": {"lower": 100, "upper": 100},
+                                    "high": {"lower": 250, "upper": 250},
+                                    "critical": {"lower": 500, "upper": 500},
+                                },
+                            },
+                            {
+                                "id": "sg-out",
+                                "group_name": "Out Of Scope Targets",
+                                "is_in_scope": False,
+                                "group_labels": [],
+                                "rewards": [],
+                                "display": "value",
+                                "asset_count": 1,
+                                "bounty_vals": None,
+                                "bounty_range": None,
+                            },
+                        ],
+                    },
+                },
+                {
+                    "id": "bb-unresolved",
+                    "platform": "bugbase",
+                    "name": "Demo Unresolved",
+                    "program_url": "https://bugbase.ai/programs/unresolved",
+                    "website": None,
+                    "country_code": "GLOBAL",
+                    "country_basis": "domain",
+                    "org_type": "unknown",
+                    "offers_bounties": False,
+                    "reward_min": None,
+                    "reward_max": None,
+                    "reward_currency": None,
+                    "safe_harbor": "unknown",
+                    "scope_in_count": None,
+                    "scope_out_count": None,
+                    "submission_state": "paused",
+                    "managed": False,
+                    "platform_data": {
+                        "native_id": "6233757ccab0b23f48677545",
+                        "username": "unresolved",
+                        "program_type": "vdp",
+                        "is_private": False,
+                        "is_managed": False,
+                        "is_visible": True,
+                        "is_accepting_bugs": False,
+                        "is_accepting_drafts": None,
+                        "is_blacklisted": None,
+                        "non_target": None,
+                        "campaign_active": False,
+                        "labels": ["upcoming"],
+                        "created_at": None,
+                        "public_currency": None,
+                        "min_bounty": 0,
+                        "max_bounty": 0,
+                        "avg_bounty": 0,
+                        "bounty_vals": None,
+                        "additional_data": {},
+                        "scope_groups": [
+                            {
+                                "id": "sg-miss",
+                                "group_name": "Targets",
+                                "is_in_scope": True,
+                                "group_labels": [],
+                                "rewards": [],
+                                "display": None,
+                                "asset_count": 2,
+                                "bounty_vals": None,
+                                "bounty_range": None,
+                            }
+                        ],
+                    },
+                },
+            ],
+        },
+    )
+    _write_json(
+        data_dir / "platforms" / "scopes" / "bugbase.json",
+        {
+            "schema_version": 2,
+            "platform": "bugbase",
+            "synced_at": "2026-12-28",
+            "scopes": {
+                "bb-demo": {
+                    "in_scope": [{"target": "https://demo.example", "type": "web", "scope_group_id": "sg-in"}],
+                    "out_of_scope": [{"target": "https://admin.demo.example", "type": "web", "scope_group_id": "sg-out"}],
+                }
+            },
+        },
+    )
+
+    # Per-platform: bugbountych (no public structured scope assets; empty sidecar map)
+    _write_json(
+        data_dir / "platforms" / "bugbountych.json",
+        {
+            "schema_version": 2,
+            "platform": "bugbountych",
+            "synced_at": "2026-12-28",
+            "programs": [
+                {
+                    "id": "bbch-00000000-0000-0000-0000-000000000001",
+                    "platform": "bugbountych",
+                    "name": "Demo VDP",
+                    "program_url": "https://app.signalfisher.com/public/engagement/list",
+                    "website": None,
+                    "country_code": "GLOBAL",
+                    "country_basis": "platform",
+                    "org_type": "unknown",
+                    "offers_bounties": False,
+                    "reward_min": None,
+                    "reward_max": None,
+                    "reward_currency": None,
+                    "safe_harbor": "unknown",
+                    "scope_in_count": None,
+                    "scope_out_count": None,
+                    "submission_state": "open",
+                    "managed": True,
+                    "platform_data": {
+                        "native_id": "00000000-0000-0000-0000-000000000001",
+                        "organization_name": "Demo Org",
+                        "state": 1,
+                        "type": 10,
+                        "start_date_time": "2025-03-07T07:53:00Z",
+                        "end_date_time": None,
+                        "scopes_count": 0,
+                    },
+                },
+                {
+                    "id": "bbch-00000000-0000-0000-0000-000000000002",
+                    "platform": "bugbountych",
+                    "name": "Demo Bug Bounty",
+                    "program_url": "https://app.signalfisher.com/public/engagement/list",
+                    "website": None,
+                    "country_code": "GLOBAL",
+                    "country_basis": "platform",
+                    "org_type": "unknown",
+                    "offers_bounties": True,
+                    "reward_min": None,
+                    "reward_max": None,
+                    "reward_currency": None,
+                    "safe_harbor": "unknown",
+                    "scope_in_count": None,
+                    "scope_out_count": None,
+                    "submission_state": "open",
+                    "managed": True,
+                    "platform_data": {
+                        "native_id": "00000000-0000-0000-0000-000000000002",
+                        "organization_name": "Demo Gov",
+                        "state": 1,
+                        "type": 0,
+                        "start_date_time": "2025-12-08T06:01:00Z",
+                        "end_date_time": None,
+                        "scopes_count": None,
+                    },
+                },
+            ],
+        },
+    )
+    _write_json(
+        data_dir / "platforms" / "scopes" / "bugbountych.json",
+        {
+            "schema_version": 2,
+            "platform": "bugbountych",
+            "synced_at": "2026-12-28",
+            "scopes": {},
+        },
+    )
+
 
 class TestValidatePlatforms(unittest.TestCase):
     def test_valid_mixed_compact_and_per_platform_with_sidecars(self) -> None:
@@ -836,12 +1061,12 @@ class TestValidatePlatforms(unittest.TestCase):
             data_dir = pathlib.Path(tmp) / "data"
             _build_valid_fixture_tree(data_dir)
             _write_json(
-                data_dir / "platforms" / "scopes" / "bugbase.json",
+                data_dir / "platforms" / "scopes" / "bugbop.json",
                 {
                     "schema_version": 2,
-                    "platform": "bugbase",
+                    "platform": "bugbop",
                     "synced_at": "2026-12-28",
-                    "scopes": {"bb-demo": {"in_scope": [{"target": "demo.example", "type": "web"}], "out_of_scope": []}},
+                    "scopes": {"bugbop-demo": {"in_scope": [{"target": "demo.example", "type": "web"}], "out_of_scope": []}},
                 },
             )
             errs = vp.validate_platforms(data_dir)
@@ -919,6 +1144,10 @@ class TestValidatePlatforms(unittest.TestCase):
             {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["issuehunt"],
             set(sdefs["asset_issuehunt"]["properties"].keys()),
         )
+        self.assertEqual(
+            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["bugbase"],
+            set(sdefs["asset_bugbase"]["properties"].keys()),
+        )
 
         # Verify key regex patterns stay aligned with validate_platforms.py
         intigriti_schema = json.loads((schema_dir / "intigriti.schema.json").read_text(encoding="utf-8"))
@@ -953,6 +1182,15 @@ class TestValidatePlatforms(unittest.TestCase):
         issuehunt_schema = json.loads((schema_dir / "issuehunt.schema.json").read_text(encoding="utf-8"))
         ih_pdata = issuehunt_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]
         self.assertEqual(vp.ISO_UTC_RE.pattern, ih_pdata["first_activated_at"]["pattern"].replace("[0-9]", "\\d"))
+
+        bugbase_schema = json.loads((schema_dir / "bugbase.schema.json").read_text(encoding="utf-8"))
+        bb_pdata = bugbase_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]
+        self.assertEqual(vp.ISO_UTC_RE.pattern, bb_pdata["created_at"]["pattern"].replace("[0-9]", "\\d"))
+
+        bugbountych_schema = json.loads((schema_dir / "bugbountych.schema.json").read_text(encoding="utf-8"))
+        bbch_pdata = bugbountych_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]
+        for k in ("start_date_time", "end_date_time"):
+            self.assertEqual(vp.ISO_UTC_RE.pattern, bbch_pdata[k]["pattern"].replace("[0-9]", "\\d"), k)
 
     def test_batch1_invalid_payloads_rejected(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -993,6 +1231,54 @@ class TestValidatePlatforms(unittest.TestCase):
             _write_json(ih_scopes_path, ih_scopes)
             errs = vp.validate_platforms(data_dir)
             self.assertTrue(any("unexpected asset keys criticality" in e for e in errs), errs)
+
+    def test_bugbase_and_bugbountych_invalid_payloads_rejected(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = pathlib.Path(tmp) / "data"
+            _build_valid_fixture_tree(data_dir)
+
+            # BugBase: unexpected policy prose key rejected
+            bb_path = data_dir / "platforms" / "bugbase.json"
+            bb_doc = json.loads(bb_path.read_text(encoding="utf-8"))
+            bb_doc["programs"][0]["platform_data"]["program_policy"] = "prose"
+            _write_json(bb_path, bb_doc)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("unexpected keys program_policy" in e for e in errs), errs)
+
+            # BugBase: invalid created_at format rejected
+            _build_valid_fixture_tree(data_dir)
+            bb_doc = json.loads(bb_path.read_text(encoding="utf-8"))
+            bb_doc["programs"][0]["platform_data"]["created_at"] = "2022-03-17T17:53:00.742Z"
+            _write_json(bb_path, bb_doc)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("created_at" in e for e in errs), errs)
+
+            # BugBase: unresolved-scope program with null counts must not appear in sidecar
+            _build_valid_fixture_tree(data_dir)
+            bb_scopes_path = data_dir / "platforms" / "scopes" / "bugbase.json"
+            bb_scopes = json.loads(bb_scopes_path.read_text(encoding="utf-8"))
+            bb_scopes["scopes"]["bb-unresolved"] = {"in_scope": [], "out_of_scope": []}
+            _write_json(bb_scopes_path, bb_scopes)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("bb-unresolved" in e and "null scope counts" in e for e in errs), errs)
+
+            # Bug Bounty CH: sidecar entry for null-count program rejected
+            _build_valid_fixture_tree(data_dir)
+            bbch_scopes_path = data_dir / "platforms" / "scopes" / "bugbountych.json"
+            bbch_scopes = json.loads(bbch_scopes_path.read_text(encoding="utf-8"))
+            bbch_scopes["scopes"]["bbch-00000000-0000-0000-0000-000000000001"] = {"in_scope": [], "out_of_scope": []}
+            _write_json(bbch_scopes_path, bbch_scopes)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("null scope counts" in e for e in errs), errs)
+
+            # Bug Bounty CH: non-integer state rejected
+            _build_valid_fixture_tree(data_dir)
+            bbch_path = data_dir / "platforms" / "bugbountych.json"
+            bbch_doc = json.loads(bbch_path.read_text(encoding="utf-8"))
+            bbch_doc["programs"][0]["platform_data"]["state"] = "open"
+            _write_json(bbch_path, bbch_doc)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("platform_data.state" in e for e in errs), errs)
 
 
 if __name__ == "__main__":

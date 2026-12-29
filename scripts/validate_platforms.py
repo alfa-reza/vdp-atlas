@@ -39,6 +39,8 @@ PER_PLATFORM_PLATFORMS = {
     "hackenproof",
     "standoff365",
     "issuehunt",
+    "bugbase",
+    "bugbountych",
 }
 SAFE_HARBOR = {"stated", "partial", "unknown"}
 COUNTRY_BASIS = {"domain", "platform"}
@@ -114,6 +116,18 @@ PLATFORM_DATA_REQUIRED: dict[str, set[str]] = {
         "reply_speed", "new_reports_count", "credit_system",
         "rewards", "scope_groups",
     },
+    "bugbase": {
+        "native_id", "username", "program_type",
+        "is_private", "is_managed", "is_visible",
+        "is_accepting_bugs", "is_accepting_drafts", "is_blacklisted",
+        "non_target", "campaign_active", "labels", "created_at",
+        "public_currency", "min_bounty", "max_bounty", "avg_bounty",
+        "bounty_vals", "additional_data", "scope_groups",
+    },
+    "bugbountych": {
+        "native_id", "organization_name", "state", "type",
+        "start_date_time", "end_date_time", "scopes_count",
+    },
 }
 
 SCOPE_ASSET_EXTRA_FIELDS: dict[str, set[str]] = {
@@ -124,6 +138,7 @@ SCOPE_ASSET_EXTRA_FIELDS: dict[str, set[str]] = {
     "hackenproof": {"criticality"},
     "standoff365": {"severity"},
     "issuehunt": {"scope_group_id"},
+    "bugbase": {"scope_group_id"},
 }
 
 URL_RE = re.compile(r"^https?://[^\s]+$")
@@ -591,6 +606,114 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
                             if not _is_nullable_str(sc.get(sk)):
                                 errors.append(f"{scwhere}.{sk}: must be string or null")
 
+    elif platform == "bugbase":
+        for k in ("native_id", "username", "program_type"):
+            if not _is_nonempty_str(pdata.get(k)):
+                errors.append(f"{where}.platform_data: {k} must be non-empty string")
+        for k in (
+            "is_private", "is_managed", "is_visible",
+            "is_accepting_bugs", "is_accepting_drafts", "is_blacklisted",
+            "non_target", "campaign_active",
+        ):
+            if not _is_nullable_bool(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be boolean or null")
+        if not _is_str_list(pdata.get("labels")):
+            errors.append(f"{where}.platform_data.labels: must be a list of strings")
+        if not _is_nullable_iso_utc(pdata.get("created_at")):
+            errors.append(
+                f"{where}.platform_data.created_at: must be UTC ISO-8601 string (YYYY-MM-DDTHH:MM:SSZ) or null"
+            )
+        if not _is_nullable_str(pdata.get("public_currency")):
+            errors.append(f"{where}.platform_data.public_currency: must be string or null")
+        for k in ("min_bounty", "max_bounty", "avg_bounty"):
+            if not _is_nullable_num(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be number or null")
+
+        def _validate_bounty_vals(bvals: object, bwhere: str) -> None:
+            if bvals is None:
+                return
+            if not isinstance(bvals, dict):
+                errors.append(f"{bwhere}: must be object or null")
+                return
+            tkeys = {"low", "medium", "high", "critical"}
+            _check_exact_keys(bvals, tkeys, bwhere, errors)
+            for tk in tkeys:
+                if not _is_nullable_num(bvals.get(tk)):
+                    errors.append(f"{bwhere}.{tk}: must be number or null")
+
+        _validate_bounty_vals(pdata.get("bounty_vals"), f"{where}.platform_data.bounty_vals")
+
+        add_data = pdata.get("additional_data")
+        if not isinstance(add_data, dict):
+            errors.append(f"{where}.platform_data.additional_data: must be an object")
+        else:
+            for ak, aval in add_data.items():
+                if not _is_str_list(aval):
+                    errors.append(f"{where}.platform_data.additional_data[{ak!r}]: must be a list of strings")
+
+        sgroups = pdata.get("scope_groups")
+        if not isinstance(sgroups, list):
+            errors.append(f"{where}.platform_data.scope_groups: must be a list")
+        else:
+            sgkeys = {
+                "id", "group_name", "is_in_scope", "group_labels",
+                "rewards", "display", "asset_count",
+                "bounty_vals", "bounty_range",
+            }
+            for j, sg in enumerate(sgroups):
+                sgwhere = f"{where}.platform_data.scope_groups[{j}]"
+                if not isinstance(sg, dict):
+                    errors.append(f"{sgwhere}: must be an object")
+                    continue
+                _check_exact_keys(sg, sgkeys, sgwhere, errors)
+                for sk in ("id", "group_name", "display"):
+                    if not _is_nullable_str(sg.get(sk)):
+                        errors.append(f"{sgwhere}.{sk}: must be string or null")
+                if not _is_nullable_bool(sg.get("is_in_scope")):
+                    errors.append(f"{sgwhere}.is_in_scope: must be boolean or null")
+                for sk in ("group_labels", "rewards"):
+                    if not _is_str_list(sg.get(sk)):
+                        errors.append(f"{sgwhere}.{sk}: must be a list of strings")
+                ac = sg.get("asset_count")
+                if type(ac) is not int or ac < 0:
+                    errors.append(f"{sgwhere}.asset_count: must be non-negative integer")
+                _validate_bounty_vals(sg.get("bounty_vals"), f"{sgwhere}.bounty_vals")
+                br = sg.get("bounty_range")
+                if br is not None:
+                    brwhere = f"{sgwhere}.bounty_range"
+                    if not isinstance(br, dict):
+                        errors.append(f"{brwhere}: must be object or null")
+                    else:
+                        tkeys = {"low", "medium", "high", "critical"}
+                        _check_exact_keys(br, tkeys, brwhere, errors)
+                        for tk in tkeys:
+                            rp = br.get(tk)
+                            if rp is None:
+                                continue
+                            rpwhere = f"{brwhere}.{tk}"
+                            if not isinstance(rp, dict):
+                                errors.append(f"{rpwhere}: must be object or null")
+                                continue
+                            _check_exact_keys(rp, {"lower", "upper"}, rpwhere, errors)
+                            if not _is_nullable_num(rp.get("lower")) or not _is_nullable_num(rp.get("upper")):
+                                errors.append(f"{rpwhere}: lower/upper must be number or null")
+
+    elif platform == "bugbountych":
+        if not _is_nonempty_str(pdata.get("native_id")):
+            errors.append(f"{where}.platform_data: native_id must be non-empty string")
+        if not _is_nullable_str(pdata.get("organization_name")):
+            errors.append(f"{where}.platform_data.organization_name: must be string or null")
+        for k in ("state", "type"):
+            if not _is_nullable_int(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be integer or null")
+        for k in ("start_date_time", "end_date_time"):
+            if not _is_nullable_iso_utc(pdata.get(k)):
+                errors.append(
+                    f"{where}.platform_data.{k}: must be UTC ISO-8601 string (YYYY-MM-DDTHH:MM:SSZ) or null"
+                )
+        if not _is_nullable_int(pdata.get("scopes_count"), min_value=0):
+            errors.append(f"{where}.platform_data.scopes_count: must be non-negative integer or null")
+
 
 def _validate_scope_asset(platform: str, asset: object, where: str, errors: list[str]) -> None:
     if not isinstance(asset, dict):
@@ -624,6 +747,9 @@ def _validate_scope_asset(platform: str, asset: object, where: str, errors: list
         if not _is_nullable_str(asset.get("severity")):
             errors.append(f"{where}: severity must be string or null")
     if platform == "issuehunt" and "scope_group_id" in asset:
+        if not _is_nullable_str(asset.get("scope_group_id")):
+            errors.append(f"{where}: scope_group_id must be string or null")
+    if platform == "bugbase" and "scope_group_id" in asset:
         if not _is_nullable_str(asset.get("scope_group_id")):
             errors.append(f"{where}: scope_group_id must be string or null")
 

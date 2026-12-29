@@ -12,7 +12,8 @@
       "type": "string",
       "enum": [
         "hackerone-hosted", "bugcrowd", "intigriti", "yeswehack",
-        "immunefi", "hackenproof", "standoff365", "issuehunt"
+        "immunefi", "hackenproof", "standoff365", "issuehunt",
+        "bugbase", "bugbountych"
       ]
     },
     "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
@@ -76,13 +77,22 @@
       }
     },
     {
+      "if": {"properties": {"platform": {"const": "bugbase"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_bugbase"}
+        }
+      }
+    },
+    {
       "if": {
         "properties": {
           "platform": {
             "not": {
               "enum": [
                 "hackerone-hosted", "bugcrowd", "intigriti",
-                "immunefi", "hackenproof", "standoff365", "issuehunt"
+                "immunefi", "hackenproof", "standoff365", "issuehunt",
+                "bugbase"
               ]
             }
           }
@@ -166,6 +176,16 @@
       }
     },
     "asset_issuehunt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "scope_group_id": {"type": ["string", "null"]}
+      }
+    },
+    "asset_bugbase": {
       "type": "object",
       "additionalProperties": false,
       "required": ["target", "type"],
@@ -291,6 +311,21 @@
           "properties": {
             "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_issuehunt"}},
             "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_issuehunt"}}
+          }
+        }
+      }
+    },
+    "scopes_map_bugbase": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugbase"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugbase"}}
           }
         }
       }
