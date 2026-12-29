@@ -1,6 +1,7 @@
 {
+  "schema_version": 2,
   "platform": "yeswehack",
-  "synced_at": "2026-12-24",
+  "synced_at": "2026-12-29",
   "programs": [
     {
       "id": "ywh-atg-public-bug-bounty-program",
@@ -9,7 +10,7 @@
       "program_url": "https://yeswehack.com/programs/atg-public-bug-bounty-program",
       "website": null,
       "country_code": "SE",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
@@ -19,7 +20,18 @@
       "scope_in_count": 7,
       "scope_out_count": 9,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "atg-public-bug-bounty-program",
+        "business_unit_name": "ATG",
+        "business_unit_slug": "atg",
+        "business_unit_currency": "EUR",
+        "country": "SE",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-09-09T16:07:34Z"
+      }
     },
     {
       "id": "ywh-bookbeat",
@@ -27,8 +39,8 @@
       "name": "BookBeat",
       "program_url": "https://yeswehack.com/programs/bookbeat",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "SE",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -38,7 +50,18 @@
       "scope_in_count": 6,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "bookbeat",
+        "business_unit_name": "BookBeat",
+        "business_unit_slug": "bookbeat",
+        "business_unit_currency": "EUR",
+        "country": "SE",
+        "activity_area": "Media & Entertainment",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-09-02T06:56:20Z"
+      }
     },
     {
       "id": "ywh-boursobank-bug-bounty-program",
@@ -46,8 +69,8 @@
       "name": "BoursoBank Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/boursobank-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -57,7 +80,18 @@
       "scope_in_count": 6,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "boursobank-bug-bounty-program",
+        "business_unit_name": "BoursoBank",
+        "business_unit_slug": "boursobank",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Finance/Assurance",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-11-17T10:10:14Z"
+      }
     },
     {
       "id": "ywh-bug-bounty-program-blablacar",
@@ -65,8 +99,8 @@
       "name": "Bug Bounty Program - BlaBlaCar",
       "program_url": "https://yeswehack.com/programs/bug-bounty-program-blablacar",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -76,7 +110,18 @@
       "scope_in_count": 6,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "bug-bounty-program-blablacar",
+        "business_unit_name": "Comuto SA",
+        "business_unit_slug": "comuto-sa",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "CyberSec",
+        "gift": false,
+        "hall_of_fame": false,
+        "last_update_at": "2026-10-19T16:09:19Z"
+      }
     },
     {
       "id": "ywh-cyberghost-bug-bounty-program",
@@ -90,12 +135,23 @@
       "offers_bounties": true,
       "reward_min": 50,
       "reward_max": 1250,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 12,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "cyberghost-bug-bounty-program",
+        "business_unit_name": "Kape Technologies",
+        "business_unit_slug": "kape-technologies",
+        "business_unit_currency": "USD",
+        "country": "IM",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-11-05T09:33:12Z"
+      }
     },
     {
       "id": "ywh-dana-bug-bounty-program",
@@ -104,17 +160,28 @@
       "program_url": "https://yeswehack.com/programs/dana-bug-bounty-program",
       "website": null,
       "country_code": "ID",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
       "reward_max": 3000,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 4,
       "scope_out_count": 9,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "dana-bug-bounty-program",
+        "business_unit_name": "DANA Indonesia",
+        "business_unit_slug": "dana-indonesia",
+        "business_unit_currency": "USD",
+        "country": "ID",
+        "activity_area": "Finance/Assurance",
+        "gift": false,
+        "hall_of_fame": false,
+        "last_update_at": "2026-11-25T08:39:23Z"
+      }
     },
     {
       "id": "ywh-datadome-bot-bounty",
@@ -122,8 +189,8 @@
       "name": "DataDome Bot Bounty",
       "program_url": "https://yeswehack.com/programs/datadome-bot-bounty",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 200,
@@ -133,7 +200,18 @@
       "scope_in_count": 6,
       "scope_out_count": 4,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "datadome-bot-bounty",
+        "business_unit_name": "DataDome",
+        "business_unit_slug": "datadome",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "CyberSec",
+        "gift": false,
+        "hall_of_fame": false,
+        "last_update_at": "2026-09-24T15:12:59Z"
+      }
     },
     {
       "id": "ywh-datadome-bug-bounty",
@@ -141,8 +219,8 @@
       "name": "DataDome Bug Bounty",
       "program_url": "https://yeswehack.com/programs/datadome-bug-bounty",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -152,7 +230,18 @@
       "scope_in_count": 8,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "datadome-bug-bounty",
+        "business_unit_name": "DataDome",
+        "business_unit_slug": "datadome",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "CyberSec",
+        "gift": false,
+        "hall_of_fame": false,
+        "last_update_at": "2026-03-24T11:06:08Z"
+      }
     },
     {
       "id": "ywh-decathlon",
@@ -160,8 +249,8 @@
       "name": "DECATHLON",
       "program_url": "https://yeswehack.com/programs/decathlon",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -171,7 +260,18 @@
       "scope_in_count": 4,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "decathlon",
+        "business_unit_name": "Decathlon",
+        "business_unit_slug": "decathlon",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Retail",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-01T08:17:28Z"
+      }
     },
     {
       "id": "ywh-doctolib-public-bug-bounty-program",
@@ -179,8 +279,8 @@
       "name": "Doctolib",
       "program_url": "https://yeswehack.com/programs/doctolib-public-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
@@ -190,7 +290,18 @@
       "scope_in_count": 9,
       "scope_out_count": 26,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "doctolib-public-bug-bounty-program",
+        "business_unit_name": "Doctolib",
+        "business_unit_slug": "doctolib",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "HealthTech",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-11-16T14:03:46Z"
+      }
     },
     {
       "id": "ywh-dojo",
@@ -198,8 +309,8 @@
       "name": "YesWeHack Dojo",
       "program_url": "https://yeswehack.com/programs/dojo",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": false,
       "reward_min": null,
@@ -209,7 +320,18 @@
       "scope_in_count": 1,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "dojo",
+        "business_unit_name": "YesWeHack Dojo",
+        "business_unit_slug": "dojo-by-yes-we-hack",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "CyberSec",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-11T13:54:33Z"
+      }
     },
     {
       "id": "ywh-dossier-medical-partage-program",
@@ -218,7 +340,7 @@
       "program_url": "https://yeswehack.com/programs/dossier-medical-partage-program",
       "website": null,
       "country_code": "FR",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "government",
       "offers_bounties": true,
       "reward_min": 50,
@@ -228,7 +350,18 @@
       "scope_in_count": 10,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "dossier-medical-partage-program",
+        "business_unit_name": "Caisse Nationale de l'Assurance maladie",
+        "business_unit_slug": "cnam",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Government",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-04-20T06:54:54Z"
+      }
     },
     {
       "id": "ywh-expressvpn-bug-bounty-program",
@@ -242,12 +375,23 @@
       "offers_bounties": true,
       "reward_min": 50,
       "reward_max": 2500,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 31,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "expressvpn-bug-bounty-program",
+        "business_unit_name": "Kape Technologies",
+        "business_unit_slug": "kape-technologies",
+        "business_unit_currency": "USD",
+        "country": "IM",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-11-27T01:20:03Z"
+      }
     },
     {
       "id": "ywh-ezviz-bug-bounty-program",
@@ -255,18 +399,29 @@
       "name": "Ezviz - Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/ezviz-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "CN",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 1,
       "reward_max": 1000,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 21,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "ezviz-bug-bounty-program",
+        "business_unit_name": "ezviz",
+        "business_unit_slug": "ezviz",
+        "business_unit_currency": "USD",
+        "country": "CN",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-16T09:02:50Z"
+      }
     },
     {
       "id": "ywh-fdj-united-online-betting-gaming-bug-bounty-program",
@@ -274,8 +429,8 @@
       "name": "FDJ United (Online Betting and Gaming) - Bug Bounty program",
       "program_url": "https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "SE",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -285,7 +440,18 @@
       "scope_in_count": 33,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "fdj-united-online-betting-gaming-bug-bounty-program",
+        "business_unit_name": "FDJ UNITED (Online Betting and Gaming)",
+        "business_unit_slug": "fdj-united-online-betting-gaming",
+        "business_unit_currency": "EUR",
+        "country": "SE",
+        "activity_area": "Media & Entertainment",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-16T13:17:20Z"
+      }
     },
     {
       "id": "ywh-govtech-vulnerability-disclosure-programme-policy",
@@ -294,7 +460,7 @@
       "program_url": "https://yeswehack.com/programs/govtech-vulnerability-disclosure-programme-policy",
       "website": null,
       "country_code": "SG",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "government",
       "offers_bounties": false,
       "reward_min": null,
@@ -304,7 +470,18 @@
       "scope_in_count": 2,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "govtech-vulnerability-disclosure-programme-policy",
+        "business_unit_name": "Government Technology Agency of Singapore",
+        "business_unit_slug": "government-technology-agency-of-singapore",
+        "business_unit_currency": "USD",
+        "country": "SG",
+        "activity_area": "Government",
+        "gift": null,
+        "hall_of_fame": true,
+        "last_update_at": "2026-11-18T05:29:04Z"
+      }
     },
     {
       "id": "ywh-grw-trading-fze-bug-bounty-program",
@@ -312,8 +489,8 @@
       "name": "GRW Trading FZE - Open Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/grw-trading-fze-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "AE",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -323,7 +500,18 @@
       "scope_in_count": 2,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "grw-trading-fze-bug-bounty-program",
+        "business_unit_name": "GRW Trading FZE",
+        "business_unit_slug": "grw-trading-fze",
+        "business_unit_currency": "EUR",
+        "country": "AE",
+        "activity_area": "Retail",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-09T18:23:31Z"
+      }
     },
     {
       "id": "ywh-harman-international-public-bug-bounty",
@@ -331,18 +519,29 @@
       "name": "Harman International Lifestyle Products & Services",
       "program_url": "https://yeswehack.com/programs/harman-international-public-bug-bounty",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "US",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 100,
       "reward_max": 4000,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 25,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "harman-international-public-bug-bounty",
+        "business_unit_name": "Harman International",
+        "business_unit_slug": "harman-international",
+        "business_unit_currency": "USD",
+        "country": "US",
+        "activity_area": "Manufacturing",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-02-17T14:05:38Z"
+      }
     },
     {
       "id": "ywh-harman-international-web-applications",
@@ -350,18 +549,29 @@
       "name": "HARMAN International - Web Applications",
       "program_url": "https://yeswehack.com/programs/harman-international-web-applications",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "US",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
       "reward_max": 2500,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 67,
       "scope_out_count": 7,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "harman-international-web-applications",
+        "business_unit_name": "Harman International",
+        "business_unit_slug": "harman-international",
+        "business_unit_currency": "USD",
+        "country": "US",
+        "activity_area": "Manufacturing",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-11-16T13:52:14Z"
+      }
     },
     {
       "id": "ywh-imou-public-bug-bounty-program",
@@ -369,18 +579,29 @@
       "name": "IMOU Public Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/imou-public-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "CN",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 10,
       "reward_max": 1200,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "imou-public-bug-bounty-program",
+        "business_unit_name": "Hangzhou Huacheng Network Technology Co. Ltd",
+        "business_unit_slug": "hangzhou-huacheng-network-technology-co-ltd-1",
+        "business_unit_currency": "USD",
+        "country": "CN",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2025-09-15T09:17:37Z"
+      }
     },
     {
       "id": "ywh-infomaniak-bug-bounty-program",
@@ -388,8 +609,8 @@
       "name": "Infomaniak Bug Bounty program",
       "program_url": "https://yeswehack.com/programs/infomaniak-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "CH",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 100,
@@ -399,7 +620,18 @@
       "scope_in_count": 58,
       "scope_out_count": 18,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "infomaniak-bug-bounty-program",
+        "business_unit_name": "Infomaniak",
+        "business_unit_slug": "infomaniak",
+        "business_unit_currency": "EUR",
+        "country": "CH",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-21T08:42:21Z"
+      }
     },
     {
       "id": "ywh-kiteworks-public-bug-bounty-program-1",
@@ -407,18 +639,29 @@
       "name": "Kiteworks Public Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/kiteworks-public-bug-bounty-program-1",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "US",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
       "reward_max": 50000,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 12,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "kiteworks-public-bug-bounty-program-1",
+        "business_unit_name": "Kiteworks",
+        "business_unit_slug": "kiteworks",
+        "business_unit_currency": "USD",
+        "country": "US",
+        "activity_area": "CyberSec",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-15T14:16:01Z"
+      }
     },
     {
       "id": "ywh-louis-vuitton-malletier-public-bug-bounty-program",
@@ -426,8 +669,8 @@
       "name": "Louis Vuitton Malletier - Public Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -437,7 +680,18 @@
       "scope_in_count": 6,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "louis-vuitton-malletier-public-bug-bounty-program",
+        "business_unit_name": "Louis Vuitton Malletier",
+        "business_unit_slug": "louis-vuitton-malletier",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Retail",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-17T16:22:44Z"
+      }
     },
     {
       "id": "ywh-maya-public-bug-bounty-program",
@@ -445,18 +699,29 @@
       "name": "Maya - Public Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/maya-public-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "PH",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
       "reward_max": 5000,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 9,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "maya-public-bug-bounty-program",
+        "business_unit_name": "Maya",
+        "business_unit_slug": "maya",
+        "business_unit_currency": "USD",
+        "country": "PH",
+        "activity_area": "Finance/Assurance",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2025-03-17T06:54:59Z"
+      }
     },
     {
       "id": "ywh-mediamarktsaturn-bug-bounty-program",
@@ -465,7 +730,7 @@
       "program_url": "https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program",
       "website": null,
       "country_code": "DE",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 100,
@@ -475,7 +740,18 @@
       "scope_in_count": 31,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "mediamarktsaturn-bug-bounty-program",
+        "business_unit_name": "MediaMarktSaturn Retail Group",
+        "business_unit_slug": "mediamarktsatu",
+        "business_unit_currency": "EUR",
+        "country": "DE",
+        "activity_area": "Retail",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-11-16T13:23:21Z"
+      }
     },
     {
       "id": "ywh-mon-espace-sante-mes",
@@ -484,7 +760,7 @@
       "program_url": "https://yeswehack.com/programs/mon-espace-sante-mes",
       "website": null,
       "country_code": "FR",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -494,7 +770,18 @@
       "scope_in_count": 43,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "mon-espace-sante-mes",
+        "business_unit_name": "Caisse Nationale de l'Assurance maladie",
+        "business_unit_slug": "cnam",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Government",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-04-20T07:06:20Z"
+      }
     },
     {
       "id": "ywh-moneybox-bug-bounty",
@@ -502,8 +789,8 @@
       "name": "Moneybox Bug Bounty",
       "program_url": "https://yeswehack.com/programs/moneybox-bug-bounty",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "GB",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -513,7 +800,18 @@
       "scope_in_count": 6,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "moneybox-bug-bounty",
+        "business_unit_name": "Moneybox",
+        "business_unit_slug": "moneybox",
+        "business_unit_currency": "EUR",
+        "country": "GB",
+        "activity_area": "Finance/Assurance",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-05-26T14:26:25Z"
+      }
     },
     {
       "id": "ywh-onedoc-sa-bug-bounty-program",
@@ -522,7 +820,7 @@
       "program_url": "https://yeswehack.com/programs/onedoc-sa-bug-bounty-program",
       "website": null,
       "country_code": "CH",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -532,7 +830,18 @@
       "scope_in_count": 4,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "onedoc-sa-bug-bounty-program",
+        "business_unit_name": "OneDoc SA",
+        "business_unit_slug": "onedoc-sa",
+        "business_unit_currency": "EUR",
+        "country": "CH",
+        "activity_area": "HealthTech",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-10-14T11:46:38Z"
+      }
     },
     {
       "id": "ywh-ooredoo-qpsc-bug-bounty-program",
@@ -541,17 +850,28 @@
       "program_url": "https://yeswehack.com/programs/ooredoo-qpsc-bug-bounty-program",
       "website": null,
       "country_code": "QA",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
       "reward_max": 1500,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 5,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "ooredoo-qpsc-bug-bounty-program",
+        "business_unit_name": "Ooredoo QPSC",
+        "business_unit_slug": "ooredoo-qpsc",
+        "business_unit_currency": "USD",
+        "country": "QA",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2025-03-04T08:18:50Z"
+      }
     },
     {
       "id": "ywh-outscale",
@@ -559,8 +879,8 @@
       "name": "3DS OUTSCALE",
       "program_url": "https://yeswehack.com/programs/outscale",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -570,7 +890,18 @@
       "scope_in_count": 7,
       "scope_out_count": 11,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "outscale",
+        "business_unit_name": "Dassault Systèmes",
+        "business_unit_slug": "dassault-systemes",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": false,
+        "last_update_at": "2026-11-12T14:59:45Z"
+      }
     },
     {
       "id": "ywh-ovh",
@@ -578,8 +909,8 @@
       "name": "OVHcloud",
       "program_url": "https://yeswehack.com/programs/ovh",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -589,7 +920,18 @@
       "scope_in_count": 3,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "ovh",
+        "business_unit_name": "OVHcloud",
+        "business_unit_slug": "ovh",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Tech - Other",
+        "gift": true,
+        "hall_of_fame": true,
+        "last_update_at": "2025-10-16T09:53:27Z"
+      }
     },
     {
       "id": "ywh-paddle-com-public-bug-bounty-program",
@@ -597,18 +939,29 @@
       "name": "Paddle.com Public Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/paddle-com-public-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "GB",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
       "reward_max": 5000,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 12,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "paddle-com-public-bug-bounty-program",
+        "business_unit_name": "Paddle.com Market Ltd",
+        "business_unit_slug": "paddle-com-market-ltd",
+        "business_unit_currency": "USD",
+        "country": "GB",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2025-11-06T16:12:35Z"
+      }
     },
     {
       "id": "ywh-pine-labs-bug-bounty-program",
@@ -616,18 +969,29 @@
       "name": "Pine Labs Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/pine-labs-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "IN",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
       "reward_max": 1000,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 22,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "pine-labs-bug-bounty-program",
+        "business_unit_name": "Pine Labs Pvt Ltd",
+        "business_unit_slug": "pine-labs-pvt-ltd",
+        "business_unit_currency": "USD",
+        "country": "IN",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-28T12:19:36Z"
+      }
     },
     {
       "id": "ywh-private-internet-access-bug-bounty-program",
@@ -641,12 +1005,23 @@
       "offers_bounties": true,
       "reward_min": 50,
       "reward_max": 1250,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 12,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "private-internet-access-bug-bounty-program",
+        "business_unit_name": "Kape Technologies",
+        "business_unit_slug": "kape-technologies",
+        "business_unit_currency": "USD",
+        "country": "IM",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-08-31T02:31:37Z"
+      }
     },
     {
       "id": "ywh-programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd",
@@ -655,17 +1030,28 @@
       "program_url": "https://yeswehack.com/programs/programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd",
       "website": null,
       "country_code": "CA",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
       "reward_max": 2000,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
       "scope_out_count": 4,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd",
+        "business_unit_name": "MCN",
+        "business_unit_slug": "mcn",
+        "business_unit_currency": "USD",
+        "country": "CA",
+        "activity_area": "Government",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-04T19:30:33Z"
+      }
     },
     {
       "id": "ywh-sante-publique-france-bugbounty-public-program",
@@ -674,7 +1060,7 @@
       "program_url": "https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program",
       "website": null,
       "country_code": "FR",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -684,7 +1070,18 @@
       "scope_in_count": 8,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "sante-publique-france-bugbounty-public-program",
+        "business_unit_name": "Santé publique France",
+        "business_unit_slug": "sante-publique-france",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Government",
+        "gift": false,
+        "hall_of_fame": false,
+        "last_update_at": "2026-11-27T11:05:44Z"
+      }
     },
     {
       "id": "ywh-swapcard",
@@ -692,8 +1089,8 @@
       "name": "Swapcard",
       "program_url": "https://yeswehack.com/programs/swapcard",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
@@ -703,7 +1100,18 @@
       "scope_in_count": 12,
       "scope_out_count": 12,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "swapcard",
+        "business_unit_name": "Swapcard",
+        "business_unit_slug": "swapcard",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-09T08:55:37Z"
+      }
     },
     {
       "id": "ywh-swiss-post",
@@ -712,7 +1120,7 @@
       "program_url": "https://yeswehack.com/programs/swiss-post",
       "website": null,
       "country_code": "CH",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -722,7 +1130,18 @@
       "scope_in_count": 9,
       "scope_out_count": 6,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "swiss-post",
+        "business_unit_name": "Swiss Post",
+        "business_unit_slug": "swiss-post",
+        "business_unit_currency": "EUR",
+        "country": "CH",
+        "activity_area": "Transportation",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-10-06T09:07:25Z"
+      }
     },
     {
       "id": "ywh-swiss-post-evoting",
@@ -730,8 +1149,8 @@
       "name": "Swiss Post - E-Voting",
       "program_url": "https://yeswehack.com/programs/swiss-post-evoting",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "CH",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 100,
@@ -741,7 +1160,18 @@
       "scope_in_count": 5,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "swiss-post-evoting",
+        "business_unit_name": "Swiss Post",
+        "business_unit_slug": "swiss-post",
+        "business_unit_currency": "EUR",
+        "country": "CH",
+        "activity_area": "Transportation",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-09-22T10:02:29Z"
+      }
     },
     {
       "id": "ywh-telenor-sweden-public-bug-bounty-program",
@@ -750,7 +1180,7 @@
       "program_url": "https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program",
       "website": null,
       "country_code": "SE",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -760,7 +1190,18 @@
       "scope_in_count": 20,
       "scope_out_count": 28,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "telenor-sweden-public-bug-bounty-program",
+        "business_unit_name": "Telenor Sweden",
+        "business_unit_slug": "telenor-sweden",
+        "business_unit_currency": "EUR",
+        "country": "SE",
+        "activity_area": "Media & Entertainment",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-16T16:30:06Z"
+      }
     },
     {
       "id": "ywh-tencent-bug-bounty-program",
@@ -768,18 +1209,29 @@
       "name": "Tencent Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/tencent-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "CN",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 4,
       "reward_max": 5000,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
       "scope_out_count": 6,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "tencent-bug-bounty-program",
+        "business_unit_name": "Tencent",
+        "business_unit_slug": "tencent",
+        "business_unit_currency": "USD",
+        "country": "CN",
+        "activity_area": "CyberSec",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-15T09:26:42Z"
+      }
     },
     {
       "id": "ywh-toom-baumarkt-gmbh-bug-bounty-program",
@@ -788,7 +1240,7 @@
       "program_url": "https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program",
       "website": null,
       "country_code": "DE",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -798,7 +1250,18 @@
       "scope_in_count": 2,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "toom-baumarkt-gmbh-bug-bounty-program",
+        "business_unit_name": "Toom Baumarkt",
+        "business_unit_slug": "toom-baumarkt-gmbh",
+        "business_unit_currency": "EUR",
+        "country": "DE",
+        "activity_area": "Retail",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-11-23T14:39:55Z"
+      }
     },
     {
       "id": "ywh-vfs-global-bug-bounty-program",
@@ -806,18 +1269,29 @@
       "name": "VFS Global Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/vfs-global-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "IN",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 5,
       "reward_max": 1500,
-      "reward_currency": "EUR",
+      "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 28,
       "scope_out_count": 18,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "vfs-global-bug-bounty-program",
+        "business_unit_name": "VFS GLOBAL SERVICES PVT. LTD.",
+        "business_unit_slug": "vfs-global-services-pvt-ltd",
+        "business_unit_currency": "USD",
+        "country": "IN",
+        "activity_area": "Other",
+        "gift": false,
+        "hall_of_fame": false,
+        "last_update_at": "2026-12-28T06:37:46Z"
+      }
     },
     {
       "id": "ywh-vidaxl-services-open-bug-bounty-program",
@@ -825,8 +1299,8 @@
       "name": "vidaXL Services - Open Bug Bounty Program",
       "program_url": "https://yeswehack.com/programs/vidaxl-services-open-bug-bounty-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "HK",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -836,7 +1310,18 @@
       "scope_in_count": 4,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "vidaxl-services-open-bug-bounty-program",
+        "business_unit_name": "vidaXL Services Holding",
+        "business_unit_slug": "vidaxl-services-holding",
+        "business_unit_currency": "EUR",
+        "country": "HK",
+        "activity_area": "Retail",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-09T18:23:56Z"
+      }
     },
     {
       "id": "ywh-vincisa-public-program",
@@ -844,8 +1329,8 @@
       "name": "VINCI SA - Public program",
       "program_url": "https://yeswehack.com/programs/vincisa-public-program",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -855,7 +1340,18 @@
       "scope_in_count": 19,
       "scope_out_count": 7,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "vincisa-public-program",
+        "business_unit_name": "VINCI SA",
+        "business_unit_slug": "vinci",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-10-20T14:07:33Z"
+      }
     },
     {
       "id": "ywh-yes-we-hack",
@@ -863,8 +1359,8 @@
       "name": "YesWeHack",
       "program_url": "https://yeswehack.com/programs/yes-we-hack",
       "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
+      "country_code": "FR",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -874,7 +1370,18 @@
       "scope_in_count": 4,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "yes-we-hack",
+        "business_unit_name": "YesWeHack",
+        "business_unit_slug": "yes-we-hack",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "CyberSec",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2025-01-21T16:43:52Z"
+      }
     },
     {
       "id": "ywh-zecible-public-bug-bounty-program",
@@ -883,7 +1390,7 @@
       "program_url": "https://yeswehack.com/programs/zecible-public-bug-bounty-program",
       "website": null,
       "country_code": "FR",
-      "country_basis": "domain",
+      "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 50,
@@ -893,7 +1400,18 @@
       "scope_in_count": 20,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "zecible-public-bug-bounty-program",
+        "business_unit_name": "ZECIBLE",
+        "business_unit_slug": "zecible",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Marketing Tech",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-11-17T14:06:46Z"
+      }
     }
   ]
 }

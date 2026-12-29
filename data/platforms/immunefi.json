@@ -1,6 +1,6 @@
 {
   "platform": "immunefi",
-  "synced_at": "2026-12-28",
+  "synced_at": "2026-12-29",
   "programs": [
     {
       "id": "im-0x",
@@ -738,7 +738,7 @@
       "reward_max": 350000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 2,
+      "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
       "managed": true

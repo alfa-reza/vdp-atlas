@@ -1,6 +1,7 @@
 {
+  "schema_version": 2,
   "platform": "intigriti",
-  "synced_at": "2026-12-28",
+  "synced_at": "2026-12-29",
   "programs": [
     {
       "id": "ig-adac-adacvulnerabilitydisclosureprogram",
@@ -15,11 +16,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "adac",
+        "handle": "adacvulnerabilitydisclosureprogram",
+        "native_id": "a80f638a-58a5-4f1c-a427-9d944cabd51a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-30T13:07:51Z"
+      }
     },
     {
       "id": "ig-aikido-aikido",
@@ -34,11 +46,22 @@
       "reward_min": null,
       "reward_max": 8000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "aikido",
+        "handle": "aikido",
+        "native_id": "554fc6c5-4ffa-4682-a3ba-7e86696e9b17",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-08-06T16:02:55Z"
+      }
     },
     {
       "id": "ig-altera-altera",
@@ -57,7 +80,18 @@
       "scope_in_count": 5,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "altera",
+        "handle": "altera",
+        "native_id": "611efbaa-333e-4b7c-a3c0-89665abd3fe3",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-07-24T22:39:41Z"
+      }
     },
     {
       "id": "ig-anacondainc-kilocodevulnerabilitydisclosureprogram",
@@ -72,11 +106,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 6,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "anacondainc",
+        "handle": "kilocodevulnerabilitydisclosureprogram",
+        "native_id": "e0ac2c7c-c509-4afd-9c1b-ad8254e2d705",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-11-10T18:35:52Z"
+      }
     },
     {
       "id": "ig-arbonia-arboniavdpprogram",
@@ -91,11 +136,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 8,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "arbonia",
+        "handle": "arboniavdpprogram",
+        "native_id": "f2a437ca-68cb-455c-81ba-3b8cd1b21cb2",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-05-05T09:01:13Z"
+      }
     },
     {
       "id": "ig-aspira-aspiravdp",
@@ -110,11 +166,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 30,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "aspira",
+        "handle": "aspiravdp",
+        "native_id": "e1d4acde-4edf-4a0c-906b-1db096f134a9",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-11-24T19:17:22Z"
+      }
     },
     {
       "id": "ig-aswatson-iciparisxl",
@@ -129,11 +196,22 @@
       "reward_min": 10,
       "reward_max": 8500,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 37,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "aswatson",
+        "handle": "iciparisxl",
+        "native_id": "f6f576c3-c066-4be1-9d0b-f6d934d682f6",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-07-07T09:01:54Z"
+      }
     },
     {
       "id": "ig-aswatson-kruidvat",
@@ -148,11 +226,22 @@
       "reward_min": 10,
       "reward_max": 8500,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 50,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "aswatson",
+        "handle": "kruidvat",
+        "native_id": "d108eca8-374c-4e6f-a996-4af69c7bd079",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-07-07T09:08:29Z"
+      }
     },
     {
       "id": "ig-aswatson-marionnaud",
@@ -167,11 +256,22 @@
       "reward_min": 10,
       "reward_max": 8500,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 77,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "aswatson",
+        "handle": "marionnaud",
+        "native_id": "ad2bd496-536c-4c24-b885-ce01d66966b9",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-07-07T08:37:36Z"
+      }
     },
     {
       "id": "ig-aswatson-superdrug",
@@ -186,11 +286,22 @@
       "reward_min": 10,
       "reward_max": 8500,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 28,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "aswatson",
+        "handle": "superdrug",
+        "native_id": "0cff4473-e61f-47fa-b840-154a75128796",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-07-07T08:43:10Z"
+      }
     },
     {
       "id": "ig-aswatson-theperfumeshop",
@@ -205,11 +316,22 @@
       "reward_min": 10,
       "reward_max": 8500,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 10,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "aswatson",
+        "handle": "theperfumeshop",
+        "native_id": "b1be2cd1-cb7c-4456-86f4-8e541955a51a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-01-27T10:49:03Z"
+      }
     },
     {
       "id": "ig-aswatson-watsons",
@@ -224,11 +346,22 @@
       "reward_min": 10,
       "reward_max": 8500,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 123,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "aswatson",
+        "handle": "watsons",
+        "native_id": "8a9c91c0-dd4f-4ed3-bb65-3c6b68e76b24",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-09-11T07:00:08Z"
+      }
     },
     {
       "id": "ig-atolls-atollsvdp",
@@ -247,7 +380,18 @@
       "scope_in_count": 37,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "atolls",
+        "handle": "atollsvdp",
+        "native_id": "0b7bb6fd-9e64-435f-b944-ded6d6eec842",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-03-09T11:56:29Z"
+      }
     },
     {
       "id": "ig-attentia-attentiavdp",
@@ -262,11 +406,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 5,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "attentia",
+        "handle": "attentiavdp",
+        "native_id": "6f24c2d0-b1f2-4c31-948d-eeba16e80099",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-05-22T13:49:29Z"
+      }
     },
     {
       "id": "ig-axelspringerse-axelspringersevulnerabilitydisclosureprogram",
@@ -285,7 +440,18 @@
       "scope_in_count": 1,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "axelspringerse",
+        "handle": "axelspringersevulnerabilitydisclosureprogram",
+        "native_id": "bdbdcb88-3242-4d0b-8926-38775bd262bf",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-10-08T11:58:26Z"
+      }
     },
     {
       "id": "ig-axelspringerse-insiderinc",
@@ -300,11 +466,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 8,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "axelspringerse",
+        "handle": "insiderinc",
+        "native_id": "1dbab00f-3198-42c0-a9aa-7340d217c25d",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-12-11T19:51:12Z"
+      }
     },
     {
       "id": "ig-axelspringerse-nmt",
@@ -319,11 +496,22 @@
       "reward_min": 15,
       "reward_max": 2500,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 41,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "axelspringerse",
+        "handle": "nmt",
+        "native_id": "933f224e-fbd3-4f08-a4fb-5038c2fa1a6e",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-10-07T10:03:50Z"
+      }
     },
     {
       "id": "ig-axelspringerse-thetelegraphvdp",
@@ -342,7 +530,18 @@
       "scope_in_count": 3,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "axelspringerse",
+        "handle": "thetelegraphvdp",
+        "native_id": "02e82a8c-5c5d-46ed-8af3-4beb3fde8bb0",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-24T14:37:19Z"
+      }
     },
     {
       "id": "ig-bitvavo-bitvavovdp",
@@ -357,11 +556,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 5,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "bitvavo",
+        "handle": "bitvavovdp",
+        "native_id": "2de0c513-e7e8-4e4f-b0d9-885e45c1f767",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-09-22T15:40:41Z"
+      }
     },
     {
       "id": "ig-bmw-bmwgroup",
@@ -376,11 +586,22 @@
       "reward_min": 150,
       "reward_max": 6000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 7,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "bmw",
+        "handle": "bmwgroup",
+        "native_id": "61e0e37c-19cc-4abe-af51-108a78bee995",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2024-03-26T10:10:09Z"
+      }
     },
     {
       "id": "ig-bmw-bmwgroup-automotive",
@@ -395,11 +616,22 @@
       "reward_min": 100,
       "reward_max": 15000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "bmw",
+        "handle": "bmwgroup-automotive",
+        "native_id": "7ecdd3d1-a794-4ceb-9518-f9a016dc26a6",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2024-04-02T07:48:41Z"
+      }
     },
     {
       "id": "ig-borgwarner-borgwarnervdp",
@@ -414,11 +646,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 32,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "borgwarner",
+        "handle": "borgwarnervdp",
+        "native_id": "0b23aa6c-c421-408a-bf62-e2681b4f641b",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-11-09T18:43:03Z"
+      }
     },
     {
       "id": "ig-bpost-crossborderfines",
@@ -433,11 +676,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "bpost",
+        "handle": "crossborderfines",
+        "native_id": "4981522f-5675-4f46-b7b7-e065d30c8d79",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-03-31T15:27:09Z"
+      }
     },
     {
       "id": "ig-bpost-dummy",
@@ -452,11 +706,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 20,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "bpost",
+        "handle": "dummy",
+        "native_id": "5f29e1eb-85e8-4d99-9b52-b809f06de633",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-06-10T07:50:35Z"
+      }
     },
     {
       "id": "ig-bpost-e-tracker",
@@ -471,11 +736,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "bpost",
+        "handle": "e-tracker",
+        "native_id": "a09e497e-fd75-4b56-afa0-7a6689389b76",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2023-10-27T12:12:49Z"
+      }
     },
     {
       "id": "ig-buhlergroup-buhlergroupvdp",
@@ -490,11 +766,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 9,
       "scope_out_count": 13,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "buhlergroup",
+        "handle": "buhlergroupvdp",
+        "native_id": "4afd6f0f-40a3-4f6d-a332-56b5970d12a0",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-06-08T07:27:04Z"
+      }
     },
     {
       "id": "ig-capitalcom-capitalcom",
@@ -509,11 +796,22 @@
       "reward_min": null,
       "reward_max": 15000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 12,
       "scope_out_count": 7,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "capitalcom",
+        "handle": "capitalcom",
+        "native_id": "48853273-690a-4555-8ac5-821a1c464312",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-08-13T16:09:04Z"
+      }
     },
     {
       "id": "ig-citymesh-responsiblevulnerabilitydisclosureprogram",
@@ -528,11 +826,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 82,
       "scope_out_count": 17,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "citymesh",
+        "handle": "responsiblevulnerabilitydisclosureprogram",
+        "native_id": "96d3f49a-4c5f-4bc8-835a-77f734eefe4e",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-01-05T13:10:53Z"
+      }
     },
     {
       "id": "ig-cmcom-cmcom",
@@ -547,11 +856,22 @@
       "reward_min": 5,
       "reward_max": 2500,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 20,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "cmcom",
+        "handle": "cmcom",
+        "native_id": "efd8bd86-a986-4b4a-9eda-c9a6a1a6b540",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-09-15T12:40:41Z"
+      }
     },
     {
       "id": "ig-dashlane-dashlanevulnerabilitydisclosureprogram",
@@ -566,11 +886,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 6,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dashlane",
+        "handle": "dashlanevulnerabilitydisclosureprogram",
+        "native_id": "9b5d8125-aab2-4e21-95db-3ed543c003de",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-07-06T15:04:52Z"
+      }
     },
     {
       "id": "ig-delenprivatebank-privatebankdelen",
@@ -585,11 +916,22 @@
       "reward_min": 100,
       "reward_max": 15000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 19,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "delenprivatebank",
+        "handle": "privatebankdelen",
+        "native_id": "d14eedce-607d-4233-995d-30dbc7de8f23",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2022-11-03T12:57:55Z"
+      }
     },
     {
       "id": "ig-dhlgroup-dhlvdp",
@@ -604,11 +946,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 7,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dhlgroup",
+        "handle": "dhlvdp",
+        "native_id": "1cf88d51-7927-4747-af33-204f6f1c161f",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2023-07-26T08:56:05Z"
+      }
     },
     {
       "id": "ig-digi-digi-vdp",
@@ -623,11 +976,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 7,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "digi",
+        "handle": "digi-vdp",
+        "native_id": "9f7ba0be-8ccc-4995-8846-5bc93f573bce",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-05-26T11:45:56Z"
+      }
     },
     {
       "id": "ig-donorbox-donorboxvdp",
@@ -642,30 +1006,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 7,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "ig-dpgm-algemeendagblad",
-      "platform": "intigriti",
-      "name": "Algemeen Dagblad",
-      "program_url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
-      "website": null,
-      "country_code": "NL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 25,
-      "reward_max": 2200,
-      "reward_currency": "EUR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 2,
-      "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "donorbox",
+        "handle": "donorboxvdp",
+        "native_id": "1dcf052a-9cd7-4278-99d1-3c037efbf781",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-03-11T21:57:34Z"
+      }
     },
     {
       "id": "ig-dpgm-demorgen",
@@ -680,30 +1036,22 @@
       "reward_min": 25,
       "reward_max": 2200,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 7,
       "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "ig-dpgm-devolkskrant",
-      "platform": "intigriti",
-      "name": "De Volkskrant",
-      "program_url": "https://www.intigriti.com/programs/dpgm/devolkskrant/detail",
-      "website": null,
-      "country_code": "NL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 25,
-      "reward_max": 2200,
-      "reward_currency": "EUR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 2,
-      "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dpgm",
+        "handle": "demorgen",
+        "native_id": "8bf1f259-cac9-4114-9b84-3b950897b1ec",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-26T13:14:06Z"
+      }
     },
     {
       "id": "ig-dpgm-dpgmedia",
@@ -718,11 +1066,22 @@
       "reward_min": 25,
       "reward_max": 500,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 5,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dpgm",
+        "handle": "dpgmedia",
+        "native_id": "806f54d7-a85d-40bd-82cc-f09c1a500f28",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-26T13:17:00Z"
+      }
     },
     {
       "id": "ig-dpgm-hetparool",
@@ -737,11 +1096,22 @@
       "reward_min": 25,
       "reward_max": 2200,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 5,
       "scope_out_count": 7,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dpgm",
+        "handle": "hetparool",
+        "native_id": "406fd572-83b2-49de-9200-594c484d5bb9",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-12-14T15:08:51Z"
+      }
     },
     {
       "id": "ig-dpgm-humo",
@@ -756,11 +1126,22 @@
       "reward_min": 25,
       "reward_max": 2200,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 5,
       "scope_out_count": 6,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dpgm",
+        "handle": "humo",
+        "native_id": "67d5a491-4baa-4565-bdc9-962bcd5f5ddd",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-12-14T15:09:00Z"
+      }
     },
     {
       "id": "ig-dpgm-trouw",
@@ -775,11 +1156,22 @@
       "reward_min": 25,
       "reward_max": 2200,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 7,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dpgm",
+        "handle": "trouw",
+        "native_id": "efa92aaa-d683-4cf9-8834-a03cf864cc80",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-12-14T15:09:16Z"
+      }
     },
     {
       "id": "ig-dpgm-tweakers",
@@ -794,11 +1186,22 @@
       "reward_min": 50,
       "reward_max": 2200,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dpgm",
+        "handle": "tweakers",
+        "native_id": "e6386eb8-ce59-43b5-98b6-f1590cafdceb",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-26T13:20:11Z"
+      }
     },
     {
       "id": "ig-driessengroep-driessenvdp",
@@ -813,11 +1216,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 2,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "driessengroep",
+        "handle": "driessenvdp",
+        "native_id": "e8b2e8ca-1fb2-4c17-933f-2a1f5cfb7da7",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-09-18T14:12:05Z"
+      }
     },
     {
       "id": "ig-dropbox-dropbox",
@@ -832,11 +1246,22 @@
       "reward_min": 100,
       "reward_max": 10000,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 26,
       "scope_out_count": 13,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dropbox",
+        "handle": "dropbox",
+        "native_id": "e540980d-b56e-4956-afff-f914653a4f6e",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-11-07T04:03:53Z"
+      }
     },
     {
       "id": "ig-dropbox-dropbox-vdp",
@@ -851,11 +1276,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dropbox",
+        "handle": "dropbox-vdp",
+        "native_id": "b31aef04-c63f-429f-b965-f92c94e5eec3",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2025-08-01T16:50:29Z"
+      }
     },
     {
       "id": "ig-dstny-dstnybugbounty",
@@ -868,13 +1304,24 @@
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": null,
-      "reward_max": 270,
+      "reward_max": 190,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "dstny",
+        "handle": "dstnybugbounty",
+        "native_id": "2b664acb-80d4-4edb-9fcc-bcc562987f92",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2024-11-15T08:43:20Z"
+      }
     },
     {
       "id": "ig-eurid-eurid",
@@ -889,11 +1336,22 @@
       "reward_min": 50,
       "reward_max": 1500,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 7,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "eurid",
+        "handle": "eurid",
+        "native_id": "d5c4e966-a80a-44f5-91c9-2bb9487b8762",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-04-24T07:28:54Z"
+      }
     },
     {
       "id": "ig-europeanspaceagency-europeanspaceagencyvdp",
@@ -908,11 +1366,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 58,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "europeanspaceagency",
+        "handle": "europeanspaceagencyvdp",
+        "native_id": "2cc70b53-4e95-4c92-8dda-e16204a2bbf1",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-10-09T06:48:11Z"
+      }
     },
     {
       "id": "ig-exact-exactvulnerabilitydisclosureprogram",
@@ -927,11 +1396,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 16,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "exact",
+        "handle": "exactvulnerabilitydisclosureprogram",
+        "native_id": "b962ecba-799e-46b7-a33e-327212bc482e",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-05-19T14:48:04Z"
+      }
     },
     {
       "id": "ig-exoscale-excoscalebugbounty",
@@ -946,11 +1426,22 @@
       "reward_min": 50,
       "reward_max": 5000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 7,
       "scope_out_count": 6,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "exoscale",
+        "handle": "excoscalebugbounty",
+        "native_id": "4d41a636-c811-4757-8fd9-007d7f18e212",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-09-14T11:22:17Z"
+      }
     },
     {
       "id": "ig-fluvius-fluvius",
@@ -965,11 +1456,22 @@
       "reward_min": 100,
       "reward_max": 5500,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "fluvius",
+        "handle": "fluvius",
+        "native_id": "523f9195-ff18-4855-8b31-406b2c87e609",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-01-21T12:35:18Z"
+      }
     },
     {
       "id": "ig-flywire-flywirevulnerabilitydiscloseprogram",
@@ -984,11 +1486,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 32,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "flywire",
+        "handle": "flywirevulnerabilitydiscloseprogram",
+        "native_id": "1e10e481-e026-47e2-9b3d-105d21180113",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2025-06-19T12:32:59Z"
+      }
     },
     {
       "id": "ig-freepik-freepikcompany",
@@ -1003,11 +1516,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "freepik",
+        "handle": "freepikcompany",
+        "native_id": "104ed53e-3c29-4d16-b89a-d322c9df5e9a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-04-28T14:07:48Z"
+      }
     },
     {
       "id": "ig-grafanalabs-grafanalabsvdp",
@@ -1022,11 +1546,52 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": 2,
+      "safe_harbor": "stated",
+      "scope_in_count": 11,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "grafanalabs",
+        "handle": "grafanalabsvdp",
+        "native_id": "69a64cbf-305d-4f48-90e5-0b7377c67bac",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-06-29T11:22:30Z"
+      }
+    },
+    {
+      "id": "ig-heretechnologies-heretechnologies",
+      "platform": "intigriti",
+      "name": "Here Technologies",
+      "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": 2000,
+      "reward_currency": "EUR",
+      "safe_harbor": "stated",
+      "scope_in_count": 25,
+      "scope_out_count": 0,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "heretechnologies",
+        "handle": "heretechnologies",
+        "native_id": "e85b4b33-7785-43b5-a5aa-5bcd226688b4",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-19T14:13:29Z"
+      }
     },
     {
       "id": "ig-hex-hex",
@@ -1041,11 +1606,52 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "hex",
+        "handle": "hex",
+        "native_id": "3359b153-7aa5-4cd1-8b78-27957880e874",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-12-14T15:32:22Z"
+      }
+    },
+    {
+      "id": "ig-hostinger-hostingersprintprogrampov",
+      "platform": "intigriti",
+      "name": "Hostinger Sprint Program (POV)",
+      "program_url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 100,
+      "reward_max": 25000,
+      "reward_currency": "USD",
+      "safe_harbor": "stated",
+      "scope_in_count": 7,
+      "scope_out_count": 0,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "hostinger",
+        "handle": "hostingersprintprogrampov",
+        "native_id": "d322e3cf-1325-48cf-8aaf-c1d8d945494d",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-11-30T09:43:48Z"
+      }
     },
     {
       "id": "ig-houseofhr-houseofhrvulnerabilitydisclosureprogram",
@@ -1060,11 +1666,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 4,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "houseofhr",
+        "handle": "houseofhrvulnerabilitydisclosureprogram",
+        "native_id": "c7272420-0cef-4366-87d2-278c06591799",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2024-03-28T09:28:07Z"
+      }
     },
     {
       "id": "ig-hrsgroup-hrsgroupvdp",
@@ -1079,11 +1696,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "hrsgroup",
+        "handle": "hrsgroupvdp",
+        "native_id": "4acc7e11-3634-4ce5-b100-d961d3f6c6f0",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2024-11-05T14:26:49Z"
+      }
     },
     {
       "id": "ig-ing-ing-responsible-disclosure",
@@ -1098,11 +1726,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "ing",
+        "handle": "ing-responsible-disclosure",
+        "native_id": "540e04bb-ae56-49cd-8e05-311a08ba44f7",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2023-02-16T11:43:13Z"
+      }
     },
     {
       "id": "ig-innogames-innogames",
@@ -1117,11 +1756,22 @@
       "reward_min": 50,
       "reward_max": 4500,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 5,
       "scope_out_count": 9,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "innogames",
+        "handle": "innogames",
+        "native_id": "b084e962-1d83-4bec-9d46-0f02c0f7bf88",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-04-22T13:13:21Z"
+      }
     },
     {
       "id": "ig-innovapost-innovapost",
@@ -1136,11 +1786,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 8,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "innovapost",
+        "handle": "innovapost",
+        "native_id": "0083a5bf-e54f-4f79-a972-12a795272c8b",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-09T15:59:29Z"
+      }
     },
     {
       "id": "ig-intel-intelvulnerabilitydisclosureprogram",
@@ -1155,11 +1816,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "intel",
+        "handle": "intelvulnerabilitydisclosureprogram",
+        "native_id": "7c46a970-eb8d-48b9-aa11-b52198f763c4",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-09-15T21:43:19Z"
+      }
     },
     {
       "id": "ig-intergamma-intergamma",
@@ -1174,11 +1846,22 @@
       "reward_min": 50,
       "reward_max": 5500,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 33,
       "scope_out_count": 15,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "intergamma",
+        "handle": "intergamma",
+        "native_id": "ee2612e7-e188-492f-9bb2-ba48651523de",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-09-30T14:27:49Z"
+      }
     },
     {
       "id": "ig-intigriti-intigriti",
@@ -1193,11 +1876,22 @@
       "reward_min": null,
       "reward_max": 13337,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 5,
       "scope_out_count": 16,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "intigriti",
+        "handle": "intigriti",
+        "native_id": "6558543a-236f-4e98-91a3-4536e39b9c1e",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-16T15:04:56Z"
+      }
     },
     {
       "id": "ig-ivoai-ivovulnerabilitydisclosureprogram",
@@ -1212,11 +1906,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "ivoai",
+        "handle": "ivovulnerabilitydisclosureprogram",
+        "native_id": "fa431861-6fb9-413e-bc33-04325250a2fb",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-07-13T21:11:22Z"
+      }
     },
     {
       "id": "ig-kiwa-kiwavdp",
@@ -1231,11 +1936,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 6,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "kiwa",
+        "handle": "kiwavdp",
+        "native_id": "b98261a6-2339-4325-b00b-008e24b28e88",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-04-23T09:16:54Z"
+      }
     },
     {
       "id": "ig-kuleuven-huisvesting",
@@ -1250,11 +1966,22 @@
       "reward_min": null,
       "reward_max": 2000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "kuleuven",
+        "handle": "huisvesting",
+        "native_id": "a78e0210-4de1-4ced-8895-48ac98c3166d",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2022-06-21T07:49:52Z"
+      }
     },
     {
       "id": "ig-kuleuven-kuleuvenrdp",
@@ -1269,11 +1996,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "kuleuven",
+        "handle": "kuleuvenrdp",
+        "native_id": "3f6b3170-afd4-411c-84fc-24113a562ecf",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-07-01T06:41:36Z"
+      }
     },
     {
       "id": "ig-kuleuven-onlineinschrijvingenbetalingstoepassing",
@@ -1288,11 +2026,82 @@
       "reward_min": null,
       "reward_max": 2000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 2,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "kuleuven",
+        "handle": "onlineinschrijvingenbetalingstoepassing",
+        "native_id": "2f8db691-ed2b-4796-9b31-d808efb80dfa",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2020-06-17T07:32:55Z"
+      }
+    },
+    {
+      "id": "ig-lansweeper-fing",
+      "platform": "intigriti",
+      "name": "Fing Bug Bounty Program",
+      "program_url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 50,
+      "reward_max": 3500,
+      "reward_currency": "EUR",
+      "safe_harbor": "stated",
+      "scope_in_count": 4,
+      "scope_out_count": 0,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "lansweeper",
+        "handle": "fing",
+        "native_id": "0bcc2455-bd63-490b-b725-890a93a1c678",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2024-08-08T14:11:03Z"
+      }
+    },
+    {
+      "id": "ig-lansweeper-lansweeper1",
+      "platform": "intigriti",
+      "name": "Lansweeper Bug Bounty Program",
+      "program_url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 50,
+      "reward_max": 2000,
+      "reward_currency": "EUR",
+      "safe_harbor": "stated",
+      "scope_in_count": 11,
+      "scope_out_count": 6,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "lansweeper",
+        "handle": "lansweeper1",
+        "native_id": "06ea3a06-58d5-4173-af0e-c2f1f98714c6",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-09-01T13:59:32Z"
+      }
     },
     {
       "id": "ig-liferay-liferay-vdp",
@@ -1307,11 +2116,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 7,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "liferay",
+        "handle": "liferay-vdp",
+        "native_id": "9889b03a-9d1e-44fd-b635-af6e8bd72950",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-04-14T09:04:12Z"
+      }
     },
     {
       "id": "ig-lightspark-lightsparkpublicbugbounty",
@@ -1326,11 +2146,22 @@
       "reward_min": null,
       "reward_max": 5000,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
-      "scope_in_count": 13,
+      "safe_harbor": "stated",
+      "scope_in_count": 21,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "lightspark",
+        "handle": "lightsparkpublicbugbounty",
+        "native_id": "c7b0edf5-6702-4c91-923b-d36e4518c9f1",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-12-16T23:25:17Z"
+      }
     },
     {
       "id": "ig-mateco-matecovdp",
@@ -1345,11 +2176,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 89,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "mateco",
+        "handle": "matecovdp",
+        "native_id": "fdfddd69-ea12-4ff0-b1d1-1f9bdc42492f",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-08-26T07:38:54Z"
+      }
     },
     {
       "id": "ig-mv-mobilevikings",
@@ -1364,11 +2206,22 @@
       "reward_min": null,
       "reward_max": 5000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 19,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "mv",
+        "handle": "mobilevikings",
+        "native_id": "5ae71f99-d61e-42d2-b74e-b218530bb3b5",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-12-10T06:38:42Z"
+      }
     },
     {
       "id": "ig-nederlandseloterij-dutchlotteryvdp",
@@ -1383,11 +2236,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 9,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "nederlandseloterij",
+        "handle": "dutchlotteryvdp",
+        "native_id": "d3bee5a5-9107-4e71-8d94-ab5098f2005c",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-08-13T09:18:54Z"
+      }
     },
     {
       "id": "ig-nestl-nestl-vdp",
@@ -1402,11 +2266,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "nestlé",
+        "handle": "nestlévdp",
+        "native_id": "67f303d5-5c5b-44ec-a278-874f818fbc48",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-01-09T14:39:37Z"
+      }
     },
     {
       "id": "ig-nexo-nexo",
@@ -1421,11 +2296,22 @@
       "reward_min": 125,
       "reward_max": 4800,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 18,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "nexo",
+        "handle": "nexo",
+        "native_id": "b1a1cbbb-f927-49d5-a9c8-2ea03a626270",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2025-08-26T14:10:21Z"
+      }
     },
     {
       "id": "ig-nexuzhealth-nexuzhealthvdp",
@@ -1440,11 +2326,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "nexuzhealth",
+        "handle": "nexuzhealthvdp",
+        "native_id": "d489d81f-6b42-4ef1-b7f8-f16d9b404621",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-08-06T14:21:54Z"
+      }
     },
     {
       "id": "ig-nvidia-nvidiavdp",
@@ -1459,11 +2356,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "nvidia",
+        "handle": "nvidiavdp",
+        "native_id": "c45fe6df-1e31-4701-8e75-e9f01919ea20",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2025-07-14T08:38:23Z"
+      }
     },
     {
       "id": "ig-onepassword-1passwordbugbountyprogram",
@@ -1478,11 +2386,22 @@
       "reward_min": 50,
       "reward_max": 30000,
       "reward_currency": "USD",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 4,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "onepassword",
+        "handle": "1passwordbugbountyprogram",
+        "native_id": "53a05c4a-0fc0-45a0-b158-a7562b313f79",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-11-13T17:55:52Z"
+      }
     },
     {
       "id": "ig-orbia-orbiavdp",
@@ -1497,11 +2416,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 31,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "orbia",
+        "handle": "orbiavdp",
+        "native_id": "ecc515cc-c0c1-4a72-966a-ba2baef4d35f",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2025-08-25T08:04:54Z"
+      }
     },
     {
       "id": "ig-ourahealthoy-ouravulnerabilitydisclosureprogram",
@@ -1520,7 +2450,18 @@
       "scope_in_count": 6,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "ourahealthoy",
+        "handle": "ouravulnerabilitydisclosureprogram",
+        "native_id": "5e9d5fc7-2cfe-4530-94de-c55f1d8d3a8e",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-05-07T13:15:59Z"
+      }
     },
     {
       "id": "ig-personio-personio",
@@ -1535,11 +2476,22 @@
       "reward_min": 50,
       "reward_max": 5000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 14,
       "scope_out_count": 7,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "personio",
+        "handle": "personio",
+        "native_id": "694f3e58-f408-4a3f-8e2a-1b562650399a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-12-09T11:26:12Z"
+      }
     },
     {
       "id": "ig-portofantwerp-nxtportvdp",
@@ -1554,11 +2506,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "portofantwerp",
+        "handle": "nxtportvdp",
+        "native_id": "9acf0f0e-f1c5-4b69-8f21-88458eb60009",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-10-21T20:25:00Z"
+      }
     },
     {
       "id": "ig-portofantwerp-portofantwerp",
@@ -1573,11 +2536,22 @@
       "reward_min": 50,
       "reward_max": 4500,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 49,
       "scope_out_count": 9,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "portofantwerp",
+        "handle": "portofantwerp",
+        "native_id": "0f05f9cd-03e1-4f90-a449-2f43cdaf879a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-07-01T08:31:54Z"
+      }
     },
     {
       "id": "ig-postenbringas-vdp",
@@ -1592,11 +2566,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": 7,
+      "safe_harbor": "stated",
+      "scope_in_count": 8,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "postenbringas",
+        "handle": "vdp",
+        "native_id": "4fdf596d-6335-4568-a501-13dbfeafe059",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-07-02T07:11:47Z"
+      }
     },
     {
       "id": "ig-posti-postibugbounty",
@@ -1611,11 +2596,22 @@
       "reward_min": 100,
       "reward_max": 2000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 50,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "posti",
+        "handle": "postibugbounty",
+        "native_id": "6c8455c8-66b7-4360-bc6d-45b854c6fa85",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-17T13:34:49Z"
+      }
     },
     {
       "id": "ig-proof-proofvdp",
@@ -1630,11 +2626,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "proof",
+        "handle": "proofvdp",
+        "native_id": "c12292a3-d997-406f-863b-42d223dcbae6",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2025-06-04T19:28:11Z"
+      }
     },
     {
       "id": "ig-quadcode-qcvdp",
@@ -1649,11 +2656,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "quadcode",
+        "handle": "qcvdp",
+        "native_id": "3d6dfea5-b7f6-4bca-98a3-a1c6b8a4c7dd",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-06-09T08:01:34Z"
+      }
     },
     {
       "id": "ig-qualified-qualifiedresponsibledisclosureprogram",
@@ -1668,11 +2686,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "qualified",
+        "handle": "qualifiedresponsibledisclosureprogram",
+        "native_id": "3f79ce72-f3f5-4ec4-9b4b-b8328d577e78",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2025-07-18T18:23:24Z"
+      }
     },
     {
       "id": "ig-redbull-redbull",
@@ -1687,11 +2716,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 2,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "redbull",
+        "handle": "redbull",
+        "native_id": "e1dc7326-0466-4c06-bd52-3c6df82370be",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2023-12-04T12:29:06Z"
+      }
     },
     {
       "id": "ig-revolut-revolutvdp",
@@ -1706,11 +2746,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "revolut",
+        "handle": "revolutvdp",
+        "native_id": "9a3f850e-4387-4434-98c7-dba2827b727b",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "GBP",
+        "scope_updated_at": "2023-03-06T10:29:36Z"
+      }
     },
     {
       "id": "ig-rgfstaffing-rgfbe-vdp",
@@ -1725,11 +2776,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 7,
       "scope_out_count": 13,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "rgfstaffing",
+        "handle": "rgfbe-vdp",
+        "native_id": "452a516e-fc32-4285-96e5-97ad5e5e9595",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2024-10-24T08:14:50Z"
+      }
     },
     {
       "id": "ig-ripencc-ripencc",
@@ -1744,11 +2806,22 @@
       "reward_min": null,
       "reward_max": 2000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 10,
       "scope_out_count": 13,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "ripencc",
+        "handle": "ripencc",
+        "native_id": "201f8ade-4d93-4d8b-b371-af5ed9d8b837",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-10-12T15:22:52Z"
+      }
     },
     {
       "id": "ig-rivian-rivianbugbounty",
@@ -1767,7 +2840,18 @@
       "scope_in_count": 9,
       "scope_out_count": 10,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "rivian",
+        "handle": "rivianbugbounty",
+        "native_id": "afaeab02-261f-486e-8a43-4dee76fccabb",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-12-17T15:49:02Z"
+      }
     },
     {
       "id": "ig-rivian-rivianvdp",
@@ -1786,7 +2870,18 @@
       "scope_in_count": 10,
       "scope_out_count": 10,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "rivian",
+        "handle": "rivianvdp",
+        "native_id": "4914b710-2aa7-4779-a944-764ad3e2a6ce",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-12-17T15:50:03Z"
+      }
     },
     {
       "id": "ig-saltosystems-saltovulnerabilitydisclosure",
@@ -1801,11 +2896,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 30,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "saltosystems",
+        "handle": "saltovulnerabilitydisclosure",
+        "native_id": "8ae2027e-eba1-4b17-a7f6-9da683b2f6c7",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-10-07T11:11:01Z"
+      }
     },
     {
       "id": "ig-sbb-sbbglobal",
@@ -1820,11 +2926,22 @@
       "reward_min": 25,
       "reward_max": 6666,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 13,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "sbb",
+        "handle": "sbbglobal",
+        "native_id": "196fa177-ac2d-41b0-91bb-07bc9db43b7a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-10T14:52:05Z"
+      }
     },
     {
       "id": "ig-showpad-vdp",
@@ -1839,11 +2956,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "showpad",
+        "handle": "vdp",
+        "native_id": "0083c917-80ac-4943-90b7-ee60dc1bdb17",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-09-17T12:32:21Z"
+      }
     },
     {
       "id": "ig-signicat-signicatresponsibledisclosure",
@@ -1858,11 +2986,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 4,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "signicat",
+        "handle": "signicatresponsibledisclosure",
+        "native_id": "2f896c63-2720-48f4-a727-aa919aeeec85",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-03T12:34:15Z"
+      }
     },
     {
       "id": "ig-socialdeal-socialdeal",
@@ -1877,11 +3016,22 @@
       "reward_min": 25,
       "reward_max": 1000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 12,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "socialdeal",
+        "handle": "socialdeal",
+        "native_id": "152bc833-04a4-40d2-bdaa-0b31f6161449",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-12-09T09:02:26Z"
+      }
     },
     {
       "id": "ig-solarwinds-solarwindsvdp",
@@ -1896,11 +3046,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "solarwinds",
+        "handle": "solarwindsvdp",
+        "native_id": "64990067-ee7f-45f0-8c75-34761f46a056",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-06-04T15:58:33Z"
+      }
     },
     {
       "id": "ig-spacelift-spaceliftvdp",
@@ -1915,11 +3076,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "spacelift",
+        "handle": "spaceliftvdp",
+        "native_id": "8148a041-c41d-4128-8c73-f4727002515e",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-08-05T14:32:54Z"
+      }
     },
     {
       "id": "ig-speakap-speakapresponsibledisclosure",
@@ -1934,11 +3106,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 5,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "speakap",
+        "handle": "speakapresponsibledisclosure",
+        "native_id": "8f6c92dc-1300-4f11-8284-29b6ed743378",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2020-10-22T15:42:49Z"
+      }
     },
     {
       "id": "ig-spp-storebrand-storebrand-rd",
@@ -1953,11 +3136,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 40,
       "scope_out_count": 3,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "spp-storebrand",
+        "handle": "storebrand-rd",
+        "native_id": "5111e2de-2d04-4ec8-9f24-c0b76cbfd38e",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-12-09T12:41:02Z"
+      }
     },
     {
       "id": "ig-tccc-coca-cola",
@@ -1972,11 +3166,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 153,
       "scope_out_count": 8,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "tccc",
+        "handle": "coca-cola",
+        "native_id": "025558a4-e74e-41eb-9bf6-a01dbe8e5a7a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-12-22T16:01:21Z"
+      }
     },
     {
       "id": "ig-tccc-cokeonenorthamerica",
@@ -1991,11 +3196,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 5,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "tccc",
+        "handle": "cokeonenorthamerica",
+        "native_id": "6f38540e-cba1-4897-a20e-0349a6734604",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-10-20T13:24:43Z"
+      }
     },
     {
       "id": "ig-tekion-tekionvdp",
@@ -2010,11 +3226,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 17,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "tekion",
+        "handle": "tekionvdp",
+        "native_id": "7ce36749-76cb-44f7-8231-082994146600",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-06-04T09:23:39Z"
+      }
     },
     {
       "id": "ig-toast-toastvdp",
@@ -2029,30 +3256,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 15,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "ig-tomorrowland-tomorrowland",
-      "platform": "intigriti",
-      "name": "Tomorrowland",
-      "program_url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": 2500,
-      "reward_currency": "EUR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 22,
-      "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "toast",
+        "handle": "toastvdp",
+        "native_id": "b1d83f6f-c8a6-4082-8a86-59aa27850d06",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "USD",
+        "scope_updated_at": "2026-01-15T13:38:16Z"
+      }
     },
     {
       "id": "ig-torfs-torfs",
@@ -2067,11 +3286,22 @@
       "reward_min": 25,
       "reward_max": 6500,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 7,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "torfs",
+        "handle": "torfs",
+        "native_id": "0d0034de-b53e-47b8-9a9d-41c302c49b5a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2022-07-27T12:22:45Z"
+      }
     },
     {
       "id": "ig-truelayer-truelayervdp",
@@ -2086,11 +3316,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 11,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "truelayer",
+        "handle": "truelayervdp",
+        "native_id": "7d2af06f-9f70-4561-9ba6-4c044274a94a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-09-14T13:47:20Z"
+      }
     },
     {
       "id": "ig-ubisoft-ubisoftvdp",
@@ -2105,11 +3346,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 2,
       "scope_out_count": 4,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "ubisoft",
+        "handle": "ubisoftvdp",
+        "native_id": "eb340a46-b5b8-4165-b8d8-bc032493e8a6",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-10-20T13:30:34Z"
+      }
     },
     {
       "id": "ig-universitatsspitalzurich-usz-vdp",
@@ -2124,11 +3376,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 2,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "universitatsspitalzurich",
+        "handle": "usz-vdp",
+        "native_id": "a5158346-5add-4916-bd31-d8a5fe1e805f",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2023-03-28T13:08:57Z"
+      }
     },
     {
       "id": "ig-uz-leuven-ehealthhub-meta-hubvznkul",
@@ -2143,11 +3406,22 @@
       "reward_min": null,
       "reward_max": 2000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 6,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "uz leuven",
+        "handle": "ehealthhub&meta-hubvznkul",
+        "native_id": "cefc1013-9927-4e4a-b306-e5d57f06d34a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2023-12-04T16:49:45Z"
+      }
     },
     {
       "id": "ig-uz-leuven-nexuzhealthwebpacs",
@@ -2162,11 +3436,22 @@
       "reward_min": null,
       "reward_max": 1000,
       "reward_currency": "EUR",
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "uz leuven",
+        "handle": "nexuzhealthwebpacs",
+        "native_id": "ecf9c610-36eb-47df-8b25-bb496aff8015",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-10-23T10:39:49Z"
+      }
     },
     {
       "id": "ig-visma-vismaresponsibledisclosure",
@@ -2181,11 +3466,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "visma",
+        "handle": "VismaResponsibleDisclosure",
+        "native_id": "3e51fb18-7082-4ce5-85d0-2bd889b5ed4e",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2022-01-11T09:43:42Z"
+      }
     },
     {
       "id": "ig-vlerickbusinessschool-vlerickbusinessschool",
@@ -2200,11 +3496,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 5,
       "scope_out_count": 7,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "vlerickbusinessschool",
+        "handle": "vlerickbusinessschool",
+        "native_id": "f64faa66-b7e6-4ad7-bf56-b64a885d682a",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-03-27T07:30:03Z"
+      }
     },
     {
       "id": "ig-voi-voivulnerabilitydisclosureprogram",
@@ -2219,11 +3526,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 1,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "voi",
+        "handle": "voivulnerabilitydisclosureprogram",
+        "native_id": "784ffbc6-daaa-4e7e-8eba-c38a101d7b12",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-12-09T17:38:19Z"
+      }
     },
     {
       "id": "ig-wartsila-wartsila-vdp",
@@ -2238,11 +3556,52 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 2,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "wartsila",
+        "handle": "wartsila-vdp",
+        "native_id": "ef919950-9ced-48c3-b1f4-2379c43c8ec5",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-04-08T05:59:31Z"
+      }
+    },
+    {
+      "id": "ig-waterlink-water-link",
+      "platform": "intigriti",
+      "name": "Water-Link",
+      "program_url": "https://www.intigriti.com/programs/waterlink/water-link/detail",
+      "website": null,
+      "country_code": "BE",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 25,
+      "reward_max": 5000,
+      "reward_currency": "EUR",
+      "safe_harbor": "stated",
+      "scope_in_count": 19,
+      "scope_out_count": 13,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "waterlink",
+        "handle": "water-link",
+        "native_id": "7999e698-363d-49e2-bd34-4ce47556d03c",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-12-29T09:35:05Z"
+      }
     },
     {
       "id": "ig-waterlink-water-linkvdp",
@@ -2257,11 +3616,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 3,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "waterlink",
+        "handle": "water-linkvdp",
+        "native_id": "8a5bf4a3-3183-4e2a-aa5e-20f71efe7f4b",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-10-28T13:18:29Z"
+      }
     },
     {
       "id": "ig-wpengine-wpengine",
@@ -2276,11 +3646,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 15,
       "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "wpengine",
+        "handle": "wpengine",
+        "native_id": "1e325f65-37de-4094-9079-217e27cab00b",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2024-11-06T17:22:56Z"
+      }
     },
     {
       "id": "ig-zabkapolska-zabkagroup-vdp",
@@ -2295,11 +3676,22 @@
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
-      "safe_harbor": "unknown",
+      "safe_harbor": "stated",
       "scope_in_count": 10,
       "scope_out_count": 6,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "company_handle": "zabkapolska",
+        "handle": "zabkagroup-vdp",
+        "native_id": "f8b4efd3-7722-40b1-8a96-faedf489c9d5",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-09-15T12:38:06Z"
+      }
     }
   ]
 }
