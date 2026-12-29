@@ -18,7 +18,7 @@ During migration from the single compact schema to per-platform schemas, `script
 
 ## Initial Per-Platform Schemas
 
-Field selections and live-measured sidecar sizes are grounded in the [raw-data audit (`vdp-atlas-scraper/docs/raw-data-audit.md`)](https://github.com/alfa-reza/vdp-atlas-scraper/blob/feat/per-platform-extension-emit/docs/raw-data-audit.md):
+Field selections and live-measured sidecar sizes are grounded in the [raw-data audit (`vdp-atlas-scraper/docs/raw-data-audit.md`)](https://github.com/alfa-reza/vdp-atlas-scraper/blob/10f1d4c91627f3e821ad02421136e6beca6fa934/docs/raw-data-audit.md):
 
 - [`hackerone-hosted.schema.json`](hackerone-hosted.schema.json)
 - [`hackerone-external.schema.json`](hackerone-external.schema.json)
