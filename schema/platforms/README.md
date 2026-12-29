@@ -4,9 +4,9 @@ VDP Atlas separates hand-verified self-hosted programs (`schema/self-hosted.sche
 
 ## Compact Schema vs. Per-Platform Schemas
 
-During migration from the single compact schema to per-platform schemas, `scripts/validate_platforms.py` accepts both formats side by side:
+All 16 platform datasets have per-platform schemas. During the sync transition, `scripts/validate_platforms.py` continues to accept both formats:
 
-- **Compact schema (`schema_version` omitted or `1`)**: Single compact schema in [`schema/platforms.schema.json`](../platforms.schema.json). Used by platforms that have not moved yet.
+- **Compact schema (`schema_version` omitted or `1`)**: Single compact schema in [`schema/platforms.schema.json`](../platforms.schema.json), kept temporarily so in-flight compact datasets remain valid until replaced by synced per-platform outputs.
 - **Per-platform schema (`schema_version: 2`)**: Composed from shared core definitions in [`core.schema.json`](core.schema.json) plus a per-platform schema (`schema/platforms/<platform>.schema.json`) validating `platform_data`, and a required scope sidecar file in `data/platforms/scopes/<platform>.json` (for hosted platforms) validated against [`scopes.schema.json`](scopes.schema.json).
 
 ## Layers
@@ -31,7 +31,12 @@ Field selections and live-measured sidecar sizes were verified against live plat
 - [`issuehunt.schema.json`](issuehunt.schema.json)
 - [`bugbase.schema.json`](bugbase.schema.json)
 - [`bugbountych.schema.json`](bugbountych.schema.json)
+- [`gobugfree.schema.json`](gobugfree.schema.json)
+- [`bugbop.schema.json`](bugbop.schema.json)
+- [`whitehub.schema.json`](whitehub.schema.json)
+- [`redstorm.schema.json`](redstorm.schema.json)
+- [`secuna.schema.json`](secuna.schema.json)
 
 ## Remaining Platforms (Compact Schema)
 
-`bugbop`, `gobugfree`, `redstorm`, `secuna`, `whitehub`.
+None. All platforms have per-platform schemas.

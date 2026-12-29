@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/gobugfree.schema.json",
+  "title": "VDP Atlas GObugfree Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/gobugfree.json. Scope assets (including entry label and description, and non-HTTP out-of-scope targets) live in data/platforms/scopes/gobugfree.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "gobugfree"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "gobugfree"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "engagement_path", "company_slug", "program_slug",
+              "company_name", "status", "program_type", "visibility",
+              "verification_level", "verification_label",
+              "assets_in_scope_stat", "max_bounty_label",
+              "bounty_currency", "bounty_table", "scope_groups"
+            ],
+            "properties": {
+              "engagement_path": {"type": "string", "minLength": 1},
+              "company_slug": {"type": "string", "minLength": 1},
+              "program_slug": {"type": "string", "minLength": 1},
+              "company_name": {"type": ["string", "null"]},
+              "status": {"type": ["string", "null"]},
+              "program_type": {"type": ["string", "null"]},
+              "visibility": {"type": ["string", "null"]},
+              "verification_level": {"type": ["string", "null"]},
+              "verification_label": {"type": ["string", "null"]},
+              "assets_in_scope_stat": {"type": ["integer", "null"], "minimum": 0},
+              "max_bounty_label": {"type": ["string", "null"]},
+              "bounty_currency": {"type": ["string", "null"]},
+              "bounty_table": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "severity", "cvss_range", "reward_min",
+                    "reward_max", "reward_currency", "reward_label"
+                  ],
+                  "properties": {
+                    "severity": {"type": "string", "minLength": 1},
+                    "cvss_range": {"type": ["string", "null"]},
+                    "reward_min": {"type": ["number", "null"]},
+                    "reward_max": {"type": ["number", "null"]},
+                    "reward_currency": {"type": ["string", "null"]},
+                    "reward_label": {"type": ["string", "null"]}
+                  }
+                }
+              },
+              "scope_groups": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["name", "is_in_scope", "asset_count"],
+                  "properties": {
+                    "name": {"type": "string", "minLength": 1},
+                    "is_in_scope": {"type": ["boolean", "null"]},
+                    "asset_count": {"type": "integer", "minimum": 0}
+                  }
+                }
+              }
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

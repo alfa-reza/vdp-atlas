@@ -13,7 +13,8 @@
       "enum": [
         "hackerone-hosted", "bugcrowd", "intigriti", "yeswehack",
         "immunefi", "hackenproof", "standoff365", "issuehunt",
-        "bugbase", "bugbountych"
+        "bugbase", "bugbountych", "gobugfree", "bugbop",
+        "whitehub", "redstorm", "secuna"
       ]
     },
     "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
@@ -85,6 +86,22 @@
       }
     },
     {
+      "if": {"properties": {"platform": {"const": "gobugfree"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_gobugfree"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"platform": {"const": "whitehub"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_whitehub"}
+        }
+      }
+    },
+    {
       "if": {
         "properties": {
           "platform": {
@@ -92,7 +109,7 @@
               "enum": [
                 "hackerone-hosted", "bugcrowd", "intigriti",
                 "immunefi", "hackenproof", "standoff365", "issuehunt",
-                "bugbase"
+                "bugbase", "gobugfree", "whitehub"
               ]
             }
           }
@@ -193,6 +210,28 @@
         "target": {"type": "string", "minLength": 1},
         "type": {"type": "string", "minLength": 1},
         "scope_group_id": {"type": ["string", "null"]}
+      }
+    },
+    "asset_gobugfree": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "label": {"type": ["string", "null"]},
+        "description": {"type": ["string", "null"]}
+      }
+    },
+    "asset_whitehub": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "name": {"type": ["string", "null"]},
+        "type_label": {"type": ["string", "null"]}
       }
     },
     "scopes_map_base": {
@@ -326,6 +365,36 @@
           "properties": {
             "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugbase"}},
             "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugbase"}}
+          }
+        }
+      }
+    },
+    "scopes_map_gobugfree": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_gobugfree"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_gobugfree"}}
+          }
+        }
+      }
+    },
+    "scopes_map_whitehub": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_whitehub"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_whitehub"}}
           }
         }
       }

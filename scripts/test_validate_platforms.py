@@ -21,36 +21,15 @@ def _write_json(path: pathlib.Path, obj: object) -> None:
 
 
 def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
-    _write_json(data_dir / "countries.json", [{"country_code": "US"}, {"country_code": "FR"}])
-
-    # Compact schema platform (unmigrated)
     _write_json(
-        data_dir / "platforms" / "bugbop.json",
-        {
-            "platform": "bugbop",
-            "synced_at": "2026-12-28",
-            "programs": [
-                {
-                    "id": "bugbop-demo",
-                    "platform": "bugbop",
-                    "name": "Demo",
-                    "program_url": "https://bugbop.com/programs/demo",
-                    "website": None,
-                    "country_code": "GLOBAL",
-                    "country_basis": "domain",
-                    "org_type": "unknown",
-                    "offers_bounties": True,
-                    "reward_min": None,
-                    "reward_max": 10000,
-                    "reward_currency": "USD",
-                    "safe_harbor": "unknown",
-                    "scope_in_count": 1,
-                    "scope_out_count": None,
-                    "submission_state": "open",
-                    "managed": True,
-                }
-            ],
-        },
+        data_dir / "countries.json",
+        [
+            {"country_code": "US"},
+            {"country_code": "FR"},
+            {"country_code": "CH"},
+            {"country_code": "ID"},
+            {"country_code": "VN"},
+        ],
     )
 
     # Per-platform: hackerone-hosted + sidecar
@@ -993,6 +972,400 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
         },
     )
 
+    # Per-platform: gobugfree (with label/description and non-HTTP out-of-scope target)
+    _write_json(
+        data_dir / "platforms" / "gobugfree.json",
+        {
+            "schema_version": 2,
+            "platform": "gobugfree",
+            "synced_at": "2026-12-28",
+            "programs": [
+                {
+                    "id": "gbf-acme-main",
+                    "platform": "gobugfree",
+                    "name": "Acme Switzerland",
+                    "program_url": "https://app.gobugfree.com/public/engagements/acme/main",
+                    "website": "https://acme.ch",
+                    "country_code": "CH",
+                    "country_basis": "domain",
+                    "org_type": "unknown",
+                    "offers_bounties": True,
+                    "reward_min": 100,
+                    "reward_max": 3000,
+                    "reward_currency": "CHF",
+                    "safe_harbor": "unknown",
+                    "scope_in_count": 1,
+                    "scope_out_count": 1,
+                    "submission_state": "open",
+                    "managed": True,
+                    "platform_data": {
+                        "engagement_path": "acme/main",
+                        "company_slug": "acme",
+                        "program_slug": "main",
+                        "company_name": "Acme",
+                        "status": "Active",
+                        "program_type": "Bug Bounty",
+                        "visibility": "Public",
+                        "verification_level": "identity",
+                        "verification_label": "Requires: ID verification",
+                        "assets_in_scope_stat": 1,
+                        "max_bounty_label": "CHF 3,000",
+                        "bounty_currency": "CHF",
+                        "bounty_table": [
+                            {
+                                "severity": "Critical",
+                                "cvss_range": "9.0 - 10.0",
+                                "reward_min": 2000,
+                                "reward_max": 3000,
+                                "reward_currency": "CHF",
+                                "reward_label": "CHF 2,000 - 3,000",
+                            },
+                            {
+                                "severity": "Low",
+                                "cvss_range": "0.1 - 3.9",
+                                "reward_min": 100,
+                                "reward_max": 500,
+                                "reward_currency": "CHF",
+                                "reward_label": "CHF 100 - 500",
+                            },
+                        ],
+                        "scope_groups": [
+                            {"name": "In Scope", "is_in_scope": True, "asset_count": 1},
+                            {"name": "Not in scope", "is_in_scope": False, "asset_count": 1},
+                        ],
+                    },
+                }
+            ],
+        },
+    )
+    _write_json(
+        data_dir / "platforms" / "scopes" / "gobugfree.json",
+        {
+            "schema_version": 2,
+            "platform": "gobugfree",
+            "synced_at": "2026-12-28",
+            "scopes": {
+                "gbf-acme-main": {
+                    "in_scope": [
+                        {
+                            "target": "https://acme.ch",
+                            "type": "web",
+                            "label": "Web",
+                            "description": "Main customer portal",
+                        }
+                    ],
+                    "out_of_scope": [
+                        {
+                            "target": "Third-party services",
+                            "type": "other",
+                            "label": None,
+                            "description": None,
+                        }
+                    ],
+                }
+            },
+        },
+    )
+
+    # Per-platform: bugbop
+    _write_json(
+        data_dir / "platforms" / "bugbop.json",
+        {
+            "schema_version": 2,
+            "platform": "bugbop",
+            "synced_at": "2026-12-28",
+            "programs": [
+                {
+                    "id": "bugbop-1a81a23b-23b2-4112-b37e-741ba53d5424",
+                    "platform": "bugbop",
+                    "name": "Demo Bugbop",
+                    "program_url": "https://bugbop.com/programs/1a81a23b-23b2-4112-b37e-741ba53d5424",
+                    "website": "https://demo.example",
+                    "country_code": "GLOBAL",
+                    "country_basis": "domain",
+                    "org_type": "unknown",
+                    "offers_bounties": True,
+                    "reward_min": 0,
+                    "reward_max": 1200,
+                    "reward_currency": "USD",
+                    "safe_harbor": "unknown",
+                    "scope_in_count": 1,
+                    "scope_out_count": 1,
+                    "submission_state": "open",
+                    "managed": False,
+                    "platform_data": {
+                        "native_id": "1a81a23b-23b2-4112-b37e-741ba53d5424",
+                        "access_label": "Public",
+                        "submission_cta": "report_bug",
+                        "bounty_label": "$0 - $1200",
+                        "bounty_status": "cash",
+                        "bounties_paid_label": "6 (avg: $82)",
+                        "bounties_paid_count": 6,
+                        "bounties_paid_avg": 82,
+                        "bounties_paid_currency": "USD",
+                    },
+                }
+            ],
+        },
+    )
+    _write_json(
+        data_dir / "platforms" / "scopes" / "bugbop.json",
+        {
+            "schema_version": 2,
+            "platform": "bugbop",
+            "synced_at": "2026-12-28",
+            "scopes": {
+                "bugbop-1a81a23b-23b2-4112-b37e-741ba53d5424": {
+                    "in_scope": [{"target": "https://demo.example", "type": "web"}],
+                    "out_of_scope": [{"target": "Third-party vendors", "type": "other"}],
+                }
+            },
+        },
+    )
+
+    # Per-platform: whitehub
+    _write_json(
+        data_dir / "platforms" / "whitehub.json",
+        {
+            "schema_version": 2,
+            "platform": "whitehub",
+            "synced_at": "2026-12-28",
+            "programs": [
+                {
+                    "id": "wh-demo",
+                    "platform": "whitehub",
+                    "name": "Demo WhiteHub",
+                    "program_url": "https://whitehub.net/programs/demo",
+                    "website": "https://demo.example",
+                    "country_code": "VN",
+                    "country_basis": "platform",
+                    "org_type": "unknown",
+                    "offers_bounties": True,
+                    "reward_min": 50,
+                    "reward_max": 100,
+                    "reward_currency": "USD",
+                    "safe_harbor": "unknown",
+                    "scope_in_count": 1,
+                    "scope_out_count": 0,
+                    "submission_state": "open",
+                    "managed": True,
+                    "platform_data": {
+                        "slug": "demo",
+                        "company_name": "Demo Corp",
+                        "visibility": "Public",
+                        "status_label": None,
+                        "managed_by_whitehub": True,
+                        "reward_range_label": "Points - 100 USD",
+                        "accepted_reports": 10,
+                        "rewarded_reports": 2,
+                        "listing_position": 1,
+                        "listing_name": "Demo WhiteHub",
+                        "listing_url": "https://whitehub.net/en/programs/demo",
+                        "language": "en",
+                        "logo_url": "https://s.cystack.net/org/demo/logo.png",
+                        "reward_tiers": [
+                            {
+                                "severity": "Critical",
+                                "points": 4,
+                                "reward_min": 50,
+                                "reward_max": 100,
+                                "currency": "USD",
+                            }
+                        ],
+                    },
+                }
+            ],
+        },
+    )
+    _write_json(
+        data_dir / "platforms" / "scopes" / "whitehub.json",
+        {
+            "schema_version": 2,
+            "platform": "whitehub",
+            "synced_at": "2026-12-28",
+            "scopes": {
+                "wh-demo": {
+                    "in_scope": [
+                        {
+                            "target": "https://demo.example",
+                            "type": "web",
+                            "name": "Web App",
+                            "type_label": "Website",
+                        }
+                    ],
+                    "out_of_scope": [],
+                }
+            },
+        },
+    )
+
+    # Per-platform: redstorm
+    _write_json(
+        data_dir / "platforms" / "redstorm.json",
+        {
+            "schema_version": 2,
+            "platform": "redstorm",
+            "synced_at": "2026-12-28",
+            "programs": [
+                {
+                    "id": "rs-rswebapppltf",
+                    "platform": "redstorm",
+                    "name": "Bug Bounty RedStorm Web Application",
+                    "program_url": "https://www.redstorm.io/program/rswebapppltf",
+                    "website": "https://www.redstorm.io",
+                    "country_code": "ID",
+                    "country_basis": "platform",
+                    "org_type": "unknown",
+                    "offers_bounties": True,
+                    "reward_min": 0,
+                    "reward_max": 2000000,
+                    "reward_currency": "IDR",
+                    "safe_harbor": "unknown",
+                    "scope_in_count": 1,
+                    "scope_out_count": 0,
+                    "submission_state": "open",
+                    "managed": True,
+                    "platform_data": {
+                        "slug": "rswebapppltf",
+                        "company_name": "RedStorm Information Security",
+                        "managed_by": "Managed by RedStorm",
+                        "logo_url": "https://www.redstorm.io/customer/program/rswebapppltf/logo/v2",
+                        "reward_range_label": "Rp0 - Rp2.000.000",
+                        "reward_tiers": [
+                            {
+                                "severity": "P1",
+                                "label": "Critical",
+                                "points": 100,
+                                "reward_amount": 2000000,
+                                "currency": "IDR",
+                                "raw_reward": "IDR 2,000,000 (+Points +T-Shirt)",
+                            }
+                        ],
+                    },
+                }
+            ],
+        },
+    )
+    _write_json(
+        data_dir / "platforms" / "scopes" / "redstorm.json",
+        {
+            "schema_version": 2,
+            "platform": "redstorm",
+            "synced_at": "2026-12-28",
+            "scopes": {
+                "rs-rswebapppltf": {
+                    "in_scope": [{"target": "https://www.redstorm.io", "type": "web"}],
+                    "out_of_scope": [],
+                }
+            },
+        },
+    )
+
+    # Per-platform: secuna (1 without detail scope list + 1 with scope domains)
+    _write_json(
+        data_dir / "platforms" / "secuna.json",
+        {
+            "schema_version": 2,
+            "platform": "secuna",
+            "synced_at": "2026-12-28",
+            "programs": [
+                {
+                    "id": "sec-2e0268bb",
+                    "platform": "secuna",
+                    "name": "Demo Secuna",
+                    "program_url": "https://platform.secuna.io/programs/2e0268bb-33c6-4fca-968c-06eec165e372",
+                    "website": None,
+                    "country_code": "GLOBAL",
+                    "country_basis": "domain",
+                    "org_type": "unknown",
+                    "offers_bounties": True,
+                    "reward_min": 10,
+                    "reward_max": 5000,
+                    "reward_currency": "USD",
+                    "safe_harbor": "unknown",
+                    "scope_in_count": None,
+                    "scope_out_count": None,
+                    "submission_state": "open",
+                    "managed": False,
+                    "platform_data": {
+                        "native_id": "2e0268bb-33c6-4fca-968c-06eec165e372",
+                        "status": "Active",
+                        "program_type_badge": "Secuna Hunt",
+                        "visibility": "Public Program",
+                        "protected": False,
+                        "access_label": "Open to All",
+                        "launched_at": "2025-08-14",
+                        "launched_at_raw": "Aug 14, 2025 12:00 AM",
+                        "last_updated_at": None,
+                        "bounty_range_label": "$10 - $5000",
+                        "asset_types": ["Android", "iOS", "Custom Web App"],
+                        "total_reports_resolved": 4,
+                        "hunters_joined": 334,
+                        "hunters_participating": 29,
+                        "reward_tiers": [
+                            {
+                                "severity": "Critical",
+                                "cvss_range": "9.0 - 10.0",
+                                "reward_amount": 5000,
+                                "currency": "USD",
+                            }
+                        ],
+                    },
+                },
+                {
+                    "id": "sec-11111111",
+                    "platform": "secuna",
+                    "name": "Demo Secuna Scoped",
+                    "program_url": "https://platform.secuna.io/programs/11111111-1111-4111-8111-111111111111",
+                    "website": "https://app.example.com",
+                    "country_code": "GLOBAL",
+                    "country_basis": "domain",
+                    "org_type": "unknown",
+                    "offers_bounties": False,
+                    "reward_min": None,
+                    "reward_max": None,
+                    "reward_currency": None,
+                    "safe_harbor": "unknown",
+                    "scope_in_count": 1,
+                    "scope_out_count": 1,
+                    "submission_state": "invite_only",
+                    "managed": False,
+                    "platform_data": {
+                        "native_id": "11111111-1111-4111-8111-111111111111",
+                        "status": "Active",
+                        "program_type_badge": "Secuna Response",
+                        "visibility": "Protected Program",
+                        "protected": True,
+                        "access_label": "Eligibility Rules Apply",
+                        "launched_at": "2024-09-27",
+                        "launched_at_raw": "Sep 27, 2024 8:16 AM",
+                        "last_updated_at": "2026-01-15",
+                        "bounty_range_label": None,
+                        "asset_types": ["CMS"],
+                        "total_reports_resolved": 0,
+                        "hunters_joined": 5,
+                        "hunters_participating": 1,
+                        "reward_tiers": [],
+                    },
+                },
+            ],
+        },
+    )
+    _write_json(
+        data_dir / "platforms" / "scopes" / "secuna.json",
+        {
+            "schema_version": 2,
+            "platform": "secuna",
+            "synced_at": "2026-12-28",
+            "scopes": {
+                "sec-11111111": {
+                    "in_scope": [{"target": "app.example.com", "type": "domain"}],
+                    "out_of_scope": [{"target": "legacy.example.com", "type": "domain"}],
+                }
+            },
+        },
+    )
+
 
 class TestValidatePlatforms(unittest.TestCase):
     def test_valid_mixed_compact_and_per_platform_with_sidecars(self) -> None:
@@ -1000,9 +1373,46 @@ class TestValidatePlatforms(unittest.TestCase):
             root = pathlib.Path(tmp)
             data_dir = root / "data"
             _build_valid_fixture_tree(data_dir)
+            # Replace one platform with compact format to verify transition acceptance.
+            (data_dir / "platforms" / "scopes" / "bugbop.json").unlink()
+            _write_json(
+                data_dir / "platforms" / "bugbop.json",
+                {
+                    "platform": "bugbop",
+                    "synced_at": "2026-12-28",
+                    "programs": [
+                        {
+                            "id": "bugbop-demo",
+                            "platform": "bugbop",
+                            "name": "Demo",
+                            "program_url": "https://bugbop.com/programs/demo",
+                            "website": None,
+                            "country_code": "GLOBAL",
+                            "country_basis": "domain",
+                            "org_type": "unknown",
+                            "offers_bounties": True,
+                            "reward_min": None,
+                            "reward_max": 10000,
+                            "reward_currency": "USD",
+                            "safe_harbor": "unknown",
+                            "scope_in_count": 1,
+                            "scope_out_count": None,
+                            "submission_state": "open",
+                            "managed": True,
+                        }
+                    ],
+                },
+            )
             self.assertEqual([], vp.validate_platforms(data_dir))
             scopes = dataset.load_platform_scopes(root, "intigriti")
             self.assertIn("ig-acme-app", scopes)
+
+    def test_all_platforms_valid_with_per_platform_schemas(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            data_dir = root / "data"
+            _build_valid_fixture_tree(data_dir)
+            self.assertEqual([], vp.validate_platforms(data_dir))
 
     def test_missing_sidecar_file_rejected(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -1060,6 +1470,34 @@ class TestValidatePlatforms(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             data_dir = pathlib.Path(tmp) / "data"
             _build_valid_fixture_tree(data_dir)
+            _write_json(
+                data_dir / "platforms" / "bugbop.json",
+                {
+                    "platform": "bugbop",
+                    "synced_at": "2026-12-28",
+                    "programs": [
+                        {
+                            "id": "bugbop-demo",
+                            "platform": "bugbop",
+                            "name": "Demo",
+                            "program_url": "https://bugbop.com/programs/demo",
+                            "website": None,
+                            "country_code": "GLOBAL",
+                            "country_basis": "domain",
+                            "org_type": "unknown",
+                            "offers_bounties": True,
+                            "reward_min": None,
+                            "reward_max": 10000,
+                            "reward_currency": "USD",
+                            "safe_harbor": "unknown",
+                            "scope_in_count": 1,
+                            "scope_out_count": None,
+                            "submission_state": "open",
+                            "managed": True,
+                        }
+                    ],
+                },
+            )
             _write_json(
                 data_dir / "platforms" / "scopes" / "bugbop.json",
                 {
@@ -1148,6 +1586,14 @@ class TestValidatePlatforms(unittest.TestCase):
             {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["bugbase"],
             set(sdefs["asset_bugbase"]["properties"].keys()),
         )
+        self.assertEqual(
+            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["gobugfree"],
+            set(sdefs["asset_gobugfree"]["properties"].keys()),
+        )
+        self.assertEqual(
+            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["whitehub"],
+            set(sdefs["asset_whitehub"]["properties"].keys()),
+        )
 
         # Verify key regex patterns stay aligned with validate_platforms.py
         intigriti_schema = json.loads((schema_dir / "intigriti.schema.json").read_text(encoding="utf-8"))
@@ -1191,6 +1637,13 @@ class TestValidatePlatforms(unittest.TestCase):
         bbch_pdata = bugbountych_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]
         for k in ("start_date_time", "end_date_time"):
             self.assertEqual(vp.ISO_UTC_RE.pattern, bbch_pdata[k]["pattern"].replace("[0-9]", "\\d"), k)
+
+        secuna_schema = json.loads((schema_dir / "secuna.schema.json").read_text(encoding="utf-8"))
+        sec_pdata = secuna_schema["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]
+        for k in ("launched_at", "last_updated_at"):
+            self.assertEqual(vp.DATE_RE.pattern, sec_pdata[k]["pattern"].replace("[0-9]", "\\d"), k)
+
+        self.assertEqual(vp.PLATFORMS, vp.PER_PLATFORM_PLATFORMS)
 
     def test_batch1_invalid_payloads_rejected(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -1279,6 +1732,64 @@ class TestValidatePlatforms(unittest.TestCase):
             _write_json(bbch_path, bbch_doc)
             errs = vp.validate_platforms(data_dir)
             self.assertTrue(any("platform_data.state" in e for e in errs), errs)
+
+    def test_final_batch_invalid_payloads_rejected(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = pathlib.Path(tmp) / "data"
+            _build_valid_fixture_tree(data_dir)
+
+            # GoBugfree: unexpected asset extra key rejected
+            gbf_scopes_path = data_dir / "platforms" / "scopes" / "gobugfree.json"
+            gbf_scopes = json.loads(gbf_scopes_path.read_text(encoding="utf-8"))
+            gbf_scopes["scopes"]["gbf-acme-main"]["in_scope"][0]["criticality"] = "high"
+            _write_json(gbf_scopes_path, gbf_scopes)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("unexpected asset keys criticality" in e for e in errs), errs)
+
+            # Bugbop: negative bounties_paid_count rejected
+            _build_valid_fixture_tree(data_dir)
+            bb_path = data_dir / "platforms" / "bugbop.json"
+            bb_doc = json.loads(bb_path.read_text(encoding="utf-8"))
+            bb_doc["programs"][0]["platform_data"]["bounties_paid_count"] = -1
+            _write_json(bb_path, bb_doc)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("bounties_paid_count" in e for e in errs), errs)
+
+            # WhiteHub: invalid listing_position (0) rejected
+            _build_valid_fixture_tree(data_dir)
+            wh_path = data_dir / "platforms" / "whitehub.json"
+            wh_doc = json.loads(wh_path.read_text(encoding="utf-8"))
+            wh_doc["programs"][0]["platform_data"]["listing_position"] = 0
+            _write_json(wh_path, wh_doc)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("listing_position" in e for e in errs), errs)
+
+            # RedStorm: unexpected key inside reward_tiers row rejected
+            _build_valid_fixture_tree(data_dir)
+            rs_path = data_dir / "platforms" / "redstorm.json"
+            rs_doc = json.loads(rs_path.read_text(encoding="utf-8"))
+            rs_doc["programs"][0]["platform_data"]["reward_tiers"][0]["extra"] = "bad"
+            _write_json(rs_path, rs_doc)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("unexpected keys extra" in e for e in errs), errs)
+
+            # Secuna: invalid launched_at format rejected
+            _build_valid_fixture_tree(data_dir)
+            sec_path = data_dir / "platforms" / "secuna.json"
+            sec_doc = json.loads(sec_path.read_text(encoding="utf-8"))
+            sec_doc["programs"][0]["platform_data"]["launched_at"] = "Aug 14, 2025"
+            _write_json(sec_path, sec_doc)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("launched_at" in e for e in errs), errs)
+
+            # Secuna: null-count program present in sidecar rejected
+            _build_valid_fixture_tree(data_dir)
+            sec_scopes_path = data_dir / "platforms" / "scopes" / "secuna.json"
+            sec_scopes = json.loads(sec_scopes_path.read_text(encoding="utf-8"))
+            sec_scopes["scopes"]["sec-2e0268bb"] = {"in_scope": [], "out_of_scope": []}
+            _write_json(sec_scopes_path, sec_scopes)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("sec-2e0268bb" in e and "null scope counts" in e for e in errs), errs)
 
 
 if __name__ == "__main__":

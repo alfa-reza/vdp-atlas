@@ -41,6 +41,11 @@ PER_PLATFORM_PLATFORMS = {
     "issuehunt",
     "bugbase",
     "bugbountych",
+    "gobugfree",
+    "bugbop",
+    "whitehub",
+    "redstorm",
+    "secuna",
 }
 SAFE_HARBOR = {"stated", "partial", "unknown"}
 COUNTRY_BASIS = {"domain", "platform"}
@@ -128,6 +133,38 @@ PLATFORM_DATA_REQUIRED: dict[str, set[str]] = {
         "native_id", "organization_name", "state", "type",
         "start_date_time", "end_date_time", "scopes_count",
     },
+    "gobugfree": {
+        "engagement_path", "company_slug", "program_slug",
+        "company_name", "status", "program_type", "visibility",
+        "verification_level", "verification_label",
+        "assets_in_scope_stat", "max_bounty_label",
+        "bounty_currency", "bounty_table", "scope_groups",
+    },
+    "bugbop": {
+        "native_id", "access_label", "submission_cta",
+        "bounty_label", "bounty_status",
+        "bounties_paid_label", "bounties_paid_count",
+        "bounties_paid_avg", "bounties_paid_currency",
+    },
+    "whitehub": {
+        "slug", "company_name", "visibility", "status_label",
+        "managed_by_whitehub", "reward_range_label",
+        "accepted_reports", "rewarded_reports",
+        "listing_position", "listing_name", "listing_url",
+        "language", "logo_url", "reward_tiers",
+    },
+    "redstorm": {
+        "slug", "company_name", "managed_by", "logo_url",
+        "reward_range_label", "reward_tiers",
+    },
+    "secuna": {
+        "native_id", "status", "program_type_badge",
+        "visibility", "protected", "access_label",
+        "launched_at", "launched_at_raw", "last_updated_at",
+        "bounty_range_label", "asset_types",
+        "total_reports_resolved", "hunters_joined",
+        "hunters_participating", "reward_tiers",
+    },
 }
 
 SCOPE_ASSET_EXTRA_FIELDS: dict[str, set[str]] = {
@@ -139,6 +176,8 @@ SCOPE_ASSET_EXTRA_FIELDS: dict[str, set[str]] = {
     "standoff365": {"severity"},
     "issuehunt": {"scope_group_id"},
     "bugbase": {"scope_group_id"},
+    "gobugfree": {"label", "description"},
+    "whitehub": {"name", "type_label"},
 }
 
 URL_RE = re.compile(r"^https?://[^\s]+$")
@@ -714,6 +753,180 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
         if not _is_nullable_int(pdata.get("scopes_count"), min_value=0):
             errors.append(f"{where}.platform_data.scopes_count: must be non-negative integer or null")
 
+    elif platform == "gobugfree":
+        for k in ("engagement_path", "company_slug", "program_slug"):
+            if not _is_nonempty_str(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be non-empty string")
+        for k in (
+            "company_name", "status", "program_type", "visibility",
+            "verification_level", "verification_label",
+            "max_bounty_label", "bounty_currency",
+        ):
+            if not _is_nullable_str(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be string or null")
+        if not _is_nullable_int(pdata.get("assets_in_scope_stat"), min_value=0):
+            errors.append(f"{where}.platform_data.assets_in_scope_stat: must be non-negative integer or null")
+        btable = pdata.get("bounty_table")
+        if not isinstance(btable, list):
+            errors.append(f"{where}.platform_data.bounty_table: must be a list")
+        else:
+            bt_keys = {
+                "severity", "cvss_range", "reward_min",
+                "reward_max", "reward_currency", "reward_label",
+            }
+            for j, row in enumerate(btable):
+                rwhere = f"{where}.platform_data.bounty_table[{j}]"
+                if not isinstance(row, dict):
+                    errors.append(f"{rwhere}: must be an object")
+                    continue
+                _check_exact_keys(row, bt_keys, rwhere, errors)
+                if not _is_nonempty_str(row.get("severity")):
+                    errors.append(f"{rwhere}.severity: must be non-empty string")
+                for rk in ("cvss_range", "reward_currency", "reward_label"):
+                    if not _is_nullable_str(row.get(rk)):
+                        errors.append(f"{rwhere}.{rk}: must be string or null")
+                for rk in ("reward_min", "reward_max"):
+                    if not _is_nullable_num(row.get(rk)):
+                        errors.append(f"{rwhere}.{rk}: must be number or null")
+        sgroups = pdata.get("scope_groups")
+        if not isinstance(sgroups, list):
+            errors.append(f"{where}.platform_data.scope_groups: must be a list")
+        else:
+            sg_keys = {"name", "is_in_scope", "asset_count"}
+            for j, sg in enumerate(sgroups):
+                sgwhere = f"{where}.platform_data.scope_groups[{j}]"
+                if not isinstance(sg, dict):
+                    errors.append(f"{sgwhere}: must be an object")
+                    continue
+                _check_exact_keys(sg, sg_keys, sgwhere, errors)
+                if not _is_nonempty_str(sg.get("name")):
+                    errors.append(f"{sgwhere}.name: must be non-empty string")
+                if not _is_nullable_bool(sg.get("is_in_scope")):
+                    errors.append(f"{sgwhere}.is_in_scope: must be boolean or null")
+                ac = sg.get("asset_count")
+                if type(ac) is not int or ac < 0:
+                    errors.append(f"{sgwhere}.asset_count: must be non-negative integer")
+
+    elif platform == "bugbop":
+        if not _is_nonempty_str(pdata.get("native_id")):
+            errors.append(f"{where}.platform_data.native_id: must be non-empty string")
+        for k in (
+            "access_label", "submission_cta", "bounty_label",
+            "bounty_status", "bounties_paid_label", "bounties_paid_currency",
+        ):
+            if not _is_nullable_str(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be string or null")
+        if not _is_nullable_int(pdata.get("bounties_paid_count"), min_value=0):
+            errors.append(f"{where}.platform_data.bounties_paid_count: must be non-negative integer or null")
+        avg = pdata.get("bounties_paid_avg")
+        if avg is not None and (not _is_num(avg) or avg < 0):
+            errors.append(f"{where}.platform_data.bounties_paid_avg: must be non-negative number or null")
+
+    elif platform == "whitehub":
+        if not _is_nonempty_str(pdata.get("slug")):
+            errors.append(f"{where}.platform_data.slug: must be non-empty string")
+        for k in (
+            "company_name", "visibility", "status_label",
+            "reward_range_label", "listing_name", "language",
+        ):
+            if not _is_nullable_str(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be string or null")
+        if not _is_nullable_bool(pdata.get("managed_by_whitehub")):
+            errors.append(f"{where}.platform_data.managed_by_whitehub: must be boolean or null")
+        for k in ("accepted_reports", "rewarded_reports"):
+            if not _is_nullable_int(pdata.get(k), min_value=0):
+                errors.append(f"{where}.platform_data.{k}: must be non-negative integer or null")
+        if not _is_nullable_int(pdata.get("listing_position"), min_value=1):
+            errors.append(f"{where}.platform_data.listing_position: must be integer >= 1 or null")
+        for k in ("listing_url", "logo_url"):
+            if not _is_nullable_url(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be URL string or null")
+        rtiers = pdata.get("reward_tiers")
+        if not isinstance(rtiers, list):
+            errors.append(f"{where}.platform_data.reward_tiers: must be a list")
+        else:
+            rt_keys = {"severity", "points", "reward_min", "reward_max", "currency"}
+            for j, row in enumerate(rtiers):
+                rwhere = f"{where}.platform_data.reward_tiers[{j}]"
+                if not isinstance(row, dict):
+                    errors.append(f"{rwhere}: must be an object")
+                    continue
+                _check_exact_keys(row, rt_keys, rwhere, errors)
+                if not _is_nonempty_str(row.get("severity")):
+                    errors.append(f"{rwhere}.severity: must be non-empty string")
+                for rk in ("points", "reward_min", "reward_max"):
+                    if not _is_nullable_num(row.get(rk)):
+                        errors.append(f"{rwhere}.{rk}: must be number or null")
+                if not _is_nullable_str(row.get("currency")):
+                    errors.append(f"{rwhere}.currency: must be string or null")
+
+    elif platform == "redstorm":
+        if not _is_nonempty_str(pdata.get("slug")):
+            errors.append(f"{where}.platform_data.slug: must be non-empty string")
+        for k in ("company_name", "managed_by", "reward_range_label"):
+            if not _is_nullable_str(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be string or null")
+        if not _is_nullable_url(pdata.get("logo_url")):
+            errors.append(f"{where}.platform_data.logo_url: must be URL string or null")
+        rtiers = pdata.get("reward_tiers")
+        if not isinstance(rtiers, list):
+            errors.append(f"{where}.platform_data.reward_tiers: must be a list")
+        else:
+            rt_keys = {"severity", "label", "points", "reward_amount", "currency", "raw_reward"}
+            for j, row in enumerate(rtiers):
+                rwhere = f"{where}.platform_data.reward_tiers[{j}]"
+                if not isinstance(row, dict):
+                    errors.append(f"{rwhere}: must be an object")
+                    continue
+                _check_exact_keys(row, rt_keys, rwhere, errors)
+                if not _is_nonempty_str(row.get("severity")):
+                    errors.append(f"{rwhere}.severity: must be non-empty string")
+                for rk in ("label", "currency", "raw_reward"):
+                    if not _is_nullable_str(row.get(rk)):
+                        errors.append(f"{rwhere}.{rk}: must be string or null")
+                if not _is_nullable_int(row.get("points"), min_value=0):
+                    errors.append(f"{rwhere}.points: must be non-negative integer or null")
+                if not _is_nullable_num(row.get("reward_amount")):
+                    errors.append(f"{rwhere}.reward_amount: must be number or null")
+
+    elif platform == "secuna":
+        if not _is_nonempty_str(pdata.get("native_id")):
+            errors.append(f"{where}.platform_data.native_id: must be non-empty string")
+        for k in (
+            "status", "program_type_badge", "visibility",
+            "access_label", "launched_at_raw", "bounty_range_label",
+        ):
+            if not _is_nullable_str(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be string or null")
+        if not isinstance(pdata.get("protected"), bool):
+            errors.append(f"{where}.platform_data.protected: must be boolean")
+        for k in ("launched_at", "last_updated_at"):
+            if not _is_nullable_date(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be YYYY-MM-DD or null")
+        if not _is_str_list(pdata.get("asset_types")):
+            errors.append(f"{where}.platform_data.asset_types: must be a list of strings")
+        for k in ("total_reports_resolved", "hunters_joined", "hunters_participating"):
+            if not _is_nullable_int(pdata.get(k), min_value=0):
+                errors.append(f"{where}.platform_data.{k}: must be non-negative integer or null")
+        rtiers = pdata.get("reward_tiers")
+        if not isinstance(rtiers, list):
+            errors.append(f"{where}.platform_data.reward_tiers: must be a list")
+        else:
+            rt_keys = {"severity", "cvss_range", "reward_amount", "currency"}
+            for j, row in enumerate(rtiers):
+                rwhere = f"{where}.platform_data.reward_tiers[{j}]"
+                if not isinstance(row, dict):
+                    errors.append(f"{rwhere}: must be an object")
+                    continue
+                _check_exact_keys(row, rt_keys, rwhere, errors)
+                if not _is_nonempty_str(row.get("severity")):
+                    errors.append(f"{rwhere}.severity: must be non-empty string")
+                for rk in ("cvss_range", "currency"):
+                    if not _is_nullable_str(row.get(rk)):
+                        errors.append(f"{rwhere}.{rk}: must be string or null")
+                if not _is_nullable_num(row.get("reward_amount")):
+                    errors.append(f"{rwhere}.reward_amount: must be number or null")
+
 
 def _validate_scope_asset(platform: str, asset: object, where: str, errors: list[str]) -> None:
     if not isinstance(asset, dict):
@@ -752,6 +965,14 @@ def _validate_scope_asset(platform: str, asset: object, where: str, errors: list
     if platform == "bugbase" and "scope_group_id" in asset:
         if not _is_nullable_str(asset.get("scope_group_id")):
             errors.append(f"{where}: scope_group_id must be string or null")
+    if platform == "gobugfree":
+        for k in ("label", "description"):
+            if k in asset and not _is_nullable_str(asset.get(k)):
+                errors.append(f"{where}: {k} must be string or null")
+    if platform == "whitehub":
+        for k in ("name", "type_label"):
+            if k in asset and not _is_nullable_str(asset.get(k)):
+                errors.append(f"{where}: {k} must be string or null")
 
 
 def _validate_scope_sidecars(

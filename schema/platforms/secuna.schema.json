@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/secuna.schema.json",
+  "title": "VDP Atlas Secuna Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/secuna.json. Scope assets live in data/platforms/scopes/secuna.json when detail pages render structured domain lists; programs without retrievable scope lists have null scope counts and are omitted from the sidecar.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "secuna"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "secuna"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "native_id", "status", "program_type_badge",
+              "visibility", "protected", "access_label",
+              "launched_at", "launched_at_raw", "last_updated_at",
+              "bounty_range_label", "asset_types",
+              "total_reports_resolved", "hunters_joined",
+              "hunters_participating", "reward_tiers"
+            ],
+            "properties": {
+              "native_id": {"type": "string", "minLength": 1},
+              "status": {"type": ["string", "null"]},
+              "program_type_badge": {"type": ["string", "null"]},
+              "visibility": {"type": ["string", "null"]},
+              "protected": {"type": "boolean"},
+              "access_label": {"type": ["string", "null"]},
+              "launched_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "launched_at_raw": {"type": ["string", "null"]},
+              "last_updated_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "bounty_range_label": {"type": ["string", "null"]},
+              "asset_types": {"type": "array", "items": {"type": "string"}},
+              "total_reports_resolved": {"type": ["integer", "null"], "minimum": 0},
+              "hunters_joined": {"type": ["integer", "null"], "minimum": 0},
+              "hunters_participating": {"type": ["integer", "null"], "minimum": 0},
+              "reward_tiers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["severity", "cvss_range", "reward_amount", "currency"],
+                  "properties": {
+                    "severity": {"type": "string", "minLength": 1},
+                    "cvss_range": {"type": ["string", "null"]},
+                    "reward_amount": {"type": ["number", "null"]},
+                    "currency": {"type": ["string", "null"]}
+                  }
+                }
+              }
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}
