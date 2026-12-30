@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="VDP Atlas">
+<title>VDP Atlas</title>
+<defs>
+<mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><g fill="#000" stroke="#000" stroke-width="22"><path d="M256 16L276 70H236Z"/><path d="M496 256L442 276V236Z"/><path d="M256 496L236 442H276Z"/><path d="M16 256L70 236V276Z"/></g></mask>
+<mask id="out" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><ellipse cx="256" cy="256" rx="102" ry="156" fill="#000"/></mask>
+</defs>
+<circle cx="256" cy="256" r="192.5" fill="none" stroke="#62748E" stroke-width="13" mask="url(#gap)"/>
+<g fill="#62748E"><path d="M256 16L276 70H236Z"/><path d="M496 256L442 276V236Z"/><path d="M256 496L236 442H276Z"/><path d="M16 256L70 236V276Z"/></g>
+<g fill="none" stroke="#193CB8" stroke-width="16">
+<circle cx="256" cy="256" r="156"/>
+<ellipse cx="256" cy="256" rx="102" ry="156"/>
+<path d="M256 100V256M100 256H412M132 161Q256 215 380 161"/>
+<path d="M132 351Q256 297 380 351" mask="url(#out)"/>
+</g>
+<path fill="#009689" d="M256 276C272 287 291 294 312 295V317C312 349 290 372 256 390C222 372 200 349 200 317V295C221 294 240 287 256 276Z"/>
+</svg>
