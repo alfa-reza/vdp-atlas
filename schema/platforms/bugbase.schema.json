@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/bugbase.schema.json",
   "title": "VDP Atlas BugBase Programs (per-platform schema)",
-  "description": "Per-platform schema for data/platforms/bugbase.json. Scope assets (including scope_group_id) live in data/platforms/scopes/bugbase.json.",
+  "description": "Per-platform schema for data/platforms/bugbase.json. Scope assets (including scope_group_id and structured asset metadata) live in data/platforms/scopes/bugbase.json.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "platform", "synced_at", "programs"],
@@ -25,7 +25,9 @@
               "is_accepting_bugs", "is_accepting_drafts", "is_blacklisted",
               "non_target", "campaign_active", "labels", "created_at",
               "public_currency", "min_bounty", "max_bounty", "avg_bounty",
-              "bounty_vals", "additional_data", "scope_groups"
+              "bounty_vals", "additional_data", "scope_groups",
+              "require_whitelist", "active_campaigns", "vault_enabled",
+              "vpn_enabled", "logo_url"
             ],
             "properties": {
               "native_id": {"type": "string", "minLength": 1},
@@ -56,6 +58,11 @@
                   "items": {"type": "string"}
                 }
               },
+              "require_whitelist": {"type": "array", "items": {"type": "string"}},
+              "active_campaigns": {"type": "array", "items": {"type": "string"}},
+              "vault_enabled": {"type": "array", "items": {"type": "string"}},
+              "vpn_enabled": {"type": "array", "items": {"type": "string"}},
+              "logo_url": {"$ref": "core.schema.json#/$defs/nullable_url"},
               "scope_groups": {
                 "type": "array",
                 "items": {

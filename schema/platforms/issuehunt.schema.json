@@ -24,6 +24,7 @@
               "organization_bounty_approved", "program_type", "visibility",
               "activated", "frozen", "first_activated_at", "cvss_version",
               "reply_speed", "new_reports_count", "credit_system",
+              "organization_icon", "languages", "test_forms",
               "rewards", "scope_groups"
             ],
             "properties": {
@@ -44,6 +45,20 @@
               "reply_speed": {"type": ["integer", "null"], "minimum": 0},
               "new_reports_count": {"type": ["integer", "null"], "minimum": 0},
               "credit_system": {"type": ["string", "null"]},
+              "organization_icon": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "languages": {"type": "array", "items": {"type": "string"}},
+              "test_forms": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["id", "title"],
+                  "properties": {
+                    "id": {"type": ["string", "null"]},
+                    "title": {"type": ["string", "null"]}
+                  }
+                }
+              },
               "rewards": {
                 "oneOf": [
                   {"type": "null"},
@@ -86,11 +101,12 @@
                 "items": {
                   "type": "object",
                   "additionalProperties": false,
-                  "required": ["id", "types", "identifier", "scopes"],
+                  "required": ["id", "types", "identifier", "description", "scopes"],
                   "properties": {
                     "id": {"type": ["string", "null"]},
                     "types": {"type": "array", "items": {"type": "string"}},
                     "identifier": {"type": ["string", "null"]},
+                    "description": {"type": ["string", "null"]},
                     "scopes": {
                       "type": "array",
                       "items": {

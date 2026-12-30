@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/standoff365.schema.json",
   "title": "VDP Atlas Standoff 365 Programs (per-platform schema)",
-  "description": "Per-platform schema for data/platforms/standoff365.json. Scope assets (including severity) live in data/platforms/scopes/standoff365.json.",
+  "description": "Per-platform schema for data/platforms/standoff365.json. Scope assets (including severity, id, and app_type_id) live in data/platforms/scopes/standoff365.json.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "platform", "synced_at", "programs"],
@@ -24,7 +24,14 @@
               "with_confirmation", "needs_confirmation", "only_max_payment",
               "reward_tiers", "vendor", "allowed_countries", "age_restriction",
               "kyc_required", "standoff_triage", "triage_type", "published_at",
-              "finished_at", "archived_at", "rating", "statistics"
+              "finished_at", "archived_at", "rating", "statistics",
+              "first_response_target_seconds", "decision_target_seconds",
+              "payout_target_seconds", "reports_forbidden", "has_triagers",
+              "finished", "with_contract", "can_share_rewards",
+              "duplicate_rules", "enable_vpn", "triage_enabled",
+              "needs_kyc", "personal_entrepreneurs_allowed",
+              "is_external_partner_program", "created_at", "updated_at",
+              "contract_type", "participation_format", "participants_count"
             ],
             "properties": {
               "slug": {"type": "string", "minLength": 1},
@@ -58,14 +65,29 @@
                   {
                     "type": "object",
                     "additionalProperties": false,
-                    "required": ["id", "name", "short_name", "status", "partner_name", "partner_id"],
+                    "required": [
+                      "id", "name", "short_name", "status", "partner_name",
+                      "partner_id", "created", "last_modified", "published_at"
+                    ],
                     "properties": {
                       "id": {"type": ["integer", "null"]},
                       "name": {"type": ["string", "null"]},
                       "short_name": {"type": ["string", "null"]},
                       "status": {"type": ["string", "null"]},
                       "partner_name": {"type": ["string", "null"]},
-                      "partner_id": {"type": ["integer", "null"]}
+                      "partner_id": {"type": ["integer", "null"]},
+                      "created": {
+                        "type": ["string", "null"],
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                      },
+                      "last_modified": {
+                        "type": ["string", "null"],
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                      },
+                      "published_at": {
+                        "type": ["string", "null"],
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                      }
                     }
                   }
                 ]
@@ -101,6 +123,31 @@
                   }
                 ]
               },
+              "first_response_target_seconds": {"type": ["integer", "null"], "minimum": 0},
+              "decision_target_seconds": {"type": ["integer", "null"], "minimum": 0},
+              "payout_target_seconds": {"type": ["integer", "null"], "minimum": 0},
+              "reports_forbidden": {"type": ["boolean", "null"]},
+              "has_triagers": {"type": ["boolean", "null"]},
+              "finished": {"type": ["boolean", "null"]},
+              "with_contract": {"type": ["boolean", "null"]},
+              "can_share_rewards": {"type": ["boolean", "null"]},
+              "duplicate_rules": {"type": ["boolean", "null"]},
+              "enable_vpn": {"type": ["boolean", "null"]},
+              "triage_enabled": {"type": ["boolean", "null"]},
+              "needs_kyc": {"type": ["boolean", "null"]},
+              "personal_entrepreneurs_allowed": {"type": ["boolean", "null"]},
+              "is_external_partner_program": {"type": ["boolean", "null"]},
+              "created_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "updated_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "contract_type": {"type": ["string", "null"]},
+              "participation_format": {"type": ["string", "null"]},
+              "participants_count": {"type": ["integer", "null"], "minimum": 0},
               "statistics": {
                 "oneOf": [
                   {"type": "null"},

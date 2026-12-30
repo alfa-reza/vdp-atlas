@@ -361,6 +361,27 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                         "immunefi_standard": True,
                         "responsible_publication_category": "category_3",
                         "ten_percent_economic_rule": True,
+                        "eligibility_criteria": ["kyc_verified"],
+                        "poc_per_type_and_severity": ["smart_contract:critical"],
+                        "primary_payment_wallet": "EVM",
+                        "logo_url": "https://cdn.example/demo.png",
+                        "audits": [
+                            {
+                                "id": "audit-1",
+                                "url": "https://auditor.example/report",
+                                "auditor": "Demo Auditor",
+                                "date": "2026-01-15T00:00:00Z",
+                            }
+                        ],
+                        "known_issues": [
+                            {
+                                "id": 7,
+                                "link": "https://demo.example/known/7",
+                                "description": "Known rounding issue",
+                                "last_updated_at": "2026-12-01T00:00:00Z",
+                                "related_impact_in_scope": "smart_contract",
+                            }
+                        ],
                         "rewards": [
                             {
                                 "severity": "critical",
@@ -395,6 +416,10 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                             "target": "https://etherscan.io/address/0xabc",
                             "type": "smart_contract",
                             "is_primacy_of_impact": True,
+                            "id": "asset-1",
+                            "added_at": "2024-01-01T00:00:00Z",
+                            "revision": 3,
+                            "description": "Core vault contract",
                         }
                     ],
                     "out_of_scope": [],
@@ -433,7 +458,30 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                         "slug": "demo",
                         "company_slug": "demo-co",
                         "company_name": "Demo Co",
+                        "company_twitter_link": "https://twitter.com/demo",
+                        "company_telegram_link": None,
+                        "company_discord_link": "https://discord.gg/demo",
+                        "company_linkedin_link": None,
+                        "company_contact_us_link": "https://demo.example/contact",
+                        "company_bounty_programs_count": 2,
+                        "company_vdp_programs_count": 1,
+                        "company_submissions": 40,
+                        "company_tvl": 1000000.5,
+                        "company_max_bounty": 10000,
+                        "company_kyc": True,
+                        "company_created_at": "2020-05-01",
+                        "company_last_program_published_at": "2026-01-01",
                         "program_type": None,
+                        "state": "active",
+                        "status_name": "Active",
+                        "audit_program": False,
+                        "deposit": True,
+                        "new_program": False,
+                        "program_of_the_week": True,
+                        "hai_reward": 25.5,
+                        "hacker_ranks_count": 12,
+                        "logo_url": "https://cdn.example/hp-demo.png",
+                        "focus_area": "DeFi",
                         "private": False,
                         "managed_by_company_name": "HackenProof",
                         "kyc_required": False,
@@ -489,8 +537,26 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
             "synced_at": "2026-12-28",
             "scopes": {
                 "hp-demo": {
-                    "in_scope": [{"target": "https://app.demo.example", "type": "Web", "criticality": "Critical"}],
-                    "out_of_scope": [{"target": "https://docs.demo.example", "type": "Web", "criticality": "None"}],
+                    "in_scope": [
+                        {
+                            "target": "https://app.demo.example",
+                            "type": "Web",
+                            "criticality": "Critical",
+                            "id": "scope-1",
+                            "position": 1,
+                            "target_description": "Main application",
+                        }
+                    ],
+                    "out_of_scope": [
+                        {
+                            "target": "https://docs.demo.example",
+                            "type": "Web",
+                            "criticality": "None",
+                            "id": None,
+                            "position": None,
+                            "target_description": None,
+                        }
+                    ],
                 }
             },
         },
@@ -545,6 +611,9 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                             "status": "active",
                             "partner_name": None,
                             "partner_id": 1,
+                            "created": "2023-01-01T00:00:00Z",
+                            "last_modified": "2026-12-01T00:00:00Z",
+                            "published_at": "2024-01-01T00:00:00Z",
                         },
                         "allowed_countries": [643],
                         "age_restriction": 18,
@@ -573,6 +642,25 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                                 }
                             },
                         },
+                        "first_response_target_seconds": 86400,
+                        "decision_target_seconds": 604800,
+                        "payout_target_seconds": 2592000,
+                        "reports_forbidden": False,
+                        "has_triagers": True,
+                        "finished": False,
+                        "with_contract": True,
+                        "can_share_rewards": True,
+                        "duplicate_rules": False,
+                        "enable_vpn": True,
+                        "triage_enabled": True,
+                        "needs_kyc": False,
+                        "personal_entrepreneurs_allowed": True,
+                        "is_external_partner_program": False,
+                        "created_at": "2023-12-01T00:00:00Z",
+                        "updated_at": "2026-12-01T00:00:00Z",
+                        "contract_type": "standard",
+                        "participation_format": "open",
+                        "participants_count": 120,
                     },
                 },
                 {
@@ -614,6 +702,25 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                         "archived_at": None,
                         "rating": None,
                         "statistics": None,
+                        "first_response_target_seconds": None,
+                        "decision_target_seconds": None,
+                        "payout_target_seconds": None,
+                        "reports_forbidden": None,
+                        "has_triagers": None,
+                        "finished": None,
+                        "with_contract": None,
+                        "can_share_rewards": None,
+                        "duplicate_rules": None,
+                        "enable_vpn": None,
+                        "triage_enabled": None,
+                        "needs_kyc": None,
+                        "personal_entrepreneurs_allowed": None,
+                        "is_external_partner_program": None,
+                        "created_at": None,
+                        "updated_at": None,
+                        "contract_type": None,
+                        "participation_format": None,
+                        "participants_count": None,
                     },
                 },
             ],
@@ -627,7 +734,15 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
             "synced_at": "2026-12-28",
             "scopes": {
                 "standoff365-1": {
-                    "in_scope": [{"target": "demo.example", "type": "Domain", "severity": "critical"}],
+                    "in_scope": [
+                        {
+                            "target": "demo.example",
+                            "type": "Domain",
+                            "severity": "critical",
+                            "id": 101,
+                            "app_type_id": 2,
+                        }
+                    ],
                     "out_of_scope": [],
                 }
             },
@@ -675,6 +790,9 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                         "reply_speed": 86400,
                         "new_reports_count": 0,
                         "credit_system": None,
+                        "organization_icon": "https://cdn.example/org.png",
+                        "languages": ["en", "ja"],
+                        "test_forms": [{"id": "form-1", "title": "Web form"}],
                         "rewards": {
                             "criticality_rewards": {
                                 "low": {"from": 0, "to": 5000},
@@ -687,6 +805,7 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                                 "id": "sg-1",
                                 "types": ["domain"],
                                 "identifier": "app.demo.example",
+                                "description": "Demo Access Control",
                                 "scopes": [{"id": "s-1", "criticality": "flex", "vrt_id": None}],
                             }
                         ],
@@ -725,6 +844,9 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                         "reply_speed": None,
                         "new_reports_count": 0,
                         "credit_system": None,
+                        "organization_icon": None,
+                        "languages": [],
+                        "test_forms": [],
                         "rewards": None,
                         "scope_groups": [],
                     },
@@ -793,6 +915,11 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                         "avg_bounty": 212.5,
                         "bounty_vals": {"low": 0, "medium": 100, "high": 250, "critical": 500},
                         "additional_data": {"allowCollab": ["false"]},
+                        "require_whitelist": ["asset-1"],
+                        "active_campaigns": [],
+                        "vault_enabled": [],
+                        "vpn_enabled": ["asset-1"],
+                        "logo_url": "https://cdn.example/bb-demo.png",
                         "scope_groups": [
                             {
                                 "id": "sg-in",
@@ -862,6 +989,11 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
                         "avg_bounty": 0,
                         "bounty_vals": None,
                         "additional_data": {},
+                        "require_whitelist": [],
+                        "active_campaigns": [],
+                        "vault_enabled": [],
+                        "vpn_enabled": [],
+                        "logo_url": None,
                         "scope_groups": [
                             {
                                 "id": "sg-miss",
@@ -888,8 +1020,38 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
             "synced_at": "2026-12-28",
             "scopes": {
                 "bb-demo": {
-                    "in_scope": [{"target": "https://demo.example", "type": "web", "scope_group_id": "sg-in"}],
-                    "out_of_scope": [{"target": "https://admin.demo.example", "type": "web", "scope_group_id": "sg-out"}],
+                    "in_scope": [
+                        {
+                            "target": "https://demo.example",
+                            "type": "web",
+                            "scope_group_id": "sg-in",
+                            "asset_name": "Demo Web",
+                            "labels": ["web"],
+                            "status": "active",
+                            "updated_at": "2026-12-01T00:00:00Z",
+                            "resolved_bugs_count": 4,
+                            "resolved_bugs_percentage": 80.0,
+                            "total_submissions": 5,
+                            "whitelist_requirements": ["kyc"],
+                            "custom_whitelist_description": None,
+                        }
+                    ],
+                    "out_of_scope": [
+                        {
+                            "target": "https://admin.demo.example",
+                            "type": "web",
+                            "scope_group_id": "sg-out",
+                            "asset_name": None,
+                            "labels": [],
+                            "status": None,
+                            "updated_at": None,
+                            "resolved_bugs_count": None,
+                            "resolved_bugs_percentage": None,
+                            "total_submissions": None,
+                            "whitelist_requirements": None,
+                            "custom_whitelist_description": None,
+                        }
+                    ],
                 }
             },
         },
@@ -1553,47 +1715,6 @@ class TestValidatePlatforms(unittest.TestCase):
         hosted_per_platform = vp.PER_PLATFORM_PLATFORMS - vp.EXTERNAL_PLATFORMS
         self.assertEqual(hosted_per_platform, set(scopes_schema["properties"]["platform"]["enum"]))
         sdefs = scopes_schema["$defs"]
-        self.assertEqual({"target", "type"}, set(sdefs["asset_base"]["properties"].keys()))
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["hackerone-hosted"],
-            set(sdefs["asset_hackerone_hosted"]["properties"].keys()),
-        )
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["bugcrowd"],
-            set(sdefs["asset_bugcrowd"]["properties"].keys()),
-        )
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["intigriti"],
-            set(sdefs["asset_intigriti"]["properties"].keys()),
-        )
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["immunefi"],
-            set(sdefs["asset_immunefi"]["properties"].keys()),
-        )
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["hackenproof"],
-            set(sdefs["asset_hackenproof"]["properties"].keys()),
-        )
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["standoff365"],
-            set(sdefs["asset_standoff365"]["properties"].keys()),
-        )
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["issuehunt"],
-            set(sdefs["asset_issuehunt"]["properties"].keys()),
-        )
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["bugbase"],
-            set(sdefs["asset_bugbase"]["properties"].keys()),
-        )
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["gobugfree"],
-            set(sdefs["asset_gobugfree"]["properties"].keys()),
-        )
-        self.assertEqual(
-            {"target", "type"} | vp.SCOPE_ASSET_EXTRA_FIELDS["whitehub"],
-            set(sdefs["asset_whitehub"]["properties"].keys()),
-        )
 
         # Verify key regex patterns stay aligned with validate_platforms.py
         intigriti_schema = json.loads((schema_dir / "intigriti.schema.json").read_text(encoding="utf-8"))
@@ -1643,6 +1764,396 @@ class TestValidatePlatforms(unittest.TestCase):
         for k in ("launched_at", "last_updated_at"):
             self.assertEqual(vp.DATE_RE.pattern, sec_pdata[k]["pattern"].replace("[0-9]", "\\d"), k)
 
+        # Nested object parity: every nested object in a per-platform schema
+        # must carry exact keys (required == properties, no additional
+        # properties) and the field types the validator enforces.
+        NS = (["string", "null"], None)
+        NB = (["boolean", "null"], None)
+        NN = (["number", "null"], None)
+        NI = (["integer", "null"], None)
+        NI0 = (["integer", "null"], 0)
+        NN0 = (["number", "null"], 0)
+        SL = ("str_list", None)
+        URL = ("nullable_url", None)
+        ISO = ("iso_utc", None)
+        DATE = ("date", None)
+
+        def resolve(node, doc):
+            while isinstance(node, dict) and "$ref" in node:
+                ref = node["$ref"]
+                if ref.startswith("#/$defs/"):
+                    node = doc["$defs"][ref.removeprefix("#/$defs/")]
+                else:
+                    break
+            return node
+
+        def unwrap(node, doc):
+            node = resolve(node, doc)
+            if "oneOf" in node:
+                branches = [b for b in node["oneOf"] if b.get("type") != "null"]
+                assert len(branches) == 1, node
+                node = resolve(branches[0], doc)
+            if node.get("type") == "array":
+                node = resolve(node["items"], doc)
+            if isinstance(node.get("additionalProperties"), dict):
+                node = resolve(node["additionalProperties"], doc)
+            return node
+
+        def check_types(props, expected, where):
+            for key, (kind, minimum) in expected.items():
+                node = props[key]
+                label = f"{where}.{key}"
+                if kind == "nullable_url":
+                    self.assertEqual(
+                        "core.schema.json#/$defs/nullable_url", node.get("$ref"), label
+                    )
+                elif kind == "str_list":
+                    self.assertEqual("array", node.get("type"), label)
+                    self.assertEqual("string", node["items"].get("type"), label)
+                elif kind == "nullable_str_list":
+                    branches = node["oneOf"]
+                    self.assertIn({"type": "null"}, branches, label)
+                    arr = [b for b in branches if b.get("type") == "array"]
+                    self.assertEqual(1, len(arr), label)
+                    self.assertEqual("string", arr[0]["items"].get("type"), label)
+                elif kind in ("iso_utc", "date"):
+                    self.assertEqual(["string", "null"], node.get("type"), label)
+                    pattern = vp.ISO_UTC_RE.pattern if kind == "iso_utc" else vp.DATE_RE.pattern
+                    self.assertEqual(pattern, node["pattern"].replace("[0-9]", "\\d"), label)
+                elif kind == "nullable_ref":
+                    if "$ref" in node:
+                        self.assertTrue(node["$ref"].startswith("#/$defs/"), label)
+                    else:
+                        branches = node["oneOf"]
+                        self.assertIn({"type": "null"}, branches, label)
+                        self.assertEqual(2, len(branches), label)
+                elif kind == "nonempty_str":
+                    self.assertEqual("string", node.get("type"), label)
+                    self.assertEqual(1, node.get("minLength"), label)
+                elif kind == "int_min":
+                    self.assertEqual("integer", node.get("type"), label)
+                    self.assertEqual(minimum, node.get("minimum"), label)
+                else:
+                    self.assertEqual(kind, node.get("type"), label)
+                    self.assertEqual(minimum, node.get("minimum"), label)
+
+        schema_docs = {
+            plat: json.loads(path.read_text(encoding="utf-8"))
+            for plat, path in schema_files.items()
+        }
+
+        def check_nested(plat, path, expected):
+            doc = schema_docs[plat]
+            node = doc["properties"]["programs"]["items"]["properties"]["platform_data"]
+            for segment in path:
+                node = unwrap(node["properties"][segment], doc)
+            where = f"{plat}.platform_data.{'.'.join(path)}"
+            self.assertEqual(set(expected), set(node["required"]), where)
+            self.assertEqual(set(expected), set(node["properties"].keys()), where)
+            self.assertIs(False, node.get("additionalProperties"), where)
+            check_types(node["properties"], expected, where)
+
+        tier_nums = {k: NN for k in ("low", "medium", "high", "critical")}
+        check_nested("hackerone-hosted", ("bounty_table",), tier_nums)
+        check_nested(
+            "bugcrowd",
+            ("reward_ranges",),
+            {"group_index": ("int_min", 0), "group_id": NS, "group_name": NS, "tiers": ("object", None)},
+        )
+        check_nested("bugcrowd", ("reward_ranges", "tiers"), {"min": NN, "max": NN})
+        check_nested(
+            "immunefi",
+            ("rewards",),
+            {
+                "severity": NS, "asset_type": NS, "reward_model": NS,
+                "min_reward": NN, "max_reward": NN, "fixed_reward": NN,
+                "other_impact_max_reward": NN,
+                "reward_calculation_percentage": NN, "poc_required": NB,
+                "primacy": NS, "level": NS, "payout": NS,
+            },
+        )
+        check_nested(
+            "immunefi", ("audits",),
+            {"id": NS, "url": URL, "auditor": NS, "date": ISO},
+        )
+        check_nested(
+            "immunefi",
+            ("known_issues",),
+            {
+                "id": NI, "link": URL, "description": NS,
+                "last_updated_at": ISO, "related_impact_in_scope": NS,
+            },
+        )
+        check_nested(
+            "hackenproof",
+            ("rewards",),
+            {f"{tier}_{bound}": NN for tier in ("low", "medium", "high", "critical") for bound in ("min", "max")},
+        )
+        check_nested(
+            "hackenproof",
+            ("sla",),
+            {k: NI for k in ("first_response", "resolution_time", "time_to_reward", "time_to_triage")},
+        )
+        check_nested(
+            "hackenproof",
+            ("labels",),
+            {k: SL for k in ("types", "languages", "platforms", "project_types")},
+        )
+        check_nested(
+            "standoff365",
+            ("reward_tiers",),
+            {k: ("nullable_ref", None) for k in ("none", "low", "medium", "high", "critical")},
+        )
+        for tier in ("none", "low", "medium", "high", "critical"):
+            check_nested("standoff365", ("reward_tiers", tier), {"min": NN, "max": NN})
+        check_nested(
+            "standoff365",
+            ("vendor",),
+            {
+                "id": NI, "name": NS, "short_name": NS, "status": NS,
+                "partner_name": NS, "partner_id": NI, "created": ISO,
+                "last_modified": ISO, "published_at": ISO,
+            },
+        )
+        check_nested("standoff365", ("rating",), {"status": NS, "value": NN})
+        check_nested(
+            "standoff365",
+            ("statistics",),
+            {
+                "reports_accepted": NI0, "reports_total": NI0,
+                "reports_in_progress": NI0, "last_accepted_report_date": ISO,
+                "avg_first_response_seconds": NN, "avg_decision_seconds": NN,
+                "avg_reward_assignment_seconds": NN, "rewards": ("object", None),
+            },
+        )
+        check_nested(
+            "standoff365",
+            ("statistics", "rewards"),
+            {k: NN for k in ("min", "max", "total_bounties", "average_bounty", "sum_last_period")},
+        )
+        check_nested(
+            "issuehunt",
+            ("rewards",),
+            {"criticality_rewards": ("object", None), "vrts": ("array", None)},
+        )
+        check_nested(
+            "issuehunt", ("rewards", "criticality_rewards"), {"from": NN, "to": NN}
+        )
+        check_nested(
+            "issuehunt",
+            ("rewards", "vrts"),
+            {"criticality": NS, "from": NN, "to": NN},
+        )
+        check_nested(
+            "issuehunt",
+            ("scope_groups",),
+            {
+                "id": NS, "types": SL, "identifier": NS,
+                "description": NS, "scopes": ("array", None),
+            },
+        )
+        check_nested(
+            "issuehunt",
+            ("scope_groups", "scopes"),
+            {"id": NS, "criticality": NS, "vrt_id": NS},
+        )
+        check_nested("issuehunt", ("test_forms",), {"id": NS, "title": NS})
+        check_nested("bugbase", ("bounty_vals",), tier_nums)
+        check_nested(
+            "bugbase",
+            ("scope_groups",),
+            {
+                "id": NS, "group_name": NS, "is_in_scope": NB,
+                "group_labels": SL, "rewards": SL, "display": NS,
+                "asset_count": ("int_min", 0),
+                "bounty_vals": ("nullable_ref", None),
+                "bounty_range": ("nullable_ref", None),
+            },
+        )
+        check_nested("bugbase", ("scope_groups", "bounty_vals"), tier_nums)
+        check_nested(
+            "bugbase",
+            ("scope_groups", "bounty_range"),
+            {k: ("nullable_ref", None) for k in ("low", "medium", "high", "critical")},
+        )
+        for tier in ("low", "medium", "high", "critical"):
+            check_nested(
+                "bugbase", ("scope_groups", "bounty_range", tier),
+                {"lower": NN, "upper": NN},
+            )
+        check_nested(
+            "gobugfree",
+            ("bounty_table",),
+            {
+                "severity": ("nonempty_str", None), "cvss_range": NS,
+                "reward_min": NN, "reward_max": NN, "reward_currency": NS,
+                "reward_label": NS,
+            },
+        )
+        check_nested(
+            "gobugfree",
+            ("scope_groups",),
+            {
+                "name": ("nonempty_str", None), "is_in_scope": NB,
+                "asset_count": ("int_min", 0),
+            },
+        )
+        check_nested(
+            "whitehub",
+            ("reward_tiers",),
+            {
+                "severity": ("nonempty_str", None), "points": NN,
+                "reward_min": NN, "reward_max": NN, "currency": NS,
+            },
+        )
+        check_nested(
+            "redstorm",
+            ("reward_tiers",),
+            {
+                "severity": ("nonempty_str", None), "label": NS,
+                "points": NI0, "reward_amount": NN, "currency": NS,
+                "raw_reward": NS,
+            },
+        )
+        check_nested(
+            "secuna",
+            ("reward_tiers",),
+            {
+                "severity": ("nonempty_str", None), "cvss_range": NS,
+                "reward_amount": NN, "currency": NS,
+            },
+        )
+
+        # Scope asset definitions: exact keys and types per platform. Assets
+        # on platforms in SCOPE_ASSET_REQUIRED_EXTRA_FIELDS always carry
+        # every extra key; other platforms keep extra keys optional.
+        asset_types = {
+            "target": ("nonempty_str", None),
+            "type": ("nonempty_str", None),
+            "eligible_for_bounty": NB,
+            "group_index": NI0,
+            "bounty_tier": NS,
+            "is_primacy_of_impact": NB,
+            "id": NS,
+            "added_at": ISO,
+            "revision": NI0,
+            "description": NS,
+            "criticality": NS,
+            "position": NI,
+            "target_description": NS,
+            "severity": NS,
+            "app_type_id": NI,
+            "scope_group_id": NS,
+            "asset_name": NS,
+            "labels": SL,
+            "status": NS,
+            "updated_at": ISO,
+            "resolved_bugs_count": NI0,
+            "resolved_bugs_percentage": NN0,
+            "total_submissions": NI0,
+            "whitelist_requirements": ("nullable_str_list", None),
+            "custom_whitelist_description": NS,
+            "label": NS,
+            "name": NS,
+            "type_label": NS,
+        }
+        # Standoff365 asset ids are integers, unlike the string ids above.
+        asset_types_by_platform = {"standoff365": {"id": NI}}
+        for plat, extras in vp.SCOPE_ASSET_EXTRA_FIELDS.items():
+            def_name = "asset_" + plat.replace("-", "_")
+            node = sdefs[def_name]
+            expected_keys = {"target", "type"} | extras
+            self.assertEqual(expected_keys, set(node["properties"].keys()), def_name)
+            required = {"target", "type"} | vp.SCOPE_ASSET_REQUIRED_EXTRA_FIELDS.get(plat, set())
+            self.assertEqual(required, set(node["required"]), def_name)
+            self.assertIs(False, node.get("additionalProperties"), def_name)
+            expected_types = {k: asset_types[k] for k in expected_keys}
+            expected_types.update(asset_types_by_platform.get(plat, {}))
+            check_types(node["properties"], expected_types, def_name)
+        base_node = sdefs["asset_base"]
+        self.assertEqual({"target", "type"}, set(base_node["required"]))
+        self.assertIs(False, base_node.get("additionalProperties"))
+        check_types(
+            base_node["properties"],
+            {"target": ("nonempty_str", None), "type": ("nonempty_str", None)},
+            "asset_base",
+        )
+
+        # WhiteHub asset type stays a free string; known values are
+        # documented in the schema description instead of an enum.
+        whitehub_type = sdefs["asset_whitehub"]["properties"]["type"]
+        self.assertNotIn("enum", whitehub_type)
+        for value in (
+            "web", "mobile", "domain", "android", "ios", "desktop",
+            "source_code", "api", "other",
+        ):
+            self.assertIn(value, whitehub_type["description"])
+
+        # New top-level platform_data field types and patterns.
+        def pdata_props(plat):
+            doc = schema_docs[plat]
+            return doc["properties"]["programs"]["items"]["properties"]["platform_data"]["properties"]
+
+        check_types(
+            pdata_props("immunefi"),
+            {
+                "eligibility_criteria": SL,
+                "poc_per_type_and_severity": SL,
+                "primary_payment_wallet": NS,
+                "logo_url": URL,
+            },
+            "immunefi.platform_data",
+        )
+        check_types(
+            pdata_props("issuehunt"),
+            {"organization_icon": URL, "languages": SL},
+            "issuehunt.platform_data",
+        )
+        check_types(
+            pdata_props("hackenproof"),
+            {
+                "company_twitter_link": URL, "company_telegram_link": URL,
+                "company_discord_link": URL, "company_linkedin_link": URL,
+                "company_contact_us_link": URL,
+                "company_bounty_programs_count": NI0,
+                "company_vdp_programs_count": NI0,
+                "company_submissions": NI0, "company_tvl": NN,
+                "company_max_bounty": NN, "company_kyc": NB,
+                "company_created_at": DATE,
+                "company_last_program_published_at": DATE,
+                "state": NS, "status_name": NS, "audit_program": NB,
+                "deposit": NB, "new_program": NB,
+                "program_of_the_week": NB, "hai_reward": NN,
+                "hacker_ranks_count": NI0, "logo_url": URL,
+                "focus_area": NS,
+            },
+            "hackenproof.platform_data",
+        )
+        check_types(
+            pdata_props("standoff365"),
+            {
+                "first_response_target_seconds": NI0,
+                "decision_target_seconds": NI0,
+                "payout_target_seconds": NI0, "reports_forbidden": NB,
+                "has_triagers": NB, "finished": NB, "with_contract": NB,
+                "can_share_rewards": NB, "duplicate_rules": NB,
+                "enable_vpn": NB, "triage_enabled": NB, "needs_kyc": NB,
+                "personal_entrepreneurs_allowed": NB,
+                "is_external_partner_program": NB, "created_at": ISO,
+                "updated_at": ISO, "contract_type": NS,
+                "participation_format": NS, "participants_count": NI0,
+            },
+            "standoff365.platform_data",
+        )
+        check_types(
+            pdata_props("bugbase"),
+            {
+                "require_whitelist": SL, "active_campaigns": SL,
+                "vault_enabled": SL, "vpn_enabled": SL, "logo_url": URL,
+            },
+            "bugbase.platform_data",
+        )
+
         self.assertEqual(vp.PLATFORMS, vp.PER_PLATFORM_PLATFORMS)
 
     def test_batch1_invalid_payloads_rejected(self) -> None:
@@ -1650,13 +2161,17 @@ class TestValidatePlatforms(unittest.TestCase):
             data_dir = pathlib.Path(tmp) / "data"
             _build_valid_fixture_tree(data_dir)
 
-            # Immunefi: extra unexpected key (e.g. primary_payment_wallet) rejected
+            # Immunefi: primary_payment_wallet is a valid structured field
+            # (the fixture carries "EVM"); a non-string value is rejected.
             im_path = data_dir / "platforms" / "immunefi.json"
             im_doc = json.loads(im_path.read_text(encoding="utf-8"))
-            im_doc["programs"][0]["platform_data"]["primary_payment_wallet"] = "EVM"
+            self.assertEqual(
+                "EVM", im_doc["programs"][0]["platform_data"]["primary_payment_wallet"]
+            )
+            im_doc["programs"][0]["platform_data"]["primary_payment_wallet"] = 5
             _write_json(im_path, im_doc)
             errs = vp.validate_platforms(data_dir)
-            self.assertTrue(any("unexpected keys primary_payment_wallet" in e for e in errs), errs)
+            self.assertTrue(any("primary_payment_wallet" in e for e in errs), errs)
 
             # HackenProof: non-date string in published_date rejected
             _build_valid_fixture_tree(data_dir)
@@ -1790,6 +2305,164 @@ class TestValidatePlatforms(unittest.TestCase):
             _write_json(sec_scopes_path, sec_scopes)
             errs = vp.validate_platforms(data_dir)
             self.assertTrue(any("sec-2e0268bb" in e and "null scope counts" in e for e in errs), errs)
+
+    def test_structured_metadata_fields_invalid_payloads_rejected(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = pathlib.Path(tmp) / "data"
+
+            def load(rel: str) -> tuple[pathlib.Path, dict]:
+                path = data_dir / "platforms" / rel
+                return path, json.loads(path.read_text(encoding="utf-8"))
+
+            def pdata(rel: str) -> tuple[pathlib.Path, dict, dict]:
+                path, doc = load(rel)
+                return path, doc, doc["programs"][0]["platform_data"]
+
+            def asset(rel: str, pid: str) -> tuple[pathlib.Path, dict, dict]:
+                path, doc = load(rel)
+                return path, doc, doc["scopes"][pid]["in_scope"][0]
+
+            def assert_rejected(mutate, needle: str) -> None:
+                _build_valid_fixture_tree(data_dir)
+                mutate()
+                errs = vp.validate_platforms(data_dir)
+                self.assertTrue(any(needle in e for e in errs), (needle, errs))
+
+            def set_pdata(rel: str, key: str, value: object):
+                def mutate() -> None:
+                    path, doc, data = pdata(rel)
+                    data[key] = value
+                    _write_json(path, doc)
+
+                return mutate
+
+            def set_nested(rel: str, keys: list, value: object):
+                def mutate() -> None:
+                    path, doc, data = pdata(rel)
+                    node = data
+                    for key in keys[:-1]:
+                        node = node[key]
+                    node[keys[-1]] = value
+                    _write_json(path, doc)
+
+                return mutate
+
+            def del_nested(rel: str, keys: list):
+                def mutate() -> None:
+                    path, doc, data = pdata(rel)
+                    node = data
+                    for key in keys[:-1]:
+                        node = node[key]
+                    del node[keys[-1]]
+                    _write_json(path, doc)
+
+                return mutate
+
+            def set_asset(rel: str, pid: str, key: str, value: object):
+                def mutate() -> None:
+                    path, doc, entry = asset(rel, pid)
+                    entry[key] = value
+                    _write_json(path, doc)
+
+                return mutate
+
+            def del_asset(rel: str, pid: str, key: str):
+                def mutate() -> None:
+                    path, doc, entry = asset(rel, pid)
+                    del entry[key]
+                    _write_json(path, doc)
+
+                return mutate
+
+            cases = [
+                # Immunefi platform_data and nested rows
+                (set_pdata("immunefi.json", "eligibility_criteria", "kyc"), "eligibility_criteria"),
+                (set_pdata("immunefi.json", "poc_per_type_and_severity", [1]), "poc_per_type_and_severity"),
+                (set_pdata("immunefi.json", "primary_payment_wallet", 5), "primary_payment_wallet"),
+                (set_pdata("immunefi.json", "logo_url", "not a url"), "logo_url"),
+                (set_nested("immunefi.json", ["audits", 0, "date"], "2026-01-15"), "audits[0].date"),
+                (set_nested("immunefi.json", ["audits", 0, "url"], "notaurl"), "audits[0].url"),
+                (set_nested("immunefi.json", ["audits", 0, "extra"], "x"), "unexpected keys extra"),
+                (set_nested("immunefi.json", ["known_issues", 0, "id"], "7"), "known_issues[0].id"),
+                (set_nested("immunefi.json", ["known_issues", 0, "last_updated_at"], "2026-12-01"), "last_updated_at"),
+                (del_nested("immunefi.json", ["known_issues", 0, "link"]), "missing keys link"),
+                # Immunefi scope asset
+                (set_asset("scopes/immunefi.json", "im-demo", "revision", -1), "revision"),
+                (set_asset("scopes/immunefi.json", "im-demo", "added_at", "2024-01-01"), "added_at"),
+                (set_asset("scopes/immunefi.json", "im-demo", "id", 1), "id must be string or null"),
+                (del_asset("scopes/immunefi.json", "im-demo", "description"), "missing asset keys description"),
+                # IssueHunt
+                (set_pdata("issuehunt.json", "organization_icon", "notaurl"), "organization_icon"),
+                (set_pdata("issuehunt.json", "languages", [1]), "languages"),
+                (set_nested("issuehunt.json", ["test_forms", 0, "extra"], "x"), "unexpected keys extra"),
+                (set_nested("issuehunt.json", ["test_forms", 0, "title"], 3), "test_forms[0].title"),
+                (set_nested("issuehunt.json", ["scope_groups", 0, "description"], 5), "description"),
+                (del_nested("issuehunt.json", ["scope_groups", 0, "description"]), "missing keys description"),
+                # HackenProof company and program fields
+                (set_pdata("hackenproof.json", "company_twitter_link", "notaurl"), "company_twitter_link"),
+                (set_pdata("hackenproof.json", "company_submissions", -1), "company_submissions"),
+                (set_pdata("hackenproof.json", "company_bounty_programs_count", 1.5), "company_bounty_programs_count"),
+                (set_pdata("hackenproof.json", "company_tvl", "100"), "company_tvl"),
+                (set_pdata("hackenproof.json", "company_kyc", "yes"), "company_kyc"),
+                (set_pdata("hackenproof.json", "company_created_at", "2020-05-01T00:00:00Z"), "company_created_at"),
+                (set_pdata("hackenproof.json", "company_last_program_published_at", "Jan 2026"), "company_last_program_published_at"),
+                (set_pdata("hackenproof.json", "state", 1), "platform_data.state"),
+                (set_pdata("hackenproof.json", "status_name", True), "status_name"),
+                (set_pdata("hackenproof.json", "audit_program", "x"), "audit_program"),
+                (set_pdata("hackenproof.json", "deposit", 0), "platform_data.deposit"),
+                (set_pdata("hackenproof.json", "hai_reward", "25"), "hai_reward"),
+                (set_pdata("hackenproof.json", "hacker_ranks_count", -1), "hacker_ranks_count"),
+                (set_pdata("hackenproof.json", "logo_url", "notaurl"), "logo_url"),
+                (set_pdata("hackenproof.json", "focus_area", 3), "focus_area"),
+                (set_asset("scopes/hackenproof.json", "hp-demo", "position", "1"), "position"),
+                (set_asset("scopes/hackenproof.json", "hp-demo", "target_description", 3), "target_description"),
+                (del_asset("scopes/hackenproof.json", "hp-demo", "id"), "missing asset keys id"),
+                # Standoff365 targets, flags, vendor, asset
+                (set_pdata("standoff365.json", "first_response_target_seconds", -5), "first_response_target_seconds"),
+                (set_pdata("standoff365.json", "decision_target_seconds", 1.5), "decision_target_seconds"),
+                (set_pdata("standoff365.json", "payout_target_seconds", "30d"), "payout_target_seconds"),
+                (set_pdata("standoff365.json", "reports_forbidden", "x"), "reports_forbidden"),
+                (set_pdata("standoff365.json", "needs_kyc", 1), "needs_kyc"),
+                (set_pdata("standoff365.json", "created_at", "2023-12-01"), "created_at"),
+                (set_pdata("standoff365.json", "updated_at", "2026-12-01 00:00:00"), "updated_at"),
+                (set_pdata("standoff365.json", "contract_type", 1), "contract_type"),
+                (set_pdata("standoff365.json", "participation_format", []), "participation_format"),
+                (set_pdata("standoff365.json", "participants_count", -1), "participants_count"),
+                (set_nested("standoff365.json", ["vendor", "created"], "2023-01-01"), "vendor.created"),
+                (set_nested("standoff365.json", ["vendor", "last_modified"], 5), "vendor.last_modified"),
+                (del_nested("standoff365.json", ["vendor", "published_at"]), "missing keys published_at"),
+                (set_asset("scopes/standoff365.json", "standoff365-1", "id", "101"), "id must be integer or null"),
+                (set_asset("scopes/standoff365.json", "standoff365-1", "app_type_id", 1.5), "app_type_id"),
+                (del_asset("scopes/standoff365.json", "standoff365-1", "app_type_id"), "missing asset keys app_type_id"),
+                # BugBase program lists and asset metadata
+                (set_pdata("bugbase.json", "require_whitelist", "asset-1"), "require_whitelist"),
+                (set_pdata("bugbase.json", "active_campaigns", [1]), "active_campaigns"),
+                (set_pdata("bugbase.json", "vault_enabled", True), "vault_enabled"),
+                (set_pdata("bugbase.json", "vpn_enabled", [None]), "vpn_enabled"),
+                (set_pdata("bugbase.json", "logo_url", "notaurl"), "logo_url"),
+                (set_asset("scopes/bugbase.json", "bb-demo", "labels", "web"), "labels must be a list of strings"),
+                (set_asset("scopes/bugbase.json", "bb-demo", "updated_at", "2026-12-01"), "updated_at"),
+                (set_asset("scopes/bugbase.json", "bb-demo", "resolved_bugs_count", -1), "resolved_bugs_count"),
+                (set_asset("scopes/bugbase.json", "bb-demo", "resolved_bugs_percentage", -0.5), "resolved_bugs_percentage"),
+                (set_asset("scopes/bugbase.json", "bb-demo", "total_submissions", "5"), "total_submissions"),
+                (set_asset("scopes/bugbase.json", "bb-demo", "whitelist_requirements", "kyc"), "whitelist_requirements"),
+                (set_asset("scopes/bugbase.json", "bb-demo", "custom_whitelist_description", 3), "custom_whitelist_description"),
+                (del_asset("scopes/bugbase.json", "bb-demo", "asset_name"), "missing asset keys asset_name"),
+            ]
+            for mutate, needle in cases:
+                with self.subTest(needle=needle):
+                    assert_rejected(mutate, needle)
+
+            # WhiteHub asset type is a free string: known values beyond the
+            # original web/mobile/domain set stay valid.
+            for asset_type in ("android", "ios", "desktop", "source_code", "other", "api"):
+                with self.subTest(asset_type=asset_type):
+                    _build_valid_fixture_tree(data_dir)
+                    path, doc, entry = asset("scopes/whitehub.json", "wh-demo")
+                    entry["type"] = asset_type
+                    _write_json(path, doc)
+                    self.assertEqual([], vp.validate_platforms(data_dir))
+
 
 
 if __name__ == "__main__":

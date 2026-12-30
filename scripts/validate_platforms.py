@@ -95,10 +95,21 @@ PLATFORM_DATA_REQUIRED: dict[str, set[str]] = {
         "program_type", "project_type", "rewards_token", "github_url",
         "language", "features", "immunefi_standard",
         "responsible_publication_category", "ten_percent_economic_rule",
+        "eligibility_criteria", "poc_per_type_and_severity",
+        "primary_payment_wallet", "logo_url", "audits", "known_issues",
         "rewards",
     },
     "hackenproof": {
-        "slug", "company_slug", "company_name", "program_type",
+        "slug", "company_slug", "company_name",
+        "company_twitter_link", "company_telegram_link",
+        "company_discord_link", "company_linkedin_link",
+        "company_contact_us_link", "company_bounty_programs_count",
+        "company_vdp_programs_count", "company_submissions",
+        "company_tvl", "company_max_bounty", "company_kyc",
+        "company_created_at", "company_last_program_published_at",
+        "program_type", "state", "status_name", "audit_program",
+        "deposit", "new_program", "program_of_the_week", "hai_reward",
+        "hacker_ranks_count", "logo_url", "focus_area",
         "private", "managed_by_company_name", "kyc_required",
         "kyc_required_for_payment", "poc_required", "dual_defence",
         "submission_cost", "min_reputation_points", "start_date",
@@ -113,12 +124,20 @@ PLATFORM_DATA_REQUIRED: dict[str, set[str]] = {
         "reward_tiers", "vendor", "allowed_countries", "age_restriction",
         "kyc_required", "standoff_triage", "triage_type", "published_at",
         "finished_at", "archived_at", "rating", "statistics",
+        "first_response_target_seconds", "decision_target_seconds",
+        "payout_target_seconds", "reports_forbidden", "has_triagers",
+        "finished", "with_contract", "can_share_rewards",
+        "duplicate_rules", "enable_vpn", "triage_enabled",
+        "needs_kyc", "personal_entrepreneurs_allowed",
+        "is_external_partner_program", "created_at", "updated_at",
+        "contract_type", "participation_format", "participants_count",
     },
     "issuehunt": {
         "slug", "native_id", "organization_id", "organization_name",
         "organization_bounty_approved", "program_type", "visibility",
         "activated", "frozen", "first_activated_at", "cvss_version",
         "reply_speed", "new_reports_count", "credit_system",
+        "organization_icon", "languages", "test_forms",
         "rewards", "scope_groups",
     },
     "bugbase": {
@@ -128,6 +147,8 @@ PLATFORM_DATA_REQUIRED: dict[str, set[str]] = {
         "non_target", "campaign_active", "labels", "created_at",
         "public_currency", "min_bounty", "max_bounty", "avg_bounty",
         "bounty_vals", "additional_data", "scope_groups",
+        "require_whitelist", "active_campaigns", "vault_enabled",
+        "vpn_enabled", "logo_url",
     },
     "bugbountych": {
         "native_id", "organization_name", "state", "type",
@@ -171,13 +192,37 @@ SCOPE_ASSET_EXTRA_FIELDS: dict[str, set[str]] = {
     "hackerone-hosted": {"eligible_for_bounty"},
     "bugcrowd": {"group_index"},
     "intigriti": {"bounty_tier"},
-    "immunefi": {"is_primacy_of_impact"},
-    "hackenproof": {"criticality"},
-    "standoff365": {"severity"},
+    "immunefi": {
+        "is_primacy_of_impact", "id", "added_at", "revision", "description",
+    },
+    "hackenproof": {"criticality", "id", "position", "target_description"},
+    "standoff365": {"severity", "id", "app_type_id"},
     "issuehunt": {"scope_group_id"},
-    "bugbase": {"scope_group_id"},
+    "bugbase": {
+        "scope_group_id", "asset_name", "labels", "status", "updated_at",
+        "resolved_bugs_count", "resolved_bugs_percentage",
+        "total_submissions", "whitelist_requirements",
+        "custom_whitelist_description",
+    },
     "gobugfree": {"label", "description"},
     "whitehub": {"name", "type_label"},
+}
+
+# Platforms whose scope assets always carry every extra key (null when the
+# platform does not report a value), so the validator requires exact keys.
+# Other platforms keep extra asset keys optional.
+SCOPE_ASSET_REQUIRED_EXTRA_FIELDS: dict[str, set[str]] = {
+    "immunefi": {
+        "is_primacy_of_impact", "id", "added_at", "revision", "description",
+    },
+    "hackenproof": {"criticality", "id", "position", "target_description"},
+    "standoff365": {"severity", "id", "app_type_id"},
+    "bugbase": {
+        "scope_group_id", "asset_name", "labels", "status", "updated_at",
+        "resolved_bugs_count", "resolved_bugs_percentage",
+        "total_submissions", "whitelist_requirements",
+        "custom_whitelist_description",
+    },
 }
 
 URL_RE = re.compile(r"^https?://[^\s]+$")
@@ -222,6 +267,10 @@ def _check_exact_keys(obj: dict, required: set[str], where: str, errors: list[st
 
 def _is_str_list(val: object) -> bool:
     return isinstance(val, list) and all(isinstance(x, str) for x in val)
+
+
+def _is_nullable_nonneg_num(val: object) -> bool:
+    return val is None or (_is_num(val) and val >= 0)
 
 
 def _is_nullable_int(val: object, min_value: int | None = None) -> bool:
@@ -367,14 +416,59 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
         for k in ("kyc", "invite_only", "is_paused", "hide_assets_in_scope", "immunefi_standard", "ten_percent_economic_rule"):
             if not _is_nullable_bool(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be boolean or null")
-        for k in ("ecosystem", "product_type", "program_type", "project_type", "language", "features"):
+        for k in (
+            "ecosystem", "product_type", "program_type", "project_type",
+            "language", "features", "eligibility_criteria",
+            "poc_per_type_and_severity",
+        ):
             if not _is_str_list(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be a list of strings")
-        for k in ("rewards_token", "responsible_publication_category"):
+        for k in ("rewards_token", "responsible_publication_category", "primary_payment_wallet"):
             if not _is_nullable_str(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be string or null")
-        if not _is_nullable_url(pdata.get("github_url")):
-            errors.append(f"{where}.platform_data.github_url: must be http(s) URL or null")
+        for k in ("github_url", "logo_url"):
+            if not _is_nullable_url(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be http(s) URL or null")
+        audits = pdata.get("audits")
+        if not isinstance(audits, list):
+            errors.append(f"{where}.platform_data.audits: must be a list")
+        else:
+            for j, row in enumerate(audits):
+                awhere = f"{where}.platform_data.audits[{j}]"
+                if not isinstance(row, dict):
+                    errors.append(f"{awhere}: must be an object")
+                    continue
+                _check_exact_keys(row, {"id", "url", "auditor", "date"}, awhere, errors)
+                for k in ("id", "auditor"):
+                    if not _is_nullable_str(row.get(k)):
+                        errors.append(f"{awhere}.{k}: must be string or null")
+                if not _is_nullable_url(row.get("url")):
+                    errors.append(f"{awhere}.url: must be http(s) URL or null")
+                if not _is_nullable_iso_utc(row.get("date")):
+                    errors.append(f"{awhere}.date: must be UTC ISO-8601 string or null")
+        known_issues = pdata.get("known_issues")
+        if not isinstance(known_issues, list):
+            errors.append(f"{where}.platform_data.known_issues: must be a list")
+        else:
+            ki_keys = {
+                "id", "link", "description", "last_updated_at",
+                "related_impact_in_scope",
+            }
+            for j, row in enumerate(known_issues):
+                kwhere = f"{where}.platform_data.known_issues[{j}]"
+                if not isinstance(row, dict):
+                    errors.append(f"{kwhere}: must be an object")
+                    continue
+                _check_exact_keys(row, ki_keys, kwhere, errors)
+                if not _is_nullable_int(row.get("id")):
+                    errors.append(f"{kwhere}.id: must be integer or null")
+                if not _is_nullable_url(row.get("link")):
+                    errors.append(f"{kwhere}.link: must be http(s) URL or null")
+                for k in ("description", "related_impact_in_scope"):
+                    if not _is_nullable_str(row.get(k)):
+                        errors.append(f"{kwhere}.{k}: must be string or null")
+                if not _is_nullable_iso_utc(row.get("last_updated_at")):
+                    errors.append(f"{kwhere}.last_updated_at: must be UTC ISO-8601 string or null")
         rewards = pdata.get("rewards")
         if not isinstance(rewards, list):
             errors.append(f"{where}.platform_data.rewards: must be a list")
@@ -403,22 +497,44 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
     elif platform == "hackenproof":
         if not _is_nonempty_str(pdata.get("slug")):
             errors.append(f"{where}.platform_data: slug must be non-empty string")
-        for k in ("company_slug", "company_name", "program_type", "managed_by_company_name"):
+        for k in (
+            "company_slug", "company_name", "program_type",
+            "managed_by_company_name", "state", "status_name", "focus_area",
+        ):
             if not _is_nullable_str(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be string or null")
-        for k in ("private", "kyc_required", "kyc_required_for_payment", "poc_required", "dual_defence", "unending_program"):
+        for k in (
+            "private", "kyc_required", "kyc_required_for_payment",
+            "poc_required", "dual_defence", "unending_program", "company_kyc",
+            "audit_program", "deposit", "new_program", "program_of_the_week",
+        ):
             if not _is_nullable_bool(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be boolean or null")
-        for k in ("submission_cost", "min_reputation_points", "total_rewards"):
+        for k in (
+            "submission_cost", "min_reputation_points", "total_rewards",
+            "company_tvl", "company_max_bounty", "hai_reward",
+        ):
             if not _is_nullable_num(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be number or null")
-        for k in ("start_date", "end_date", "published_date", "updated_at"):
+        for k in (
+            "start_date", "end_date", "published_date", "updated_at",
+            "company_created_at", "company_last_program_published_at",
+        ):
             if not _is_nullable_date(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be YYYY-MM-DD or null")
-        for k in ("repo_url", "pool_url", "final_report_url"):
+        for k in (
+            "repo_url", "pool_url", "final_report_url", "logo_url",
+            "company_twitter_link", "company_telegram_link",
+            "company_discord_link", "company_linkedin_link",
+            "company_contact_us_link",
+        ):
             if not _is_nullable_url(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be http(s) URL or null")
-        for k in ("submitted_reports", "valid_reports_count", "views_count"):
+        for k in (
+            "submitted_reports", "valid_reports_count", "views_count",
+            "company_bounty_programs_count", "company_vdp_programs_count",
+            "company_submissions", "hacker_ranks_count",
+        ):
             if not _is_nullable_int(pdata.get(k), min_value=0):
                 errors.append(f"{where}.platform_data.{k}: must be non-negative integer or null")
         rewards = pdata.get("rewards")
@@ -464,18 +580,33 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
         nid = pdata.get("native_id")
         if type(nid) is not int or nid < 1:
             errors.append(f"{where}.platform_data.native_id: must be positive integer")
-        for k in ("terms", "reward_kind", "visibility", "triage_type"):
+        for k in (
+            "terms", "reward_kind", "visibility", "triage_type",
+            "contract_type", "participation_format",
+        ):
             if not _is_nullable_str(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be string or null")
-        for k in ("with_confirmation", "needs_confirmation", "only_max_payment", "kyc_required", "standoff_triage"):
+        for k in (
+            "with_confirmation", "needs_confirmation", "only_max_payment",
+            "kyc_required", "standoff_triage", "reports_forbidden",
+            "has_triagers", "finished", "with_contract", "can_share_rewards",
+            "duplicate_rules", "enable_vpn", "triage_enabled", "needs_kyc",
+            "personal_entrepreneurs_allowed", "is_external_partner_program",
+        ):
             if not _is_nullable_bool(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be boolean or null")
+        for k in (
+            "first_response_target_seconds", "decision_target_seconds",
+            "payout_target_seconds", "participants_count",
+        ):
+            if not _is_nullable_int(pdata.get(k), min_value=0):
+                errors.append(f"{where}.platform_data.{k}: must be non-negative integer or null")
         ac = pdata.get("allowed_countries")
         if not isinstance(ac, list) or not all(type(x) is int for x in ac):
             errors.append(f"{where}.platform_data.allowed_countries: must be a list of integers")
         if not _is_nullable_int(pdata.get("age_restriction"), min_value=0):
             errors.append(f"{where}.platform_data.age_restriction: must be non-negative integer or null")
-        for k in ("published_at", "finished_at", "archived_at"):
+        for k in ("published_at", "finished_at", "archived_at", "created_at", "updated_at"):
             if not _is_nullable_iso_utc(pdata.get(k)):
                 errors.append(
                     f"{where}.platform_data.{k}: must be UTC ISO-8601 string (YYYY-MM-DDTHH:MM:SSZ) or null"
@@ -505,7 +636,10 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
             if not isinstance(vendor, dict):
                 errors.append(f"{vwhere}: must be object or null")
             else:
-                vkeys = {"id", "name", "short_name", "status", "partner_name", "partner_id"}
+                vkeys = {
+                    "id", "name", "short_name", "status", "partner_name",
+                    "partner_id", "created", "last_modified", "published_at",
+                }
                 _check_exact_keys(vendor, vkeys, vwhere, errors)
                 for k in ("id", "partner_id"):
                     if not _is_nullable_int(vendor.get(k)):
@@ -513,6 +647,9 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
                 for k in ("name", "short_name", "status", "partner_name"):
                     if not _is_nullable_str(vendor.get(k)):
                         errors.append(f"{vwhere}.{k}: must be string or null")
+                for k in ("created", "last_modified", "published_at"):
+                    if not _is_nullable_iso_utc(vendor.get(k)):
+                        errors.append(f"{vwhere}.{k}: must be UTC ISO-8601 string or null")
         rating = pdata.get("rating")
         if rating is not None:
             rwhere = f"{where}.platform_data.rating"
@@ -582,6 +719,23 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
         for k in ("reply_speed", "new_reports_count"):
             if not _is_nullable_int(pdata.get(k), min_value=0):
                 errors.append(f"{where}.platform_data.{k}: must be non-negative integer or null")
+        if not _is_nullable_url(pdata.get("organization_icon")):
+            errors.append(f"{where}.platform_data.organization_icon: must be http(s) URL or null")
+        if not _is_str_list(pdata.get("languages")):
+            errors.append(f"{where}.platform_data.languages: must be a list of strings")
+        test_forms = pdata.get("test_forms")
+        if not isinstance(test_forms, list):
+            errors.append(f"{where}.platform_data.test_forms: must be a list")
+        else:
+            for j, row in enumerate(test_forms):
+                twhere = f"{where}.platform_data.test_forms[{j}]"
+                if not isinstance(row, dict):
+                    errors.append(f"{twhere}: must be an object")
+                    continue
+                _check_exact_keys(row, {"id", "title"}, twhere, errors)
+                for k in ("id", "title"):
+                    if not _is_nullable_str(row.get(k)):
+                        errors.append(f"{twhere}.{k}: must be string or null")
         rewards = pdata.get("rewards")
         if rewards is not None:
             rwhere = f"{where}.platform_data.rewards"
@@ -624,13 +778,17 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
                 if not isinstance(sg, dict):
                     errors.append(f"{sgwhere}: must be an object")
                     continue
-                _check_exact_keys(sg, {"id", "types", "identifier", "scopes"}, sgwhere, errors)
+                _check_exact_keys(
+                    sg, {"id", "types", "identifier", "description", "scopes"},
+                    sgwhere, errors,
+                )
                 if not _is_nullable_str(sg.get("id")):
                     errors.append(f"{sgwhere}.id: must be string or null")
                 if not _is_str_list(sg.get("types")):
                     errors.append(f"{sgwhere}.types: must be a list of strings")
-                if not _is_nullable_str(sg.get("identifier")):
-                    errors.append(f"{sgwhere}.identifier: must be string or null")
+                for k in ("identifier", "description"):
+                    if not _is_nullable_str(sg.get(k)):
+                        errors.append(f"{sgwhere}.{k}: must be string or null")
                 scopes = sg.get("scopes")
                 if not isinstance(scopes, list):
                     errors.append(f"{sgwhere}.scopes: must be a list")
@@ -656,8 +814,14 @@ def _validate_platform_data(platform: str, pdata: object, where: str, errors: li
         ):
             if not _is_nullable_bool(pdata.get(k)):
                 errors.append(f"{where}.platform_data.{k}: must be boolean or null")
-        if not _is_str_list(pdata.get("labels")):
-            errors.append(f"{where}.platform_data.labels: must be a list of strings")
+        for k in (
+            "labels", "require_whitelist", "active_campaigns",
+            "vault_enabled", "vpn_enabled",
+        ):
+            if not _is_str_list(pdata.get(k)):
+                errors.append(f"{where}.platform_data.{k}: must be a list of strings")
+        if not _is_nullable_url(pdata.get("logo_url")):
+            errors.append(f"{where}.platform_data.logo_url: must be http(s) URL or null")
         if not _is_nullable_iso_utc(pdata.get("created_at")):
             errors.append(
                 f"{where}.platform_data.created_at: must be UTC ISO-8601 string (YYYY-MM-DDTHH:MM:SSZ) or null"
@@ -936,6 +1100,10 @@ def _validate_scope_asset(platform: str, asset: object, where: str, errors: list
     extra = sorted(set(asset.keys()) - allowed)
     if extra:
         errors.append(f"{where}: unexpected asset keys {', '.join(extra)}")
+    required_extra = SCOPE_ASSET_REQUIRED_EXTRA_FIELDS.get(platform, set())
+    missing = sorted(required_extra - set(asset.keys()))
+    if missing:
+        errors.append(f"{where}: missing asset keys {', '.join(missing)}")
     if not _is_nonempty_str(asset.get("target")):
         errors.append(f"{where}: target must be non-empty string")
     if not _is_nonempty_str(asset.get("type")):
@@ -950,21 +1118,50 @@ def _validate_scope_asset(platform: str, asset: object, where: str, errors: list
     if platform == "intigriti" and "bounty_tier" in asset:
         if not _is_nullable_str(asset.get("bounty_tier")):
             errors.append(f"{where}: bounty_tier must be string or null")
-    if platform == "immunefi" and "is_primacy_of_impact" in asset:
-        if not _is_nullable_bool(asset.get("is_primacy_of_impact")):
+    if platform == "immunefi":
+        if "is_primacy_of_impact" in asset and not _is_nullable_bool(asset.get("is_primacy_of_impact")):
             errors.append(f"{where}: is_primacy_of_impact must be boolean or null")
-    if platform == "hackenproof" and "criticality" in asset:
-        if not _is_nullable_str(asset.get("criticality")):
-            errors.append(f"{where}: criticality must be string or null")
-    if platform == "standoff365" and "severity" in asset:
-        if not _is_nullable_str(asset.get("severity")):
+        for k in ("id", "description"):
+            if k in asset and not _is_nullable_str(asset.get(k)):
+                errors.append(f"{where}: {k} must be string or null")
+        if "added_at" in asset and not _is_nullable_iso_utc(asset.get("added_at")):
+            errors.append(f"{where}: added_at must be UTC ISO-8601 string or null")
+        if "revision" in asset and not _is_nullable_int(asset.get("revision"), min_value=0):
+            errors.append(f"{where}: revision must be non-negative integer or null")
+    if platform == "hackenproof":
+        for k in ("criticality", "id", "target_description"):
+            if k in asset and not _is_nullable_str(asset.get(k)):
+                errors.append(f"{where}: {k} must be string or null")
+        if "position" in asset and not _is_nullable_int(asset.get("position")):
+            errors.append(f"{where}: position must be integer or null")
+    if platform == "standoff365":
+        if "severity" in asset and not _is_nullable_str(asset.get("severity")):
             errors.append(f"{where}: severity must be string or null")
+        for k in ("id", "app_type_id"):
+            if k in asset and not _is_nullable_int(asset.get(k)):
+                errors.append(f"{where}: {k} must be integer or null")
     if platform == "issuehunt" and "scope_group_id" in asset:
         if not _is_nullable_str(asset.get("scope_group_id")):
             errors.append(f"{where}: scope_group_id must be string or null")
-    if platform == "bugbase" and "scope_group_id" in asset:
-        if not _is_nullable_str(asset.get("scope_group_id")):
-            errors.append(f"{where}: scope_group_id must be string or null")
+    if platform == "bugbase":
+        for k in ("scope_group_id", "asset_name", "status", "custom_whitelist_description"):
+            if k in asset and not _is_nullable_str(asset.get(k)):
+                errors.append(f"{where}: {k} must be string or null")
+        if "labels" in asset and not _is_str_list(asset.get("labels")):
+            errors.append(f"{where}: labels must be a list of strings")
+        if "updated_at" in asset and not _is_nullable_iso_utc(asset.get("updated_at")):
+            errors.append(f"{where}: updated_at must be UTC ISO-8601 string or null")
+        for k in ("resolved_bugs_count", "total_submissions"):
+            if k in asset and not _is_nullable_int(asset.get(k), min_value=0):
+                errors.append(f"{where}: {k} must be non-negative integer or null")
+        if "resolved_bugs_percentage" in asset and not _is_nullable_nonneg_num(
+            asset.get("resolved_bugs_percentage")
+        ):
+            errors.append(f"{where}: resolved_bugs_percentage must be non-negative number or null")
+        if "whitelist_requirements" in asset:
+            wr = asset.get("whitelist_requirements")
+            if wr is not None and not _is_str_list(wr):
+                errors.append(f"{where}: whitelist_requirements must be a list of strings or null")
     if platform == "gobugfree":
         for k in ("label", "description"):
             if k in asset and not _is_nullable_str(asset.get(k)):

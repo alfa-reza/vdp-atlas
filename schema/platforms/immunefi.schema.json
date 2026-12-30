@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/immunefi.schema.json",
   "title": "VDP Atlas Immunefi Programs (per-platform schema)",
-  "description": "Per-platform schema for data/platforms/immunefi.json. Scope assets (including is_primacy_of_impact) live in data/platforms/scopes/immunefi.json.",
+  "description": "Per-platform schema for data/platforms/immunefi.json. Scope assets (including is_primacy_of_impact, id, added_at, revision, and description) live in data/platforms/scopes/immunefi.json.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "platform", "synced_at", "programs"],
@@ -26,6 +26,8 @@
               "program_type", "project_type", "rewards_token", "github_url",
               "language", "features", "immunefi_standard",
               "responsible_publication_category", "ten_percent_economic_rule",
+              "eligibility_criteria", "poc_per_type_and_severity",
+              "primary_payment_wallet", "logo_url", "audits", "known_issues",
               "rewards"
             ],
             "properties": {
@@ -70,6 +72,48 @@
               "immunefi_standard": {"type": ["boolean", "null"]},
               "responsible_publication_category": {"type": ["string", "null"]},
               "ten_percent_economic_rule": {"type": ["boolean", "null"]},
+              "eligibility_criteria": {"type": "array", "items": {"type": "string"}},
+              "poc_per_type_and_severity": {"type": "array", "items": {"type": "string"}},
+              "primary_payment_wallet": {"type": ["string", "null"]},
+              "logo_url": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "audits": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["id", "url", "auditor", "date"],
+                  "properties": {
+                    "id": {"type": ["string", "null"]},
+                    "url": {"$ref": "core.schema.json#/$defs/nullable_url"},
+                    "auditor": {"type": ["string", "null"]},
+                    "date": {
+                      "type": ["string", "null"],
+                      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                    }
+                  }
+                }
+              },
+              "known_issues": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id", "link", "description", "last_updated_at",
+                    "related_impact_in_scope"
+                  ],
+                  "properties": {
+                    "id": {"type": ["integer", "null"]},
+                    "link": {"$ref": "core.schema.json#/$defs/nullable_url"},
+                    "description": {"type": ["string", "null"]},
+                    "last_updated_at": {
+                      "type": ["string", "null"],
+                      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                    },
+                    "related_impact_in_scope": {"type": ["string", "null"]}
+                  }
+                }
+              },
               "rewards": {
                 "type": "array",
                 "items": {
